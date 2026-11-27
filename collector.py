@@ -7478,6 +7478,8 @@ def event_match(
     existing,
 ):
     from map_evidence_integrity import far_named_place, primary_pair_supported
+    # deduplicate_events compares only the pairs this veto can accept
+    # (_DedupIndex): change both together.
     if not primary_pair_supported(incoming, existing):
         return (False, 0.0, "unverified_primary_evidence")
     if far_named_place(incoming, existing, shared_country_code(incoming, existing)):
@@ -8117,6 +8119,67 @@ def merge_event(
         ] = methods
 
 
+def _dedup_pair_keys(event):
+    """What map_evidence_integrity.primary_pair_supported compares: the
+    casefolded headline, its words with the original headline's, the link
+    and the original article."""
+    from map_evidence_integrity import original_article_key, words
+    headline = str(event.get("title") or "").casefold().strip()
+    return (headline, words(headline + " " + str(event.get("original_title") or "")),
+            event.get("url"), original_article_key(event))
+
+
+def _headline_prefixes(headline):
+    """The starts of a headline that same_primary_identity takes for a whole
+    shorter headline: 8 characters or more, ending before a space."""
+    return [headline[:index] for index, character in enumerate(headline)
+            if character == " " and index >= 8]
+
+
+class _DedupIndex:
+    """Clusters by the keys on which primary_pair_supported can accept a pair.
+    event_match refuses every other pair before comparing anything, so a record
+    needs comparing with these clusters only. On the 1,729 articles of four
+    days of the database: 34,312 event_match calls instead of 1,096,486, and
+    the same clusters. A key a merge has replaced stays behind; it only adds a
+    comparison."""
+
+    def __init__(self):
+        self.positions = defaultdict(set)
+
+    def add(self, position, keys):
+        headline, words, url, original = keys
+        for word in words:
+            self.positions["word", word].add(position)
+        if url and isinstance(url, str):
+            self.positions["url", url].add(position)
+        if headline:
+            self.positions["headline", headline].add(position)
+            for prefix in _headline_prefixes(headline):
+                self.positions["prefix", prefix].add(position)
+        if original:
+            self.positions["original", original].add(position)
+
+    def candidates(self, keys, count):
+        headline, words, url, original = keys
+        if url and not isinstance(url, str):
+            # Not a link this index holds: compare with every cluster.
+            return set(range(count))
+        lookups = [("word", word) for word in words]
+        if url:
+            lookups.append(("url", url))
+        if headline:
+            # The same headline, a longer one starting with it, a shorter one it starts with.
+            lookups += [("headline", headline), ("prefix", headline)]
+            lookups += [("headline", prefix) for prefix in _headline_prefixes(headline)]
+        if original:
+            lookups.append(("original", original))
+        found = set()
+        for lookup in lookups:
+            found.update(self.positions.get(lookup, ()))
+        return found
+
+
 def deduplicate_events(records):
     print()
     print(
@@ -8156,6 +8219,15 @@ def deduplicate_events(records):
 
     events = []
 
+    # Comparing every record with every cluster of the window was quadratic:
+    # 4,030 records took 309 s on 27 November. Only the clusters _DedupIndex
+    # returns can match, and they are visited in the same order as before.
+    index = _DedupIndex()
+    # event_datetime of each cluster, kept current after merges, and a date no
+    # cluster is older than (a merge that moves a date later leaves it lower).
+    dates = []
+    earliest = None
+
     method_counts = Counter()
 
     for number, record in enumerate(
@@ -8166,34 +8238,48 @@ def deduplicate_events(records):
             record
         )
 
-        best_existing = None
+        # The newest-first scan stopped at the first cluster more than
+        # MAX_DEDUP_WINDOW_DAYS older than the record; nothing at or before
+        # that position is compared. Within one window (the recent lane)
+        # no cluster is that old and the dates need no scan.
+        cut = -1
+
+        if (
+            record_dt
+            and
+            earliest
+            and
+            (record_dt - earliest).total_seconds() / 86400.0 > MAX_DEDUP_WINDOW_DAYS
+        ):
+            for position in range(len(events) - 1, -1, -1):
+                existing_dt = dates[position]
+
+                if (
+                    existing_dt
+                    and
+                    (record_dt - existing_dt).total_seconds() / 86400.0 > MAX_DEDUP_WINDOW_DAYS
+                ):
+                    cut = position
+                    break
+
+        keys = _dedup_pair_keys(
+            record
+        )
+
+        best_position = None
         best_score = 0.0
         best_method = None
 
-        for existing in reversed(
-            events
+        for position in sorted(
+            index.candidates(keys, len(events)),
+            reverse=True,
         ):
-            existing_dt = event_datetime(
-                existing
-            )
-
-            if (
-                record_dt
-                and
-                existing_dt
-            ):
-                gap_days = (
-                    record_dt
-                    -
-                    existing_dt
-                ).total_seconds() / 86400.0
-
-                if gap_days > MAX_DEDUP_WINDOW_DAYS:
-                    break
+            if position <= cut:
+                break
 
             matched, score, method = event_match(
                 record,
-                existing,
+                events[position],
             )
 
             if (
@@ -8201,19 +8287,32 @@ def deduplicate_events(records):
                 and
                 score > best_score
             ):
-                best_existing = existing
+                best_position = position
                 best_score = score
                 best_method = method
 
                 if score >= 0.98:
                     break
 
-        if best_existing is None:
+        if best_position is None:
+            index.add(
+                len(events),
+                keys,
+            )
+
             events.append(
                 record
             )
 
+            dates.append(
+                record_dt
+            )
+
+            cluster_dt = record_dt
+
         else:
+            best_existing = events[best_position]
+
             merge_event(
                 best_existing,
                 record,
@@ -8221,9 +8320,22 @@ def deduplicate_events(records):
                 best_method,
             )
 
+            # The merge can replace the headline, link, original headline and date.
+            index.add(
+                best_position,
+                _dedup_pair_keys(best_existing),
+            )
+
+            cluster_dt = dates[best_position] = event_datetime(
+                best_existing
+            )
+
             method_counts[
                 best_method
             ] += 1
+
+        if cluster_dt and (earliest is None or cluster_dt < earliest):
+            earliest = cluster_dt
 
         if number % 50 == 0:
             print(

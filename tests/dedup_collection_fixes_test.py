@@ -1,19 +1,25 @@
 """Text deduplication and the collection's own duplicate work: identical
 headlines respect the 7-day window, headlines in another script are not
 compared through their Latin residue, a template headline that only swaps the
-city does not merge, an article already held by a record or by the daily queue
-is not reviewed again, alias chains survive the consolidation state, and one
-collection wave asks Google News once per URL. No network access."""
+city does not merge, clustering compares a record only with the clusters it
+could join and still finds the clusters of a full scan, an article already held
+by a record or by the daily queue is not reviewed again, alias chains survive
+the consolidation state, and one collection wave asks Google News once per URL.
+No network access."""
+import copy
 import importlib.util
 import io
+import json
 import os
+import random
 import tempfile
 import time
 import unittest
 from contextlib import redirect_stdout
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from types import SimpleNamespace
+from unittest.mock import patch
 
 import daily_pipeline
 
@@ -149,6 +155,193 @@ class TemplateHeadlineTests(unittest.TestCase):
         self.assertEqual(collector.headline_stems({"van'daki", "van'da", "silvan'daki"}), {"van", "silvan"})
         self.assertEqual(collector.headline_stems({"l'attaque", "dell'attentato", "pakistan's", "'quoted'"}),
                          {"attaque", "attentato", "pakistan", "quoted"})
+
+
+def full_scan_deduplicate_events(records):
+    """deduplicate_events before its index: each record against every cluster
+    of its 7-day window, newest first, until a 0.98 match."""
+    rows = list(records)
+    for row in rows:
+        collector.ensure_event_metadata(row)
+    rows.sort(key=lambda event: collector.event_datetime(event) or datetime.min.replace(tzinfo=timezone.utc))
+    clusters = []
+    for row in rows:
+        when = collector.event_datetime(row)
+        best, best_score, best_method = None, 0.0, None
+        for cluster in reversed(clusters):
+            then = collector.event_datetime(cluster)
+            if when and then and (when - then).total_seconds() / 86400.0 > collector.MAX_DEDUP_WINDOW_DAYS:
+                break
+            matched, score, method = collector.event_match(row, cluster)
+            if matched and score > best_score:
+                best, best_score, best_method = cluster, score, method
+                if score >= 0.98:
+                    break
+        if best is None:
+            clusters.append(row)
+        else:
+            collector.merge_event(best, row, best_score, best_method)
+    for cluster in clusters:
+        collector.ensure_event_metadata(cluster)
+    return clusters
+
+
+# Real places and groups, as the feeds name them; invented outlets and people.
+FIXTURE_PLACES = (("Kidal", "Mali"), ("Gao", "Mali"), ("Maiduguri", "Nigeria"), ("Zamfara", "Nigeria"),
+                  ("Mogadishu", "Somalia"), ("Kismayo", "Somalia"), ("Peshawar", "Pakistan"), ("Quetta", "Pakistan"),
+                  ("Kirkuk", "Iraq"), ("Mosul", "Iraq"), ("Idlib", "Syria"), ("Arauca", "Colombia"),
+                  ("Diyarbakir", "Turkey"), ("Marseille", "France"))
+FIXTURE_GROUPS = ("al-Shabaab", "Boko Haram", "JNIM", "Lakurawa", "ISIS", "PKK", "ELN", "Ansaroul Islam")
+FIXTURE_OUTLETS = ("Sahel Wire", "Desert Post", "Frontline Daily", "Lake Chad Radio", "Harbour Gazette",
+                   "Coastal Times")
+FIXTURE_PEOPLE = ("Quillon Draym", "Ressa Vantorre", "Ilbert Moskar", "Taveny Orrel", "Odran Pelcq")
+WEEKDAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+
+
+def candidate_fixture(incidents=145, seed=20261127):
+    """About 1,000 feed candidates over four weeks, built to pair on every key
+    primary_pair_supported accepts: a shared word (of the original headline
+    too), the same link, the same headline, a headline extending another, the
+    same original article. Also: dates past the 7-day window, other time
+    zones, undated rows, stored clusters with related articles, and merges
+    that put a major outlet's headline and link on a cluster. Most headline
+    words are generic, as in real feeds, so the incidents stay apart."""
+    rng = random.Random(seed)
+    start = datetime(2026, 11, 1, 6, tzinfo=timezone.utc)
+    rows, tokens = [], iter(range(1, 10 ** 6))
+
+    def link(host="news.google.com"):
+        token = next(tokens)
+        return (f"https://news.google.com/rss/articles/CBMi{token:06d}?oc=5" if host == "news.google.com"
+                else f"https://{host}/{token}")
+
+    def add(title, moment, url, source, summary="", offset=0, **extra):
+        published = moment.astimezone(timezone(timedelta(hours=offset))).isoformat() if moment else None
+        row = {"id": f"c{len(rows):04d}", "title": title, "original_title": title, "summary": summary,
+               "url": url, "source": source, "published": published,
+               "category": "Attacks", "categories": ["Attacks"], **extra}
+        rows.append(row)
+        return row
+
+    for number in range(incidents):
+        place, country = FIXTURE_PLACES[number % len(FIXTURE_PLACES)]
+        group = FIXTURE_GROUPS[(number * 3 + number // len(FIXTURE_PLACES)) % len(FIXTURE_GROUPS)]
+        dead = 2 + number % 11
+        outlet = FIXTURE_OUTLETS[number % len(FIXTURE_OUTLETS)]
+        moment = start + timedelta(days=rng.randrange(18), hours=rng.randrange(24), minutes=rng.randrange(60))
+
+        def later(hours):
+            return moment + timedelta(hours=hours, minutes=rng.randrange(60))
+        summary = f"{group} fighters attacked {place}, {country}; {dead} people were killed."
+        base = f"{dead} killed in {place} attack"
+        first = add(base, moment, link(), outlet, summary)
+        add(f"{base} on {WEEKDAYS[number % 7]}", later(2), link(), FIXTURE_OUTLETS[(number + 1) % 6], summary)
+        rewrite = add(f"{group} attack in {place} kills {dead}", later(3), link("wire.example"),
+                      FIXTURE_OUTLETS[(number + 2) % 6], summary, offset=5 if number % 4 == 0 else 0)
+        add(f"UPDATE: {base}", later(5), first["url"], outlet, summary)
+        if number % 3 == 0:
+            add(f"{place} : {dead} morts dans une attaque de {group}", later(4), link(), "Le Guetteur",
+                f"Une attaque a fait {dead} morts.", original_language="fr")
+        if number % 3 == 1:
+            # Another script: only the link ties it to the rewrite.
+            add(f"דיווח: מחבלים תקפו מוצב {number}", later(6), rewrite["url"], "Kol Hamidbar",
+                original_language="he")
+        if number % 5 in (0, 1):
+            # A headline of generic words only and one extending it, in either order.
+            short = f"Police arrest {number + 3} suspects"
+            long_ = f"{short} in {place} raid"
+            for step, title in enumerate((short, long_) if number % 5 == 0 else (long_, short)):
+                add(title, later(8 + 2 * step), link("local.example"), FIXTURE_OUTLETS[(number + step) % 6])
+        if number % 6 == 0:
+            # One original article under two links and two spellings, generic words only.
+            original, published = f"Police arrest {number + 2} suspects after attack", later(7)
+            add(original, published, link(), "Sahel Wire")
+            add(original + "!", published, link(), "Sahel Wire", original_title=original)
+        if number % 7 == 0:
+            # A major outlet's headline and link replace a minor one's in the
+            # cluster; a later row shares only that link.
+            add(f"{group} claims {place} attack, {dead} dead", later(11), link(), "Harbour Gazette", summary)
+            major = add(f"{group} claims deadly attack in {place}", later(12), link("wire.example"), "Reuters",
+                        summary)
+            add(f"Атака {number}", later(14), major["url"], "Vostok Desk", original_language="ru")
+        if number % 8 == 0:
+            person = FIXTURE_PEOPLE[number % len(FIXTURE_PEOPLE)]
+            add(f"Court charges {person} over {place} plot", later(20), link(), outlet,
+                f"Prosecutors say {person} planned an attack in {place}.")
+            add(f"{person} charged over {place} plot", later(22), link(), "Coastal Times",
+                f"{person} appeared in court.")
+        if number % 9 == 0:
+            # The same link, then the same headline, more than a week later.
+            add(base, later(24 * 9), first["url"], outlet, summary)
+            add(base, later(24 * 10), link(), outlet, summary)
+        if number % 10 == 0:
+            # A stored cluster: English headline, original in French, related articles.
+            add(f"{group} attack kills {dead} in {place}", later(1), link("wire.example"), "Associated Press",
+                summary, original_title=f"Attaque de {group} à {place} : {dead} morts", original_language="fr",
+                related_articles=[{"title": f"{place} attack toll rises to {dead}", "summary": summary,
+                                   "url": link(), "source": "Desert Post", "published": later(2).isoformat()}],
+                title_variants=[f"{place} attack toll rises to {dead}"], sources=["Associated Press", "Desert Post"])
+    for number in range(6):
+        add(f"Explosion reported near {FIXTURE_PLACES[number][0]} market", None, link(), "Lake Chad Radio")
+    return rows
+
+
+class IndexedClusteringTests(unittest.TestCase):
+    """deduplicate_events compares a record only with the clusters it shares a
+    key of primary_pair_supported with. The full scan took 309 s for 4,030
+    records on 27 November; it must still give the same clusters."""
+
+    def clusters(self, function, records):
+        """(clusters as JSON, event_match calls)."""
+        calls = []
+        compare = collector.event_match
+
+        def counted(incoming, existing):
+            calls.append(1)
+            return compare(incoming, existing)
+        with patch.object(collector, "event_match", counted):
+            result = quietly(function, copy.deepcopy(records))
+        return json.dumps(result, ensure_ascii=False), len(calls)
+
+    def test_about_a_thousand_candidates_give_the_clusters_of_the_full_scan(self):
+        records = candidate_fixture()
+        indexed, indexed_calls = self.clusters(collector.deduplicate_events, records)
+        full, full_calls = self.clusters(full_scan_deduplicate_events, records)
+        self.assertEqual(indexed, full)
+        self.assertLess(len(json.loads(indexed)), len(records) / 3, "the fixture merges, it does not just pass")
+        self.assertLess(indexed_calls * 10, full_calls)
+
+    def test_a_merge_that_moves_a_cluster_date_moves_its_window_too(self):
+        # merge_event keeps the smallest date string: another time zone can move a
+        # cluster later, the first report of a stored cluster earlier.
+        gao, bus = "https://sahel.test/gao-market", "https://desert.test/gao-bus"
+        cases = {
+            "a later time zone": ([
+                record("Bomb kills 3 at Gao market", "2026-11-10", gao, "Mali", id="first"),
+                record("UPDATE: Bomb kills 3 at Gao market", "2026-11-10", gao, "Mali", id="update",
+                       published="2026-11-10T08:00:00-05:00"),
+                # 7 days 1 hour after the first article, 6 days 22 hours after the update.
+                record("Bomb kills 3 at Gao market", "2026-11-17", gao, "Mali", id="a-week-on",
+                       published="2026-11-17T11:00:00+00:00"),
+            ], ["first"]),
+            "an earlier first report": ([
+                record("Gunmen storm checkpoint near Kidal", "2026-11-05", "https://sahel.test/kidal", "Mali",
+                       id="kidal"),
+                record("Explosion at Gao bus station", "2026-11-10", bus, "Mali", id="stored",
+                       first_reported="2026-11-01T09:00:00+00:00"),
+                record("UPDATE: Explosion at Gao bus station", "2026-11-10", bus, "Mali", id="update",
+                       published="2026-11-10T11:00:00+00:00"),
+                # Five days after the Kidal article, but the newer cluster now dates from 1 November.
+                record("Gunmen storm checkpoint near Kidal", "2026-11-10", "https://frontline.test/kidal", "Mali",
+                       id="again", published="2026-11-10T12:00:00+00:00"),
+            ], ["kidal", "stored", "again"]),
+        }
+        for case, (records, expected) in cases.items():
+            with self.subTest(case):
+                indexed, _ = self.clusters(collector.deduplicate_events, records)
+                full, _ = self.clusters(full_scan_deduplicate_events, records)
+                self.assertEqual(indexed, full)
+                self.assertEqual([cluster["id"] for cluster in json.loads(indexed)], expected)
 
 
 class AlreadyHeldArticleTests(unittest.TestCase):
