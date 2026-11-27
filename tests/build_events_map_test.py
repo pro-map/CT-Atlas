@@ -1,6 +1,7 @@
 """Tests for tools/build_events_map.py: the map's attacks-only data file."""
 import importlib.util
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -791,6 +792,14 @@ class MapOnlyFieldTests(unittest.TestCase):
             status, written = self.build(full_database(), '--map-excluded', str(broken))
         self.assertEqual(status, 1)
         self.assertIsNone(written)
+
+
+class PageWindowTests(unittest.TestCase):
+    def test_the_page_asks_for_the_window_the_builder_writes(self):
+        # index.html falls back to the larger events-lite.json when the map file covers
+        # fewer days than its own constant: the two must change in the same deploy.
+        page = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertEqual(re.findall(r'\bconst MAP_RECENT_EVENT_DAYS = (\d+);', page), [str(m.RECENT_DAYS)])
 
 
 if __name__ == '__main__':
