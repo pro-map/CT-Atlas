@@ -106,13 +106,13 @@ class RescueChainTests(unittest.TestCase):
 
 
 class DailyQuotaTests(unittest.TestCase):
-    # The per-run request cap is module state: every test starts a fresh run.
+    # The per-run caps are module state: every test starts a fresh run.
     def setUp(self):
-        self.saved_requests = geolocate.GEMINI_REQUESTS_SENT
-        geolocate.GEMINI_REQUESTS_SENT = 0
+        self.saved_counts = (geolocate.GEMINI_REQUESTS_SENT, geolocate.GEMINI_FAILED_REQUESTS)
+        geolocate.GEMINI_REQUESTS_SENT = geolocate.GEMINI_FAILED_REQUESTS = 0
 
     def tearDown(self):
-        geolocate.GEMINI_REQUESTS_SENT = self.saved_requests
+        geolocate.GEMINI_REQUESTS_SENT, geolocate.GEMINI_FAILED_REQUESTS = self.saved_counts
 
     def test_a_daily_quota_answer_is_not_retried(self):
         response = mock.Mock(status_code=429, headers={},
@@ -134,6 +134,7 @@ class DailyQuotaTests(unittest.TestCase):
             with self.assertRaises(geolocate.GeminiQuotaError):
                 geolocate.call_gemini_batch([payload(1)], model_override="model-a")
         self.assertEqual(post.call_count, geolocate.REQUEST_ATTEMPTS)
+        self.assertEqual(geolocate.GEMINI_FAILED_REQUESTS, 0, "a rate limit is not a failed request")
 
     def test_the_run_cap_counts_every_request_retries_included(self):
         response = mock.Mock(status_code=503, headers={}, text="unavailable")
@@ -155,15 +156,39 @@ class DailyQuotaTests(unittest.TestCase):
         for failure in ({"return_value": unavailable},
                         {"side_effect": geolocate.requests.Timeout("read timed out")}):
             with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "test"}), \
+                 mock.patch.object(geolocate, "GEMINI_FAILED_REQUESTS", 0), \
                  mock.patch.object(geolocate.requests, "post", **failure) as post, \
                  mock.patch.object(geolocate.time, "sleep"):
                 with self.assertRaises(geolocate.GeminiTransientError):
                     geolocate.call_gemini_batch([payload(1)], model_override="model-a")
                 with self.assertRaises(geolocate.GeminiTransientError):
                     geolocate.call_gemini_batch([payload(2)], model_override="model-a", model_attempts=1)
+                self.assertEqual(geolocate.GEMINI_FAILED_REQUESTS, 3, "each one is a failed request")
             self.assertEqual(post.call_count, geolocate.MODEL_ATTEMPTS + 1)
         self.assertEqual(geolocate.MODEL_ATTEMPTS, 2)
         self.assertEqual(geolocate.REQUEST_ATTEMPTS, 5, "still the most one call may send")
+
+    def test_failed_requests_have_a_cap_of_their_own(self):
+        unavailable = mock.Mock(status_code=503, headers={}, text="unavailable")
+        with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "test"}), \
+             mock.patch.object(geolocate.requests, "post", return_value=unavailable) as post, \
+             mock.patch.object(geolocate.time, "sleep") as sleep:
+            for number in (1, 2):
+                with self.assertRaises(geolocate.GeminiTransientError):
+                    geolocate.call_gemini_batch([payload(number)], model_override="model-a")
+            # The fifth failure stops at once: no wait, no retry, no fallback.
+            with self.assertRaises(geolocate.GeminiFailureCapError):
+                geolocate.call_gemini_batch([payload(3)], model_override="model-b")
+            self.assertEqual(sleep.call_count, 2)
+            with self.assertRaises(geolocate.GeminiFailureCapError):
+                geolocate.call_gemini_batch([payload(4)], model_override="model-b")
+        self.assertEqual(post.call_count, geolocate.MAX_FAILED_REQUESTS_PER_RUN)
+        self.assertEqual(geolocate.MAX_FAILED_REQUESTS_PER_RUN, 5)
+        # Failed requests still count toward the run's cap of 12.
+        self.assertEqual(geolocate.GEMINI_REQUESTS_SENT, 5)
+        # It stops through the cap's checkpoint path, and the rescue does not
+        # take it for one model's quota.
+        self.assertTrue(issubclass(geolocate.GeminiFailureCapError, geolocate.GeminiCallCapError))
 
     def test_a_429_wait_is_kept_when_the_reserve_stops_the_retry(self):
         # The next batch must not meet the same per-minute limit at once.
@@ -228,6 +253,7 @@ class RunCapTests(unittest.TestCase):
              mock.patch.object(geolocate, "BATCH_SIZE", 1), \
              mock.patch.object(geolocate, "MAX_CALLS_PER_RUN", cap), \
              mock.patch.object(geolocate, "GEMINI_REQUESTS_SENT", 0), \
+             mock.patch.object(geolocate, "GEMINI_FAILED_REQUESTS", 0), \
              mock.patch.object(geolocate.requests, "post", side_effect=post), \
              mock.patch.object(geolocate.time, "sleep"), \
              contextlib.redirect_stdout(io.StringIO()) as output:
@@ -347,14 +373,16 @@ class TemporaryFailureTests(unittest.TestCase):
              mock.patch.object(geolocate, "BATCH_SIZE", batch_size), \
              mock.patch.object(geolocate, "MAX_CALLS_PER_RUN", cap), \
              mock.patch.object(geolocate, "GEMINI_REQUESTS_SENT", 0), \
+             mock.patch.object(geolocate, "GEMINI_FAILED_REQUESTS", 0), \
              mock.patch.object(geolocate, "GEMINI_MODEL", self.PRIMARY), \
              mock.patch.object(geolocate, "GEMINI_FALLBACK_MODEL", fallback), \
              mock.patch.object(geolocate.requests, "post", side_effect=post), \
              mock.patch.object(geolocate.time, "sleep") as sleep, \
-             contextlib.redirect_stdout(io.StringIO()):
+             contextlib.redirect_stdout(io.StringIO()) as output:
             os.environ.pop("AI_GEO_PRESERVE_IDS_FILE", None)
             geolocate.main()
         self.waits = [call.args[0] for call in sleep.call_args_list]
+        self.output = output.getvalue()
         with open(path, encoding="utf-8") as handle:
             return {event["id"]: event for event in json.load(handle)["events"]}, sent
 
@@ -390,10 +418,13 @@ class TemporaryFailureTests(unittest.TestCase):
             self.assertIs(saved[key]["ai_geo_complete"], True)
             self.assertEqual(saved[key]["ai_geo_model"], self.PRIMARY)
 
-    def test_both_models_down_leave_everything_pending_within_the_cap(self):
+    def test_both_models_down_stop_at_the_failure_cap(self):
         saved, sent = self.run_main(self.events(4), failing=lambda model, n: True)
-        # The first batch: one primary and two fallback requests; then two each.
-        self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 8)
+        # The first batch: one primary and two fallback requests; the second
+        # batch's second failure is the fifth, and the run stops there.
+        self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 4)
+        self.assertEqual(len(sent), geolocate.MAX_FAILED_REQUESTS_PER_RUN)
+        self.assertIn("Gemini failed-request cap for this run reached.", self.output)
         self.assertTrue(all(event["ai_geo_complete"] is False for event in saved.values()))
 
     def test_with_six_batches_and_twelve_requests_every_batch_gets_one(self):
@@ -428,6 +459,7 @@ class TemporaryFailureTests(unittest.TestCase):
         with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "test"}), \
              mock.patch.object(geolocate, "GEMINI_FALLBACK_MODEL", self.FALLBACK), \
              mock.patch.object(geolocate, "GEMINI_REQUESTS_SENT", 0), \
+             mock.patch.object(geolocate, "GEMINI_FAILED_REQUESTS", 0), \
              mock.patch.object(geolocate.requests, "post", side_effect=lambda *a, **k: bodies.append(k["json"]) or
                                gemini_reply(country_answers(k["json"]))), \
              mock.patch.object(geolocate.time, "sleep"):

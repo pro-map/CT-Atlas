@@ -141,6 +141,13 @@ MAX_CALLS_PER_RUN = max(
 )
 GEMINI_REQUESTS_SENT = 0
 
+# Failed requests (5xx answers and timeouts) have a cap of their own: with
+# both models down, the run stops after five instead of waiting through all
+# twelve. They still count toward MAX_CALLS_PER_RUN as well, as Google may
+# charge them.
+MAX_FAILED_REQUESTS_PER_RUN = 5
+GEMINI_FAILED_REQUESTS = 0
+
 try:
     sys.stdout.reconfigure(
         line_buffering=True,
@@ -882,6 +889,28 @@ class GeminiCallCapError(GeminiQuotaError):
     """This run's AI_GEO_MAX_CALLS_PER_RUN Gemini requests are spent."""
 
 
+class GeminiFailureCapError(GeminiCallCapError):
+    """This run's MAX_FAILED_REQUESTS_PER_RUN failed requests are spent."""
+
+
+def failure_cap_error():
+    return GeminiFailureCapError(
+        f"Per-run cap of {MAX_FAILED_REQUESTS_PER_RUN} failed Gemini "
+        "requests (5xx or timeout) reached."
+    )
+
+
+def count_failed_request():
+    """Count a 5xx answer or a timeout; the run stops at the failure cap."""
+
+    global GEMINI_FAILED_REQUESTS
+
+    GEMINI_FAILED_REQUESTS += 1
+
+    if GEMINI_FAILED_REQUESTS >= MAX_FAILED_REQUESTS_PER_RUN:
+        raise failure_cap_error()
+
+
 class GeminiReserveError(GeminiTransientError):
     """Another request for this batch would take one kept for a later batch."""
 
@@ -1048,7 +1077,8 @@ def call_gemini_batch(
     requests for the batch, then surfaced as GeminiTransientError.
     `incomplete` is surfaced as GeminiIncompleteError so the caller can
     recursively split the batch.
-    A spent per-run request cap is surfaced as GeminiCallCapError.
+    A spent per-run request cap is surfaced as GeminiCallCapError, a spent
+    failure cap as GeminiFailureCapError.
     A request that would take one kept for a later batch (batch_requests)
     is not sent: GeminiReserveError.
     """
@@ -1172,6 +1202,9 @@ def call_gemini_batch(
                 "(AI_GEO_MAX_CALLS_PER_RUN) reached."
             )
 
+        if GEMINI_FAILED_REQUESTS >= MAX_FAILED_REQUESTS_PER_RUN:
+            raise failure_cap_error()
+
         # Any request after the batch's first leaves one for each later
         # batch. A retry is checked after its wait: after a 429, the next
         # batch then does not meet the same per-minute limit at once.
@@ -1272,6 +1305,8 @@ def call_gemini_batch(
                 )
 
                 failures += 1
+
+                count_failed_request()
 
                 if (
                     failures >= failure_limit
@@ -1377,6 +1412,8 @@ def call_gemini_batch(
             last_request_error = error
 
             failures += 1
+
+            count_failed_request()
 
             if (
                 failures >= failure_limit
@@ -2738,6 +2775,9 @@ def main():
         f"Gemini request cap per run: {MAX_CALLS_PER_RUN}"
     )
     print(
+        f"Gemini failed-request cap per run: {MAX_FAILED_REQUESTS_PER_RUN}"
+    )
+    print(
         f"Force refresh: {FORCE_AI}"
     )
 
@@ -2947,6 +2987,9 @@ def main():
             except GeminiQuotaError as error:
                 print()
                 print(
+                    "Gemini failed-request cap for this run reached."
+                    if isinstance(error, GeminiFailureCapError)
+                    else
                     "Gemini request cap for this run reached."
                     if isinstance(error, GeminiCallCapError)
                     else
