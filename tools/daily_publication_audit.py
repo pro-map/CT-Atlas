@@ -24,9 +24,10 @@ LIVE_SITE = 'https://ct-atlas.com'
 MIN_RECORD_SHARE = 0.9
 MIN_LOCATED_SHARE = 0.5
 MAX_UNREADABLE_DATES = 0.01
-# Gaps between map updates, 5 Oct to 5 Nov: usually 18.7 h overnight, because GitHub
-# starts the first slot hours late, and 23.8 h at worst, across a failed run.
-MAX_MAP_AGE_HOURS = 26
+# Gaps between map updates since the Worker starts the runs on time (26 Nov): 5.8 h by
+# day and 12.0 h overnight, about 14 h after the slowest run (2 h 06 min). An older map
+# has missed a run.
+MAX_MAP_AGE_HOURS = 16
 # Records of the 24 h before each of 46 collection runs: median 92, lowest 47, except
 # 21 and 7 on the starved runs of 5 Nov.
 MIN_RECORDS_24H = 30
@@ -285,8 +286,8 @@ def live_problems(main, mirror, now):
     count = records_24h(main['map'])
     if count < MIN_RECORDS_24H:
         problems.append(f'only {count} records were published in the 24 h before the last collection run')
-    # Comparing the two created_at alone would read an 18.7 h overnight gap as lag in
-    # the minute before the mirror follows Pages, so the clock starts at the publication.
+    # Comparing the two created_at alone would read the overnight gap as lag in the
+    # minute before the mirror follows Pages, so the clock starts at the publication.
     ours, theirs = main['manifest'], mirror['manifest']
     if ours['files']['events.json']['sha256_canonical_json'] != theirs['files']['events.json']['sha256_canonical_json']:
         published, mirrored = moment(ours['created_at']), moment(theirs['created_at'])

@@ -435,23 +435,23 @@ class LivePublicationTests(unittest.TestCase):
     def test_a_healthy_publication_is_green(self):
         self.assertEqual(self.problems("2026-11-05T06:47:00+00:00"), [])
 
-    def test_the_longest_gap_github_produced_is_not_an_alarm(self):
-        # GitHub starts slot 1 up to 10.2 h late: 18.7 h overnight is the norm, and the
-        # next update after 29 Oct 17:25 came 23.8 h later, across a failed run.
-        for now in ("2026-11-05T18:18:00+00:00", "2026-11-05T23:24:00+00:00"):
-            with self.subTest(now=now):
-                self.assertEqual(self.problems(now), [])
+    def test_the_longest_normal_gap_is_not_an_alarm(self):
+        # The Worker starts the runs on time since 26 Nov: the overnight gap was 12.0 h,
+        # and a slower morning run adds a little.
+        self.assertEqual(self.problems("2026-11-05T12:06:00+00:00"), [])
 
     def test_a_repair_does_not_silence_the_frozen_map_alarm(self):
-        main = self.site(self.MAIN, updated="2026-11-05T23:36:00+00:00")
+        main = self.site(self.MAIN, updated="2026-11-05T12:00:00+00:00")
         main["map"]["collection_status"]["published_at"] = "2026-11-04T23:36:00+00:00"
-        found = self.problems("2026-11-06T02:00:00+00:00", main=main)
-        self.assertTrue(any("the map was last updated 26.4 h ago" in problem for problem in found), found)
+        found = self.problems("2026-11-05T16:36:00+00:00", main=main)
+        self.assertTrue(any("the map was last updated 17.0 h ago" in problem for problem in found), found)
 
     def test_a_frozen_map_turns_the_run_red(self):
-        found = self.problems("2026-11-06T02:00:00+00:00")
+        # The overnight gap and one missed run. Under the 26 h of GitHub's schedule this
+        # stayed green for another working day.
+        found = self.problems("2026-11-05T16:36:00+00:00")
         self.assertEqual(len(found), 1)
-        self.assertIn("the map was last updated 26.4 h ago", found[0])
+        self.assertIn("the map was last updated 17.0 h ago", found[0])
 
     def test_the_starved_runs_of_5_nov_turn_the_run_red(self):
         # Green all day: the header said Published 6 Nov and the card said partial, as
@@ -471,12 +471,13 @@ class LivePublicationTests(unittest.TestCase):
         self.assertEqual(len(self.problems("2026-11-05T06:47:00+00:00", self.site(self.MAIN, events=recent[1:] + older))), 1)
 
     def test_the_count_is_not_measured_from_now(self):
-        # The run of 2 Nov 20:33: 22.5 h after the one before. A smoke run just before it
-        # finds 24 h back from now almost empty, on a healthy map.
-        main = self.site(self.MAIN, updated="2026-11-01T22:04:00+00:00", attempt="2026-11-01T21:10:00+00:00",
-                         created="2026-11-01T22:08:00+00:00", events=self.records(83, "2026-11-01T14:00:00+00:00"))
-        mirror = self.site(self.MIRROR, created="2026-11-01T22:09:00+00:00")
-        self.assertEqual(self.problems("2026-11-02T18:47:00+00:00", main, mirror), [])
+        # The run of 26 Nov 17:18, published 18:06, and the next at 06:06. A smoke run just
+        # before it finds 24 h back from now without the morning the last run collected:
+        # here every record of a healthy map.
+        main = self.site(self.MAIN, updated="2026-11-26T18:06:00+00:00", attempt="2026-11-26T17:18:00+00:00",
+                         created="2026-11-26T18:09:00+00:00", events=self.records(83, "2026-11-26T05:00:00+00:00"))
+        mirror = self.site(self.MIRROR, created="2026-11-26T18:10:00+00:00")
+        self.assertEqual(self.problems("2026-11-27T06:00:00+00:00", main, mirror), [])
 
     def test_the_count_is_not_measured_from_last_updated(self):
         # A write outside collection moves last_updated and keeps last_attempt_at, as
