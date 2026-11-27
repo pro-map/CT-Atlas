@@ -1,10 +1,11 @@
 // End-to-end rehearsal of the mirror's chunked publication files. events-lite.json and
-// events-map.json cross the 25 MiB Workers asset cap between about 28 Dec 2026 and 19 Jan
-// 2027, and their chunked path has never run in production (the mirror was down from 27 Oct
-// to 1 Nov 2026 while only events.json could be chunked). A synthetic database goes through
-// the real tools/deploy_mirror.sh --prepare-only; the staged folder becomes the ASSETS of the
-// staged Worker behind a local HTTP server; every route the map page, the report Worker and
-// the publication audit read must return the builders' exact bytes, or fail loudly.
+// events-map.json cross the 25 MiB Workers asset cap about 22-27 Dec 2026 (they grew 0.28 to
+// 0.33 MB a day in November), and their chunked path has never run in production (the mirror
+// was down from 27 Oct to 1 Nov 2026 while only events.json could be chunked). A synthetic
+// database goes through the real tools/deploy_mirror.sh --prepare-only; the staged folder
+// becomes the ASSETS of the staged Worker behind a local HTTP server; every route the map
+// page, the report Worker and the publication audit read must return the builders' exact
+// bytes, or fail loudly.
 // The suite lowers the cap to 256 KiB so that the files stay small. The same test at the
 // real cap (about 250 MB written, a minute or more):
 //   CT_ATLAS_REHEARSE_REAL_CAP=1 node --test tests/mirror-stage-e2e.test.cjs
