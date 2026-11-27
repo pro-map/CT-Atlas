@@ -228,6 +228,9 @@ def pace():
         wait=last_gemini_call+MIN_GEMINI_INTERVAL-time.monotonic()
         if wait>0: time.sleep(wait)
     last_gemini_call=time.monotonic()
+# pace() does the pacing. The collector's own 8-s pause after every answer came
+# on top of it: 5 min a run on average, up to 11.7 min, all of it idle.
+collector.AI_SELECTION_PAUSE_SECONDS=0
 
 def overflow_post(url,args,kwargs,primary_failure=None):
     """The same selection request on the overflow model, without mutating the

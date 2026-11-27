@@ -55,6 +55,30 @@ PACING = textwrap.dedent('''
 ''')
 
 
+# A Gemini answer adds no pause of its own on top of pace(): the collector's
+# selection and consolidation calls run for real against a fake POST.
+NO_PAUSE = textwrap.dedent('''
+    import importlib.util, json, os, sys
+    from types import SimpleNamespace
+    os.environ["GEMINI_API_KEY"] = "test-only"
+    root = sys.argv[1]
+    sys.path.insert(0, os.path.join(root, "tools"))
+    spec = importlib.util.spec_from_file_location("quota_safe", os.path.join(root, "tools", "run_collector_quota_safe.py"))
+    wrapper = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(wrapper)
+    collector = wrapper.collector
+    idle, paced = [], []
+    collector.time = SimpleNamespace(sleep=idle.append, monotonic=lambda: 0.0)
+    wrapper.time = SimpleNamespace(sleep=paced.append, monotonic=lambda: 0.0)
+    text = json.dumps({"results": [], "groups": []})
+    answer = {"steps": [{"type": "model_output", "content": [{"type": "text", "text": text}]}]}
+    wrapper.POST = lambda url, *args, **kwargs: SimpleNamespace(status_code=200, json=lambda: answer, text="")
+    collector.call_ai_selection_batch([{"event_id": "evt-1"}])
+    collector.call_gemini_json("Group the incidents below.", "{}", {"type": "object"})
+    print(json.dumps({"idle": idle, "paced": paced}))
+''')
+
+
 # Once 3.5 Flash Lite's selection budget is spent, or it answers 429, the
 # remaining selection requests go to the overflow model within its own budget.
 # Run from an empty directory: no real selection cache, so no usage carried in.
@@ -289,6 +313,16 @@ class QuotaSafeWrapperTests(unittest.TestCase):
 
     def test_gemini_calls_are_paced_to_ten_a_minute(self):
         self.assertEqual(run(PACING)["sleeps"], [4.0])
+
+    def test_a_gemini_answer_adds_no_pause_of_its_own(self):
+        # The collector slept 8 s after every answer, on top of pace(): 5 min a
+        # run on average and up to 11.7 min, measured over 63 runs.
+        import os
+        import tempfile
+        with tempfile.TemporaryDirectory() as empty:
+            data = run(NO_PAUSE, os.getcwd(), cwd=empty)
+        self.assertFalse(any(data["idle"]), "no sleep after a selection or a consolidation answer")
+        self.assertEqual(data["paced"], [6.0], "pace() still spaces the two requests 6 s apart")
 
     def overflow(self, *args):
         import os
