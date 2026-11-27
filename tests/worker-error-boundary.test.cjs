@@ -1,5 +1,6 @@
-// The report Worker's entry (cloudflare-worker/index.js) when something behind it fails. Every
-// account, password and token here is invented.
+// The report Worker's entry (cloudflare-worker/index.js) and what sits around it: the answer to a
+// failing gate, the dispatcher flag in /health, a page too old for /report, and the Crypto page's
+// session check. Every account, password and token here is invented.
 const {test}=require("node:test");
 const assert=require("node:assert/strict");
 const crypto=require("node:crypto");
@@ -101,6 +102,44 @@ test("/health says the dispatcher is configured only when it can start a run: to
   assert.equal(await health({GITHUB_DISPATCH_TOKEN:"invented-value",SCHEDULE_DISPATCH_ENABLED:"false"}),false,"switched off");
   assert.equal(await health({GITHUB_DISPATCH_TOKEN:"invented-value"}),false,"switch missing");
   assert.equal(await health({SCHEDULE_DISPATCH_ENABLED:"true"}),false,"no token");
+});
+
+// ---------------------------------------------------------------- a page too old for /report
+
+// /report up to the gate's answers, with the network closed: the Worker must never download the database.
+async function reportRequest(body){
+  const {default:app}=await entry;
+  const calls=[],reads=[];
+  const gate={idFromName:name=>name,get:()=>({fetch:async url=>{
+    const route=new URL(url).pathname;
+    calls.push(route);
+    return Response.json(route==="/session-get"?{ok:true,username:"analyst"}:route==="/acquire"?{permit_id:"permit"}:{ok:true});
+  }})};
+  const env={ALLOWED_ORIGIN:ORIGIN,AUTH_USERS_JSON:ROSTER,REPORT_GATE:gate,
+    EVENTS_URL:"https://ct-atlas.com/events.json",EVENTS_LITE_URL:"https://ct-atlas.com/events-lite.json"};
+  const realFetch=globalThis.fetch;
+  globalThis.fetch=async url=>{reads.push(String(url));throw new TypeError("no network in this test");};
+  try{
+    const pending=[];
+    const response=await app.fetch(request("POST","/report",{user_id:"analyst",period_days:7,...body}),env,{waitUntil:promise=>{pending.push(promise);}});
+    await Promise.all(pending);
+    return {response,calls,reads};
+  }finally{globalThis.fetch=realFetch;}
+}
+
+test("a report request without a selection is told to reload CT Atlas, before it takes a permit",async()=>{
+  for(const body of [{},{selection:null},{selection:"GLOBAL"},{selection:[{id:"a"}]}]){
+    const {response,calls,reads}=await reportRequest(body);
+    assert.equal(response.status,409,JSON.stringify(body));
+    assert.equal(response.headers.get("Access-Control-Allow-Origin"),ORIGIN);
+    assert.deepEqual(await response.json(),{error:"Reload CT Atlas"});
+    assert.deepEqual(calls,["/session-get"],"no permit is taken");
+    assert.deepEqual(reads,[],"the events database is never downloaded");
+  }
+  const unreadable=await reportRequest({selection:{}});
+  assert.equal(unreadable.response.status,400,"a selection that cannot be read is a different answer");
+  assert.ok(unreadable.calls.includes("/acquire")&&unreadable.calls.includes("/release"));
+  assert.deepEqual(unreadable.reads,[]);
 });
 
 // ---------------------------------------------------------------- the Crypto page's session check

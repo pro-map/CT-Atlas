@@ -35,24 +35,24 @@ import { handleReportIllustration, illustrationCandidates, REPORT_ILLUSTRATION_V
 import { fetchBackgroundContext, corpusStats } from "./background-corpus.js";
 import { handleDatabaseEvents } from "./database-query.js";
 
-// All a report takes from the database: its cached answer or, failing that, the selection
-// (report-selection.js). The page sends the selection it built from the events database it
-// loaded: on the Workers Free plan (10 ms of CPU a request) parsing the database here costs
-// 300-600 ms. A page opened before that change sends none, and the Worker builds it; that
-// parsed copy lives in this frame only, because a report goes on to wait for the archive and
-// the model, up to four at a time, and a local of fetch() stays reachable across those awaits.
-// Every event handed to Gemini carries a sequential source_id (S01, S02...), in the [Sxx]
-// convention Deep Search uses, so the model cites a specific record and the response carries
-// back a clickable sources list and a citation-coverage metric.
+// Unused: /report answers 409 to a page that sends no selection. It stays, with its imports of
+// fetchEventsDatabase and reportSelection, only while tests/events-lite.test.cjs expects this file
+// to read the database through fetchEventsDatabase: delete it, both imports and that expectation
+// together.
 async function selectionFromDatabase(env, params, now) {
 const eventsDatabase = await fetchEventsDatabase(env);
 return eventsDatabase.ok ? reportSelection(eventsDatabase.db, params, now) : null;
 }
 
-async function readReportInput(env, { region, topic, actorGroup, periodDays, compare }, sentSelection) {
+// All a report takes from the database: its cached answer or, failing that, the selection the
+// page built (report-selection.js) from the events database it loaded. The Worker never parses
+// the database: on the Workers Free plan (10 ms of CPU a request) that costs 300-600 ms, so a
+// page from before the selection existed is told to reload, before it takes a permit (/report).
+// Every event handed to Gemini carries a sequential source_id (S01, S02...), in the [Sxx]
+// convention Deep Search uses, so the model cites a specific record and the response carries
+// back a clickable sources list and a citation-coverage metric.
+async function readReportInput(env, { region, topic, actorGroup, periodDays, compare }, selection) {
 const now = new Date();
-const selection = sentSelection || await selectionFromDatabase(env, { region, topic, actorGroup, periodDays, compare }, now);
-if (!selection) return null;
 const input = acceptReportSelection(selection, { periodDays, compare, coverageNote: COVERAGE_NOTE }, now);
 if (!input) return null;
 // The selection is part of the key: a report written from an altered one is never served to anyone else.
@@ -267,6 +267,9 @@ if (!token) return jsonResponse({ error: "Authenticated session required. Please
 const sessionResponse = await gateCall(env, "/session-get", { session_token: token });
 const session = await sessionResponse.json();
 if (!sessionResponse.ok || session?.username !== username) return jsonResponse({ error: "Unauthorized session." }, 401, env);
+// A page too old to send its selection (see readReportInput).
+const selection = body.selection;
+if (!selection || typeof selection !== "object" || Array.isArray(selection)) return jsonResponse({ error: "Reload CT Atlas" }, 409, env);
 const permitResponse = await gateCall(env, "/acquire", { username, kind: "report_generator", details: { region, topic, actor_group: actorGroup, period_days: periodDays, compare } });
 const permit = await permitResponse.json();
 if (!permitResponse.ok || !permit?.permit_id) return jsonResponse({ error: permit?.error || "Report capacity temporarily unavailable.", retry_after_seconds: permit?.retry_after_seconds || 20 }, permitResponse.status || 429, env);
@@ -276,13 +279,10 @@ const logId = cleanText(permit.log_id, 200);
 const logOutcome = (outcome, title = "") => logId ? { id: logId, outcome, ...(title ? { title } : {}) } : undefined;
 const recordOutcome = outcome => { if (logId) ctx.waitUntil(gateCall(env, "/usage-log-update", { username, log_update: logOutcome(outcome) }).catch(() => {})); };
 try {
-// After the gate, so that a refused request, or a fifth report at once, never parses the database.
-const sentSelection = body.selection && typeof body.selection === "object" ? body.selection : null;
-const input = await readReportInput(env, { region, topic, actorGroup, periodDays, compare }, sentSelection);
+const input = await readReportInput(env, { region, topic, actorGroup, periodDays, compare }, selection);
 if (!input) {
 recordOutcome("failed");
-if (sentSelection) return jsonResponse({ error: "The report selection could not be read. Reload the page and retry." }, 400, env);
-return jsonResponse({ error: "Unable to read current events database." }, 503, env);
+return jsonResponse({ error: "The report selection could not be read. Reload the page and retry." }, 400, env);
 }
 if (input.cachedReport) {
 const commitResponse = await gateCall(env, "/commit-report", { permitId, username });
