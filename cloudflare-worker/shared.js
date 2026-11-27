@@ -1109,6 +1109,12 @@ async function extractGeminiText(payload) {
 
 const GEMINI_RETRY_BASE_DELAY_MS = 1000;
 const GEMINI_RETRY_MAX_DELAY_MS = 8000;
+// A report's model call: 90 s an attempt (a 9,000-token answer), and a retry only
+// while a whole attempt still fits in 150 s. A stalled call then ends with an
+// explained error, and the report is committed inside the three minutes after
+// which the gate can free its permit.
+const GEMINI_ATTEMPT_TIMEOUT_MS = 90000;
+const GEMINI_CALL_DEADLINE_MS = 150000;
 
 function geminiRetryAfterMs(response) {
   const value = String(response?.headers?.get?.("retry-after") || "").trim();
@@ -1171,9 +1177,12 @@ async function callGemini(env, input) {
     env.GEMINI_SECOND_FALLBACK_MODEL || GEMINI_SECOND_FALLBACK_MODEL
   ]);
   const maxAttempts = 5;
+  const deadline = Date.now() + GEMINI_CALL_DEADLINE_MS;
   let lastError = null;
 
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
+    // A retry starts only while one whole attempt still fits before the deadline.
+    if (attempt && Date.now() + GEMINI_ATTEMPT_TIMEOUT_MS > deadline) break;
     const model = rotation.next();
     const body = {
       model,
@@ -1198,7 +1207,8 @@ async function callGemini(env, input) {
           "x-goog-api-key": env.GEMINI_API_KEY,
           "Content-Type": "application/json"
         },
-        body: JSON.stringify(body)
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(GEMINI_ATTEMPT_TIMEOUT_MS)
       });
 
       if (response.status === 429 || response.status >= 500) {
@@ -1262,14 +1272,18 @@ async function callGemini(env, input) {
       }
       return parsed;
     } catch (error) {
-      lastError = error;
-      const retryable = error instanceof TypeError ||
+      // A stalled attempt ends at its timeout and is retried like a dropped connection.
+      const timedOut = error?.name === "TimeoutError";
+      lastError = timedOut
+        ? new Error(`Gemini did not answer within ${GEMINI_ATTEMPT_TIMEOUT_MS / 1000} seconds on ${model}.`)
+        : error;
+      const retryable = timedOut || error instanceof TypeError ||
         /temporary|incomplete|no readable output|could not be parsed|empty report/i.test(String(error?.message || ""));
       if (attempt < maxAttempts - 1 && retryable) {
         await waitBeforeGeminiRetry(attempt, null, maxAttempts - 1);
         continue;
       }
-      throw error;
+      throw lastError;
     }
   }
   throw lastError || new Error("Gemini request failed.");

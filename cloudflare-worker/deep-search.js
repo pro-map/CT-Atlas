@@ -923,6 +923,12 @@ function googleNewsUrl(query, locale, window) {
   }).toString();
 }
 
+// Each attempt of a model call gets 90 s, and a retry starts only while a whole attempt still
+// fits in 150 s (callGemini's rule in shared.js). A stalled call then ends with an explained
+// error inside the three idle minutes after which the gate frees the search's permit.
+const DEEP_SEARCH_MODEL_ATTEMPT_MS = 90000;
+const DEEP_SEARCH_MODEL_DEADLINE_MS = 150000;
+
 // Used for both the Deep Search planner and the final report synthesis. A single Gemini model
 // can be temporarily overloaded ("high demand... please try again later", HTTP 429 or 5xx)
 // without the service itself being down -- retrying the same request against an alternate model,
@@ -931,8 +937,11 @@ async function callGeminiJson(env, instruction, input, schema, maxOutputTokens) 
   const rotation = geminiModelRotation([DEEP_SEARCH_MODEL, DEEP_SEARCH_FALLBACK_MODEL, GEMINI_SECOND_FALLBACK_MODEL]);
   // Still 4: each attempt is a subrequest, and a search can use 40 of the 50 allowed.
   const maxAttempts = 4;
+  const deadline = Date.now() + DEEP_SEARCH_MODEL_DEADLINE_MS;
   let lastError = null;
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
+    // A retry starts only while one whole attempt still fits before the deadline.
+    if (attempt && Date.now() + DEEP_SEARCH_MODEL_ATTEMPT_MS > deadline) break;
     const model = rotation.next();
     let response;
     try {
@@ -946,10 +955,14 @@ async function callGeminiJson(env, instruction, input, schema, maxOutputTokens) 
           store: false,
           response_format: { type: "text", mime_type: "application/json", schema },
           generation_config: { max_output_tokens: maxOutputTokens, thinking_level: "minimal" }
-        })
+        }),
+        signal: AbortSignal.timeout(DEEP_SEARCH_MODEL_ATTEMPT_MS)
       });
     } catch (error) {
-      lastError = error;
+      // A stalled attempt ends at its timeout and is retried like a dropped connection.
+      lastError = error?.name === "TimeoutError"
+        ? new Error(`Gemini did not answer within ${DEEP_SEARCH_MODEL_ATTEMPT_MS / 1000} seconds on ${model}.`)
+        : error;
       if (attempt < maxAttempts - 1) { await waitBeforeGeminiRetry(attempt, null, maxAttempts - 1); continue; }
       throw lastError;
     }
