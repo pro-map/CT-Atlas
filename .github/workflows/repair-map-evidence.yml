@@ -72,13 +72,12 @@ jobs:
           assert not again['after']['duplicate_original_article_groups']
           # No output path outside events and the evidence archive is staged below.
           PY
-      - name: Preserve full original data and correction evidence
+      - name: Preserve the correction evidence
         if: always()
         uses: actions/upload-artifact@v6
         with:
           name: map-evidence-recovery-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/daily-before.json
             ${{ runner.temp }}/map-evidence-receipt.json
             archive/map-evidence-repair-*.json
           retention-days: 7
@@ -105,6 +104,19 @@ jobs:
           bash tools/push_data_commit.sh
           echo "changed=true" >> "$GITHUB_OUTPUT"
           echo "data_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      # The full original data (about 20 MB zipped): the recovery copy of a run that
+      # changed the data or did not finish cleanly. A run with nothing left to
+      # correct leaves main as it was, so it keeps none.
+      - name: Preserve the full original data of a run that changed or failed
+        if: ${{ always() && (steps.commit.outcome != 'success' || steps.commit.outputs.changed == 'true') }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: map-evidence-snapshot-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/daily-before.json
+          retention-days: 7
+          # Missing only when the run failed before its snapshot: the evidence step
+          # above already reports that.
+          if-no-files-found: ignore
   deploy:
     needs: repair
     # Publish only a pushed repair; a manual run still republishes main.

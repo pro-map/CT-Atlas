@@ -471,23 +471,54 @@ class PushTriggerTests(unittest.TestCase):
 
 
 def expression(text, context):
-    """GitHub's || and && (each returns one of its operands), == and quoted strings:
-    all an env line below uses. A missing name is empty, as in GitHub."""
-    def term(part):
-        part = part.strip()
-        if "==" in part:
-            left, right = part.split("==")
-            return term(left) == term(right)
-        return part.strip("'") if part.startswith("'") else context.get(part, "")
-    result = ""
-    for alternative in text.split("||"):
-        for part in alternative.split("&&"):
-            result = term(part)
-            if not result:
-                break
-        if result:
-            return result
-    return result
+    """The part of GitHub's expression syntax the conditions below use: || and && (each
+    gives one of its operands), == and !=, parentheses, quoted strings, always() and
+    context names. A missing name is empty, as in GitHub."""
+    tokens = re.findall(r"\|\||&&|==|!=|\(|\)|'[^']*'|always\(\)|[\w.-]+", text)
+    position = 0
+
+    def take():
+        nonlocal position
+        position += 1
+        return tokens[position - 1]
+
+    def peek():
+        return tokens[position] if position < len(tokens) else None
+
+    def value():
+        token = take()
+        if token == "(":
+            inner = either()
+            take()
+            return inner
+        if token == "always()":
+            return True
+        return token[1:-1] if token.startswith("'") else context.get(token, "")
+
+    def comparison():
+        left = value()
+        while peek() in ("==", "!="):
+            operator, right = take(), value()
+            left = left == right if operator == "==" else left != right
+        return left
+
+    def both():
+        result = comparison()
+        while peek() == "&&":
+            take()
+            right = comparison()
+            result = right if result else result
+        return result
+
+    def either():
+        result = both()
+        while peek() == "||":
+            take()
+            right = both()
+            result = result or right
+        return result
+
+    return either()
 
 
 class BackgroundCorpusSyncTests(unittest.TestCase):
@@ -512,6 +543,36 @@ class BackgroundCorpusSyncTests(unittest.TestCase):
         self.assertEqual(expression("a == 'x' && 'y' || 'z'", {"a": "x"}), "y")
         self.assertEqual(expression("a == 'x' && 'y' || 'z'", {"a": "w"}), "z")
         self.assertEqual(expression("b || 'z'", {}), "z")
+        self.assertIs(expression("always() && (a != 'x' || b == 'y')", {"a": "x", "b": "y"}), True)
+        self.assertIs(expression("always() && (a != 'x' || b == 'y')", {"a": "x"}), False)
+
+
+class RepairSnapshotTests(unittest.TestCase):
+    """Reconcile and repair upload the whole database as it was before their repair
+    (about 20 MB zipped). 26 runs since 1 Nov changed nothing and still kept one."""
+
+    def uploads(self, name):
+        repair = job(read(name), "repair")
+        uploads = [step for step in re.split(r"(?m)^      - ", repair)[1:] if "uses: actions/upload-artifact@" in step]
+        [snapshot] = [step for step in uploads if "daily-before.json" in step]
+        [evidence] = [step for step in uploads if "daily-before.json" not in step]
+        self.assertLess(repair.index("id: commit\n"), repair.index(snapshot), "its condition reads the commit step")
+        return snapshot, evidence
+
+    def test_a_repair_keeps_its_snapshot_only_when_it_changed_or_did_not_finish(self):
+        for name in ("reconcile-daily-integrity.yml", "repair-map-evidence.yml"):
+            snapshot, evidence = self.uploads(name)
+            condition = re.search(r"(?m)^        if: \$\{\{ (.+) \}\}$", snapshot)[1]
+            # The commit step's outcome, and whether it pushed a change.
+            for (outcome, changed), kept in {("success", ""): False, ("success", "true"): True,
+                                             ("failure", ""): True, ("skipped", ""): True,
+                                             ("cancelled", ""): True}.items():
+                with self.subTest(workflow=name, outcome=outcome, changed=changed):
+                    context = {"steps.commit.outcome": outcome, "steps.commit.outputs.changed": changed}
+                    self.assertIs(bool(expression(condition, context)), kept)
+            with self.subTest(workflow=name, step="evidence"):
+                self.assertIn("if: always()", evidence, "the small receipts are kept every time")
+                self.assertIn("-repair-*.json", evidence)
 
 
 class CollectionFailFastTests(unittest.TestCase):
