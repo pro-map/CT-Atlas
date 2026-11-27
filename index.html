@@ -5790,6 +5790,14 @@ const chronologySelectedKeys =
     new Set();
 
 
+// Where the analyst is in the event list: the Database answer whose rows are
+// on screen ("" while a message is shown), and the place last scrolled to in
+// the rows of an answer (see renderChronology).
+let chronologyRowsKey = "";
+let chronologyPlaceKey = "";
+let chronologyPlaceTop = 0;
+
+
 const eventMarkerIndex =
     new Map();
 
@@ -8471,6 +8479,14 @@ function updateChronologyCountryOptions(
     events
 ) {
 
+    // An empty list that is not the answer for the current filters (a query
+    // running, a list the map's newer snapshot has outdated) says nothing about
+    // countries: keep the analyst's choice until the answer shows whether it is
+    // still listed.
+    if (!events.length && !databaseResultsCurrent()) {
+        return;
+    }
+
     const select =
         document.getElementById(
             "chronologyCountry"
@@ -8755,6 +8771,16 @@ function focusChronologyEvent(
 }
 
 
+// The list's scroll handler: remember the analyst's place while rows are on
+// screen. Reading it here, not in renderChronology, costs no forced layout.
+function rememberChronologyPlace() {
+    const list = document.getElementById("chronologyList");
+    if (!list || !chronologyRowsKey) return;
+    chronologyPlaceKey = chronologyRowsKey;
+    chronologyPlaceTop = list.scrollTop;
+}
+
+
 function renderChronology() {
 
     const list =
@@ -8844,6 +8870,8 @@ function renderChronology() {
             </div>
 
         `;
+
+        chronologyRowsKey = "";
 
 
         return;
@@ -9256,6 +9284,18 @@ function renderChronology() {
     list.appendChild(
         fragment
     );
+
+    // Reopening the list and a new publication query the same filters again,
+    // with "Querying the database…" in between, which sends the emptied list
+    // back to the top. The answer for the same filters comes back to the
+    // analyst's place; new filters start at the top.
+    if (chronologyPlaceKey === databaseResultsKey) {
+        if (chronologyPlaceTop > 0) list.scrollTop = chronologyPlaceTop;
+    } else {
+        chronologyPlaceKey = databaseResultsKey;
+        chronologyPlaceTop = 0;
+    }
+    chronologyRowsKey = databaseResultsKey;
 
 }
 
@@ -12316,14 +12356,6 @@ function databaseRadnucBackgroundScope(filters) {
         && filters.region === "GLOBAL" && filters.actor_group === "ALL";
 }
 
-function refreshVisibleDatabaseBackground() {
-    if (databaseActivated && databaseRadnucBackgroundScope(databaseFilters())
-        && !databaseQueryPromise && !chronologySelectedKeys.size
-        && Date.now() - databaseResultsLoadedAt >= DATABASE_RESULTS_CACHE_MS) {
-        queryDatabase().catch(() => {});
-    }
-}
-
 // The Database list is built here, in the browser, with the Worker's own code
 // (cloudflare-worker/database-query.js) on the published events-lite.json. The
 // Worker runs on Cloudflare's Free plan, 10 ms of CPU a request, and one parse of
@@ -12829,11 +12861,15 @@ document.addEventListener("DOMContentLoaded", () => {
     panel?.addEventListener("pointerdown", activate);
     panel?.addEventListener("focusin", activate);
 
+    // The Database list is not refreshed here: re-querying it every two
+    // minutes emptied the open list, reset its country and scroll position,
+    // and froze the page, up to 7 s on a four-month list. It is queried again
+    // when it is opened, when a Database filter changes and at a new
+    // publication.
     const refreshVisibleArchive = () => {
         if (document.visibilityState !== "hidden") {
             refreshDatabaseArchiveTotal();
             refreshMapPublication();
-            refreshVisibleDatabaseBackground();
             refreshTimeSensitiveDashboard();
         }
     };
@@ -13018,13 +13054,15 @@ document.getElementById(
             return;
         }
 
+        // Reopening the list requests the latest database snapshot, including
+        // reports published since the previous list was opened. The query
+        // starts first, so the list opens on "Querying the database…" instead
+        // of first building the old rows only to replace them at once.
+        queryDatabase(true).catch(() => {});
+
         setChronologyOpen(
             true
         );
-
-        // Reopening the list requests the latest database snapshot, including
-        // reports published since the previous list was opened.
-        queryDatabase(true).catch(() => {});
 
     }
 
@@ -13071,6 +13109,9 @@ document.getElementById(
     }
 
 );
+
+
+document.getElementById("chronologyList").addEventListener("scroll", rememberChronologyPlace, { passive: true });
 
 
 // At six months a render is 1.2-1.5 s of blocked page: once per pause, not per key.

@@ -131,7 +131,7 @@ test('the loader hashes the original UTF-8 bytes without changing returned JSON 
     assert.deepEqual(JSON.parse(JSON.stringify(data)),expected);
 });
 test('the existing visible-page refresh checks publications without navigation or filter resets',()=>{
-    assert.match(html,/refreshDatabaseArchiveTotal\(\);\s*refreshMapPublication\(\);\s*refreshVisibleDatabaseBackground\(\);/);
+    assert.match(html,/refreshDatabaseArchiveTotal\(\);\s*refreshMapPublication\(\);\s*refreshTimeSensitiveDashboard\(\);/);
     assert.doesNotMatch(extract('applyMapDatabase'),/selectedDays\s*=|mapCategoryScope\s*=|location\.reload|fitBounds|setView/);
     assert.match(extract('loadEventsDatabase'),/"events\.json", \{ cache: "no-cache", signal \}/);
 });

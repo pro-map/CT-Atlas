@@ -23,6 +23,18 @@ function extract(name){
   return html.slice(start,i+1);
 }
 
+// The page's code from start to the end of its first {} block, for handlers
+// that are not named functions.
+function block(start){
+  assert.ok(start>=0,'code not found');
+  let depth=0,i=html.indexOf('{',start);
+  for(;i<html.length;i++){
+    if(html[i]==='{')depth++;
+    else if(html[i]==='}'&&--depth===0)break;
+  }
+  return html.slice(start,i+1);
+}
+
 const retirementRuleSource=extract('isJudicialCategory')+extract('isRetiredJudicialEvent');
 const categoryRuleSource=retirementRuleSource+
   html.slice(html.indexOf('const CATEGORY_ALIASES'),html.indexOf('function normalizeCategoryName('))+
@@ -950,19 +962,157 @@ test('a failed list shows its error and the next filters can retry',async()=>{
   assert.equal(status,'1 record matches');
 });
 
-test('mixed-list refresh requires prior authenticated panel use, an idle query and no export selection',()=>{
-  let now=100000,calls=0;
-  const c=vm.createContext({Date:{now:()=>now},databaseActivated:false,databaseQueryPromise:null,
-    chronologySelectedKeys:new Set(),databaseResultsLoadedAt:0,DATABASE_RESULTS_CACHE_MS:60000,
-    currentFilters:{region:'GLOBAL',topic:'Radiological/Nuclear',actor_group:'ALL'},
-    queryDatabase:()=>{calls++;return Promise.resolve();}});
-  vm.runInContext('function databaseFilters(){ return currentFilters; }'+extract('databaseRadnucBackgroundScope')+extract('refreshVisibleDatabaseBackground'),c);
-  c.refreshVisibleDatabaseBackground();assert.equal(calls,0);
-  c.databaseActivated=true;c.databaseResultsLoadedAt=now;c.refreshVisibleDatabaseBackground();assert.equal(calls,0);
-  now+=61000;c.chronologySelectedKeys.add('db-0');c.refreshVisibleDatabaseBackground();assert.equal(calls,0);
-  c.chronologySelectedKeys.clear();c.databaseQueryPromise={};c.refreshVisibleDatabaseBackground();assert.equal(calls,0);
-  c.databaseQueryPromise=null;c.refreshVisibleDatabaseBackground();assert.equal(calls,1);
-  c.currentFilters={...c.currentFilters,topic:'ALL'};c.refreshVisibleDatabaseBackground();assert.equal(calls,2);
+// ---- The event list on screen ---------------------------------------------
+// A fake DOM just big enough for renderChronology. Its list scrolls like a
+// browser's (an emptied list is back at the top) and its country select, like
+// a real one, holds only the values it lists.
+function fakeElement(tag){
+  return {tag,children:[],style:{},className:'',textContent:'',innerHTML:'',
+    setAttribute(){},addEventListener(){},appendChild(child){this.children.push(child);return child;}};
+}
+
+function listHarness(){
+  const list={rows:[],message:'',top:0,
+    set innerHTML(markup){this.rows=[];this.message=markup.trim();this.top=0;},
+    appendChild(fragment){this.rows.push(...fragment.children);},
+    get scrollTop(){return this.top;},
+    set scrollTop(value){this.top=Math.max(0,Math.min(value,40*this.rows.length));}};
+  const country={options:[],selected:'',
+    set innerHTML(markup){this.options=[...markup.matchAll(/<option value="([^"]*)"/g)].map(match=>({value:match[1]}));this.selected='';},
+    appendChild(option){this.options.push(option);return option;},
+    get value(){return this.selected;},
+    set value(value){this.selected=this.options.some(option=>option.value===value)?value:'';}};
+  const nodes={chronologyList:list,chronologyCountry:country,chronologyCount:fakeElement('div'),chronologySelectionCount:fakeElement('div')};
+  let now=Date.parse('2026-11-27T09:00:00Z');
+  const pending=[];
+  const c=vm.createContext({Date:class extends Date{static now(){return now;}},JSON,Array,Set,Number,String,Promise,
+    document:{visibilityState:'visible',getElementById:id=>nodes[id]||null,createElement:fakeElement,createDocumentFragment:()=>fakeElement('fragment')},
+    currentFilters:{region:'GLOBAL',topic:'ALL',actor_group:'ALL',period_days:7},
+    databaseResults:[],databaseResultsKey:'',databaseResultsLoadedAt:0,databaseSourceVersion:'',mapDatabaseVersion:'',
+    databaseQuerySeq:0,databaseActivated:false,databaseQueryPromise:null,databaseLastError:'',databaseLastStatus:'',
+    DATABASE_RESULTS_CACHE_MS:60000,chronologySelectedKeys:new Set(),chronologyOpen:true,
+    chronologySearchText:'',chronologyCountry:'',chronologySort:'newest',
+    chronologyRowsKey:'',chronologyPlaceKey:'',chronologyPlaceTop:0,
+    EVENT_TIME_FORMAT:{format:()=>'27 Nov 2026, 10:00'},categoryStyle:{},escapeHtml:String,
+    addedLateText:()=>'',isOnMapNow:()=>false,openDatabaseEvent(){},databaseFiltersText:()=>'Global',
+    setDatabaseStatus(){},linkDatabaseRowsToMap(){},renderDatabaseGroups(){},
+    fetchDatabaseAnswer:()=>new Promise(resolve=>pending.push(resolve)),
+  });
+  vm.runInContext(categoryRuleSource+extract('normalizeActiveEvent')+'function databaseFilters(){ return currentFilters; }'+
+    ['databaseRadnucBackgroundScope','databaseSnapshotCompatible','databaseCacheReusable','databaseResultsCurrent','databaseListEmptyText',
+      'chronologyBaseEvents','chronologyLocationText','chronologyMatches','chronologyFilteredEvents','updateChronologyCountryOptions',
+      'updateChronologySelectionCount','safeHttpUrl','rememberChronologyPlace','renderChronology','queryDatabase'].map(extract).join('\n'),c);
+  return {c,list,country,
+    waiting:()=>pending.length,
+    advance(ms){now+=ms;},
+    // The answer to the query waiting longest: rows newest first.
+    answer(rows,version='2026-11-27T06:09:00Z'){
+      const start=Date.parse('2026-11-27T08:00:00Z');
+      pending.shift()({total:rows.length,database_version:version,events:rows.map((row,index)=>({
+        key:'db-'+index,categories:['Attacks'],published:new Date(start-index*60000).toISOString(),...row}))});
+    },
+    titles:()=>list.rows.map(row=>/chronology-title">\s*([^<]*?)\s*</.exec(row.children[2].innerHTML)[1]),
+    // The list's country select, as its change handler applies it.
+    pickCountry(value){country.value=value;c.chronologyCountry=country.value;c.renderChronology();},
+    // The analyst scrolls; the browser then runs the list's scroll handler.
+    scroll(top){list.scrollTop=top;c.rememberChronologyPlace();}
+  };
+}
+
+// Measured on 27 Nov 2026: a list filtered on Colombia came back on all
+// countries, scrolled to the top, every two minutes.
+const answerA=[{title:'Paris',country:'France'},{title:'Gao',country:'Mali'},{title:'Lyon',country:'France'}];
+
+test("re-querying the same filters keeps the list's country, and an answer without it shows every country",async()=>{
+  const h=listHarness();
+  let query=h.c.queryDatabase(true);
+  h.answer(answerA);await query;
+  h.pickCountry('France');
+  assert.deepEqual(h.titles(),['Paris','Lyon']);
+  // Opening the list and a new publication query the same filters again.
+  query=h.c.queryDatabase(true);
+  assert.match(h.list.message,/Querying the database/);
+  assert.equal(h.c.chronologyCountry,'France');
+  assert.equal(h.country.value,'France');
+  h.answer([{title:'Marseille',country:'France'},...answerA]);await query;
+  assert.deepEqual(h.titles(),['Marseille','Paris','Lyon']);
+  assert.equal(h.country.value,'France');
+  // A newer map snapshot outdates the answer: until the list is queried again,
+  // a render keeps the country.
+  h.c.mapDatabaseVersion='2026-11-27T12:17:00Z';
+  h.c.renderChronology();
+  assert.equal(h.list.rows.length,0);
+  assert.equal(h.country.value,'France');
+  query=h.c.queryDatabase(true);
+  h.answer([{title:'Bamako',country:'Mali'}],'2026-11-27T12:17:00Z');await query;
+  assert.equal(h.c.chronologyCountry,'');
+  assert.equal(h.country.value,'');
+  assert.deepEqual(h.titles(),['Bamako']);
+});
+
+test('re-querying the same filters comes back to the same place in the list; new filters start at the top',async()=>{
+  const h=listHarness();
+  const rows=Array.from({length:60},(_,index)=>({title:'Event '+index,country:'France'}));
+  let query=h.c.queryDatabase(true);
+  h.answer(rows);await query;
+  h.scroll(900);
+  query=h.c.queryDatabase(true);
+  assert.equal(h.list.scrollTop,0,'the emptied list is back at the top');
+  // The browser reports that jump to the list's scroll handler too.
+  h.c.rememberChronologyPlace();
+  h.answer(rows);await query;
+  assert.equal(h.list.scrollTop,900);
+  h.c.renderChronology();
+  assert.equal(h.list.scrollTop,900,'a re-render of the same answer stays put');
+  h.scroll(0);
+  query=h.c.queryDatabase(true);h.answer(rows);await query;
+  assert.equal(h.list.scrollTop,0,'the top is a place too');
+  h.scroll(400);
+  h.c.currentFilters={...h.c.currentFilters,period_days:30};
+  query=h.c.queryDatabase();h.answer(rows);await query;
+  assert.equal(h.list.scrollTop,0);
+  h.c.currentFilters={...h.c.currentFilters,period_days:7};
+  query=h.c.queryDatabase();h.answer(rows);await query;
+  assert.equal(h.list.scrollTop,0,'back on earlier filters is a new answer too');
+});
+
+test('the minute refresh never re-queries the Database: an open list keeps its rows, country and place',async()=>{
+  const h=listHarness();
+  const query=h.c.queryDatabase(true);
+  h.answer(answerA);await query;
+  h.pickCountry('France');
+  h.scroll(40);
+  // The page's own tick: every minute, on focus and on return to the tab. The
+  // publication check, the archive total and the periods' clock are tested
+  // elsewhere; anything else it calls runs here for real.
+  const tick=block(html.indexOf('const refreshVisibleArchive = () => {'));
+  const elsewhere=['refreshDatabaseArchiveTotal','refreshMapPublication','refreshTimeSensitiveDashboard'];
+  let polls=0;
+  for(const name of elsewhere)h.c[name]=()=>{polls++;};
+  const callees=[...new Set([...tick.matchAll(/\b([A-Za-z_$][\w$]*)\(\);/g)].map(match=>match[1]))];
+  vm.runInContext(callees.filter(name=>!elsewhere.includes(name)).map(extract).join('\n')+tick+';',h.c);
+  for(let minute=1;minute<=30;minute++){
+    h.advance(60000);
+    vm.runInContext('refreshVisibleArchive()',h.c);
+    await Promise.resolve();
+    assert.deepEqual(h.titles(),['Paris','Lyon'],'minute '+minute);
+  }
+  assert.equal(polls,90,'the tick still checks the publication every minute');
+  assert.equal(h.waiting(),0,'no new Database query');
+  assert.equal(h.country.value,'France');
+  assert.equal(h.list.scrollTop,40);
+});
+
+test('opening the list starts its query first, so it never builds the old rows only to replace them',()=>{
+  const button=/"chronologyToggle"\s*\)\.addEventListener\(/.exec(html);
+  assert.ok(button,'the EVENT LIST button');
+  const calls=[];
+  const c=vm.createContext({chronologyOpen:false,setPhoneSidebarOpen(){},
+    queryDatabase:force=>{calls.push('query '+force);return Promise.resolve();},
+    setChronologyOpen:open=>{calls.push('open '+open);}});
+  vm.runInContext('var openList = '+block(html.indexOf('function',button.index)),c);
+  c.openList();
+  assert.deepEqual(calls,['query true','open true']);
 });
 
 test('an open map ages a RadNuc item out of the 24h badge and marker cache without needless redraws',()=>{
@@ -991,7 +1141,7 @@ test('an open map ages a RadNuc item out of the 24h badge and marker cache witho
   assert.equal(draws,1);
   c.refreshTimeSensitiveDashboard();assert.equal(draws,1,'same minute does not redraw markers');
   now+=61000;c.refreshTimeSensitiveDashboard();assert.equal(draws,1,'unchanged membership preserves marker state');
-  assert.match(html,/refreshDatabaseArchiveTotal\(\);\s*refreshMapPublication\(\);\s*refreshVisibleDatabaseBackground\(\);\s*refreshTimeSensitiveDashboard\(\);/);
+  assert.match(html,/refreshDatabaseArchiveTotal\(\);\s*refreshMapPublication\(\);\s*refreshTimeSensitiveDashboard\(\);/);
 });
 
 
