@@ -109,7 +109,8 @@ jobs:
     needs: repair
     # Publish only a pushed repair; a manual run still republishes main.
     if: ${{ needs.repair.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' }}
-    runs-on: ubuntu-latest
+    # The image of the UI, status and OFAC deploys; ubuntu-latest is now 26.04.
+    runs-on: ubuntu-24.04
     # Room for deploy-pages' two attempts and the verify retries, not for 6 hours.
     timeout-minutes: 45
     environment:

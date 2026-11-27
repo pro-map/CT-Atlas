@@ -15,6 +15,8 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = ROOT / ".github/workflows"
 COMPOSITE = "./.github/actions/build-events-lite"
+# Their deploy jobs run on ubuntu-24.04, like the UI, status and OFAC deploys.
+PINNED_DATA_DEPLOYS = ("update-map.yml", "reconcile-daily-integrity.yml", "repair-map-evidence.yml")
 
 
 def read(name):
@@ -176,11 +178,22 @@ class RunnerImageTests(unittest.TestCase):
                           action_source(COMPOSITE))
         self.assertNotIn("setup-python", stripped)
         with mock.patch(__name__ + ".action_source", return_value=stripped):
-            for name in ("update-map.yml", "cleanup-events.yml", "reconcile-daily-integrity.yml",
-                         "repair-map-evidence.yml"):
+            # Its deploy job still rides the moving label.
+            commands = undeclared_python(read("cleanup-events.yml"))["deploy"]
+            self.assertIn("if python3 tools/build_events_lite.py; then", commands)
+            for name in PINNED_DATA_DEPLOYS:
                 with self.subTest(workflow=name):
-                    commands = undeclared_python(read(name))["deploy"]
+                    # On the moving label they would meet whichever Python it carries.
+                    moving = re.sub(r"(?m)^    runs-on: ubuntu-24\.04", "    runs-on: ubuntu-latest", read(name))
+                    commands = undeclared_python(moving)["deploy"]
                     self.assertIn("if python3 tools/build_events_lite.py; then", commands)
+
+    def test_the_data_deploys_ride_the_image_of_the_other_publishers(self):
+        # ubuntu-latest became ubuntu-26.04 while the UI, status and OFAC deploys stayed on
+        # 24.04 (67783e9): one site was published from two images.
+        for name in PINNED_DATA_DEPLOYS:
+            with self.subTest(workflow=name):
+                self.assertTrue(pinned(jobs(read(name))["deploy"]))
 
     def test_the_scan_fails_a_job_on_the_system_python(self):
         setup = "uses: actions/setup-python@v6"

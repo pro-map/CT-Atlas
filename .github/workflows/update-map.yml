@@ -391,7 +391,8 @@ jobs:
     needs: update
     # A failed collector can safely publish its restored data plus honest status.
     if: ${{ always() && needs.update.outputs.checkpoint_outcome == 'success' }}
-    runs-on: ubuntu-latest
+    # The image of the UI, status and OFAC deploys; ubuntu-latest is now 26.04.
+    runs-on: ubuntu-24.04
     # Normally 1-4 min. Room for deploy-pages' two attempts of up to 10 min each
     # and for the verify retries, but not for 6 hours in the shared lock.
     timeout-minutes: 45
