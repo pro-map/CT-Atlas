@@ -175,9 +175,10 @@ LANE_SELECTION = textwrap.dedent('''
     wrapper.official_result = lambda event: None
     waits = []
     # "late": the run reaches selection 195 minutes in, the wait would pass the deadline.
+    # waits records the second pass's wait, not pace()'s few seconds.
     started = wrapper.PROCESS_START
     wrapper.time = SimpleNamespace(monotonic=lambda: started + (195 * 60 if mode == "late" else 0),
-                                   sleep=lambda seconds: waits.append(seconds) if seconds > 60 else None)
+                                   sleep=lambda seconds: waits.append(seconds) if seconds >= 60 else None)
     cache = {"version": collector.AI_SELECTION_VERSION, "items": {}}
     collector.load_selection_cache = lambda: cache
     wrapper.SAVE_CACHE = lambda current: cache.update(current)
@@ -210,6 +211,10 @@ LANE_SELECTION = textwrap.dedent('''
         if mode == "stubborn" and batches[-1] == ["r2"]:
             raise collector.AISelectionTransientError("Temporary provider failure")
         if (mode == "outage" and len(batches) <= 5) or (mode in ("long_outage", "late") and batches[-1][0].startswith("r")):
+            raise collector.AISelectionTransientError("Temporary provider failure")
+        # "last_skipped": only the lane's last batch fails, once. "late_outage": one
+        # batch is reviewed, then five fail in a row and the lane stops.
+        if (mode == "last_skipped" and len(batches) == 3) or (mode == "late_outage" and 2 <= len(batches) <= 6):
             raise collector.AISelectionTransientError("Temporary provider failure")
         if fail and mode == "incomplete":
             raise collector.AISelectionIncompleteError("Missing result in response")
@@ -253,6 +258,9 @@ LANE_SELECTION = textwrap.dedent('''
         result = collector.ai_select_events(events, lane="recent")
         result = result + collector.ai_select_events([event("b1", 20), event("b2", 19)], lane="backlog")
         result = result + collector.ai_select_events([event("m1", 45)], lane="maintenance")
+    elif mode == "late_outage":
+        events = [event("r%d" % n) for n in range(1, 8)]
+        result = collector.ai_select_events(events, lane="recent")
     else:
         result = collector.ai_select_events(events, lane="recent")
     print(json.dumps({"retained": [item["id"] for item in result], "sent": sent, "batches": batches, "waits": waits,
@@ -455,10 +463,26 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         self.assertEqual(data["batches"], [["r1"], ["r2"], ["r3"], ["r2"]])
         self.assertEqual(data["retained"], ["r1", "r3", "r2"])
         self.assertEqual(data["complete"], [True, True, True])
-        self.assertEqual(data["waits"], [900])
+        # 26 November 2026, 12:17 slot: 40 of 3,669 waited 15 min for a 39-s
+        # second pass, although every batch after the skip had been reviewed.
+        self.assertEqual(data["waits"], [60], "the lane went on after the skip, so the model was back")
         recent = data["telemetry"]["lanes"]["recent"]
         self.assertEqual((recent["new_reviews"], recent["pending"], recent["reasons"]), (3, 0, []))
         self.assertFalse(data["telemetry"]["partial"])
+
+    def test_a_last_batch_skipped_on_its_own_gets_the_short_wait_too(self):
+        data = self.lanes("last_skipped")
+        self.assertEqual(data["batches"], [["r1"], ["r2"], ["r3"], ["r3"]])
+        self.assertEqual(data["waits"], [60])
+        self.assertEqual(data["complete"], [True, True, True])
+
+    def test_an_outage_that_stops_the_lane_after_earlier_reviews_keeps_the_long_wait(self):
+        data = self.lanes("late_outage")
+        self.assertEqual(data["batches"][:6], [["r%d" % n] for n in range(1, 7)], "r7 is never tried in the first pass")
+        self.assertEqual(data["waits"], [900])
+        self.assertEqual(data["batches"][6:], [["r%d" % n] for n in range(2, 8)])
+        recent = data["telemetry"]["lanes"]["recent"]
+        self.assertEqual((recent["new_reviews"], recent["pending"]), (7, 0))
 
     def test_after_an_outage_the_recovered_gemini_reviews_recent_articles_first(self):
         # 5 November 2026, 23:11 UTC: recent 0 reviewed, then backlog 64 reviewed

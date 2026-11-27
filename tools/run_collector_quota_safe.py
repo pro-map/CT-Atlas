@@ -498,12 +498,16 @@ def _select_recent(events):
     reviewed 64 articles on the recovered Gemini while 2,616 recent ones waited.
     """
     kept=_select_lane(events,"recent")
-    resumes_at=(time.monotonic()-PROCESS_START+RECENT_RETRY_WAIT_SECONDS)/60
+    # The long wait is for a lane that stopped on failed batches in a row. A lane
+    # that skipped a batch and went on was talking to a working model: on 26
+    # November 2026 (12:17 slot) 40 of 3,669 waited 15 min for a 39-s second pass.
+    wait=RECENT_RETRY_WAIT_SECONDS if CURRENT_FAILURE is not None else min(60,RECENT_RETRY_WAIT_SECONDS)
+    resumes_at=(time.monotonic()-PROCESS_START+wait)/60
     if not recent_held_back() or not selection_budget_left() or resumes_at>=OVERFLOW_DEADLINE_MINUTES:
         return kept
     waiting=[e for e in events if not LANE_RECORDS["recent"][original_fingerprint(e)]["reviewed"]]
-    print(f"Recent lane: {len(waiting)} candidate(s) held back by a temporary failure; second pass in {RECENT_RETRY_WAIT_SECONDS:.0f}s.")
-    time.sleep(RECENT_RETRY_WAIT_SECONDS)
+    print(f"Recent lane: {len(waiting)} candidate(s) held back by a temporary failure; second pass in {wait:.0f}s.")
+    time.sleep(wait)
     return kept+_select_lane(waiting,"recent")
 
 
