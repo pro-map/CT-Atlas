@@ -731,7 +731,7 @@ class MapOnlyFieldTests(unittest.TestCase):
         self.assertIs(held['held_for_corroboration'], True)
         self.assertIs(held['attack_update'], True)
         for row in written['events'] + written['recent_events']:
-            # The heat and piracy rules of the page read these three.
+            # The popup, the heat and the piracy rules of the page read these.
             for name in ('summary', 'original_title', 'original_summary', 'url', 'source', 'published', 'title'):
                 self.assertIn(name, row, name)
 

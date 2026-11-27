@@ -59,8 +59,9 @@ function blank(source){
       clear(code,i,end);clear(bare,i,end);i=end;continue;
     }
     if(c==='"'||c==="'"){
+      // A string never spans a line: stopping there keeps a misread quote local.
       const start=++i;
-      while(i<source.length&&source[i]!==c){if(source[i]==='\\')i++;i++;}
+      while(i<source.length&&source[i]!==c&&source[i]!=='\n'){if(source[i]==='\\')i++;i++;}
       clear(bare,start,i);i++;previous='a';continue;
     }
     if(c==='`'){i++;templateText();continue;}
@@ -185,12 +186,16 @@ test('no page code outside a function reads a field the map file leaves out',()=
 test('the Database panel, where the walk stops, lists rows of events-lite.json',()=>{
   const touches=fn=>used([...MAP_EVENTS,...HANDED_OUT]).test(fn.bare);
   for(const name of ['queryDatabase','renderChronology','chronologyBaseEvents','chronologyFilteredEvents',
+                     'selectedDatabaseEvents','exportChronologyExcel','excelRowsFromEvents','showDatabaseEventCard',
                      'fetchDatabaseAnswer','loadDatabaseEvents','buildReportSelection']){
     assert.ok(!touches(only(name)),`${name}() must not read the map's events`);
   }
-  assert.match(only('chronologyBaseEvents').bare,/\bdatabaseResults\b/);
+  // The event list, its card and both exports work on the Database rows.
+  for(const name of ['chronologyBaseEvents','selectedDatabaseEvents'])assert.match(only(name).bare,/\bdatabaseResults\b/,name);
   assert.match(only('chronologyFilteredEvents').bare,/\bchronologyBaseEvents\(\)/);
   assert.match(only('renderChronology').bare,/\bchronologyFilteredEvents\(\)/);
+  assert.match(only('exportChronologyExcel').bare,/\bselectedDatabaseEvents\(\)/);
+  assert.match(html,/exportDatabaseMapJpeg\(\s*selectedDatabaseEvents\(\),/);
   assert.match(only('queryDatabase').bare,/\bfetchDatabaseAnswer\(filters\)/);
   assert.match(only('queryDatabase').bare,/\bdatabaseResults = /);
   for(const name of ['fetchDatabaseAnswer','buildReportSelection'])assert.match(only(name).bare,/\bloadDatabaseEvents\(/,name);
