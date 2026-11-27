@@ -186,6 +186,96 @@ QUOTA_RESTORE=textwrap.dedent('''
 ''')
 
 
+# Runs around Pacific midnight (09:00 Paris), on a fake clock set in Pacific
+# time with FakeDateTime.at(). "slot": the 06:17 slot of a heavy day, the last
+# slot of its Pacific day, runs past midnight. "next": the 12:17 slot after it.
+# "recovery": a queue-only recovery run crosses midnight.
+BOUNDARY = textwrap.dedent('''
+    import contextlib, datetime as datetime_module, importlib.util, io, json, os, sys
+    from pathlib import Path
+    from types import SimpleNamespace
+    from zoneinfo import ZoneInfo
+    root, mode = sys.argv[1:3]
+    PACIFIC, UTC, Real = ZoneInfo("America/Los_Angeles"), datetime_module.timezone.utc, datetime_module.datetime
+    class FakeDateTime(Real):
+        offset = datetime_module.timedelta(0)
+        @classmethod
+        def now(cls, tz=None):
+            # In UTC, so that a summer test day does not shift a winter time by an hour.
+            return (Real.now(UTC) + cls.offset).astimezone(tz) if tz else Real.now() + cls.offset
+        @classmethod
+        def at(cls, *pacific_time):
+            cls.offset = Real(*pacific_time, tzinfo=PACIFIC) - Real.now(UTC)
+    os.environ.update({"GEMINI_MIN_SECONDS_BETWEEN_CALLS": "0",
+                       "AI_SELECTION_MAX_CALLS_PER_RUN": "100", "AI_SELECTION_DAILY_CALL_BUDGET": "300",
+                       "AI_SELECTION_OVERFLOW_MODEL": "gemini-3.1-flash-lite",
+                       "AI_SELECTION_OVERFLOW_MAX_CALLS_PER_RUN": "65",
+                       "AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET": "195",
+                       "CT_ATLAS_SCHEDULE": {"slot": "17 6 * * *", "next": "17 12 * * *"}.get(mode, "")})
+    ledger = Path("ai_article_selection_cache.json")
+    if mode == "slot":
+        ledger.write_text(json.dumps({"version": "any", "items": {}, "selection_quota_usage": {
+            "pacific_day": "2026-11-26", "calls": 200, "overflow_calls": 130,
+            "completed_daily_slots": ["17 12 * * *", "17 18 * * *"]}}))
+        FakeDateTime.at(2026, 11, 26, 21, 18)
+    elif mode == "recovery":
+        ledger.write_text(json.dumps({"version": "any", "items": {}, "selection_quota_usage": {
+            "pacific_day": "2026-11-26", "calls": 120, "overflow_calls": 30,
+            "completed_daily_slots": ["17 6 * * *", "17 12 * * *", "17 18 * * *"]}}))
+        FakeDateTime.at(2026, 11, 26, 23, 30)
+        sys.argv = [sys.argv[0], "resume-pending"]
+    else:
+        FakeDateTime.at(2026, 11, 27, 3, 17)
+    datetime_module.datetime = FakeDateTime  # the wrapper binds datetime as it loads
+    try:
+        sys.path.insert(0, os.path.join(root, "tools"))
+        spec = importlib.util.spec_from_file_location("quota_safe", os.path.join(root, "tools", "run_collector_quota_safe.py"))
+        wrapper = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(wrapper)
+    finally:
+        datetime_module.datetime = Real
+    # In "slot", the first five primary answers are 503s, each rescued by the overflow model.
+    failures = [503] * 5 if mode == "slot" else []
+    def fake_post(url, *args, **kwargs):
+        primary = kwargs["json"]["model"] == "gemini-3.5-flash-lite"
+        return SimpleNamespace(status_code=failures.pop(0) if primary and failures else 200, json=lambda: {}, text="")
+    wrapper.POST = fake_post
+    def select(count):
+        """count selection requests, each with its own body as each batch has;
+        the message of the error that stops them, if one does."""
+        for _ in range(count):
+            try:
+                wrapper.collector.requests.post("https://generativelanguage.googleapis.com/v1beta/interactions",
+                                                json={"model": "gemini-3.5-flash-lite", "input": "x",
+                                                      "system_instruction": "You are the final editorial relevance filter"})
+            except wrapper.collector.AISelectionQuotaError as error:
+                return str(error)
+        return None
+    def usage():
+        saved = json.loads(ledger.read_text())["selection_quota_usage"]
+        return {key: saved[key] for key in ("pacific_day", "calls", "overflow_calls", "completed_daily_slots")}
+    out = {}
+    if mode == "next":
+        out.update(stop=select(200), primary=wrapper.calls, overflow=wrapper.overflow_calls)
+    else:
+        select(60 if mode == "slot" else 30)
+        wrapper.save_cache({"items": {}})
+        out["before_midnight"] = usage()
+        FakeDateTime.at(2026, 11, 27, 0, 5)
+        wrapper.save_cache({"items": {}})
+        out["at_midnight"] = usage()
+        out["stop"] = select(60 if mode == "slot" else 5)
+        wrapper.save_cache({"items": {}})
+        wrapper.release_slot()
+        out["after_midnight"] = usage()
+        printed = io.StringIO()
+        with contextlib.redirect_stdout(printed):
+            wrapper._select_lane([], "backlog")
+        out["budget_line"] = [line for line in printed.getvalue().splitlines() if line.startswith("Selection budget")]
+    print(json.dumps(out))
+''')
+
+
 # Slot 3 crashes, as a Google block used to make it do: its reservation must go.
 SLOT_CRASH=textwrap.dedent('''
     import importlib.util, json, os, sys
@@ -512,6 +602,33 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         data = self.slot_crash("")
         self.assertEqual(data["slots"], ["17 6 * * *", "17 12 * * *"])
         self.assertEqual(data["caps"], [0, 0])
+
+    def boundary(self, *modes):
+        import os
+        import tempfile
+        with tempfile.TemporaryDirectory() as empty:
+            return [run(BOUNDARY, os.getcwd(), mode, cwd=empty) for mode in modes]
+
+    def test_a_run_across_pacific_midnight_charges_the_new_day_only_its_own_calls(self):
+        # Reproduced with a fake clock: the ledger said 300 primary and 155
+        # overflow calls for the new day against a true 40 and 20, and the
+        # 12:17 slot then got no primary call at all.
+        slot, following = self.boundary("slot", "next")
+        self.assertEqual(slot["before_midnight"], {"pacific_day": "2026-11-26", "calls": 260, "overflow_calls": 135,
+                                                   "completed_daily_slots": ["17 12 * * *", "17 18 * * *"]})
+        self.assertEqual(slot["at_midnight"], {"pacific_day": "2026-11-27", "calls": 0, "overflow_calls": 0,
+                                               "completed_daily_slots": []}, "a save after midnight starts the new day")
+        self.assertIsNone(slot["stop"])
+        self.assertEqual(slot["after_midnight"], {"pacific_day": "2026-11-27", "calls": 40, "overflow_calls": 20,
+                                                  "completed_daily_slots": []}, "the 06:17 slot is no slot of the new day")
+        self.assertEqual(slot["budget_line"], ["Selection budget: 100/run, 300/Pacific day | Used before run: 0"])
+        self.assertEqual((following["primary"], following["overflow"]), (100, 65), "the next slot gets its whole share")
+
+    def test_a_recovery_stopped_at_midnight_charges_the_new_day_nothing(self):
+        recovery, = self.boundary("recovery")
+        self.assertIn("Pacific day boundary", recovery["stop"])
+        self.assertEqual(recovery["after_midnight"], {"pacific_day": "2026-11-27", "calls": 0, "overflow_calls": 0,
+                                                      "completed_daily_slots": []})
 
     def test_recent_and_backlog_use_separate_newest_first_batches(self):
         data = self.lanes("mixed")

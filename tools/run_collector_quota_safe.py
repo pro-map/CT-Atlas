@@ -90,6 +90,22 @@ if RESUME_PENDING:
     RUN_BUDGET,OVERFLOW_RUN_BUDGET=recovery_caps(START_USAGE,START_DAY,RUN_BUDGET,DAY_BUDGET,OVERFLOW_RUN_BUDGET,OVERFLOW_DAY_BUDGET)
     HISTORICAL_RUN_BUDGET=min(HISTORICAL_RUN_BUDGET,RUN_BUDGET+OVERFLOW_RUN_BUDGET)
     MAINTENANCE_RUN_BUDGET=0
+# The Pacific day the ledger counts for. START_DAY stays the day the run began:
+# release_slot() completes a slot of that day only.
+LEDGER_DAY=START_DAY
+
+def _roll_day():
+    """At Pacific midnight (09:00 Paris) the new quota day starts at zero: only
+    this run's later calls count for it, and none of its slots has run yet. A
+    run that crossed midnight used to stamp the old day's whole usage on the
+    new day, and the next slots found the day's budget spent."""
+    global LEDGER_DAY,START_CALLS,START_OVERFLOW
+    today=pacific_day()
+    if today!=LEDGER_DAY:
+        LEDGER_DAY=today
+        START_CALLS=-calls
+        START_OVERFLOW=-overflow_calls
+        COMPLETED_SLOTS.clear()
 
 def today_calls(): return START_CALLS+calls
 def today_overflow(): return START_OVERFLOW+overflow_calls
@@ -167,9 +183,10 @@ def runtime_telemetry():
 
 
 def inject(cache):
+    _roll_day()
     mark_overflow(cache)
-    cache["selection_quota_usage"]={"pacific_day":pacific_day(),"calls":today_calls(),"daily_budget":DAY_BUDGET,"overflow_calls":today_overflow(),"overflow_daily_budget":OVERFLOW_DAY_BUDGET,"last_updated":datetime.now(timezone.utc).isoformat()}
-    cache['selection_quota_usage']['completed_daily_slots']=sorted(COMPLETED_SLOTS) if pacific_day()==START_DAY else []
+    cache["selection_quota_usage"]={"pacific_day":LEDGER_DAY,"calls":today_calls(),"daily_budget":DAY_BUDGET,"overflow_calls":today_overflow(),"overflow_daily_budget":OVERFLOW_DAY_BUDGET,"last_updated":datetime.now(timezone.utc).isoformat()}
+    cache['selection_quota_usage']['completed_daily_slots']=sorted(COMPLETED_SLOTS)
     cache["selection_runtime_telemetry"]=runtime_telemetry()
     return cache
 
@@ -297,6 +314,7 @@ def post(url,*args,**kwargs):
     global calls,hit429,budget_hit,primary_spent
     gemini="generativelanguage.googleapis.com" in str(url)
     sel=gemini and is_selection(kwargs)
+    if gemini: _roll_day()
     if RESUME_PENDING and gemini and pacific_day()!=START_DAY:
         quota_stop('recovery_day_boundary','Recovery stopped at the Pacific day boundary; restart with a freshly read ledger.')
     if RESUME_PENDING and gemini and not sel:
@@ -482,10 +500,12 @@ def _select_lane(events,lane):
     hits=len(cached_selected)+len(cached_rejected)
     print("\n"+"="*70+"\nCT ATLAS GEMINI BUDGET / "+lane.upper()+"\n"+"="*70)
     print(f"Threshold: {THRESHOLD}/100 | Batch: {BATCH} | Cache: {hits}/{len(events)} | Need new AI review: {len(remaining)} | Auto-accept: {len(auto)}")
-    print(f"Selection budget: {RUN_BUDGET}/run, {DAY_BUDGET}/Pacific day | Used before run: {START_CALLS}")
+    # After Pacific midnight START_CALLS is minus this run's earlier calls (see
+    # _roll_day): the new day had none before the run.
+    print(f"Selection budget: {RUN_BUDGET}/run, {DAY_BUDGET}/Pacific day | Used before run: {max(0,START_CALLS)}")
     if lane in ("backlog","maintenance"):
         print(f"Historical envelope: {HISTORICAL_RUN_BUDGET} calls/run total | Maintenance cap: {MAINTENANCE_RUN_BUDGET}")
-    if OVERFLOW_MODEL: print(f"Overflow: {OVERFLOW_MODEL}, {OVERFLOW_RUN_BUDGET}/run, {OVERFLOW_DAY_BUDGET}/Pacific day | Used before run: {START_OVERFLOW}")
+    if OVERFLOW_MODEL: print(f"Overflow: {OVERFLOW_MODEL}, {OVERFLOW_RUN_BUDGET}/run, {OVERFLOW_DAY_BUDGET}/Pacific day | Used before run: {max(0,START_OVERFLOW)}")
     try:
         try:
             if remaining and lane!="recent" and recent_held_back():
@@ -607,7 +627,9 @@ def report_selection_failures():
 
 def release_slot():
     """A slot that ran gives up its reservation, even after a crash: recovery_caps
-    otherwise goes on reserving for it and recovery stays closed for the day."""
+    otherwise goes on reserving for it and recovery stays closed for the day.
+    A run that ends on the next Pacific day releases nothing: its slot belongs
+    to the day it started, and the new day's slots have not run."""
     slot=os.getenv('CT_ATLAS_SCHEDULE','')
     if not RESUME_PENDING and slot in SLOTS and pacific_day()==START_DAY:
         COMPLETED_SLOTS.add(slot)
