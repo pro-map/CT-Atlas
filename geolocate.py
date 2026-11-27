@@ -119,11 +119,12 @@ FORCE_AI = (
     }
 )
 
-# The most requests one call may send; per-minute 429 waits use them all.
+# The most requests one call may send. Per-minute 429 waits may use all of
+# them; a 5xx or a timeout stops at MODEL_ATTEMPTS.
 REQUEST_ATTEMPTS = 5
 # A 5xx or a timeout gets each model at most two requests for a batch. With a
-# fallback, the primary's first one moves the batch to it at once: nine 503
-# retries on the primary took a run's twelve requests (9-27 Nov 2026).
+# fallback, the primary's first one moves the batch to it at once: 503 retries
+# on the primary took up to nine of a run's twelve requests (9-27 Nov 2026).
 MODEL_ATTEMPTS = 2
 REQUEST_TIMEOUT = 240
 REQUEST_PAUSE_SECONDS = 10.0
@@ -901,15 +902,41 @@ def failure_cap_error():
     )
 
 
-def count_failed_request():
-    """Count a 5xx answer or a timeout; the run stops at the failure cap."""
+def after_failed_request(
+    report,
+    failures,
+    failure_limit,
+    attempt,
+):
+    """
+    Count a failed request (a 5xx answer or a timeout) and log it when no
+    retry follows. Returns True when this model may retry the batch; the
+    run's failure cap raises GeminiFailureCapError.
+    """
 
     global GEMINI_FAILED_REQUESTS
 
     GEMINI_FAILED_REQUESTS += 1
 
     if GEMINI_FAILED_REQUESTS >= MAX_FAILED_REQUESTS_PER_RUN:
+        print(
+            f"{report}; failed-request cap reached"
+        )
+
         raise failure_cap_error()
+
+    if (
+        failures >= failure_limit
+        or
+        attempt >= REQUEST_ATTEMPTS
+    ):
+        print(
+            f"{report}; no retry on this model"
+        )
+
+        return False
+
+    return True
 
 
 class GeminiReserveError(GeminiTransientError):
@@ -1307,20 +1334,18 @@ def call_gemini_batch(
 
                 failures += 1
 
-                count_failed_request()
+                report = (
+                    f"   Gemini temporary HTTP "
+                    f"{response.status_code} on {active_model}; "
+                    f"attempt {failures}/{failure_limit}"
+                )
 
-                if (
-                    failures >= failure_limit
-                    or
-                    attempt >= REQUEST_ATTEMPTS
+                if not after_failed_request(
+                    report,
+                    failures,
+                    failure_limit,
+                    attempt,
                 ):
-                    print(
-                        f"   Gemini temporary HTTP "
-                        f"{response.status_code} on {active_model}; "
-                        f"attempt {failures}/{failure_limit}; "
-                        "no retry on this model"
-                    )
-
                     raise GeminiTransientError(
                         "Gemini temporary HTTP "
                         f"{response.status_code} "
@@ -1342,10 +1367,7 @@ def call_gemini_batch(
                 )
 
                 print(
-                    f"   Gemini temporary HTTP "
-                    f"{response.status_code} on {active_model}; "
-                    f"attempt {failures}/{failure_limit}; "
-                    f"retrying after {delay:.0f}s"
+                    f"{report}; retrying after {delay:.0f}s"
                 )
 
                 time.sleep(
@@ -1414,19 +1436,17 @@ def call_gemini_batch(
 
             failures += 1
 
-            count_failed_request()
+            report = (
+                f"   Gemini request error on {active_model}: "
+                f"{error}; attempt {failures}/{failure_limit}"
+            )
 
-            if (
-                failures >= failure_limit
-                or
-                attempt >= REQUEST_ATTEMPTS
+            if not after_failed_request(
+                report,
+                failures,
+                failure_limit,
+                attempt,
             ):
-                print(
-                    f"   Gemini request error on {active_model}: "
-                    f"{error}; attempt {failures}/{failure_limit}; "
-                    "no retry on this model"
-                )
-
                 raise GeminiTransientError(
                     "Gemini network request failed after "
                     f"{failures} attempt(s): {error}"
@@ -1438,9 +1458,7 @@ def call_gemini_batch(
             )
 
             print(
-                f"   Gemini request error on {active_model}: "
-                f"{error}; attempt {failures}/{failure_limit}; "
-                f"retrying in {delay}s"
+                f"{report}; retrying in {delay}s"
             )
 
             time.sleep(

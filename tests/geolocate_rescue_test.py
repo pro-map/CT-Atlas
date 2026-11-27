@@ -442,6 +442,9 @@ class TemporaryFailureTests(unittest.TestCase):
         self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 4)
         self.assertEqual(len(sent), geolocate.MAX_FAILED_REQUESTS_PER_RUN)
         self.assertIn("Gemini failed-request cap for this run reached.", self.output)
+        # Every failed request has its log line, the last one included.
+        self.assertEqual(self.output.count("Gemini temporary HTTP 503 on"), 5)
+        self.assertIn(f"HTTP 503 on {self.FALLBACK}; attempt 2/2; failed-request cap reached", self.output)
         self.assertTrue(all(event["ai_geo_complete"] is False for event in saved.values()))
 
     def test_with_six_batches_and_twelve_requests_every_batch_gets_one(self):
