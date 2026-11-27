@@ -128,6 +128,48 @@ OVERFLOW = textwrap.dedent('''
 ''')
 
 
+# The collector's own three attempts at two batches, evt-0 then evt-1. argv[2]
+# gives each batch's answer on the primary and on the overflow model; the
+# collector's 12- and 24-s waits are skipped.
+RETRIES = textwrap.dedent('''
+    import importlib.util, json, os, sys
+    from types import SimpleNamespace
+    os.environ.update({"GEMINI_API_KEY": "test-only", "AI_SELECTION_OVERFLOW_MODEL": "gemini-3.1-flash-lite",
+                       "AI_SELECTION_OVERFLOW_MAX_CALLS_PER_RUN": "20",
+                       "AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET": "50"})
+    root, answers = sys.argv[1], json.loads(sys.argv[2])
+    sys.path.insert(0, os.path.join(root, "tools"))
+    spec = importlib.util.spec_from_file_location("quota_safe", os.path.join(root, "tools", "run_collector_quota_safe.py"))
+    wrapper = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(wrapper)
+    collector = wrapper.collector
+    collector.time = SimpleNamespace(sleep=lambda seconds: None, monotonic=lambda: 0.0)
+    wrapper.time = SimpleNamespace(sleep=lambda seconds: None, monotonic=lambda: wrapper.PROCESS_START)
+    text = json.dumps({"results": []})
+    answer = {"steps": [{"type": "model_output", "content": [{"type": "text", "text": text}]}]}
+    sent = []
+    def fake_post(url, *args, **kwargs):
+        model = kwargs["json"]["model"]
+        sent.append(model)
+        batch = "evt-0" if "evt-0" in kwargs["json"]["input"] else "evt-1"
+        status = answers[batch][0 if model == collector.AI_SELECTION_MODEL else 1]
+        if status == "timeout":
+            raise collector.requests.exceptions.ReadTimeout("slow")
+        return SimpleNamespace(status_code=status, json=lambda: answer, text="")
+    wrapper.POST = fake_post
+    outcomes = []
+    for event_id in ("evt-0", "evt-1"):
+        try:
+            collector.call_ai_selection_batch([{"event_id": event_id}])
+            outcomes.append("answered")
+        except collector.AISelectionTransientError:
+            outcomes.append("skipped")
+    print(json.dumps({"outcomes": outcomes, "sent": ["primary" if model == collector.AI_SELECTION_MODEL else "overflow"
+                                                    for model in sent],
+                      "calls": [wrapper.calls, wrapper.overflow_calls]}))
+''')
+
+
 # Requests against the deadline, 200 min after the process started: the fake
 # clock stands at argv[2] minutes and each fake request takes argv[3] seconds.
 # A selection request, a consolidation request, a trend request (180 s of its
@@ -537,6 +579,25 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         data = self.overflow("off")
         self.assertEqual(data["sent"], ["gemini-3.5-flash-lite"])
         self.assertEqual((len(data["errors"]), data["overflow_calls"]), (3, 0))
+
+    def retries(self, answers):
+        import os
+        import tempfile
+        with tempfile.TemporaryDirectory() as empty:
+            return run(RETRIES, os.getcwd(), json.dumps(answers), cwd=empty)
+
+    def test_a_batch_that_fails_on_both_models_tries_the_overflow_model_once(self):
+        # 23 November 2026: every attempt probed both failing models, 6 counted
+        # calls a batch, and 70 of the run's 85 calls were 503s.
+        data = self.retries({"evt-0": [503, 503], "evt-1": [503, 200]})
+        self.assertEqual(data["outcomes"], ["skipped", "answered"])
+        self.assertEqual(data["sent"], ["primary", "overflow", "primary", "primary", "primary", "overflow"])
+        self.assertEqual(data["calls"], [4, 2], "4 counted calls for the failed batch, 2 for the rescued one")
+
+    def test_a_primary_timeout_and_a_failed_detour_also_count_four_calls(self):
+        data = self.retries({"evt-0": ["timeout", 503], "evt-1": [200, 200]})
+        self.assertEqual(data["outcomes"], ["skipped", "answered"])
+        self.assertEqual(data["sent"], ["primary", "overflow", "primary", "primary", "primary"])
 
     def deadline(self, minutes, takes=0, statuses=None):
         import os
