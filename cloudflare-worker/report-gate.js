@@ -91,7 +91,8 @@ const USAGE_LOG_UPDATES = Object.freeze({
   report_generator: ["outcome", "title"],
   deep_search: ["outcome", "title", "period"]
 });
-const USAGE_LOG_OUTCOMES = new Set(["cached", "generated", "no_events", "failed"]);
+// "capped": refused by the shared daily AI allowance (/gemini-claim) before any model request.
+const USAGE_LOG_OUTCOMES = new Set(["cached", "generated", "no_events", "failed", "capped"]);
 // Admin counter (or workspace tab) -> the logged features that explain it.
 const USAGE_HISTORY_METRICS = Object.freeze({
   report_requests: ["report_generator", "deep_search"],
