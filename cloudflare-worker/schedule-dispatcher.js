@@ -1,3 +1,5 @@
+import { sendOwnerEmail } from "./feedback.js";
+
 // Starts CT Atlas's timed workflows on time through the GitHub API. GitHub's own
 // `schedule` trigger started them 4-10 hours late in November 2026 and skipped the
 // 23 Nov morning map update; Cloudflare's cron does not.
@@ -52,10 +54,12 @@ const SCHEDULE_SLOTS = Object.freeze([
 const slotExpression = slot => `${slot.minute} ${slot.hour} * * *`;
 // The run list does not expose a dispatch's inputs; a workflow's run-name does.
 const slotTitle = slot => `Slot ${slotExpression(slot)}`;
+const slotClock = slot => `${String(slot.hour).padStart(2, "0")}:${String(slot.minute).padStart(2, "0")}`;
 
 // Built on first use: this module loads on every cold start of a Worker that mostly
 // answers requests, and an inert dispatcher never needs it.
 let parisClock;
+let parisDateClock;
 
 function parisMinuteOfDay(ms) {
   parisClock ||= new Intl.DateTimeFormat("en-GB", {
@@ -63,6 +67,16 @@ function parisMinuteOfDay(ms) {
   });
   const parts = Object.fromEntries(parisClock.formatToParts(new Date(ms)).map(part => [part.type, part.value]));
   return Number(parts.hour) * 60 + Number(parts.minute);
+}
+
+// "2026-11-27 19:37", in the owner's emails only.
+function parisDateTime(ms) {
+  parisDateClock ||= new Intl.DateTimeFormat("en-CA", {
+    timeZone: SCHEDULE_TIME_ZONE, year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  });
+  const parts = Object.fromEntries(parisDateClock.formatToParts(new Date(ms)).map(part => [part.type, part.value]));
+  return `${parts.year}-${parts.month}-${parts.day} ${parts.hour}:${parts.minute}`;
 }
 
 function dueSlots(ms) {
@@ -77,12 +91,17 @@ function dueSlots(ms) {
   });
 }
 
+// The status goes with the error, for the owner's alert.
+function githubError(call, status) {
+  return Object.assign(new Error(`${call} answered ${status}`), { status });
+}
+
 async function slotAlreadyStarted(slot, headers, fetcher) {
   const since = new Date(slot.startedAt).toISOString().replace(".000Z", "Z");
   const query = new URLSearchParams({ event: "workflow_dispatch", per_page: "100", created: `>=${since}` });
   const url = `https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/${slot.workflow}/runs?${query}`;
   const response = await fetcher(url, { headers, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
-  if (!response.ok) throw new Error(`run list answered ${response.status}`);
+  if (!response.ok) throw githubError("run list", response.status);
   const payload = await response.json();
   return (payload.workflow_runs || []).some(run => run.display_title === slotTitle(slot) && run.conclusion !== "cancelled");
 }
@@ -95,35 +114,84 @@ async function dispatchSlot(slot, headers, fetcher) {
     body: JSON.stringify({ ref: "main", inputs: { ...slot.inputs, slot: slotExpression(slot) } }),
     signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS)
   });
-  if (!response.ok) throw new Error(`dispatch answered ${response.status}`);
+  if (!response.ok) throw githubError("dispatch", response.status);
 }
 
-// Never logs the token, and a GitHub failure is retried on the next tick.
-async function runScheduleDispatcher(env, scheduledTime, fetcher = fetch) {
+const errorName = error => /^\w{1,40}$/.test(String(error?.name)) ? error.name : "Error";
+
+// Built from the call and its status, never from an error's message: no URL, header or
+// token can reach the owner's mailbox through it.
+function failureReason(call, error) {
+  if (Number(error?.status)) return `${call} answered HTTP ${Number(error.status)}`;
+  if (error?.name === "TimeoutError") return `${call} had no answer within ${REQUEST_TIMEOUT_MS / 1000} s`;
+  return `${call} failed (${errorName(error)})`;
+}
+
+function lostSlotEmail(slot, reason, scheduledTime) {
+  const time = slotClock(slot);
+  return {
+    subject: `CT Atlas alert: the ${time} Paris run of ${slot.workflow} may not have started`,
+    text: [
+      `The schedule dispatcher's last attempt at the ${time} Paris slot of ${slot.workflow} failed: ${reason}.`,
+      "It will not try this slot again.",
+      "",
+      `Last attempt: ${parisDateTime(scheduledTime)} Paris.`,
+      "",
+      `A run titled "${slotTitle(slot)}" in GitHub Actions since ${time} means that an earlier attempt started it after all.`,
+      "HTTP 401 or 403: the Worker secret GITHUB_DISPATCH_TOKEN no longer works.",
+      "HTTP 404 or 422: the workflow file or its inputs changed.",
+      "Any other answer, or none: GitHub is having trouble."
+    ].join("\n")
+  };
+}
+
+// Best effort: sendOwnerEmail gives up after 10 s, and a failure here is only logged.
+async function emailOwner(env, { subject, text }, fetcher) {
+  try {
+    await sendOwnerEmail(env, subject, text, fetcher);
+  } catch (error) {
+    console.error(`Schedule dispatcher could not email the owner: ${errorName(error)}`);
+  }
+}
+
+async function dispatchDueSlots(env, scheduledTime, fetcher) {
+  const results = [];
+  const lost = [];
   const token = String(env?.GITHUB_DISPATCH_TOKEN || "").trim();
-  if (!token || env?.SCHEDULE_DISPATCH_ENABLED !== "true") return [];
+  if (!token || env?.SCHEDULE_DISPATCH_ENABLED !== "true") return { results, lost };
   const headers = {
     Accept: "application/vnd.github+json",
     Authorization: `Bearer ${token}`,
     "User-Agent": "CT-Atlas-Schedule-Dispatcher/1.0",
     "X-GitHub-Api-Version": "2022-11-28"
   };
-  const results = [];
   for (const slot of dueSlots(scheduledTime)) {
     const name = `${slot.workflow} ${slotExpression(slot)}`;
+    let call = "the run list";
     try {
       if (await slotAlreadyStarted(slot, headers, fetcher)) {
         results.push({ slot: name, outcome: "already_started" });
         continue;
       }
+      call = "the dispatch";
       await dispatchSlot(slot, headers, fetcher);
       results.push({ slot: name, outcome: "dispatched" });
       console.log(`Schedule dispatcher started ${name}`);
     } catch (error) {
-      results.push({ slot: name, outcome: "failed" });
-      console.error(`Schedule dispatcher could not start ${name}: ${error?.message}`);
+      const reason = failureReason(call, error);
+      results.push({ slot: name, outcome: "failed", http_status: Number(error?.status) || null });
+      console.error(`Schedule dispatcher could not start ${name}: ${reason}`);
+      if (slot.lastTick) lost.push({ slot, reason });
     }
   }
+  return { results, lost };
+}
+
+// Never logs the token, and a GitHub failure is retried on the next tick.
+async function runScheduleDispatcher(env, scheduledTime, fetcher = fetch) {
+  const { results, lost } = await dispatchDueSlots(env, scheduledTime, fetcher);
+  // Only once every dispatch of this tick is done, so that no email can hold one up.
+  for (const { slot, reason } of lost) await emailOwner(env, lostSlotEmail(slot, reason, scheduledTime), fetcher);
   return results;
 }
 

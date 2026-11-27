@@ -8,6 +8,8 @@ import {
 
 const FEEDBACK_VERSION = "feedback-v3-tab-feedback";
 const RESEND_API_URL = "https://api.resend.com/emails";
+// A stalled Resend must not hold a feedback request, or a cron tick, without end.
+const RESEND_TIMEOUT_MS = 10000;
 const FEEDBACK_MAX_TEXT_LENGTH = 3000;
 const FEEDBACK_KINDS = new Set(["evaluation", "issue"]);
 const FEEDBACK_TYPES = new Set(["comment", "bug"]);
@@ -98,8 +100,8 @@ function buildEmail(username, body) {
   };
 }
 
-async function sendFeedbackEmail(env, subject, text) {
-  const response = await fetch(RESEND_API_URL, {
+async function sendFeedbackEmail(env, subject, text, fetcher = fetch) {
+  const response = await fetcher(RESEND_API_URL, {
     method: "POST",
     headers: {
       "Authorization": "Bearer " + env.RESEND_API_KEY,
@@ -110,11 +112,21 @@ async function sendFeedbackEmail(env, subject, text) {
       to: [env.FEEDBACK_TO_EMAIL],
       subject,
       text
-    })
+    }),
+    signal: AbortSignal.timeout(RESEND_TIMEOUT_MS)
   });
   if (!response.ok) {
     throw new Error("Resend error " + response.status + ": " + cleanText(await response.text(), 300));
   }
+}
+
+// Alerts to the owner from the Worker's cron (schedule-dispatcher.js), by the same sender and
+// to the same address as feedback. Without RESEND_API_KEY or FEEDBACK_TO_EMAIL it sends nothing
+// and returns false. A Resend error, or no answer within 10 s, throws: the caller contains it.
+async function sendOwnerEmail(env, subject, text, fetcher = fetch) {
+  if (!cleanText(env?.RESEND_API_KEY) || !cleanText(env?.FEEDBACK_TO_EMAIL)) return false;
+  await sendFeedbackEmail(env, subject, text, fetcher);
+  return true;
 }
 
 async function handleFeedback(request, env) {
@@ -185,4 +197,4 @@ async function handleFeedback(request, env) {
   return jsonResponse({ ok: true }, 200, env);
 }
 
-export { handleFeedback, buildEmail, FEEDBACK_VERSION, validRating };
+export { handleFeedback, buildEmail, FEEDBACK_VERSION, validRating, sendOwnerEmail };
