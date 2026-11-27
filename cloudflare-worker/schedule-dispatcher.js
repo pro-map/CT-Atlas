@@ -12,25 +12,33 @@
 const GITHUB_REPOSITORY = "pro-map/CT-Atlas";
 const SCHEDULE_TIME_ZONE = "Europe/Paris";
 // Cloudflare cron is UTC only, so the Worker wakes every ten minutes on the slots'
-// own minute and compares Paris wall-clock time: that follows daylight saving and
-// gives each slot three attempts.
+// own minute and compares Paris wall-clock time: that follows daylight saving. Every
+// tick inside a slot's window tries again until the slot has started: three attempts
+// in the usual 29 minutes, nine in the 89 minutes of the 12:17 and 18:17 map slots.
 const DISPATCH_CRON = "7,17,27,37,47,57 * * * *";
+const TICK_MINUTES = 10;
 const DISPATCH_WINDOW_MINUTES = 29;
+const DAYTIME_MAP_WINDOW_MINUTES = 89;
 const REQUEST_TIMEOUT_MS = 10000;
 // The map updates at 06:17, 12:17 and 18:17 Paris since 24 Nov 2026: analysts use it
 // from 08:00 to 20:00, so the night's news is on the map before 8:00 and no daytime
 // update is more than six hours old. All three fall in one Gemini quota day (it
 // resets at 09:00 Paris), which is why each run may spend a third of it.
+// A GitHub outage of up to 80 minutes no longer costs the 12:17 or 18:17 update. The
+// 06:17 slot keeps the usual window: a run started any later could still be spending
+// its third when the quota day ends (08:00 Paris for a few weeks around the clock
+// changes), and the next day's 06:17 run would find that third gone.
 // RadNuc runs at 10:27 and 16:27, so both spend its 40 calls in one quota day. The
 // 16:27 run, even from its last attempt and with its 30-minute limit, has committed
 // before the 18:17 map run checks out main: the map then publishes RadNuc's new row
 // itself, and no second commit and deploy follows the map's.
+const retriedLonger = slot => ({ ...slot, windowMinutes: DAYTIME_MAP_WINDOW_MINUTES });
 const SCHEDULE_SLOTS = Object.freeze([
   { workflow: "consolidate-incidents.yml", hour: 7, minute: 37 },
   { workflow: "update-map.yml", hour: 6, minute: 17, inputs: { mode: "daily" } },
   { workflow: "daily-radnuc-background.yml", hour: 10, minute: 27 },
-  { workflow: "update-map.yml", hour: 12, minute: 17, inputs: { mode: "daily" } },
-  { workflow: "update-map.yml", hour: 18, minute: 17, inputs: { mode: "daily" } },
+  retriedLonger({ workflow: "update-map.yml", hour: 12, minute: 17, inputs: { mode: "daily" } }),
+  retriedLonger({ workflow: "update-map.yml", hour: 18, minute: 17, inputs: { mode: "daily" } }),
   { workflow: "daily-radnuc-background.yml", hour: 16, minute: 27 },
   { workflow: "sync-background-corpus.yml", hour: 20, minute: 47 },
   { workflow: "refresh-sanctions.yml", hour: 4, minute: 47 },
@@ -61,9 +69,11 @@ function dueSlots(ms) {
   const now = parisMinuteOfDay(ms);
   const minuteStart = Math.floor(ms / 60000) * 60000;
   return SCHEDULE_SLOTS.flatMap(slot => {
+    const windowMinutes = slot.windowMinutes ?? DISPATCH_WINDOW_MINUTES;
     const elapsed = now - (slot.hour * 60 + slot.minute);
-    if (elapsed < 0 || elapsed > DISPATCH_WINDOW_MINUTES) return [];
-    return [{ ...slot, startedAt: minuteStart - elapsed * 60000 }];
+    if (elapsed < 0 || elapsed > windowMinutes) return [];
+    // On the last tick no later one falls inside the window: a failure now loses the slot.
+    return [{ ...slot, startedAt: minuteStart - elapsed * 60000, lastTick: elapsed + TICK_MINUTES > windowMinutes }];
   });
 }
 

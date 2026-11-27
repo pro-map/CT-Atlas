@@ -96,8 +96,9 @@ test("the dispatcher starts each workflow at its agreed Paris times",()=>{
 });
 
 test("a quiet tick makes no request",async()=>{
+  // 14:17 Paris: the 12:17 map slot's window closed at 13:46.
   const {calls,fetcher}=github();
-  assert.deepEqual(plain(await runScheduleDispatcher(ON,at("2026-11-05T12:17:00Z"),fetcher)),[]);
+  assert.deepEqual(plain(await runScheduleDispatcher(ON,at("2026-11-05T13:17:00Z"),fetcher)),[]);
   assert.equal(calls.length,0);
 });
 
@@ -217,7 +218,13 @@ test("both RadNuc runs share one quota day, and the evening one is over before t
   }
 });
 
-test("every slot has three ticks in its window on all 366 days, across both clock changes",()=>{
+// Every tick of the cron from 1 Nov 2026 to 1 Nov 2027, both clock changes included,
+// grouped by Paris day and slot. Built once: it walks every minute of the year.
+let yearOfTicks;
+function ticksOfAYear(){
+  return yearOfTicks||=walkAYear();
+}
+function walkAYear(){
   const cronMinutes=DISPATCH_CRON.split(" ")[0].split(",").map(Number);
   const parisDay=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Paris"});
   const start=at("2026-11-01T00:00:00Z"),end=at("2027-11-02T00:00:00Z");
@@ -226,17 +233,55 @@ test("every slot has three ticks in its window on all 366 days, across both cloc
     if(!cronMinutes.includes(new Date(ms).getUTCMinutes()))continue;
     for(const slot of dueSlots(ms)){
       const key=`${parisDay.format(new Date(ms))}|${slot.workflow}|${slotExpression(slot)}`;
-      hits.set(key,[...(hits.get(key)||[]),{ms,startedAt:slot.startedAt}]);
+      hits.set(key,[...(hits.get(key)||[]),{ms,startedAt:slot.startedAt,lastTick:slot.lastTick}]);
     }
   }
-  assert.equal(hits.size,((end-start)/86400000)*SCHEDULE_SLOTS.length,"every slot on every day");
+  return {hits,days:(end-start)/86400000};
+}
+
+test("each slot is tried on every tick of its window, on all 366 days, across both clock changes",()=>{
+  // Nine attempts, the last 80 minutes on, for the daytime map updates; three for the rest.
+  const attempts={"update-map.yml|17 12 * * *":9,"update-map.yml|17 18 * * *":9};
+  const {hits,days}=ticksOfAYear();
+  assert.equal(hits.size,days*SCHEDULE_SLOTS.length,"every slot on every day");
   for(const [key,list] of hits){
-    assert.equal(list.length,3,key);
+    const slot=key.split("|").slice(1).join("|");
+    assert.equal(list.length,attempts[slot]||3,key);
     assert.equal(new Set(list.map(hit=>hit.startedAt)).size,1,`one start time for ${key}`);
     assert.equal(list[0].ms,list[0].startedAt,`first tick is exactly on the slot ${key}`);
+    list.forEach((hit,index)=>assert.equal(hit.ms-hit.startedAt,index*600000,key));
+    assert.deepEqual(list.map(hit=>hit.lastTick),list.map((hit,index)=>index===list.length-1),`only the last tick is the last ${key}`);
     const [minute,hour]=key.split("|")[2].split(" ").map(Number);
     assert.equal(parisMinuteOfDay(list[0].startedAt),hour*60+minute,key);
   }
+});
+
+test("a 06:17 run that starts on its last tick and runs 80 minutes ends inside its quota day",()=>{
+  // The quota day ends at Pacific midnight: 09:00 Paris, or 08:00 for a few weeks a year.
+  // A later start would spend the next day's 06:17 share.
+  const pacificDay=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles"});
+  const {hits}=ticksOfAYear();
+  const mornings=[...hits].filter(([key])=>key.endsWith("|update-map.yml|17 6 * * *"));
+  assert.ok(mornings.length>360);
+  for(const [key,list] of mornings){
+    const lastTick=list[list.length-1].ms;
+    assert.equal(pacificDay.format(new Date(lastTick+80*60000)),pacificDay.format(new Date(list[0].startedAt)),key);
+  }
+});
+
+test("a GitHub outage of an hour no longer loses the 12:17 or 18:17 map update, while 06:17 stops at 06:37",async()=>{
+  for(const [last,after] of [["2026-11-05T12:37:00Z","2026-11-05T12:47:00Z"],["2026-11-05T18:37:00Z","2026-11-05T18:47:00Z"],
+    ["2027-07-05T11:37:00Z","2027-07-05T11:47:00Z"]]){
+    const {calls,fetcher}=github();
+    const result=await runScheduleDispatcher(ON,at(last),fetcher);
+    assert.equal(plain(result).length,1,last);
+    assert.equal(result[0].outcome,"dispatched",last);
+    assert.equal(posts(calls).length,1,last);
+    assert.deepEqual(plain(await runScheduleDispatcher(ON,at(after),github().fetcher)),[],after);
+  }
+  const {fetcher}=github();
+  assert.deepEqual(plain(await runScheduleDispatcher(ON,at("2026-11-05T05:37:00Z"),fetcher)).map(result=>result.slot),["update-map.yml 17 6 * * *"]);
+  assert.deepEqual(plain(await runScheduleDispatcher(ON,at("2026-11-05T05:47:00Z"),fetcher)),[]);
 });
 
 test("the six-hour cron runs the crypto monitor as before and never the dispatcher",async()=>{
