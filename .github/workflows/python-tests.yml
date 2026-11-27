@@ -6,9 +6,11 @@ name: Python tests
 # Bot commits (pushed with GITHUB_TOKEN) never trigger it, so the broad "*.py",
 # "*.json" and workflow globs cost nothing on data commits: they cover the
 # modules the collector and geolocation import (daily_pipeline.py,
-# map_evidence_integrity.py...) and the workflows the tests read.
+# map_evidence_integrity.py...) and the workflows the tests read. A branch runs
+# it through its pull request: on every push as well, each commit ran it twice.
 on:
   push:
+    branches: [main]
     paths:
       - "*.py"
       - "*.json"
@@ -84,6 +86,11 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Set up Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
@@ -100,3 +107,10 @@ jobs:
         env:
           PYTHONIOENCODING: utf-8
         run: python -m pytest tests/ -q
+
+      # A workflow edit the dispatcher no longer matches (a renamed or new required
+      # input, another run-name) makes GitHub refuse every timed run of it with a 422.
+      # Only the Worker deploy ran this test, and a workflow edit does not start it.
+      - name: Check the dispatched workflows against the dispatcher
+        if: ${{ !cancelled() }}
+        run: node --test tests/schedule-dispatcher.test.cjs

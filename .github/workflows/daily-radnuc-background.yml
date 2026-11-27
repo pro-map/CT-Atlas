@@ -7,18 +7,10 @@ run-name: ${{ inputs.slot && format('Slot {0}', inputs.slot) || github.workflow 
 # per run share the existing archive-review ledger (40 calls/Pacific day),
 # with the same free Gemini model; there is no separate quota allocation.
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - "radnuc_background.py"
-      - "radnuc_background_topics.py"
-      - "radnuc-background-keywords.json"
-      - "tools/enrich_radnuc_background.py"
-      - "tools/news_search.py"
-      - ".github/workflows/daily-radnuc-background.yml"
-  # Timed runs at 10:27 and 18:27 Paris come from the report Worker
-  # (cloudflare-worker/schedule-dispatcher.js, SCHEDULE_SLOTS), with a slot input.
+  # Timed runs, twice a day at the Paris times set in SCHEDULE_SLOTS, come from the
+  # report Worker (cloudflare-worker/schedule-dispatcher.js), with a slot input. A
+  # push of this job's code only re-ran radnuc_background_test.py, which
+  # python-tests.yml already runs on the same paths, so it has no trigger here.
   workflow_dispatch:
     inputs:
       slot:
@@ -36,19 +28,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  validate-maintenance:
-    if: ${{ github.event_name == 'push' }}
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - run: python -m unittest discover -s tests -p 'radnuc_background_test.py'
   collect:
-    # Maintenance pushes never spend model calls; scheduled/manual collection is unchanged.
-    if: ${{ github.event_name != 'push' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:

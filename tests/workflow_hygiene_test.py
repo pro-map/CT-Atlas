@@ -402,6 +402,117 @@ class PythonTestTriggerTests(unittest.TestCase):
                              "tools/**", "tests/**", "requirements.txt"):
                     self.assertIn(glob, paths)
 
+    def test_a_branch_commit_runs_them_once_through_its_pull_request(self):
+        # A push to a pull request's branch started them twice, once per event.
+        source = read("python-tests.yml")
+        push = source.split("\n  push:\n", 1)[1].split("\n  pull_request:\n", 1)[0]
+        self.assertIn("    branches: [main]\n", push)
+        pull = source.split("\n  pull_request:\n", 1)[1].split("\n  workflow_dispatch:", 1)[0]
+        self.assertNotIn("branches", pull, "a pull request into any branch still runs them")
+
+    def test_a_workflow_edit_is_checked_against_the_dispatcher(self):
+        # GitHub answers 422 to every timed run of a workflow whose inputs or run-name
+        # no longer match the dispatcher. Only the Worker deploy ran this test, and a
+        # change to a workflow alone does not start that deploy.
+        source = read("python-tests.yml")
+        [check] = [step for step in steps(source) if "node --test tests/schedule-dispatcher.test.cjs" in step]
+        self.assertIn("if: ${{ !cancelled() }}", check, "a failing Python test must not hide it")
+        self.assertTrue((ROOT / "tests/schedule-dispatcher.test.cjs").is_file())
+        for event in ("push", "pull_request"):
+            with self.subTest(event=event):
+                self.assertIn(".github/workflows/**", trigger_paths(source, event))
+
+
+def events(source):
+    """The events under the top-level on: block."""
+    block = re.search(r"(?m)^on:\n((?:[ \t].*\n|\n)+)", source)[1]
+    return re.findall(r"(?m)^  ([\w-]+):", block)
+
+
+def github_paths_match(path, pattern):
+    """GitHub's paths filter: * stops at a slash, ** does not."""
+    return re.fullmatch(re.escape(pattern).replace(r"\*\*", ".*").replace(r"\*", "[^/]*"), path) is not None
+
+
+class PushTriggerTests(unittest.TestCase):
+    """A merge queues every workflow whose push paths it touches, and in the data lock
+    first in, first out. These push runs only repeated what a timed run or the
+    Python tests already do."""
+
+    def test_jobs_a_slot_or_the_tests_already_cover_start_only_when_dispatched(self):
+        # Consolidation watched its own files, never the rule version in collector.py,
+        # and queued a Gemini run after plumbing edits. The RadNuc push job re-ran one
+        # test of python-tests. Every map update runs the reconcile repair itself.
+        for name in ("consolidate-incidents.yml", "daily-radnuc-background.yml", "reconcile-daily-integrity.yml"):
+            with self.subTest(workflow=name):
+                source = read(name)
+                self.assertEqual(events(source), ["workflow_dispatch"])
+                self.assertNotIn("github.event_name == 'push'", source, "a branch left for a push that never comes")
+        self.assertIn("repair --apply", read("update-map.yml"))
+
+    def test_the_evidence_repair_keeps_its_push_trigger(self):
+        # Five of its November push runs committed real corrections.
+        self.assertEqual(events(read("repair-map-evidence.yml")), ["push", "workflow_dispatch"])
+
+    def test_python_tests_run_on_every_push_the_radnuc_job_watched(self):
+        paths = trigger_paths(read("python-tests.yml"), "push")
+        for changed in ("radnuc_background.py", "radnuc_background_topics.py", "radnuc-background-keywords.json",
+                        "tools/enrich_radnuc_background.py", "tools/news_search.py",
+                        ".github/workflows/daily-radnuc-background.yml"):
+            with self.subTest(path=changed):
+                self.assertTrue(any(github_paths_match(changed, pattern) for pattern in paths))
+        # pytest collects *_test.py.
+        self.assertTrue((ROOT / "tests/radnuc_background_test.py").is_file())
+
+    def test_the_paths_reading_follows_github(self):
+        self.assertTrue(github_paths_match("tools/news_search.py", "tools/**"))
+        self.assertFalse(github_paths_match("tools/news_search.py", "*.py"))
+        self.assertTrue(github_paths_match("radnuc_background.py", "*.py"))
+
+
+def expression(text, context):
+    """GitHub's || and && (each returns one of its operands), == and quoted strings:
+    all an env line below uses. A missing name is empty, as in GitHub."""
+    def term(part):
+        part = part.strip()
+        if "==" in part:
+            left, right = part.split("==")
+            return term(left) == term(right)
+        return part.strip("'") if part.startswith("'") else context.get(part, "")
+    result = ""
+    for alternative in text.split("||"):
+        for part in alternative.split("&&"):
+            result = term(part)
+            if not result:
+                break
+        if result:
+            return result
+    return result
+
+
+class BackgroundCorpusSyncTests(unittest.TestCase):
+    def cleanup(self, **context):
+        line = re.search(r"(?m)^      ARCHIVE_CLEANUP: \$\{\{ (.+) \}\}$", read("sync-background-corpus.yml"))[1]
+        return expression(line, context)
+
+    def test_a_push_only_plans_the_d1_deletions(self):
+        # A merged dedup or sync rule deleted stored articles at once (up to 20,000 a
+        # run) before anyone saw a plan. A timed run, a slot input and no cleanup
+        # choice, applies them; a manual run chooses.
+        self.assertIn("push", events(read("sync-background-corpus.yml")))
+        self.assertEqual(self.cleanup(**{"github.event_name": "push"}), "plan")
+        self.assertEqual(self.cleanup(**{"github.event_name": "workflow_dispatch", "inputs.cleanup": "apply",
+                                         "inputs.slot": "47 20 * * *"}), "apply")
+        self.assertEqual(self.cleanup(**{"github.event_name": "workflow_dispatch", "inputs.cleanup": "plan"}), "plan")
+        self.assertEqual(self.cleanup(**{"github.event_name": "workflow_dispatch"}), "apply")
+        sync = (ROOT / "tools/sync_background_corpus.py").read_text(encoding="utf-8")
+        self.assertIn('default=os.getenv("ARCHIVE_CLEANUP") or "plan"', sync, "the step's only switch")
+
+    def test_the_expression_reading_follows_github(self):
+        self.assertEqual(expression("a == 'x' && 'y' || 'z'", {"a": "x"}), "y")
+        self.assertEqual(expression("a == 'x' && 'y' || 'z'", {"a": "w"}), "z")
+        self.assertEqual(expression("b || 'z'", {}), "z")
+
 
 class CollectionFailFastTests(unittest.TestCase):
     def setUp(self):

@@ -1,12 +1,8 @@
 name: Reconcile daily dataset integrity
+# By hand only. Every map update already runs the same `repair --apply` after its
+# collection (update-map.yml), and the push runs of November changed nothing:
+# each one only queued a member of the shared lock and a mirror run.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "daily_reliability.py"
-      - "threat_categories.py"
-      - "tools/daily_publication_audit.py"
-      - ".github/workflows/reconcile-daily-integrity.yml"
   workflow_dispatch:
 permissions:
   contents: write
