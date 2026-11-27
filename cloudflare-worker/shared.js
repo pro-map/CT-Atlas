@@ -251,6 +251,9 @@ sources and catches hallucination -- follow exactly):
 // fetch() via a fresh {...env} copy (never by mutating the shared env
 // object), so concurrent requests in the same isolate can never see each
 // other's origin.
+// Every signed-in call sends X-Session-Token, so the browser checks it first
+// with a preflight (OPTIONS). Without a max age it keeps that answer for 5
+// seconds; 7200 is Chrome's ceiling (Firefox allows a day).
 function corsHeaders(env) {
   const requestOrigin = env.__requestOrigin || "";
   const allowlist = [env.ALLOWED_ORIGIN, ...String(env.EXTRA_ALLOWED_ORIGINS || "").split(",")]
@@ -261,6 +264,7 @@ function corsHeaders(env) {
     "Access-Control-Allow-Origin": origin,
     "Access-Control-Allow-Methods": "POST,PUT,OPTIONS,GET",
     "Access-Control-Allow-Headers": "Content-Type,X-Session-Token",
+    "Access-Control-Max-Age": "7200",
     "Vary": "Origin",
     "Content-Type": "application/json; charset=utf-8"
   };

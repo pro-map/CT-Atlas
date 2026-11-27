@@ -2,6 +2,8 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
+const path=require('node:path');
+const {pathToFileURL}=require('node:url');
 const vm=require('node:vm');
 
 const strip=source=>source
@@ -180,6 +182,24 @@ test('a missing RadNuc index makes the archive unavailable, and the route still 
   const result=plain(await context.fetchRadnucBackground({BACKGROUND_DB:db},filters,new Date(NOW)));
   assert.equal(result.available,true);
   assert.deepEqual(result.items.map(row=>row.title),[article.title]);
+});
+
+test('the background answer and every preflight let the browser keep the preflight for two hours',async()=>{
+  // Each call sends X-Session-Token, so the browser asks first (OPTIONS); without a max age it
+  // asks again after 5 seconds. Chrome keeps an answer for at most 2 hours.
+  const origin='https://ct-atlas.test';
+  const {context}=reader();
+  const response=await context.handleDatabaseEvents(request({topic:filters.topic,period_days:1,background_only:true}),
+    {ALLOWED_ORIGIN:origin,BACKGROUND_DB:fakeDb({rows:[article]})});
+  assert.equal(response.status,200);
+  assert.equal(response.headers.get('Access-Control-Max-Age'),'7200');
+  const {default:worker}=await import(pathToFileURL(path.resolve('cloudflare-worker/index.js')).href);
+  const preflight=await worker.fetch(new Request('https://worker.test/database-events',{method:'OPTIONS',
+    headers:{Origin:origin,'Access-Control-Request-Method':'POST','Access-Control-Request-Headers':'content-type,x-session-token'}}),
+    {ALLOWED_ORIGIN:origin},{waitUntil(){}});
+  assert.equal(preflight.status,204);
+  assert.equal(preflight.headers.get('Access-Control-Allow-Origin'),origin);
+  assert.equal(preflight.headers.get('Access-Control-Max-Age'),'7200');
 });
 
 
