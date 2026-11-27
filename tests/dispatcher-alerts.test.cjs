@@ -19,8 +19,9 @@ const at=iso=>Date.parse(iso);
 const json=(status,body)=>new Response(status===204?null:JSON.stringify(body),{status,headers:{"content-type":"application/json"}});
 
 // `github({workflow,method})` gives GitHub's answer, {status, runs} or an Error to throw;
-// `resend` is Resend's status, or a function standing in for the whole call.
-function world({github=()=>({status:200}),resend=200}={}){
+// `resend` is Resend's status, or a function standing in for the whole call; `site()` is
+// what ct-atlas.com answers, a Response or an Error to throw.
+function world({github=()=>({status:200}),resend=200,site=()=>json(404,{})}={}){
   const calls=[];
   const fetcher=async(url,init={})=>{
     const call={url:String(url),init};
@@ -30,6 +31,11 @@ function world({github=()=>({status:200}),resend=200}={}){
       const answer=github({workflow:call.url.match(/workflows\/([^/]+)\//)[1],method:init.method||"GET"});
       if(answer instanceof Error)throw answer;
       return json(answer.status,{workflow_runs:answer.runs||[]});
+    }
+    if(call.url.startsWith("https://ct-atlas.com/")){
+      const answer=site(call);
+      if(answer instanceof Error)throw answer;
+      return answer;
     }
     throw new Error(`unexpected request to ${call.url}`);
   };
@@ -63,7 +69,38 @@ function ticks(first,last){
   return list;
 }
 
-const callName=call=>call.url===RESEND?"email":`${call.url.match(/workflows\/([^/]+)\//)[1]} ${call.init.method||"GET"}`;
+const callName=call=>call.url===RESEND?"email":call.url.startsWith("https://ct-atlas.com/")?"manifest":
+  `${call.url.match(/workflows\/([^/]+)\//)[1]} ${call.init.method||"GET"}`;
+
+// The site's publication manifest as tools/daily_publication_audit.py writes it, with the
+// map's collection status finalized at `finalized` (Python's isoformat, microseconds).
+function manifest(finalized,lastUpdated=finalized){
+  const iso=ms=>ms===undefined?undefined:new Date(ms).toISOString().replace(/\.(\d{3})Z$/,".$1456+00:00");
+  const map={sha256_canonical_json:"0".repeat(64),sha256_bytes:"1".repeat(64),size_bytes:18554966,
+    last_updated:iso(lastUpdated),collection_status_finalized_at:iso(finalized),record_count:9362};
+  return json(200,{version:1,created_at:iso(at("2026-11-05T14:48:00Z")),source_revision:"2".repeat(40),
+    files:{"events.json":{...map,record_count:9523},"events-map.json":map}});
+}
+
+// Every tick from `first` to `last` through the dispatcher, while the site publishes at the
+// times in `publications` (the first one before `first`). Returns each email with the tick
+// that sent it, and the manifest reads.
+async function throughTicks(env,publications,first,last){
+  const {runScheduleDispatcher}=await dispatcherModule;
+  let now;
+  const newest=()=>Math.max(...publications.map(at).filter(ms=>ms<=now));
+  const {calls,fetcher,emails}=world({site:()=>manifest(newest())});
+  const sent=[];
+  const {logged}=await quietly(async()=>{
+    for(const tick of ticks(first,last)){
+      now=tick;
+      const before=emails().length;
+      await runScheduleDispatcher(env,tick,fetcher);
+      for(const email of emails().slice(before))sent.push({tick:new Date(tick).toISOString(),subject:email.subject,text:email.text});
+    }
+  });
+  return {sent,reads:calls.filter(call=>callName(call)==="manifest"),logged};
+}
 
 test("sendOwnerEmail sends nothing without both variables, and otherwise mails the owner with 10 s for Resend",async()=>{
   const {sendOwnerEmail}=await feedbackModule;
@@ -189,5 +226,92 @@ test("an alert waits for every dispatch of its tick, and a failing Resend change
       ["sync-background-corpus.yml 47 20 * * * failed","refresh-sanctions.yml 47 20 * * * dispatched"]);
     assert.deepEqual(calls.map(callName),["sync-background-corpus.yml GET","refresh-sanctions.yml GET","refresh-sanctions.yml POST","email"]);
     if(resend!==200)assert.ok(logged.some(line=>line.startsWith("Schedule dispatcher could not email the owner")),logged.join("\n"));
+  }
+});
+
+// The map freshness watch. 4-5 Nov 2026 is CET, UTC+1: the 06:17, 12:17 and 18:17 Paris
+// slots are 05:17, 11:17 and 17:17 UTC, and each is checked at the minute-7 tick three
+// hours and fifty minutes on.
+
+test("each map slot that published nothing is reported once, and a slot that published never",async()=>{
+  // 4 Nov: the 12:17 run published, the 18:17 one never did. 5 Nov: the 06:17 run
+  // published, the 12:17 and 18:17 ones never did.
+  const {sent,reads}=await throughTicks({...MAIL},["2026-11-04T11:59:00Z","2026-11-05T05:52:00Z"],
+    "2026-11-04T17:07:00Z","2026-11-05T23:57:00Z");
+  assert.deepEqual(sent.map(email=>[email.tick,email.subject]),[
+    ["2026-11-04T21:07:00.000Z","CT Atlas alert: no map update since the 18:17 Paris slot"],
+    ["2026-11-05T15:07:00.000Z","CT Atlas alert: no map update since the 12:17 Paris slot"],
+    ["2026-11-05T21:07:00.000Z","CT Atlas alert: no map update since the 18:17 Paris slot"]
+  ]);
+  assert.equal(reads.length,4,"one manifest read per slot, and none on any other tick");
+  assert.ok(sent[1].text.includes("Newest publication: 2026-11-05 06:52 Paris."),sent[1].text);
+  assert.ok(sent[1].text.includes("Checked: 2026-11-05 16:07 Paris."),sent[1].text);
+  assert.ok(sent[1].text.includes(`No run titled "Slot 17 12 * * *" in GitHub Actions`),sent[1].text);
+});
+
+test("a slow run that published before its check is never reported, even three hours late",async()=>{
+  // 06:17 published at 08:59 Paris; 12:17 at 15:50 Paris, after three hours but before
+  // the 16:07 check; 18:17 at 20:40 Paris.
+  const {sent,reads}=await throughTicks({...MAIL},
+    ["2026-11-04T17:58:00Z","2026-11-05T07:59:00Z","2026-11-05T14:50:00Z","2026-11-05T19:40:00Z"],
+    "2026-11-05T00:07:00Z","2026-11-05T23:57:00Z");
+  assert.deepEqual(sent,[]);
+  assert.equal(reads.length,3);
+});
+
+test("the watch follows Paris time in summer",async()=>{
+  // CEST, UTC+2: the 12:17 slot is 10:17 UTC and is checked at 14:07 UTC.
+  const {sent}=await throughTicks({...MAIL},["2027-07-04T17:05:00Z","2027-07-05T04:52:00Z"],"2027-07-05T00:07:00Z","2027-07-05T23:57:00Z");
+  assert.deepEqual(sent.map(email=>[email.tick,email.subject]),[
+    ["2027-07-05T14:07:00.000Z","CT Atlas alert: no map update since the 12:17 Paris slot"],
+    ["2027-07-05T20:07:00.000Z","CT Atlas alert: no map update since the 18:17 Paris slot"]
+  ]);
+});
+
+test("the watch reads the site even with the dispatcher off or without its token, and emails only when it can",async()=>{
+  const stale=["2026-11-04T17:58:00Z","2026-11-05T05:52:00Z"];
+  for(const env of [{...MAIL},{...MAIL,GITHUB_DISPATCH_TOKEN:TOKEN,SCHEDULE_DISPATCH_ENABLED:"false"},{...MAIL,SCHEDULE_DISPATCH_ENABLED:"true"}]){
+    const {sent}=await throughTicks(env,stale,"2026-11-05T15:07:00Z","2026-11-05T15:07:00Z");
+    assert.deepEqual(sent.map(email=>email.subject),["CT Atlas alert: no map update since the 12:17 Paris slot"],JSON.stringify(env));
+  }
+  const {sent,reads,logged}=await throughTicks({},stale,"2026-11-05T00:07:00Z","2026-11-05T23:57:00Z");
+  assert.deepEqual(sent,[]);
+  assert.equal(reads.length,3);
+  assert.ok(logged.includes("Map freshness watch: no map update since the 12:17 Paris slot"),logged.join("\n"));
+});
+
+test("the watch asks for a fresh manifest with 10 s to answer",async()=>{
+  const {value:{reads},asked}=await timeoutsAskedFor(()=>throughTicks({},["2026-11-04T17:58:00Z","2026-11-05T05:52:00Z"],
+    "2026-11-05T00:07:00Z","2026-11-05T23:57:00Z"));
+  assert.deepEqual(reads.map(read=>read.url),["05:17","11:17","17:17"].map(time=>
+    `https://ct-atlas.com/publication-manifest.json?watch=${at(`2026-11-05T${time}:00Z`)}`));
+  assert.deepEqual(asked,[10000,10000,10000]);
+  for(const read of reads){
+    assert.ok(read.init.signal instanceof AbortSignal);
+    assert.equal(read.init.method,undefined);
+  }
+});
+
+test("the watch falls back to last_updated, and a manifest it cannot read sends nothing and stops nothing",async()=>{
+  const {runScheduleDispatcher}=await dispatcherModule;
+  // 16:07 Paris: the 12:17 slot's check, and the last attempt of the 15:47 OFAC refresh.
+  const check=at("2026-11-05T15:07:00Z");
+  const stale=at("2026-11-05T05:52:00Z"),fresh=at("2026-11-05T12:40:00Z");
+  const timeout=()=>new DOMException("The operation was aborted due to timeout","TimeoutError");
+  for(const [name,site,emailed] of [
+    ["only last_updated, stale",()=>manifest(undefined,stale),1],
+    ["only last_updated, fresh",()=>manifest(undefined,fresh),0],
+    ["a 404",()=>json(404,{}),0],
+    ["not JSON",()=>new Response("<html>",{status:200}),0],
+    ["no map entry",()=>json(200,{version:1,files:{}}),0],
+    ["a network error",()=>new TypeError("network down"),0],
+    ["no answer",()=>timeout(),0]
+  ]){
+    const {calls,fetcher,emails}=world({site,github:call=>({status:call.method==="POST"?204:200})});
+    const {value,logged}=await quietly(()=>runScheduleDispatcher({...ON,...MAIL},check,fetcher));
+    assert.deepEqual(value.map(result=>`${result.slot} ${result.outcome}`),["refresh-sanctions.yml 47 15 * * * dispatched"],name);
+    assert.deepEqual(calls.map(callName),["refresh-sanctions.yml GET","refresh-sanctions.yml POST","manifest",...(emailed?["email"]:[])],name);
+    assert.equal(emails().length,emailed,name);
+    if(!emailed&&!name.includes("fresh"))assert.ok(logged.some(line=>line.startsWith("Map freshness watch failed")),name);
   }
 });

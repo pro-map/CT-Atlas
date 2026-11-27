@@ -13,6 +13,10 @@ import { sendOwnerEmail } from "./feedback.js";
 // list is the record of what has started, read before each dispatch.
 const GITHUB_REPOSITORY = "pro-map/CT-Atlas";
 const SCHEDULE_TIME_ZONE = "Europe/Paris";
+const USER_AGENT = "CT-Atlas-Schedule-Dispatcher/1.0";
+const SITE = "https://ct-atlas.com";
+// A map run publishes 45 to 130 minutes after its slot, and stops collecting at 150.
+const MAP_PUBLISH_GRACE_MINUTES = 180;
 // Cloudflare cron is UTC only, so the Worker wakes every ten minutes on the slots'
 // own minute and compares Paris wall-clock time: that follows daylight saving. Every
 // tick inside a slot's window tries again until the slot has started: three attempts
@@ -162,7 +166,7 @@ async function dispatchDueSlots(env, scheduledTime, fetcher) {
   const headers = {
     Accept: "application/vnd.github+json",
     Authorization: `Bearer ${token}`,
-    "User-Agent": "CT-Atlas-Schedule-Dispatcher/1.0",
+    "User-Agent": USER_AGENT,
     "X-GitHub-Api-Version": "2022-11-28"
   };
   for (const slot of dueSlots(scheduledTime)) {
@@ -187,11 +191,70 @@ async function dispatchDueSlots(env, scheduledTime, fetcher) {
   return { results, lost };
 }
 
+// The map slot whose publication this tick checks, or null. Only ticks at minute 7
+// check, once an hour, and only the first of them once a slot is three hours old: each
+// missed slot is reported once, and nothing is stored.
+function mapSlotToCheck(ms) {
+  if (new Date(ms).getUTCMinutes() !== 7) return null;
+  const now = parisMinuteOfDay(ms);
+  let newest = null;
+  for (const slot of SCHEDULE_SLOTS) {
+    if (slot.workflow !== "update-map.yml") continue;
+    // Before 09:17 the newest slot three hours old is yesterday's 18:17.
+    const since = (now - (slot.hour * 60 + slot.minute) + 1440) % 1440;
+    if (since >= MAP_PUBLISH_GRACE_MINUTES && (!newest || since < newest.since)) newest = { slot, since };
+  }
+  if (!newest || newest.since >= MAP_PUBLISH_GRACE_MINUTES + 60) return null;
+  return { ...newest.slot, startedAt: Math.floor(ms / 60000) * 60000 - newest.since * 60000 };
+}
+
+function missedMapEmail(slot, published, scheduledTime) {
+  const time = slotClock(slot);
+  return {
+    subject: `CT Atlas alert: no map update since the ${time} Paris slot`,
+    text: [
+      `${SITE} has published no map update since the ${time} Paris slot, over ${MAP_PUBLISH_GRACE_MINUTES / 60} hours ago.`,
+      "A normal run publishes within about two hours.",
+      "",
+      `Newest publication: ${parisDateTime(published)} Paris.`,
+      `Checked: ${parisDateTime(scheduledTime)} Paris.`,
+      "",
+      `No run titled "${slotTitle(slot)}" in GitHub Actions: it never started. Look for an alert from the dispatcher, at the Worker secret GITHUB_DISPATCH_TOKEN, or at GitHub's status.`,
+      "A red or still running one: the run itself failed or is stuck."
+    ].join("\n")
+  };
+}
+
+// It reads the site, not the dispatcher, so it also speaks up when the dispatcher is
+// switched off or has lost its token, and when a run started but published nothing.
+// Best effort: whatever fails here is only logged.
+async function watchMapFreshness(env, scheduledTime, fetcher) {
+  try {
+    const slot = mapSlotToCheck(scheduledTime);
+    if (!slot) return;
+    // A URL of its own, so that no cache can answer with an older manifest.
+    const response = await fetcher(`${SITE}/publication-manifest.json?watch=${slot.startedAt}`, {
+      headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS)
+    });
+    if (!response.ok) throw new Error(`the manifest answered ${response.status}`);
+    const map = (await response.json())?.files?.["events-map.json"] || {};
+    const published = Date.parse(map.collection_status_finalized_at || map.last_updated || "");
+    if (!Number.isFinite(published)) throw new Error("the manifest gives no publication time");
+    if (published >= slot.startedAt) return;
+    console.error(`Map freshness watch: no map update since the ${slotClock(slot)} Paris slot`);
+    await emailOwner(env, missedMapEmail(slot, published, scheduledTime), fetcher);
+  } catch (error) {
+    console.error(`Map freshness watch failed: ${errorName(error)}: ${String(error?.message).slice(0, 120)}`);
+  }
+}
+
 // Never logs the token, and a GitHub failure is retried on the next tick.
 async function runScheduleDispatcher(env, scheduledTime, fetcher = fetch) {
   const { results, lost } = await dispatchDueSlots(env, scheduledTime, fetcher);
-  // Only once every dispatch of this tick is done, so that no email can hold one up.
+  // Only once every dispatch of this tick is done, so that neither the emails nor the
+  // watch can hold one up.
   for (const { slot, reason } of lost) await emailOwner(env, lostSlotEmail(slot, reason, scheduledTime), fetcher);
+  await watchMapFreshness(env, scheduledTime, fetcher);
   return results;
 }
 
