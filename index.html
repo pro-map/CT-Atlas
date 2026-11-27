@@ -5752,7 +5752,10 @@ let databaseArchiveTotal = null;
 let databaseArchiveByKind = {};
 let databaseArchiveLoadedAt = 0;
 let databaseArchivePromise = null;
-const DATABASE_ARCHIVE_REFRESH_MS = 60 * 1000;
+// The archive total changes a few times a day (map runs, RadNuc runs, the
+// nightly sync). Asked every minute, it cost each open tab about 360 Worker
+// requests a day; a new publication asks for it at once (refreshMapPublication).
+const DATABASE_ARCHIVE_REFRESH_MS = 30 * 60 * 1000;
 
 
 let selectedDays = 7;
@@ -6768,6 +6771,9 @@ function refreshMapPublication(force = false) {
             if (!fallback || version !== mapDatabaseVersion) {
                 renderCollectionStatus(data);
                 applyMapDatabase(data);
+                // The map run behind a publication also updates the archive's
+                // count: ask for it now, not at the next half-hour.
+                refreshDatabaseArchiveTotal(true);
             }
             mapPublicationSignature = signature;
             clearMapRefreshBackoff();
@@ -12578,7 +12584,8 @@ function refreshDatabaseArchiveTotal(force = false) {
         .catch(() => {})
         .finally(() => {
             // An outage must not erase the last good archive count. The first
-            // failed request falls back to events alone and retries next minute.
+            // failed request falls back to events alone and retries at the next
+            // refresh, or with the next publication.
             if (databaseArchiveTotal === null) databaseArchiveTotal = 0;
             databaseArchiveLoadedAt = Date.now();
             databaseArchivePromise = null;
@@ -12875,7 +12882,9 @@ document.addEventListener("DOMContentLoaded", () => {
     };
     document.addEventListener("visibilitychange", refreshVisibleArchive);
     window.addEventListener("focus", refreshVisibleArchive);
-    setInterval(refreshVisibleArchive, DATABASE_ARCHIVE_REFRESH_MS);
+    // Every minute, for the publication check and the periods' clock. The
+    // archive total keeps its own 30 minutes (DATABASE_ARCHIVE_REFRESH_MS).
+    setInterval(refreshVisibleArchive, 60 * 1000);
 
     document.getElementById("databaseEventCardClose")?.addEventListener("click", closeDatabaseEventCard);
     document.getElementById("databaseEventCard")?.addEventListener("click", clickEvent => {

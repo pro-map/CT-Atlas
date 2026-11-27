@@ -166,6 +166,14 @@ test('the removed map controls are gone and nothing references them any more',()
   assert.ok(!html.includes('map-scope-note'));
 });
 
+// A constant of the page, evaluated from its source.
+const pageConstant=name=>{
+  const declaration=new RegExp(`const ${name} = ([^;]+);`).exec(html);
+  assert.ok(declaration,`${name} not found`);
+  return vm.runInNewContext(declaration[1]);
+};
+const ARCHIVE_REFRESH_MS=pageConstant('DATABASE_ARCHIVE_REFRESH_MS');
+
 function archiveCounter(fetch){
   const node={textContent:'',hidden:true};
   let now=100000;
@@ -174,7 +182,7 @@ function archiveCounter(fetch){
     Date:{now:()=>now},
     REPORT_GENERATOR_API_BASE:'https://worker',
     databaseEventTotal:4388,databaseArchiveTotal:null,databaseArchiveByKind:{},
-    databaseArchiveLoadedAt:0,databaseArchivePromise:null,DATABASE_ARCHIVE_REFRESH_MS:60000,
+    databaseArchiveLoadedAt:0,databaseArchivePromise:null,DATABASE_ARCHIVE_REFRESH_MS:ARCHIVE_REFRESH_MS,
     fetch
   });
   vm.runInContext(extract('refreshDatabaseArchiveTotal')+extract('renderDatabaseTotal'),c);
@@ -208,7 +216,7 @@ test('an open page refreshes an independent archive addition after the freshness
   await c.refreshDatabaseArchiveTotal();
   const before=node.textContent;
   total+=17;
-  advance(59999);
+  advance(ARCHIVE_REFRESH_MS-1);
   await c.refreshDatabaseArchiveTotal();
   assert.equal(node.textContent,before);
   assert.equal(calls,1,'recent stats reused');
@@ -217,6 +225,22 @@ test('an open page refreshes an independent archive addition after the freshness
   assert.equal(calls,2);
   assert.equal(node.textContent,(4388+8958).toLocaleString('en-GB'));
   assert.equal(c.databaseEventTotal,4388,'archive update leaves incident count unchanged');
+});
+
+test('an open tab asks for the archive total every 30 minutes, not on each minute tick',async()=>{
+  // It changes a few times a day; asked every minute, each visible tab sent about 360 requests a day.
+  assert.equal(ARCHIVE_REFRESH_MS,30*60*1000);
+  const tick=/setInterval\(refreshVisibleArchive, ([^)]+)\);/.exec(html);
+  assert.ok(tick,'the minute tick');
+  assert.equal(vm.runInNewContext(tick[1]),60*1000,'the publication check and the clock still run every minute');
+  let calls=0;
+  const {c,advance}=archiveCounter(async()=>{calls++;return archiveResponse(8958,17);});
+  await c.refreshDatabaseArchiveTotal();
+  for(let minute=1;minute<=120;minute++){
+    advance(60*1000);
+    await c.refreshDatabaseArchiveTotal();
+  }
+  assert.equal(calls,5,'two hours: at load, then every half-hour');
 });
 
 test('initial stats failure is throttled and recovers, while later failure keeps the last good count',async()=>{
@@ -232,11 +256,11 @@ test('initial stats failure is throttled and recovers, while later failure keeps
   assert.equal(node.textContent,(4388).toLocaleString('en-GB'));
   await c.refreshDatabaseArchiveTotal();
   assert.equal(calls,1,'failed initial request does not loop');
-  mode='ok';advance(60000);
+  mode='ok';advance(ARCHIVE_REFRESH_MS);
   await c.refreshDatabaseArchiveTotal();
   const lastGood=node.textContent;
   for(const failure of ['network-error','http-error','unavailable']){
-    mode=failure;advance(60000);
+    mode=failure;advance(ARCHIVE_REFRESH_MS);
     await c.refreshDatabaseArchiveTotal();
     assert.equal(node.textContent,lastGood);
     assert.match(node.title,/including 17 RadNuc/);

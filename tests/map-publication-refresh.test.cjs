@@ -19,7 +19,9 @@ const target=(version,hash='a')=>({last_updated:version,collection_status_finali
     record_count:1,sha256_canonical_json:hash.repeat(64),sha256_bytes:hash.repeat(64)});
 function harness(){
     let clock=1_000_000,publication=target(before),data=snapshot(after),loads=0,checks=0,applied=0,failure=false;
+    const archiveRefreshes=[];
     const c=vm.createContext({Promise,Date:{now:()=>clock},console:{warn(){}},
+        refreshDatabaseArchiveTotal:(force=false)=>{archiveRefreshes.push(force);return Promise.resolve();},
         document:{visibilityState:'visible'},window:{eventsDataSource:'events-map.json'},
         mapLoadFailed:false,mapRefreshFailures:0,mapRefreshRetryAt:0,mapRefreshFailedSignature:'',MAP_REFRESH_BACKOFF_MS:[300000,900000,3600000],
         mapDatabaseVersion:before,mapSnapshotStatusFinalizedAt:before,mapSnapshotBytesHash:'a'.repeat(64),mapInitialLoadComplete:true,
@@ -33,7 +35,7 @@ function harness(){
     });
     vm.runInContext(extract('mapPublicationMatches')+extract('deferMapRefresh')+extract('clearMapRefreshBackoff')+extract('refreshMapPublication'),c);
     return {c,advance(minutes=1){clock+=minutes*60000;},publish(value){publication=value;},dataset(value){data=value;},fail(value){failure=value;},
-        counts:()=>({loads,checks,applied})};
+        counts:()=>({loads,checks,applied}),archiveRefreshes};
 }
 test('unchanged publication polls a tiny manifest without downloading the map again',async()=>{
     const h=harness();await h.c.refreshMapPublication();
@@ -46,6 +48,21 @@ test('a new publication refreshes the loaded map exactly once',async()=>{
     await Promise.all([h.c.refreshMapPublication(),h.c.refreshMapPublication()]);
     assert.deepEqual(h.counts(),{loads:1,checks:2,applied:1});assert.equal(h.c.mapDatabaseVersion,after);
     h.advance();await h.c.refreshMapPublication();assert.equal(h.counts().loads,1);
+});
+test('a new publication asks for the archive total at once; an unchanged or unusable one does not',async()=>{
+    // The total is otherwise asked every 30 minutes, and the map run behind a publication changes it.
+    const h=harness();await h.c.refreshMapPublication();
+    h.advance();await h.c.refreshMapPublication();
+    assert.deepEqual(h.archiveRefreshes,[],'nothing new published');
+    h.publish(target(after,'b'));h.dataset(snapshot(before));h.advance();
+    await h.c.refreshMapPublication();
+    assert.deepEqual(h.archiveRefreshes,[],'a download that does not match the manifest is not applied');
+    h.dataset(snapshot(after));h.advance(5);
+    await h.c.refreshMapPublication();
+    assert.equal(h.counts().applied,1);
+    assert.deepEqual(h.archiveRefreshes,[true]);
+    h.advance();await h.c.refreshMapPublication();
+    assert.deepEqual(h.archiveRefreshes,[true],'once per publication');
 });
 test('out-of-sync and failed publications preserve the previous data and retry later',async()=>{
     const h=harness();await h.c.refreshMapPublication();h.publish(target(after,'b'));h.dataset(snapshot(before));h.advance();
