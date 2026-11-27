@@ -35,7 +35,8 @@ OVERFLOW_DAY_BUDGET=max(0,int(os.getenv("AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET
 # (selection, incident consolidation, the trend brief): the geolocation and the
 # commit steps still need their time within the step's 240 min.
 OVERFLOW_DEADLINE_MINUTES=float(os.getenv("AI_SELECTION_OVERFLOW_DEADLINE_MINUTES","200") or 200)
-# The wait before the recent lane's second pass after a temporary failure.
+# The wait before the recent lane's second pass after temporary failures stopped
+# the lane; one that went on after a skipped batch waits a minute at most.
 RECENT_RETRY_WAIT_SECONDS=max(0.0,float(os.getenv("AI_SELECTION_RECENT_RETRY_WAIT_SECONDS","900") or 900))
 PROCESS_START=time.monotonic()
 PACIFIC=ZoneInfo("America/Los_Angeles")
