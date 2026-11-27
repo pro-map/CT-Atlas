@@ -4,9 +4,43 @@ const { createHash } = require("node:crypto");
 const workerPromise = import("../tools/mirror-worker.mjs").then(module => module.default);
 const hash = bytes => createHash("sha256").update(bytes).digest("hex");
 
+// Workers' FixedLengthStream, which Node lacks: an identity stream of an exact byte count
+// that errors on a byte too many or too few, as on the platform. The real proof is
+// tools/check_mirror_encodings.py against the deployed mirror. Each one made is kept, so
+// that a test can see which stream a body went through.
+const made = [];
+globalThis.FixedLengthStream = class FixedLengthStream extends TransformStream {
+  constructor(expectedLength) {
+    let seen = 0;
+    super({
+      transform(chunk, controller) {
+        seen += chunk.byteLength;
+        if (seen > expectedLength) throw new TypeError("Attempt to write too many bytes through a FixedLengthStream.");
+        controller.enqueue(chunk);
+      },
+      flush() {
+        if (seen !== expectedLength) throw new TypeError("FixedLengthStream did not see all expected bytes before close().");
+      },
+    });
+    this.expectedLength = expectedLength;
+    made.push(this);
+  }
+};
+
+// The platform gives every request a context; waitUntil keeps the Worker running.
+function context() {
+  const waited = [];
+  return { waited, waitUntil(promise) { waited.push(promise); } };
+}
+
+async function call(request, env, ctx = context()) {
+  return (await workerPromise).fetch(request, env, ctx);
+}
+
 // The same naming as tools/compact_mirror_json.py: '<stem>-shards.json' lists
 // '_events/<stem>-<sha16>-<index>.bin' (events.json keeps events-shards.json).
-function fixture(bytes, chunkSize = 7, filename = "events.json") {
+// With lengths, each chunk carries its Content-Length, as the platform's assets do.
+function fixture(bytes, chunkSize = 7, filename = "events.json", { lengths = false } = {}) {
   const stem = filename.replace(/\.json$/, "");
   const manifest = { format: "ct-atlas-byte-shards-v1", filename,
     size_bytes: bytes.length, sha256: hash(bytes), parts: [] };
@@ -24,7 +58,8 @@ function fixture(bytes, chunkSize = 7, filename = "events.json") {
     requests.push(request);
     if (path === `/${stem}-shards.json`) return Response.json(manifest);
     if (!files.has(path)) return new Response("Missing", { status: 404 });
-    return new Response(request.method === "HEAD" ? null : files.get(path));
+    const headers = lengths ? { "Content-Length": String(Buffer.byteLength(files.get(path))) } : {};
+    return new Response(request.method === "HEAD" ? null : files.get(path), { headers });
   } } };
   return { env, files, manifest, requests };
 }
@@ -32,12 +67,62 @@ function fixture(bytes, chunkSize = 7, filename = "events.json") {
 test("chunked full dataset is byte exact across UTF-8 and JSON token boundaries", async () => {
   const bytes = Buffer.from('{"events":[{"id":"a","title":"عربي 中文 😀","summary":"a  b\\nline"}],"n":1.2300e+04}\n');
   const { env, requests, manifest } = fixture(bytes);
-  const response = await (await workerPromise).fetch(new Request("https://mirror.test/events.json?integrity=123"), env);
+  const response = await call(new Request("https://mirror.test/events.json?integrity=123"), env);
   assert.equal(response.status, 200);
   assert.match(response.headers.get("Content-Type"), /application\/json/);
   assert.equal(response.headers.get("Content-Length"), String(bytes.length));
   assert.deepEqual(Buffer.from(await response.arrayBuffer()), bytes);
   assert.equal(requests.filter(req => new URL(req.url).pathname.startsWith("/_events/")).length, manifest.parts.length);
+});
+
+test("the chunks are piped into one fixed-length body, which waitUntil keeps running", async () => {
+  // The pull() pump ran JavaScript for every read, and cut 7 of 15 live downloads short.
+  const bytes = Buffer.from('{"events":[{"id":"a","title":"عربي 中文 😀"},{"id":"b"}],"n":1.2300e+04}\n');
+  const { env } = fixture(bytes);
+  const ctx = context();
+  made.length = 0;
+  const response = await call(new Request("https://mirror.test/events.json"), env, ctx);
+  assert.equal(made.length, 1);
+  assert.equal(made[0].expectedLength, bytes.length);
+  assert.equal(response.body, made[0].readable, "the body is the FixedLengthStream itself, not a stream pumped in JavaScript");
+  assert.equal(ctx.waited.length, 1);
+  assert.deepEqual(Buffer.from(await response.arrayBuffer()), bytes);
+  assert.equal(await ctx.waited[0], undefined);
+});
+
+test("a chunk whose length disagrees with its manifest is refused before any of its bytes are sent", async () => {
+  const bytes = Buffer.from('{"events":[{"id":"a"},{"id":"b"}]}\n');
+  const { env, manifest } = fixture(bytes, 7, "events.json", { lengths: true });
+  // The total still matches, so only the chunk's own Content-Length can tell.
+  manifest.parts[1].size_bytes += 1;
+  manifest.parts[2].size_bytes -= 1;
+  const ctx = context();
+  const response = await call(new Request("https://mirror.test/events.json"), env, ctx);
+  assert.equal(response.status, 200);
+  const received = [];
+  await assert.rejects((async () => { for await (const chunk of response.body) received.push(chunk); })());
+  assert.deepEqual(Buffer.concat(received), bytes.subarray(0, 7), "only the first chunk, which matched, was sent");
+  assert.equal(await ctx.waited[0], undefined);
+});
+
+test("a first chunk whose length disagrees with its manifest is an explicit uncacheable failure", async () => {
+  const { env, manifest } = fixture(Buffer.from('{"events":[{"id":"a"}]}\n'), 7, "events.json", { lengths: true });
+  manifest.parts[0].size_bytes += 1;
+  manifest.parts[1].size_bytes -= 1;
+  const response = await call(new Request("https://mirror.test/events.json"), env);
+  assert.equal(response.status, 503);
+  assert.equal(response.headers.get("Cache-Control"), "no-store");
+});
+
+test("a client that stops reading ends the piping instead of leaving it waiting", async () => {
+  const { env } = fixture(Buffer.alloc(64, 97), 16);
+  const ctx = context();
+  const response = await call(new Request("https://mirror.test/events.json"), env, ctx);
+  const reader = response.body.getReader();
+  assert.equal((await reader.read()).value.byteLength, 16);
+  await reader.cancel(new Error("the client went away"));
+  assert.equal(ctx.waited.length, 1);
+  assert.equal(await ctx.waited[0], undefined, "the piping ends, so waitUntil lets the Worker go");
 });
 
 test("small publication files and unrelated assets retain ordinary asset handling", async () => {
@@ -47,10 +132,9 @@ test("small publication files and unrelated assets retain ordinary asset handlin
   files.set("/events.json", "{\"events\":[]}");
   files.set("/events-map.json", "map asset");
   files.set("/index.html", "page");
-  const worker = await workerPromise;
-  assert.equal(await (await worker.fetch(new Request("https://mirror.test/events.json"), env)).text(), '{"events":[]}');
-  assert.equal(await (await worker.fetch(new Request("https://mirror.test/events-map.json"), env)).text(), "map asset");
-  assert.equal(await (await worker.fetch(new Request("https://mirror.test/index.html"), env)).text(), "page");
+  assert.equal(await (await call(new Request("https://mirror.test/events.json"), env)).text(), '{"events":[]}');
+  assert.equal(await (await call(new Request("https://mirror.test/events-map.json"), env)).text(), "map asset");
+  assert.equal(await (await call(new Request("https://mirror.test/index.html"), env)).text(), "page");
   assert.equal(requests.length, 3);
 });
 
@@ -60,7 +144,7 @@ test("every publication file over the 25 MiB asset cap is streamed whole at its 
   const bytes = Buffer.alloc(25 * 1024 * 1024 + 4096, "عربي 中文 😀 ");
   for (const filename of ["events.json", "events-lite.json", "events-map.json"]) {
     const { env, requests, manifest } = fixture(bytes, 8 * 1024 * 1024, filename);
-    const response = await (await workerPromise).fetch(new Request(`https://mirror.test/${filename}?v=1`), env);
+    const response = await call(new Request(`https://mirror.test/${filename}?v=1`), env);
     assert.equal(response.status, 200, filename);
     assert.equal(response.headers.get("Content-Length"), String(bytes.length));
     assert.ok(Buffer.from(await response.arrayBuffer()).equals(bytes), filename);
@@ -76,7 +160,7 @@ test("a manifest or chunk named for another publication file is refused", async 
     const { env, manifest, requests } = fixture(Buffer.from('{"events":[]}'), 7, "events-lite.json");
     if (fault === "filename") manifest.filename = "events.json";
     else manifest.parts[0].path = manifest.parts[0].path.replace("_events/events-lite-", "_events/events-");
-    const response = await (await workerPromise).fetch(new Request("https://mirror.test/events-lite.json"), env);
+    const response = await call(new Request("https://mirror.test/events-lite.json"), env);
     assert.equal(response.status, 503, fault);
     assert.equal(requests.length, 2, "No chunk may be requested for an invalid manifest");
   }
@@ -85,7 +169,7 @@ test("a manifest or chunk named for another publication file is refused", async 
 test("HEAD reports full size without reading data chunks", async () => {
   const bytes = Buffer.from('{"events":[]}');
   const { env, requests } = fixture(bytes);
-  const response = await (await workerPromise).fetch(new Request("https://mirror.test/events.json", { method: "HEAD" }), env);
+  const response = await call(new Request("https://mirror.test/events.json", { method: "HEAD" }), env);
   assert.equal(response.status, 200);
   assert.equal(response.headers.get("Content-Length"), String(bytes.length));
   assert.equal(await response.text(), "");
@@ -95,7 +179,7 @@ test("HEAD reports full size without reading data chunks", async () => {
 test("outer conditional/range headers are not applied to individual chunks", async () => {
   const bytes = Buffer.from('{"events":[]}');
   const { env, requests } = fixture(bytes);
-  const response = await (await workerPromise).fetch(new Request("https://mirror.test/events.json", {
+  const response = await call(new Request("https://mirror.test/events.json", {
     headers: { Range: "bytes=2-4", "If-None-Match": '"old"' }
   }), env);
   assert.equal(response.status, 200);
@@ -108,7 +192,7 @@ test("outer conditional/range headers are not applied to individual chunks", asy
 
 test("matching ETag avoids downloading chunk bodies", async () => {
   const { env, requests, manifest } = fixture(Buffer.from('{"events":[]}'));
-  const response = await (await workerPromise).fetch(new Request("https://mirror.test/events.json", {
+  const response = await call(new Request("https://mirror.test/events.json", {
     headers: { "If-None-Match": `"sha256-${manifest.sha256}"` }
   }), env);
   assert.equal(response.status, 304);
@@ -120,7 +204,7 @@ test("the weak ETag a browser got from Cloudflare also answers 304", async () =>
   // and events-map.json reach this chunked path around 30 Dec.
   for (const filename of ["events.json", "events-lite.json", "events-map.json"]) {
     const { env, requests, manifest } = fixture(Buffer.from('{"events":[]}'), 7, filename);
-    const response = await (await workerPromise).fetch(new Request(`https://mirror.test/${filename}`, {
+    const response = await call(new Request(`https://mirror.test/${filename}`, {
       headers: { "If-None-Match": `W/"sha256-${manifest.sha256}"` }
     }), env);
     assert.equal(response.status, 304, filename);
@@ -128,7 +212,7 @@ test("the weak ETag a browser got from Cloudflare also answers 304", async () =>
     assert.equal(requests.length, 2, "No chunk may be read for a 304");
   }
   const { env } = fixture(Buffer.from('{"events":[]}'));
-  const stale = await (await workerPromise).fetch(new Request("https://mirror.test/events.json", {
+  const stale = await call(new Request("https://mirror.test/events.json", {
     headers: { "If-None-Match": 'W/"sha256-old"' }
   }), env);
   assert.equal(stale.status, 200);
@@ -137,7 +221,7 @@ test("the weak ETag a browser got from Cloudflare also answers 304", async () =>
 test("missing first chunk returns an explicit uncacheable failure", async () => {
   const { env, files, manifest } = fixture(Buffer.from('{"events":[]}'));
   files.delete("/" + manifest.parts[0].path);
-  const response = await (await workerPromise).fetch(new Request("https://mirror.test/events.json"), env);
+  const response = await call(new Request("https://mirror.test/events.json"), env);
   assert.equal(response.status, 503);
   assert.equal(response.headers.get("Cache-Control"), "no-store");
 });
@@ -148,7 +232,7 @@ test("a missing or truncated later chunk aborts the response body", async () => 
     const path = "/" + manifest.parts[1].path;
     if (fault === "missing") files.delete(path);
     else files.set(path, Buffer.alloc(fault === "short" ? 1 : 20, 32));
-    const response = await (await workerPromise).fetch(new Request("https://mirror.test/events.json"), env);
+    const response = await call(new Request("https://mirror.test/events.json"), env);
     await assert.rejects(response.arrayBuffer());
   }
 });
@@ -158,7 +242,7 @@ test("invalid shard paths and lengths cannot become asset requests", async () =>
     const { env, manifest, requests } = fixture(Buffer.from('{"events":[]}'));
     if (fault === "path") manifest.parts[0].path = "../secret";
     else manifest.size_bytes += 1;
-    const response = await (await workerPromise).fetch(new Request("https://mirror.test/events.json"), env);
+    const response = await call(new Request("https://mirror.test/events.json"), env);
     assert.equal(response.status, 503);
     assert.equal(requests.length, 2);
   }
@@ -167,7 +251,7 @@ test("invalid shard paths and lengths cannot become asset requests", async () =>
 test("publication dataset routes are read only", async () => {
   for (const filename of ["events.json", "events-lite.json", "events-map.json"]) {
     const { env, requests } = fixture(Buffer.from('{"events":[]}'), 7, filename);
-    const response = await (await workerPromise).fetch(new Request(`https://mirror.test/${filename}`, { method: "POST" }), env);
+    const response = await call(new Request(`https://mirror.test/${filename}`, { method: "POST" }), env);
     assert.equal(response.status, 405, filename);
     assert.equal(response.headers.get("Allow"), "GET, HEAD");
     assert.equal(requests.length, 0);
