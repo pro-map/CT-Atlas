@@ -87,6 +87,22 @@ test("answers that are not failures are unchanged: a preflight, an unknown path,
   assert.deepEqual(await expired.json(),{error:"Session expired."});
 });
 
+// ---------------------------------------------------------------- /health
+
+test("/health says the dispatcher is configured only when it can start a run: token set and switch on",async()=>{
+  const {default:app}=await entry;
+  const gate={idFromName:name=>name,get:()=>({fetch:async()=>Response.json({ok:true,checked_at:null,providers:{}})})};
+  const health=async extra=>{
+    const response=await app.fetch(request("GET","/health"),{ALLOWED_ORIGIN:ORIGIN,AUTH_USERS_JSON:ROSTER,REPORT_GATE:gate,...extra},ctx);
+    assert.equal(response.status,200);
+    return (await response.json()).schedule_dispatcher_configured;
+  };
+  assert.equal(await health({GITHUB_DISPATCH_TOKEN:"invented-value",SCHEDULE_DISPATCH_ENABLED:"true"}),true);
+  assert.equal(await health({GITHUB_DISPATCH_TOKEN:"invented-value",SCHEDULE_DISPATCH_ENABLED:"false"}),false,"switched off");
+  assert.equal(await health({GITHUB_DISPATCH_TOKEN:"invented-value"}),false,"switch missing");
+  assert.equal(await health({SCHEDULE_DISPATCH_ENABLED:"true"}),false,"no token");
+});
+
 // ---------------------------------------------------------------- the Crypto page's session check
 
 // The real crypto.js in a vm with a fake DOM; only its session check runs.
