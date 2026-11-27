@@ -495,8 +495,8 @@ class LivePublicationTests(unittest.TestCase):
         self.assertEqual(self.problems("2026-11-05T06:47:00+00:00"), [])
 
     def test_the_longest_normal_gap_is_not_an_alarm(self):
-        # The Worker starts the runs on time since 26 Nov: the overnight gap was 12.0 h,
-        # and a slower morning run adds a little.
+        # The Worker starts the runs on time since 26 Nov: 12.0 h overnight, a little more
+        # after a slow morning run. Here 12.5 h.
         self.assertEqual(self.problems("2026-11-05T12:06:00+00:00"), [])
 
     def test_a_repair_does_not_silence_the_frozen_map_alarm(self):
@@ -506,8 +506,8 @@ class LivePublicationTests(unittest.TestCase):
         self.assertTrue(any("the map was last updated 17.0 h ago" in problem for problem in found), found)
 
     def test_a_frozen_map_turns_the_run_red(self):
-        # The overnight gap and one missed run. Under the 26 h of GitHub's schedule this
-        # stayed green for another working day.
+        # 17 h is longer than any normal gap: a run was missed. With the 26 h set for
+        # GitHub's late schedule this stayed green for 9 more hours.
         found = self.problems("2026-11-05T16:36:00+00:00")
         self.assertEqual(len(found), 1)
         self.assertIn("the map was last updated 17.0 h ago", found[0])
@@ -540,9 +540,9 @@ class LivePublicationTests(unittest.TestCase):
         self.assertEqual(audit.records_24h(self.site(self.MAIN, events=arrived)["map"]), 29)
 
     def test_the_count_is_not_measured_from_now(self):
-        # The run of 26 Nov 17:18, published 18:06, and the next at 06:06. A smoke run just
-        # before it finds 24 h back from now without the morning the last run collected:
-        # here every record of a healthy map.
+        # The run of 26 Nov 17:18, published at 18:06, and the next, published at 06:06. A
+        # smoke run just before the second, counting 24 h back from now, misses what the
+        # first collected from before 06:00 on 26 Nov: here every record of a healthy map.
         main = self.site(self.MAIN, updated="2026-11-26T18:06:00+00:00", attempt="2026-11-26T17:18:00+00:00",
                          created="2026-11-26T18:09:00+00:00", events=self.records(83, "2026-11-26T05:00:00+00:00"))
         mirror = self.site(self.MIRROR, created="2026-11-26T18:10:00+00:00")
