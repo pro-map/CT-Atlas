@@ -6,11 +6,17 @@ import { sendOwnerEmail } from "./feedback.js";
 //
 // SCHEDULE_SLOTS is the only timetable: the workflows below have no `schedule:`
 // trigger of their own, or every slot would run twice. Inert unless BOTH are
-// present: the secret GITHUB_DISPATCH_TOKEN (a fine-grained token limited to
-// Actions: read and write on this repository) and the variable
-// SCHEDULE_DISPATCH_ENABLED="true". Without them no timed run starts at all; the
-// live smoke test then fails once the map is 26 hours old. Stateless: GitHub's run
-// list is the record of what has started, read before each dispatch.
+// present: the secret GITHUB_DISPATCH_TOKEN and the variable
+// SCHEDULE_DISPATCH_ENABLED="true". The token in use is a classic personal access
+// token with the repo scope and no expiry; a fine-grained one limited to Actions:
+// read and write on this repository is all it needs. Without them no timed run
+// starts at all. Stateless: GitHub's run list is the record of what has started,
+// read before each dispatch.
+//
+// The owner gets an email (RESEND_API_KEY and FEEDBACK_TO_EMAIL, as for feedback)
+// when a slot's last attempt fails, and when a map slot has published nothing three
+// hours on, whatever the cause. Both come after the tick's dispatches and can neither
+// delay nor stop one. The live smoke test's map-age check stays as a slower backstop.
 const GITHUB_REPOSITORY = "pro-map/CT-Atlas";
 const SCHEDULE_TIME_ZONE = "Europe/Paris";
 const USER_AGENT = "CT-Atlas-Schedule-Dispatcher/1.0";
@@ -30,13 +36,15 @@ const REQUEST_TIMEOUT_MS = 10000;
 // from 08:00 to 20:00, so the night's news is on the map before 8:00 and no daytime
 // update is more than six hours old. All three fall in one Gemini quota day (it
 // resets at 09:00 Paris), which is why each run may spend a third of it.
-// A GitHub outage of up to 80 minutes no longer costs the 12:17 or 18:17 update. The
-// 06:17 slot keeps the usual window: a run started any later could still be spending
-// its third when the quota day ends (08:00 Paris for a few weeks around the clock
-// changes), and the next day's 06:17 run would find that third gone.
-// RadNuc runs at 10:27 and 16:27, so both spend its 40 calls in one quota day. The
-// 16:27 run, even from its last attempt and with its 30-minute limit, has committed
-// before the 18:17 map run checks out main: the map then publishes RadNuc's new row
+//
+// The 12:17 and 18:17 slots are retried for 80 minutes, so a GitHub outage of an hour
+// no longer costs the update. The 06:17 slot is not: a run started later could still
+// be spending its third when the quota day ends (08:00 Paris for a few weeks around
+// the clock changes), and the next day's 06:17 run would find that third gone.
+//
+// RadNuc runs at 10:27 and 16:27, so both spend its 40 calls in one quota day. Even
+// from its last attempt and with its 30-minute limit, the 16:27 run has committed
+// before the 18:17 map run checks out main: the map publishes RadNuc's new row
 // itself, and no second commit and deploy follows the map's.
 const retriedLonger = slot => ({ ...slot, windowMinutes: DAYTIME_MAP_WINDOW_MINUTES });
 const SCHEDULE_SLOTS = Object.freeze([
