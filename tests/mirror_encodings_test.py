@@ -1,5 +1,5 @@
 """The compressed-download check of the mirror's chunked files, against a mirror on this
-machine.
+machine, and the mirror workflow step that runs it.
 
 No network: the fake mirror listens on 127.0.0.1, and curl downloads from it."""
 import contextlib
@@ -8,9 +8,12 @@ import hashlib
 import http.server
 import io
 import json
+import re
 import shutil
+import subprocess
 import sys
 import tempfile
+import textwrap
 import threading
 import unittest
 import urllib.parse
@@ -285,7 +288,63 @@ class CheckerSetupTests(unittest.TestCase):
         self.assertEqual((checker.DOWNLOADS, checker.ENCODINGS), (5, ("gzip", "br", "identity")))
 
 
+class MirrorWorkflowGateTests(unittest.TestCase):
+    """After each deploy that staged a file as chunks, the mirror workflow downloads the
+    chunked files as browsers do; the verify step before it asks for identity only."""
+    SOURCE = (ROOT / ".github/workflows/deploy-cloudflare-mirror.yml").read_text(encoding="utf-8")
+    NAME = "Check compressed downloads of the chunked files"
+    COMMAND = ('python3 tools/check_mirror_encodings.py --url "https://ct-atlas-mirror.fairpeace.workers.dev" '
+               '--expected _pages_mirror/publication-manifest.json')
 
+    def steps(self):
+        return re.split(r"(?m)^      - (?=name: )", self.SOURCE)[1:]
+
+    def step(self):
+        found = [text for text in self.steps() if text.startswith(f"name: {self.NAME}\n")]
+        self.assertEqual(len(found), 1, self.NAME)
+        return found[0]
+
+    def script(self):
+        """The run: | block, as the runner's bash receives it."""
+        lines = []
+        for line in self.step().split("        run: |\n", 1)[1].splitlines():
+            if line.strip() and not line.startswith("          "):
+                break
+            lines.append(line)
+        return textwrap.dedent("\n".join(lines)) + "\n"
+
+    def test_the_check_follows_the_verify_step_on_its_condition_and_can_turn_the_run_red(self):
+        names = [text.split("\n", 1)[0][len("name: "):].strip() for text in self.steps()]
+        self.assertEqual(names[names.index("Verify the data actually served by the mirror") + 1], self.NAME)
+        step = self.step()
+        self.assertIn("        if: steps.cloudflare.outputs.configured == 'true' && steps.current.outputs.skip != 'true'\n",
+                      step)
+        self.assertIn("        shell: bash\n", step)
+        self.assertNotIn("continue-on-error", step)
+        self.assertIn(self.COMMAND, step)
+
+    def test_a_change_to_the_check_runs_the_workflow(self):
+        self.assertIn('      - "tools/check_mirror_encodings.py"\n', self.SOURCE)
+
+    @unittest.skipIf(shutil.which("bash") is None, "bash is not installed")
+    def test_it_runs_only_when_the_deploy_staged_a_file_as_chunks_and_fails_with_the_check(self):
+        def run(staged, answer):
+            with tempfile.TemporaryDirectory() as folder:
+                staging = Path(folder, "_pages_mirror")
+                staging.mkdir()
+                for name in staged:
+                    (staging / name).write_text("{}", encoding="utf-8")
+                stub = f'python3() {{ echo "ran: python3 $*"; return {answer}; }}\n'
+                return subprocess.run([shutil.which("bash"), "-eo", "pipefail", "-c", stub + self.script()],
+                                      cwd=folder, capture_output=True, text=True, check=False)
+
+        whole = run(["events.json", "events-lite.json", "events-map.json"], 0)
+        self.assertEqual((whole.returncode, whole.stdout.strip()),
+                         (0, "No publication file is staged as chunks; nothing to check."), whole.stderr)
+        chunked = run(["events-shards.json", "events-lite.json", "events-map.json"], 0)
+        self.assertEqual((chunked.returncode, chunked.stdout.strip()), (0, "ran: " + self.COMMAND.replace('"', "")))
+        failed = run(["events-shards.json", "events-lite-shards.json"], 1)
+        self.assertEqual(failed.returncode, 1, "a failed check turns the run red")
 
 
 if __name__ == "__main__":

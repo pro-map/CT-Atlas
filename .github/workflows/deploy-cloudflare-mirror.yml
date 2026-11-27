@@ -15,6 +15,7 @@ on:
       - "tools/deploy_mirror.sh"
       - "tools/compact_mirror_json.py"
       - "tools/mirror-worker.mjs"
+      - "tools/check_mirror_encodings.py"
       - "tools/daily_publication_audit.py"
       - "daily_reliability.py"
       - "retired_categories.py"
@@ -98,6 +99,21 @@ jobs:
       - name: Verify the data actually served by the mirror
         if: steps.cloudflare.outputs.configured == 'true' && steps.current.outputs.skip != 'true'
         run: python3 tools/daily_publication_audit.py verify --url "https://ct-atlas-mirror.fairpeace.workers.dev" --expected _pages_mirror/publication-manifest.json --output publication-receipt-mirror.json
+      - name: Check compressed downloads of the chunked files
+        if: steps.cloudflare.outputs.configured == 'true' && steps.current.outputs.skip != 'true'
+        timeout-minutes: 20
+        shell: bash
+        run: |
+          # The verify step above asks for identity only. Browsers ask for compression,
+          # and a file the Worker streams from chunks then has no Content-Length, so a cut
+          # body ends like a whole one: on 27 Nov 2026, 7 of 15 downloads of events.json
+          # were cut, all with HTTP 200. Download each chunked file as browsers do, 5 times
+          # with each encoding, and compare every byte with the manifest just deployed.
+          if compgen -G "_pages_mirror/*-shards.json" > /dev/null; then
+            python3 tools/check_mirror_encodings.py --url "https://ct-atlas-mirror.fairpeace.workers.dev" --expected _pages_mirror/publication-manifest.json
+          else
+            echo "No publication file is staged as chunks; nothing to check."
+          fi
       - name: Retain mirror publication proof
         if: always()
         uses: actions/upload-artifact@v6
