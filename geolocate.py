@@ -882,6 +882,54 @@ class GeminiCallCapError(GeminiQuotaError):
     """This run's AI_GEO_MAX_CALLS_PER_RUN Gemini requests are spent."""
 
 
+class GeminiReserveError(GeminiTransientError):
+    """Another request for this batch would take one kept for a later batch."""
+
+
+class BatchRequests:
+    """
+    The requests one primary batch has sent.
+
+    Its first request always goes, within the run's cap. Any other one (a
+    retry, the fallback, a split half) goes only while it leaves a request
+    for each batch still to come, so one failing batch can no longer leave
+    the batches after it without a single request.
+    """
+
+    def __init__(
+        self,
+        later_batches=0,
+    ):
+        self.later_batches = later_batches
+        self.sent = 0
+
+    def reserve_reached(
+        self,
+    ):
+        return (
+            self.sent > 0
+            and
+            self.later_batches > 0
+            and
+            GEMINI_REQUESTS_SENT + self.later_batches
+            >= MAX_CALLS_PER_RUN
+        )
+
+    def reserve_error(
+        self,
+    ):
+        left = max(
+            0,
+            MAX_CALLS_PER_RUN - GEMINI_REQUESTS_SENT,
+        )
+
+        return GeminiReserveError(
+            "No other request for this batch: the run's last "
+            f"{left} request(s) are kept for the "
+            f"{self.later_batches} batch(es) after it."
+        )
+
+
 def extract_gemini_text(
     response_json
 ):
@@ -990,6 +1038,7 @@ def call_gemini_batch(
     instructions_override=None,
     model_override=None,
     model_attempts=MODEL_ATTEMPTS,
+    batch_requests=None,
 ):
     """
     Run one Gemini interaction.
@@ -1000,6 +1049,8 @@ def call_gemini_batch(
     `incomplete` is surfaced as GeminiIncompleteError so the caller can
     recursively split the batch.
     A spent per-run request cap is surfaced as GeminiCallCapError.
+    A request that would take one kept for a later batch (batch_requests)
+    is not sent: GeminiReserveError.
     """
 
     global GEMINI_REQUESTS_SENT
@@ -1121,7 +1172,20 @@ def call_gemini_batch(
                 "(AI_GEO_MAX_CALLS_PER_RUN) reached."
             )
 
+        # Any request after the batch's first leaves one for each later
+        # batch. A retry is checked after its wait: after a 429, the next
+        # batch then does not meet the same per-minute limit at once.
+        if (
+            batch_requests is not None
+            and
+            batch_requests.reserve_reached()
+        ):
+            raise batch_requests.reserve_error()
+
         GEMINI_REQUESTS_SENT += 1
+
+        if batch_requests is not None:
+            batch_requests.sent += 1
 
         try:
             response = requests.post(
@@ -1368,6 +1432,7 @@ def process_batch_resilient(
     model_override=None,
     depth=0,
     model_attempts=MODEL_ATTEMPTS,
+    batch_requests=None,
 ):
     """
     Process an event batch without ever failing the whole workflow merely
@@ -1380,7 +1445,9 @@ def process_batch_resilient(
       singleton still incomplete -> leave that one unlocated for next run.
 
     Quota and temporary service errors are re-raised so main() can checkpoint
-    all completed work and exit cleanly.
+    all completed work and exit cleanly. When the reserve for later batches
+    (batch_requests) stops a split half, the answers already in hand are
+    returned and the rest stays pending.
     """
 
     try:
@@ -1392,6 +1459,8 @@ def process_batch_resilient(
                 model_override,
             model_attempts=
                 model_attempts,
+            batch_requests=
+                batch_requests,
         )
 
     except GeminiIncompleteError as error:
@@ -1438,40 +1507,44 @@ def process_batch_resilient(
             f"{len(left)} + {len(right)}."
         )
 
-        left_results = process_batch_resilient(
+        results = []
+
+        for half in (
             left,
-            instructions_override=
-                instructions_override,
-            model_override=
-                model_override,
-            depth=
-                depth + 1,
-            model_attempts=
-                model_attempts,
-        )
-
-        right_results = process_batch_resilient(
             right,
-            instructions_override=
-                instructions_override,
-            model_override=
-                model_override,
-            depth=
-                depth + 1,
-            model_attempts=
-                model_attempts,
-        )
+        ):
+            try:
+                results += process_batch_resilient(
+                    half,
+                    instructions_override=
+                        instructions_override,
+                    model_override=
+                        model_override,
+                    depth=
+                        depth + 1,
+                    model_attempts=
+                        model_attempts,
+                    batch_requests=
+                        batch_requests,
+                )
 
-        return (
-            left_results
-            +
-            right_results
-        )
+            except GeminiReserveError as error:
+                if not results:
+                    raise
+
+                print(
+                    f"   {error} The unanswered events stay pending."
+                )
+
+                break
+
+        return results
 
 
 def process_batch_with_fallback(
     batch,
     model,
+    later_batches=0,
 ):
     """
     Answer one primary batch despite a temporary failure of its model.
@@ -1482,12 +1555,20 @@ def process_batch_with_fallback(
     gets MODEL_ATTEMPTS requests of its own. A failed primary keeps the rest
     of the run on the fallback: each further try of it would spend a request
     of the run's cap.
+
+    later_batches is the number of batches still to come in this run: no
+    retry, fallback request or split half takes the request kept for each
+    of them (BatchRequests).
     """
 
     can_fall_back = bool(
         GEMINI_FALLBACK_MODEL
         and
         model != GEMINI_FALLBACK_MODEL
+    )
+
+    batch_requests = BatchRequests(
+        later_batches
     )
 
     try:
@@ -1498,9 +1579,18 @@ def process_batch_with_fallback(
                     model,
                 model_attempts=
                     1 if can_fall_back else MODEL_ATTEMPTS,
+                batch_requests=
+                    batch_requests,
             ),
             model,
         )
+
+    except GeminiReserveError as error:
+        print(
+            f"   {error}"
+        )
+
+        return None, model
 
     except GeminiTransientError as error:
         print(
@@ -1509,6 +1599,15 @@ def process_batch_with_fallback(
 
         if not can_fall_back:
             return None, model
+
+    # The failed primary is not tried again in this run, even when the
+    # reserve leaves this batch without a fallback request.
+    if batch_requests.reserve_reached():
+        print(
+            f"   {batch_requests.reserve_error()}"
+        )
+
+        return None, GEMINI_FALLBACK_MODEL
 
     print(
         f"   Trying this batch on {GEMINI_FALLBACK_MODEL}."
@@ -1522,9 +1621,18 @@ def process_batch_with_fallback(
                     GEMINI_FALLBACK_MODEL,
                 model_attempts=
                     MODEL_ATTEMPTS,
+                batch_requests=
+                    batch_requests,
             ),
             GEMINI_FALLBACK_MODEL,
         )
+
+    except GeminiReserveError as error:
+        print(
+            f"   {error}"
+        )
+
+        return None, GEMINI_FALLBACK_MODEL
 
     except GeminiTransientError as error:
         print(
@@ -2832,6 +2940,8 @@ def main():
                 results, batch_model = process_batch_with_fallback(
                     batch,
                     batch_model,
+                    later_batches=
+                        total_batches - batch_number,
                 )
 
             except GeminiQuotaError as error:

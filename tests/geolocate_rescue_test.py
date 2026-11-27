@@ -165,6 +165,19 @@ class DailyQuotaTests(unittest.TestCase):
         self.assertEqual(geolocate.MODEL_ATTEMPTS, 2)
         self.assertEqual(geolocate.REQUEST_ATTEMPTS, 5, "still the most one call may send")
 
+    def test_a_429_wait_is_kept_when_the_reserve_stops_the_retry(self):
+        # The next batch must not meet the same per-minute limit at once.
+        response = mock.Mock(status_code=429, headers={"Retry-After": "30"}, text="per minute")
+        with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "test"}), \
+             mock.patch.object(geolocate, "MAX_CALLS_PER_RUN", 3), \
+             mock.patch.object(geolocate.requests, "post", return_value=response) as post, \
+             mock.patch.object(geolocate.time, "sleep") as sleep:
+            with self.assertRaises(geolocate.GeminiReserveError):
+                geolocate.call_gemini_batch([payload(1)], model_override="model-a",
+                                            batch_requests=geolocate.BatchRequests(later_batches=2))
+        self.assertEqual(post.call_count, 1)
+        sleep.assert_called_once_with(30)
+
     def test_the_default_cap_is_twelve_requests_a_run(self):
         # Normal runs need 2-7; a forced refresh (about 330) spreads over runs.
         self.assertEqual(geolocate.MAX_CALLS_PER_RUN, 12)
@@ -175,6 +188,14 @@ def gemini_reply(results):
     return mock.Mock(status_code=200, headers={}, text="", json=lambda: {
         "status": "completed",
         "steps": [{"type": "model_output", "content": [{"type": "text", "text": text}]}]})
+
+
+def incomplete_reply():
+    return mock.Mock(status_code=200, headers={}, text="", json=lambda: {"status": "incomplete"})
+
+
+def request_ids(body):
+    return [item["event_id"] for item in json.loads(body["input"].split("\n\n", 1)[1])["events"]]
 
 
 def country_answers(body, country="CO", confidence=0.9):
@@ -300,25 +321,30 @@ class TemporaryFailureTests(unittest.TestCase):
 
     PRIMARY, FALLBACK = "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"
 
-    def run_main(self, events, *, failing, fallback=FALLBACK, cap=12):
+    def run_main(self, events, *, failing=lambda model, n: False, fallback=FALLBACK, cap=12,
+                 batch_size=1, incomplete=lambda ids: False):
         directory = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, directory, True)
         path = os.path.join(directory, "events.json")
         with open(path, "w", encoding="utf-8") as handle:
             json.dump({"events": events}, handle)
         sent = []
+        self.requested = []
 
         def post(url, headers=None, json=None, timeout=None):
             sent.append(json["model"])
+            self.requested.append(request_ids(json))
             if failing(json["model"], len(sent)):
                 return mock.Mock(status_code=503, headers={}, text="unavailable")
+            if incomplete(self.requested[-1]):
+                return incomplete_reply()
             return gemini_reply(country_answers(json))
 
         with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "test"}), \
              mock.patch.object(geolocate, "INPUT_FILE", path), \
              mock.patch.object(geolocate, "OUTPUT_FILE", path), \
              mock.patch.object(geolocate, "FORCE_AI", False), \
-             mock.patch.object(geolocate, "BATCH_SIZE", 1), \
+             mock.patch.object(geolocate, "BATCH_SIZE", batch_size), \
              mock.patch.object(geolocate, "MAX_CALLS_PER_RUN", cap), \
              mock.patch.object(geolocate, "GEMINI_REQUESTS_SENT", 0), \
              mock.patch.object(geolocate, "GEMINI_MODEL", self.PRIMARY), \
@@ -369,6 +395,33 @@ class TemporaryFailureTests(unittest.TestCase):
         # The first batch: one primary and two fallback requests; then two each.
         self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 8)
         self.assertTrue(all(event["ai_geo_complete"] is False for event in saved.values()))
+
+    def test_with_six_batches_and_twelve_requests_every_batch_gets_one(self):
+        # A batch that keeps coming back incomplete is split again and again:
+        # its halves may not take the requests the five batches after it need.
+        first = {f"new{n}" for n in range(8)}
+        saved, sent = self.run_main(self.events(48), batch_size=8,
+                                    incomplete=lambda ids: bool(first & set(ids)))
+        self.assertEqual(len(sent), 12)
+        for start in range(8, 48, 8):
+            batch = {f"new{n}" for n in range(start, start + 8)}
+            self.assertEqual(sum(1 for ids in self.requested if batch & set(ids)), 1)
+            for event_id in batch:
+                self.assertIs(saved[event_id]["ai_geo_complete"], True)
+        for event_id in first:
+            self.assertIs(saved[event_id]["ai_geo_complete"], False, "it stays pending for the next run")
+
+    def test_a_fallback_retry_leaves_a_request_for_every_later_batch(self):
+        # Eleven batches and twelve requests: after the primary's 503, the
+        # fallback's own 503 is not retried, as that would take the last
+        # batch's request.
+        saved, sent = self.run_main(self.events(11),
+                                    failing=lambda model, n: model == self.PRIMARY or n == 2)
+        self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 11)
+        self.assertEqual([ids for ids in self.requested[2:]], [[f"new{n}"] for n in range(1, 11)])
+        self.assertIs(saved["new0"]["ai_geo_complete"], False, "it stays pending for the next run")
+        for n in range(1, 11):
+            self.assertIs(saved[f"new{n}"]["ai_geo_complete"], True)
 
     def test_the_fallback_is_answered_like_the_flash_lite_primary(self):
         bodies = []
