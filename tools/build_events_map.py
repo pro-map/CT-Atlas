@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""Build events-map.json: the map's own data -- only real and foiled attacks, in
-the events-lite field set -- plus a small summary of the whole database.
+"""Build events-map.json: the map's own data -- the attacks (executed attacks,
+attempted attacks and disrupted plots) of any date in `events`, the other records
+of the last RECENT_DAYS in `recent_events` -- plus a small summary of the whole
+database.
 
-Why: the map shows attacks only (executed attacks, attempted attacks and
-disrupted plots). Downloading the full events-lite.json (every category) to
-display a fifth of it was most of the map's weight; the full data is still
-loaded, on demand, by the Database section.
+Why: the map draws from this file alone and parses it on every load. The
+Database panel, its exports, the Report Generator and Custom Intelligence load
+events-lite.json, on demand. So the rows here leave out events-lite.json's own
+list and, on top of it, the fields that only those readers use
+(tools/events-map-excluded-fields.json). The second list is applied once
+validate() has checked the full rows, and tests/events-map-fields.test.cjs
+proves that no code handling the map's events reads a field on it.
 
 Legacy records that predate the incident model have no primary_event_type; for
 those the "Attacks" category stands in, since it groups executed, attempted and
@@ -13,20 +18,19 @@ foiled attacks the same way.
 
 The map shows one point per attack incident (attack_points.py). The other
 attack records of an incident are stamped attack_update and travel with
-recent_events, as non-attacks: the map never draws them, but the header's
-casualty counts and the Key Developments still reach them. Reports held for
-corroboration are stamped too and stay out of this file, so nothing here counts
-them; a Key Development citing one still links to it. A point on a capital or a
-region is drawn on its incident's city when attack_points.sibling_locations
+recent_events, as non-attacks: the map never draws them, but a Database row
+still finds its record and its flag here. Reports held for corroboration are
+stamped too and stay out of this file, so nothing here counts them; one that a
+development of the Situation brief cites stays, flagged. A point on a capital or
+a region is drawn on its incident's city when attack_points.sibling_locations
 finds one: location_from_record names the record that lent it, and events.json
 keeps its own location.
 
-recent_events carries the last RECENT_DAYS of every OTHER category: the map
-draws them when "Show on map" asks for all events or one of those categories
-(its periods are 24h, 7 days, 30 days, 90 days and 180 days), the header's terrorists killed/captured
-counts come from counter-terrorism and arrest reports, and the 24h Key
-Developments link to events of any category -- all without downloading the
-whole database.
+recent_events carries the last RECENT_DAYS of every OTHER category, and the
+records the Situation brief's developments cite, whatever their date: the map
+draws them when "Show on map" asks for all events (the default) or one of those
+categories, over its periods of 24 hours, 7 days, 30 days and 4 months -- all
+without downloading the whole database.
 
 The retired Judicial collection never enters either event array or the
 database summary, even when publishing a pre-migration source snapshot.
@@ -58,9 +62,11 @@ from attack_points import (  # noqa: E402
 )
 from retired_categories import active_event, is_retired_judicial_event  # noqa: E402
 FORMAT = "events-map-v1"
-# The map's longest period (180 days) plus a day of slack: the site is
-# republished at least twice a day. Also covers the header's casualty window
-# (yesterday's full Paris day).
+# The database keeps 180 days (RETENTION_DAYS in collector.py), plus a day of
+# slack: the site is republished at least twice a day. The map's longest period
+# is 4 months. index.html falls back to the larger events-lite.json when this
+# window is shorter than its MAP_RECENT_EVENT_DAYS, so the two change in the
+# same deploy (tests/build_events_map_test.py checks that they agree).
 RECENT_DAYS = 181
 
 _spec = importlib.util.spec_from_file_location("build_events_lite", Path(__file__).resolve().parent / "build_events_lite.py")
