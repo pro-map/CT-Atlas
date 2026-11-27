@@ -126,12 +126,12 @@ async function fetchRadnucBackground(env, filters, now) {
   // article saved today can have been published yesterday. Both date labels
   // are exposed so the UI can distinguish them.
   // Each query names its RadNuc date index (tools/sync_background_corpus.py).
-  // D1 keeps no statistics, so SQLite otherwise picks the plain index on kind
-  // and reads every RadNuc row three times a refresh: 6,222 rows read on
-  // 27 Nov 2026 for a 7-day list, 678 with the hints, for the same rows. A
-  // missing index makes D1 refuse the query ("no such index"), and the list
-  // then says the archive is unavailable. kind stays a literal: a bound value
-  // would not match the indexes' WHERE clause.
+  // The archive has no statistics (ANALYZE never ran), so SQLite otherwise
+  // picks the plain index on kind and reads every RadNuc row three times a
+  // refresh: 6,222 rows read on 27 Nov 2026 for a 7-day list, 678 with the
+  // hints, for the same rows. A missing index makes D1 refuse the query ("no
+  // such index"), and the list then says the archive is unavailable. kind
+  // stays a literal: a bound value would not match the indexes' WHERE clause.
   const countSql = `SELECT
     (SELECT COUNT(*) FROM background_articles INDEXED BY idx_radnuc_background_published
       WHERE ${BACKGROUND_SCOPE_SQL} AND ${periodSql}) AS total,

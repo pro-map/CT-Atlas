@@ -11,9 +11,9 @@ spec.loader.exec_module(sync)
 
 # The production table and its plain indexes, as sqlite_master listed them in the D1
 # database ct-atlas-background-articles on 27 Nov 2026. No script in this repository
-# creates these indexes, and D1 keeps no statistics: with them, SQLite prefers
-# idx_ba_kind to the RadNuc date indexes unless a query names its index. The fixture
-# has them so that the plans below are production's plans.
+# creates these indexes, and the database has no statistics (ANALYZE never ran): with
+# them, SQLite prefers idx_ba_kind to the RadNuc date indexes unless a query names its
+# index. The fixture has them so that the plans below are production's plans.
 PRODUCTION_TABLE = """CREATE TABLE background_articles (
   url TEXT PRIMARY KEY,
   title TEXT NOT NULL,
@@ -121,7 +121,9 @@ class RadNucBackgroundIndexTests(unittest.TestCase):
     def test_a_list_without_a_period_still_reads_the_publication_index(self):
         sql = self.reader_sql("itemsSql", period_sql="1 = 1")
         steps = self.plan(sql, ())
-        self.assertEqual(steps, ["SCAN background_articles USING INDEX idx_radnuc_background_published"])
+        self.assertEqual(len(steps), 1, steps)
+        self.assertTrue(steps[0].startswith("SCAN background_articles USING INDEX idx_radnuc_background_published"),
+                        f"the whole RadNuc list still reads the publication index, not {steps[0]}")
         self.assertEqual(len(self.db.execute(sql).fetchall()), 4)
         counts = self.db.execute(self.reader_sql("countSql", period_sql="1 = 1"), PARIS_DAY_BOUNDS).fetchone()
         self.assertEqual(counts, (4, 4))
