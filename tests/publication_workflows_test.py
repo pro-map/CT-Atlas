@@ -413,8 +413,8 @@ class DispatcherHeartbeatTests(unittest.TestCase):
         self.assertRegex(source, r"const slotTitle = slot => `Slot \$\{", "the title the check looks for")
         default = int(re.search(r"(?m)^const DISPATCH_WINDOW_MINUTES = (\d+);", source)[1])
         slots = []
-        for workflow, hour, minute, rest in re.findall(
-                r'(?m)^[ \t]*\{ workflow: "([^"]+)", hour: (\d+), minute: (\d+)(.*)$', source):
+        for hour, minute, rest in re.findall(
+                r'(?m)^[ \t]*\{ workflow: "[^"]+", hour: (\d+), minute: (\d+)(.*)$', source):
             late = re.search(r"windowMinutes: (\d+)", rest)
             slots.append((int(hour), int(minute), int(late[1]) if late else default))
         self.assertGreaterEqual(len(slots), 10)

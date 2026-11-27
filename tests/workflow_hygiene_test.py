@@ -528,8 +528,8 @@ class BackgroundCorpusSyncTests(unittest.TestCase):
 
     def test_a_push_only_plans_the_d1_deletions(self):
         # A merged dedup or sync rule deleted stored articles at once (up to 20,000 a
-        # run) before anyone saw a plan. A timed run, a slot input and no cleanup
-        # choice, applies them; a manual run chooses.
+        # run) before anyone saw a plan. A timed run sends only its slot, so GitHub
+        # fills in the default cleanup and it applies them; a manual run chooses.
         self.assertIn("push", events(read("sync-background-corpus.yml")))
         self.assertEqual(self.cleanup(**{"github.event_name": "push"}), "plan")
         self.assertEqual(self.cleanup(**{"github.event_name": "workflow_dispatch", "inputs.cleanup": "apply",
