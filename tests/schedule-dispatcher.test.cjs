@@ -141,6 +141,20 @@ test("a manual run with another title does not count as the slot; a cancelled on
   assert.equal(posts(calls).length,1);
 });
 
+test("past its first 29 minutes, a map slot whose run was cancelled is left alone",async()=>{
+  // 12:17 Paris, CET. The later ticks are there for a dispatch that never reached GitHub,
+  // not to undo a cancellation: a run cancelled at 12:50 stays cancelled.
+  const cancelled=[{display_title:"Slot 17 12 * * *",conclusion:"cancelled"}];
+  for(const [tick,outcome] of [["2026-11-05T11:37:00Z","dispatched"],["2026-11-05T11:57:00Z","already_started"],["2026-11-05T12:37:00Z","already_started"]]){
+    const {calls,fetcher}=github(cancelled);
+    assert.deepEqual(plain(await runScheduleDispatcher(ON,at(tick),fetcher)),[{slot:"update-map.yml 17 12 * * *",outcome}],tick);
+    assert.equal(posts(calls).length,outcome==="dispatched"?1:0,tick);
+  }
+  const {calls,fetcher}=github();
+  assert.equal((await runScheduleDispatcher(ON,at("2026-11-05T12:37:00Z"),fetcher))[0].outcome,"dispatched","no run at all is still started late");
+  assert.equal(posts(calls).length,1);
+});
+
 test("GitHub failures neither throw nor POST blind, and never print the token",async()=>{
   logged.length=0;
   for(const options of [{listStatus:503},{listStatus:401},{postStatus:401},{postStatus:422},{postStatus:500}]){

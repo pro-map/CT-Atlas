@@ -99,7 +99,10 @@ function dueSlots(ms) {
     const elapsed = now - (slot.hour * 60 + slot.minute);
     if (elapsed < 0 || elapsed > windowMinutes) return [];
     // On the last tick no later one falls inside the window: a failure now loses the slot.
-    return [{ ...slot, startedAt: minuteStart - elapsed * 60000, lastTick: elapsed + TICK_MINUTES > windowMinutes }];
+    return [{
+      ...slot, startedAt: minuteStart - elapsed * 60000,
+      late: elapsed > DISPATCH_WINDOW_MINUTES, lastTick: elapsed + TICK_MINUTES > windowMinutes
+    }];
   });
 }
 
@@ -115,7 +118,11 @@ async function slotAlreadyStarted(slot, headers, fetcher) {
   const response = await fetcher(url, { headers, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
   if (!response.ok) throw githubError("run list", response.status);
   const payload = await response.json();
-  return (payload.workflow_runs || []).some(run => run.display_title === slotTitle(slot) && run.conclusion !== "cancelled");
+  // In the first 29 minutes a cancelled run does not count, as it never did. The later
+  // ticks of a long window are only for a dispatch that never reached GitHub: there any
+  // run of the slot counts, so a run someone cancelled is not started again.
+  return (payload.workflow_runs || []).some(run =>
+    run.display_title === slotTitle(slot) && (slot.late || run.conclusion !== "cancelled"));
 }
 
 async function dispatchSlot(slot, headers, fetcher) {
