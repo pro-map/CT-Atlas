@@ -21,7 +21,7 @@ EXTRA_ALLOWED_ORIGINS = "https://ct-atlas-mirror.fairpeace.workers.dev,https://p
 # timed runs: without the secret, no collection runs. The token in use is a classic
 # personal access token (repo scope, no expiry). The dispatcher emails the owner when a
 # slot's last attempt fails and when a map slot has published nothing for 3 hours, with
-# the feedback secrets RESEND_API_KEY and FEEDBACK_TO_EMAIL; without them it sends nothing.
+# the feedback settings RESEND_API_KEY and FEEDBACK_TO_EMAIL; without them it sends nothing.
 SCHEDULE_DISPATCH_ENABLED = "true"
 
 [[durable_objects.bindings]]
