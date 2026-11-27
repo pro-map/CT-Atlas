@@ -506,7 +506,11 @@ class StarvedRunTests(unittest.TestCase):
         refresh = read("refresh-daily-status.yml")
         self.assertIn('workflows: ["Daily CT Intelligence Map Update"]', refresh)
         self.assertIn("types: [completed]", refresh, "it runs after any conclusion, red included")
-        self.assertIn('[ "$TRIGGER_CONCLUSION" != "success" ]', refresh, "and then republishes main")
+        # It republishes main when the red run's own deploy is missing, and stays green
+        # without a deploy when the run published before its health job failed: the
+        # mirror follows that green refresh either way.
+        self.assertIn('[ "$TRIGGER_CONCLUSION" != "success" ]', refresh)
+        self.assertIn("daily_publication_audit.py served-revision --url https://ct-atlas.com", refresh)
         mirror = read("deploy-cloudflare-mirror.yml")
         self.assertIn('- "Refresh daily collection status"', mirror)
 

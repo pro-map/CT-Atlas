@@ -1,9 +1,14 @@
 """Which runs republish the site, and that every Pages publisher reaches the mirror.
 
-Offline text checks of the workflow files (no YAML dependency, no network).
+Offline text checks of the workflow files (no YAML dependency, no network). Some
+steps' shell scripts also run here, with stubs in place of the network.
 """
 import fnmatch
+import os
 import re
+import subprocess
+import tempfile
+import textwrap
 import unittest
 from pathlib import Path
 
@@ -56,6 +61,22 @@ def step(source, name):
 def step_if(text):
     match = re.search(r"(?m)^        if: (.+)$", text)
     return match[1].strip() if match else ""
+
+
+def run_script(text):
+    """A step's run: | block, as the runner's bash receives it."""
+    lines = []
+    for line in text.split("        run: |\n", 1)[1].splitlines():
+        if line.strip() and not line.startswith("          "):
+            break
+        lines.append(line)
+    return textwrap.dedent("\n".join(lines)) + "\n"
+
+
+def runner_bash(script, env):
+    """bash as GitHub runs a step: -e and pipefail on."""
+    return subprocess.run(["bash", "--noprofile", "--norc", "-eo", "pipefail", "-c", script],
+                          capture_output=True, text=True, check=False, env={**os.environ, **env})
 
 
 def deploys_pages(source):
@@ -181,7 +202,8 @@ class StatusRefreshPublicationTests(unittest.TestCase):
         decision = step(source, "Decide whether GitHub Pages needs this refresh")
         self.assertIn("id: publish", decision)
         for condition in ('CHANGED: ${{ steps.commit.outputs.changed }}', '[ "$CHANGED" = "true" ]',
-                          '[ "$EVENT" = "workflow_dispatch" ]', '[ "$TRIGGER_CONCLUSION" != "success" ]'):
+                          '[ "$EVENT" = "workflow_dispatch" ]', '[ "$TRIGGER_CONCLUSION" != "success" ]',
+                          "daily_publication_audit.py served-revision --url https://ct-atlas.com"):
             self.assertIn(condition, decision)
         for name in ("Configure GitHub Pages", "Build active map and Database data", "Upload website",
                      "Deploy GitHub Pages", "Verify the data actually served by GitHub Pages",
@@ -197,6 +219,69 @@ class StatusRefreshPublicationTests(unittest.TestCase):
         verify = step(source, "Verify the data actually served by GitHub Pages")
         self.assertIn('tools/daily_publication_audit.py verify --url "${{ steps.deployment.outputs.page_url }}" '
                       '--expected publication-manifest.json', verify)
+
+
+class StatusRefreshDecisionTests(unittest.TestCase):
+    """The decision step's own script. Stubs answer for the revision ct-atlas.com
+    serves and for main's, and record each time the script asks the site."""
+    MAIN = "a" * 40
+
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.output = Path(folder.name) / "github-output.txt"
+        self.asked = Path(folder.name) / "asked.txt"
+
+    def decide(self, *, served, event="workflow_run", conclusion="failure", changed=""):
+        """Whether the step sets pages=true, and what it asked the audit tool."""
+        for path in (self.output, self.asked):
+            path.write_text("", encoding="utf-8")
+        # served=None: the audit tool fails before it prints anything.
+        answer = "return 1" if served is None else f"echo '{served}'"
+        stubs = (f'python3() {{ echo "$*" >> "{self.asked.as_posix()}"; {answer}; }}\n'
+                 f'git() {{ if [ "$*" = "rev-parse HEAD" ]; then echo {self.MAIN}; fi; }}\n')
+        script = run_script(step(read(REFRESH), "Decide whether GitHub Pages needs this refresh"))
+        result = runner_bash(stubs + script, {"GITHUB_OUTPUT": self.output.as_posix(), "EVENT": event,
+                                              "TRIGGER_CONCLUSION": conclusion, "CHANGED": changed})
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        return "pages=true\n" in self.output.read_text(encoding="utf-8"), self.asked.read_text(encoding="utf-8")
+
+    def test_a_red_run_that_already_published_main_is_not_redeployed(self):
+        # 25 Nov: run 45525549840 deployed, then went red in its health job. The
+        # refresh redeployed the same revision, lost the Pages artifact race, and the
+        # mirror, which follows only green runs, skipped both for 19 hours.
+        for conclusion in ("failure", "cancelled", "timed_out"):
+            with self.subTest(conclusion=conclusion):
+                pages, asked = self.decide(served=self.MAIN, conclusion=conclusion)
+                self.assertFalse(pages)
+                self.assertEqual(asked, "tools/daily_publication_audit.py served-revision --url https://ct-atlas.com\n")
+
+    def test_a_red_run_whose_deploy_is_missing_is_still_republished(self):
+        cases = {"the site serves an older revision": "b" * 40, "the manifest cannot be read": "",
+                 "the check itself fails": None}
+        for name, served in cases.items():
+            with self.subTest(case=name):
+                pages, asked = self.decide(served=served)
+                self.assertTrue(pages)
+                self.assertIn("served-revision", asked)
+
+    def test_a_new_status_or_a_manual_run_publishes_without_asking_the_site(self):
+        cases = {"a new status after a green run": {"changed": "true", "conclusion": "success"},
+                 "a new status after a red run": {"changed": "true"},
+                 "a manual run": {"event": "workflow_dispatch", "conclusion": ""}}
+        for name, case in cases.items():
+            with self.subTest(case=name):
+                pages, asked = self.decide(served=self.MAIN, **case)
+                self.assertTrue(pages)
+                self.assertEqual(asked, "")
+
+    def test_nothing_new_after_a_green_run_or_a_push_neither_asks_nor_publishes(self):
+        for name, case in {"a green map update": {"conclusion": "success"},
+                           "a push": {"event": "push", "conclusion": ""}}.items():
+            with self.subTest(case=name):
+                pages, asked = self.decide(served="b" * 40, **case)
+                self.assertFalse(pages)
+                self.assertEqual(asked, "", "no fetch and no deploy where none happened before")
 
 
 class DeliberateShrinkTests(unittest.TestCase):
