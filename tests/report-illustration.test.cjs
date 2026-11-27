@@ -27,7 +27,7 @@ function harness({routes={},gate={},users=["analyst"]}={}){
     cleanText,console:{warn(){},error(){},log(){}},
     URL,Set,Map,Number,String,Array,Object,RegExp,JSON,Promise,Date,Math,
     TextDecoder,TextEncoder,Uint8Array,Headers,Response,crypto:globalThis.crypto,
-    encodeURIComponent,decodeURIComponent,setTimeout,
+    encodeURIComponent,decodeURIComponent,setTimeout,AbortSignal,
     fetch:async(url,init={})=>{
       fetched.push({url:String(url),init});
       const key=Object.keys(routes).find(prefix=>String(url).startsWith(prefix));

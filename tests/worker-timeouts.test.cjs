@@ -153,3 +153,69 @@ test('an exchange attribution that never answers is cut at 60 s an attempt',asyn
     assert.ok(result.elapsed<=3*60000+10000,`it ended after ${result.elapsed} ms`);
   });
 });
+
+// ---------------------------------------------------------------- articles and pictures
+
+// source-preview.js and report-illustration.js in one sandbox, as the Worker links them.
+function previewSandbox(fetch,clock){
+  const context=vm.createContext({
+    fetch,AbortSignal:clock.AbortSignal,setTimeout,Date,URL,Headers,Response,TextDecoder,TextEncoder,Uint8Array,
+    crypto:globalThis.crypto,encodeURIComponent,decodeURIComponent,console:{log(){},warn(){},error(){}},
+    cleanText:(value,max=10000)=>String(value??'').replace(/\s+/g,' ').trim().slice(0,max),
+    corsHeaders:()=>({}),jsonResponse:(body,status=200)=>new Response(JSON.stringify(body),{status}),
+    gateCall:async()=>new Response('{}'),normalizeUsername:value=>String(value||''),isAllowedUser:()=>true
+  });
+  vm.runInContext(strip(fs.readFileSync('cloudflare-worker/source-preview.js','utf8')),context);
+  vm.runInContext(strip(fs.readFileSync('cloudflare-worker/report-illustration.js','utf8')),context);
+  return context;
+}
+
+test('an article or picture that never answers fails after 10 s a hop',async()=>{
+  await onMockedClock(async clock=>{
+    const calls=[];
+    const sandbox=previewSandbox(stalledFetch(calls),clock);
+    const stalled=await settleWithin(sandbox.fetchSafe('https://outlet.test/story'),60000);
+    assert.ok(stalled.settled,'the fetch ended');
+    assert.equal(stalled.error?.name,'TimeoutError');
+    assert.ok(stalled.elapsed<=10000,`it ended after ${stalled.elapsed} ms`);
+    assert.deepEqual(clock.asked,[10000]);
+    // The picture search reads that as an article without a picture.
+    const image=await settleWithin(sandbox.fetchArticleImage('https://outlet.test/story'),60000);
+    assert.ok(image.settled&&image.value===null&&image.elapsed<=10000);
+  });
+});
+
+test('each redirect hop gets its own 10 s, and a caller\'s own signal replaces them',async()=>{
+  await onMockedClock(async clock=>{
+    const calls=[];
+    const stalled=stalledFetch(calls);
+    const moved=new Response(null,{status:302,headers:{Location:'https://outlet.test/moved'}});
+    const sandbox=previewSandbox((url,init)=>calls.length?stalled(url,init):(calls.push(String(url)),Promise.resolve(moved)),clock);
+    const result=await settleWithin(sandbox.fetchSafe('https://outlet.test/story'),60000);
+    assert.equal(result.error?.name,'TimeoutError');
+    assert.deepEqual(calls,['https://outlet.test/story','https://outlet.test/moved']);
+    assert.deepEqual(clock.asked,[10000,10000]);
+    assert.ok(result.elapsed<=10000,`it ended after ${result.elapsed} ms`);
+
+    const own=new AbortController();
+    const pending=sandbox.fetchSafe('https://outlet.test/other',{signal:own.signal});
+    own.abort(new Error('the caller gave up'));
+    await assert.rejects(pending,/the caller gave up/);
+    assert.deepEqual(clock.asked,[10000,10000],'no timeout of its own beside the caller\'s signal');
+  });
+});
+
+test('one stalled outlet cannot hold up the rest of its batch',async()=>{
+  await onMockedClock(async clock=>{
+    const sandbox=previewSandbox(stalledFetch([]),clock);
+    const candidates=['S01','S02','S03'].map((id,index)=>({id,citations:3-index,url:`https://outlet${index}.test/story`}));
+    // The most cited article never finishes; the other two have photos.
+    const inspect=candidate=>candidate.id==='S01'?new Promise(()=>{}):
+      Promise.resolve({candidate,image:{url:`https://cdn.test/${candidate.id}.jpg`,width:1200,height:700}});
+    const result=await settleWithin(sandbox.findIllustration(candidates,inspect),120000);
+    assert.ok(result.settled,'the batch ended');
+    assert.ok(result.elapsed<=20000,`it ended after ${result.elapsed} ms`);
+    assert.equal(result.value.candidate.id,'S02');
+    assert.deepEqual(clock.asked,[20000,20000,20000]);
+  });
+});
