@@ -268,10 +268,13 @@ def moment(value):
 def records_24h(document):
     """Records of the 24 h before the last collection run. Not before now: late in a long
     gap that window holds hours no run has reached yet, and a healthy map looks starved.
-    Not before last_updated either: a repair moves it without collecting anything."""
+    Not before last_updated either: a repair moves it without collecting anything.
+    A record counts by its article or by its arrival (added_at), as in the map's periods:
+    a late arrival is news to the reader, and a run that finds only those is not starved."""
     since = moment(document['collection_status']['last_attempt_at']) - timedelta(hours=24)
-    dates = [published_at(event) for event in document['events'] + document['recent_events']]
-    return sum(1 for when in dates if when and when >= since)
+    def recent(event):
+        return any(when and when >= since for when in (published_at(event), moment(event.get('added_at'))))
+    return sum(1 for event in document['events'] + document['recent_events'] if recent(event))
 
 
 def live_problems(main, mirror, now):

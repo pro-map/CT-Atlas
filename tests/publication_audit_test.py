@@ -470,6 +470,16 @@ class LivePublicationTests(unittest.TestCase):
         self.assertEqual(self.problems("2026-11-05T06:47:00+00:00", self.site(self.MAIN, events=recent + older)), [])
         self.assertEqual(len(self.problems("2026-11-05T06:47:00+00:00", self.site(self.MAIN, events=recent[1:] + older))), 1)
 
+    def test_a_late_arrival_counts_in_the_24_h_it_reached_the_map(self):
+        # Since 26 Nov the map's periods count a record by its article OR by its arrival
+        # (added_at): a quarter of the attacks arrive more than a day after their article.
+        old = "2026-11-01T12:00:00+00:00"
+        arrived = [dict(event, added_at="2026-11-04T22:52:00+00:00") for event in self.records(30, old)]
+        self.assertEqual(self.problems("2026-11-05T06:47:00+00:00", self.site(self.MAIN, events=arrived)), [])
+        # An arrival before the window counts no more than an old article.
+        arrived[0]["added_at"] = "2026-11-02T12:00:00+00:00"
+        self.assertEqual(audit.records_24h(self.site(self.MAIN, events=arrived)["map"]), 29)
+
     def test_the_count_is_not_measured_from_now(self):
         # The run of 26 Nov 17:18, published 18:06, and the next at 06:06. A smoke run just
         # before it finds 24 h back from now without the morning the last run collected:
