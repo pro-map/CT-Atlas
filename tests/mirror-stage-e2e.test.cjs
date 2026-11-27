@@ -371,7 +371,7 @@ const AUDIT = [
 
 // ---------------------------------------------------------------- the rehearsal
 
-let tmp, staging, workerFile, assets, server, base;
+let tmp, staging, workerFile, assets, server, base, deployOutput;
 const expected = {};
 const manifests = {};
 
@@ -408,6 +408,7 @@ before(async () => {
   ]);
   assert.equal(deploy.status, 0, deploy.stderr || deploy.stdout);
   for (const build of builds) assert.equal(build.status, 0, build.stderr);
+  deployOutput = deploy.stdout;
 
   staging = path.join(tree, "_pages_mirror");
   expected["events.json"] = { ...database, document: JSON.parse(fs.readFileSync(path.join(tree, "events.json"), "utf8")) };
@@ -522,6 +523,16 @@ test("each chunked file reaches a browser through one fixed-length pipe of its c
       assert.deepEqual([made.length, exchanges[0].waited.length, assets.requested.length], [0, 0, 2], `${name} ${method}`);
     }
   }
+});
+
+test("the deploy says in its run that the derived files are now served from chunks", () => {
+  // From 22 MiB a notice, then this warning: the switch of late December is seen in the run.
+  for (const name of ["events-lite.json", "events-map.json"]) {
+    const warning = new RegExp(`^::warning::${name.replace(".", "\\.")} is [\\d,]+ bytes, over the [\\d,]+-byte ` +
+      `asset cap: the mirror now streams it from ${manifests[name].parts.length} chunks`, "m");
+    assert.match(deployOutput, warning, name);
+  }
+  assert.doesNotMatch(deployOutput, /^::(warning|notice)::events\.json/m, "events.json is always chunked: no news");
 });
 
 test("the map page reads each chunked file whole, and the map matches the publication manifest", async () => {

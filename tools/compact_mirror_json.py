@@ -22,6 +22,11 @@ SHARD_MANIFEST = "events-shards.json"
 SHARD_FORMAT = "ct-atlas-byte-shards-v1"
 # The routes tools/mirror-worker.mjs can stream from chunks (its DATASETS).
 CHUNKED_FILES = ("events.json", "events-lite.json", "events-map.json")
+# events.json is always chunked. These two cross the cap in late December 2026 (about
+# 22-27 Dec at 0.28-0.33 MB a day), and the run says so: a notice from 22 MiB, about
+# ten days ahead, then a warning when the mirror first streams them from chunks.
+WATCHED_FILES = ("events-lite.json", "events-map.json")
+NEAR_CAP_BYTES = 22 * 1024 * 1024
 JSON_WHITESPACE = frozenset(b" \t\r\n")
 # Lets a rehearsal (tests/mirror-stage-e2e.test.cjs) take the chunked path with small
 # files; tools/deploy_mirror.sh accepts it only with --prepare-only, never for an upload.
@@ -154,6 +159,13 @@ def write_mirror_copy(source: Path, target: Path, *, limit: int = MAX_ASSET_BYTE
     report.update(source_bytes=len(raw), json_data_equal=True,
                   source_sha256=hashlib.sha256(raw).hexdigest())
     print("MIRROR_JSON_PREPARATION " + json.dumps(report, sort_keys=True))
+    if target.name in WATCHED_FILES and report["parts"]:
+        print(f"::warning::{target.name} is {len(compact):,} bytes, over the {limit:,}-byte asset cap: "
+              f"the mirror now streams it from {len(report['parts'])} chunks through tools/mirror-worker.mjs. "
+              "Check that this run's compressed-download check passed.")
+    elif target.name in WATCHED_FILES and len(compact) > NEAR_CAP_BYTES:
+        print(f"::notice::{target.name} is {len(compact):,} bytes; above {limit:,} bytes, the asset cap, "
+              "the mirror will stream it from chunks through tools/mirror-worker.mjs.")
     return report
 
 

@@ -1,5 +1,6 @@
 """The compressed-download check of the mirror's chunked files, against a mirror on this
-machine, and the mirror workflow step that runs it.
+machine; the mirror workflow step that runs it; and the notice and the warning a deploy
+gives before and when a derived file is first chunked.
 
 No network: the fake mirror listens on 127.0.0.1, and curl downloads from it."""
 import contextlib
@@ -345,6 +346,51 @@ class MirrorWorkflowGateTests(unittest.TestCase):
         self.assertEqual((chunked.returncode, chunked.stdout.strip()), (0, "ran: " + self.COMMAND.replace('"', "")))
         failed = run(["events-shards.json", "events-lite-shards.json"], 1)
         self.assertEqual(failed.returncode, 1, "a failed check turns the run red")
+
+
+class ChunkSwitchVisibilityTests(unittest.TestCase):
+    """events-lite.json and events-map.json cross the 25 MiB asset cap in late December:
+    the run says so before, and when they first go through the Worker's chunk path."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.source = Path(self.tmp.name) / "source.json"
+        self.source.write_text(json.dumps({"events": [{"id": "a", "summary": "x" * 200}]}), encoding="utf-8")
+        self.size = len(mirror.compact_json_bytes(self.source.read_bytes()))
+
+    def stage(self, name, *, limit, near):
+        printed = io.StringIO()
+        with patch.object(mirror, "NEAR_CAP_BYTES", near), contextlib.redirect_stdout(printed):
+            report = mirror.write_mirror_copy(self.source, Path(self.tmp.name) / "staging" / name,
+                                              limit=limit, chunk_bytes=64)
+        return report, printed.getvalue()
+
+    def test_a_derived_file_staged_as_chunks_raises_a_warning(self):
+        for name in ("events-lite.json", "events-map.json"):
+            with self.subTest(name=name):
+                report, printed = self.stage(name, limit=self.size - 1, near=10)
+                self.assertEqual(report["format"], mirror.SHARD_FORMAT)
+                self.assertIn(f"::warning::{name} is {self.size:,} bytes, over the {self.size - 1:,}-byte asset cap", printed)
+                self.assertIn(f"from {len(report['parts'])} chunks", printed)
+                self.assertNotIn("::notice::", printed)
+
+    def test_a_derived_file_near_the_cap_raises_a_notice(self):
+        for name in ("events-lite.json", "events-map.json"):
+            with self.subTest(name=name):
+                report, printed = self.stage(name, limit=self.size, near=self.size - 1)
+                self.assertEqual(report["format"], "single-json")
+                self.assertIn(f"::notice::{name} is {self.size:,} bytes", printed)
+                self.assertNotIn("::warning::", printed)
+
+    def test_events_json_and_small_files_stay_quiet(self):
+        _, chunked = self.stage("events.json", limit=self.size - 1, near=10)
+        self.assertNotIn("::", chunked, "events.json is always chunked: that is no news")
+        _, small = self.stage("events-lite.json", limit=self.size, near=self.size)
+        self.assertNotIn("::", small)
+
+    def test_the_notice_comes_three_mib_before_the_cap(self):
+        self.assertEqual((mirror.NEAR_CAP_BYTES, mirror.MAX_ASSET_BYTES), (22 * 1024 * 1024, 25 * 1024 * 1024))
 
 
 if __name__ == "__main__":
