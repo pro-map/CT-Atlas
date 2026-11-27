@@ -149,8 +149,8 @@ test("a feedback request whose Resend call stalls ends with a 503 and gives its 
 test("a slot whose last attempt fails emails the owner once, and an earlier failed attempt never does",async()=>{
   const {runScheduleDispatcher}=await dispatcherModule;
   // CET, UTC+1: 06:17 Paris has three attempts, 18:17 nine.
-  for(const [first,last,slot,lastAttempt] of [["2026-11-05T05:17:00Z","2026-11-05T05:37:00Z","06:17","06:37"],
-    ["2026-11-05T17:17:00Z","2026-11-05T18:37:00Z","18:17","19:37"]]){
+  for(const [first,last,slot,lastAttempt,attempts] of [["2026-11-05T05:17:00Z","2026-11-05T05:37:00Z","06:17","06:37",3],
+    ["2026-11-05T17:17:00Z","2026-11-05T18:37:00Z","18:17","19:37",9]]){
     const {fetcher,emails}=world({github:()=>({status:401})});
     const sentAfterEachTick=[];
     await quietly(async()=>{
@@ -160,7 +160,7 @@ test("a slot whose last attempt fails emails the owner once, and an earlier fail
         sentAfterEachTick.push(emails().length);
       }
     });
-    assert.deepEqual(sentAfterEachTick,sentAfterEachTick.map((count,index)=>index===sentAfterEachTick.length-1?1:0),slot);
+    assert.deepEqual(sentAfterEachTick,[...Array(attempts-1).fill(0),1],slot);
     const [email]=emails();
     assert.equal(email.subject,`CT Atlas alert: the ${slot} Paris run of update-map.yml may not have started`);
     assert.ok(email.text.includes(`slot of update-map.yml failed: the run list answered HTTP 401.`),email.text);

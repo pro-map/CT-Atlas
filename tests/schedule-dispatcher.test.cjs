@@ -7,12 +7,11 @@ const read=file=>fs.readFileSync(file,"utf8").replace(/\r\n/g,"\n");
 const plain=value=>JSON.parse(JSON.stringify(value));
 
 const logged=[];
-// The owner's alerts have their own tests (dispatcher-alerts.test.cjs); here they only count.
-const emailed=[];
 const context=vm.createContext({
   URLSearchParams,AbortSignal,
   console:{log:(...a)=>logged.push(a.join(" ")),error:(...a)=>logged.push(a.join(" "))},
-  sendOwnerEmail:async(...args)=>{emailed.push(args);return false;}
+  // The owner's alerts have their own tests, on the real modules (dispatcher-alerts.test.cjs).
+  sendOwnerEmail:async()=>false
 });
 vm.runInContext(read("cloudflare-worker/schedule-dispatcher.js").replace(/^import \{[^}]*\} from "[^"]+";\n/gm,"").replace(/export \{[\s\S]*?\};\s*$/,""),context);
 const {DISPATCH_CRON,SCHEDULE_SLOTS,dueSlots,parisMinuteOfDay,runScheduleDispatcher,slotExpression,slotTitle}=
