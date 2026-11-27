@@ -2393,13 +2393,19 @@ def mark_corroboration_holds(records):
     return records
 
 
-def exclude_reviewed_articles(fresh, existing):
-    known = reviewed_article_fingerprints(existing)
+def reviewed_articles(existing):
+    """(fingerprints, links) of the articles Gemini already reviewed. Building
+    them takes 40 to 80 s on the runner, so main() does it once per run."""
     # A re-fetched copy whose snippet, headline or outlet label changed has a
     # new fingerprint but the same link: reviewed again, it became a second
     # record holding an article an existing record already holds.
-    known_urls = article_urls(
-        event for event in existing if event.get("ai_selection_complete"))
+    return (reviewed_article_fingerprints(existing),
+            article_urls(event for event in existing if event.get("ai_selection_complete")))
+
+
+def exclude_reviewed_articles(fresh, existing, reviewed=None):
+    """reviewed: reviewed_articles(existing), when the caller already has it."""
+    known, known_urls = reviewed if reviewed is not None else reviewed_articles(existing)
     pending = []
     seen = set()
     for event in fresh:
@@ -10347,9 +10353,13 @@ def main():
     daily_engine = SimpleNamespace(**globals())
     COLLECTION_STATUS = daily_pipeline.begin_status(run_now, load_database_strict().get("last_updated"))
     atomic_json_write(daily_pipeline.STATUS_FILE, COLLECTION_STATUS)
+    # Once per run, for the feeds and for the durable queue: two more builds in
+    # daily_pipeline.prepare cost 67 to 122 s per run and removed nothing.
+    reviewed = reviewed_articles(existing)
+    print(f"Reviewed articles in the database: {len(reviewed[0])} fingerprints, {len(reviewed[1])} links")
     source_failure = None
     try:
-        fresh = exclude_reviewed_articles(mark_corroboration_holds(collect_all(days)), existing)
+        fresh = exclude_reviewed_articles(mark_corroboration_holds(collect_all(days)), existing, reviewed=reviewed)
     except GoogleNewsUnavailable as error:
         # The durable queue does not depend on Google: review it, as
         # resume-pending does, instead of leaving thousands of articles waiting.
@@ -10383,7 +10393,7 @@ def main():
 
     recent, backlog, dropped = daily_pipeline.prepare(
         fresh, daily_pipeline.load_queue(), existing, daily_engine, run_now,
-        daily_pipeline.CANCELLED_BACKLOG_CATEGORIES)
+        daily_pipeline.CANCELLED_BACKLOG_CATEGORIES, reviewed=reviewed)
     fresh_clusters = recent + backlog
     # Save ORIGINAL candidate clusters before translation or any AI call.
     # Completed decisions remain queued until the database is published.

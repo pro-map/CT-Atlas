@@ -74,23 +74,28 @@ def partition(events, engine, now, disabled_history=()):
     return recent, backlog, dropped
 
 
-def prepare(fresh, queued, existing, engine, now, disabled_history=()):
+def prepare(fresh, queued, existing, engine, now, disabled_history=(), reviewed=None):
     """Keep queued clusters unchanged so cached partial reviews stay reusable.
 
     New stories are clustered separately in each lane. Their source fingerprints
     and links prevent feeds from reintroducing copies already held in the
     durable queue, including a copy whose headline or snippet was edited since.
 
+    `fresh` must already be filtered by engine.exclude_reviewed_articles, as
+    main() does. The queue is filtered here: it is the only guard for a queued
+    article published since. `reviewed` is engine.reviewed_articles(existing)
+    when the caller already has it.
+
     The cancelled-history rule stops stale feed rows from entering the queue. It
     never applies to the queue itself: an article that merely waited there past
     the recent window was lost unreviewed (887 between 14 October and 5 November).
     """
-    queued = engine.exclude_reviewed_articles(queued, existing)
+    if queued:
+        queued = engine.exclude_reviewed_articles(queued, existing, reviewed=reviewed)
     known = {engine.selection_fingerprint(item) for item in queued}
     for item in queued:
         known.update(item.get("source_article_fingerprints") or [])
     known_urls = engine.article_urls(queued)
-    fresh = engine.exclude_reviewed_articles(fresh, existing)
     fresh = [item for item in fresh if engine.selection_fingerprint(item) not in known
              and engine.canonical_url(item.get("url") or "") not in known_urls]
     recent, backlog, dropped = partition(fresh, engine, now, disabled_history)

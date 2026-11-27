@@ -116,6 +116,61 @@ class DailyPipelineTests(unittest.TestCase):
         self.assertIs(backlog[0], queued)
         self.assertEqual([row["id"] for row in recent], ["new"])
 
+    def test_prepare_leaves_the_feed_rows_to_main_and_skips_an_empty_queue(self):
+        # main() has filtered the feed rows already: the second pass removed nothing
+        # in four of four runs and cost about a minute.
+        reviewed = ({"fingerprint"}, {"https://example.org/link"})
+        calls = []
+        def exclude(rows, existing, reviewed=None):
+            calls.append(([row["id"] for row in rows], reviewed))
+            return rows
+        with patch.object(collector, "exclude_reviewed_articles", exclude), \
+             patch.object(collector, "deduplicate_events", side_effect=lambda rows: rows):
+            daily.prepare([article("feed")], [], [], collector, NOW, reviewed=reviewed)
+            self.assertEqual(calls, [], "nothing to filter")
+            recent, _, _ = daily.prepare([article("feed")], [article("queued")], [], collector, NOW, reviewed=reviewed)
+        self.assertEqual(calls, [(["queued"], reviewed)], "the queue only, with the sets main built")
+        self.assertEqual([row["id"] for row in recent], ["queued", "feed"])
+
+    def test_one_run_builds_the_reviewed_article_sets_once(self):
+        # Built three times per run (main, then twice in prepare): 67 to 122 s.
+        clock = datetime.now(timezone.utc)
+        def recent(name):
+            return {**article(name), "published": (clock - timedelta(days=1)).isoformat()}
+        published = {**recent("published"), "ai_selection_complete": True}
+        builds, reviewed = [], []
+        build = collector.reviewed_article_fingerprints
+        def counted(events):
+            builds.append(len(events))
+            return build(events)
+        def select(rows, lane=None):
+            reviewed.extend((lane, row["id"]) for row in rows)
+            return []
+        patches = {
+            "load_existing": lambda: [published],
+            "load_database_strict": lambda: {"events": [published], "last_updated": "previous"},
+            "collect_all": lambda _: [deepcopy(published), recent("new")],
+            "reviewed_article_fingerprints": counted, "deduplicate_events": lambda rows: rows,
+            "ai_select_events": select, "deduplicate_incremental": lambda old, new: old,
+            "prune_old": lambda rows, aged=None: rows, "archive_aged_out_events": lambda rows: None,
+            "load_incident_state": lambda: {}, "consolidate_incidents": lambda rows, state: (rows, {}),
+            "save_incident_state": lambda *args: None, "generate_24h_trend_summary": lambda rows: {},
+            "save_database": lambda *args, **kwargs: None,
+            "load_selection_cache": lambda: {"items": {}}, "atomic_json_write": lambda *args: None,
+        }
+        from contextlib import ExitStack
+        with ExitStack() as stack:
+            for name, replacement in patches.items():
+                stack.enter_context(patch.object(collector, name, replacement))
+            stack.enter_context(patch.object(collector.collection_config, "validate_runtime", return_value={}))
+            stack.enter_context(patch.object(daily, "load_queue", return_value=[recent("waiting"), deepcopy(published)]))
+            stack.enter_context(patch.object(daily, "save_queue"))
+            collector.main()
+        self.assertEqual(builds, [1])
+        self.assertEqual(sorted(row for row in reviewed if row[0] != "maintenance"),
+                         [("recent", "new"), ("recent", "waiting")],
+                         "the reviewed article is still dropped from the feeds and from the queue")
+
     def test_original_fingerprint_removes_reviewed_foreign_candidate_only_after_publication(self):
         source = article("foreign")
         fingerprint = collector.selection_fingerprint(source)
