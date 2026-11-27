@@ -3002,6 +3002,22 @@ def main():
             BATCH_SIZE
         )
 
+        # A later batch keeps a request when it holds an event with no
+        # answer yet, which the map cannot show. A refresh's events keep
+        # their AI points meanwhile, so their batches keep none from them.
+        awaits_answer = [
+            any(
+                event_by_id[item["event_id"]].get("ai_geo_complete")
+                is not True
+                for item in pending[first:first + BATCH_SIZE]
+            )
+            for first in range(
+                0,
+                len(pending),
+                BATCH_SIZE,
+            )
+        ]
+
         for start in range(
             0,
             len(
@@ -3034,7 +3050,7 @@ def main():
                     batch,
                     batch_model,
                     later_batches=
-                        total_batches - batch_number,
+                        sum(awaits_answer[batch_number:]),
                 )
 
             except GeminiQuotaError as error:

@@ -469,10 +469,25 @@ class TemporaryFailureTests(unittest.TestCase):
         saved, sent = self.run_main(self.events(11),
                                     failing=lambda model, n: model == self.PRIMARY or n == 2)
         self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 11)
-        self.assertEqual([ids for ids in self.requested[2:]], [[f"new{n}"] for n in range(1, 11)])
+        self.assertEqual(self.requested[2:], [[f"new{n}"] for n in range(1, 11)])
         self.assertIs(saved["new0"]["ai_geo_complete"], False, "it stays pending for the next run")
         for n in range(1, 11):
             self.assertIs(saved[f"new{n}"]["ai_geo_complete"], True)
+
+    def test_a_refresh_keeps_no_request_from_a_new_event(self):
+        # The refresh's eleven events keep their AI points meanwhile: their
+        # batches do not take the new event's fallback request.
+        refresh = [{"id": f"old{n}", "title": f"Attack old {n}", "ai_geo_complete": True,
+                    "ai_geo_version": geolocate.AI_GEO_VERSION, "ai_geo_refresh_pending": True,
+                    "country_code": "PE", "city": "Lima", "latitude": -12.05, "longitude": -77.04,
+                    "location_precision": "city", "location_method": "ai_city_geonames"}
+                   for n in range(11)]
+        saved, sent = self.run_main([{"id": "new", "title": "Attack new"}] + refresh,
+                                    failing=lambda model, n: model == self.PRIMARY)
+        self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 11)
+        self.assertEqual(self.requested[:2], [["new"], ["new"]])
+        self.assertIs(saved["new"]["ai_geo_complete"], True)
+        self.assertEqual(saved["old10"]["latitude"], -12.05, "the unsent one keeps its point")
 
     def test_the_fallback_is_answered_like_the_flash_lite_primary(self):
         bodies = []
