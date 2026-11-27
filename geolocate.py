@@ -81,7 +81,7 @@ GEMINI_RESCUE_BILLING_VERIFIED = os.getenv(
 ).strip().lower() in {"true", "1", "yes"}
 GEMINI_RESCUE_MODEL = GEMINI_RESCUE_MODELS[0] if GEMINI_RESCUE_MODELS else None
 
-# A temporary failure of the primary model moves the run to this model, as the
+# The primary's first 5xx or timeout moves the run to this model, as the
 # article selection does. Off when no model is set. Its requests count against
 # AI_GEO_MAX_CALLS_PER_RUN, so a run can never send more than that in total.
 GEMINI_FALLBACK_MODEL = os.getenv(
@@ -118,7 +118,12 @@ FORCE_AI = (
     }
 )
 
+# The most requests one call may send; per-minute 429 waits use them all.
 REQUEST_ATTEMPTS = 5
+# A 5xx or a timeout gets each model at most two requests for a batch. With a
+# fallback, the primary's first one moves the batch to it at once: nine 503
+# retries on the primary took a run's twelve requests (9-27 Nov 2026).
+MODEL_ATTEMPTS = 2
 REQUEST_TIMEOUT = 240
 REQUEST_PAUSE_SECONDS = 10.0
 
@@ -984,12 +989,14 @@ def call_gemini_batch(
     batch,
     instructions_override=None,
     model_override=None,
+    model_attempts=MODEL_ATTEMPTS,
 ):
     """
     Run one Gemini interaction.
 
     HTTP 429 is surfaced as GeminiQuotaError.
-    Repeated 5xx/timeouts are surfaced as GeminiTransientError.
+    A 5xx or timeout is retried until this model has had model_attempts
+    requests for the batch, then surfaced as GeminiTransientError.
     `incomplete` is surfaced as GeminiIncompleteError so the caller can
     recursively split the batch.
     A spent per-run request cap is surfaced as GeminiCallCapError.
@@ -1093,6 +1100,16 @@ def call_gemini_batch(
     last_transient_status = None
     last_request_error = None
 
+    # 5xx answers and timeouts this model has had for the batch.
+    failures = 0
+    failure_limit = max(
+        1,
+        min(
+            model_attempts,
+            REQUEST_ATTEMPTS,
+        ),
+    )
+
     for attempt in range(
         1,
         REQUEST_ATTEMPTS + 1,
@@ -1190,6 +1207,26 @@ def call_gemini_batch(
                     response.status_code
                 )
 
+                failures += 1
+
+                if (
+                    failures >= failure_limit
+                    or
+                    attempt >= REQUEST_ATTEMPTS
+                ):
+                    print(
+                        f"   Gemini temporary HTTP "
+                        f"{response.status_code} on {active_model}; "
+                        f"attempt {failures}/{failure_limit}; "
+                        "no retry on this model"
+                    )
+
+                    raise GeminiTransientError(
+                        "Gemini temporary HTTP "
+                        f"{response.status_code} "
+                        f"after {failures} attempt(s)."
+                    )
+
                 delay = min(
                     90,
                     (
@@ -1206,18 +1243,10 @@ def call_gemini_batch(
 
                 print(
                     f"   Gemini temporary HTTP "
-                    f"{response.status_code}; "
-                    f"attempt {attempt}/"
-                    f"{REQUEST_ATTEMPTS}; "
+                    f"{response.status_code} on {active_model}; "
+                    f"attempt {failures}/{failure_limit}; "
                     f"retrying after {delay:.0f}s"
                 )
-
-                if attempt >= REQUEST_ATTEMPTS:
-                    raise GeminiTransientError(
-                        "Gemini temporary HTTP "
-                        f"{response.status_code} "
-                        "after all retries."
-                    )
 
                 time.sleep(
                     delay
@@ -1283,10 +1312,22 @@ def call_gemini_batch(
         ) as error:
             last_request_error = error
 
-            if attempt >= REQUEST_ATTEMPTS:
+            failures += 1
+
+            if (
+                failures >= failure_limit
+                or
+                attempt >= REQUEST_ATTEMPTS
+            ):
+                print(
+                    f"   Gemini request error on {active_model}: "
+                    f"{error}; attempt {failures}/{failure_limit}; "
+                    "no retry on this model"
+                )
+
                 raise GeminiTransientError(
-                    "Gemini network request failed after all retries: "
-                    f"{error}"
+                    "Gemini network request failed after "
+                    f"{failures} attempt(s): {error}"
                 ) from error
 
             delay = min(
@@ -1295,8 +1336,9 @@ def call_gemini_batch(
             )
 
             print(
-                f"   Gemini request error: "
-                f"{error}; retrying in {delay}s"
+                f"   Gemini request error on {active_model}: "
+                f"{error}; attempt {failures}/{failure_limit}; "
+                f"retrying in {delay}s"
             )
 
             time.sleep(
@@ -1325,6 +1367,7 @@ def process_batch_resilient(
     instructions_override=None,
     model_override=None,
     depth=0,
+    model_attempts=MODEL_ATTEMPTS,
 ):
     """
     Process an event batch without ever failing the whole workflow merely
@@ -1347,6 +1390,8 @@ def process_batch_resilient(
                 instructions_override,
             model_override=
                 model_override,
+            model_attempts=
+                model_attempts,
         )
 
     except GeminiIncompleteError as error:
@@ -1401,6 +1446,8 @@ def process_batch_resilient(
                 model_override,
             depth=
                 depth + 1,
+            model_attempts=
+                model_attempts,
         )
 
         right_results = process_batch_resilient(
@@ -1411,6 +1458,8 @@ def process_batch_resilient(
                 model_override,
             depth=
                 depth + 1,
+            model_attempts=
+                model_attempts,
         )
 
         return (
@@ -1428,10 +1477,18 @@ def process_batch_with_fallback(
     Answer one primary batch despite a temporary failure of its model.
 
     Returns (results, model for the next batch). results is None when the
-    failure leaves this batch to a later run. A failed primary keeps the rest
-    of the run on the fallback: each further attempt on it would spend up to
-    REQUEST_ATTEMPTS requests of the run's cap.
+    failure leaves this batch to a later run. With a fallback set, the
+    primary's first 5xx or timeout moves the batch to it, and the fallback
+    gets MODEL_ATTEMPTS requests of its own. A failed primary keeps the rest
+    of the run on the fallback: each further try of it would spend a request
+    of the run's cap.
     """
+
+    can_fall_back = bool(
+        GEMINI_FALLBACK_MODEL
+        and
+        model != GEMINI_FALLBACK_MODEL
+    )
 
     try:
         return (
@@ -1439,6 +1496,8 @@ def process_batch_with_fallback(
                 batch,
                 model_override=
                     model,
+                model_attempts=
+                    1 if can_fall_back else MODEL_ATTEMPTS,
             ),
             model,
         )
@@ -1448,11 +1507,7 @@ def process_batch_with_fallback(
             f"   {model} temporarily unavailable: {error}"
         )
 
-        if (
-            not GEMINI_FALLBACK_MODEL
-            or
-            model == GEMINI_FALLBACK_MODEL
-        ):
+        if not can_fall_back:
             return None, model
 
     print(
@@ -1465,6 +1520,8 @@ def process_batch_with_fallback(
                 batch,
                 model_override=
                     GEMINI_FALLBACK_MODEL,
+                model_attempts=
+                    MODEL_ATTEMPTS,
             ),
             GEMINI_FALLBACK_MODEL,
         )

@@ -141,13 +141,29 @@ class DailyQuotaTests(unittest.TestCase):
              mock.patch.object(geolocate, "MAX_CALLS_PER_RUN", 2), \
              mock.patch.object(geolocate.requests, "post", return_value=response) as post, \
              mock.patch.object(geolocate.time, "sleep"):
-            with self.assertRaises(geolocate.GeminiCallCapError):
+            with self.assertRaises(geolocate.GeminiTransientError):
                 geolocate.call_gemini_batch([payload(1)], model_override="model-a")
+            # The retry took the second request: nothing is left for this one.
             with self.assertRaises(geolocate.GeminiCallCapError):
                 geolocate.call_gemini_batch([payload(2)], model_override="model-a")
         self.assertEqual(post.call_count, 2)
         # The cap stops through the existing quota checkpoint path.
         self.assertTrue(issubclass(geolocate.GeminiCallCapError, geolocate.GeminiQuotaError))
+
+    def test_a_model_gets_two_requests_for_a_5xx_or_a_timeout(self):
+        unavailable = mock.Mock(status_code=503, headers={}, text="unavailable")
+        for failure in ({"return_value": unavailable},
+                        {"side_effect": geolocate.requests.Timeout("read timed out")}):
+            with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "test"}), \
+                 mock.patch.object(geolocate.requests, "post", **failure) as post, \
+                 mock.patch.object(geolocate.time, "sleep"):
+                with self.assertRaises(geolocate.GeminiTransientError):
+                    geolocate.call_gemini_batch([payload(1)], model_override="model-a")
+                with self.assertRaises(geolocate.GeminiTransientError):
+                    geolocate.call_gemini_batch([payload(2)], model_override="model-a", model_attempts=1)
+            self.assertEqual(post.call_count, geolocate.MODEL_ATTEMPTS + 1)
+        self.assertEqual(geolocate.MODEL_ATTEMPTS, 2)
+        self.assertEqual(geolocate.REQUEST_ATTEMPTS, 5, "still the most one call may send")
 
     def test_the_default_cap_is_twelve_requests_a_run(self):
         # Normal runs need 2-7; a forced refresh (about 330) spreads over runs.
@@ -308,10 +324,11 @@ class TemporaryFailureTests(unittest.TestCase):
              mock.patch.object(geolocate, "GEMINI_MODEL", self.PRIMARY), \
              mock.patch.object(geolocate, "GEMINI_FALLBACK_MODEL", fallback), \
              mock.patch.object(geolocate.requests, "post", side_effect=post), \
-             mock.patch.object(geolocate.time, "sleep"), \
+             mock.patch.object(geolocate.time, "sleep") as sleep, \
              contextlib.redirect_stdout(io.StringIO()):
             os.environ.pop("AI_GEO_PRESERVE_IDS_FILE", None)
             geolocate.main()
+        self.waits = [call.args[0] for call in sleep.call_args_list]
         with open(path, encoding="utf-8") as handle:
             return {event["id"]: event for event in json.load(handle)["events"]}, sent
 
@@ -321,26 +338,36 @@ class TemporaryFailureTests(unittest.TestCase):
 
     def test_a_primary_outage_no_longer_keeps_accepted_events_off_the_map(self):
         saved, sent = self.run_main(self.events(7), failing=lambda model, n: model == self.PRIMARY)
-        self.assertEqual(sent, [self.PRIMARY] * geolocate.REQUEST_ATTEMPTS + [self.FALLBACK] * 7,
-                         "the rest of the run stays on the fallback, inside the 12-request cap")
+        self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 7,
+                         "the first 503 moves the rest of the run to the fallback")
         for event in saved.values():
             self.assertIs(event["ai_geo_complete"], True)
             self.assertEqual(event["ai_geo_model"], self.FALLBACK, "the record names the model that answered")
 
+    def test_one_503_moves_the_batch_to_the_fallback_at_once(self):
+        # 9-27 Nov 2026: up to five 503s and minutes of waits came before the
+        # fallback, which then answered at once.
+        saved, sent = self.run_main(self.events(1), failing=lambda model, n: n == 1)
+        self.assertEqual(sent, [self.PRIMARY, self.FALLBACK], "answered within 3 requests")
+        self.assertEqual(self.waits, [geolocate.REQUEST_PAUSE_SECONDS], "no wait before the fallback")
+        self.assertIs(saved["new0"]["ai_geo_complete"], True)
+        self.assertEqual(saved["new0"]["ai_geo_model"], self.FALLBACK)
+
     def test_a_failed_batch_does_not_end_the_step(self):
-        # Without a fallback: the first batch fails all its attempts, then the
+        # Without a fallback: the first batch fails both its attempts, then the
         # primary recovers and the next batches are still answered.
         saved, sent = self.run_main(self.events(3), fallback="",
-                                    failing=lambda model, n: n <= geolocate.REQUEST_ATTEMPTS)
-        self.assertEqual(len(sent), geolocate.REQUEST_ATTEMPTS + 2)
+                                    failing=lambda model, n: n <= geolocate.MODEL_ATTEMPTS)
+        self.assertEqual(sent, [self.PRIMARY] * (geolocate.MODEL_ATTEMPTS + 2))
         self.assertIs(saved["new0"]["ai_geo_complete"], False, "it stays pending for the next run")
         for key in ("new1", "new2"):
             self.assertIs(saved[key]["ai_geo_complete"], True)
             self.assertEqual(saved[key]["ai_geo_model"], self.PRIMARY)
 
-    def test_both_models_down_stops_at_the_request_cap_with_everything_pending(self):
+    def test_both_models_down_leave_everything_pending_within_the_cap(self):
         saved, sent = self.run_main(self.events(4), failing=lambda model, n: True)
-        self.assertEqual(len(sent), 12)
+        # The first batch: one primary and two fallback requests; then two each.
+        self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 8)
         self.assertTrue(all(event["ai_geo_complete"] is False for event in saved.values()))
 
     def test_the_fallback_is_answered_like_the_flash_lite_primary(self):
