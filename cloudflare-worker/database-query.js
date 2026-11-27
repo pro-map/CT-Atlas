@@ -1,7 +1,9 @@
 // The Database panel's event list and exports: the whole events database
-// (every category, not just the attacks the map shows) filtered with exactly the
-// place / category / group / period rules the Report Generator uses, so an
-// exported list and a report on the same filters cover the same events.
+// (every category, not just the attacks the map shows) filtered by place,
+// category, group and period (matchesDatabaseFilters). The list shows held
+// reports, with their held_for_corroboration flag. Reports leave them out and
+// choose their events by report-selection.js's own rule, so a report can cover
+// fewer events than the list on the same filters.
 //
 // The page builds the list itself (databaseAnswer, imported by index.html) from
 // the published events-lite.json, and asks the Worker only for the RadNuc
@@ -123,14 +125,23 @@ async function fetchRadnucBackground(env, filters, now) {
   // The collection-day count is independent of the publication filter: an
   // article saved today can have been published yesterday. Both date labels
   // are exposed so the UI can distinguish them.
+  // Each query names its RadNuc date index (tools/sync_background_corpus.py).
+  // D1 keeps no statistics, so SQLite otherwise picks the plain index on kind
+  // and reads every RadNuc row three times a refresh: 6,222 rows read on
+  // 27 Nov 2026 for a 7-day list, 678 with the hints, for the same rows. A
+  // missing index makes D1 refuse the query ("no such index"), and the list
+  // then says the archive is unavailable. kind stays a literal: a bound value
+  // would not match the indexes' WHERE clause.
   const countSql = `SELECT
-    (SELECT COUNT(*) FROM background_articles WHERE ${BACKGROUND_SCOPE_SQL}
-      AND ${periodSql}) AS total,
-    (SELECT COUNT(*) FROM background_articles WHERE ${BACKGROUND_SCOPE_SQL}
+    (SELECT COUNT(*) FROM background_articles INDEXED BY idx_radnuc_background_published
+      WHERE ${BACKGROUND_SCOPE_SQL} AND ${periodSql}) AS total,
+    (SELECT COUNT(*) FROM background_articles INDEXED BY idx_radnuc_background_collected
+      WHERE ${BACKGROUND_SCOPE_SQL}
       AND julianday(collected_at) >= julianday(?)
       AND julianday(collected_at) < julianday(?)) AS added_today_count`;
   const itemsSql = `SELECT title, summary, source, url, published, collected_at, original_language
-    FROM background_articles WHERE ${BACKGROUND_SCOPE_SQL} AND ${periodSql}
+    FROM background_articles INDEXED BY idx_radnuc_background_published
+    WHERE ${BACKGROUND_SCOPE_SQL} AND ${periodSql}
     ORDER BY ${BACKGROUND_DATE_SQL} DESC, collected_at DESC, url
     LIMIT ${MAX_BACKGROUND_RESULTS}`;
   try {

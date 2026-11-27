@@ -33,13 +33,22 @@ function reader({events=[],allowed=true,session='group-p-1',eventsOk=true}={}){
   return {context,calls};
 }
 
-function fakeDb({total=1,added=1,rows=[],failure=false}={}){
+// indexes: when given, the only indexes the archive has. Like D1, a query naming
+// another one (INDEXED BY) is refused.
+function fakeDb({total=1,added=1,rows=[],failure=false,indexes=null}={}){
   const calls=[];
+  const refuse=sql=>{
+    if(failure)throw new Error('D1 unavailable');
+    for(const [,name] of sql.matchAll(/INDEXED BY (\w+)/g)){
+      if(indexes&&!indexes.includes(name))throw new Error(`D1_ERROR: no such index: ${name}: SQLITE_ERROR`);
+    }
+  };
   return {calls,prepare(sql){return {bind(...args){return {
-    async first(){calls.push({sql,args,method:'first'});if(failure)throw new Error('D1 unavailable');return {total,added_today_count:added};},
-    async all(){calls.push({sql,args,method:'all'});if(failure)throw new Error('D1 unavailable');return {success:true,results:rows};}
+    async first(){calls.push({sql,args,method:'first'});refuse(sql);return {total,added_today_count:added};},
+    async all(){calls.push({sql,args,method:'all'});refuse(sql);return {success:true,results:rows};}
   };}};}};
 }
+const RADNUC_INDEXES=['idx_radnuc_background_published','idx_radnuc_background_collected'];
 const filters={topic:'Radiological/Nuclear',region:'GLOBAL',actorGroup:'ALL',periodDays:1};
 const request=(body={},token='session')=>({json:async()=>({user_id:'group-p-1',...body}),headers:new Headers(token?{'X-Session-Token':token}:{})});
 const article={title:'Nuclear safety guidance',summary:'A new technical guide was released.',source:'IAEA',url:'https://example.test/guidance',published:'2026-10-13T08:00:00+00:00',collected_at:'2026-10-13T10:33:00+00:00',original_language:'en'};
@@ -48,7 +57,7 @@ test('background remains behind the existing session and account authorization',
   for(const [setup,token,status] of [[{},'',401],[{allowed:false},'session',400],[{session:'group-p-2'},'session',401]]){
     const {context,calls}=reader(setup);
     const db=fakeDb();
-    const response=await context.handleDatabaseEvents(request({topic:filters.topic},token),{BACKGROUND_DB:db});
+    const response=await context.handleDatabaseEvents(request({topic:filters.topic,background_only:true},token),{BACKGROUND_DB:db});
     assert.equal(response.status,status);
     assert.equal(calls.events,0);
     assert.equal(db.calls.length,0);
@@ -83,6 +92,11 @@ test('period uses publication with a collection fallback while added today uses 
   assert.match(count.sql,/julianday\(collected_at\) >= julianday\(\?\)/);
   assert.match(count.sql,/julianday\(collected_at\) < julianday\(\?\)/);
   assert.match(list.sql,/COALESCE\(julianday\(NULLIF\(TRIM\(published\), ''\)\), julianday\(collected_at\)\)/);
+  // Each query reads through its RadNuc date index (radnuc_background_index_test.py checks the plans).
+  const [totalSql,addedSql]=count.sql.split(') AS total,');
+  assert.match(totalSql,/FROM background_articles INDEXED BY idx_radnuc_background_published\s+WHERE/);
+  assert.match(addedSql,/FROM background_articles INDEXED BY idx_radnuc_background_collected\s+WHERE[\s\S]*\) AS added_today_count$/);
+  assert.match(list.sql,/FROM background_articles INDEXED BY idx_radnuc_background_published\s+WHERE/);
   for(const call of db.calls){
     assert.match(call.sql,/kind = 'radnuc_background'/);
     assert.match(call.sql,/category = 'Radiological\/Nuclear'/);
@@ -148,6 +162,26 @@ test('missing or failing D1 is unavailable instead of an apparently empty archiv
     assert.deepEqual(result.items,[]);
   }
 });
+
+test('a missing RadNuc index makes the archive unavailable, and the route still answers',async()=>{
+  const {context}=reader();
+  for(const missing of RADNUC_INDEXES){
+    const db=fakeDb({rows:[article],indexes:RADNUC_INDEXES.filter(name=>name!==missing)});
+    const response=await context.handleDatabaseEvents(request({topic:filters.topic,period_days:1,background_only:true}),{BACKGROUND_DB:db});
+    assert.equal(response.status,200,missing);
+    const {background_articles:background}=await response.json();
+    assert.equal(background.included,true,missing);
+    assert.equal(background.available,false,missing);
+    assert.equal(background.reason,'unavailable',missing);
+    assert.deepEqual(background.items,[],missing);
+  }
+  // The same archive with both indexes answers in full.
+  const db=fakeDb({rows:[article],indexes:RADNUC_INDEXES});
+  const result=plain(await context.fetchRadnucBackground({BACKGROUND_DB:db},filters,new Date(NOW)));
+  assert.equal(result.available,true);
+  assert.deepEqual(result.items.map(row=>row.title),[article.title]);
+});
+
 
 test('the authenticated response merges background into the same count and selectable rows',async()=>{
   const events=[{id:'event-1',title:'RadNuc suspect arrested',category:'Radiological/Nuclear',actor_group:'Unknown',published:'2026-10-13T09:00:00Z',url:'https://example.test/event'}];
