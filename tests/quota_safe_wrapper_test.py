@@ -114,7 +114,7 @@ OVERFLOW = textwrap.dedent('''
         try:
             answers.append(wrapper.collector.requests.post(gemini, json=body).status_code)
         except wrapper.collector.AISelectionQuotaError as error:
-            errors.append(str(error)[:60])
+            errors.append(str(error)[:200])
         except wrapper.collector.requests.RequestException as error:
             errors.append("network: " + str(error)[:40])
     cache = {"items": {"fp-new": {"reviewed_at": "2999-01-01T00:00:00+00:00", "result": {"event_id": "evt-9"}},
@@ -125,6 +125,46 @@ OVERFLOW = textwrap.dedent('''
                       "overflow_calls": usage["overflow_calls"], "calls": usage["calls"],
                       "failures": dict(wrapper.SELECTION_FAILURES),
                       "marked": sorted(k for k, v in cache["items"].items() if v.get("model"))}))
+''')
+
+
+# Requests against the deadline, 200 min after the process started: the fake
+# clock stands at argv[2] minutes and each fake request takes argv[3] seconds.
+# A selection request, a consolidation request, a trend request (180 s of its
+# own) and a news feed go out in turn.
+DEADLINE = textwrap.dedent('''
+    import importlib.util, json, os, sys
+    from types import SimpleNamespace
+    os.environ.update({"AI_SELECTION_OVERFLOW_MODEL": "gemini-3.1-flash-lite",
+                       "AI_SELECTION_OVERFLOW_MAX_CALLS_PER_RUN": "5",
+                       "AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET": "50"})
+    root, minutes, takes = sys.argv[1], float(sys.argv[2]), float(sys.argv[3])
+    statuses = json.loads(sys.argv[4]) if len(sys.argv) > 4 else []
+    sys.path.insert(0, os.path.join(root, "tools"))
+    spec = importlib.util.spec_from_file_location("quota_safe", os.path.join(root, "tools", "run_collector_quota_safe.py"))
+    wrapper = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(wrapper)
+    wrapper.PROCESS_START, clock = 0.0, [minutes * 60]
+    wrapper.time = SimpleNamespace(monotonic=lambda: clock[0], sleep=lambda seconds: None)
+    sent = []
+    def fake_post(url, *args, **kwargs):
+        sent.append([url.split("/")[2], (kwargs.get("json") or {}).get("model"), kwargs.get("timeout")])
+        clock[0] += takes
+        return SimpleNamespace(status_code=statuses.pop(0) if statuses else 200, json=lambda: {}, text="")
+    wrapper.POST = fake_post
+    gemini = "https://generativelanguage.googleapis.com/v1beta/interactions"
+    selection = {"model": "gemini-3.5-flash-lite", "system_instruction": "You are the final editorial relevance filter",
+                 "input": "x"}
+    other = {"model": "gemini-3.5-flash-lite", "system_instruction": "Group the incidents below.", "input": "x"}
+    outcomes = []
+    for url, kwargs in ((gemini, {"json": selection, "timeout": 240}), (gemini, {"json": other, "timeout": 240}),
+                        (gemini, {"json": other, "timeout": 180}), ("https://news.example/rss", {"timeout": 20})):
+        try:
+            outcomes.append(wrapper.collector.requests.post(url, **kwargs).status_code)
+        except wrapper.collector.AISelectionQuotaError as error:
+            outcomes.append(str(error))
+    print(json.dumps({"outcomes": outcomes, "sent": sent, "budget_hit": wrapper.budget_hit,
+                      "reasons": [error["reason"] for error in wrapper.SELECTION_ERRORS["recent"]]}))
 ''')
 
 
@@ -199,9 +239,10 @@ LANE_SELECTION = textwrap.dedent('''
     wrapper.official_result = lambda event: None
     waits = []
     # "late": the run reaches selection 195 minutes in, the wait would pass the deadline.
+    # "deadline": selection starts 199 minutes in and each request takes 61 s.
     # waits records the second pass's wait, not pace()'s few seconds.
-    started = wrapper.PROCESS_START
-    wrapper.time = SimpleNamespace(monotonic=lambda: started + (195 * 60 if mode == "late" else 0),
+    clock = [wrapper.PROCESS_START + {"late": 195 * 60, "deadline": 199 * 60}.get(mode, 0)]
+    wrapper.time = SimpleNamespace(monotonic=lambda: clock[0],
                                    sleep=lambda seconds: waits.append(seconds) if seconds >= 60 else None)
     cache = {"version": collector.AI_SELECTION_VERSION, "items": {}}
     collector.load_selection_cache = lambda: cache
@@ -224,6 +265,8 @@ LANE_SELECTION = textwrap.dedent('''
     sent, batches = [], []
     def fake_post(url, *args, **kwargs):
         sent.append(wrapper.ACTIVE_LANE)
+        if mode == "deadline":
+            clock[0] += 61
         status = 429 if mode == "quota" and len(sent) == 2 else 200
         return SimpleNamespace(status_code=status, json=lambda: {}, text="")
     wrapper.POST = fake_post
@@ -335,6 +378,9 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         self.assertEqual(data["sent"], ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite"])
         self.assertEqual(len(data["errors"]), 1)
         self.assertIn("budget reached", data["errors"][0])
+        # 25 November 2026: the overflow's cap stopped the second pass, and the
+        # message named only the primary's.
+        self.assertIn("gemini-3.1-flash-lite 2 calls/run", data["errors"][0], "the overflow's spent cap is named too")
         self.assertEqual((data["calls"], data["overflow_calls"]), (1, 2))
         self.assertEqual(data["body_model"], "gemini-3.5-flash-lite", "the collector's own body is never changed")
         self.assertFalse(data["hit429"])
@@ -401,6 +447,39 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         data = self.overflow("off")
         self.assertEqual(data["sent"], ["gemini-3.5-flash-lite"])
         self.assertEqual((len(data["errors"]), data["overflow_calls"]), (3, 0))
+
+    def deadline(self, minutes, takes=0, statuses=None):
+        import os
+        import tempfile
+        with tempfile.TemporaryDirectory() as empty:
+            return run(DEADLINE, os.getcwd(), str(minutes), str(takes), json.dumps(statuses or []), cwd=empty)
+
+    def test_no_gemini_request_leaves_after_the_deadline(self):
+        # Replayed on a fake clock, a day of hanging requests ran the step into
+        # its 240-min limit, and nothing from the run reached the map.
+        data = self.deadline(200)
+        self.assertEqual(data["sent"], [["news.example", None, 20]], "only the news feed goes out")
+        for refused in data["outcomes"][:3]:
+            self.assertIn("deadline reached (200 min into the run)", refused)
+        self.assertEqual(data["reasons"], ["selection_deadline"], "the selection stops and publishes what it reviewed")
+        self.assertTrue(data["budget_hit"])
+
+    def test_each_gemini_request_ends_by_the_deadline(self):
+        for minutes, timeouts in ((0, [[10, 240], [10, 240], [10, 180], 20]),
+                                  (199, [[10, 60], [10, 60], [10, 60], 20]),
+                                  (199.95, [[10, 30], [10, 30], [10, 30], 20])):
+            with self.subTest(minutes=minutes):
+                data = self.deadline(minutes)
+                self.assertEqual([request[2] for request in data["sent"]], timeouts)
+                self.assertEqual(data["reasons"], [])
+
+    def test_the_detour_gets_only_the_time_left_after_the_primary(self):
+        # At 199 min the primary answers 503 after 50 s: the overflow has 10 s.
+        data = self.deadline(199, 50, [503])
+        self.assertEqual(data["sent"][:2], [["generativelanguage.googleapis.com", "gemini-3.5-flash-lite", [10, 60]],
+                                            ["generativelanguage.googleapis.com", "gemini-3.1-flash-lite", [10, 30]]])
+        self.assertEqual(data["outcomes"][0], 200, "the overflow's answer reaches the collector")
+        self.assertIn("deadline reached", data["outcomes"][1], "the next request would start after 200 min")
 
     def lanes(self, mode):
         import os
@@ -539,6 +618,14 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         for lane, waiting in (("backlog", 2), ("maintenance", 1)):
             self.assertEqual(lanes[lane]["pending"], waiting)
             self.assertEqual(lanes[lane]["reasons"], ["transient_error"])
+
+    def test_the_deadline_publishes_what_the_selection_reviewed(self):
+        data = self.lanes("deadline")
+        self.assertEqual(data["sent"], ["recent"], "r2's request would start after 200 min")
+        self.assertEqual(data["retained"], ["r1"])
+        self.assertEqual(data["complete"], [True, False, False])
+        self.assertEqual(data["telemetry"]["lanes"]["recent"]["reasons"], ["selection_deadline"])
+        self.assertEqual(data["waits"], [])
 
     def test_no_second_pass_when_the_wait_would_run_past_the_deadline(self):
         data = self.lanes("late")

@@ -31,8 +31,9 @@ MIN_GEMINI_INTERVAL=max(0.0,float(os.getenv("GEMINI_MIN_SECONDS_BETWEEN_CALLS","
 OVERFLOW_MODEL=os.getenv("AI_SELECTION_OVERFLOW_MODEL","").strip()
 OVERFLOW_RUN_BUDGET=max(0,int(os.getenv("AI_SELECTION_OVERFLOW_MAX_CALLS_PER_RUN","0") or 0)) if OVERFLOW_MODEL else 0
 OVERFLOW_DAY_BUDGET=max(0,int(os.getenv("AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET","0") or 0)) if OVERFLOW_MODEL else 0
-# No overflow request this late in a run: the geolocation and the commit
-# steps still need their time.
+# No Gemini request this late in a run, on either model and for any purpose
+# (selection, incident consolidation, the trend brief): the geolocation and the
+# commit steps still need their time within the step's 240 min.
 OVERFLOW_DEADLINE_MINUTES=float(os.getenv("AI_SELECTION_OVERFLOW_DEADLINE_MINUTES","200") or 200)
 # The wait before the recent lane's second pass after a temporary failure.
 RECENT_RETRY_WAIT_SECONDS=max(0.0,float(os.getenv("AI_SELECTION_RECENT_RETRY_WAIT_SECONDS","900") or 900))
@@ -92,10 +93,23 @@ if RESUME_PENDING:
 
 def today_calls(): return START_CALLS+calls
 def today_overflow(): return START_OVERFLOW+overflow_calls
+def seconds_left(): return OVERFLOW_DEADLINE_MINUTES*60-(time.monotonic()-PROCESS_START)
 def overflow_left():
     if not OVERFLOW_MODEL or overflow429: return False
-    if (time.monotonic()-PROCESS_START)/60>=OVERFLOW_DEADLINE_MINUTES: return False
+    if seconds_left()<=0: return False
     return overflow_calls<OVERFLOW_RUN_BUDGET and today_overflow()<OVERFLOW_DAY_BUDGET
+
+def spent_caps():
+    """Every cap that is spent, for the stop message. On 25 November 2026 the
+    second pass stopped when the overflow's cap ran out, and the message named
+    only the primary's."""
+    caps=[]
+    for model,run_used,day_used,per_run,per_day in (
+            (collector.AI_SELECTION_MODEL,calls,today_calls(),RUN_BUDGET,DAY_BUDGET),
+            (OVERFLOW_MODEL,overflow_calls,today_overflow(),OVERFLOW_RUN_BUDGET,OVERFLOW_DAY_BUDGET)):
+        if model and run_used>=per_run: caps.append(f"{model} {per_run} calls/run")
+        if model and day_used>=per_day: caps.append(f"{model} {per_day} calls/Pacific day")
+    return "; ".join(caps)
 
 def mark_overflow(cache):
     """Reviews made this run by the overflow model record it."""
@@ -232,6 +246,17 @@ def pace():
 # on top of it: 5 min a run on average, up to 11.7 min, all of it idle.
 collector.AI_SELECTION_PAUSE_SECONDS=0
 
+DEADLINE_DETAIL=f"CT Atlas deadline reached ({OVERFLOW_DEADLINE_MINUTES:g} min into the run); time is reserved for publication and geolocation."
+def bounded(kwargs):
+    """10 s to connect, and no longer to read than the time left (but at least
+    30 s): a request started at 199 min cannot run on to 203. A caller's own
+    shorter limit stays (the trend brief's 180 s)."""
+    timeout=kwargs.get("timeout")
+    read=timeout[1] if isinstance(timeout,tuple) else timeout
+    limit=min(240,max(30,seconds_left()))
+    if isinstance(read,(int,float)): limit=min(limit,read)
+    return dict(kwargs,timeout=(10,limit))
+
 def overflow_post(url,args,kwargs,primary_failure=None):
     """The same selection request on the overflow model, without mutating the
     collector's retry body or exceeding either lane or free-tier envelope.
@@ -246,6 +271,7 @@ def overflow_post(url,args,kwargs,primary_failure=None):
     kwargs=dict(kwargs,json=dict(kwargs["json"],model=OVERFLOW_MODEL))
     OVERFLOW_IDS.update(EVENT_ID_RE.findall(str(kwargs["json"].get("input") or "")))
     pace()
+    kwargs=bounded(kwargs)
     try:
         r=POST(url,*args,**kwargs)
     except collector.requests.RequestException as error:
@@ -275,6 +301,11 @@ def post(url,*args,**kwargs):
         quota_stop('recovery_day_boundary','Recovery stopped at the Pacific day boundary; restart with a freshly read ledger.')
     if RESUME_PENDING and gemini and not sel:
         raise collector.AISelectionQuotaError('Queue-only recovery does not request trend or incident-maintenance AI.')
+    # Every Gemini request, on either model: the selection stops and publishes
+    # what it reviewed; consolidation and the trend brief take their fallbacks.
+    if gemini and seconds_left()<=0:
+        if sel: quota_stop("selection_deadline",DEADLINE_DETAIL)
+        raise collector.AISelectionQuotaError(DEADLINE_DETAIL)
     if sel:
         check_lane_budget()
         if primary_spent or calls>=RUN_BUDGET or today_calls()>=DAY_BUDGET:
@@ -285,14 +316,14 @@ def post(url,*args,**kwargs):
                 quota_stop("overflow_quota_429","Gemini overflow model returned 429 and no selection budget is left.")
             if primary_spent:
                 quota_stop("primary_quota_429","Gemini article-selection returned 429 and no overflow budget is left.")
-            if OVERFLOW_MODEL and (time.monotonic()-PROCESS_START)/60>=OVERFLOW_DEADLINE_MINUTES:
-                quota_stop("selection_deadline","CT Atlas overflow deadline reached; time is reserved for publication and geolocation.")
             if calls>=RUN_BUDGET:
-                quota_stop("run_budget",f"CT Atlas self-imposed selection budget reached ({RUN_BUDGET} calls/run).")
-            quota_stop("daily_budget",f"CT Atlas daily selection budget reached ({DAY_BUDGET} calls/Pacific day).")
+                quota_stop("run_budget",f"CT Atlas self-imposed selection budget reached ({spent_caps()}).")
+            quota_stop("daily_budget",f"CT Atlas daily selection budget reached ({spent_caps()}).")
         calls+=1
         LANE_CALLS[ACTIVE_LANE]["primary"]+=1
-    if gemini: pace()
+    if gemini:
+        pace()
+        kwargs=bounded(kwargs)
     try:
         r=POST(url,*args,**kwargs)
     except collector.requests.RequestException as error:
