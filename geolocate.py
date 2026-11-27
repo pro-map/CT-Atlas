@@ -9,6 +9,7 @@ import sys
 import time
 import unicodedata
 from collections import Counter, defaultdict
+from datetime import datetime, timezone
 from difflib import SequenceMatcher
 
 import geonamescache
@@ -2750,6 +2751,35 @@ def load_preserved_event_ids():
     return set(ids)
 
 
+def utc_timestamp(value):
+    """An ISO 8601 date as a UTC timestamp, or None when it cannot be read."""
+    if not value:
+        return None
+    try:
+        moment = datetime.fromisoformat(str(value).strip().replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if moment.tzinfo is None:
+        moment = moment.replace(tzinfo=timezone.utc)
+    return moment.timestamp()
+
+
+def arrival_order(event):
+    """
+    Sort key, newest arrival first. An event arrives when it reaches the
+    database (added_at, recorded since 26 Nov 2026), else with its article;
+    within one arrival, the newest article goes first. Undated events last.
+    """
+    published = utc_timestamp(event.get("published"))
+    arrived = utc_timestamp(event.get("added_at"))
+    if arrived is None:
+        arrived = published
+    return (
+        -arrived if arrived is not None else math.inf,
+        -published if published is not None else math.inf,
+    )
+
+
 def main():
     preserved_event_ids = load_preserved_event_ids()
     print()
@@ -2915,11 +2945,16 @@ def main():
         )
 
     # New events first, then a refresh's remaining events; within them, the
-    # ones the current engine has not answered for their content.
+    # ones the current engine has not answered for their content, then the
+    # newest arrivals. Since 26 Nov 2026 the map's periods count an event
+    # from its added_at too: a late article added in this run belongs to
+    # today's 24-hour view, so it no longer waits behind older arrivals
+    # whose articles are newer.
     pending.sort(
         key=lambda item: (
             bool(event_by_id[item["event_id"]].get(REFRESH_PENDING_KEY)) and not FORCE_AI,
             answered_by_current_engine(item),
+            *arrival_order(event_by_id[item["event_id"]]),
         )
     )
 

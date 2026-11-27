@@ -325,6 +325,23 @@ class RunCapTests(unittest.TestCase):
         saved, sent, _ = self.run_main(list(saved.values()), cap=1)
         self.assertEqual(sent, [], "nothing left once the refresh is done")
 
+    def test_pending_events_go_newest_arrival_first(self):
+        # As in events.json: newest article first.
+        events = [
+            {"id": "fresh", "title": "Attack 1", "published": "2026-11-27T05:00:00+00:00",
+             "added_at": "2026-11-27T05:40:00+00:00"},
+            {"id": "before-added-at", "title": "Attack 2", "published": "2026-11-26T23:00:00+00:00"},
+            {"id": "leftover", "title": "Attack 3", "published": "2026-11-26T22:00:00+00:00",
+             "added_at": "2026-11-27T00:30:00+00:00"},
+            {"id": "late-article", "title": "Attack 4", "published": "2026-11-20T08:00:00Z",
+             "added_at": "2026-11-27T05:40:00+00:00"},
+        ]
+        saved, sent, _ = self.run_main(events, cap=4)
+        # A late article added in this run goes before older arrivals; an
+        # event without added_at arrives with its article.
+        self.assertEqual([request_ids(body)[0] for body in sent],
+                         ["fresh", "late-article", "leftover", "before-added-at"])
+
     def test_an_exhausted_rescue_keeps_no_low_confidence_point(self):
         def reply(body):
             if body["model"] == "rescue-model":
