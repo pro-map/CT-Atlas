@@ -256,6 +256,80 @@ class StoreModePushTests(unittest.TestCase):
         self.assertEqual(self.remote_main(), theirs)
 
 
+class PartialClonePushTests(unittest.TestCase):
+    """refresh-sanctions.yml checks out every commit and tree of main but only the
+    files of its tip (fetch-depth 0, filter blob:none), in store mode. The push
+    script's fetch, rebase and check then work with the files Git fetches on
+    demand. The remote allows filtered fetches, as GitHub does."""
+    clone, commit, push = PushDataCommitTests.clone, PushDataCommitTests.commit, PushDataCommitTests.push
+    remote_main = PushDataCommitTests.remote_main
+    store, staged_commit = StoreModePushTests.store, StoreModePushTests.staged_commit
+
+    def setUp(self):
+        StoreModePushTests.setUp(self)
+        # As in the repository: which store a local events.json was built from stays local.
+        self.commit(self.writer, {".gitignore": "/events.json.store-base\n"}, "Ignore the sidecar")
+        # The contract commit: data/events/ is the database and events.json is untracked.
+        self.store(self.writer, "migrate", "contract")
+        git("commit", "--quiet", "-m", "Contract", cwd=self.writer)
+        git("push", "--quiet", "origin", "HEAD:main", cwd=self.writer)
+        git("pull", "--quiet", "origin", "main", cwd=self.other)
+        self.store(self.other, "materialize")
+        git("config", "uploadpack.allowFilter", "true", cwd=self.remote)
+        self.partial = self.checkout("partial")
+
+    def checkout(self, name):
+        """What actions/checkout runs for ref main, fetch-depth 0 and filter blob:none."""
+        path = self.temp / name
+        path.mkdir()
+        for args in (("init", "--quiet"), ("remote", "add", "origin", self.remote.as_uri()),
+                     ("config", "user.email", "test@example.test"), ("config", "user.name", "Test"),
+                     ("fetch", "--quiet", "--filter=blob:none", "origin", "+refs/heads/*:refs/remotes/origin/*"),
+                     ("checkout", "--quiet", "-B", "main", "refs/remotes/origin/main")):
+            git(*args, cwd=path)
+        return path
+
+    def missing(self):
+        """Objects of the history this clone never downloaded (listing them fetches nothing)."""
+        listing = git("rev-list", "--objects", "--all", "--missing=print", cwd=self.partial)
+        return [line for line in listing.splitlines() if line.startswith("?")]
+
+    def test_the_clone_holds_the_whole_history_but_not_its_old_files(self):
+        self.assertEqual(git("config", "remote.origin.promisor", cwd=self.partial), "true")
+        self.assertEqual(git("rev-parse", "--is-shallow-repository", cwd=self.partial), "false")
+        self.assertEqual(git("rev-list", "--count", "main", cwd=self.partial), "5")
+        # The seed's events.json, for one: no commit checked out here holds it.
+        self.assertTrue(self.missing())
+
+    def test_a_list_commit_rebases_onto_a_store_commit_it_never_downloaded(self):
+        # The OFAC run's commit, after a map update moved main.
+        theirs = self.staged_commit(self.other, [*SEED, ("f", "Event f")], "Add f")
+        git("push", "--quiet", "origin", "HEAD:main", cwd=self.other)
+        self.commit(self.partial, {"sanctions-crypto.json": '{"addresses": ["T1"]}\n'}, "New list")
+        result = self.push(self.partial)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(git("rev-parse", "main^", cwd=self.remote), theirs)
+        self.assertEqual(git("show", "--name-only", "--format=", "main", cwd=self.remote), "sanctions-crypto.json")
+        # The rebased checkout holds the month files of their commit.
+        self.store(self.partial, "materialize")
+        self.assertEqual((self.partial / "events.json").read_bytes(), database(*SEED, ("f", "Event f")).encode())
+
+    def test_a_store_commit_is_rebased_checked_and_pushed(self):
+        # A writer of the database, once it checks out the same way.
+        theirs = self.commit(self.other, {"sanctions-crypto.json": '{"addresses": ["T2"]}\n'}, "Their list")
+        git("push", "--quiet", "origin", "HEAD:main", cwd=self.other)
+        self.store(self.partial, "materialize")
+        self.staged_commit(self.partial, [*SEED, ("g", "Event g")], "Add g")
+        result = self.push(self.partial)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("data/events is consistent (store mode)", result.stdout)
+        self.assertEqual(git("rev-parse", "main^", cwd=self.remote), theirs)
+        self.assertEqual(self.remote_main(), git("rev-parse", "HEAD", cwd=self.partial))
+        built = subprocess.run([sys.executable, "events_store.py", "build", "--ref", "HEAD", "--stdout"],
+                               cwd=self.partial, capture_output=True, check=True).stdout
+        self.assertEqual(built, database(*SEED, ("g", "Event g")).encode())
+
+
 class DataWorkflowTests(unittest.TestCase):
     def commit_steps(self, name):
         steps = re.split(r"(?m)^      - ", (WORKFLOWS / name).read_text(encoding="utf-8"))[1:]
@@ -270,6 +344,16 @@ class DataWorkflowTests(unittest.TestCase):
                 self.assertNotRegex((WORKFLOWS / name).read_text(encoding="utf-8"), r"\bgit (?:fetch|rebase|push)\b")
                 [step] = self.commit_steps(name)
                 self.assertLess(step.rindex("git commit"), step.index("bash tools/push_data_commit.sh"))
+
+    def test_the_ofac_refresh_clones_the_history_without_its_old_files(self):
+        # The canary of the checkout PartialClonePushTests rehearses: the other writers
+        # follow once its timed runs have pushed this way.
+        source = (WORKFLOWS / "refresh-sanctions.yml").read_text(encoding="utf-8")
+        checkout = re.search(r"(?ms)^      - name: Checkout current main\n.*?(?=^      - )", source)[0]
+        self.assertIn("ref: main\n", checkout)
+        self.assertIn("fetch-depth: 0\n", checkout)
+        self.assertIn("filter: blob:none\n", checkout)
+        self.assertIn("bash tools/push_data_commit.sh", source)
 
     def test_staged_sizes_are_checked_before_every_data_commit(self):
         for name in sorted(DATA_WORKFLOWS):
