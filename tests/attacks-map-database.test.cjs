@@ -301,9 +301,34 @@ test('the region list is filled once so opening the Report Generator never reset
   assert.match(extract('populateReportRegions'),/if \(!select \|\| select\.dataset\.populated\)/);
 });
 
+// The panel's own activation code, with its listeners kept by event type.
+function panelActivation(){
+  const listeners={};
+  let queries=0;
+  const panel={addEventListener:(type,listener)=>{(listeners[type]??=[]).push(listener);}};
+  const c=vm.createContext({databaseActivated:false,refreshDatabaseArchiveTotal(){},
+    document:{getElementById:id=>id==='databasePanel'?panel:null},
+    queryDatabase(){queries++;c.databaseActivated=true;return Promise.resolve();}});
+  const start=html.indexOf('const panel = document.getElementById("databasePanel");');
+  const last='panel?.addEventListener("focusin", activate);';
+  assert.ok(start>=0&&html.indexOf(last,start)>start,'the panel activation');
+  vm.runInContext(html.slice(start,html.indexOf(last,start)+last.length),c);
+  return {fire:type=>(listeners[type]||[]).forEach(listener=>listener({type})),queries:()=>queries};
+}
+
 test('the page never queries the database on load, only on the first use of the Database panel',()=>{
-  const init=html.slice(html.indexOf('The first touch of the Database panel'),html.indexOf('let dashboardRefreshTimer'));
-  assert.match(init,/addEventListener\("pointerdown", activate\)/);
+  // A finger that only starts scrolling the phone's sidebar fires pointerdown,
+  // never click: it downloaded the 5.8 MB database for nothing.
+  const scroll=panelActivation();
+  scroll.fire('pointerdown');scroll.fire('touchstart');
+  assert.equal(scroll.queries(),0);
+  scroll.fire('click');
+  assert.equal(scroll.queries(),1);
+  scroll.fire('click');scroll.fire('focusin');
+  assert.equal(scroll.queries(),1,'only the first use');
+  const keyboard=panelActivation();
+  keyboard.fire('focusin');
+  assert.equal(keyboard.queries(),1,'focus on one of its controls counts');
   assert.match(extract('onDatabaseFiltersChanged'),/if \(!databaseActivated && !chronologyOpen\) return;/);
 });
 
@@ -858,6 +883,29 @@ test('Database results cannot be reused after the map publishes a newer snapshot
   c.databaseResultsLoadedAt=Date.now()-61000;
   assert.equal(c.databaseCacheReusable('same'),false,'unchanged filters do not cache the list forever');
   assert.match(extract('loadDatabaseEvents'),/const required = mapDatabaseVersion;[\s\S]*\{ minVersion: required \}/);
+});
+
+test('a new publication re-queries the Database list only while it is open',()=>{
+  // Every tab that had once used the panel downloaded the 5.8 MB database
+  // again at each publication, three times a day, list open or not.
+  const queries=[];
+  const nodes={};
+  const c=vm.createContext({Number,String,Array,Set,
+    document:{getElementById:id=>nodes[id]??={textContent:'',innerText:''}},
+    allEvents:[],recentContextEvents:[],databaseSummary:null,databaseEventTotal:0,trendSummaryData:null,mapDataFacts:null,
+    mapDatabaseVersion:'2026-11-27T06:09:00Z',databaseSourceVersion:'2026-11-27T06:09:00Z',
+    mapSnapshotStatusFinalizedAt:'',mapSnapshotBytesHash:'',chronologyOpen:false,databaseActivated:true,
+    queryDatabase:force=>{queries.push(force);return Promise.resolve();},
+    linkDatabaseRowsToMap(){},renderDatabaseTotal(){},updateMapNotice(){},refreshDashboard(){},
+    dataPublishedTime:()=>null,collectionStatusDate:()=>''});
+  vm.runInContext(extract('databaseSnapshotCompatible')+extract('applyMapDatabase'),c);
+  const snapshot=version=>({last_updated:version,events:[],recent_events:[],collection_status:{finalized_at:version}});
+  c.applyMapDatabase(snapshot('2026-11-27T12:17:00Z'));
+  assert.deepEqual(queries,[],'a closed list waits for its next use');
+  assert.equal(c.databaseSnapshotCompatible(),false,'its old answer no longer counts as current');
+  c.chronologyOpen=true;
+  c.applyMapDatabase(snapshot('2026-11-27T18:17:00Z'));
+  assert.deepEqual(queries,[true],'an open list follows the new snapshot at once');
 });
 
 test('CBRN contextual Database rows link to their actual map markers',()=>{

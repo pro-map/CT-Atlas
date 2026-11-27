@@ -6613,7 +6613,12 @@ function applyMapDatabase(data) {
         mapDatabaseVersion = String(data.last_updated || data.updated_at || "");
         mapSnapshotStatusFinalizedAt = String(data.collection_status?.finalized_at || "");
         mapSnapshotBytesHash = String(data._publicationBytesHash || "");
-        if (databaseActivated && !databaseSnapshotCompatible()) {
+        // An open list follows the new snapshot at once. A closed one waits:
+        // opening it or changing a filter queries again (the old answer no
+        // longer counts as current), and reports and Custom Intelligence load
+        // the newer database themselves. A tab that once used the panel no
+        // longer downloads the 5.8 MB database again at every publication.
+        if (chronologyOpen && databaseActivated && !databaseSnapshotCompatible()) {
             queryDatabase(true).catch(() => {});
         }
 
@@ -12857,22 +12862,25 @@ document.addEventListener("DOMContentLoaded", () => {
         document.getElementById(id)?.addEventListener("change", onDatabaseFiltersChanged);
     });
 
-    // The first touch of the Database panel loads the group list and the
-    // match count; the page itself never queries the database on load.
+    // The first use of the Database panel (a click, or focus on one of its
+    // controls) loads the group list and the match count; the page itself never
+    // queries the database on load. Not pointerdown: a finger that only starts
+    // scrolling the phone's sidebar fires it too, and that downloaded the
+    // 5.8 MB database.
     const panel = document.getElementById("databasePanel");
     const activate = () => {
         refreshDatabaseArchiveTotal();
         if (databaseActivated) return;
         queryDatabase().catch(() => {});
     };
-    panel?.addEventListener("pointerdown", activate);
+    panel?.addEventListener("click", activate);
     panel?.addEventListener("focusin", activate);
 
     // The Database list is not refreshed here: re-querying it every two
     // minutes emptied the open list, reset its country and scroll position,
     // and froze the page, up to 7 s on a four-month list. It is queried again
-    // when it is opened, when a Database filter changes and at a new
-    // publication.
+    // when it is opened, when a Database filter changes and, while it is open,
+    // at a new publication.
     const refreshVisibleArchive = () => {
         if (document.visibilityState !== "hidden") {
             refreshDatabaseArchiveTotal();
