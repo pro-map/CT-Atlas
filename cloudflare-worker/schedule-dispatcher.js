@@ -21,13 +21,17 @@ const REQUEST_TIMEOUT_MS = 10000;
 // from 08:00 to 20:00, so the night's news is on the map before 8:00 and no daytime
 // update is more than six hours old. All three fall in one Gemini quota day (it
 // resets at 09:00 Paris), which is why each run may spend a third of it.
+// RadNuc runs at 10:27 and 16:27, so both spend its 40 calls in one quota day. The
+// 16:27 run, even from its last attempt and with its 30-minute limit, has committed
+// before the 18:17 map run checks out main: the map then publishes RadNuc's new row
+// itself, and no second commit and deploy follows the map's.
 const SCHEDULE_SLOTS = Object.freeze([
   { workflow: "consolidate-incidents.yml", hour: 7, minute: 37 },
   { workflow: "update-map.yml", hour: 6, minute: 17, inputs: { mode: "daily" } },
   { workflow: "daily-radnuc-background.yml", hour: 10, minute: 27 },
   { workflow: "update-map.yml", hour: 12, minute: 17, inputs: { mode: "daily" } },
   { workflow: "update-map.yml", hour: 18, minute: 17, inputs: { mode: "daily" } },
-  { workflow: "daily-radnuc-background.yml", hour: 18, minute: 27 },
+  { workflow: "daily-radnuc-background.yml", hour: 16, minute: 27 },
   { workflow: "sync-background-corpus.yml", hour: 20, minute: 47 },
   { workflow: "refresh-sanctions.yml", hour: 4, minute: 47 },
   { workflow: "refresh-sanctions.yml", hour: 9, minute: 47 },

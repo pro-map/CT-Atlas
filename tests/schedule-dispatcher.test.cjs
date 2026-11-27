@@ -83,11 +83,11 @@ test("no dispatched workflow keeps a GitHub schedule, or every slot would run tw
   }
 });
 
-test("the dispatcher keeps every Paris time GitHub's schedule had before it took over",()=>{
+test("the dispatcher starts each workflow at its agreed Paris times",()=>{
   const times=SCHEDULE_SLOTS.map(slot=>`${slot.workflow} ${String(slot.hour).padStart(2,"0")}:${String(slot.minute).padStart(2,"0")}`);
   assert.deepEqual(plain(times.sort()),[
     "consolidate-incidents.yml 07:37",
-    "daily-radnuc-background.yml 10:27","daily-radnuc-background.yml 18:27",
+    "daily-radnuc-background.yml 10:27","daily-radnuc-background.yml 16:27",
     "refresh-sanctions.yml 04:47","refresh-sanctions.yml 09:47","refresh-sanctions.yml 15:47",
     "refresh-sanctions.yml 17:47","refresh-sanctions.yml 20:47","refresh-sanctions.yml 22:47",
     "sync-background-corpus.yml 20:47",
@@ -169,11 +169,52 @@ test("a failed tick is retried on the next ones, and stops once started",async()
   up=true;
   const second=await runScheduleDispatcher(ON,at("2026-11-05T17:27:00Z"),fetcher);
   const third=await runScheduleDispatcher(ON,at("2026-11-05T17:37:00Z"),fetcher);
-  assert.equal(first[0].outcome,"failed");
-  assert.equal(second.find(r=>r.slot.startsWith("update-map")).outcome,"dispatched");
-  assert.equal(third.find(r=>r.slot.startsWith("update-map")).outcome,"already_started");
-  assert.equal(third.find(r=>r.slot.startsWith("daily-radnuc")).outcome,"already_started");
-  assert.equal(posted,2); // update-map once, RadNuc 18:27 once
+  // 18:17 to 18:37 Paris: the map slot is the only one due, RadNuc ran at 16:27.
+  const outcomes=results=>plain(results).map(result=>`${result.slot} ${result.outcome}`);
+  assert.deepEqual(outcomes(first),["update-map.yml 17 18 * * * failed"]);
+  assert.deepEqual(outcomes(second),["update-map.yml 17 18 * * * dispatched"]);
+  assert.deepEqual(outcomes(third),["update-map.yml 17 18 * * * already_started"]);
+  assert.equal(posted,1);
+});
+
+test("the evening RadNuc run starts at 16:27 Paris, winter and summer",async()=>{
+  for(const [tick,slot] of [["2026-11-05T15:27:00Z","27 16 * * *"],["2027-07-05T14:27:00Z","27 16 * * *"],["2026-11-05T09:27:00Z","27 10 * * *"]]){
+    const {calls,fetcher}=github();
+    const result=await runScheduleDispatcher(ON,at(tick),fetcher);
+    assert.deepEqual(plain(result),[{slot:`daily-radnuc-background.yml ${slot}`,outcome:"dispatched"}],tick);
+    assert.deepEqual(JSON.parse(posts(calls)[0].init.body),{ref:"main",inputs:{slot}},tick);
+  }
+});
+
+test("both RadNuc runs share one quota day, and the evening one is over before the 18:17 map run",()=>{
+  // The archive-review ledger allows 40 calls a Pacific day, 20 a run. A run may start on
+  // its last tick and the collect job stops after 30 minutes (daily-radnuc-background.yml).
+  const pacificDay=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles"});
+  const parisDay=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Paris"});
+  const radnuc=new Map(),eveningMap=new Map();
+  for(let ms=at("2026-11-01T00:07:00Z");ms<at("2027-11-02T00:00:00Z");ms+=600000){
+    for(const slot of dueSlots(ms)){
+      const day=parisDay.format(new Date(slot.startedAt));
+      if(slot.workflow==="daily-radnuc-background.yml"){
+        const runs=radnuc.get(day)||new Map();
+        const run=runs.get(slot.startedAt)||{startedAt:slot.startedAt,lastTick:ms};
+        run.lastTick=Math.max(run.lastTick,ms);
+        runs.set(slot.startedAt,run);
+        radnuc.set(day,runs);
+      }
+      if(slot.workflow==="update-map.yml"&&slot.hour===18)eveningMap.set(day,slot.startedAt);
+    }
+  }
+  const days=[...radnuc.keys()].slice(1,-1);
+  assert.ok(days.length>360);
+  for(const day of days){
+    const runs=[...radnuc.get(day).values()].sort((a,b)=>a.startedAt-b.startedAt);
+    assert.equal(runs.length,2,day);
+    const [morning,evening]=runs;
+    const latestEnd=evening.lastTick+30*60000;
+    assert.equal(pacificDay.format(new Date(morning.startedAt)),pacificDay.format(new Date(latestEnd)),day);
+    assert.ok(latestEnd<eveningMap.get(day),`${day}: RadNuc may still run when the 18:17 map run checks out main`);
+  }
 });
 
 test("every slot has three ticks in its window on all 366 days, across both clock changes",()=>{
