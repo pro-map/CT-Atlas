@@ -18,7 +18,10 @@ EXTRA_ALLOWED_ORIGINS = "https://ct-atlas-mirror.fairpeace.workers.dev,https://p
 # schedule-dispatcher.js starts the timed workflows when this is "true" and the secret
 # GITHUB_DISPATCH_TOKEN is set in Cloudflare (never commit it). The workflows have no
 # schedule: trigger of their own any more, so this is the only thing that starts their
-# timed runs: without the secret, no collection runs.
+# timed runs: without the secret, no collection runs. The token in use is a classic
+# personal access token (repo scope, no expiry). The dispatcher emails the owner when a
+# slot's last attempt fails and when a map slot has published nothing for 3 hours, with
+# the feedback secrets RESEND_API_KEY and FEEDBACK_TO_EMAIL; without them it sends nothing.
 SCHEDULE_DISPATCH_ENABLED = "true"
 
 [[durable_objects.bindings]]
