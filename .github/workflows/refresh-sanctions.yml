@@ -119,7 +119,8 @@ jobs:
     needs: refresh
     if: ${{ needs.refresh.outputs.pages == 'true' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    # Room for deploy-pages' two attempts of up to 10 min each, 30 s apart.
+    timeout-minutes: 25
     permissions:
       contents: read
       pages: write

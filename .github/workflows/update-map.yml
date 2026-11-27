@@ -42,6 +42,7 @@ concurrency:
 jobs:
   validate_mode:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions: {}
     steps:
       - name: Reject cancelled historical collection before setup
@@ -391,6 +392,9 @@ jobs:
     # A failed collector can safely publish its restored data plus honest status.
     if: ${{ always() && needs.update.outputs.checkpoint_outcome == 'success' }}
     runs-on: ubuntu-latest
+    # Normally 1-4 min. Room for deploy-pages' two attempts of up to 10 min each
+    # and for the verify retries, but not for 6 hours in the shared lock.
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -433,6 +437,7 @@ jobs:
     # this one: both share the ct-map-update-main lock. The ledger must be pushed.
     if: ${{ always() && needs.update.outputs.checkpoint_outcome == 'success' && needs.update.outputs.recovery_wanted == 'true' && (github.event_name == 'schedule' || (inputs.mode == 'daily' && inputs.slot != '')) }}
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
       actions: write
     steps:
@@ -449,6 +454,7 @@ jobs:
     # main when ct-atlas.com does not serve it.
     if: ${{ always() && needs.update.outputs.map_health == 'starved' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions: {}
     steps:
       - name: Fail visibly because this run starved the map

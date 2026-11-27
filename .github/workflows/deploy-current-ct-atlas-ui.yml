@@ -70,6 +70,9 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-24.04
+    # Normally about 2 min. Room for deploy-pages' two attempts of up to 10 min each
+    # and for the verify retries, but not for 6 hours in the shared lock.
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -185,13 +188,18 @@ jobs:
         # The map and Database logic inline in index.html is covered only by this Node suite.
         # A failure stops this deploy, not the Cloudflare mirror: it also deploys main on its own
         # push trigger and after the other publishing workflows, the status refresh among them.
-        run: node --test tests/*.test.cjs
+        # It takes about a minute. A test that leaves a timer or a socket open would keep
+        # node --test, and the shared lock, waiting forever: --test-force-exit ends the run
+        # once every test is done, and the step limit stops a test that never ends.
+        timeout-minutes: 10
+        run: node --test --test-force-exit tests/*.test.cjs
       - name: Name the failing Node tests
         # Job logs are not public, annotations are.
         if: failure()
+        timeout-minutes: 10
         shell: bash
         run: |
-          node --test --test-reporter=tap tests/*.test.cjs > node-suite.txt 2>&1 || true
+          node --test --test-force-exit --test-reporter=tap tests/*.test.cjs > node-suite.txt 2>&1 || true
           summary="$(grep -E -A3 '^ *(not ok|error:)' node-suite.txt | grep -v '^--' | head -n 60 | cut -c1-200 | awk '{printf "%s%%0A", $0}')"
           echo "::error title=Node suite::${summary:-the suite failed but named no test}"
       - name: Configure GitHub Pages

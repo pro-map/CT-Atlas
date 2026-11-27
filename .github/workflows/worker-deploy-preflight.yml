@@ -33,13 +33,15 @@ jobs:
       # that the two agree (docs/STORAGE_MIGRATION.md). Before anything reads it.
       - name: Materialize events.json from the store
         run: python3 events_store.py materialize
+      # The same flag and limit as the deploys that run this suite.
       - name: Validate Worker JavaScript and full regression suite
+        timeout-minutes: 10
         run: |
           for file in cloudflare-worker/*.js; do
             node --input-type=module --check < "$file"
           done
           node --check crypto.js
-          node --test tests/*.test.cjs
+          node --test --test-force-exit tests/*.test.cjs
       - name: Validate supporting Python scripts
         run: |
           python3 tests/update_sanctions_test.py

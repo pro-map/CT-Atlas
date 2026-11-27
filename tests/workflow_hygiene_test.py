@@ -61,8 +61,8 @@ def run_order(block):
     return order
 
 
-# The Node suite counts: several of its tests spawn python3 themselves.
-PYTHON = re.compile(r"(?<![\w.-])python3?(?:\.\d+)?(?![\w.-])|\bnode --test tests/\*\.test\.cjs")
+# The Node suite counts, whatever its options: several of its tests spawn python3 themselves.
+PYTHON = re.compile(r"(?<![\w.-])python3?(?:\.\d+)?(?![\w.-])|\bnode --test(?: --[\w=-]+)* tests/\*\.test\.cjs")
 
 
 def python_commands(step):
@@ -194,7 +194,8 @@ class RunnerImageTests(unittest.TestCase):
 
     def test_the_scan_sees_every_way_of_calling_python(self):
         for command in ("python3 <<'PY'", 'python3 "tools/check.py"', "python3 $RUNNER_TEMP/check.py",
-                        "python3.12 tools/check.py", "/usr/bin/python3 -V", "node --test tests/*.test.cjs"):
+                        "python3.12 tools/check.py", "/usr/bin/python3 -V", "node --test tests/*.test.cjs",
+                        "node --test --test-force-exit --test-reporter=tap tests/*.test.cjs > suite.txt"):
             with self.subTest(command=command):
                 self.assertEqual(undeclared_python(workflow("ubuntu-latest", "run: " + command)), {"check": [command]})
         shell = workflow("ubuntu-latest", "shell: python\n        run: print(1)")
@@ -207,7 +208,10 @@ class RunnerImageTests(unittest.TestCase):
         self.assertNotEqual(stripped, source)
         for edited in (stripped, stripped.replace("runs-on: ubuntu-24.04", "runs-on: ubuntu-latest")):
             self.assertEqual(undeclared_python(edited),
-                             {"deploy": ["python3 events_store.py materialize", "node --test tests/*.test.cjs"]})
+                             {"deploy": ["python3 events_store.py materialize",
+                                         "node --test --test-force-exit tests/*.test.cjs",
+                                         "node --test --test-force-exit --test-reporter=tap tests/*.test.cjs "
+                                         "> node-suite.txt 2>&1 || true"]})
 
     def test_the_scan_treats_any_runner_but_a_numbered_image_as_moving(self):
         command = "run: python3 tools/check.py"
@@ -256,6 +260,76 @@ class RunnerImageTests(unittest.TestCase):
         for name in ("Validate Worker JavaScript", "Run the Node regression suite",
                      "Run the Python release checks"):
             self.assertLess(names.index(name), names.index("Deploy Worker"))
+
+
+LOCK = re.compile(r"(?m)^concurrency:[ \t]*\n(?:[ \t]*#.*\n)*  group: ct-map-update-main[ \t]*$")
+# A finished one-off migration that only runs by hand, left as it is for the owner.
+UNBOUNDED_LEFT_TO_OWNER = {("retire-judicial.yml", "deploy")}
+# The whole Node suite, whatever its options.
+SUITE = re.compile(r"\bnode --test\b[^\n]*\btests/\*\.test\.cjs")
+
+
+def job_limit(block):
+    match = re.search(r"(?m)^    timeout-minutes: (\d+)[ \t]*$", block)
+    return int(match[1]) if match else None
+
+
+class LockHolderTimeoutTests(unittest.TestCase):
+    """While a job of the ct-map-update-main lock runs, every map slot, status refresh
+    and OFAC run queued behind it waits, and GitHub stops a job with no limit only
+    after 360 minutes."""
+
+    def lock_jobs(self):
+        found = {}
+        for path in sorted(WORKFLOWS.glob("*.yml")):
+            source = path.read_text(encoding="utf-8")
+            if LOCK.search(source):
+                found.update({(path.name, name): block for name, block in jobs(source).items()})
+        self.assertGreater(len(found), 15, "the lock scan found too few jobs to be trusted")
+        return found
+
+    def test_no_job_in_the_data_lock_can_hold_it_for_hours(self):
+        unbounded = sorted(key for key, block in self.lock_jobs().items() if job_limit(block) is None)
+        self.assertEqual(unbounded, sorted(UNBOUNDED_LEFT_TO_OWNER))
+
+    def test_a_job_that_deploys_pages_leaves_room_for_its_second_attempt(self):
+        # .github/actions/deploy-pages tries twice, 30 s apart, and deploy-pages itself
+        # gives up after 10 minutes. Two status refreshes did stall that long (10 min 15 s
+        # and 10 min 23 s): their 15-minute job leaves no time for a second attempt.
+        checked = 0
+        for key, block in self.lock_jobs().items():
+            if "uses: ./.github/actions/deploy-pages" in block and key not in UNBOUNDED_LEFT_TO_OWNER:
+                checked += 1
+                with self.subTest(job=key):
+                    self.assertGreaterEqual(job_limit(block), 25)
+        self.assertGreaterEqual(checked, 8)
+
+    def test_a_job_that_checks_nothing_out_gets_minutes_not_hours(self):
+        small = {key: job_limit(block) for key, block in self.lock_jobs().items()
+                 if "actions/checkout@" not in block}
+        self.assertLessEqual({("update-map.yml", name) for name in ("validate_mode", "recovery", "health")},
+                             set(small))
+        for key, limit in small.items():
+            with self.subTest(job=key):
+                self.assertLessEqual(limit, 5)
+
+    def test_every_run_of_the_whole_node_suite_ends_when_its_tests_do(self):
+        # A test that leaves a timer or a socket open keeps node --test running for good
+        # (reproduced), and the UI deploy runs the suite inside the lock. --test-force-exit
+        # ends the run once every test is done; the step limit stops one that never ends.
+        found = 0
+        for path in sorted(WORKFLOWS.glob("*.yml")):
+            for step in steps(path.read_text(encoding="utf-8")):
+                for line in step.splitlines():
+                    if SUITE.search(line) and not line.lstrip().startswith("#"):
+                        found += 1
+                        with self.subTest(workflow=path.name, step=step_name(step)):
+                            self.assertIn("--test-force-exit", line)
+                            limit = re.search(r"(?m)^        timeout-minutes: (\d+)[ \t]*$", step)
+                            self.assertIsNotNone(limit, "the step has no limit of its own")
+                            self.assertLessEqual(int(limit[1]), 10)
+        # The UI deploy and the Worker deploy, each with its failure re-run, and the preflight.
+        self.assertGreaterEqual(found, 5)
 
 
 class WorkerSecretGateTests(unittest.TestCase):

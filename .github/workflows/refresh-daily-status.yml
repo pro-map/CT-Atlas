@@ -30,7 +30,9 @@ jobs:
   refresh:
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.head_repository.full_name == github.repository }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # Its deploy starts 1-2 min in, and deploy-pages may try twice, up to 10 min each
+    # and 30 s apart: at 15 min a stalled first attempt left no time for the second.
+    timeout-minutes: 25
     steps:
       - name: Checkout current main
         uses: actions/checkout@v6
