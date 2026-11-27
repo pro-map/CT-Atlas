@@ -72,6 +72,7 @@ return withCryptoProviderStatus(request, env, async () => {
 // Origin. See corsHeaders() in shared.js for how this is consumed.
 env = { ...env, __requestOrigin: request.headers.get("Origin") || "" };
 const url = new URL(request.url);
+const route = async () => {
 if (request.method === "OPTIONS") {
 return new Response(null, { status: 204, headers: corsHeaders(env) });
 }
@@ -324,6 +325,18 @@ recordOutcome("failed");
 const status = Number(error?.code) === 429 ? 429 : 503;
 return jsonResponse({ error: cleanText(error?.message || "Report generation failed.", 300), ...(status === 429 ? { retry_after_seconds: 300 } : {}) }, status, env);
 } finally { ctx.waitUntil(gateCall(env, "/release", { permitId, username })); }
+};
+// The one error boundary. A gate call that throws (a Durable Object reset by a deploy, an
+// overload) would otherwise leave fetch() uncaught, and Cloudflare would answer with an error
+// page without CORS, which the page can only read as "Failed to fetch". `await`, so a handler's
+// rejected promise is caught too. Only the path and the error's name are logged, never a token
+// or a body (a source image's path carries its token). A CPU kill (1102) cannot be caught here.
+try {
+return await route();
+} catch (error) {
+console.error("Request failed", url.pathname.startsWith("/source-image/") ? "/source-image/" : cleanText(url.pathname, 100), cleanText(error?.name, 40));
+return jsonResponse({ error: "The service is briefly unavailable. Please retry.", retryable: true }, 503, env);
+}
 });
 },
 async scheduled(controller, env, ctx) {
