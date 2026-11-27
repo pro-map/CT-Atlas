@@ -21,7 +21,8 @@ function harness(extra={}){
   const context=vm.createContext({...helpers,URL,URLSearchParams,Request,Response,
     console:{log(){},warn(){},error(){}},...extra});
   vm.runInContext(source('cloudflare-worker/deep-search.js'),context);
-  return {context,...vm.runInContext('({deduplicateRows,compareWithAtlas,buildEvidence,handleDeepSearch,NOT_ILLUSTRATIONS,REPORT_INSTRUCTION})',context)};
+  return {context,...vm.runInContext('({deduplicateRows,compareWithAtlas,buildEvidence,handleDeepSearch,'+
+    'pageDatabaseEvidence,assembleDeepSearch,NOT_ILLUSTRATIONS,REPORT_INSTRUCTION})',context)};
 }
 
 const background={title:'Paris conducts nuclear emergency exercise',summary:'An emergency preparedness exercise.',
@@ -70,7 +71,6 @@ test('Deep Search uses RadNuc background as evidence without increasing event, g
     jsonResponse:(body,status=200)=>new Response(JSON.stringify(body),{status}),
     gateCall:async(env,path)=>new Response(JSON.stringify(path==='/session-get'?{username:'analyst'}:
       path==='/acquire'?{permit_id:'permit'}:path==='/cache-get'?{hit:false}:{ok:true})),
-    fetchEventsDatabase:async()=>({ok:true,db:{events:[incident]}}),
     searchCorpusForDeepSearch:async()=>({available:true,rows:[background]}),
     illustrationCandidates:items=>items.map(item=>({id:item.id,url:item.url})),
     fixturePlan:{queries:[{language:'en',variant:'primary',query:'Paris nuclear safety',anchor:'Paris'}],
@@ -84,10 +84,19 @@ test('Deep Search uses RadNuc background as evidence without increasing event, g
       return {title:'Paris nuclear situational context',analysis:'A terrorism investigation is separate from routine preparedness [S01, S02].'};
     }
   });
-  vm.runInContext('sanitizePlan = () => fixturePlan; retrieveNews = async () => fixtureRetrieval; callGeminiJson = modelStub;',h.context);
-  const response=await h.handleDeepSearch(new Request('https://atlas.test/deep-search',{
+  vm.runInContext('sanitizePlan = () => fixturePlan; callGeminiJson = modelStub;',h.context);
+  // The search as the page runs it: the Worker plans, the page assembles the evidence from its
+  // own copy of the database and the searches, the Worker writes the report.
+  const step=body=>h.handleDeepSearch(new Request('https://atlas.test/deep-search',{
     method:'POST',headers:{'X-Session-Token':'session','Content-Type':'application/json'},
-    body:JSON.stringify({user_id:'analyst',question:'Paris nuclear safety and preparedness'})}),{}, {waitUntil(){}});
+    body:JSON.stringify({user_id:'analyst',question:'Paris nuclear safety and preparedness',...body})}),{}, {waitUntil(){}});
+  const planned=await (await step({step:'plan'})).json();
+  const period=planned.detected_period;
+  const window={mode:period.mode,label:period.label,startDt:new Date(period.start),endDt:new Date(period.end)};
+  const assembly=h.assembleDeepSearch({...h.pageDatabaseEvidence({events:[incident]},planned.plan,window,{}),
+    plan:planned.plan,priorityLanguages:planned.priority_languages,retrieval:h.context.fixtureRetrieval,corpus:planned.corpus});
+  const response=await step({step:'report',permit_id:planned.permit_id,interpreted_request:planned.plan.interpreted_request,
+    detected_period:period,assembly:plain(assembly)});
   assert.equal(response.status,200);
   const report=await response.json();
   assert.equal(report.evidence.length,2);

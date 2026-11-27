@@ -250,17 +250,19 @@ test('buildEvidence honours a reduced slot count',()=>{
   assert.equal(c.buildEvidence(rows,[],0).length,0);
 });
 
-test('Deep Search consults the database before external search and numbers evidence database-first',()=>{
+test('Deep Search takes its database evidence from the page and numbers it first',()=>{
   const source=fs.readFileSync('cloudflare-worker/deep-search.js','utf8');
+  // The Worker never reads the events database for a search: the page sends its own copy's
+  // evidence (pageDatabaseEvidence), and a page from before the steps is told to reload.
   const handler=source.slice(source.indexOf('export async function handleDeepSearch('));
-  assert.ok(handler.indexOf('readDatabaseEvidence(env, plan, window, filters)')>=0,'the handler reads the database');
-  assert.ok(handler.indexOf('readDatabaseEvidence(env, plan, window, filters)')<handler.indexOf('await retrieveNews('),'database first');
-  // The page and the old one-request path assemble the evidence with the same function.
+  assert.doesNotMatch(handler,/readDatabaseEvidence|fetchEventsDatabase|retrieveNews/);
+  const calls=(source.match(/readDatabaseEvidence\(/g)||[]).length-(source.match(/function readDatabaseEvidence\(/g)||[]).length;
+  assert.equal(calls,0,'nothing in the Worker reads the database for a search');
+  const client=fs.readFileSync('deep-search.js','utf8');
+  assert.match(client,/core\.assembleDeepSearch\(\{\.\.\.core\.pageDatabaseEvidence\(db,plan,searchWindow,scope\),plan,priorityLanguages,retrieval,corpus\}\)/);
   const assembly=source.slice(source.indexOf('export function assembleDeepSearch('));
   assert.match(assembly,/const noCurrentReporting = !unique\.length && !databaseRows\.length;/);
   assert.match(assembly,/\.\.\.databaseRows\.map\(evidenceItem\),\s*\.\.\.buildEvidence\(externalRows, priorityLanguages, DEEP_SEARCH_MAX_EVIDENCE - databaseRows\.length\)/);
-  assert.match(handler,/acceptDeepSearchAssembly\(\s*assembleDeepSearch\(\{ databaseVersion, databaseRows, mapEvents, plan, priorityLanguages, retrieval, corpus \}\)\)/);
-  assert.equal((source.match(/fetchEventsDatabase\(env\)/g)||[]).length,1,'still a single events fetch');
   assert.match(source,/search_engine "ct_atlas_database" are verified events/);
 });
 

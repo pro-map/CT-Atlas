@@ -1502,9 +1502,8 @@ export function pageDatabaseEvidence(db, plan, window, rawFilters) {
   return databaseEvidence(db, plan, window, parseDatabaseFilters({ ...rawFilters, period_days: null }));
 }
 
-// All a search takes from the database, for a page opened before the search moved to the
-// browser. The parsed copy lives in this frame only: a local of the handler stays reachable
-// through the news search and the model calls that follow.
+// Unused: a request without a step is refused (handleDeepSearch). It goes with the next change
+// to tests/events-lite.test.cjs, which still expects this file to read the events database.
 async function readDatabaseEvidence(env, plan, window, filters) {
   let db = null;
   try {
@@ -1754,8 +1753,9 @@ function languageDiagnostics(plan, retrieval, priorityLanguages = []) {
 //   "fetch"  one search provider's answer, relayed unread (allow-listed addresses only);
 //   "report" the cleaned evidence pack to the model, then the cache and the allowance.
 // The page parses the searches, reads its own copy of the database and compares and ranks
-// the results with this file's functions (assembleDeepSearch). A request without a step is a
-// page opened before that change: the whole search, as before.
+// the results with this file's functions (assembleDeepSearch). A request without a step comes
+// from a page opened before that change, which expects the whole search from one request: it
+// is answered 409, "Reload CT Atlas".
 
 // Everything between the searches and the model: the external results compared with the
 // map, the evidence pack (database events first) and the retrieval summary.
@@ -2174,6 +2174,8 @@ export async function handleDeepSearch(request, env, ctx) {
   if (auth.error) return auth.error;
   const username = auth.username;
   if (body.step === "fetch") return relaySearch(body, env, username);
+  // A page from before the steps (see "the steps" above): never a whole search here.
+  if (body.step !== "plan" && body.step !== "report") return jsonResponse({ error: "Reload CT Atlas" }, 409, env);
 
   const question = cleanText(body.question, 1200);
   if (question.length < 8) return jsonResponse({ error: "Enter a more specific Deep Search question." }, 400, env);
@@ -2194,69 +2196,8 @@ export async function handleDeepSearch(request, env, ctx) {
     region: filters.region, topic: filters.topic, actor_group: filters.actorGroup,
     version: DEEP_SEARCH_VERSION
   };
-  if (body.step === "plan" || body.step === "report") {
-    // The page assembles the evidence, so a stepped report is only ever served back to its analyst.
-    const stepCacheKey = "deep:" + await sha256(JSON.stringify({ ...keyFields, username }));
-    const stepRequest = { username, question, filters, scope, stepCacheKey };
-    return body.step === "plan" ? planDeepSearch(env, ctx, stepRequest) : reportDeepSearch(env, ctx, stepRequest, body);
-  }
-
-  // A page opened before the steps: the whole search in this one request.
-  const cacheKey = await sha256(JSON.stringify(keyFields));
-  const acquired = await acquireDeepSearch(env, ctx, { username, question, filters, scope });
-  if (acquired.error) return acquired.error;
-  const { permitId, logOutcome, recordOutcome } = acquired;
-
-  try {
-    const cachedReport = await serveCachedDeepSearch(env, ctx, { cacheKey: "deep:" + cacheKey, permitId, username, logOutcome });
-    if (cachedReport) return cachedReport;
-
-    const planRaw = await callGeminiJson(
-      env, PLAN_INSTRUCTION,
-      `Analyst question: ${question}\nToday's date: ${isoDateOnly(new Date())}.` +
-        (hasActiveDatabaseFilters(filters) ? `\nAnalyst's database scope (place · category · group): ${scope}.` : ""),
-      PLAN_SCHEMA, 6000
-    );
-    const plan = sanitizePlan(planRaw, question);
-    if (!plan.queries.length) {
-      recordOutcome("failed");
-      return jsonResponse({ error: "Deep Search could not create a usable multilingual search plan." }, 422, env);
-    }
-
-    const window = resolveSearchWindow(plan);
-    const detectedPeriod = {
-      mode: window.mode,
-      start: window.startDt.toISOString(),
-      end: window.endDt.toISOString(),
-      label: window.label
-    };
-
-    const priorityLanguages = resolvePriorityLanguages(question, plan.priority_languages || []);
-
-    // 1. The CT Atlas database first (same single events fetch as before,
-    //    just moved ahead of the external search -- no extra subrequest).
-    const { databaseVersion, databaseRows, mapEvents } = await readDatabaseEvidence(env, plan, window, filters);
-
-    // 2. Then external search.
-    const retrieval = await retrieveNews(plan, window, priorityLanguages);
-    // CT Atlas's own archive (D1 background corpus, one binding query): merged
-    // before de-duplication so an archived copy of a live result corroborates
-    // it, and so a question still gets evidence when live providers fail.
-    const corpus = await searchCorpusForDeepSearch(env, {
-      plan, start: window.startDt, end: window.endDt,
-      searchQuery: plan.queries.find(item => item.language === "en" && item.variant === "primary")?.query || question
-    });
-    const assembly = acceptDeepSearchAssembly(
-      assembleDeepSearch({ databaseVersion, databaseRows, mapEvents, plan, priorityLanguages, retrieval, corpus }));
-
-    const report = await writeDeepSearchReport(env, {
-      question, scope, interpretedRequest: plan.interpreted_request, detectedPeriod, assembly
-    });
-    return await finishDeepSearch(env, ctx, { report, cacheKey: "deep:" + cacheKey, permitId, username, logOutcome });
-  } catch (error) {
-    recordOutcome("failed");
-    return deepSearchFailure(error, env);
-  } finally {
-    ctx.waitUntil(gateCall(env, "/release", { permitId, username }));
-  }
+  // The page assembles the evidence, so a stepped report is only ever served back to its analyst.
+  const stepCacheKey = "deep:" + await sha256(JSON.stringify({ ...keyFields, username }));
+  const stepRequest = { username, question, filters, scope, stepCacheKey };
+  return body.step === "plan" ? planDeepSearch(env, ctx, stepRequest) : reportDeepSearch(env, ctx, stepRequest, body);
 }
