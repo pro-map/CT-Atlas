@@ -23,9 +23,11 @@ import {
   MAX_EVENTS_PREVIOUS
 } from "./shared.js";
 // The page imports this file and, through it, shared.js without a cache version (the Worker's
-// bundler cannot resolve one): a browser can hold the previous shared.js for ten minutes after
-// a deploy. Import only names shared.js has long exported; the Worker passes in anything newer
-// (the coverage note below).
+// bundler cannot resolve one). An open tab keeps the shared.js it loaded first until it is
+// reloaded, often for a whole working day, and a new tab can get the previous one from the
+// browser cache for ten minutes after a deploy. Import only names shared.js has long exported
+// (tests/report-late-arrivals.test.cjs lists them): the Worker passes in anything newer (the
+// coverage note below), and a newer rule is written out here (the period rule below).
 
 const DAY_MS = 86400000;
 const MAX_CATEGORIES = 16;
