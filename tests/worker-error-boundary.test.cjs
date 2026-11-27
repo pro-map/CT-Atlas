@@ -3,7 +3,9 @@
 const {test}=require("node:test");
 const assert=require("node:assert/strict");
 const crypto=require("node:crypto");
+const fs=require("node:fs");
 const path=require("node:path");
+const vm=require("node:vm");
 const {pathToFileURL}=require("node:url");
 
 const entry=import(pathToFileURL(path.resolve("cloudflare-worker/index.js")).href);
@@ -83,4 +85,55 @@ test("answers that are not failures are unchanged: a preflight, an unknown path,
   const expired=await app.fetch(request("GET","/session-check"),env,ctx);
   assert.equal(expired.status,401);
   assert.deepEqual(await expired.json(),{error:"Session expired."});
+});
+
+// ---------------------------------------------------------------- the Crypto page's session check
+
+// The real crypto.js in a vm with a fake DOM; only its session check runs.
+function cryptoPage(answer){
+  const nodes=new Map();
+  const element=id=>{
+    if(!nodes.has(id))nodes.set(id,{id,value:"",textContent:"",className:"",classList:{add(){},remove(){},toggle(){}}});
+    return nodes.get(id);
+  };
+  const location={href:"https://ct-atlas.com/crypto.html",search:""};
+  const stored={ct_map_session_token:TOKEN,ct_map_username:"analyst"};
+  const context=vm.createContext({
+    console:{warn(){},log(){},error(){}},
+    document:{readyState:"loading",addEventListener(){},getElementById:element,body:{classList:{add(){},remove(){}}}},
+    sessionStorage:{getItem:key=>stored[key]??null},
+    window:{location,CTAtlasCryptoReport:require("../crypto-report.js")},
+    setTimeout,clearTimeout,URL,URLSearchParams,
+    fetch:async()=>answer()
+  });
+  vm.runInContext(fs.readFileSync("crypto.js","utf8").replace(/\}\)\(\);\s*$/,"globalThis.verifySession=verifySession;})();"),context);
+  return {verify:()=>context.verifySession(),location,status:()=>element("cryptoStatus")};
+}
+
+for(const status of [401,403]){
+  test(`the Crypto page signs out on the Worker's own ${status}`,async()=>{
+    const page=cryptoPage(()=>Response.json({error:"Session expired."},{status}));
+    assert.equal(await page.verify(),false);
+    assert.equal(page.location.href,"index.html");
+  });
+}
+
+for(const [label,answer] of [
+  ["the Worker's 503",()=>Response.json({error:"The service is briefly unavailable. Please retry.",retryable:true},{status:503})],
+  ["a proxy's 502 page",()=>new Response("<html>bad gateway</html>",{status:502})]
+]){
+  test(`the Crypto page keeps the session on ${label} and says the check is unavailable`,async()=>{
+    const page=cryptoPage(answer);
+    assert.equal(await page.verify(),false);
+    assert.equal(page.location.href,"https://ct-atlas.com/crypto.html","not sent to the sign-in page");
+    assert.match(page.status().textContent,/^Session check unavailable\./);
+    assert.match(page.status().className,/\berror\b/);
+  });
+}
+
+test("the Crypto page goes on after a valid session check",async()=>{
+  const page=cryptoPage(()=>Response.json({ok:true,username:"analyst"}));
+  assert.equal(await page.verify(),true);
+  assert.equal(page.location.href,"https://ct-atlas.com/crypto.html");
+  assert.equal(page.status().textContent,"");
 });
