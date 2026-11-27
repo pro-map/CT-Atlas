@@ -4,6 +4,7 @@ import hashlib
 import io
 import json
 import os
+import posixpath
 import re
 import subprocess
 import sys
@@ -135,6 +136,64 @@ class PublicationAuditTests(unittest.TestCase):
                 compact = mirror.compact_json_bytes((root / ("source-" + name)).read_bytes())
                 self.assertEqual(result["files"][name]["sha256_bytes"], hashlib.sha256(compact).hexdigest())
             self.assertEqual(result["files"]["events-map.json"]["record_count"], 1)
+
+    def deploy(self, root, data, ui):
+        """Writes what a deploy publishes into root: the three datasets built from data,
+        and the UI files of ui ({path: text}). Returns the manifest."""
+        excluded = light.load_excluded()
+        audit.write(root / "events.json", data)
+        audit.write(root / "events-lite.json", light.build_lite(data, excluded))
+        audit.write(root / "events-map.json", map_file.build_map(data, excluded, now=datetime(2026, 11, 3, tzinfo=timezone.utc)))
+        for name, text in ui.items():
+            (root / name).parent.mkdir(parents=True, exist_ok=True)
+            (root / name).write_bytes(text.encode("utf-8"))
+        return audit.manifest(root, root / "publication-manifest.json")
+
+    def test_the_ui_version_changes_with_the_code_and_never_with_the_data(self):
+        # A tab keeps the code it loaded for its whole session, and most deploys publish
+        # data alone. The commit cannot tell them apart: every data commit moves it.
+        data = {"events": [{"id": "a", "title": "Attack", "published": "2026-11-01", "summary": "Example", **POINT}]}
+        ui = {name: f"// {name}\n" for name in audit.UI_FILES}
+        with tempfile.TemporaryDirectory() as pages, tempfile.TemporaryDirectory() as mirror:
+            site = Path(pages)
+            first = self.deploy(site, data, ui)
+            version = first["ui_version"]
+            self.assertRegex(version, r"^[0-9a-f]{64}$")
+            self.assertEqual(audit.read(site / "publication-manifest.json")["ui_version"], version)
+            # The mirror publishes the same files from its own folder.
+            self.assertEqual(self.deploy(Path(mirror), data, ui)["ui_version"], version)
+            # A data deploy: new records, and files no page loads.
+            data["events"].append({"id": "b", "title": "Attack", "published": "2026-11-02", "summary": "Example", **POINT})
+            (site / "robots.txt").write_text("User-agent: *\n", encoding="utf-8")
+            (site / "_events").mkdir()
+            (site / "_events" / "events-map-0000000000000000-00000.bin").write_bytes(b"{}")
+            after = self.deploy(site, data, {})
+            self.assertNotEqual(after["files"]["events.json"]["sha256_canonical_json"],
+                                first["files"]["events.json"]["sha256_canonical_json"])
+            self.assertEqual(after["ui_version"], version)
+            for name in ("index.html", "workspace-ui.js", "deep-search.css", "cloudflare-worker/shared.js"):
+                with self.subTest(changed=name):
+                    self.assertNotEqual(self.deploy(site, data, {name: ui[name] + "// fixed\n"})["ui_version"], version)
+                    self.assertEqual(self.deploy(site, data, {name: ui[name]})["ui_version"], version)
+            # A page taken down is a change too.
+            (site / "privacy.html").unlink()
+            self.assertNotEqual(self.deploy(site, data, {})["ui_version"], version)
+
+    def test_the_ui_version_covers_every_script_and_style_the_pages_load(self):
+        # Followed as a browser would: the pages, what they load, what those scripts add,
+        # and the Worker modules they import. Vendor folders are left out on purpose.
+        asset = re.compile(r"""["'](?:\./)?([\w./-]+\.(?:js|css))(?:\?[^"']*)?["']""")
+        loaded, waiting = set(), ["index.html", "main.html", "crypto.html", "privacy.html"]
+        while waiting:
+            name = waiting.pop()
+            if name in loaded or not (ROOT / name).is_file():
+                continue
+            loaded.add(name)
+            folder = posixpath.dirname(name)
+            waiting += [posixpath.normpath(posixpath.join(folder, found))
+                        for found in asset.findall((ROOT / name).read_text(encoding="utf-8"))
+                        if not found.startswith("vendor/")]
+        self.assertEqual(sorted(loaded), sorted(audit.UI_FILES))
 
     def test_served_revision_reads_the_deployed_manifest_and_never_guesses(self):
         revision = "0123456789abcdef0123456789abcdef01234567"

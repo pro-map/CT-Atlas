@@ -18,6 +18,20 @@ sys.path.insert(0, str(ROOT))
 from attack_points import _located, held_indexes, is_map_attack, published_at
 from daily_reliability import digest, metadata_repair, publication_delta, rows, timing, repair_known_city
 FILES = ('events.json', 'events-lite.json', 'events-map.json')
+# The code an open tab runs: the pages, the scripts and styles they load, and the report
+# Worker modules they import. A tab keeps it for its whole session, up to 12 h. Vendor
+# folders carry their version in the path, so a new copy changes the page that names it.
+# tests/publication_audit_test.py checks that this list follows the pages.
+UI_FILES = ('index.html', 'main.html', 'crypto.html', 'privacy.html',
+            'crypto-report.js', 'crypto.js', 'deep-search.js', 'feedback.js', 'pdf-export.js',
+            'report-illustration.js', 'sound-effects.js', 'tab-access.js', 'tab-health.js',
+            'usage-admin.js', 'usage-auth-fix.js', 'workspace-ui.js',
+            'crypto.css', 'deep-search.css', 'feedback.css', 'tab-health.css', 'usage-admin.css',
+            'workspace-ui.css',
+            'cloudflare-worker/background-corpus.js', 'cloudflare-worker/database-query.js',
+            'cloudflare-worker/deep-search.js', 'cloudflare-worker/report-illustration.js',
+            'cloudflare-worker/report-selection.js', 'cloudflare-worker/shared.js',
+            'cloudflare-worker/source-preview.js')
 # The site the mirror follows, so both publication gates compare with it: a mirror
 # compared with itself would refuse the shrink a retirement has just published.
 LIVE_SITE = 'https://ct-atlas.com'
@@ -140,6 +154,16 @@ def shrink_problems(files):
         return []
 
 
+def ui_version(directory):
+    """SHA-256 of the sorted (path, SHA-256) pairs of the UI files a directory publishes.
+    Data alone never changes it, so a tab can tell new code from a new map. A file the
+    directory lacks is left out: the migration's dry runs publish data only."""
+    root = Path(directory)
+    pairs = sorted((name, hashlib.sha256((root / name).read_bytes()).hexdigest())
+                   for name in UI_FILES if (root / name).is_file())
+    return hashlib.sha256(''.join(f'{name}\t{sha}\n' for name, sha in pairs).encode('utf-8')).hexdigest()
+
+
 def manifest(directory, output, now=None):
     now = now or datetime.now(timezone.utc)
     root = Path(directory)
@@ -164,6 +188,8 @@ def manifest(directory, output, now=None):
                     raise ValueError(f'Derived data differs: {name}/{identifier}/{field}')
     result = {'version': 1, 'created_at': now.isoformat(),
               'source_revision': subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip(),
+              # Not source_revision: every data commit moves that.
+              'ui_version': ui_version(root),
               'files': {name: {'sha256_canonical_json': digest(document),
                               'sha256_bytes': hashlib.sha256(payloads[name]).hexdigest(),
                               'size_bytes': len(payloads[name]),
