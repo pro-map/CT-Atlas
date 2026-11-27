@@ -214,8 +214,8 @@ test("both RadNuc runs share one quota day, and the evening one is over before t
       const day=parisDay.format(new Date(slot.startedAt));
       if(slot.workflow==="daily-radnuc-background.yml"){
         const runs=radnuc.get(day)||new Map();
-        const run=runs.get(slot.startedAt)||{startedAt:slot.startedAt,lastTick:ms};
-        run.lastTick=Math.max(run.lastTick,ms);
+        const run=runs.get(slot.startedAt)||{startedAt:slot.startedAt,lastAttemptAt:ms};
+        run.lastAttemptAt=Math.max(run.lastAttemptAt,ms);
         runs.set(slot.startedAt,run);
         radnuc.set(day,runs);
       }
@@ -228,7 +228,7 @@ test("both RadNuc runs share one quota day, and the evening one is over before t
     const runs=[...radnuc.get(day).values()].sort((a,b)=>a.startedAt-b.startedAt);
     assert.equal(runs.length,2,day);
     const [morning,evening]=runs;
-    const latestEnd=evening.lastTick+30*60000;
+    const latestEnd=evening.lastAttemptAt+30*60000;
     assert.equal(pacificDay.format(new Date(morning.startedAt)),pacificDay.format(new Date(latestEnd)),day);
     assert.ok(latestEnd<eveningMap.get(day),`${day}: RadNuc may still run when the 18:17 map run checks out main`);
   }
