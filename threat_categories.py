@@ -71,7 +71,16 @@ def bio_monitoring_match(title, summary=''):
     No agent confirmation or terrorism attribution is required for this narrow
     daily monitoring scope. The three pairs preserve the supplied Boolean ANDs.
     """
-    body = _monitoring_text(str(title or '') + ' ' + str(summary or ''))
+    # Every selection fingerprint calls this, and a run fingerprints the same
+    # tens of thousands of articles several times: about 64 searches each.
+    return _bio_monitoring_match(str(title or ''), str(summary or ''))
+
+
+@lru_cache(maxsize=1 << 17)
+def _bio_monitoring_match(title, summary):
+    """bio_monitoring_match on text. The answer depends on the text alone: the
+    vocabulary version is read by the caller (collector.selection_fingerprint)."""
+    body = _monitoring_text(title + ' ' + summary)
     noise, languages = _bio_monitoring_patterns()
     if noise.search(body):
         return False

@@ -13,6 +13,18 @@ import collector
 import threat_categories as topics
 
 
+def unmemoised_match(title, summary=''):
+    """bio_monitoring_match as it was before it remembered its answers."""
+    body = topics._monitoring_text(str(title or '') + ' ' + str(summary or ''))
+    noise, languages = topics._bio_monitoring_patterns()
+    if noise.search(body):
+        return False
+    return any((groups['powder'].search(body) and groups['response'].search(body))
+               or (groups['mail'].search(body) and groups['mail_context'].search(body))
+               or (groups['targeted'].search(body) and groups['target'].search(body))
+               for groups in languages)
+
+
 class BioMonitoringTest(unittest.TestCase):
     def test_all_daily_languages_get_every_monitoring_group(self):
         configured = set(json.loads((ROOT / 'ct-atlas-runtime.json').read_text())['language_codes'])
@@ -103,6 +115,30 @@ class BioMonitoringTest(unittest.TestCase):
             self.assertEqual(collector.selection_fingerprint(ordinary), ordinary_before)
             self.assertNotEqual(collector.selection_fingerprint(alert), alert_before)
         self.assertTrue(set(topics.bio_monitoring_queries()) - set(topics.collection_queries(topics.BIO)))
+
+    def test_the_remembered_answers_are_the_plain_matcher_answers(self):
+        vocabulary = topics.bio_monitoring_vocabulary()
+        texts = [('White powder courthouse alert', 'Hazmat responded.'),
+                 ('Police arrest terrorist suspect', 'A cell was dismantled.'),
+                 ('Anthrax hoax white powder letter triggers hazmat response', 'Investigators identified cocaine.'),
+                 (None, None), (0, ''), ('', 0), (42, 'powder'), ('Suspicious letter', None)]
+        for language in vocabulary['languages'].values():
+            for left, right in (('powder', 'response'), ('mail', 'mail_context'), ('targeted', 'target')):
+                texts.append((language[left][0], language[right][-1]))
+                texts.append((language[left][-1], ''))
+                texts.append((language[left][0] + ' ' + vocabulary['noise_exclusions'][0], language[right][0]))
+        for title, summary in texts * 2:  # the second time from memory
+            self.assertEqual(topics.bio_monitoring_match(title, summary), unmemoised_match(title, summary),
+                             (title, summary))
+
+    def test_one_article_text_is_searched_once(self):
+        # 95% of building the reviewed-article fingerprints, 64 searches per article.
+        topics._bio_monitoring_patterns()
+        topics._bio_monitoring_match.cache_clear()
+        with patch.object(topics, '_monitoring_text', wraps=topics._monitoring_text) as normalise:
+            for _ in range(3):
+                self.assertTrue(topics.bio_monitoring_match('White powder courthouse alert', 'Hazmat responded.'))
+        self.assertEqual(normalise.call_count, 1)
 
     def test_bio_configuration_rules_reach_final_ai_selection(self):
         for rule in topics.vocabulary()['biological']['rules']:
