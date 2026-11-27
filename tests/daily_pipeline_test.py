@@ -270,6 +270,23 @@ class DailyPipelineTests(unittest.TestCase):
         self.assertIn("source_errors", collector.COLLECTION_STATUS["reasons"])
         self.assertEqual(collector.COLLECTION_STATUS["status"], "partial")
 
+    def test_a_collection_stopped_at_its_deadline_reviews_and_publishes_what_it_fetched(self):
+        # Reaching the deadline used to drop every article the run had fetched.
+        def stopped(days):
+            collector.QUERY_STATS.update(successful=1100, failed=0, deadline_reached=1, queries_skipped=120)
+            return [{**article("fetched"), "published": (datetime.now(timezone.utc)-timedelta(days=1)).isoformat()}]
+        self.addCleanup(collector.QUERY_STATS.clear)
+        reviewed, published = self.run_main_with_queue(stopped)
+        self.assertIn(("recent", "fetched"), reviewed)
+        self.assertIn(("recent", "waiting"), reviewed)
+        self.assertEqual(len(published), 1)
+        source = collector.COLLECTION_STATUS["source"]
+        self.assertEqual(source["status"], "partial")
+        self.assertNotIn("failure", source)
+        self.assertEqual(source["google"]["queries_skipped"], 120)
+        self.assertIn("collection_deadline", collector.COLLECTION_STATUS["reasons"])
+        self.assertEqual(collector.COLLECTION_STATUS["status"], "partial")
+
     def test_any_other_collection_crash_still_fails_the_run(self):
         def broken(days):
             raise ValueError("a bug, not a block")

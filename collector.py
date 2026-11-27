@@ -2584,16 +2584,28 @@ def stop_if_google_news_is_failing():
         )
 
 
+class CollectionDeadline(GoogleNewsUnavailable):
+    """The searches ran out of time. Unlike a block, what they fetched before is
+    sound: the wave stops searching and keeps it (note_collection_deadline)."""
+
+
 def check_collection_deadline():
     """A collection that is still searching this late will not finish inside
     its workflow step: stop the searches cleanly rather than be killed by the
     step timeout."""
     elapsed = (time.monotonic() - COLLECTION_STARTED) / 60
     if COLLECTION_DEADLINE_MINUTES > 0 and elapsed >= COLLECTION_DEADLINE_MINUTES:
-        raise GoogleNewsUnavailable(
+        raise CollectionDeadline(
             f"Google News collection deadline reached ({elapsed:.0f} min; "
             f"COLLECTION_DEADLINE_MINUTES={COLLECTION_DEADLINE_MINUTES:.0f})."
         )
+
+
+def note_collection_deadline(error):
+    """Record a CollectionDeadline caught in the wave, which then returns the
+    articles fetched so far. They used to be dropped with the whole wave."""
+    QUERY_STATS["deadline_reached"] = 1
+    print(f"[google-news] {error} No further searches; the articles fetched so far are kept.")
 
 
 def parse_google_feed(response):
@@ -3210,62 +3222,73 @@ def collect_multilingual(days, profiles=None):
         )
 
         subtotal = 0
+        deadline = None
 
-        for query_number, query in enumerate(
-            profile.get("queries", []),
-            start=1,
-        ):
-            print(
-                f"   Discovery query {query_number}/"
-                f"{len(profile.get('queries', []))}"
-            )
+        # This phase holds most queries and runs last: a deadline lands here.
+        # Its records live in this function, so it keeps them itself.
+        try:
+            for query_number, query in enumerate(
+                profile.get("queries", []),
+                start=1,
+            ):
+                print(
+                    f"   Discovery query {query_number}/"
+                    f"{len(profile.get('queries', []))}"
+                )
 
-            results = collect_multilingual_query(
-                query["term"],
-                days,
-                profile,
-                query["category"],
-            )
+                results = collect_multilingual_query(
+                    query["term"],
+                    days,
+                    profile,
+                    query["category"],
+                )
 
-            records.extend(results)
-            subtotal += len(results)
+                records.extend(results)
+                subtotal += len(results)
 
-            print(
-                f"      candidates → {len(results)}"
-            )
+                print(
+                    f"      candidates → {len(results)}"
+                )
 
-        for site in profile.get("sites", []):
-            query = (
-                "site:"
-                + site
-                + " "
-                + profile["site_terms"]
-            )
+            for site in profile.get("sites", []):
+                query = (
+                    "site:"
+                    + site
+                    + " "
+                    + profile["site_terms"]
+                )
 
-            print(
-                f"   Targeted local source: {site}"
-            )
+                print(
+                    f"   Targeted local source: {site}"
+                )
 
-            results = collect_multilingual_query(
-                query,
-                days,
-                profile,
-                "Attacks",
-                targeted_source=site,
-            )
+                results = collect_multilingual_query(
+                    query,
+                    days,
+                    profile,
+                    "Attacks",
+                    targeted_source=site,
+                )
 
-            records.extend(results)
-            subtotal += len(results)
+                records.extend(results)
+                subtotal += len(results)
 
-            print(
-                f"      candidates → {len(results)}"
-            )
+                print(
+                    f"      candidates → {len(results)}"
+                )
+
+        except CollectionDeadline as error:
+            deadline = error
 
         language_counts[profile["code"]] += subtotal
 
         print(
             f"   LANGUAGE TOTAL: {subtotal}"
         )
+
+        if deadline is not None:
+            note_collection_deadline(deadline)
+            break
 
     print()
     print(
@@ -3300,186 +3323,113 @@ def _collect_all_once(days):
     )
 
     records = []
-
-    # ========================================================
-    # 1. COMPACT GENERAL DISCOVERY
-    # ========================================================
-
-    print()
-    print("=" * 70)
-    print("CORE CT DISCOVERY")
-    print("=" * 70)
-
-    for category_number, (
-        category,
-        terms,
-    ) in enumerate(
-        CORE_SEARCH_QUERIES.items(),
-        start=1,
-    ):
-        print()
-        print(
-            f"[{category_number}/"
-            f"{len(CORE_SEARCH_QUERIES)}] "
-            f"{category}"
-        )
-
-        subtotal = 0
-
-        for query_number, term in enumerate(
-            terms,
-            start=1,
-        ):
-            print(
-                f"   Query "
-                f"{query_number}/"
-                f"{len(terms)}"
-            )
-
-            results = collect_query(
-                category,
-                term,
-                days,
-            )
-
-            records.extend(
-                results
-            )
-
-            subtotal += len(
-                results
-            )
-
-            print(
-                f"      accepted → "
-                f"{len(results)}"
-            )
-
-        print(
-            f"   CATEGORY TOTAL: "
-            f"{subtotal}"
-        )
-
-    # ========================================================
-    # 2. OFFICIAL / PRIMARY SOURCES
-    #    6 broad queries instead of 29 category-specific ones.
-    # ========================================================
-
-    print()
-    print("=" * 70)
-    print("OFFICIAL / PRIMARY CT SOURCES")
-    print("=" * 70)
-
     official_total = 0
-
-    for source in OFFICIAL_BROAD_QUERIES:
-        print()
-        print(
-            f"[OFFICIAL] "
-            f"{source['name']}"
-        )
-
-        results = collect_broad_query(
-            source[
-                "query"
-            ],
-            days,
-            label=
-                source[
-                    "name"
-                ],
-            acquisition_channel=
-                "official_primary_source_query",
-            targeted_source=
-                source[
-                    "name"
-                ],
-            targeted_source_kind=
-                "official_primary_source",
-        )
-
-        records.extend(
-            results
-        )
-
-        official_total += len(
-            results
-        )
-
-        print(
-            f"      accepted → "
-            f"{len(results)}"
-        )
-
-    # ========================================================
-    # 3. TARGETED INTERNATIONAL / SPECIALIST SOURCES
-    #    One query per source; selected high-volume sources get
-    #    a second complementary query.
-    # ========================================================
-
-    print()
-    print("=" * 70)
-    print("TARGETED INTERNATIONAL / SPECIALIST SOURCES")
-    print("=" * 70)
-
     targeted_total = 0
+    multilingual_total = 0
 
-    for source_number, source in enumerate(
-        TARGETED_SOURCE_SITES,
-        start=1,
-    ):
+    # The deadline ends the searches, not the wave: what they fetched before it
+    # goes through the failure-rate and soft-block checks below like any wave.
+    try:
+        # ========================================================
+        # 1. COMPACT GENERAL DISCOVERY
+        # ========================================================
+
         print()
-        print(
-            f"[SOURCE "
-            f"{source_number}/"
-            f"{len(TARGETED_SOURCE_SITES)}] "
-            f"{source['name']}"
-        )
+        print("=" * 70)
+        print("CORE CT DISCOVERY")
+        print("=" * 70)
 
-        source_total = 0
-        source_queries = targeted_source_queries(
-            source
-        )
-
-        for query_number, query in enumerate(
-            source_queries,
+        for category_number, (
+            category,
+            terms,
+        ) in enumerate(
+            CORE_SEARCH_QUERIES.items(),
             start=1,
         ):
+            print()
             print(
-                f"   Source query "
-                f"{query_number}/"
-                f"{len(source_queries)}"
+                f"[{category_number}/"
+                f"{len(CORE_SEARCH_QUERIES)}] "
+                f"{category}"
+            )
+
+            subtotal = 0
+
+            for query_number, term in enumerate(
+                terms,
+                start=1,
+            ):
+                print(
+                    f"   Query "
+                    f"{query_number}/"
+                    f"{len(terms)}"
+                )
+
+                results = collect_query(
+                    category,
+                    term,
+                    days,
+                )
+
+                records.extend(
+                    results
+                )
+
+                subtotal += len(
+                    results
+                )
+
+                print(
+                    f"      accepted → "
+                    f"{len(results)}"
+                )
+
+            print(
+                f"   CATEGORY TOTAL: "
+                f"{subtotal}"
+            )
+
+        # ========================================================
+        # 2. OFFICIAL / PRIMARY SOURCES
+        #    6 broad queries instead of 29 category-specific ones.
+        # ========================================================
+
+        print()
+        print("=" * 70)
+        print("OFFICIAL / PRIMARY CT SOURCES")
+        print("=" * 70)
+
+        for source in OFFICIAL_BROAD_QUERIES:
+            print()
+            print(
+                f"[OFFICIAL] "
+                f"{source['name']}"
             )
 
             results = collect_broad_query(
-                query,
+                source[
+                    "query"
+                ],
                 days,
                 label=
                     source[
                         "name"
                     ],
                 acquisition_channel=
-                    "targeted_source_query",
+                    "official_primary_source_query",
                 targeted_source=
                     source[
                         "name"
                     ],
                 targeted_source_kind=
-                    source[
-                        "kind"
-                    ],
-                category_hint=source.get("category_hint"),
+                    "official_primary_source",
             )
 
             records.extend(
                 results
             )
 
-            source_total += len(
-                results
-            )
-
-            targeted_total += len(
+            official_total += len(
                 results
             )
 
@@ -3488,31 +3438,119 @@ def _collect_all_once(days):
                 f"{len(results)}"
             )
 
-        print(
-            f"   SOURCE TOTAL: "
-            f"{source_total}"
+        # ========================================================
+        # 3. TARGETED INTERNATIONAL / SPECIALIST SOURCES
+        #    One query per source; selected high-volume sources get
+        #    a second complementary query.
+        # ========================================================
+
+        print()
+        print("=" * 70)
+        print("TARGETED INTERNATIONAL / SPECIALIST SOURCES")
+        print("=" * 70)
+
+        for source_number, source in enumerate(
+            TARGETED_SOURCE_SITES,
+            start=1,
+        ):
+            print()
+            print(
+                f"[SOURCE "
+                f"{source_number}/"
+                f"{len(TARGETED_SOURCE_SITES)}] "
+                f"{source['name']}"
+            )
+
+            source_total = 0
+            source_queries = targeted_source_queries(
+                source
+            )
+
+            for query_number, query in enumerate(
+                source_queries,
+                start=1,
+            ):
+                print(
+                    f"   Source query "
+                    f"{query_number}/"
+                    f"{len(source_queries)}"
+                )
+
+                results = collect_broad_query(
+                    query,
+                    days,
+                    label=
+                        source[
+                            "name"
+                        ],
+                    acquisition_channel=
+                        "targeted_source_query",
+                    targeted_source=
+                        source[
+                            "name"
+                        ],
+                    targeted_source_kind=
+                        source[
+                            "kind"
+                        ],
+                    category_hint=source.get("category_hint"),
+                )
+
+                records.extend(
+                    results
+                )
+
+                source_total += len(
+                    results
+                )
+
+                targeted_total += len(
+                    results
+                )
+
+                print(
+                    f"      accepted → "
+                    f"{len(results)}"
+                )
+
+            print(
+                f"   SOURCE TOTAL: "
+                f"{source_total}"
+            )
+
+        # ========================================================
+        # 4. MULTILINGUAL DISCOVERY
+        # ========================================================
+
+        multilingual_records = collect_multilingual(
+            days
         )
 
-    # ========================================================
-    # 4. MULTILINGUAL DISCOVERY
-    # ========================================================
+        records.extend(
+            multilingual_records
+        )
 
-    multilingual_records = collect_multilingual(
-        days
-    )
+        multilingual_total = len(
+            multilingual_records
+        )
 
-    records.extend(
-        multilingual_records
-    )
+    except CollectionDeadline as error:
+        note_collection_deadline(error)
 
-    multilingual_total = len(
-        multilingual_records
-    )
+    if QUERY_STATS["deadline_reached"]:
+        # Each planned query is answered once, as a success or a failure.
+        QUERY_STATS["queries_skipped"] = max(
+            0, planned_collection_query_count() - QUERY_STATS["successful"] - QUERY_STATS["failed"])
 
     print()
     print("=" * 70)
     print("ACQUISITION SUMMARY")
     print("=" * 70)
+    if QUERY_STATS["deadline_reached"]:
+        print(
+            f"Collection deadline reached: "
+            f"{QUERY_STATS['queries_skipped']} planned searches skipped"
+        )
     print(
         f"Raw accepted records: "
         f"{len(records)}"
@@ -10407,6 +10445,9 @@ def main():
         "errors": QUERY_STATS["failed"] + GDELT_STATS["failed"]}
     if source_failure:
         COLLECTION_STATUS["source"].update(status="failed", failure=source_failure)
+    elif QUERY_STATS["deadline_reached"]:
+        # What finish_status says too, should the run stop before it.
+        COLLECTION_STATUS["source"]["status"] = "partial"
     atomic_json_write(daily_pipeline.STATUS_FILE, COLLECTION_STATUS)
     print(f"Separate daily queues: {len(recent)} recent; {len(backlog)} older. Recent review runs first.")
     arm_known_incidents(existing, run_now, daily_engine)

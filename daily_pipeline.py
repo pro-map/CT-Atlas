@@ -133,8 +133,11 @@ def finish_status(status, telemetry, google, gdelt, now, recent_days=3, source_f
     result["recent"].update(window_start=(now - timedelta(days=recent_days)).isoformat(),
                             window_end=now.isoformat())
     source_errors = int(google.get("failed", 0)) + int(gdelt.get("failed", 0))
+    # The searches stopped at their deadline and kept what they had fetched.
+    deadline = bool(google.get("deadline_reached"))
     result["source"] = {"google": dict(google), "gdelt": dict(gdelt), "errors": source_errors,
-                        "status": "failed" if source_failure else "partial" if source_errors else "complete"}
+                        "status": "failed" if source_failure else "partial" if source_errors or deadline
+                        else "complete"}
     if source_failure:
         result["source"]["failure"] = source_failure
     reasons = list(telemetry.get("reasons") or [])
@@ -143,6 +146,8 @@ def finish_status(status, telemetry, google, gdelt, now, recent_days=3, source_f
             reason = f"{lane}_pending"
             if reason not in reasons:
                 reasons.append(reason)
+    if deadline:
+        reasons.append("collection_deadline")
     if source_errors or source_failure:
         reasons.append("source_errors")
     result["reasons"] = list(dict.fromkeys(reasons))
