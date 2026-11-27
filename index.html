@@ -12423,6 +12423,20 @@ function loadDatabaseEvents(module) {
     return promise;
 }
 
+// A Worker that did not answer the background request held the list on
+// "Querying the database…", its exports blocked, for as long as it stayed
+// silent. After 8 s, headers and body included, the list now comes without
+// the background and says it is unavailable.
+const DATABASE_BACKGROUND_TIMEOUT_MS = 8000;
+
+function databaseBackgroundSignal() {
+    if (typeof AbortSignal.timeout === "function") return AbortSignal.timeout(DATABASE_BACKGROUND_TIMEOUT_MS);
+    // Safari before 16 has no AbortSignal.timeout.
+    const controller = new AbortController();
+    setTimeout(() => controller.abort(), DATABASE_BACKGROUND_TIMEOUT_MS);
+    return controller.signal;
+}
+
 // Outside the RadNuc background scope the module answers by itself, without a
 // request. If the archive does not answer, the events are still listed and the
 // count says the background is unavailable.
@@ -12433,7 +12447,8 @@ async function loadDatabaseBackground(module, filters, now) {
             const response = await fetch(REPORT_GENERATOR_API_BASE + "/database-events", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ ...filters, user_id: reportGeneratorUserId(), background_only: true })
+                body: JSON.stringify({ ...filters, user_id: reportGeneratorUserId(), background_only: true }),
+                signal: databaseBackgroundSignal()
             });
             const payload = await response.json().catch(() => null);
             if (response.ok && Array.isArray(payload?.background_articles?.items)) return payload.background_articles;

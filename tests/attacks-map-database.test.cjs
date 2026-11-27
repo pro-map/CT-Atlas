@@ -335,12 +335,14 @@ test('the page never queries the database on load, only on the first use of the 
 // ---- The Database list built in the browser ------------------------------
 // On the Workers Free plan (10 ms of CPU a request) the Worker cannot parse the
 // database: Cloudflare cut /database-events after a few requests ("Failed to fetch").
-function pageLoaderContext(overrides={}){
-  const c=vm.createContext({Date,Number,String,Array,JSON,Promise,URL,location:{href:'https://ct-atlas.test/index.html?workspace=map'},
+function pageLoaderContext(overrides={},backgroundTimeoutMs=pageConstant('DATABASE_BACKGROUND_TIMEOUT_MS')){
+  const c=vm.createContext({Date,Number,String,Array,JSON,Promise,URL,AbortController,AbortSignal,setTimeout,
+    location:{href:'https://ct-atlas.test/index.html?workspace=map'},
     console:{warn(){}},mapDatabaseVersion:'2026-11-15T22:23:01Z',REPORT_GENERATOR_API_BASE:'https://worker',
     reportGeneratorUserId:()=>'analyst',databaseQueryModulePromise:null,databaseEventsSource:null,databaseEventsPromise:null,
     ...overrides});
-  vm.runInContext(extract('databaseRadnucBackgroundScope')+extract('databaseEventsCover')+extract('loadDatabaseEvents')+
+  vm.runInContext(`const DATABASE_BACKGROUND_TIMEOUT_MS = ${backgroundTimeoutMs};`+
+    extract('databaseRadnucBackgroundScope')+extract('databaseEventsCover')+extract('loadDatabaseEvents')+extract('databaseBackgroundSignal')+
     'async '+extract('loadDatabaseBackground')+'async '+extract('fetchDatabaseAnswer'),c);
   return c;
 }
@@ -399,6 +401,40 @@ test('only RadNuc-scope lists ask the Worker, for background articles alone, and
   c.fetch=async()=>{throw new TypeError('Failed to fetch');};
   const down=plain(await c.loadDatabaseBackground(api,scope,new Date()));
   assert.deepEqual([down.included,down.available,down.reason],[true,false,'unavailable'],'listed as incomplete, not as an error');
+});
+
+test('a Worker that never answers the background request no longer holds the list',{timeout:5000},async()=>{
+  // It waited with no limit: the list stayed on "Querying the database…" and its exports blocked.
+  assert.equal(pageConstant('DATABASE_BACKGROUND_TIMEOUT_MS'),8000);
+  const worker=workerContext([]);
+  const api={parseDatabaseFilters:worker.parseDatabaseFilters,fetchRadnucBackground:worker.fetchRadnucBackground,
+    databaseAnswer:worker.databaseAnswer,
+    fetchEventsDatabase:async()=>({ok:true,db:{last_updated:'2026-11-27T06:09:00Z',
+      events:[{id:'a',title:'Attack',category:'Attacks',published:new Date().toISOString()}]}})};
+  const scope={region:'GLOBAL',topic:'ALL',actor_group:'ALL',period_days:7};
+  // Like a fetch to a stuck Worker: it never settles by itself, and fails once its signal aborts.
+  const stuck=(url,init)=>new Promise((resolve,reject)=>{
+    init.signal?.addEventListener('abort',()=>reject(init.signal.reason),{once:true});
+  });
+  // Browsers with AbortSignal.timeout, and Safari before 16 without it.
+  const timeouts=[];
+  const withTimeout={timeout:ms=>{
+    timeouts.push(ms);
+    const controller=new AbortController();
+    setTimeout(()=>controller.abort(new DOMException('The operation timed out.','TimeoutError')),ms);
+    return controller.signal;
+  }};
+  for(const browserAbortSignal of [withTimeout,{}]){
+    const c=pageLoaderContext({fetch:stuck,AbortSignal:browserAbortSignal},20);
+    const background=plain(await c.loadDatabaseBackground(api,scope,new Date()));
+    assert.deepEqual([background.included,background.available,background.reason],[true,false,'unavailable']);
+    c.databaseQueryModulePromise=Promise.resolve(api);
+    vm.runInContext(extract('loadDatabaseQueryModule'),c);
+    const answer=plain(await c.fetchDatabaseAnswer(scope));
+    assert.equal(answer.events.length,1,'the events are listed');
+    assert.equal(answer.incomplete,true,'and the count says the background is missing');
+  }
+  assert.deepEqual(timeouts,[20,20]);
 });
 
 test('a failed database download reads as a connection problem, never "Failed to fetch"',async()=>{
