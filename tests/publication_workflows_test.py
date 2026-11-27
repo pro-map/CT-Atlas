@@ -10,7 +10,9 @@ import subprocess
 import tempfile
 import textwrap
 import unittest
+from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = ROOT / ".github/workflows"
@@ -323,6 +325,107 @@ class LiveMapAlarmTests(unittest.TestCase):
         # Eleven minutes of retries cover Pages' max-age=600.
         job = read("live-smoke.yml").split("\n  map-publication:\n")[1]
         self.assertGreater(int(re.search(r"timeout-minutes: (\d+)", job)[1]), 12)
+
+    def test_the_worker_must_say_it_can_start_the_timed_runs(self):
+        # Every timed workflow starts from the Worker's dispatcher; /health says whether it can.
+        health = step(read("live-smoke.yml"), "Check Worker health")
+        keys = re.search(r"for \(const key of (\[[^\]]*\])\)", health)[1]
+        self.assertIn('"schedule_dispatcher_configured"', keys)
+        self.assertIn('if (health[key] !== true) throw new Error("Worker health flag is not true: " + key);', health)
+
+
+HEARTBEAT = "Check that the dispatcher started a timed run in the last 8 hours"
+DISPATCHER = ROOT / "cloudflare-worker/schedule-dispatcher.js"
+
+
+class DispatcherHeartbeatTests(unittest.TestCase):
+    """live-smoke's check that the report Worker still starts the timed runs. Its
+    script runs here with gh replaced by a stub; nothing reaches GitHub."""
+
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.temp = Path(folder.name)
+        source = read("live-smoke.yml")
+        self.job = source[source.index("\n  map-publication:\n"):]
+
+    def heartbeat(self, *answers):
+        """Runs the step. Each gh call gets the next answer: its output, or "error"."""
+        calls, sleeps, replies = (self.temp / name for name in ("calls.txt", "sleeps.txt", "answers.txt"))
+        for path in (calls, sleeps):
+            path.write_text("", encoding="utf-8")
+        replies.write_text("".join(answer + "\n" for answer in answers), encoding="utf-8")
+        stubs = ('gh() { printf "%s\\n" "$*" >> "$CALLS"; '
+                 'answer="$(sed -n "$(( $(wc -l < "$CALLS") ))p" "$REPLIES")"; '
+                 'if [ "$answer" = error ]; then echo "gh: HTTP 502" >&2; return 1; fi; echo "$answer"; }\n'
+                 'sleep() { echo "$1" >> "$SLEEPS"; }\n')
+        result = runner_bash(stubs + run_script(step(self.job, HEARTBEAT)),
+                             {"CALLS": calls.as_posix(), "SLEEPS": sleeps.as_posix(), "REPLIES": replies.as_posix(),
+                              "GITHUB_REPOSITORY": "pro-map/CT-Atlas"})
+        return result, calls.read_text(encoding="utf-8").splitlines(), sleeps.read_text(encoding="utf-8").split()
+
+    def test_a_timed_run_in_the_last_8_hours_passes(self):
+        result, calls, sleeps = self.heartbeat("3")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertNotIn("::", result.stdout)
+        [call] = calls
+        self.assertIn("api repos/pro-map/CT-Atlas/actions/runs?event=workflow_dispatch&per_page=100&created=>=", call)
+        self.assertIn('select(.display_title | startswith("Slot "))', call)
+        since = datetime.strptime(re.search(r"created=>=(\S+)", call)[1], "%Y-%m-%dT%H:%M:%SZ")
+        hours = (datetime.now(timezone.utc).replace(tzinfo=None) - since).total_seconds() / 3600
+        self.assertAlmostEqual(hours, 8, delta=0.1)
+        self.assertEqual(sleeps, [])
+
+    def test_no_timed_run_in_8_hours_fails_the_smoke_run_at_once(self):
+        result, calls, _ = self.heartbeat("0")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("::error title=No timed run for 8 hours::", result.stdout)
+        self.assertEqual(len(calls), 1, "a count of zero is an answer, not an error to retry")
+
+    def test_an_api_that_gives_no_count_is_tried_three_times_then_only_warns(self):
+        for name, answers in {"errors": ("error",) * 3, "no number": ("null", "", "null")}.items():
+            with self.subTest(case=name):
+                result, calls, sleeps = self.heartbeat(*answers)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertIn("::warning title=Dispatcher not checked::", result.stdout)
+                self.assertNotIn("::error", result.stdout)
+                self.assertEqual(len(calls), 3)
+                self.assertEqual(sleeps, ["15", "30"])
+
+    def test_one_failed_call_is_retried(self):
+        result, calls, sleeps = self.heartbeat("error", "2")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertNotIn("::", result.stdout)
+        self.assertEqual((len(calls), sleeps), (2, ["15"]))
+
+    def test_it_runs_on_every_smoke_run_with_the_right_to_list_runs(self):
+        check = step(self.job, HEARTBEAT)
+        self.assertIn("if: ${{ !cancelled() }}", check, "a stale map must not hide a stopped dispatcher")
+        self.assertIn("GH_TOKEN: ${{ github.token }}", check)
+        self.assertRegex(self.job.split("    steps:\n")[0], r"(?m)^    permissions:\n      contents: read\n(?:.*\n)*?"
+                                                            r"      actions: read\n")
+
+    def test_the_window_outlasts_the_longest_wait_between_two_slots(self):
+        # A slot's run is created within its dispatch window after the slot. If every
+        # slot's window ends less than 8 hours after the slot before it, a working
+        # dispatcher always created a run in the 8 hours before any smoke run.
+        source = DISPATCHER.read_text(encoding="utf-8")
+        self.assertRegex(source, r"const slotTitle = slot => `Slot \$\{", "the title the check looks for")
+        default = int(re.search(r"(?m)^const DISPATCH_WINDOW_MINUTES = (\d+);", source)[1])
+        slots = []
+        for workflow, hour, minute, rest in re.findall(
+                r'(?m)^[ \t]*\{ workflow: "([^"]+)", hour: (\d+), minute: (\d+)(.*)$', source):
+            late = re.search(r"windowMinutes: (\d+)", rest)
+            slots.append((int(hour), int(minute), int(late[1]) if late else default))
+        self.assertGreaterEqual(len(slots), 10)
+        window = timedelta(hours=int(re.search(r"-d '-(\d+) hours'", step(self.job, HEARTBEAT))[1]))
+        paris = ZoneInfo("Europe/Paris")
+        starts = sorted((datetime.combine(date(2026, 11, 1) + timedelta(days=day), time(hour, minute, tzinfo=paris))
+                         .astimezone(timezone.utc), timedelta(minutes=late))
+                        for day in range(400) for hour, minute, late in slots)
+        waits = [later + late - earlier for (earlier, _), (later, late) in zip(starts, starts[1:])]
+        self.assertGreaterEqual(max(waits), timedelta(hours=6), "the night's gap was not found")
+        self.assertLess(max(waits), window)
 
 
 if __name__ == "__main__":
