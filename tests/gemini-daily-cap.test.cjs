@@ -462,6 +462,86 @@ test("the first claim of a day arms the alarm by the record's expiry, and purgeE
   assert.equal(keys().length, 7);
 });
 
+test("the admin's /usage-stats carries the AI allowance of today and the six calendar days before; usageStats() does not", async () => {
+  // 23:30 in Los Angeles on Sunday 1 Nov 2026, the 25-hour day of the clock change: 24 hours
+  // earlier is still 1 Nov, so the days before must be calendar dates.
+  const now = Date.parse("2026-11-02T07:30:00.000Z");
+  const env = {
+    AUTH_USERS_JSON: JSON.stringify({ admin: "a".repeat(64) }),
+    GEMINI_INTERACTIVE_DAILY_CAPS: JSON.stringify({ [FLASH_LITE]: 99, [FLASH]: 2, "gemini-9-pro": 4 })
+  };
+  const h = await harness(env);
+  // One report on each of the seven days before, from 25 to 31 Oct (13:00 PDT), and a refusal on the 30th.
+  for (let back = 7; back >= 1; back--) {
+    await h.claim({ candidates: CHAIN, feature: "report" }, Date.parse("2026-11-01T20:00:00.000Z") - back * DAY_MS);
+  }
+  await h.claim({ candidates: ["gemini-9-pro"], feature: "crypto_attribution" }, Date.parse("2026-10-30T20:00:00.000Z"));
+  // Today: two reports and a plan on 3.5 Flash Lite, 3.6 Flash to its cap, and a refusal.
+  for (const [candidates, feature, need] of [[CHAIN, "report"], [CHAIN, "report"], [CHAIN, "deep_search_plan", 2], [[FLASH], "report"], [[FLASH], "report"], [["gemini-9-pro"], "crypto_attribution"]]) {
+    await h.claim({ candidates, feature, need }, now);
+  }
+
+  const stats = await h.call("/usage-stats", { period: "today" }, now);
+  assert.equal(stats.status, 200);
+  const plain = await at(now, () => h.gate.usageStats("today"));
+  assert.ok(!Object.hasOwn(plain, "gemini_budget"), "usageStats() itself is unchanged");
+  assert.deepEqual(Object.keys(stats.body).sort(), [...Object.keys(plain), "gemini_budget"].sort());
+  const cappedAt = new Date(now).toISOString();
+  assert.deepEqual(stats.body.gemini_budget, {
+    version: 1,
+    mode: "enforce",
+    caps_source: "GEMINI_INTERACTIVE_DAILY_CAPS",
+    caps_ignored: [`${FLASH_LITE}: 99 is above the code's 50`, "gemini-9-pro: no cap in the code"],
+    day_basis: "America/Los_Angeles",
+    pacific_day: "2026-11-01",
+    resets_at: "2026-11-02T08:00:00.000Z",
+    resets_paris: "09:00",
+    switched_off: false,
+    models: [
+      { model: FLASH_LITE, used: 3, cap: 50, left: 47, capped_at: null },
+      { model: FLASH, used: 2, cap: 2, left: 0, capped_at: cappedAt },
+      { model: LITE_31, used: 0, cap: 45, left: 45, capped_at: null }
+    ],
+    features: { report: 4, deep_search_plan: 1 },
+    refused: { crypto_attribution: 1 },
+    uncapped: ["gemini-9-pro"],
+    history: [
+      { pacific_day: "2026-10-31", used: { [FLASH_LITE]: 1 }, refused: {} },
+      { pacific_day: "2026-10-30", used: { [FLASH_LITE]: 1 }, refused: { crypto_attribution: 1 } },
+      ...["2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26"].map(day => ({ pacific_day: day, used: { [FLASH_LITE]: 1 }, refused: {} }))
+    ]
+  });
+  // The same block for every period button.
+  for (const period of ["7", "30", "all"]) {
+    assert.deepEqual((await h.call("/usage-stats", { period }, now)).body.gemini_budget, stats.body.gemini_budget, period);
+  }
+  assert.equal((await h.call("/usage-stats", { period: "365" }, now)).status, 400);
+
+  // A day whose reset falls at 08:00 Paris, before anything was counted: every model at 0.
+  const empty = await harness(env);
+  const october = (await empty.call("/usage-stats", { period: "today" }, Date.parse("2026-10-31T20:00:00.000Z"))).body.gemini_budget;
+  assert.equal(october.pacific_day, "2026-10-31");
+  assert.equal(october.resets_at, "2026-11-01T07:00:00.000Z");
+  assert.equal(october.resets_paris, "08:00");
+  assert.deepEqual(october.models.map(row => [row.model, row.used, row.left]), [[FLASH_LITE, 0, 50], [FLASH, 0, 2], [LITE_31, 0, 45]]);
+  assert.deepEqual(october.history.map(row => row.pacific_day), calendarDays("2026-10-25", "2026-10-30").reverse());
+  assert.deepEqual(october.history[0], { pacific_day: "2026-10-30", used: {}, refused: {} });
+
+  // Switched off, and counting only: the block says so, and lists a model counted without a cap.
+  const off = await harness({ ...env, GEMINI_INTERACTIVE_DAILY_CAPS: { [FLASH_LITE]: 0, [FLASH]: 0, [LITE_31]: 0 } });
+  const offView = (await off.call("/usage-stats", { period: "today" })).body.gemini_budget;
+  assert.equal(offView.switched_off, true);
+  assert.equal(offView.mode, "enforce");
+  const counting = await harness({ ...env, GEMINI_INTERACTIVE_CAP_MODE: "count", GEMINI_INTERACTIVE_DAILY_CAPS: "{oops" });
+  await counting.claim({ candidates: ["gemini-9-pro"], feature: "report" });
+  const countView = (await counting.call("/usage-stats", { period: "today" })).body.gemini_budget;
+  assert.equal(countView.mode, "count");
+  assert.equal(countView.caps_source, "default (GEMINI_INTERACTIVE_DAILY_CAPS unreadable)");
+  assert.deepEqual(countView.caps_ignored, []);
+  assert.deepEqual(countView.models.at(-1), { model: "gemini-9-pro", used: 1, cap: null, left: 0, capped_at: null });
+  assert.deepEqual(countView.uncapped, ["gemini-9-pro"]);
+});
+
 test("a claim reads and writes its day record with nothing but storage awaited in between", () => {
   const source = fs.readFileSync(GATE_PATH, "utf8");
   const start = source.indexOf("  async geminiClaim(body, now) {");

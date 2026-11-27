@@ -1015,6 +1015,41 @@ export class ReportGate {
     }, { status: 429 });
   }
 
+  // The admin panel's AI ALLOWANCE block, through /usage-stats: today and the six days before.
+  async geminiBudgetView(now) {
+    const { caps, source, ignored } = interactiveGeminiCaps(this.env);
+    const day = pacificDayKey(now);
+    const resetsAt = nextPacificMidnight(now);
+    const [year, month, date] = day.split("-").map(Number);
+    // Calendar dates, not 24-hour steps: a Pacific day lasts 23 or 25 hours twice a year.
+    const days = Array.from({ length: 7 }, (_, back) => new Date(Date.UTC(year, month - 1, date - back)).toISOString().slice(0, 10));
+    const stored = await this.state.storage.get(days.map(value => GEMINI_BUDGET_PREFIX + value));
+    const recordOf = value => stored.get(GEMINI_BUDGET_PREFIX + value) || {};
+    const today = recordOf(day);
+    const capOf = model => (Object.hasOwn(caps, model) ? caps[model] : null);
+    parisClockFormat ||= new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+    return {
+      version: 1,
+      mode: interactiveGeminiCapMode(this.env),
+      caps_source: source,
+      caps_ignored: ignored,
+      day_basis: "America/Los_Angeles",
+      pacific_day: day,
+      resets_at: new Date(resetsAt).toISOString(),
+      resets_paris: parisClockFormat.format(new Date(resetsAt)),
+      switched_off: Object.values(caps).every(cap => cap === 0),
+      models: [...new Set([...Object.keys(caps), ...Object.keys(today.models || {})])].map(model => {
+        const used = today.models?.[model] || 0;
+        const cap = capOf(model);
+        return { model, used, cap, left: cap === null ? 0 : Math.max(0, cap - used), capped_at: today.capped_at?.[model] || null };
+      }),
+      features: today.features || {},
+      refused: today.refused || {},
+      uncapped: today.uncapped || [],
+      history: days.slice(1).map(value => ({ pacific_day: value, used: recordOf(value).models || {}, refused: recordOf(value).refused || {} }))
+    };
+  }
+
 
   async fetch(request) {
     const url = new URL(request.url);
@@ -1832,7 +1867,8 @@ export class ReportGate {
         return Response.json({ error: "Unsupported period." }, { status: 400 });
       }
 
-      return Response.json(await this.usageStats(period));
+      // The daily AI allowance comes along, the same for every period (it runs on the Pacific day).
+      return Response.json({ ...(await this.usageStats(period)), gemini_budget: await this.geminiBudgetView(now) });
     }
 
 
