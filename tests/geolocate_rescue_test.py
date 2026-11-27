@@ -470,6 +470,8 @@ class TemporaryFailureTests(unittest.TestCase):
                                     failing=lambda model, n: model == self.PRIMARY or n == 2)
         self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 11)
         self.assertEqual(self.requested[2:], [[f"new{n}"] for n in range(1, 11)])
+        self.assertIn("No other request for this batch: the run has 10 request(s) left "
+                      "for the 10 batch(es) after it.", self.output)
         self.assertIs(saved["new0"]["ai_geo_complete"], False, "it stays pending for the next run")
         for n in range(1, 11):
             self.assertIs(saved[f"new{n}"]["ai_geo_complete"], True)

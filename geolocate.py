@@ -981,8 +981,8 @@ class BatchRequests:
         )
 
         return GeminiReserveError(
-            "No other request for this batch: the run's last "
-            f"{left} request(s) are kept for the "
+            "No other request for this batch: the run has "
+            f"{left} request(s) left for the "
             f"{self.later_batches} batch(es) after it."
         )
 
