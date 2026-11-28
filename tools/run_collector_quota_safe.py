@@ -59,11 +59,6 @@ OVERFLOW_IDS=set(); RUN_STARTED=datetime.now(timezone.utc).isoformat()
 # rights, so the run also reports them in a public annotation.
 TRANSIENT_STATUSES={408,409,500,502,503,504}
 SELECTION_FAILURES=Counter()
-# The collector sends every attempt of a batch with the same body object. Once
-# the primary and its detour to the overflow model have both failed on it, its
-# later attempts go to the primary only: a batch that fails on both models
-# costs 4 counted calls instead of 6.
-LAST_BOTH_FAILED=None
 EVENT_ID_RE=re.compile(r'"event_id":\s*"((?:[^"\\]|\\.)*)"')
 LANES=("recent","backlog","maintenance")
 ACTIVE_LANE="recent"
@@ -294,12 +289,11 @@ def overflow_post(url,args,kwargs,primary_failure=None):
     primary_failure is the primary's temporary failure when this is only a
     detour around it: a 429 then goes back to the collector's retry and skip
     logic instead of stopping the lane on what may be a one-minute limit."""
-    global overflow_calls,overflow429,budget_hit,LAST_BOTH_FAILED
+    global overflow_calls,overflow429,budget_hit
     check_lane_budget()
     overflow_calls+=1
     LANE_CALLS[ACTIVE_LANE]["overflow"]+=1
-    body=kwargs["json"]
-    kwargs=dict(kwargs,json=dict(body,model=OVERFLOW_MODEL))
+    kwargs=dict(kwargs,json=dict(kwargs["json"],model=OVERFLOW_MODEL))
     OVERFLOW_IDS.update(EVENT_ID_RE.findall(str(kwargs["json"].get("input") or "")))
     pace()
     kwargs=bounded(kwargs)
@@ -307,11 +301,9 @@ def overflow_post(url,args,kwargs,primary_failure=None):
         r=POST(url,*args,**kwargs)
     except collector.requests.RequestException as error:
         SELECTION_FAILURES[f"{OVERFLOW_MODEL}:{type(error).__name__}"]+=1
-        if primary_failure is not None: LAST_BOTH_FAILED=body
         raise
     if getattr(r,"status_code",None) in TRANSIENT_STATUSES:
         SELECTION_FAILURES[f"{OVERFLOW_MODEL}:{r.status_code}"]+=1
-        if primary_failure is not None: LAST_BOTH_FAILED=body
     if getattr(r,"status_code",None)==429:
         SELECTION_FAILURES[f"{OVERFLOW_MODEL}:429"]+=1
         if primary_failure is not None:
@@ -364,9 +356,6 @@ def post(url,*args,**kwargs):
         if not sel: raise
         SELECTION_FAILURES[f"{collector.AI_SELECTION_MODEL}:{type(error).__name__}"]+=1
         if not overflow_left(): raise
-        if kwargs["json"] is LAST_BOTH_FAILED:
-            print(f"   Gemini article-selection {type(error).__name__}; {OVERFLOW_MODEL} already failed on this batch.")
-            raise
         print(f"   Gemini article-selection {type(error).__name__}; trying this batch on {OVERFLOW_MODEL}.")
         return overflow_post(url,args,kwargs,primary_failure=error)
     if sel and getattr(r,"status_code",None) in TRANSIENT_STATUSES:
@@ -374,11 +363,8 @@ def post(url,*args,**kwargs):
         # 3.1 Flash Lite worked, and the map got no new events for a day.
         SELECTION_FAILURES[f"{collector.AI_SELECTION_MODEL}:{r.status_code}"]+=1
         if overflow_left():
-            if kwargs["json"] is LAST_BOTH_FAILED:
-                print(f"   Gemini article-selection HTTP {r.status_code}; {OVERFLOW_MODEL} already failed on this batch.")
-            else:
-                print(f"   Gemini article-selection HTTP {r.status_code}; trying this batch on {OVERFLOW_MODEL}.")
-                return overflow_post(url,args,kwargs,primary_failure=r)
+            print(f"   Gemini article-selection HTTP {r.status_code}; trying this batch on {OVERFLOW_MODEL}.")
+            return overflow_post(url,args,kwargs,primary_failure=r)
     if sel and getattr(r,"status_code",None)==429:
         hit429=True; primary_spent=True
         try: detail=" ".join(json.dumps(r.json(),ensure_ascii=False).split())[:1000]
