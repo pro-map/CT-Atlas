@@ -314,10 +314,12 @@ test("a marker still waiting for its slice falls back to centring the map instea
 });
 
 test("both basemap tile layers keep a larger tile buffer and skip mid-zoom refetches",()=>{
-  const baseBlock=normBetween("const englishBaseLayer = L.tileLayer(","addTo( map );");
-  const afterBase=norm.indexOf("addTo( map );",norm.indexOf("const englishBaseLayer ="))+"addTo( map );".length;
-  const refBlock=normBetween("const englishReferenceLayer = L.tileLayer(","addTo( map );");
+  // Built at start-up, added to the map on its own route only (map-load-recovery).
+  const baseBlock=normBetween("const englishBaseLayer = L.tileLayer(","} );");
+  const afterBase=norm.indexOf("} );",norm.indexOf("const englishBaseLayer ="))+"} );".length;
+  const refBlock=normBetween("const englishReferenceLayer = L.tileLayer(","} );");
   assert.ok(norm.indexOf("const englishReferenceLayer =")>afterBase,"reference layer must be defined after the base layer");
+  assert.ok(norm.includes("if (mapRouteActive()) { englishBaseLayer.addTo(map); englishReferenceLayer.addTo(map); }"),"labels above the base");
   for(const block of [baseBlock,refBlock]){
     assert.ok(block.includes("TILE_LOAD_TUNING"),"tile layer must spread the shared load-tuning options");
   }

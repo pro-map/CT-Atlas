@@ -6,6 +6,19 @@
 <meta name="googlebot" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
 <meta name="bingbot" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
 <meta charset="UTF-8">
+<script>
+// Where this visit goes, decided before anything else loads. Signed in without
+// ?workspace=map: straight to the hub, which checks the session itself. Signed out
+// without it: the login only. Both used to download and parse the 5.7 MB map file,
+// its tiles and the panels behind the access screen (see mapRouteActive()).
+(function () {
+    var token = "", map = false;
+    try { token = sessionStorage.getItem("ct_map_session_token") || ""; } catch (error) {}
+    try { map = new URLSearchParams(location.search).get("workspace") === "map"; } catch (error) {}
+    window.ctAtlasRoute = map ? "map" : token ? "hub" : "login";
+    if (window.ctAtlasRoute === "hub") location.replace("main.html");
+})();
+</script>
 <style>html{background:#0d1620}.ct-page-loading{display:none}html.ct-loading .ct-page-loading{position:fixed;inset:0;z-index:2147483646;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#0d1620;color:#edf3f6;font:11px Arial,sans-serif;letter-spacing:.24em}</style>
 <script>document.documentElement.classList.add("ct-loading");window.ctLoadingFallback=setTimeout(function(){document.documentElement.classList.remove("ct-loading");},10000);</script>
 <link rel="stylesheet" href="workspace-ui.css?v=wait-20261117">
@@ -3089,7 +3102,7 @@ html, body {
 }
 
 /* Reuses .deep-evidence / .deep-citation etc. from deep-search.css, which
-   loads on every page view regardless of whether Deep Search itself is
+   loads once the map is signed in, whether or not Deep Search itself is
    opened -- see usage-auth-fix.js's loadDeepSearch(). Only the badge here
    (corroboration/relevance, not an Atlas gap/match) is Report-Generator-own. */
 /* The report's picture (report-illustration.js styles the figure itself). */
@@ -3910,7 +3923,7 @@ html, body {
 <script src="pdf-export.js?v=20261106" defer></script>
 <script src="report-illustration.js?v=20261002" defer></script>
 <script src="usage-admin.js?v=ai-allowance-20261128" defer></script>
-<script src="usage-auth-fix.js?v=20261116b" defer></script>
+<script src="usage-auth-fix.js?v=20261128" defer></script>
 <script src="tab-access.js?v=retired-ip-20261106" defer></script>
 
 <style>
@@ -5000,7 +5013,9 @@ Visible rate
             passwordInput.value = "";
             error.textContent = "";
             unlock(payload.username || username);
-            window.location.href = "main.html";
+            // The map route loaded the map behind the login: it is on screen now.
+            // From anywhere else the hub comes next.
+            if (window.ctAtlasRoute !== "map") window.location.href = "main.html";
         } catch (loginError) {
             console.error(loginError);
             error.textContent = loginError?.message || "Authentication unavailable. Please retry.";
@@ -5015,6 +5030,8 @@ Visible rate
     }
 
     async function restoreSession() {
+        // The route script in <head> already sent this visit to the hub.
+        if (window.ctAtlasRoute === "hub") return;
         const token = String(sessionStorage.getItem(TOKEN_KEY) || "");
         if (!token) {
             lock();
@@ -5042,8 +5059,6 @@ Visible rate
             showSessionCheckNote(true);
             setTimeout(restoreSession, SESSION_RECHECK_MS);
         }
-        const workspace = new URLSearchParams(window.location.search).get("workspace");
-        if (workspace !== "map") window.location.replace("main.html");
     }
 
     async function logout() {
@@ -5111,7 +5126,13 @@ const map = L.map(
             true,
 
         minZoom:
-            2
+            2,
+
+        // The tiles' own maximum. Stated here because a page that shows no map
+        // (mapRouteActive) adds no tiles, and the marker clusters refuse a map
+        // without a maximum zoom.
+        maxZoom:
+            16
 
     }
 
@@ -5196,8 +5217,6 @@ L.tileLayer(
 
     }
 
-).addTo(
-    map
 );
 
 
@@ -5221,9 +5240,13 @@ L.tileLayer(
 
     }
 
-).addTo(
-    map
 );
+
+// Tiles only where the map is shown: the login screen requested 32 of them.
+if (mapRouteActive()) {
+    englishBaseLayer.addTo(map);
+    englishReferenceLayer.addTo(map);
+}
 
 
 // ============================================================
@@ -6539,7 +6562,16 @@ loadMapDatabase()
 
 }
 
-startMapLoad();
+// The map's data, tiles and minute refresh belong to its own route, decided first
+// thing in the page (ctAtlasRoute in <head>). On the login screen and the bare
+// domain they cost a 5.7 MB download, its parse and 32 tiles behind the access
+// screen: a 1.2 s freeze while the user typed, on the way to the hub. Signed out
+// with ?workspace=map, the map still loads behind the login, ready once signed in.
+function mapRouteActive() {
+    return window.ctAtlasRoute === "map";
+}
+
+if (mapRouteActive()) startMapLoad();
 
 
 
@@ -12291,11 +12323,15 @@ document.addEventListener("DOMContentLoaded", () => {
             refreshTimeSensitiveDashboard();
         }
     };
-    document.addEventListener("visibilitychange", refreshVisibleArchive);
-    window.addEventListener("focus", refreshVisibleArchive);
-    // Every minute, for the publication check and the periods' clock. The
-    // archive total keeps its own 30 minutes (DATABASE_ARCHIVE_REFRESH_MS).
-    setInterval(refreshVisibleArchive, 60 * 1000);
+    // Only the map route has anything to refresh: the login screen asked the
+    // Worker for the archive total.
+    if (mapRouteActive()) {
+        document.addEventListener("visibilitychange", refreshVisibleArchive);
+        window.addEventListener("focus", refreshVisibleArchive);
+        // Every minute, for the publication check and the periods' clock. The
+        // archive total keeps its own 30 minutes (DATABASE_ARCHIVE_REFRESH_MS).
+        setInterval(refreshVisibleArchive, 60 * 1000);
+    }
 
     document.getElementById("databaseEventCardClose")?.addEventListener("click", closeDatabaseEventCard);
     document.getElementById("databaseEventCard")?.addEventListener("click", clickEvent => {

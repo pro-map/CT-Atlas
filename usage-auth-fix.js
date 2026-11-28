@@ -72,11 +72,27 @@ function loadDeepSearch(){
   document.head.appendChild(script);
 }
 
+// Custom Intelligence (deep-search.js, its stylesheet and a /health check) needs a
+// session: it waits until the page is unlocked. The login screen and the bare domain
+// loaded it for visitors on their way to the hub, and those routes (ctAtlasRoute,
+// set first thing in index.html) never load it.
+function loadDeepSearchOnceUnlocked(){
+  if(window.ctAtlasRoute==="login"||window.ctAtlasRoute==="hub")return;
+  const unlocked=()=>!document.body.classList.contains("locked");
+  if(unlocked()){loadDeepSearch();return;}
+  const observer=new MutationObserver(()=>{
+    if(!unlocked())return;
+    observer.disconnect();
+    loadDeepSearch();
+  });
+  observer.observe(document.body,{attributes:true,attributeFilter:["class"]});
+}
+
 
 document.addEventListener("DOMContentLoaded",()=>{
   enforceSessionExpiry();
   refreshAdminUsageButton();
-  loadDeepSearch();
+  loadDeepSearchOnceUnlocked();
   setInterval(()=>{ enforceSessionExpiry(); refreshAdminUsageButton(); },30000);
 });
 })();
