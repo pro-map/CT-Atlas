@@ -392,6 +392,7 @@ test('a report sent with its selection never reads the events database',async()=
  assert.equal(unreadable.response.status,400);
  assert.match((await unreadable.response.json()).error,/selection could not be read/);
  assert.deepEqual(unreadable.reads,[]);
+ assert.equal(unreadable.gate.find(call=>call.name==='/usage-log-update')?.payload.log_update.outcome,'failed','the admin history records the failure');
  assert.ok(unreadable.gate.some(call=>call.name==='/release'),'the permit is given back');
 });
 
