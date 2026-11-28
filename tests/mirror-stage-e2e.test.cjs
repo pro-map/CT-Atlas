@@ -1,13 +1,17 @@
 // End-to-end rehearsal of the mirror's chunked publication files. events-lite.json and
-// events-map.json cross the 25 MiB Workers asset cap between about 28 Dec 2026 and 19 Jan
-// 2027, and their chunked path has never run in production (the mirror was down from 27 Oct
-// to 1 Nov 2026 while only events.json could be chunked). A synthetic database goes through
-// the real tools/deploy_mirror.sh --prepare-only; the staged folder becomes the ASSETS of the
-// staged Worker behind a local HTTP server; every route the map page, the report Worker and
-// the publication audit read must return the builders' exact bytes, or fail loudly.
+// events-map.json cross the 25 MiB Workers asset cap about 22-27 Dec 2026 (they grew 0.28 to
+// 0.33 MB a day in November), and their chunked path has never run in production (the mirror
+// was down from 27 Oct to 1 Nov 2026 while only events.json could be chunked). A synthetic
+// database goes through the real tools/deploy_mirror.sh --prepare-only; the staged folder
+// becomes the ASSETS of the staged Worker behind a local HTTP server; every route the map
+// page, the report Worker and the publication audit read must return the builders' exact
+// bytes, or fail loudly.
 // The suite lowers the cap to 256 KiB so that the files stay small. The same test at the
 // real cap (about 250 MB written, a minute or more):
 //   CT_ATLAS_REHEARSE_REAL_CAP=1 node --test tests/mirror-stage-e2e.test.cjs
+// The Worker pipes the chunks into a FixedLengthStream, which Node lacks: a stand-in below
+// counts the bytes. The proof on the platform is tools/check_mirror_encodings.py, which the
+// mirror workflow runs against the deployed mirror.
 const { test, before, after } = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
@@ -218,11 +222,33 @@ function run(command, args, options) {
 
 // ---------------------------------------------------------------- the mirror
 
+// Workers' FixedLengthStream: an identity stream of an exact byte count that errors on a byte
+// too many or too few. Each one made is kept, so that a test can see what a body went through.
+const made = [];
+globalThis.FixedLengthStream = class FixedLengthStream extends TransformStream {
+  constructor(expectedLength) {
+    let seen = 0;
+    super({
+      transform(chunk, controller) {
+        seen += chunk.byteLength;
+        if (seen > expectedLength) throw new TypeError("Attempt to write too many bytes through a FixedLengthStream.");
+        controller.enqueue(chunk);
+      },
+      flush() {
+        if (seen !== expectedLength) throw new TypeError("FixedLengthStream did not see all expected bytes before close().");
+      },
+    });
+    this.expectedLength = expectedLength;
+    made.push(this);
+  }
+};
+
 // The staged folder as the Worker's ASSETS binding: exact paths, 404 otherwise, and nothing
 // that .assetsignore keeps out of the upload. A fault replaces (or with null removes) an asset.
 function stagedAssets(staging) {
   const ignored = new Set(fs.readFileSync(path.join(staging, ".assetsignore"), "utf8").split(/\r?\n/).filter(Boolean));
   const faults = new Map();
+  const requested = [];
   const read = name => {
     if (faults.has(name)) return faults.get(name);
     const file = path.join(staging, ...name.split("/"));
@@ -232,9 +258,11 @@ function stagedAssets(staging) {
   };
   return {
     faults,
+    requested,
     async fetch(input) {
       const request = input instanceof Request ? input : new Request(input);
       const name = decodeURIComponent(new URL(request.url).pathname.slice(1));
+      requested.push(name);
       const bytes = read(name);
       if (!bytes) return new Response("Not Found", { status: 404 });
       return new Response(request.method === "HEAD" ? null : bytes, { headers: {
@@ -244,16 +272,22 @@ function stagedAssets(staging) {
   };
 }
 
+// Each request the Worker answered: its route, its response, and what it gave waitUntil.
+const exchanges = [];
+
 function serve(worker, assets) {
   const server = http.createServer(async (req, res) => {
     try {
       const headers = Object.entries(req.headers).filter(([name]) => name !== "host" && name !== "connection");
       const request = new Request(`http://${req.headers.host}${req.url}`, { method: req.method, headers });
-      const response = await worker.fetch(request, { ASSETS: assets });
+      // The context the platform gives each request: waitUntil keeps the Worker running.
+      const waited = [];
+      const response = await worker.fetch(request, { ASSETS: assets }, { waitUntil: promise => waited.push(promise) });
+      exchanges.push({ method: req.method, route: req.url, response, waited });
       const sent = Object.fromEntries(response.headers);
       // Cloudflare compresses JSON for a client that accepts it, as browsers do, and drops
       // Content-Length: then only the end of the chunked framing tells a cut body from a whole one.
-      if (/\b(gzip|br)\b/.test(req.headers["accept-encoding"] || "")) delete sent["content-length"];
+      if (/\b(gzip|br|zstd)\b/.test(req.headers["accept-encoding"] || "")) delete sent["content-length"];
       res.writeHead(response.status, sent);
       // The headers go out before the body, and the body at the pace the client reads it,
       // as on the platform: otherwise a failure could cut the response before it began.
@@ -338,7 +372,7 @@ const AUDIT = [
 
 // ---------------------------------------------------------------- the rehearsal
 
-let tmp, staging, workerFile, assets, server, base;
+let tmp, staging, workerFile, assets, server, base, deployOutput;
 const expected = {};
 const manifests = {};
 
@@ -375,6 +409,7 @@ before(async () => {
   ]);
   assert.equal(deploy.status, 0, deploy.stderr || deploy.stdout);
   for (const build of builds) assert.equal(build.status, 0, build.stderr);
+  deployOutput = deploy.stdout;
 
   staging = path.join(tree, "_pages_mirror");
   expected["events.json"] = { ...database, document: JSON.parse(fs.readFileSync(path.join(tree, "events.json"), "utf8")) };
@@ -459,6 +494,46 @@ test("every route the page, the report Worker and the audit request streams back
   }
   const publication = await get(base + "publication-manifest.json");
   assert.ok(publication.bytes.equals(fs.readFileSync(path.join(staging, "publication-manifest.json"))));
+});
+
+test("each chunked file reaches a browser through one fixed-length pipe of its chunks, byte for byte", async () => {
+  // The pull() pump this replaced cut 7 of 15 live downloads of events.json short on 27 Nov.
+  for (const name of DATASETS) {
+    const manifest = manifests[name];
+    made.length = exchanges.length = assets.requested.length = 0;
+    // Asked for compression, as Chrome, Edge and Firefox do: then no Content-Length marks a cut body.
+    const { response, bytes, error } = await get(base + name, { "Accept-Encoding": "gzip, deflate, br, zstd" });
+    assert.ifError(error);
+    assert.equal(response.status, 200, name);
+    assert.equal(response.headers.get("Content-Length"), null, name);
+    const chunks = manifest.parts.map(part => fs.readFileSync(path.join(staging, part.path)));
+    assert.ok(bytes.equals(Buffer.concat(chunks)), `${name}: the chunks, whole and in order`);
+    assert.equal(sha256(bytes), expected[name].sha256, name);
+    assert.deepEqual(made.map(stream => stream.expectedLength), [manifest.size_bytes], name);
+    const [exchange] = exchanges;
+    assert.equal(exchange.response.body, made[0].readable, `${name}: the body is the FixedLengthStream itself`);
+    assert.equal(exchange.waited.length, 1, `${name}: the piping runs under waitUntil`);
+    assert.equal(await exchange.waited[0], undefined, `${name}: and has ended`);
+    // The direct asset (absent), the manifest, then each chunk once, in order.
+    assert.deepEqual(assets.requested, [name, `${stem(name)}-shards.json`, ...manifest.parts.map(part => part.path)]);
+    // A HEAD and a revalidation start no pipe and read no chunk.
+    for (const [headers, method] of [[{ "Accept-Encoding": "identity" }, "HEAD"],
+      [{ "If-None-Match": `W/"sha256-${expected[name].sha256}"` }, "GET"]]) {
+      made.length = exchanges.length = assets.requested.length = 0;
+      await get(base + name, headers, method);
+      assert.deepEqual([made.length, exchanges[0].waited.length, assets.requested.length], [0, 0, 2], `${name} ${method}`);
+    }
+  }
+});
+
+test("the deploy says in its run that the derived files are now served from chunks", () => {
+  // From 22 MiB a notice, then this warning: the switch of late December is seen in the run.
+  for (const name of ["events-lite.json", "events-map.json"]) {
+    const warning = new RegExp(`^::warning::${name.replace(".", "\\.")} is [\\d,]+ bytes, over the [\\d,]+-byte ` +
+      `asset cap: the mirror now streams it from ${manifests[name].parts.length} chunks`, "m");
+    assert.match(deployOutput, warning, name);
+  }
+  assert.doesNotMatch(deployOutput, /^::(warning|notice)::events\.json/m, "events.json is always chunked: no news");
 });
 
 test("the map page reads each chunked file whole, and the map matches the publication manifest", async () => {

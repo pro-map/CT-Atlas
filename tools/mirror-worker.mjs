@@ -33,53 +33,39 @@ async function fetchPart(env, part) {
   // Do not forward Range/If-None-Match from the outer JSON request to an individual
   // chunk, where either header could silently shorten the reconstructed response.
   const response = await env.ASSETS.fetch(new Request(`https://assets.local/${part.path}`));
-  if (response.status !== 200 || !response.body) {
+  // A chunk of another length is refused before any of its bytes are sent. Without a
+  // Content-Length to compare, the FixedLengthStream still refuses a wrong total.
+  const length = response.headers.get("Content-Length");
+  if (response.status !== 200 || !response.body || (length !== null &&
+      !response.headers.has("Content-Encoding") && Number(length) !== part.size_bytes)) {
+    if (response.body) await response.body.cancel().catch(() => {});
     throw new Error("Mirror dataset chunk is unavailable");
   }
-  return response.body.getReader();
+  return response.body;
 }
 
-function chunkStream(env, parts, firstReader) {
-  let reader = firstReader;
-  let index = 0;
-  let received = 0;
-  let cancelled = false;
-  return new ReadableStream({
-    async pull(controller) {
-      try {
-        while (!cancelled) {
-          if (!reader) reader = await fetchPart(env, parts[index]);
-          if (cancelled) { await reader.cancel(); return; }
-          const { value, done } = await reader.read();
-          if (!done) {
-            received += value.byteLength;
-            if (received > parts[index].size_bytes) throw new Error("Mirror chunk is too long");
-            controller.enqueue(value);
-            return;
-          }
-          reader.releaseLock();
-          reader = null;
-          if (received !== parts[index].size_bytes) throw new Error("Mirror chunk is incomplete");
-          received = 0;
-          index += 1;
-          if (index === parts.length) { controller.close(); return; }
-        }
-      } catch (error) {
-        if (reader) await reader.cancel().catch(() => {});
-        // A failed chunk aborts the body; never return a syntactically valid partial
-        // dataset with a successful status or substitute an older deployment.
-        if (!cancelled) controller.error(error);
-      }
-    },
-    async cancel(reason) {
-      cancelled = true;
-      if (reader) await reader.cancel(reason).catch(() => {});
+// Each chunk's body is piped into the one response body: the runtime moves the bytes
+// itself, and no JavaScript runs per read. The pull() pump this replaces ran for every
+// read, and on 27 Nov 2026 7 of 15 downloads of events.json from it ended early, each
+// with HTTP 200 and a clean end. The FixedLengthStream sends the Content-Length that a
+// hand-set header did not, and errors on a byte too many or too few.
+// tools/check_mirror_encodings.py downloads the result, compressed and not, after each deploy.
+async function pipeParts(env, parts, first, writable) {
+  try {
+    for (const [index, part] of parts.entries()) {
+      const body = index ? await fetchPart(env, part) : first;
+      await body.pipeTo(writable, { preventClose: true });
     }
-  });
+    await writable.close();
+  } catch (error) {
+    // A failed chunk aborts the body; never return a syntactically valid partial
+    // dataset with a successful status or substitute an older deployment.
+    await writable.abort(error).catch(() => {});
+  }
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const filename = url.pathname.slice(1);
     if (!DATASETS.has(filename)) return env.ASSETS.fetch(request);
@@ -108,10 +94,15 @@ export default {
       if (request.headers.get("If-None-Match")?.replace(/^W\//, "") === etag) {
         return new Response(null, { status: 304, headers });
       }
+      // The runtime keeps this header on a HEAD; on a GET the FixedLengthStream sets it.
       headers["Content-Length"] = String(manifest.size_bytes);
       if (request.method === "HEAD") return new Response(null, { headers });
+      // A missing first chunk still answers 503, before any status is sent.
       const first = await fetchPart(env, manifest.parts[0]);
-      return new Response(chunkStream(env, manifest.parts, first), { headers });
+      const { readable, writable } = new FixedLengthStream(manifest.size_bytes);
+      // The piping outlives this handler: waitUntil keeps the Worker running until it ends.
+      ctx.waitUntil(pipeParts(env, manifest.parts, first, writable));
+      return new Response(readable, { headers });
     } catch (_) {
       return new Response("Full dataset temporarily unavailable", {
         status: 503, headers: { "Cache-Control": "no-store", "Content-Type": "text/plain; charset=utf-8" }
