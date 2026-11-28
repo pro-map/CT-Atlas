@@ -120,14 +120,23 @@ answers:
 | The gate cannot count | 503 `ai_budget_unavailable` | The daily AI allowance could not be checked, so no AI request was sent. Please retry in a minute. |
 
 The allowance fails closed: when the gate cannot count (an error, no answer within 5 s, a 5xx, an
-old gate's 404 for a few seconds after a deploy), nothing is sent. In the admin search history, a
-refused report or search reads "Refused: daily AI allowance", or "Failed" in the last two cases.
+old gate's 404 after a deploy), nothing is sent. In the admin search history, a refused report or
+search reads "Refused: daily AI allowance", or "Failed" in the last two cases.
+
+**After a deploy.** Since 30 Oct 2026 Cloudflare lets an active Durable Object keep its old code
+for up to 5 minutes after a deploy; it moves sooner only once it has had about 10 s without a
+request. New Worker isolates start at once. So for up to 5 minutes after the deploy that brings
+`/gemini-claim`, the old gate answers it 404: every Situation Report, Custom Intelligence step and
+AI attribution answers the 503 "could not be checked", and the admin panel shows no AI ALLOWANCE
+block. A change to either variable below reaches the gate with the same delay, although new Worker
+versions read it at once: a lower cap, a cap of 0 or count mode applies up to 5 minutes after the
+change. Wait those 5 minutes before checking the admin block.
 
 **The variables.** Both are optional. Set them in the Cloudflare dashboard (Workers & Pages →
 ct-report-generator → Settings → Variables and Secrets), never under `[vars]` in `wrangler.toml`:
 the deploy runs `wrangler deploy --keep-vars`, so a `[vars]` entry would overwrite the dashboard
 value at every deploy. A dashboard change deploys a new Worker version, so it follows the same
-timing rules as a deploy.
+timing rules as a deploy, and the gate applies it up to 5 minutes later.
 
 - `GEMINI_INTERACTIVE_DAILY_CAPS`: a JSON object `{"<model>": <requests>}`, as text or as a JSON
   variable. It can only lower a cap. A value above the code's cap, a model without one, and a
