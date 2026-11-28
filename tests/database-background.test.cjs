@@ -56,13 +56,18 @@ const request=(body={},token='session')=>({json:async()=>({user_id:'group-p-1',.
 const article={title:'Nuclear safety guidance',summary:'A new technical guide was released.',source:'IAEA',url:'https://example.test/guidance',published:'2026-10-13T08:00:00+00:00',collected_at:'2026-10-13T10:33:00+00:00',original_language:'en'};
 
 test('background remains behind the existing session and account authorization',async()=>{
-  for(const [setup,token,status] of [[{},'',401],[{allowed:false},'session',400],[{session:'group-p-2'},'session',401]]){
-    const {context,calls}=reader(setup);
-    const db=fakeDb();
-    const response=await context.handleDatabaseEvents(request({topic:filters.topic,background_only:true},token),{BACKGROUND_DB:db});
-    assert.equal(response.status,status);
-    assert.equal(calls.events,0);
-    assert.equal(db.calls.length,0);
+  // The full list (pages opened before the background-only request) and the background request:
+  // neither reads the events database or the archive for a caller it has not authenticated.
+  for(const body of [{topic:filters.topic},{topic:filters.topic,background_only:true}]){
+    for(const [setup,token,status] of [[{},'',401],[{allowed:false},'session',400],[{session:'group-p-2'},'session',401]]){
+      const label=`${JSON.stringify(body)}, expected ${status}`;
+      const {context,calls}=reader(setup);
+      const db=fakeDb();
+      const response=await context.handleDatabaseEvents(request(body,token),{BACKGROUND_DB:db});
+      assert.equal(response.status,status,label);
+      assert.equal(calls.events,0,label);
+      assert.equal(db.calls.length,0,label);
+    }
   }
 });
 
