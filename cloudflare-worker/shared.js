@@ -1161,6 +1161,18 @@ function geminiModelRotation(models) {
     },
     spent(model) {
       spent.add(model);
+    },
+    // The models in the order next() would offer them, without those that answered 429 while
+    // another remains: what the daily allowance chooses from (gemini-budget.js).
+    candidates() {
+      const ordered = order.map((_, step) => order[(next + step) % order.length]);
+      const fresh = ordered.filter(model => !spent.has(model));
+      return fresh.length ? fresh : ordered;
+    },
+    // The model the allowance granted: the rotation goes on after it, as next() does.
+    use(model) {
+      const index = order.indexOf(model);
+      if (index >= 0) next = index + 1;
     }
   };
 }
