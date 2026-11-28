@@ -186,8 +186,8 @@ test('a model answer that stalls after its headers ends the same way, with the s
           const fetch=stalledBodyFetch(calls,status);
           globalThis.fetch=fetch;
           const call=name==='callGemini'
-            ?shared.callGemini({GEMINI_API_KEY:'test'},{})
-            :deepSearchModel(shared,fetch,clock)({GEMINI_API_KEY:'test'},'Plan the search.','question',{},6000);
+            ?shared.callGemini({GEMINI_API_KEY:'test',__geminiBudget:GRANTING},{})
+            :deepSearchModel(shared,fetch,clock)({GEMINI_API_KEY:'test',__geminiBudget:GRANTING},'Plan the search.','question',{},6000);
           const result=await settleWithin(call,300000);
           assert.ok(result.settled,`${label}: the call ended`);
           assert.ok(result.elapsed<=150000,`${label}: it ended after ${result.elapsed} ms`);
