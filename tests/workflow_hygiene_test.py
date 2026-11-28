@@ -4,6 +4,7 @@ import ast
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -547,32 +548,184 @@ class BackgroundCorpusSyncTests(unittest.TestCase):
         self.assertIs(expression("always() && (a != 'x' || b == 'y')", {"a": "x"}), False)
 
 
+# Each repair workflow and the report its repair writes, for run 7, attempt 1.
+REPAIRS = {"reconcile-daily-integrity.yml": "archive/daily-integrity-repair-7-1.json",
+           "repair-map-evidence.yml": "archive/map-evidence-repair-7-1.json"}
+
+
+def repair_steps(name):
+    """The steps of a repair workflow's repair job, unnamed ones included, in order."""
+    return re.split(r"(?m)^      - ", job(read(name), "repair"))[1:]
+
+
+def snapshot_condition(name):
+    """The condition of the repair job's upload of the whole database."""
+    [snapshot] = [step for step in repair_steps(name)
+                  if "uses: actions/upload-artifact@" in step and "daily-before.json" in step]
+    return re.search(r"(?m)^        if: \$\{\{ (.+) \}\}$", snapshot)[1]
+
+
 class RepairSnapshotTests(unittest.TestCase):
     """Reconcile and repair upload the whole database as it was before their repair
     (about 20 MB zipped). 26 runs since 1 Nov changed nothing and still kept one."""
 
     def uploads(self, name):
-        repair = job(read(name), "repair")
-        uploads = [step for step in re.split(r"(?m)^      - ", repair)[1:] if "uses: actions/upload-artifact@" in step]
+        repair = repair_steps(name)
+        uploads = [step for step in repair if "uses: actions/upload-artifact@" in step]
         [snapshot] = [step for step in uploads if "daily-before.json" in step]
         [evidence] = [step for step in uploads if "daily-before.json" not in step]
-        self.assertLess(repair.index("id: commit\n"), repair.index(snapshot), "its condition reads the commit step")
+        [stage] = [step for step in repair if "id: stage\n" in step]
+        [commit] = [step for step in repair if "id: commit\n" in step]
+        # Its condition reads the stage step, and it goes up before the commit step pushes.
+        self.assertLess(repair.index(stage), repair.index(snapshot))
+        self.assertLess(repair.index(snapshot), repair.index(commit))
         return snapshot, evidence
 
-    def test_a_repair_keeps_its_snapshot_only_when_it_changed_or_did_not_finish(self):
-        for name in ("reconcile-daily-integrity.yml", "repair-map-evidence.yml"):
-            snapshot, evidence = self.uploads(name)
-            condition = re.search(r"(?m)^        if: \$\{\{ (.+) \}\}$", snapshot)[1]
-            # The commit step's outcome, and whether it pushed a change.
-            for (outcome, changed), kept in {("success", ""): False, ("success", "true"): True,
+    def test_a_repair_keeps_its_snapshot_only_when_it_changes_the_data_or_does_not_finish(self):
+        for name in REPAIRS:
+            _, evidence = self.uploads(name)
+            condition = snapshot_condition(name)
+            # The stage step's outcome, and whether it staged a change.
+            for (outcome, changed), kept in {("success", "false"): False, ("success", "true"): True,
                                              ("failure", ""): True, ("skipped", ""): True,
                                              ("cancelled", ""): True}.items():
                 with self.subTest(workflow=name, outcome=outcome, changed=changed):
-                    context = {"steps.commit.outcome": outcome, "steps.commit.outputs.changed": changed}
+                    context = {"steps.stage.outcome": outcome, "steps.stage.outputs.changed": changed}
                     self.assertIs(bool(expression(condition, context)), kept)
             with self.subTest(workflow=name, step="evidence"):
                 self.assertIn("if: always()", evidence, "the small receipts are kept every time")
                 self.assertIn("-repair-*.json", evidence)
+
+    def test_nothing_after_the_push_can_fail_the_repair_job(self):
+        # A red repair job skips the deploy, whose condition has no status function, and
+        # the mirror follows only green runs. A step that failed after the push would leave
+        # main corrected while ct-atlas.com and the mirror keep the old records until the
+        # next deploy.
+        for name in REPAIRS:
+            with self.subTest(workflow=name):
+                repair = repair_steps(name)
+                pushing = [index for index, step in enumerate(repair) if "bash tools/push_data_commit.sh" in step]
+                self.assertEqual(pushing, [len(repair) - 1], "the push is the last step of the job")
+
+
+def database_bytes(value):
+    """events.json as every writer formats it (events_store.canonical)."""
+    return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+
+
+class RepairCommitTests(unittest.TestCase):
+    """Each repair's stage step and then its commit step, run one after the other as
+    the runner runs them, in a checkout of a store-mode main with the real
+    events_store.py and size check. A stub stands in for the push script."""
+    DATABASE = {"last_updated": "2026-11-28T00:00:00+00:00", "number_of_events": 2, "events": [
+        {"id": "n1", "title": "Event n1", "published": "2026-11-20T10:00:00Z", "threat_categories": ["Attack"]},
+        {"id": "o1", "title": "Event o1", "published": "2026-10-02T08:00:00Z", "threat_categories": ["Arrest"]}]}
+
+    @classmethod
+    def setUpClass(cls):
+        folder = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(folder.cleanup)
+        cls.temp = Path(folder.name)
+        # Who commits, for every Git command below, without one more command to configure it.
+        cls.env = {**os.environ, "GITHUB_ACTIONS": "", "GIT_AUTHOR_NAME": "Test", "GIT_AUTHOR_EMAIL": "test@example.test",
+                   "GIT_COMMITTER_NAME": "Test", "GIT_COMMITTER_EMAIL": "test@example.test",
+                   "GIT_CONFIG_COUNT": "1", "GIT_CONFIG_KEY_0": "commit.gpgsign", "GIT_CONFIG_VALUE_0": "false"}
+        main = cls.main = cls.temp / "main"
+        (main / "tools").mkdir(parents=True)
+        for name in ("events_store.py", ".gitattributes", "tools/check_committed_sizes.py"):
+            (main / name).write_bytes((ROOT / name).read_bytes())
+        (main / ".gitignore").write_text("/events.json.store-base\n", encoding="utf-8", newline="\n")
+        (main / "events.json").write_bytes(database_bytes(cls.DATABASE))
+        cls.git(main, "init", "--quiet", "--initial-branch=main")
+        cls.git(main, "add", "--", ".")
+        cls.git(main, "commit", "--quiet", "-m", "Seed")
+        # The expand and the contract commits: since then data/events/ is the database.
+        # The contract leaves events.json and the record of the store it was built
+        # from, as materialize does after a checkout.
+        for direction in ("expand", "contract"):
+            cls.store(main, "migrate", direction)
+            cls.git(main, "commit", "--quiet", "-m", direction.capitalize())
+
+    @classmethod
+    def git(cls, repo, *args):
+        return subprocess.run(["git", *args], cwd=repo, check=True, capture_output=True, text=True,
+                              env=cls.env).stdout.strip()
+
+    @classmethod
+    def store(cls, repo, *args):
+        result = subprocess.run([sys.executable, "events_store.py", *args], cwd=repo, capture_output=True, text=True,
+                                env=cls.env)
+        assert result.returncode == 0, result.stdout + result.stderr
+
+    def checkout(self, name):
+        """A copy of main's materialized checkout, as the repair job starts."""
+        repo = self.temp / name
+        shutil.copytree(self.main, repo)
+        return repo
+
+    def run_step(self, repo, name, step_id):
+        """What the step wrote to GITHUB_OUTPUT, once it has passed."""
+        [step] = [step for step in repair_steps(name) if f"id: {step_id}\n" in step]
+        script = textwrap.dedent(step.split("        run: |\n", 1)[1])
+        output = self.temp / f"{repo.name}-{step_id}-output.txt"
+        output.write_text("", encoding="utf-8")
+        stubs = ('python3() { "' + Path(sys.executable).as_posix() + '" "$@"; }\n'
+                 'bash() { echo "$*" >> "$PUSHES"; }\n')
+        result = subprocess.run(["bash", "-e", "-c", stubs + script], cwd=repo, capture_output=True, text=True,
+                                env={**self.env, "GITHUB_OUTPUT": output.as_posix(), "GITHUB_RUN_ID": "7",
+                                     "GITHUB_RUN_ATTEMPT": "1", "PUSHES": self.pushes(repo).as_posix()})
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        return dict(line.split("=", 1) for line in output.read_text(encoding="utf-8").splitlines())
+
+    def pushes(self, repo):
+        return self.temp / f"{repo.name}-pushes.txt"
+
+    def pushed(self, repo):
+        path = self.pushes(repo)
+        return path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+
+    @staticmethod
+    def keeps_snapshot(name, staged):
+        """Whether the upload of the whole database runs after this stage step."""
+        context = {"steps.stage.outcome": "success", "steps.stage.outputs.changed": staged.get("changed", "")}
+        return bool(expression(snapshot_condition(name), context))
+
+    def test_a_repair_that_changes_the_data_is_staged_first_then_committed_and_pushed(self):
+        for name, report in REPAIRS.items():
+            with self.subTest(workflow=name):
+                repo = self.checkout(Path(name).stem + "-changed")
+                before = self.git(repo, "rev-parse", "HEAD")
+                # The repair: another category on one record, and its report.
+                value = json.loads((repo / "events.json").read_text(encoding="utf-8"))
+                value["events"][1]["threat_categories"] = ["Attack"]
+                (repo / "events.json").write_bytes(database_bytes(value))
+                (repo / report).write_text("{}\n", encoding="utf-8")
+                staged = self.run_step(repo, name, "stage")
+                self.assertEqual(staged, {"changed": "true"})
+                self.assertTrue(self.keeps_snapshot(name, staged))
+                self.assertEqual(self.pushed(repo), [])
+                # The commit step stages again, finds the same changes and commits them.
+                committed = self.run_step(repo, name, "commit")
+                head = self.git(repo, "rev-parse", "HEAD")
+                self.assertEqual(committed, {"changed": "true", "data_sha": head})
+                self.assertEqual(self.git(repo, "rev-parse", "HEAD^"), before)
+                self.assertEqual(set(self.git(repo, "show", "--name-only", "--format=", "HEAD").split()),
+                                 {"data/events/2026-10.jsonl", "data/events/meta.json", report})
+                self.store(repo, "check")
+                self.assertEqual(self.pushed(repo), ["tools/push_data_commit.sh"])
+
+    def test_a_repair_with_nothing_to_change_neither_keeps_a_snapshot_nor_commits(self):
+        for name, report in REPAIRS.items():
+            with self.subTest(workflow=name):
+                repo = self.checkout(Path(name).stem + "-unchanged")
+                before = self.git(repo, "rev-parse", "HEAD")
+                (repo / report).write_text("{}\n", encoding="utf-8")
+                staged = self.run_step(repo, name, "stage")
+                self.assertEqual(staged, {"changed": "false"})
+                self.assertFalse(self.keeps_snapshot(name, staged))
+                self.assertEqual(self.run_step(repo, name, "commit"), {"data_sha": before})
+                self.assertEqual(self.git(repo, "rev-parse", "HEAD"), before)
+                self.assertEqual(self.pushed(repo), [])
 
 
 class CollectionFailFastTests(unittest.TestCase):

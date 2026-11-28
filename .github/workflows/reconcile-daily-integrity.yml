@@ -49,6 +49,32 @@ jobs:
             archive/daily-integrity-repair-*.json
           retention-days: 7
           if-no-files-found: ignore
+      # Whether this run changes the data, known before anything is pushed, so that
+      # the snapshot below goes up first. The commit step stages again and finds the
+      # same changes.
+      - name: Stage the reconciled database
+        id: stage
+        run: |
+          set -euo pipefail
+          python3 events_store.py stage
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      # The full database as it was before the repair (about 20 MB zipped): the
+      # recovery copy of a run that changes the data or does not finish cleanly. A
+      # run that finds nothing to repair leaves main as it was, so it keeps none. It
+      # goes up before the push: a red repair job skips the deploy and the mirror, so
+      # a failed upload after the push would leave main repaired and the site not.
+      - name: Preserve the full snapshot of a run that changes the data or fails
+        if: ${{ always() && (steps.stage.outcome != 'success' || steps.stage.outputs.changed == 'true') }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: daily-integrity-snapshot-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/daily-before.json
+          retention-days: 7
+          if-no-files-found: ignore
       - name: Commit the bounded repair without overwriting concurrent data
         id: commit
         run: |
@@ -71,17 +97,6 @@ jobs:
           bash tools/push_data_commit.sh
           echo "changed=true" >> "$GITHUB_OUTPUT"
           echo "data_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-      # The full database as it was before the repair (about 20 MB zipped): the
-      # recovery copy of a run that changed the data or did not finish cleanly. A run
-      # that found nothing to repair leaves main as it was, so it keeps none.
-      - name: Preserve the full snapshot of a run that changed or failed
-        if: ${{ always() && (steps.commit.outcome != 'success' || steps.commit.outputs.changed == 'true') }}
-        uses: actions/upload-artifact@v6
-        with:
-          name: daily-integrity-snapshot-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/daily-before.json
-          retention-days: 7
-          if-no-files-found: ignore
   deploy:
     needs: repair
     # Publish only a pushed repair; a manual run still republishes main.
