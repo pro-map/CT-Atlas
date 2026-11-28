@@ -246,7 +246,7 @@ async function assemblyFor(plan) {
 
 // ---------------------------------------------------------------- W1: the model rotation
 
-test("candidates()[0] then use() picks exactly the model next() picks, on any run of 429s", async () => {
+test("candidates()[0] then use() picks exactly the model next() picks, on any run of 429s, and offers those that answered 429 last", async () => {
   const { geminiModelRotation } = await sharedModule;
   let seed = 20261127;
   const random = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
@@ -262,9 +262,11 @@ test("candidates()[0] then use() picks exactly the model next() picks, on any ru
       const offered = now.candidates();
       const model = before.next();
       assert.equal(offered[0], model, `run ${run}, attempt ${attempt}`);
-      const fresh = models.filter(candidate => !spent.has(candidate));
-      assert.deepEqual([...offered].sort(), [...(fresh.length ? fresh : models)].sort(),
-        "every model once, without those that answered 429 while another remains");
+      // Every model once: a model that answered 429 is never dropped, so the gate can still grant
+      // it when the others are at their daily cap.
+      assert.deepEqual([...offered].sort(), [...models].sort(), "every model once");
+      const fresh = offered.filter(candidate => !spent.has(candidate));
+      assert.deepEqual(offered.slice(0, fresh.length), fresh, "those that answered 429 come after the others");
       now.use(offered[0]);
       if (random() < 0.4) {
         before.spent(model);
@@ -292,6 +294,63 @@ test("a report counts every attempt, each on the model the gate names, skipping 
     assert.deepEqual(requests.map(body => body.model), [FLASH, LITE_31], "each request on the model granted");
     assert.ok(gate.routes().includes("/commit-report"));
   });
+});
+
+test("a model that answered Google's 429 keeps its allowance: with the other models at their cap, the call sends to it again instead of refusing", async () => {
+  const { ReportGate } = await entry;
+  // Google's 429 here is its per-minute limit (the map's collection may be calling the same model),
+  // not the allowance: a request a little later goes through.
+  const limited = () => new Response("rate limited", { status: 429, headers: { "retry-after": "0" } });
+  // The real gate decides every claim, from the day's counts as given.
+  async function allowance(env, used) {
+    const real = await realGate(env);
+    const day = ReportGate.geminiBudget.pacificDayKey(Date.now());
+    await real.storage.put("gemini-budget:" + day, { pacific_day: day, models: used, features: {}, refused: {}, capped_at: {}, uncapped: [] });
+    const view = async () => (await (await real.call("/usage-stats", { period: "today" })).json()).gemini_budget;
+    return { gate: fakeGate({ "/gemini-claim": payload => real.call("/gemini-claim", payload) }), view };
+  }
+  const usedOf = (view, model) => view.models.find(row => row.model === model).used;
+
+  // A busy day used both fallbacks up; 3.5 Flash Lite still has 40 requests left.
+  const busyDay = { [FLASH_LITE]: 10, [FLASH]: 18, [LITE_31]: 45 };
+  const report = await allowance(BASE_ENV, busyDay);
+  await withGemini([limited, REPORT_ANSWER], async requests => {
+    const response = await send("/report", REPORT_BODY, report.gate);
+    assert.equal(response.status, 200);
+    assert.equal((await response.json()).title, "T");
+    assert.deepEqual(report.gate.claims().map(claim => claim.candidates), [CHAIN, [FLASH, LITE_31, FLASH_LITE]],
+      "the model that answered 429 is offered after the others, not dropped");
+    assert.deepEqual(requests.map(body => body.model), [FLASH_LITE, FLASH_LITE]);
+  });
+  const reportView = await report.view();
+  assert.equal(usedOf(reportView, FLASH_LITE), 12);
+  assert.deepEqual(reportView.refused, {}, "no refusal the allowance did not make");
+
+  // The owner switched off 3.1 Flash Lite, the attribution's only fallback.
+  const switchedOff = { ...BASE_ENV, GEMINI_INTERACTIVE_DAILY_CAPS: JSON.stringify({ [LITE_31]: 0 }) };
+  const attribution = await allowance(switchedOff, {});
+  await withGemini([limited, ATTRIBUTION_ANSWER], async requests => {
+    const response = await send("/crypto-exchange-attribution", WALLETS, attribution.gate, { env: switchedOff });
+    assert.equal(response.status, 200);
+    assert.equal((await response.json()).attributions[0].address, WALLET);
+    assert.deepEqual(attribution.gate.claims().map(claim => claim.candidates), [[FLASH_LITE, LITE_31], [LITE_31, FLASH_LITE]]);
+    assert.deepEqual(requests.map(body => body.model), [FLASH_LITE, FLASH_LITE]);
+  });
+  assert.deepEqual((await attribution.view()).refused, {});
+
+  // Google keeps answering 429: the call ends with Google's own error, not "AI switched off" or
+  // "used up", and the history row reads failed.
+  const stuck = await allowance(BASE_ENV, busyDay);
+  await withGemini([limited], async requests => {
+    const { result: response } = await logged(() => send("/report", REPORT_BODY, stuck.gate));
+    assert.equal(response.status, 503);
+    assert.deepEqual(await response.json(), { error: `Gemini temporary error 429 on ${FLASH_LITE}` });
+    assert.deepEqual(requests.map(body => body.model), Array(5).fill(FLASH_LITE), "every attempt on the one model with room");
+    assert.deepEqual(stuck.gate.logUpdate(), { id: "log-1", outcome: "failed" });
+  });
+  const stuckView = await stuck.view();
+  assert.equal(usedOf(stuckView, FLASH_LITE), 15, "each attempt counted");
+  assert.deepEqual(stuckView.refused, {});
 });
 
 test("a refused report answers 429 with when AI comes back, frees its permit and sends nothing", async t => {

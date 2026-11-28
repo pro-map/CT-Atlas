@@ -1162,12 +1162,13 @@ function geminiModelRotation(models) {
     spent(model) {
       spent.add(model);
     },
-    // The models in the order next() would offer them, without those that answered 429 while
-    // another remains: what the daily allowance chooses from (gemini-budget.js).
+    // Every model, in the order next() would offer them, with those that answered 429 last: the
+    // daily allowance (gemini-budget.js) grants the first with room, so a model that answered 429
+    // gets another request only when the others are at their daily cap, and a call is refused
+    // only when the whole chain is.
     candidates() {
       const ordered = order.map((_, step) => order[(next + step) % order.length]);
-      const fresh = ordered.filter(model => !spent.has(model));
-      return fresh.length ? fresh : ordered;
+      return [...ordered.filter(model => !spent.has(model)), ...ordered.filter(model => spent.has(model))];
     },
     // The model the allowance granted: the rotation goes on after it, as next() does.
     use(model) {

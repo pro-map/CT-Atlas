@@ -80,10 +80,12 @@ Intelligence (`callGeminiJson`: the plan and the assessment) or the AI exchange 
 (`callAttributionModel`): first attempts, retries and fallbacks, whatever their outcome. Before
 each one, `gemini-budget.js` asks the `REPORT_GATE` Durable Object (`POST /gemini-claim`) for one
 request on the first model of the chain still under its cap. The gate counts it and names the
-model; a model at its cap is skipped for the next one. Cached answers (reports 8 h, Custom
-Intelligence 4 h, the attribution 24 h) send nothing, so they keep working when every model is
-capped. The map's collection runs in GitHub Actions and calls Google directly: it is never
-counted here, and the caps only leave it room.
+model; a model at its cap is skipped for the next one. A model that answered Google's 429 earlier
+in the same call goes to the end of the chain: it is sent again only when the other models are at
+their cap, and a call is refused only when every model of its chain is. Cached answers (reports
+8 h, Custom Intelligence 4 h, the attribution 24 h) send nothing, so they keep working when every
+model is capped. The map's collection runs in GitHub Actions and calls Google directly: it is
+never counted here, and the caps only leave it room.
 
 **The caps and why.** Each model has its own free quota.
 
