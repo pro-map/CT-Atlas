@@ -1575,6 +1575,56 @@ body::before {
     background: #071019;
 }
 
+/* After a UI deploy (noteUiVersion): a reload brings the new page. Over the map,
+   between the zoom buttons (left) and its right edge. */
+#uiUpdateBanner {
+    position: absolute;
+    top: 10px;
+    left: 92px;
+    right: 56px;
+    z-index: 1100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 6px 8px 6px 14px;
+    border: 1px solid #d8b164;
+    border-radius: 6px;
+    background: rgba(9, 21, 32, .95);
+    color: #edf3f6;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: .02em;
+    box-shadow: 0 4px 18px rgba(0,0,0,.45);
+}
+
+#uiUpdateBanner[hidden] {
+    display: none;
+}
+
+#uiUpdateBanner button {
+    flex: none;
+    margin: 0;
+    padding: 3px 8px;
+    border: 1px solid #d8b164;
+    border-radius: 2px;
+    background: transparent;
+    color: #e1bf7b;
+    font: 700 10px Arial, sans-serif;
+    letter-spacing: .06em;
+    cursor: pointer;
+}
+
+#uiUpdateBanner #uiUpdateDismiss {
+    padding: 0 4px;
+    border-color: transparent;
+    font-size: 16px;
+    line-height: 1;
+}
+
 /* One-off notice over the map; updateMapNotice() hides it by itself. It sits between
    the FILTERS button (left) and the zoom buttons (right). */
 #mapNotice {
@@ -4590,6 +4640,12 @@ Visible rate
 
 <div id="mapStage">
 
+    <div id="uiUpdateBanner" role="status" hidden>
+        <span>CT Atlas was updated – reload to use the new version.</span>
+        <button id="uiUpdateReload" type="button">RELOAD</button>
+        <button id="uiUpdateDismiss" type="button" aria-label="Hide this message">×</button>
+    </div>
+
     <div id="mapNotice" role="status" hidden></div>
 
     <div id="map"></div>
@@ -6843,6 +6899,34 @@ function mapPublicationMatches(data, target) {
         && data.events.length + data.recent_events.length === target.record_count;
 }
 
+// A tab keeps the page code it loaded, up to the 12 h of a session, while a UI deploy
+// changes the modules it imports later: Pages ignores their ?v=. The manifest's
+// ui_version, a hash of the UI files that data-only deploys leave as it is, tells
+// the page. The first one it sees is its own; another one shows a banner. Never a
+// reload by itself: the analyst may be reading or selecting, and a reload downloads
+// the map again. A manifest without the field changes nothing.
+let mapUiVersion = "";
+let mapUiLatestVersion = "";
+let mapUiDismissedVersion = "";
+
+function noteUiVersion(manifest) {
+    const version = typeof manifest?.ui_version === "string" ? manifest.ui_version : "";
+    if (!version) return;
+    if (!mapUiVersion) mapUiVersion = version;
+    mapUiLatestVersion = version;
+    const banner = document.getElementById("uiUpdateBanner");
+    if (banner) banner.hidden = version === mapUiVersion || version === mapUiDismissedVersion;
+}
+
+function dismissUiUpdateBanner() {
+    mapUiDismissedVersion = mapUiLatestVersion;
+    const banner = document.getElementById("uiUpdateBanner");
+    if (banner) banner.hidden = true;
+}
+
+document.getElementById("uiUpdateReload")?.addEventListener("click", () => window.location.reload());
+document.getElementById("uiUpdateDismiss")?.addEventListener("click", dismissUiUpdateBanner);
+
 function refreshMapPublication(force = false) {
     if (!mapInitialLoadComplete || chronologySelectedKeys.size) return Promise.resolve();
     if (document.visibilityState === "hidden") return Promise.resolve();
@@ -6867,6 +6951,7 @@ function refreshMapPublication(force = false) {
             return response.json();
         })
         .then(async manifest => {
+            noteUiVersion(manifest);
             const target = manifest?.files?.["events-map.json"];
             const signature = target?.sha256_canonical_json;
             if (typeof signature !== "string" || !/^[a-f0-9]{64}$/.test(signature)) {
