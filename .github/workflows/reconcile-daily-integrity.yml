@@ -1,7 +1,8 @@
 name: Reconcile daily dataset integrity
-# By hand only. Every map update already runs the same `repair --apply` after its
-# collection (update-map.yml), and the push runs of November changed nothing:
-# each one only queued a member of the shared lock and a mirror run.
+# By hand only. Every map update runs the category `repair --apply` itself after
+# its collection (update-map.yml); only the one-record known-geography fix
+# (--repair-known-geography) is left to a manual run. The push runs of November
+# changed nothing: each one only queued a member of the shared lock and a mirror run.
 on:
   workflow_dispatch:
 permissions:

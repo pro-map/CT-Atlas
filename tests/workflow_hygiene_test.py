@@ -443,13 +443,14 @@ class PushTriggerTests(unittest.TestCase):
     def test_jobs_a_slot_or_the_tests_already_cover_start_only_when_dispatched(self):
         # Consolidation watched its own files, never the rule version in collector.py,
         # and queued a Gemini run after plumbing edits. The RadNuc push job re-ran one
-        # test of python-tests. Every map update runs the reconcile repair itself.
+        # test of python-tests. Every map update runs reconcile's category repair itself;
+        # only its one-record known-geography fix is left to a manual run.
         for name in ("consolidate-incidents.yml", "daily-radnuc-background.yml", "reconcile-daily-integrity.yml"):
             with self.subTest(workflow=name):
                 source = read(name)
                 self.assertEqual(events(source), ["workflow_dispatch"])
                 self.assertNotIn("github.event_name == 'push'", source, "a branch left for a push that never comes")
-        self.assertIn("repair --apply", read("update-map.yml"))
+        self.assertIn("tools/daily_publication_audit.py repair --apply", read("update-map.yml"))
 
     def test_the_evidence_repair_keeps_its_push_trigger(self):
         # Five of its November push runs committed real corrections.
