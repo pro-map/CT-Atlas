@@ -6893,6 +6893,16 @@ function noteUiVersion(manifest) {
     if (banner) banner.hidden = version === mapUiVersion || version === mapUiDismissedVersion;
 }
 
+// The page's own version is read once at load, whatever the visibility. Taken from
+// the first poll, it came late for a tab opened in the background: polls skip hidden
+// tabs, so one first looked at after a UI deploy took the new version for its own.
+function readOwnUiVersion() {
+    return fetch("publication-manifest.json", { cache: "no-store" })
+        .then(response => response.ok ? response.json() : null)
+        .then(manifest => { if (manifest && !mapUiVersion) noteUiVersion(manifest); })
+        .catch(() => {});
+}
+
 function dismissUiUpdateBanner() {
     mapUiDismissedVersion = mapUiLatestVersion;
     const banner = document.getElementById("uiUpdateBanner");
@@ -12422,6 +12432,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // Only the map route has anything to refresh: the login screen asked the
     // Worker for the archive total.
     if (mapRouteActive()) {
+        readOwnUiVersion();
         document.addEventListener("visibilitychange", refreshVisibleArchive);
         window.addEventListener("focus", refreshVisibleArchive);
         // Every minute, for the publication check and the periods' clock. The

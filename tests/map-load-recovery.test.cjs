@@ -157,7 +157,7 @@ function boot(route){
   const c=vm.createContext({
     window:{ctAtlasRoute:route,addEventListener:type=>loads.push("window "+type)},
     L:{tileLayer:()=>{const name=tiles[layers++];return {addTo(){loads.push(name+" tiles");return this;}};}},
-    map:{},TILE_LOAD_TUNING:{},startMapLoad:()=>loads.push("map file"),
+    map:{},TILE_LOAD_TUNING:{},startMapLoad:()=>loads.push("map file"),readOwnUiVersion:()=>loads.push("publication manifest"),
     setInterval:(callback,ms)=>loads.push("every "+ms/1000+" s"),
     // keydown: the event card's Escape, which loads nothing.
     document:{getElementById:()=>null,addEventListener:(type,handler)=>{
@@ -177,8 +177,8 @@ function boot(route){
 test("the login screen and the bare domain load no map file, no tiles and no minute refresh",()=>{
   assert.deepEqual(boot("login"),[]);
   assert.deepEqual(boot("hub"),[],"the page is leaving for the hub");
-  assert.deepEqual(boot("map"),["base tiles","labels tiles","map file","document visibilitychange","window focus","every 60 s"],
-    "signed in or not, the map route loads as before");
+  assert.deepEqual(boot("map"),["base tiles","labels tiles","map file","publication manifest","document visibilitychange","window focus","every 60 s"],
+    "signed in or not, the map route loads as before, and reads its own UI version once");
 });
 
 test("a map without tiles still has a maximum zoom, so the marker clusters can be added",()=>{

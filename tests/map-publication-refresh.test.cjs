@@ -36,7 +36,7 @@ function harness(){
         loadMapDatabase:async()=>{loads++;return data;},renderCollectionStatus(){},renderDataStateBadge(){badges++;},
         applyMapDatabase:next=>{applied++;c.mapDatabaseVersion=next.last_updated;c.mapSnapshotStatusFinalizedAt=next.collection_status.finalized_at;c.mapSnapshotBytesHash=next._publicationBytesHash;c.allEvents=next.events;}
     });
-    vm.runInContext(['mapPublicationMatches','deferMapRefresh','clearMapRefreshBackoff','applyPendingMapPublication','noteUiVersion','dismissUiUpdateBanner','refreshMapPublication'].map(extract).join('\n'),c);
+    vm.runInContext(['mapPublicationMatches','deferMapRefresh','clearMapRefreshBackoff','applyPendingMapPublication','noteUiVersion','readOwnUiVersion','dismissUiUpdateBanner','refreshMapPublication'].map(extract).join('\n'),c);
     return {c,banner,advance(minutes=1){clock+=minutes*60000;},publish(value){publication=value;},dataset(value){data=value;},fail(value){failure=value;},
         ui(value){uiVersion=value;},counts:()=>({loads,checks,applied}),badges:()=>badges,archiveRefreshes};
 }
@@ -225,6 +225,26 @@ test('a hidden banner stays hidden for that version, and a later one shows it ag
     assert.equal(h.banner.hidden,true,'not again at the next poll');
     h.ui('c3');h.advance();await h.c.refreshMapPublication();
     assert.equal(h.banner.hidden,false);
+});
+test('a tab opened in the background takes its own UI version at load, not at its first visible poll',async()=>{
+    // Review, 28 Nov: polls skip hidden tabs, so a tab opened behind the hub and first
+    // looked at after a UI deploy took the new version for its own and never said so.
+    const h=harness();h.ui('a1');h.c.document.visibilityState='hidden';
+    await h.c.readOwnUiVersion();
+    assert.equal(h.c.mapUiVersion,'a1');
+    assert.equal(h.banner.hidden,true);
+    h.ui('b2');h.advance(120);
+    await h.c.refreshMapPublication();
+    assert.equal(h.counts().checks,1,'the hidden tab does not poll');
+    h.c.document.visibilityState='visible';
+    await h.c.refreshMapPublication();
+    assert.equal(h.banner.hidden,false,'it runs a1 while b2 is published');
+    h.ui('c3');await h.c.readOwnUiVersion();
+    assert.equal(h.c.mapUiVersion,'a1','read once: a later answer is no longer the page\'s own');
+    const failed=harness();failed.fail(true);
+    await failed.c.readOwnUiVersion();
+    assert.equal(failed.c.mapUiVersion,'','an unreachable manifest leaves it to the first poll');
+    assert.match(html,/if \(mapRouteActive\(\)\) \{\s*readOwnUiVersion\(\);/,'on the map route only, at load');
 });
 test('the page never reloads by itself: only the banner\'s button does',()=>{
     assert.doesNotMatch(['noteUiVersion','dismissUiUpdateBanner','refreshMapPublication','applyMapDatabase','applyPendingMapPublication'].map(extract).join('\n'),/reload\(/);
