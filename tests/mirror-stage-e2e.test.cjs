@@ -287,7 +287,7 @@ function serve(worker, assets) {
       const sent = Object.fromEntries(response.headers);
       // Cloudflare compresses JSON for a client that accepts it, as browsers do, and drops
       // Content-Length: then only the end of the chunked framing tells a cut body from a whole one.
-      if (/\b(gzip|br)\b/.test(req.headers["accept-encoding"] || "")) delete sent["content-length"];
+      if (/\b(gzip|br|zstd)\b/.test(req.headers["accept-encoding"] || "")) delete sent["content-length"];
       res.writeHead(response.status, sent);
       // The headers go out before the body, and the body at the pace the client reads it,
       // as on the platform: otherwise a failure could cut the response before it began.
@@ -501,8 +501,8 @@ test("each chunked file reaches a browser through one fixed-length pipe of its c
   for (const name of DATASETS) {
     const manifest = manifests[name];
     made.length = exchanges.length = assets.requested.length = 0;
-    // Asked for compression, as a browser does: then no Content-Length marks a cut body.
-    const { response, bytes, error } = await get(base + name, { "Accept-Encoding": "gzip, br" });
+    // Asked for compression, as Chrome, Edge and Firefox do: then no Content-Length marks a cut body.
+    const { response, bytes, error } = await get(base + name, { "Accept-Encoding": "gzip, deflate, br, zstd" });
     assert.ifError(error);
     assert.equal(response.status, 200, name);
     assert.equal(response.headers.get("Content-Length"), null, name);

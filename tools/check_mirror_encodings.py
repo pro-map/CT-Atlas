@@ -10,8 +10,9 @@ for identity only and retries a file that does not parse, so it never saw them.
 
 For each file the mirror serves from chunks, this makes N downloads with each
 Accept-Encoding, lets curl decode them, and compares the decoded size and SHA-256
-with the publication manifest. Any difference exits with status 1; status 2 means
-the check could not start. GET requests only.
+with the publication manifest. zstd is among them: Chrome, Edge and Firefox accept it,
+and the mirror then answers with it. Any difference exits with status 1; status 2
+means the check could not start. GET requests only.
 
   python3 tools/check_mirror_encodings.py --url https://ct-atlas-mirror.fairpeace.workers.dev
 """
@@ -33,7 +34,9 @@ from pathlib import Path
 from compact_mirror_json import CHUNKED_FILES, SHARD_FORMAT, shard_manifest_name
 
 DOWNLOADS = 5
-ENCODINGS = ("gzip", "br", "identity")
+# Chrome, Edge and Firefox send "gzip, deflate, br, zstd", and the mirror answers them
+# with zstd; without zstd it answers with br (both measured on 28 Nov 2026).
+ENCODINGS = ("gzip", "br", "zstd", "identity")
 # The feature curl --version lists when it can decode each encoding.
 DECODERS = {"gzip": "libz", "br": "brotli", "zstd": "zstd", "identity": None}
 TIMEOUT_SECONDS = 300

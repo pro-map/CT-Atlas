@@ -9,6 +9,7 @@ import hashlib
 import http.server
 import io
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -66,7 +67,20 @@ def brotli_stored(data: bytes) -> bytes:
     return bytes(out)
 
 
-ENCODERS = {"gzip": gzip.compress, "br": brotli_stored, "identity": bytes}
+def zstd_raw(data: bytes) -> bytes:
+    """A valid zstd frame that stores the data in raw blocks (RFC 8878, section 3.1),
+    so that the fake mirror needs no zstd package."""
+    out = bytearray(b"\x28\xb5\x2f\xfd")  # the magic number
+    out += bytes([0, 6 << 3])  # no content size, checksum or dictionary; a window of 2^16 bytes
+    blocks = [data[start:start + (1 << 16)] for start in range(0, len(data), 1 << 16)] or [b""]
+    for index, block in enumerate(blocks):
+        last = int(index == len(blocks) - 1)
+        out += (last | len(block) << 3).to_bytes(3, "little")  # a raw block, stored as it is
+        out += block
+    return bytes(out)
+
+
+ENCODERS = {"gzip": gzip.compress, "br": brotli_stored, "zstd": zstd_raw, "identity": bytes}
 
 
 class Handler(http.server.BaseHTTPRequestHandler):
@@ -151,7 +165,7 @@ class FakeMirror:
 
 @unittest.skipIf(FEATURES is None, "curl is not installed")
 class CompressedDownloadCheckTests(unittest.TestCase):
-    # Every encoding this machine's curl decodes; CI's curl decodes all three.
+    # Every encoding this machine's curl decodes; CI's curl decodes them all.
     ENCODINGS = [encoding for encoding in checker.ENCODINGS
                  if not checker.missing_decoders(FEATURES or set(), [encoding])]
 
@@ -159,11 +173,12 @@ class CompressedDownloadCheckTests(unittest.TestCase):
         self.site = FakeMirror()
         self.addCleanup(self.site.close)
 
-    def check(self, *extra, downloads=2):
+    def check(self, *extra, downloads=2, default_encodings=False):
         printed = io.StringIO()
+        chosen = [] if default_encodings else ["--encodings", ",".join(self.ENCODINGS)]
         with contextlib.redirect_stdout(printed):
             status = checker.main(["--url", self.site.url, "--curl", CURL, "--downloads", str(downloads),
-                                   "--encodings", ",".join(self.ENCODINGS), "--timeout", "60", *extra])
+                                   *chosen, "--timeout", "60", *extra])
         return status, printed.getvalue()
 
     def test_a_sound_mirror_passes_with_each_encoding_and_says_what_it_downloaded(self):
@@ -190,6 +205,22 @@ class CompressedDownloadCheckTests(unittest.TestCase):
         self.assertIn("events.json identity: 2 of 2 whole", printed)
         self.assertIn("::error title=Mirror download check::events.json: 1 of 2 gzip downloads differ", printed)
         self.assertNotIn("Every download matched", printed)
+
+    def test_by_default_it_also_downloads_zstd_the_encoding_chrome_edge_and_firefox_get(self):
+        # They send "gzip, deflate, br, zstd", and the mirror answers them with zstd.
+        missing = checker.missing_decoders(FEATURES, checker.ENCODINGS)
+        if missing:
+            self.skipTest(f"this curl cannot decode {', '.join(missing)}")
+        self.site.plans["zstd"] = ["cut"]
+        status, printed = self.check(downloads=1, default_encodings=True)
+        self.assertEqual(status, 1, printed)
+        self.assertIn("zstd", self.site.downloads())
+        size, cut = len(self.site.payload), len(self.site.payload) // 3
+        self.assertIn("events.json zstd 1/1: HTTP 200, zstd, no Content-Length", printed)
+        self.assertIn(f"events.json zstd: 0 of 1 whole; decoded sizes {cut:,} (published {size:,})", printed)
+        self.assertIn("::error title=Mirror download check::events.json: 1 of 1 zstd downloads differ", printed)
+        for encoding in ("gzip", "br", "identity"):
+            self.assertIn(f"events.json {encoding}: 1 of 1 whole", printed)
 
     def test_an_identity_body_that_ends_cleanly_short_fails_too(self):
         self.site.plans["identity"] = ["cut"]
@@ -275,6 +306,13 @@ class CheckerSetupTests(unittest.TestCase):
         self.assertEqual(checker.missing_decoders(windows_curl, ["gzip", "br", "zstd", "identity"]), ["br", "zstd"])
         self.assertEqual(checker.missing_decoders(windows_curl | {"brotli", "zstd"}, ["gzip", "br", "zstd"]), [])
 
+    @unittest.skipUnless(os.environ.get("GITHUB_ACTIONS") == "true", "only on GitHub's runners")
+    def test_the_runners_curl_decodes_every_default_encoding(self):
+        # The mirror job runs the check with the defaults on the same Ubuntu image: a curl
+        # without zstd there would stop it with status 2 after every deploy with chunks.
+        self.assertIsNotNone(FEATURES, "curl is not installed")
+        self.assertEqual(checker.missing_decoders(FEATURES, checker.ENCODINGS), [], VERSION and VERSION[0])
+
     def test_a_curl_that_cannot_decode_brotli_stops_the_check_before_any_request(self):
         refused = io.StringIO()
         with patch.object(checker, "curl_version", return_value=("curl 8.23.0 (Windows)", {"libz", "SSL"})), \
@@ -285,8 +323,8 @@ class CheckerSetupTests(unittest.TestCase):
         self.assertIn("cannot decode br", refused.getvalue())
         read.assert_not_called()
 
-    def test_the_defaults_are_five_downloads_with_gzip_br_and_identity(self):
-        self.assertEqual((checker.DOWNLOADS, checker.ENCODINGS), (5, ("gzip", "br", "identity")))
+    def test_the_defaults_are_five_downloads_with_gzip_br_zstd_and_identity(self):
+        self.assertEqual((checker.DOWNLOADS, checker.ENCODINGS), (5, ("gzip", "br", "zstd", "identity")))
 
 
 class MirrorWorkflowGateTests(unittest.TestCase):
