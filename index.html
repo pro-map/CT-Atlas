@@ -6439,16 +6439,77 @@ function dataPublishedTime(facts) {
     return Number.isFinite(time) ? time : null;
 }
 
-// Gaps between publications run up to 18.7 h overnight, because GitHub starts the
-// first slot hours late (5 Oct to 5 Nov). Older than this, a run did not happen.
+// Older than this, two runs in a row did not happen. One missed run is named sooner,
+// by its slot (MAP_UPDATE_LATE_MS): data never gets this old after a single one.
 const MAP_DATA_STALE_MS = 20 * 60 * 60 * 1000;
+
+// The map runs start at fixed times (update_times in ct-atlas-runtime.json, wall-clock
+// time in Paris) and publish 42 to 126 minutes later. One that has published nothing
+// 2.5 h after its slot is late, and the badge names it. Before, a missed 06:17 run
+// left it green all morning ("UPDATE OK · 16 H OLD") on the previous evening's data.
+const MAP_UPDATE_LATE_MS = 2.5 * 60 * 60 * 1000;
+
+// The slots in minutes after midnight, earliest first, or the dispatcher's own
+// 06:17, 12:17 and 18:17 if the configuration gives none.
+function updateScheduleMinutes(times) {
+    const schedule = (Array.isArray(times) ? times : []).map(value => {
+        const [hour, minute] = String(value).split(":").map(Number);
+        return hour * 60 + minute;
+    }).filter(minutes => Number.isFinite(minutes) && minutes >= 0 && minutes < 1440).sort((a, b) => a - b);
+    return schedule.length ? schedule : [377, 737, 1097];
+}
+
+// ct-atlas-runtime.json's update_times once read, else the page's own copy of them.
+function mapUpdateTimes() {
+    try {
+        return ctAtlasRuntimeConfig.update_times;
+    } catch (error) {
+        return undefined;
+    }
+}
+
+const PARIS_WALL_CLOCK_FORMAT = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/Paris", year: "numeric", month: "numeric", day: "numeric",
+    hour: "numeric", minute: "numeric", hourCycle: "h23"
+});
+
+// The Paris wall-clock time of an instant, read as if it were UTC, to the minute.
+function parisWallClock(time) {
+    const parts = {};
+    for (const part of PARIS_WALL_CLOCK_FORMAT.formatToParts(time)) parts[part.type] = Number(part.value);
+    return Date.UTC(parts.year, parts.month - 1, parts.day, parts.hour, parts.minute);
+}
+
+function parisOffset(time) {
+    const minute = time - time % 60000;
+    return parisWallClock(minute) - minute;
+}
+
+// The latest slot that started at or before a time: its instant and its minutes.
+// Paris moves between UTC+1 and UTC+2, so each slot gets the offset of its own day.
+function latestUpdateSlot(time, schedule) {
+    const wall = parisWallClock(time);
+    const midnight = wall - wall % 86400000;
+    for (let day = 0; day <= 1; day++) {
+        for (let index = schedule.length - 1; index >= 0; index--) {
+            const slotWall = midnight - day * 86400000 + schedule[index] * 60000;
+            const slot = slotWall - parisOffset(slotWall - parisOffset(slotWall));
+            if (slot <= time) return { time: slot, minutes: schedule[index] };
+        }
+    }
+    return null;
+}
+
+function slotLabel(minutes) {
+    return String(Math.floor(minutes / 60)).padStart(2, "0") + ":" + String(minutes % 60).padStart(2, "0");
+}
 
 // Rolling windows follow the clock and the data stops at the last publication, so
 // "last 24h" shrinks towards zero between runs and reads like a quiet day. From this
 // age the badge says how old the data is and where it ends.
 const MAP_WINDOW_NOTE_MS = 60 * 60 * 1000;
 
-function dataStateView(facts, now, days) {
+function dataStateView(facts, now, days, updateTimes = mapUpdateTimes()) {
     const view = collectionStatusView(facts);
     const health = collectionHealth(facts?.collection_status);
     const published = dataPublishedTime(facts);
@@ -6458,11 +6519,17 @@ function dataStateView(facts, now, days) {
     const stale = age >= MAP_DATA_STALE_MS;
     const aged = age >= MAP_WINDOW_NOTE_MS ? " · " + ageText + " OLD" : "";
     const problem = { failed: ["bad", "UPDATE FAILED"], stalled: ["bad", "UPDATE STALLED"], behind: ["warn", "UPDATE BEHIND"] }[health];
+    // The latest run that should have published by now. A failed, stalled or
+    // behind run says more, and so does data two runs old.
+    const due = published === null ? null : latestUpdateSlot(now - MAP_UPDATE_LATE_MS, updateScheduleMinutes(updateTimes));
     let level, text;
     if (problem) {
         [level, text] = [hours >= 48 ? "bad" : problem[0], problem[1] + aged];
     } else if (stale) {
         [level, text] = [hours >= 48 ? "bad" : "warn", "NO UPDATE FOR " + ageText];
+    } else if (due && published < due.time) {
+        // Without the age, which the date below gives: the badge keeps to two lines.
+        [level, text] = ["warn", "UPDATE LATE · " + slotLabel(due.minutes) + " RUN MISSING"];
     } else if (health === "ok" || view.state === "complete") {
         [level, text] = ["ok", "UPDATE OK" + aged];
     } else {
@@ -10062,11 +10129,8 @@ function calculateNextScheduledUpdate(){
   const now=new Date();
   const parts=new Intl.DateTimeFormat("en-CA",{timeZone:ctAtlasRuntimeConfig.timezone || "Europe/Paris",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(now).reduce((a,p)=>{a[p.type]=p.value;return a},{});
   const current=Number(parts.hour)*60+Number(parts.minute);
-  const schedule=(Array.isArray(ctAtlasRuntimeConfig.update_times)?ctAtlasRuntimeConfig.update_times:[]).map(value=>{
-    const [hour,minute]=String(value).split(":").map(Number);
-    return hour*60+minute;
-  }).filter(Number.isFinite).sort((a,b)=>a-b);
-  const usableSchedule=schedule.length ? schedule : [377,737,1097];
+  // The same slots as the data-state badge's late rule.
+  const usableSchedule=updateScheduleMinutes(ctAtlasRuntimeConfig.update_times);
   let next=usableSchedule.find(v=>v>current),tomorrow=false;
   if(next==null){next=usableSchedule[0];tomorrow=true;}
   const h=Math.floor(next/60),m=next%60,label=String(h).padStart(2,"0")+":"+String(m).padStart(2,"0");
