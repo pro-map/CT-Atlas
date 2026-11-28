@@ -528,6 +528,11 @@ def uncommented(source):
     return "\n".join(line for line in source.splitlines() if not line.lstrip().startswith("#"))
 
 
+def env_values(source, name):
+    """Every value a workflow sets for name, quoted or not, outside comments."""
+    return re.findall(rf'(?m)^ +{name}: "?([^"\s]+)"?$', uncommented(source))
+
+
 class SelectionCapacityTests(unittest.TestCase):
     # A run's consolidation retries, which nothing counts: collector.call_gemini_json sends each
     # window up to 5 times (AI_SELECTION_ATTEMPTS). In the 41 collection runs since 9 Nov 2026,
@@ -576,8 +581,17 @@ class SelectionCapacityTests(unittest.TestCase):
         collector = (ROOT / "collector.py").read_text(encoding="utf-8")
         consolidation = env_default("collector.py", "INCIDENT_CONSOLIDATION_MAX_CALLS")
         trend = int(re.search(r"(?m)^AI_TREND_ATTEMPTS = (\d+)$", collector).group(1))
-        for name in ("INCIDENT_CONSOLIDATION_MAX_CALLS", "AI_TREND_ATTEMPTS"):
+        for name in ("INCIDENT_CONSOLIDATION_MAX_CALLS", "AI_TREND_ATTEMPTS", "AI_TREND_MODEL"):
             self.assertNotIn(name, uncommented(self.source), name)
+        # All of these are spent on this model: the selection, the collector's consolidation and
+        # trend brief (both follow AI_SELECTION_MODEL), and geolocation's first model.
+        for name in ("AI_SELECTION_MODEL", "GEMINI_GEO_MODEL"):
+            self.assertEqual(env_values(self.source, name), ["gemini-3.5-flash-lite"], name)
+        consolidation_call = collector.split("\ndef call_gemini_json(", 1)[1].split("\ndef ", 1)[0]
+        self.assertIn('"model": AI_SELECTION_MODEL,', consolidation_call)
+        self.assertRegex(collector, r'(?m)^AI_TREND_MODEL = os\.getenv\(\s*"AI_TREND_MODEL",\s*AI_SELECTION_MODEL,?\s*\)')
+        attempts = int(re.search(r"(?m)^AI_SELECTION_ATTEMPTS = (\d+)$", collector).group(1))
+        self.assertEqual(attempts, 5, "CONSOLIDATION_RETRIES_PER_RUN was worked out for 5 attempts a window")
         # Only a timed slot starts a recovery, so there is at most one per slot.
         recovery = re.search(r"(?m)^    if: (.+)$", job(self.source, "recovery")).group(1)
         self.assertIn("inputs.slot != ''", recovery)
@@ -613,9 +627,22 @@ class SelectionCapacityTests(unittest.TestCase):
         # so their requests are counted once.
         self.assertEqual({int(review[0]), int(radnuc[0]), allocation}, {allocation})
         self.assertIn("ledger_path('archive-review'", enrich)
-        self.assertIn('ledger_path("archive-review"', (ROOT / "tools/review_pending_archive.py").read_text(encoding="utf-8"))
+        pending = (ROOT / "tools/review_pending_archive.py").read_text(encoding="utf-8")
+        self.assertIn('ledger_path("archive-review"', pending)
         consolidation = env_default("tools/consolidate_incidents.py", "CONSOLIDATION_DAILY_CALLS")
         self.assertNotIn("CONSOLIDATION_DAILY_CALLS", uncommented(read("consolidate-incidents.yml")))
+        # All of these are spent on this model: the overflow selection, geolocation's fallback, the
+        # collector's consolidation as consolidate-incidents.yml runs it, and the archive-review ledger.
+        for name in ("AI_SELECTION_OVERFLOW_MODEL", "GEMINI_GEO_FALLBACK_MODEL"):
+            self.assertEqual(env_values(self.source, name), ["gemini-3.1-flash-lite"], name)
+        self.assertEqual(env_values(read("consolidate-incidents.yml"), "AI_SELECTION_MODEL"), ["gemini-3.1-flash-lite"])
+        archive = (ROOT / "tools/archive_review.py").read_text(encoding="utf-8")
+        self.assertIn('REVIEW_MODEL = os.getenv("ARCHIVE_REVIEW_MODEL", "gemini-3.1-flash-lite")', archive)
+        self.assertIn("REVIEW_MODEL = archive_review.REVIEW_MODEL", pending)
+        self.assertIn("'model':archive_review.REVIEW_MODEL", enrich)
+        archive_models = {model for path in sorted(WORKFLOWS.glob("*.yml"))
+                          for model in env_values(path.read_text(encoding="utf-8"), "ARCHIVE_REVIEW_MODEL")}
+        self.assertLessEqual(archive_models, {"gemini-3.1-flash-lite"})
         # geolocate.py's per-run cap covers both its models: the slots, their recoveries and the late one.
         geolocation_fallback = (2 * slots + self.LATE_RECOVERIES) * self.geolocation_per_run()
         background = (self.value("AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET") + allocation + consolidation
@@ -627,17 +654,34 @@ class SelectionCapacityTests(unittest.TestCase):
 
     def test_no_batch_job_uses_36_flash_so_the_worker_keeps_its_cap_of_it(self):
         # Google gives 20 a day. The Worker's cap leaves 2 for the owner's checks in AI Studio
-        # and for differences in counting. tests/geolocate_rescue_test.py names the model to
-        # assert its absence, so tests/ is not searched.
+        # and for differences in counting. Deprecated gemini-3.5-flash (without -lite) redirects
+        # to 3.6 Flash (geolocate.py), so it is searched too. tests/geolocate_rescue_test.py names
+        # the model to assert its absence, so tests/ is not searched.
         self.assertLessEqual(interactive_caps()["gemini-3.6-flash"], 18)
+        flash = re.compile(r"gemini-3\.6-flash|gemini-3\.5-flash(?!-lite)")
         named = [f"{path.relative_to(ROOT).as_posix()}: {line.strip()}"
                  for path in sorted(WORKFLOWS.glob("*.yml"))
                  for line in uncommented(path.read_text(encoding="utf-8")).splitlines()
-                 if "gemini-3.6-flash" in line]
+                 if flash.search(line)]
         named += [path.relative_to(ROOT).as_posix()
                   for path in sorted([*ROOT.glob("*.py"), *(ROOT / "tools").glob("*.py")])
-                  if "gemini-3.6-flash" in path.read_text(encoding="utf-8")]
+                  if flash.search(path.read_text(encoding="utf-8"))]
         self.assertEqual(named, [])
+
+    def test_only_the_jobs_known_here_hold_the_gemini_key_and_the_uncounted_cleanup_stays_manual(self):
+        # The sums above count these jobs, except cleanup-events.yml (3.5 Flash Lite, no ledger):
+        # it spends the reserve, so it runs only when the owner starts it.
+        holders = [path.name for path in sorted(WORKFLOWS.glob("*.yml"))
+                   if "GEMINI_API_KEY" in uncommented(path.read_text(encoding="utf-8"))]
+        self.assertEqual(holders, ["cleanup-events.yml", "consolidate-incidents.yml", "daily-radnuc-background.yml",
+                                   "review-archive-backlog.yml", "update-map.yml"])
+        actions = [path.name for path in sorted((ROOT / ".github/actions").rglob("*"))
+                   if path.is_file() and "GEMINI_API_KEY" in path.read_text(encoding="utf-8")]
+        self.assertEqual(actions, [])
+        triggers = re.search(r"(?m)^on:\n((?:[ \t].*\n|\n)+)", read("cleanup-events.yml"))[1]
+        self.assertEqual(re.findall(r"(?m)^  ([\w-]+):", triggers), ["workflow_dispatch"])
+        dispatcher = (ROOT / "cloudflare-worker/schedule-dispatcher.js").read_text(encoding="utf-8")
+        self.assertNotIn("cleanup-events.yml", dispatcher, "no timed slot starts it")
 
     def test_every_model_with_an_interactive_cap_has_its_check_here(self):
         # A cap for another model needs its own check against the batch jobs' use of it.
