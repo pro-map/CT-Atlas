@@ -2,12 +2,15 @@
 headlines respect the 7-day window, headlines in another script are not
 compared through their Latin residue, a template headline that only swaps the
 city does not merge, clustering compares a record only with the clusters it
-could join and still finds the clusters of a full scan, an article already held
-by a record or by the daily queue is not reviewed again, alias chains survive
-the consolidation state, and one collection wave asks Google News once per URL.
-No network access."""
+could join and still finds the clusters of a full scan (a change of the veto
+rules it mirrors fails a test), an article already held by a record or by the
+daily queue is not reviewed again, alias chains survive the consolidation
+state, and one collection wave asks Google News once per URL. No network
+access."""
 import copy
+import hashlib
 import importlib.util
+import inspect
 import io
 import json
 import os
@@ -22,6 +25,7 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 import daily_pipeline
+import map_evidence_integrity
 
 spec = importlib.util.spec_from_file_location("collector", "collector.py")
 collector = importlib.util.module_from_spec(spec)
@@ -342,6 +346,28 @@ class IndexedClusteringTests(unittest.TestCase):
                 full, _ = self.clusters(full_scan_deduplicate_events, records)
                 self.assertEqual(indexed, full)
                 self.assertEqual([cluster["id"] for cluster in json.loads(indexed)], expected)
+
+    # The rules of map_evidence_integrity that _dedup_pair_keys and _DedupIndex
+    # mirror: how primary_pair_supported combines the headline, its words, the
+    # link and the original article. words and original_article_key are not
+    # pinned: the index calls them itself, so a change inside them reaches it.
+    VETO_RULES = ("primary_pair_supported", "same_primary_identity", "same_original_article")
+    VETO_SHA256 = "c5149f1301d21c16297e80aaa3d60bf99f7cb546455055537a9fbf44eff188a2"
+
+    def test_event_match_accepts_no_pair_the_veto_refuses(self):
+        # The index never offers such a pair, so no other rule may accept it.
+        same = record("Gunmen storm checkpoint near Kidal", "2026-11-10", "https://sahel.test/kidal", "Mali")
+        self.assertTrue(collector.event_match(same, copy.deepcopy(same))[0], "one article matches itself")
+        with patch("map_evidence_integrity.primary_pair_supported", lambda left, right: False):
+            self.assertFalse(collector.event_match(same, copy.deepcopy(same))[0])
+
+    def test_the_veto_rules_the_index_mirrors_have_not_changed(self):
+        # A new kind of pair accepted there, such as two spellings of one link,
+        # would never be compared: those merges would stop with every other test green.
+        source = "".join(inspect.getsource(getattr(map_evidence_integrity, name)) for name in self.VETO_RULES)
+        self.assertEqual(hashlib.sha256(source.encode("utf-8")).hexdigest(), self.VETO_SHA256,
+                         "map_evidence_integrity's veto changed: make collector._dedup_pair_keys and _DedupIndex "
+                         "index every pair it can now accept, then update VETO_SHA256")
 
 
 class AlreadyHeldArticleTests(unittest.TestCase):

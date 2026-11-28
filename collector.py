@@ -8142,7 +8142,8 @@ class _DedupIndex:
     needs comparing with these clusters only. On the 1,729 articles of four
     days of the database: 34,312 event_match calls instead of 1,096,486, and
     the same clusters. A key a merge has replaced stays behind; it only adds a
-    comparison."""
+    comparison. tests/dedup_collection_fixes_test.py pins the veto rules this
+    mirrors, so a change there fails until the index is checked."""
 
     def __init__(self):
         self.positions = defaultdict(set)
