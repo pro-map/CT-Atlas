@@ -178,6 +178,19 @@ function usesOf(name){
   return uses;
 }
 
+// Functions and every named function they call, in page order: a helper split out of
+// one of them comes along.
+function withCallees(names){
+  const found=new Set(),queue=[...names];
+  while(queue.length){
+    const name=queue.shift();
+    if(found.has(name))continue;
+    found.add(name);
+    for(const fn of byName.get(name))queue.push(...fn.calls);
+  }
+  return functions.filter(fn=>found.has(fn.name));
+}
+
 test('the page scripts are read whole, function by function',()=>{
   assert.ok(scripts.length>0&&scripts.every(script=>script.balanced),'an inline script did not scan to balanced braces');
   assert.ok(functions.length>100);
@@ -289,16 +302,19 @@ test('the popup, the heat and the category rules read none of them, on rows that
     get(target,key){if(typeof key==='string')seen.add(key);return target[key];},
     has(target,key){if(typeof key==='string')seen.add(key);return key in target;},
   });
+  // Leaflet builds a popup given as a function when it opens, from the marker: here
+  // at once, so that a popup built late is read too.
+  const marker=(position,options)=>({options,bindPopup(content){if(typeof content==='function')content(this);return this;},
+    on(){return this;}});
   const context=vm.createContext({
     CATEGORY_ALIASES:new Map(),categoryStyle:{},
-    L:{divIcon:icon=>icon,marker:(position,options)=>({options,bindPopup(){return this;},on(){return this;}})},
+    L:{divIcon:icon=>icon,marker},
     POPUP_DATE_FORMAT:new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris'}),
     EVENT_TIME_FORMAT:new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',day:'2-digit',month:'short',
       year:'numeric',hour:'2-digit',minute:'2-digit'}),
   });
-  vm.runInContext(['escapeHtml','safeHttpUrl','isJudicialCategory','isRetiredJudicialEvent','normalizeCategoryName',
-    'eventLooksLikeMaritimePiracy','eventCategories','isMapAttackEvent','withinDays','inPeriod','addedLateText',
-    'eventMatchKey','createMarker','isHeatEligibleEvent'].map(name=>only(name).code).join('\n'),context);
+  vm.runInContext(withCallees(['createMarker','isHeatEligibleEvent','inPeriod','eventMatchKey'])
+    .map(fn=>fn.code).join('\n'),context);
   for(const row of mapRows()){
     context.createMarker(spy(row));
     context.isHeatEligibleEvent(spy(row));
