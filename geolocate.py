@@ -916,11 +916,13 @@ def after_failed_request(
     failures,
     failure_limit,
     attempt,
+    batch_requests=None,
 ):
     """
     Count a failed request (a 5xx answer or a timeout) and log it when no
     retry follows. Returns True when this model may retry the batch; the
-    run's failure cap raises GeminiFailureCapError.
+    run's failure cap raises GeminiFailureCapError, and the request kept
+    for each later batch (batch_requests) GeminiReserveError.
     """
 
     global GEMINI_FAILED_REQUESTS
@@ -944,6 +946,19 @@ def after_failed_request(
         )
 
         return False
+
+    # Checked before the retry's wait, which cannot change the answer.
+    if (
+        batch_requests is not None
+        and
+        batch_requests.reserve_reached()
+    ):
+        print(
+            f"{report}; no retry, to keep a request "
+            "for each later batch"
+        )
+
+        raise batch_requests.reserve_error()
 
     return True
 
@@ -1253,9 +1268,10 @@ def call_gemini_batch(
             raise failure_cap_error()
 
         # Any request but the batch's first, and its first on the fallback,
-        # leaves one for each later batch (BatchRequests). A retry is
-        # checked after its wait: after a 429, the next batch then does not
-        # meet the same per-minute limit at once.
+        # leaves one for each later batch (BatchRequests). A 429 retry is
+        # checked after its wait, so the next batch does not meet the same
+        # per-minute limit at once; a 5xx or timeout retry was checked
+        # before its wait (after_failed_request).
         if (
             batch_requests is not None
             and
@@ -1365,6 +1381,7 @@ def call_gemini_batch(
                     failures,
                     failure_limit,
                     attempt,
+                    batch_requests,
                 ):
                     raise GeminiTransientError(
                         "Gemini temporary HTTP "
@@ -1466,6 +1483,7 @@ def call_gemini_batch(
                 failures,
                 failure_limit,
                 attempt,
+                batch_requests,
             ):
                 raise GeminiTransientError(
                     "Gemini network request failed after "

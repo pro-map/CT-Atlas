@@ -203,6 +203,26 @@ class DailyQuotaTests(unittest.TestCase):
         self.assertEqual(post.call_count, 1)
         sleep.assert_called_once_with(30)
 
+    def test_the_reserve_stops_a_5xx_or_timeout_retry_before_its_wait(self):
+        unavailable = mock.Mock(status_code=503, headers={}, text="unavailable")
+        for failure in ({"return_value": unavailable},
+                        {"side_effect": geolocate.requests.Timeout("read timed out")}):
+            with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "test"}), \
+                 mock.patch.object(geolocate, "GEMINI_REQUESTS_SENT", 0), \
+                 mock.patch.object(geolocate, "GEMINI_FAILED_REQUESTS", 0), \
+                 mock.patch.object(geolocate, "MAX_CALLS_PER_RUN", 3), \
+                 mock.patch.object(geolocate.requests, "post", **failure) as post, \
+                 mock.patch.object(geolocate.time, "sleep") as sleep, \
+                 contextlib.redirect_stdout(io.StringIO()) as output:
+                with self.assertRaises(geolocate.GeminiReserveError):
+                    geolocate.call_gemini_batch([payload(1)], model_override="model-a",
+                                                batch_requests=geolocate.BatchRequests(later_batches=2))
+            self.assertEqual(post.call_count, 1)
+            # No wait for a retry that is not sent, and the log says so.
+            sleep.assert_not_called()
+            self.assertIn("attempt 1/2; no retry, to keep a request for each later batch", output.getvalue())
+            self.assertNotIn("retrying", output.getvalue())
+
     def test_the_default_cap_is_twelve_requests_a_run(self):
         # Normal runs need 2-7; a forced refresh (about 330) spreads over runs.
         self.assertEqual(geolocate.MAX_CALLS_PER_RUN, 12)
@@ -536,6 +556,10 @@ class TemporaryFailureTests(unittest.TestCase):
         saved, sent = self.run_main(self.events(11), failing=lambda model, n: n <= 2)
         self.assertEqual(sent, [self.PRIMARY, self.FALLBACK] + [self.PRIMARY] * 10)
         self.assertEqual(self.requested[2:], [[f"new{n}"] for n in range(1, 11)])
+        self.assertIn(f"HTTP 503 on {self.FALLBACK}; attempt 1/2; no retry, to keep a request "
+                      "for each later batch", self.output)
+        self.assertEqual([wait for wait in self.waits if wait != geolocate.REQUEST_PAUSE_SECONDS], [],
+                         "no wait for a retry that is not sent")
         self.assertIn("No other request for this batch: the run has 10 request(s) left "
                       "for the 10 batch(es) after it.", self.output)
         self.assertIs(saved["new0"]["ai_geo_complete"], False, "it stays pending for the next run")
