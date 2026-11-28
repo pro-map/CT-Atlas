@@ -47,12 +47,19 @@ function reportSelection(db, { region, topic, actorGroup, periodDays, compare },
   // Held reports await a second outlet: the map, the counts and reports all leave them out.
   const matching = allEvents.filter(e => e.held_for_corroboration !== true && matchesRegion(e, region)
     && matchesTopic(e, topic) && matchesGroup(e, actorGroup));
+  // A record is in a period when its article date or the time it reached CT Atlas
+  // (added_at) falls in it. This is the rule of the map and the Database list
+  // (matchesDatabaseFilters in shared.js), written out here: see the note on imports
+  // above. So a report counts an incident whose article is older than the period, as
+  // the list on the same filters does. A record in the current period is never also in
+  // the previous one. A date in the future, or one that cannot be read, never counts.
+  const inside = (date, start, end) => Boolean(date) && !Number.isNaN(date.getTime())
+    && date.getTime() >= start.getTime() && date.getTime() <= end.getTime();
   const current = [], previous = [];
   for (const event of matching) {
-    const dt = parseEventDate(event);
-    if (!dt) continue;
-    if (dt >= currentStart && dt <= now) current.push(event);
-    else if (compare && dt >= previousStart && dt < currentStart) previous.push(event);
+    const dates = [parseEventDate(event), event.added_at ? new Date(event.added_at) : null];
+    if (dates.some(date => inside(date, currentStart, now))) current.push(event);
+    else if (compare && dates.some(date => inside(date, previousStart, currentStart))) previous.push(event);
   }
   current.sort((a, b) => priority(b) - priority(a));
   previous.sort((a, b) => priority(b) - priority(a));

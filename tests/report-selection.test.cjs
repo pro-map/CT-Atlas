@@ -28,6 +28,9 @@ function database(now){
       published:'2026-10-01T10:00:00Z',ai_relevance_score:40},
     {id:'held',title:'Held for a second outlet',category:'Attacks',primary_event_type:'ATTACK',is_attack:true,country:'Mali',
       held_for_corroboration:true,published:at(2)},
+    {id:'late',title:'Attack reported late in Kismayo',category:'Attacks',categories:['Attacks'],is_attack:true,
+      primary_event_type:'ATTACK',country:'Somalia',country_code:'SO',region:'Africa',city:'Kismayo',
+      published:at(2),added_at:at(0.125),url:'https://example.test/late',ai_relevance_score:60},
   ];
   return {last_updated:'2026-11-16T10:00:00Z',events};
 }
@@ -56,6 +59,22 @@ test('an honest selection comes out of the Worker exactly as the page built it',
   assert.equal(attack.original_title,'Weerar Muqdisho','story matching keeps the original headline');
   assert.equal(accepted.currentSourced.find(event=>event.id==='c1').city,'','a capital marker is not a reported city');
   assert.deepEqual(plain(compactEvent(db.events[0])),plain(reportSelection(db,params,now).current_events[0]));
+});
+
+test('a late arrival is in the period it reached CT Atlas, and the Worker keeps it there',async()=>{
+  const {reportSelection,acceptReportSelection}=await load('report-selection.js');
+  const {COVERAGE_NOTE}=await load('shared.js');
+  const now=new Date();
+  const db=database(now.getTime());
+  const params={region:'GLOBAL',topic:'ALL',actorGroup:'ALL',periodDays:1,compare:true,coverageNote:COVERAGE_NOTE};
+  const sent=plain(reportSelection(db,params,now));
+  assert.ok(sent.current_events.some(event=>event.id==='late'),'an article of two days ago, added three hours ago');
+  assert.ok(!sent.previous_events.some(event=>event.id==='late'),'not also in the previous period by its article');
+  const accepted=acceptReportSelection(sent,params,now);
+  const late=accepted.currentSourced.find(event=>event.id==='late');
+  assert.equal(late.date,db.events.find(event=>event.id==='late').published,'it keeps its article date');
+  assert.ok(Date.parse(late.date)<accepted.currentStart.getTime());
+  assert.ok(!accepted.previousSourced.some(event=>event.id==='late'));
 });
 
 test('the Worker caps an altered selection and keeps its own ids and coverage note',async()=>{
