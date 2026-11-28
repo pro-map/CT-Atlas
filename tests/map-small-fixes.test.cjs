@@ -42,18 +42,18 @@ test("a javascript: source URL never reaches a link, in popups or report sources
   vm.runInContext(extract("safeHttpUrl"),c);
   assert.equal(c.safeHttpUrl("javascript:alert(1)"),"");
   assert.equal(c.safeHttpUrl("https://example.test/a"),"https://example.test/a");
-  const marker=extract("createMarker");
-  assert.match(marker,/href="\$\{escapeHtml\(safeHttpUrl\(event\.url\)\)\}"/);
-  assert.doesNotMatch(marker,/href="\$\{escapeHtml\(event\.url\)\}"/);
+  const popup=extract("popupHtml");
+  assert.match(popup,/href="\$\{escapeHtml\(safeHttpUrl\(event\.url\)\)\}"/);
+  assert.doesNotMatch(popup,/href="\$\{escapeHtml\(event\.url\)\}"/);
   assert.match(extract("reportSourcesHtml"),/safeHttpUrl\(item\.url\) \? `<a href="\$\{escapeHtml\(safeHttpUrl\(item\.url\)\)\}"/);
 });
 
 test("a marker with a bad source URL still gets its popup, without the link",()=>{
   let popup="";
   const c=vm.createContext({
-    categoryStyle:{},L:{divIcon:icon=>icon,marker:(position,options)=>({options,bindPopup(text){popup=text;return this;}})},
+    categoryStyle:{},L:{divIcon:icon=>icon,marker:(position,options)=>({options,bindPopup(content){popup=typeof content==="function"?content(this):content;return this;}})},
     escapeHtml:String,eventCategories:()=>["Attacks"],isMapAttackEvent:()=>true,Number,Date,Intl});
-  vm.runInContext(formats+extract("safeHttpUrl")+extract("addedLateText")+extract("createMarker"),c);
+  vm.runInContext(formats+extract("safeHttpUrl")+extract("addedLateText")+extract("createMarker")+extract("popupHtml"),c);
   c.createMarker({latitude:1,longitude:2,title:"x",source:"Paper",url:"javascript:alert(1)",published:"2026-11-05T23:10:00Z"});
   assert.doesNotMatch(popup,/javascript:/);
   assert.match(popup,/06\/11\/2026 Paris/,"23:10 UTC on 5 Nov is the 6th in Paris");

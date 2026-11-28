@@ -27,13 +27,14 @@ function harness(){
         mapDatabaseVersion:before,mapSnapshotStatusFinalizedAt:before,mapSnapshotBytesHash:'a'.repeat(64),mapInitialLoadComplete:true,
         allEvents:snapshot(before).events,recentContextEvents:[],mapPublicationSignature:'',
         mapPublicationCheckedAt:0,mapPublicationPromise:null,MAP_PUBLICATION_POLL_MS:60000,chronologySelectedKeys:new Set(),
+        mapPopupOpen:false,mapSpiderfied:false,mapPublicationPending:null,
         fetch:async(url,options)=>{checks++;assert.equal(url,'publication-manifest.json');assert.equal(options.cache,'no-store');
             if(failure)throw new Error('network unavailable');
             return {ok:true,json:async()=>({files:{'events-map.json':publication}})};},
         loadMapDatabase:async()=>{loads++;return data;},renderCollectionStatus(){},
         applyMapDatabase:next=>{applied++;c.mapDatabaseVersion=next.last_updated;c.mapSnapshotStatusFinalizedAt=next.collection_status.finalized_at;c.mapSnapshotBytesHash=next._publicationBytesHash;c.allEvents=next.events;}
     });
-    vm.runInContext(extract('mapPublicationMatches')+extract('deferMapRefresh')+extract('clearMapRefreshBackoff')+extract('refreshMapPublication'),c);
+    vm.runInContext(extract('mapPublicationMatches')+extract('deferMapRefresh')+extract('clearMapRefreshBackoff')+extract('applyPendingMapPublication')+extract('refreshMapPublication'),c);
     return {c,advance(minutes=1){clock+=minutes*60000;},publish(value){publication=value;},dataset(value){data=value;},fail(value){failure=value;},
         counts:()=>({loads,checks,applied}),archiveRefreshes};
 }
@@ -63,6 +64,51 @@ test('a new publication asks for the archive total at once; an unchanged or unus
     assert.deepEqual(h.archiveRefreshes,[true]);
     h.advance();await h.c.refreshMapPublication();
     assert.deepEqual(h.archiveRefreshes,[true],'once per publication');
+});
+test('a publication waits while a popup is read or a stack is spiderfied, then shows once, from one download',async()=>{
+    // Reproduced on the 27 Nov map: applying a publication closed the popup being
+    // read and folded the spiderfied stack, as an event ageing out once did.
+    for(const reading of ['mapPopupOpen','mapSpiderfied']){
+        const h=harness();await h.c.refreshMapPublication();
+        h.c[reading]=true;h.publish(target(after,'b'));h.advance();
+        await h.c.refreshMapPublication();
+        assert.deepEqual(h.counts(),{loads:1,checks:2,applied:0},reading);
+        assert.equal(h.c.mapDatabaseVersion,before,'the map keeps the snapshot being read');
+        assert.deepEqual(h.archiveRefreshes,[]);
+        h.advance();await h.c.refreshMapPublication();
+        assert.deepEqual(h.counts(),{loads:1,checks:3,applied:0},'no download every minute while it waits');
+        h.c[reading]=false;
+        assert.equal(h.c.applyPendingMapPublication(),true);
+        assert.equal(h.counts().applied,1);
+        assert.equal(h.c.mapDatabaseVersion,after);
+        assert.deepEqual(h.archiveRefreshes,[true]);
+        assert.equal(h.c.applyPendingMapPublication(),false,'shown once');
+    }
+});
+test('a publication that waited behind an export selection is shown by the first poll after it',async()=>{
+    const h=harness();await h.c.refreshMapPublication();
+    h.c.mapPopupOpen=true;h.publish(target(after,'b'));h.advance();
+    await h.c.refreshMapPublication();
+    h.c.chronologySelectedKeys.add('selected-record');h.c.mapPopupOpen=false;
+    assert.equal(h.c.applyPendingMapPublication(),false,'the selection keeps its snapshot');
+    h.advance();await h.c.refreshMapPublication();
+    assert.equal(h.counts().applied,0);
+    h.c.chronologySelectedKeys.clear();await h.c.refreshMapPublication();
+    assert.equal(h.counts().applied,1);
+    assert.equal(h.counts().loads,1,'from the download made while the popup was open');
+    assert.equal(h.c.mapDatabaseVersion,after);
+});
+test('a later publication replaces the one waiting: one redraw, of the latest',async()=>{
+    const h=harness();await h.c.refreshMapPublication();
+    h.c.mapPopupOpen=true;h.publish(target(after,'b'));h.advance();
+    await h.c.refreshMapPublication();
+    const later='2026-11-02T18:00:00Z';
+    h.publish(target(later,'c'));h.dataset(snapshot(later,'c'));h.advance();
+    await h.c.refreshMapPublication();
+    assert.equal(h.counts().loads,2);
+    h.c.mapPopupOpen=false;h.c.applyPendingMapPublication();
+    assert.equal(h.counts().applied,1);
+    assert.equal(h.c.mapDatabaseVersion,later);
 });
 test('out-of-sync and failed publications preserve the previous data and retry later',async()=>{
     const h=harness();await h.c.refreshMapPublication();h.publish(target(after,'b'));h.dataset(snapshot(before));h.advance();

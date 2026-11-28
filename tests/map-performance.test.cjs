@@ -142,7 +142,7 @@ test("renderEvents cancels pending slices before it clears the cluster",()=>{
 
 function agingHarness(){
   let draws=0;
-  const c=vm.createContext({renderEvents(){draws++;}});
+  const c=vm.createContext({renderEvents(){draws++;},applyPendingMapPublication:()=>false});
   vm.runInContext("let mapPopupOpen = false; let mapSpiderfied = false; let mapRebuildDeferred = true;"+extract("rebuildAgedMap"),c);
   return {c,draws:()=>draws,set:code=>vm.runInContext(code,c)};
 }
@@ -167,6 +167,67 @@ test("closing a popup lets a waiting rebuild run, after the next popup had the c
   assert.match(html,/map\.on\("popupclose", \(\) => \{ mapPopupOpen = false; setTimeout\(rebuildAgedMap, 0\); \}\);/);
   assert.match(html,/markerCluster\.on\("unspiderfied", \(\) => \{ mapSpiderfied = false; setTimeout\(rebuildAgedMap, 0\); \}\);/);
   assert.match(extract("refreshTimeSensitiveDashboard"),/mapRebuildDeferred = true;\s*rebuildAgedMap\(\);/);
+});
+
+// The page's own popup and spiderfy handlers, rebuildAgedMap and the publication
+// that waits for them; the map and the cluster only record the handlers.
+function readingHarness(){
+  const handlers={},timers=[],shown=[];
+  let draws=0;
+  const on=target=>(type,handler)=>{(handlers[target+" "+type]||=[]).push(handler);};
+  const c=vm.createContext({map:{on:on("map")},markerCluster:{on:on("cluster")},setTimeout:fn=>{timers.push(fn);},
+    chronologySelectedKeys:new Set(),renderCollectionStatus(){},refreshDatabaseArchiveTotal(){}});
+  // As in the page, applying a publication redraws the markers, and a redraw
+  // settles any rebuild that was waiting.
+  c.renderEvents=()=>{draws++;vm.runInContext("mapRebuildDeferred = false;",c);};
+  c.applyMapDatabase=data=>{shown.push(data.version);c.renderEvents();};
+  const start=html.indexOf('map.on("popupopen"');
+  const end=html.indexOf("\n",html.indexOf('markerCluster.on("unspiderfied"'));
+  vm.runInContext("let mapPopupOpen = false; let mapSpiderfied = false; let mapRebuildDeferred = false; let mapPublicationPending = null;"+
+    extract("rebuildAgedMap")+extract("applyPendingMapPublication")+html.slice(start,end),c);
+  return {c,shown,draws:()=>draws,set:code=>vm.runInContext(code,c),
+    fire(name){for(const handler of handlers[name]||[])handler();},
+    flush(){while(timers.length)timers.shift()();}};
+}
+
+test("a new publication waits for the popup or the spiderfied stack being read, then the map shows it",()=>{
+  // Reproduced on the 27 Nov map: a publication closed the popup being read.
+  const h=readingHarness();
+  h.fire("map popupopen");
+  h.set('mapPublicationPending = {version: "13:01"};');
+  h.c.rebuildAgedMap();
+  assert.deepEqual(h.shown,[],"the minute tick leaves it waiting");
+  h.fire("map popupclose");h.fire("map popupopen");h.flush();
+  assert.deepEqual(h.shown,[],"moving to another marker is still reading");
+  h.fire("map popupclose");h.flush();
+  assert.deepEqual(h.shown,["13:01"]);
+  h.fire("cluster spiderfied");
+  h.set('mapPublicationPending = {version: "19:08"}; mapRebuildDeferred = true;');
+  h.c.rebuildAgedMap();
+  assert.deepEqual(h.shown,["13:01"]);
+  h.fire("cluster unspiderfied");h.flush();
+  assert.deepEqual(h.shown,["13:01","19:08"]);
+  h.c.rebuildAgedMap();
+  assert.equal(h.draws(),2,"one redraw per publication, the events that aged meanwhile with it");
+});
+
+test("a rebuild no longer builds every popup: each one is built when it opens",()=>{
+  // At four months, creating the markers took 0.4 s, three quarters of it for popups nobody opened.
+  let built=0,content=null;
+  const c=vm.createContext({categoryStyle:{Attacks:{code:"AT",className:"attacks"}},
+    L:{divIcon:icon=>icon,marker:(position,options)=>({options,bindPopup(value){content=value;return this;}})},
+    escapeHtml:value=>{built++;return String(value??"");},eventCategories:()=>["Attacks"],isMapAttackEvent:()=>true,
+    addedLateText:()=>"",safeHttpUrl:url=>url});
+  vm.runInContext(html.slice(html.indexOf("const POPUP_DATE_FORMAT"),html.indexOf("function createMarker("))+
+    extract("createMarker")+extract("popupHtml"),c);
+  const marker=c.createMarker({latitude:1,longitude:2,title:"Attack in Kidal",published:"2026-11-26T10:00:00Z",source:"Paper",url:"https://example.test/a"});
+  assert.equal(marker.options.ctAttack,true);
+  assert.equal(typeof content,"function","Leaflet calls it when the popup opens");
+  assert.equal(built,0,"nothing of the popup is built with the marker");
+  const popup=content(marker);
+  assert.match(popup,/<div class="popup-title">\s*Attack in Kidal\s*<\/div>/);
+  assert.match(popup,/26\/11\/2026 Paris/);
+  assert.match(popup,/href="https:\/\/example\.test\/a"/);
 });
 
 // The minute tick took 137-309 ms (median 274) of every visible tab's main thread
@@ -223,7 +284,8 @@ test("the minute tick and a rebuild no longer compute the panels hidden at every
   const shown=["updateFacetCounts","renderEvents","updateCommandCenterPanels","updateHealthStatusPanel","renderHeaderSituationBrief","renderDataStateBadge"];
   const calls=[];
   const c=vm.createContext({Date,Math,allEvents:[{}],recentContextEvents:[],chronologyOpen:false,
-    mapRebuildDeferred:true,mapPopupOpen:false,mapSpiderfied:false,filteredMappedEvents:()=>[],invalidateFilterCache(){}});
+    mapRebuildDeferred:true,mapPopupOpen:false,mapSpiderfied:false,filteredMappedEvents:()=>[],invalidateFilterCache(){},
+    applyPendingMapPublication:()=>false});
   for(const name of [...hidden,...shown])c[name]=()=>{calls.push(name);};
   vm.runInContext("let dashboardClockMinute = -1;"+["rebuildAgedMap","refreshTimeSensitiveDashboard","refreshDashboard"].map(extract).join("\n"),c);
   c.refreshTimeSensitiveDashboard();

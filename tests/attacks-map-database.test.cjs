@@ -1232,7 +1232,7 @@ test('an open map ages a RadNuc item out of the 24h badge and marker cache witho
   ];
   Object.assign(c,{
     updateFacetCounts:()=>{facets=vm.runInContext('mapScopeCandidates().filter(e=>withinDays(e.published,1)).length',c);},
-    renderEvents:()=>{draws++;},
+    renderEvents:()=>{draws++;},applyPendingMapPublication:()=>false,
     updateCommandCenterPanels:()=>{},updateHealthStatusPanel:()=>{},renderHeaderSituationBrief:()=>{},
     renderDataStateBadge:()=>{},
   });

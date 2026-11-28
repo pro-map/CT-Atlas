@@ -158,15 +158,16 @@ test("every period check of the map uses the same rule",()=>{
 });
 
 test("the popup, the Database list and the Database card show the arrival note",()=>{
-  assert.match(extract("createMarker"),/addedLateText\(event\) \? `<div class="popup-added-late">\$\{escapeHtml\(addedLateText\(event\)\)\}<\/div>` : ""/);
+  assert.match(extract("popupHtml"),/addedLateText\(event\) \? `<div class="popup-added-late">\$\{escapeHtml\(addedLateText\(event\)\)\}<\/div>` : ""/);
   assert.match(html,/addedCell\.className = "chronology-added-late";\n\s*addedCell\.textContent = addedLate;/);
   assert.match(extract("showDatabaseEventCard"),/addedLateText\(event\) \? `<div class="database-event-added-late">/);
   assert.match(html,/\.popup-added-late, \.chronology-added-late, \.database-event-added-late \{/);
+  // Like Leaflet: content given as a function is built when the popup opens.
   const popup={html:""};
   const c=vm.createContext({
-    categoryStyle:{},L:{divIcon:icon=>icon,marker:()=>({bindPopup(text){popup.html=text;return this;},on(){return this;}})},
+    categoryStyle:{},L:{divIcon:icon=>icon,marker:()=>({bindPopup(content){popup.html=typeof content==="function"?content(this):content;return this;},on(){return this;}})},
     escapeHtml:String,eventCategories:()=>["Attacks"],isMapAttackEvent:()=>true,safeHttpUrl:()=>"",Number,Date,Intl});
-  vm.runInContext(formats+extract("addedLateText")+extract("createMarker"),c);
+  vm.runInContext(formats+extract("addedLateText")+extract("createMarker")+extract("popupHtml"),c);
   c.createMarker({latitude:1,longitude:2,title:"x",published:"2026-11-24T08:00:00Z",added_at:"2026-11-26T05:31:12Z"});
   assert.match(popup.html,/<div class="popup-added-late">Added to CT Atlas 26 Nov 2026, 06:31 Paris<\/div>/);
   c.createMarker({latitude:1,longitude:2,title:"x",published:"2026-11-26T05:00:00Z",added_at:"2026-11-26T05:31:12Z"});

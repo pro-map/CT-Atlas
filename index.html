@@ -5396,13 +5396,16 @@ function addMarkersInChunks(markers) {
 
 
 // A rebuild closes an open popup and folds a spiderfied stack. When the only reason
-// is that an event aged out of the window, it waits until the analyst has finished.
+// is that an event aged out of the window, or that a new publication came in
+// (applyPendingMapPublication), it waits until the analyst has finished.
 let mapPopupOpen = false;
 let mapSpiderfied = false;
 let mapRebuildDeferred = false;
 
 function rebuildAgedMap() {
-    if (!mapRebuildDeferred || mapPopupOpen || mapSpiderfied) return;
+    if (mapPopupOpen || mapSpiderfied) return;
+    // A waiting publication redraws everything, the aged events with it.
+    if (applyPendingMapPublication() || !mapRebuildDeferred) return;
     mapRebuildDeferred = false;
     renderEvents();
 }
@@ -6569,6 +6572,24 @@ function clearMapRefreshBackoff() {
     mapRefreshFailedSignature = "";
 }
 
+// A new publication redraws every marker, which closed the popup being read and
+// folded a spiderfied stack. Downloaded and checked, it now waits until the
+// analyst has finished, like an event ageing out (rebuildAgedMap), and an
+// export selection keeps its snapshot as before. Returns whether it was shown.
+let mapPublicationPending = null;
+
+function applyPendingMapPublication() {
+    const data = mapPublicationPending;
+    if (!data || mapPopupOpen || mapSpiderfied || chronologySelectedKeys.size) return false;
+    mapPublicationPending = null;
+    renderCollectionStatus(data);
+    applyMapDatabase(data);
+    // The map run behind a publication also updates the archive's
+    // count: ask for it now, not at the next half-hour.
+    refreshDatabaseArchiveTotal(true);
+    return true;
+}
+
 function applyMapDatabase(data) {
         for (const id of ['collectionQueryCount', 'healthQueryCount']) {
             const element = document.getElementById(id);
@@ -6726,6 +6747,8 @@ function mapPublicationMatches(data, target) {
 function refreshMapPublication(force = false) {
     if (!mapInitialLoadComplete || chronologySelectedKeys.size) return Promise.resolve();
     if (document.visibilityState === "hidden") return Promise.resolve();
+    // One that waited for an export selection to end.
+    applyPendingMapPublication();
     if (mapPublicationPromise) return mapPublicationPromise;
     if (!force && mapPublicationCheckedAt && Date.now() - mapPublicationCheckedAt < MAP_PUBLICATION_POLL_MS) {
         return Promise.resolve();
@@ -6772,11 +6795,10 @@ function refreshMapPublication(force = false) {
             }
             if (chronologySelectedKeys.size) return;
             if (!fallback || version !== mapDatabaseVersion) {
-                renderCollectionStatus(data);
-                applyMapDatabase(data);
-                // The map run behind a publication also updates the archive's
-                // count: ask for it now, not at the next half-hour.
-                refreshDatabaseArchiveTotal(true);
+                // Shown now, or once the analyst has closed the popup or the
+                // spiderfied stack being read. A later one replaces it.
+                mapPublicationPending = data;
+                applyPendingMapPublication();
             }
             mapPublicationSignature = signature;
             clearMapRefreshBackoff();
@@ -7328,6 +7350,27 @@ function createMarker(
         );
 
 
+    // Built when the popup opens, not with the marker: every rebuild made the
+    // HTML of every popup in advance, for the few an analyst opens. At four
+    // months that was three quarters of the 0.4 s spent creating the markers.
+    marker.bindPopup(
+        () =>
+            popupHtml(
+                event
+            )
+    );
+
+
+    return marker;
+
+}
+
+
+// The popup of an event's marker, built by Leaflet when it opens.
+function popupHtml(
+    event
+) {
+
     const title =
         escapeHtml(
             event.title
@@ -7572,7 +7615,7 @@ function createMarker(
     }
 
 
-    marker.bindPopup(`
+    return `
 
         <div>
 
@@ -7609,10 +7652,7 @@ function createMarker(
 
         </div>
 
-    `);
-
-
-    return marker;
+    `;
 
 }
 
