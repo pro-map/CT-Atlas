@@ -86,6 +86,23 @@ test("the map and the hub serve the 20 KB logo, and its version matches the byte
   assert.match(main,/src="CT-ATLAS-256\.png"/);
 });
 
+// CT-ATLAS.png is the 1254 px master, about 2 MB. Shown at 52 px and as the tab
+// icon, it was 95% of a first Crypto visit, and browsers fetched it again after
+// every Pages deploy.
+test("no page loads the 2 MB master logo",()=>{
+  const pages=fs.readdirSync(".").filter(name=>name.endsWith(".html"));
+  for(const page of ["index.html","main.html","crypto.html","privacy.html"])assert.ok(pages.includes(page),page);
+  // In src, srcset, href or a CSS url(), relative or absolute, in any case.
+  const master=/(?:\b(?:src|srcset|href)\s*=\s*["']?|\burl\(\s*["']?)(?:[^"'\s>)]*\/)?ct-atlas\.png\b/gi;
+  const found=pages.flatMap(page=>[...fs.readFileSync(page,"utf8").matchAll(master)].map(match=>page+": "+match[0]));
+  assert.deepEqual(found,[]);
+  // The pages keep their logo and tab icon, from the 256 px copy.
+  const cryptoPage=fs.readFileSync("crypto.html","utf8");
+  assert.match(cryptoPage,/<link rel="icon" href="CT-ATLAS-256\.png/);
+  assert.match(cryptoPage,/<img src="CT-ATLAS-256\.png/);
+  assert.match(fs.readFileSync("privacy.html","utf8"),/<link rel="icon" href="CT-ATLAS-256\.png/);
+});
+
 test("the deploys ship the libraries and the logo",()=>{
   const ui=fs.readFileSync(".github/workflows/deploy-current-ct-atlas-ui.yml","utf8");
   assert.match(ui,/- "vendor\/\*\*"/);
