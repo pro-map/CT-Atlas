@@ -45,6 +45,18 @@ test("history rows read as what was searched, with its filters and outcome",()=>
   assert.equal(api.adminHistoryEntry({at,feature:"tab_crypto"})[1],"CRYPTO OPENED");
 });
 
+test("a report or search the daily AI allowance refused reads as refused, not as failed",()=>{
+  const api=helpers();
+  const at="2026-11-27T20:00:00.000Z";
+  const report=api.adminHistoryEntry({at,feature:"report_generator",region:"GLOBAL",topic:"ALL",actor_group:"ALL",period_days:7,outcome:"capped"});
+  assert.deepEqual([...report[3]].map(pair=>[...pair]),[["Outcome","Refused: daily AI allowance"]]);
+  const deep=api.adminHistoryEntry({at,feature:"deep_search",question:"Who claimed the attack?",scope:"Global",outcome:"capped"});
+  assert.deepEqual([...deep[3]].map(pair=>[...pair]),[["Database scope","Global"],["Outcome","Refused: daily AI allowance"]]);
+  assert.match(api.adminHistoryHtml([{at,feature:"deep_search",question:"Who claimed the attack?",outcome:"capped"}]),/<dd>Refused: daily AI allowance<\/dd>/);
+  // When the allowance could not be checked nothing was sent either, but that is a failure.
+  assert.equal(api.adminHistoryEntry({at,feature:"deep_search",question:"Who claimed the attack?",outcome:"failed"})[3][0][1],"Failed");
+});
+
 test("a row of a retired tool, should one still arrive, renders without breaking the list",()=>{
   const api=helpers();
   const at="2026-10-06T08:30:00.000Z";

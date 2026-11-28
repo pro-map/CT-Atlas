@@ -49,7 +49,7 @@ jobs:
               && curl --fail --silent --show-error --max-time 25 https://ct-atlas.com/crypto.js >/tmp/crypto.js \
               && curl --fail --silent --show-error --max-time 25 https://ct-atlas.com/crypto-report.js >/tmp/crypto-report.js \
               && curl --fail --silent --show-error --max-time 25 https://ct-atlas.com/main.html >/tmp/main.html \
-              && curl --fail --silent --show-error --max-time 25 'https://ct-atlas.com/usage-admin.js?v=retired-ip-20261106' >/tmp/usage-admin.js \
+              && curl --fail --silent --show-error --max-time 25 'https://ct-atlas.com/usage-admin.js?v=ai-allowance-20261128' >/tmp/usage-admin.js \
               && curl --fail --silent --show-error --max-time 25 https://ct-atlas.com/tab-health.js >/tmp/tab-health.js \
               && grep -q '/health/status' /tmp/tab-health.js \
               && grep -q 'data-health-scope="crypto"' /tmp/crypto.html \
@@ -58,7 +58,7 @@ jobs:
               && grep -q 'data-days="30"' /tmp/index.html \
               && grep -q 'data-days="120"' /tmp/index.html \
               && grep -q 'const MAP_RECENT_EVENT_DAYS = 181;' /tmp/index.html \
-              && grep -q 'usage-admin.js?v=retired-ip-20261106' /tmp/main.html \
+              && grep -q 'usage-admin.js?v=ai-allowance-20261128' /tmp/main.html \
               && ! grep -q '<th>SOCIAL</th>\|SOCIAL MEDIA SEARCH' /tmp/usage-admin.js \
               && grep -q 'id="dataStateBadge"' /tmp/index.html \
               && ! grep -q 'id="attackTicker"\|id="weeklyAnalysisButton"' /tmp/index.html \
