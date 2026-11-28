@@ -23,8 +23,11 @@ const HANDED_OUT=['filteredAllEvents','filteredMappedEvents','mapScopeEvents','m
 const STOPS={
   queryDatabase:'lists rows of events-lite.json (databaseResults)',
   renderChronology:'the Database event list shows those rows',
-  eventActorGroup:'groupMatches() asks it only when the page has group checkboxes, and the map has none',
 };
+// The one call the walk does not follow, checked below: groupMatches() asks
+// eventActorGroup() only for a list of checked groups, and the map has no group
+// checkboxes. From any other function the walk goes on into eventActorGroup().
+const UNFOLLOWED={groupMatches:'eventActorGroup'};
 
 // A script as two strings of its length: `code` without its comments, and `bare`
 // without the text of its strings, templates and regular expressions too. Braces and
@@ -132,7 +135,7 @@ function mapFunctions(){
   while(queue.length){
     const name=queue.shift();
     for(const fn of byName.get(name))for(const callee of fn.calls){
-      if(callee in STOPS||reached.has(callee))continue;
+      if(callee in STOPS||UNFOLLOWED[name]===callee||reached.has(callee))continue;
       reached.set(callee,[...reached.get(name),callee]);
       queue.push(callee);
     }
@@ -146,11 +149,40 @@ function mentions(fn,field){
     ||new RegExp(`(["'\`])${field}\\1`).test(fn.code);
 }
 
+// Every use of a function outside its own body: the innermost named function around
+// it (none at the top level of a script) and its arguments, split at the commas
+// between them. null arguments: the function is handed out as a value, not called.
+function usesOf(name){
+  const uses=[];
+  scripts.forEach((script,index)=>{
+    const text=script.bare;
+    for(const match of text.matchAll(new RegExp(`(?<![\\w$.])${name}(?![\\w$])`,'g'))){
+      const fn=functions.filter(other=>other.script===script&&other.start<=match.index&&match.index<other.end)
+        .sort((a,b)=>(a.end-a.start)-(b.end-b.start))[0];
+      if(fn?.name===name)continue;
+      let i=match.index+name.length,args=null;
+      while(/\s/.test(text[i]))i++;
+      if(text[i]==='('){
+        args=[];
+        for(let start=++i,depth=0;i<text.length;i++){
+          if('([{'.includes(text[i]))depth++;
+          else if(')]}'.includes(text[i])&&depth)depth--;
+          else if(text[i]===')'){args.push(text.slice(start,i).trim());break;}
+          else if(text[i]===','&&!depth){args.push(text.slice(start,i).trim());start=i+1;}
+        }
+        args=args.filter(Boolean);
+      }
+      uses.push({fn,where:fn?`${fn.name}()`:`inline script #${index}`,body:fn?fn.bare:text,args});
+    }
+  });
+  return uses;
+}
+
 test('the page scripts are read whole, function by function',()=>{
   assert.ok(scripts.length>0&&scripts.every(script=>script.balanced),'an inline script did not scan to balanced braces');
   assert.ok(functions.length>100);
   for(const fn of functions)assert.ok(fn.end>fn.start&&fn.bare.endsWith('}'),`${fn.name}() has no body`);
-  for(const name of [...HANDED_OUT,...Object.keys(STOPS)])only(name);
+  for(const name of [...HANDED_OUT,...Object.keys(STOPS),...Object.entries(UNFOLLOWED).flat()])only(name);
   assert.ok(dropped.length>0&&new Set(dropped).size===dropped.length);
 });
 
@@ -222,6 +254,16 @@ test('actor_group is read only through group checkboxes, and the map has none',(
   assert.equal(context.groupMatches(event),true);
   assert.equal(context.groupMatches(event,context.selectedGroups()),true);
   assert.ok(!seen.has('actor_group'));
+  // And the map's code hands it that list or none, so the walk need not follow it into
+  // eventActorGroup(). A group list of its own would read actor_group.
+  const reached=mapFunctions();
+  const checkboxList=(list,body)=>list===undefined||list==='selectedGroups()'||/^[A-Za-z_]\w*$/.test(list)
+    &&new RegExp(`(?<![\\w$.])${list}\\s*=\\s*selectedGroups\\(\\)`).test(body);
+  const uses=usesOf('groupMatches').filter(use=>!use.fn||reached.has(use.fn.name));
+  assert.ok(uses.length>0);
+  for(const {where,body,args} of uses){
+    assert.ok(args&&checkboxList(args[1],body),`${where} hands groupMatches() a group list that is not the checkboxes'`);
+  }
 });
 
 function mapRows(){
