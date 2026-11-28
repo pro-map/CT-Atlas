@@ -276,7 +276,22 @@ class RunnerImageTests(unittest.TestCase):
             self.assertLess(names.index(name), names.index("Deploy Worker"))
 
 
-LOCK = re.compile(r"(?m)^concurrency:[ \t]*\n(?:[ \t]*#.*\n)*  group: ct-map-update-main[ \t]*$")
+def lock_block(indent):
+    """A concurrency: block at this indent that takes the data lock, its keys in any order."""
+    return re.compile(rf"(?m)^{indent}concurrency:[ \t]*(?:#.*)?\n(?:(?:{indent}  [\w-]+:.*|[ \t]*#.*)\n)*?"
+                      rf"{indent}  group: [\"']?ct-map-update-main[\"']?[ \t]*(?:#.*)?$")
+
+
+WORKFLOW_LOCK, JOB_LOCK = lock_block(""), lock_block("    ")
+
+
+def lock_holders(source):
+    """{job: its lines} for the jobs in the data lock: every job of a workflow that
+    declares it, and a job that declares it for itself."""
+    everyone = WORKFLOW_LOCK.search(source)
+    return {name: block for name, block in jobs(source).items() if everyone or JOB_LOCK.search(block)}
+
+
 # A finished one-off migration that only runs by hand, left as it is for the owner.
 UNBOUNDED_LEFT_TO_OWNER = {("retire-judicial.yml", "deploy")}
 # The whole Node suite, whatever its options.
@@ -296,11 +311,25 @@ class LockHolderTimeoutTests(unittest.TestCase):
     def lock_jobs(self):
         found = {}
         for path in sorted(WORKFLOWS.glob("*.yml")):
-            source = path.read_text(encoding="utf-8")
-            if LOCK.search(source):
-                found.update({(path.name, name): block for name, block in jobs(source).items()})
+            found.update({(path.name, name): block
+                          for name, block in lock_holders(path.read_text(encoding="utf-8")).items()})
         self.assertGreater(len(found), 15, "the lock scan found too few jobs to be trusted")
         return found
+
+    def test_the_scan_finds_the_lock_for_a_workflow_or_for_one_job(self):
+        # deploy-report-worker.yml declares its own lock on one job: the data lock can
+        # be taken that way too.
+        source = ("on: push\njobs:\n"
+                  "  build:\n    runs-on: ubuntu-24.04\n    steps: []\n"
+                  "  deploy:\n    runs-on: ubuntu-24.04\n    concurrency:  # The data lock.\n      # Shared with the data writers.\n"
+                  "      queue: max\n      group: ct-map-update-main\n      cancel-in-progress: false\n    steps: []\n"
+                  "  worker:\n    runs-on: ubuntu-24.04\n    concurrency:\n"
+                  "      group: ct-atlas-shared-worker-deployment\n    steps: []\n")
+        self.assertEqual(set(lock_holders(source)), {"deploy"})
+        whole = source.replace("jobs:\n", "concurrency:\n  group: \"ct-map-update-main\"\n  queue: max\njobs:\n", 1)
+        self.assertEqual(set(lock_holders(whole)), {"build", "deploy", "worker"})
+        other = source.replace("group: ct-map-update-main", "group: ct-map-update-main-preview")
+        self.assertEqual(lock_holders(other), {})
 
     def test_no_job_in_the_data_lock_can_hold_it_for_hours(self):
         unbounded = sorted(key for key, block in self.lock_jobs().items() if job_limit(block) is None)
