@@ -6821,11 +6821,11 @@ function refreshMapPublication(force = false) {
 // keyed on the article alone never showed them. Records collected before the
 // field existed have no added_at and follow their article only.
 //
-// The minute tick asks this some 56,000 times, and parsing both dates at every
-// call took half of its time. The later of the two times is kept per record, in
-// a WeakMap on this function: nothing is written on the record, so a spread or
-// JSON copy carries nothing stale. It is read again when either date changes.
-// An empty or unreadable date counts as never.
+// On 27 Nov the minute tick asked this some 56,000 times, and parsing both dates
+// at every call took half of its time. The later of the two times is now kept
+// per record, in a WeakMap on this function: nothing is written on the record,
+// so a spread or JSON copy carries nothing stale. It is read again when either
+// date changes. An empty or unreadable date counts as never.
 function inPeriod(event, days) {
     const published = event?.published;
     const added = event?.added_at;
