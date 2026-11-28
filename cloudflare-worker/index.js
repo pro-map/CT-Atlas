@@ -35,24 +35,24 @@ import { handleReportIllustration, illustrationCandidates, REPORT_ILLUSTRATION_V
 import { fetchBackgroundContext, corpusStats } from "./background-corpus.js";
 import { handleDatabaseEvents } from "./database-query.js";
 
-// All a report takes from the database: its cached answer or, failing that, the selection
-// (report-selection.js). The page sends the selection it built from the events database it
-// loaded: on the Workers Free plan (10 ms of CPU a request) parsing the database here costs
-// 300-600 ms. A page opened before that change sends none, and the Worker builds it; that
-// parsed copy lives in this frame only, because a report goes on to wait for the archive and
-// the model, up to four at a time, and a local of fetch() stays reachable across those awaits.
-// Every event handed to Gemini carries a sequential source_id (S01, S02...), in the [Sxx]
-// convention Deep Search uses, so the model cites a specific record and the response carries
-// back a clickable sources list and a citation-coverage metric.
+// Unused: /report answers 409 to a page that sends no selection. It stays, with its imports of
+// fetchEventsDatabase and reportSelection, only while tests/events-lite.test.cjs expects this file
+// to read the database through fetchEventsDatabase: delete it, both imports and that expectation
+// together.
 async function selectionFromDatabase(env, params, now) {
 const eventsDatabase = await fetchEventsDatabase(env);
 return eventsDatabase.ok ? reportSelection(eventsDatabase.db, params, now) : null;
 }
 
-async function readReportInput(env, { region, topic, actorGroup, periodDays, compare }, sentSelection) {
+// All a report takes from the database: its cached answer or, failing that, the selection the
+// page built (report-selection.js) from the events database it loaded. The Worker never parses
+// the database: on the Workers Free plan (10 ms of CPU a request) that costs 300-600 ms, so a
+// page from before the selection existed is told to reload, before it takes a permit (/report).
+// Every event handed to Gemini carries a sequential source_id (S01, S02...), in the [Sxx]
+// convention Deep Search uses, so the model cites a specific record and the response carries
+// back a clickable sources list and a citation-coverage metric.
+async function readReportInput(env, { region, topic, actorGroup, periodDays, compare }, selection) {
 const now = new Date();
-const selection = sentSelection || await selectionFromDatabase(env, { region, topic, actorGroup, periodDays, compare }, now);
-if (!selection) return null;
 const input = acceptReportSelection(selection, { periodDays, compare, coverageNote: COVERAGE_NOTE }, now);
 if (!input) return null;
 // The selection is part of the key: a report written from an altered one is never served to anyone else.
@@ -72,6 +72,7 @@ return withCryptoProviderStatus(request, env, async () => {
 // Origin. See corsHeaders() in shared.js for how this is consumed.
 env = { ...env, __requestOrigin: request.headers.get("Origin") || "" };
 const url = new URL(request.url);
+const route = async () => {
 if (request.method === "OPTIONS") {
 return new Response(null, { status: 204, headers: corsHeaders(env) });
 }
@@ -82,7 +83,9 @@ if (url.pathname === "/database-stats" && request.method === "GET") {
 return jsonResponse({ background_corpus: await corpusStats(env) }, 200, env);
 }
 if (url.pathname === "/health" && request.method === "GET") {
-return jsonResponse({ ok: true, service: "ct-report-generator", version: "5.44", deep_search: true, deep_search_version: DEEP_SEARCH_VERSION, report_generator_version: REPORT_GENERATOR_VERSION, background_corpus: typeof env.BACKGROUND_DB?.prepare === "function", feedback_version: FEEDBACK_VERSION, crypto_version: CRYPTO_VERSION, crypto_workspace_version: CRYPTO_WORKSPACE_VERSION, crypto_exchange_address_version: EXCHANGE_ADDRESS_VERSION, crypto_exchange_attribution_version: EXCHANGE_ATTRIBUTION_VERSION, crypto_monitor_version: CRYPTO_MONITOR_VERSION, crypto_risk_version: RISK_VERSION, crypto_auto_monitoring: true, sanctions_version: SANCTIONS_VERSION, sanctions: await sanctionsHealth(env), crypto_monitor_schedule: "every 6 hours", source_preview_version: SOURCE_PREVIEW_VERSION, report_illustration_version: REPORT_ILLUSTRATION_VERSION, schedule_dispatcher_configured: Boolean(env.GITHUB_DISPATCH_TOKEN),crypto_providers: { bitcoin: true, evm: Boolean(env.ETHERSCAN_API_KEY), tron: Boolean(env.TRONGRID_API_KEY) }, crypto_exchange_label_providers: { tronscan_enabled: env.TRONSCAN_TAG_LOOKUP_ENABLED === "true" && Boolean(env.TRONSCAN_API_KEY) }, model: "gemini-3.5-flash-lite", auth_mode: authMode(env) }, 200, env);
+// schedule_dispatcher_configured: the dispatch token is set and SCHEDULE_DISPATCH_ENABLED is
+// "true", both of which schedule-dispatcher.js needs before it starts any run.
+return jsonResponse({ ok: true, service: "ct-report-generator", version: "5.44", deep_search: true, deep_search_version: DEEP_SEARCH_VERSION, report_generator_version: REPORT_GENERATOR_VERSION, background_corpus: typeof env.BACKGROUND_DB?.prepare === "function", feedback_version: FEEDBACK_VERSION, crypto_version: CRYPTO_VERSION, crypto_workspace_version: CRYPTO_WORKSPACE_VERSION, crypto_exchange_address_version: EXCHANGE_ADDRESS_VERSION, crypto_exchange_attribution_version: EXCHANGE_ATTRIBUTION_VERSION, crypto_monitor_version: CRYPTO_MONITOR_VERSION, crypto_risk_version: RISK_VERSION, crypto_auto_monitoring: true, sanctions_version: SANCTIONS_VERSION, sanctions: await sanctionsHealth(env), crypto_monitor_schedule: "every 6 hours", source_preview_version: SOURCE_PREVIEW_VERSION, report_illustration_version: REPORT_ILLUSTRATION_VERSION, schedule_dispatcher_configured: Boolean(env.GITHUB_DISPATCH_TOKEN) && env.SCHEDULE_DISPATCH_ENABLED === "true", crypto_providers: { bitcoin: true, evm: Boolean(env.ETHERSCAN_API_KEY), tron: Boolean(env.TRONGRID_API_KEY) }, crypto_exchange_label_providers: { tronscan_enabled: env.TRONSCAN_TAG_LOOKUP_ENABLED === "true" && Boolean(env.TRONSCAN_API_KEY) }, model: "gemini-3.5-flash-lite", auth_mode: authMode(env) }, 200, env);
 }
 if (url.pathname === "/health/status" && request.method === "GET") {
 return handleHealthStatus(env, {
@@ -264,6 +267,9 @@ if (!token) return jsonResponse({ error: "Authenticated session required. Please
 const sessionResponse = await gateCall(env, "/session-get", { session_token: token });
 const session = await sessionResponse.json();
 if (!sessionResponse.ok || session?.username !== username) return jsonResponse({ error: "Unauthorized session." }, 401, env);
+// A page too old to send its selection (see readReportInput).
+const selection = body.selection;
+if (!selection || typeof selection !== "object" || Array.isArray(selection)) return jsonResponse({ error: "Reload CT Atlas" }, 409, env);
 const permitResponse = await gateCall(env, "/acquire", { username, kind: "report_generator", details: { region, topic, actor_group: actorGroup, period_days: periodDays, compare } });
 const permit = await permitResponse.json();
 if (!permitResponse.ok || !permit?.permit_id) return jsonResponse({ error: permit?.error || "Report capacity temporarily unavailable.", retry_after_seconds: permit?.retry_after_seconds || 20 }, permitResponse.status || 429, env);
@@ -273,13 +279,10 @@ const logId = cleanText(permit.log_id, 200);
 const logOutcome = (outcome, title = "") => logId ? { id: logId, outcome, ...(title ? { title } : {}) } : undefined;
 const recordOutcome = outcome => { if (logId) ctx.waitUntil(gateCall(env, "/usage-log-update", { username, log_update: logOutcome(outcome) }).catch(() => {})); };
 try {
-// After the gate, so that a refused request, or a fifth report at once, never parses the database.
-const sentSelection = body.selection && typeof body.selection === "object" ? body.selection : null;
-const input = await readReportInput(env, { region, topic, actorGroup, periodDays, compare }, sentSelection);
+const input = await readReportInput(env, { region, topic, actorGroup, periodDays, compare }, selection);
 if (!input) {
 recordOutcome("failed");
-if (sentSelection) return jsonResponse({ error: "The report selection could not be read. Reload the page and retry." }, 400, env);
-return jsonResponse({ error: "Unable to read current events database." }, 503, env);
+return jsonResponse({ error: "The report selection could not be read. Reload the page and retry." }, 400, env);
 }
 if (input.cachedReport) {
 const commitResponse = await gateCall(env, "/commit-report", { permitId, username });
@@ -324,6 +327,18 @@ recordOutcome("failed");
 const status = Number(error?.code) === 429 ? 429 : 503;
 return jsonResponse({ error: cleanText(error?.message || "Report generation failed.", 300), ...(status === 429 ? { retry_after_seconds: 300 } : {}) }, status, env);
 } finally { ctx.waitUntil(gateCall(env, "/release", { permitId, username })); }
+};
+// The one error boundary. A gate call that throws (a Durable Object reset by a deploy, an
+// overload) would otherwise leave fetch() uncaught, and Cloudflare would answer with an error
+// page without CORS, which the page can only read as "Failed to fetch". `await`, so a handler's
+// rejected promise is caught too. Only the path and the error's name are logged, never a token
+// or a body (a source image's path carries its token). A CPU kill (1102) cannot be caught here.
+try {
+return await route();
+} catch (error) {
+console.error("Request failed", url.pathname.startsWith("/source-image/") ? "/source-image/" : cleanText(url.pathname, 100), cleanText(error?.name, 40));
+return jsonResponse({ error: "The service is briefly unavailable. Please retry.", retryable: true }, 503, env);
+}
 });
 },
 async scheduled(controller, env, ctx) {

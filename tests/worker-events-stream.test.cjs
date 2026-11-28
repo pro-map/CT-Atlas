@@ -351,28 +351,24 @@ async function reportRoute(gateAnswers,file,extra={}){
  }finally{globalThis.fetch=realFetch;}
 }
 const SESSION={username:'analyst'};
+// The selection the page builds from the events database it loaded and sends with the request.
+async function pageSelection(){
+ const {reportSelection}=await import(pathToFileURL(path.resolve('cloudflare-worker/report-selection.js')).href);
+ return reportSelection(JSON.parse(liteBytes.toString('utf8')),{region:'GLOBAL',topic:'ALL',actorGroup:'ALL',periodDays:180,compare:true});
+}
 
 test('a report refused at the gate never parses the database',async()=>{
- const {response,gate,reads}=await reportRoute({'/session-get':SESSION,'/acquire':{status:429,error:'Four reports are already being generated.'}},liteBytes);
+ const {response,gate,reads}=await reportRoute({'/session-get':SESSION,'/acquire':{status:429,error:'Four reports are already being generated.'}},liteBytes,{selection:await pageSelection()});
  assert.equal(response.status,429);
  assert.deepEqual(reads,[]);
  assert.deepEqual(gate.map(call=>call.name),['/session-get','/acquire']);
-});
-
-test('a database that cannot be read answers 503, records the failure and gives the permit back',async()=>{
- const {response,gate,reads}=await reportRoute({'/session-get':SESSION,'/acquire':{permit_id:'permit',log_id:'log'}},null);
- assert.equal(response.status,503);
- assert.deepEqual(await response.json(),{error:'Unable to read current events database.'});
- assert.deepEqual(reads,[REPORT_ENV.EVENTS_LITE_URL,REPORT_ENV.EVENTS_URL]);
- assert.deepEqual(gate.map(call=>call.name).sort(),['/acquire','/release','/session-get','/usage-log-update']);
- assert.equal(gate.find(call=>call.name==='/usage-log-update').payload.log_update.outcome,'failed');
 });
 
 test('a cached report is served after the gate, on the key of the database version and the selection',async()=>{
  const {sha256,REPORT_GENERATOR_VERSION,COVERAGE_NOTE}=await import(pathToFileURL(path.resolve('cloudflare-worker/shared.js')).href);
  const {reportSelection,acceptReportSelection}=await import(pathToFileURL(path.resolve('cloudflare-worker/report-selection.js')).href);
  const {response,gate}=await reportRoute({'/session-get':SESSION,'/acquire':{permit_id:'permit'},
-  '/cache-get':{hit:true,report:{title:'Cached'}}},liteBytes);
+  '/cache-get':{hit:true,report:{title:'Cached'}}},liteBytes,{selection:await pageSelection()});
  assert.equal(response.status,200);
  assert.deepEqual(await response.json(),{title:'Cached',cached:true});
  assert.deepEqual(gate.map(call=>call.name),['/session-get','/acquire','/cache-get','/commit-report','/usage-increment','/release']);
@@ -396,6 +392,7 @@ test('a report sent with its selection never reads the events database',async()=
  assert.equal(unreadable.response.status,400);
  assert.match((await unreadable.response.json()).error,/selection could not be read/);
  assert.deepEqual(unreadable.reads,[]);
+ assert.equal(unreadable.gate.find(call=>call.name==='/usage-log-update')?.payload.log_update.outcome,'failed','the admin history records the failure');
  assert.ok(unreadable.gate.some(call=>call.name==='/release'),'the permit is given back');
 });
 
@@ -467,14 +464,6 @@ function heldDuringWaits(file,route){
  assert.equal(run.status,0,run.stderr.slice(-600));
  return JSON.parse(run.stdout.trim().split('\n').pop());
 }
-
-test('a report holds no parsed record while it waits for the model',()=>{
- const file=path.join(dir,'events-lite.json');
- const {status,records,waits}=heldDuringWaits(file,'/report');
- assert.equal(status,200);
- assert.ok(records>1000,`${records} records watched`);
- assert.deepEqual(waits,[{on:'model',held:0}]);
-});
 
 test('Deep Search holds no parsed record while it searches and waits for the model',()=>{
  const file=path.join(dir,'events-lite.json');

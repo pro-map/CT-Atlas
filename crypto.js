@@ -155,7 +155,10 @@ async function verifySession(){
   if(!user()||!token()){redirectToLogin();return false;}
   try{
     const response=await fetch(API_BASE+"/session-check",{headers:sessionHeaders(),cache:"no-store"});
-    if(!response.ok){redirectToLogin();return false;}
+    // Only the Worker's own refusal ends a session, as on the map and the hub. An outage (a 503,
+    // a proxy's error page) keeps the session and says so.
+    if(response.status===401||response.status===403){redirectToLogin();return false;}
+    if(!response.ok){setStatus("Session check unavailable. Reload the page in a minute.","error");return false;}
     return true;
   }catch(_){
     setStatus("Unable to verify the CT Atlas session. Check the API connection.","error");
