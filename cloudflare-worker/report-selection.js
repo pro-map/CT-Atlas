@@ -23,9 +23,11 @@ import {
   MAX_EVENTS_PREVIOUS
 } from "./shared.js";
 // The page imports this file and, through it, shared.js without a cache version (the Worker's
-// bundler cannot resolve one): a browser can hold the previous shared.js for ten minutes after
-// a deploy. Import only names shared.js has long exported; the Worker passes in anything newer
-// (the coverage note below).
+// bundler cannot resolve one). An open tab keeps the shared.js it loaded first until it is
+// reloaded, often for a whole working day, and a new tab can get the previous one from the
+// browser cache for ten minutes after a deploy. Import only names shared.js has long exported
+// (tests/report-late-arrivals.test.cjs lists them): the Worker passes in anything newer (the
+// coverage note below), and a newer rule is written out here (the period rule below).
 
 const DAY_MS = 86400000;
 const MAX_CATEGORIES = 16;
@@ -47,20 +49,39 @@ function reportSelection(db, { region, topic, actorGroup, periodDays, compare },
   // Held reports await a second outlet: the map, the counts and reports all leave them out.
   const matching = allEvents.filter(e => e.held_for_corroboration !== true && matchesRegion(e, region)
     && matchesTopic(e, topic) && matchesGroup(e, actorGroup));
+  // A record is in a period when its article date or the time it reached CT Atlas
+  // (added_at) falls in it. This is the rule of the map and the Database list
+  // (matchesDatabaseFilters in shared.js), written out here: see the note on imports
+  // above. So a report counts an incident whose article is older than the period, as
+  // the list on the same filters does. A record in the current period is never also in
+  // the previous one. A date in the future, or one that cannot be read, never counts.
+  const inside = (date, start, end) => Boolean(date) && !Number.isNaN(date.getTime())
+    && date.getTime() >= start.getTime() && date.getTime() <= end.getTime();
   const current = [], previous = [];
+  // A record that only its arrival places in its period goes to the model with its
+  // added_at: its article date alone falls outside the period it is listed in.
+  const arrivals = new Map();
   for (const event of matching) {
-    const dt = parseEventDate(event);
-    if (!dt) continue;
-    if (dt >= currentStart && dt <= now) current.push(event);
-    else if (compare && dt >= previousStart && dt < currentStart) previous.push(event);
+    const article = parseEventDate(event);
+    const added = event.added_at ? new Date(event.added_at) : null;
+    const place = (list, start, end) => {
+      const byArticle = inside(article, start, end);
+      if (!byArticle && !inside(added, start, end)) return false;
+      list.push(event);
+      if (!byArticle) arrivals.set(event, added.toISOString());
+      return true;
+    };
+    if (!place(current, currentStart, now) && compare) place(previous, previousStart, currentStart);
   }
   current.sort((a, b) => priority(b) - priority(a));
   previous.sort((a, b) => priority(b) - priority(a));
+  const send = event => arrivals.has(event)
+    ? { ...compactEvent(event), added_at: arrivals.get(event) } : compactEvent(event);
   const currentEvents = current.slice(0, MAX_EVENTS_CURRENT);
   return {
     database_version: databaseVersion,
-    current_events: currentEvents.map(compactEvent),
-    previous_events: compare ? previous.slice(0, MAX_EVENTS_PREVIOUS).map(compactEvent) : [],
+    current_events: currentEvents.map(send),
+    previous_events: compare ? previous.slice(0, MAX_EVENTS_PREVIOUS).map(send) : [],
     current_stats: stats(current),
     previous_stats: stats(previous),
     // The original-language headlines, for story matching against the archive only.
@@ -73,10 +94,13 @@ function count(value) {
   return Number.isFinite(number) && number >= 0 ? Math.min(Math.floor(number), 1e7) : 0;
 }
 
-// Exactly compactEvent's fields, capped the same way.
+// Exactly the fields reportSelection sends, capped the same way: compactEvent's, and the
+// added_at of a record that only its arrival places in its period. A page opened before
+// added_at was sent sends none, and its selection comes out as it went in.
 function cleanEvent(event) {
   const value = event && typeof event === "object" ? event : {};
   const date = Date.parse(String(value.date || ""));
+  const addedAt = Date.parse(String(value.added_at || ""));
   const relevance = Number(value.relevance);
   return {
     id: cleanText(value.id, 120),
@@ -99,7 +123,8 @@ function cleanEvent(event) {
     source: cleanText(value.source, 140),
     url: cleanText(value.url, 1200),
     source_count: Math.max(1, count(value.source_count) || 1),
-    relevance: Number.isFinite(relevance) ? Math.max(0, Math.min(100, relevance)) : 0
+    relevance: Number.isFinite(relevance) ? Math.max(0, Math.min(100, relevance)) : 0,
+    ...(Number.isFinite(addedAt) ? { added_at: new Date(addedAt).toISOString() } : {})
   };
 }
 
