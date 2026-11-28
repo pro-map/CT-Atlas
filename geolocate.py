@@ -82,9 +82,13 @@ GEMINI_RESCUE_BILLING_VERIFIED = os.getenv(
 ).strip().lower() in {"true", "1", "yes"}
 GEMINI_RESCUE_MODEL = GEMINI_RESCUE_MODELS[0] if GEMINI_RESCUE_MODELS else None
 
-# The primary's first 5xx or timeout moves the run to this model, as the
-# article selection does. Off when no model is set. Its requests count against
-# AI_GEO_MAX_CALLS_PER_RUN, so a run can never send more than that in total.
+# The primary's first 5xx or timeout moves the batch to this model, and the
+# run stays on it while it answers. The article selection detours one request
+# at a time instead; here each further try of a failing primary would count
+# toward the failed-request cap. A batch this model leaves unanswered sends the
+# next one back to the primary. Off when no model is set. Its requests count
+# against AI_GEO_MAX_CALLS_PER_RUN, so a run can never send more than that in
+# total.
 GEMINI_FALLBACK_MODEL = os.getenv(
     "GEMINI_GEO_FALLBACK_MODEL", ""
 ).strip()
@@ -1608,9 +1612,11 @@ def process_batch_with_fallback(
     Returns (results, model for the next batch). results is None when the
     failure leaves this batch to a later run. With a fallback set, the
     primary's first 5xx or timeout moves the batch to it, and the fallback
-    gets MODEL_ATTEMPTS requests of its own. A failed primary keeps the rest
-    of the run on the fallback: each further try of it would spend a request
-    of the run's cap.
+    gets MODEL_ATTEMPTS requests of its own. The run stays on the fallback
+    while it answers: each further try of a failing primary would count
+    toward the failed-request cap. A batch left unanswered sends the next
+    one to the primary, so a fallback that is down as well cannot end a run
+    the primary could finish.
 
     later_batches is the number of batches still to come in this run: no
     retry, fallback request or split half takes the request kept for each
@@ -1646,7 +1652,7 @@ def process_batch_with_fallback(
             f"   {error}"
         )
 
-        return None, model
+        return None, GEMINI_MODEL
 
     except GeminiTransientError as error:
         print(
@@ -1654,10 +1660,11 @@ def process_batch_with_fallback(
         )
 
         if not can_fall_back:
-            return None, model
+            return None, GEMINI_MODEL
 
-    # The failed primary is not tried again in this run, even when the
-    # reserve leaves this batch without a fallback request.
+    # The primary has failed this batch and the fallback has not: the next
+    # batch goes to the fallback, even when the reserve leaves this batch
+    # without a fallback request.
     if batch_requests.reserve_reached():
         print(
             f"   {batch_requests.reserve_error()}"
@@ -1688,7 +1695,7 @@ def process_batch_with_fallback(
             f"   {error}"
         )
 
-        return None, GEMINI_FALLBACK_MODEL
+        return None, GEMINI_MODEL
 
     except GeminiTransientError as error:
         print(
@@ -1696,7 +1703,7 @@ def process_batch_with_fallback(
             f"unavailable: {error}"
         )
 
-        return None, GEMINI_FALLBACK_MODEL
+        return None, GEMINI_MODEL
 
 
 # ============================================================

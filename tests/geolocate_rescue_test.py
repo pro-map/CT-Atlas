@@ -437,15 +437,27 @@ class TemporaryFailureTests(unittest.TestCase):
 
     def test_both_models_down_stop_at_the_failure_cap(self):
         saved, sent = self.run_main(self.events(4), failing=lambda model, n: True)
-        # The first batch: one primary and two fallback requests; the second
-        # batch's second failure is the fifth, and the run stops there.
-        self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 4)
+        # The first batch: one primary and two fallback requests. The second
+        # batch goes back to the primary, then to the fallback, whose failure
+        # is the fifth: the run stops there.
+        self.assertEqual(sent, [self.PRIMARY, self.FALLBACK, self.FALLBACK, self.PRIMARY, self.FALLBACK])
         self.assertEqual(len(sent), geolocate.MAX_FAILED_REQUESTS_PER_RUN)
         self.assertIn("Gemini failed-request cap for this run reached.", self.output)
         # Every failed request has its log line, the last one included.
         self.assertEqual(self.output.count("Gemini temporary HTTP 503 on"), 5)
-        self.assertIn(f"HTTP 503 on {self.FALLBACK}; attempt 2/2; failed-request cap reached", self.output)
+        self.assertIn(f"HTTP 503 on {self.FALLBACK}; attempt 1/2; failed-request cap reached", self.output)
         self.assertTrue(all(event["ai_geo_complete"] is False for event in saved.values()))
+
+    def test_a_fallback_that_fails_sends_the_next_batch_to_the_primary(self):
+        # One 503 on the primary, and the fallback is down as well: the run
+        # does not stay on the fallback until the failure cap.
+        saved, sent = self.run_main(self.events(7),
+                                    failing=lambda model, n: n == 1 or model == self.FALLBACK)
+        self.assertEqual(sent, [self.PRIMARY, self.FALLBACK, self.FALLBACK] + [self.PRIMARY] * 6)
+        self.assertIs(saved["new0"]["ai_geo_complete"], False, "it stays pending for the next run")
+        for n in range(1, 7):
+            self.assertIs(saved[f"new{n}"]["ai_geo_complete"], True)
+            self.assertEqual(saved[f"new{n}"]["ai_geo_model"], self.PRIMARY)
 
     def test_with_six_batches_and_twelve_requests_every_batch_gets_one(self):
         # A batch that keeps coming back incomplete is split again and again:
@@ -465,10 +477,9 @@ class TemporaryFailureTests(unittest.TestCase):
     def test_a_fallback_retry_leaves_a_request_for_every_later_batch(self):
         # Eleven batches and twelve requests: after the primary's 503, the
         # fallback's own 503 is not retried, as that would take the last
-        # batch's request.
-        saved, sent = self.run_main(self.events(11),
-                                    failing=lambda model, n: model == self.PRIMARY or n == 2)
-        self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 11)
+        # batch's request. The next batch goes back to the primary.
+        saved, sent = self.run_main(self.events(11), failing=lambda model, n: n <= 2)
+        self.assertEqual(sent, [self.PRIMARY, self.FALLBACK] + [self.PRIMARY] * 10)
         self.assertEqual(self.requested[2:], [[f"new{n}"] for n in range(1, 11)])
         self.assertIn("No other request for this batch: the run has 10 request(s) left "
                       "for the 10 batch(es) after it.", self.output)
