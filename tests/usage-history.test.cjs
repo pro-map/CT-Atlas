@@ -175,6 +175,24 @@ test("a report request keeps its filters and then its outcome; nobody else can c
   assert.equal(rows[0].question, "Who claimed the Diffa attack?");
 });
 
+test("a report or search the daily AI allowance refused keeps the outcome capped in its history row", async () => {
+  const h = await harness();
+  const report = await h.call("/acquire", { username: "group-i-1", kind: "report_generator", details: { region: "GLOBAL", topic: "ALL", period_days: 7 } });
+  assert.equal(report.status, 200);
+  const updated = await h.call("/usage-log-update", { username: "group-i-1", log_update: { id: report.body.log_id, outcome: "capped" } });
+  assert.equal(updated.body.updated, true);
+  assert.equal((await h.history("group-i-1", "report_generator_requests")).body.rows[0].outcome, "capped");
+  await h.call("/release", { permitId: report.body.permit_id, username: "group-i-1" });
+
+  // The admin is capped too, through the same allowance.
+  const search = await h.call("/acquire", { username: "admin", kind: "deep_search", details: { question: "Who claimed the invented attack?", region: "GLOBAL" } });
+  assert.equal(search.status, 200);
+  assert.equal((await h.call("/usage-log-update", { username: "admin", log_update: { id: search.body.log_id, outcome: "capped" } })).body.updated, true);
+  const row = (await h.history("admin", "deep_search_requests")).body.rows[0];
+  assert.equal(row.outcome, "capped");
+  assert.equal(row.question, "Who claimed the invented attack?");
+});
+
 test("periods follow the counters' Paris days and rows older than 90 days are purged", async () => {
   const h = await harness();
   const now = Date.now();

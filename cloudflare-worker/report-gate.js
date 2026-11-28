@@ -91,7 +91,8 @@ const USAGE_LOG_UPDATES = Object.freeze({
   report_generator: ["outcome", "title"],
   deep_search: ["outcome", "title", "period"]
 });
-const USAGE_LOG_OUTCOMES = new Set(["cached", "generated", "no_events", "failed"]);
+// "capped": refused by the shared daily AI allowance (/gemini-claim) before any model request.
+const USAGE_LOG_OUTCOMES = new Set(["cached", "generated", "no_events", "failed", "capped"]);
 // Admin counter (or workspace tab) -> the logged features that explain it.
 const USAGE_HISTORY_METRICS = Object.freeze({
   report_requests: ["report_generator", "deep_search"],
@@ -410,7 +411,78 @@ async function recordUnreportedRun(storage, env, pending, now) {
   return recorded;
 }
 
+// ---- The interactive features' shared daily Gemini allowance -----------------------------
+// Every model request the Worker sends for a Situation Report, Custom Intelligence or the AI
+// exchange attribution is counted here first (/gemini-claim), for every account, admin included.
+// One record per Pacific day: Google's free quota resets at midnight in Los Angeles (09:00
+// Paris, 08:00 in the weeks between the two clock changes). The record holds no account and no
+// question. The defaults leave the map's collection its share of each model's free quota
+// (tests/workflow_hygiene_test.py checks the sums); GEMINI_INTERACTIVE_DAILY_CAPS can only lower them.
+const GEMINI_BUDGET_PREFIX = "gemini-budget:";
+const GEMINI_BUDGET_KEEP_MS = 7 * 24 * 60 * 60 * 1000;
+const DEFAULT_INTERACTIVE_GEMINI_CAPS = Object.freeze({ "gemini-3.5-flash-lite": 50, "gemini-3.6-flash": 18, "gemini-3.1-flash-lite": 45 });
+const GEMINI_BUDGET_FEATURES = new Set(["report", "deep_search_plan", "deep_search_report", "crypto_attribution"]);
+const GEMINI_BUDGET_MAX_UNCAPPED = 8;
+let pacificDateFormat, parisClockFormat;
+
+function pacificDayKey(ms) {
+  pacificDateFormat ||= new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" });
+  const parts = Object.fromEntries(pacificDateFormat.formatToParts(new Date(ms)).map(part => [part.type, part.value]));
+  return `${parts.year}-${parts.month}-${parts.day}`;
+}
+
+// The next midnight in Los Angeles: 07:00 UTC under PDT, 08:00 UTC under PST, on the calendar
+// date after the Pacific one, whichever of the two already falls on the next Pacific date.
+function nextPacificMidnight(ms) {
+  const day = pacificDayKey(ms);
+  const [year, month, date] = day.split("-").map(Number);
+  for (const hour of [7, 8]) {
+    const candidate = Date.UTC(year, month - 1, date + 1, hour);
+    if (pacificDayKey(candidate) !== day) return candidate;
+  }
+  return Date.UTC(year, month - 1, date + 1, 8);
+}
+
+// The caps in force: the code's defaults, each lowered (never raised) by the Worker variable
+// GEMINI_INTERACTIVE_DAILY_CAPS, a JSON object {"<model>": <requests>} as a string or a JSON variable.
+function interactiveGeminiCaps(env) {
+  const caps = { ...DEFAULT_INTERACTIVE_GEMINI_CAPS };
+  const raw = env?.GEMINI_INTERACTIVE_DAILY_CAPS;
+  if (raw === undefined || raw === null || (typeof raw === "string" && !raw.trim())) {
+    return { caps, source: "default", ignored: [] };
+  }
+  let overrides = raw;
+  if (typeof raw === "string") {
+    try { overrides = JSON.parse(raw); } catch { overrides = null; }
+  }
+  if (!overrides || typeof overrides !== "object" || Array.isArray(overrides)) {
+    return { caps, source: "default (GEMINI_INTERACTIVE_DAILY_CAPS unreadable)", ignored: [] };
+  }
+  const ignored = [];
+  for (const [name, value] of Object.entries(overrides).slice(0, 16)) {
+    const model = cleanText(name, 64);
+    const ceiling = DEFAULT_INTERACTIVE_GEMINI_CAPS[model];
+    const requests = typeof value === "number" || (typeof value === "string" && value.trim())
+      ? Math.floor(Number(value)) : NaN;
+    if (!Object.hasOwn(DEFAULT_INTERACTIVE_GEMINI_CAPS, model)) ignored.push(`${model}: no cap in the code`);
+    else if (!Number.isFinite(requests) || requests < 0) ignored.push(`${model}: not a number of requests`);
+    else {
+      if (requests > ceiling) ignored.push(`${model}: ${requests} is above the code's ${ceiling}`);
+      caps[model] = Math.min(requests, ceiling);
+    }
+  }
+  return { caps, source: "GEMINI_INTERACTIVE_DAILY_CAPS", ignored };
+}
+
+// "count" (trimmed, any case) counts without refusing; any other value, "off" included, enforces.
+function interactiveGeminiCapMode(env) {
+  return String(env?.GEMINI_INTERACTIVE_CAP_MODE ?? "").trim().toLowerCase() === "count" ? "count" : "enforce";
+}
+
 export class ReportGate {
+  // The allowance's pure helpers, for the tests: this file keeps its single export.
+  static geminiBudget = Object.freeze({ DEFAULT_INTERACTIVE_GEMINI_CAPS, pacificDayKey, nextPacificMidnight, interactiveGeminiCaps, interactiveGeminiCapMode });
+
   constructor(state, env) {
     this.state = state;
     this.env = env;
@@ -497,7 +569,7 @@ export class ReportGate {
       track(now + 3600000);
     }
 
-    for (const prefix of ["cache:", "source-image-token:", "session:", "crypto-provider-label:"]) {
+    for (const prefix of ["cache:", "source-image-token:", "session:", "crypto-provider-label:", GEMINI_BUDGET_PREFIX]) {
       let startAfter = "";
       for (let page = 0; page < 100; page++) {
         const options = { prefix, limit: 500 };
@@ -891,6 +963,91 @@ export class ReportGate {
       generated_at: new Date().toISOString(),
       summary,
       users: rows.map(withAdminDisplayName)
+    };
+  }
+
+  // POST /gemini-claim {candidates, feature, need}: one model request of an interactive feature,
+  // counted before the Worker sends it. Read, decide, write: nothing but storage is awaited in
+  // between, so the input gate keeps two claims from interleaving.
+  async geminiClaim(body, now) {
+    const candidates = [...new Set((Array.isArray(body?.candidates) ? body.candidates : []).map(model => cleanText(model, 64)))]
+      .filter(model => /^[a-z0-9][a-z0-9.-]*$/.test(model)).slice(0, 4);
+    if (!candidates.length) return Response.json({ error: "No model to count." }, { status: 400 });
+    const feature = GEMINI_BUDGET_FEATURES.has(body?.feature) ? body.feature : "other";
+    const need = Math.min(4, Math.max(1, Math.trunc(Number(body?.need)) || 1));
+    const { caps } = interactiveGeminiCaps(this.env);
+    const enforce = interactiveGeminiCapMode(this.env) === "enforce";
+    const day = pacificDayKey(now);
+    const resetsAt = nextPacificMidnight(now);
+    const key = GEMINI_BUDGET_PREFIX + day;
+    const stored = await this.state.storage.get(key);
+    const record = { pacific_day: day, models: {}, features: {}, refused: {}, capped_at: {}, uncapped: [], ...(stored || {}) };
+    const capOf = model => (Object.hasOwn(caps, model) ? caps[model] : null);
+    const left = model => Math.max(0, (capOf(model) ?? 0) - (record.models[model] || 0));
+    for (const model of candidates) {
+      if (capOf(model) === null && !record.uncapped.includes(model) && record.uncapped.length < GEMINI_BUDGET_MAX_UNCAPPED) {
+        record.uncapped.push(model);
+      }
+    }
+    const headroom = candidates.reduce((sum, model) => sum + left(model), 0);
+    let model = headroom >= need ? candidates.find(candidate => left(candidate) > 0) : null;
+    // Counting only (GEMINI_INTERACTIVE_CAP_MODE=count): nothing is refused, everything is counted.
+    if (!model && !enforce) model = candidates.find(candidate => left(candidate) > 0) || candidates[0];
+    record.updated_at = new Date(now).toISOString();
+    record.expires_at = resetsAt + GEMINI_BUDGET_KEEP_MS;
+    if (model) {
+      record.models[model] = (record.models[model] || 0) + 1;
+      record.features[feature] = (record.features[feature] || 0) + 1;
+      if (record.models[model] === capOf(model)) {
+        record.capped_at[model] = record.updated_at;
+        console.log("Interactive Gemini cap reached", model, day);
+      }
+    } else {
+      record.refused[feature] = (record.refused[feature] || 0) + 1;
+    }
+    await this.state.storage.put(key, record);
+    if (!stored) await this.scheduleExpiry(record.expires_at);
+    if (model) return Response.json({ ok: true, model, used: record.models[model], cap: capOf(model), pacific_day: day });
+    const reason = candidates.some(candidate => (capOf(candidate) ?? 0) > 0) ? "used_up"
+      : candidates.some(candidate => capOf(candidate) === null) ? "not_configured" : "switched_off";
+    return Response.json({
+      capped: true, reason, pacific_day: day, resets_at: new Date(resetsAt).toISOString(),
+      ...(reason === "not_configured" ? { models: candidates.filter(candidate => capOf(candidate) === null) } : {})
+    }, { status: 429 });
+  }
+
+  // The admin panel's AI ALLOWANCE block, through /usage-stats: today and the six days before.
+  async geminiBudgetView(now) {
+    const { caps, source, ignored } = interactiveGeminiCaps(this.env);
+    const day = pacificDayKey(now);
+    const resetsAt = nextPacificMidnight(now);
+    const [year, month, date] = day.split("-").map(Number);
+    // Calendar dates, not 24-hour steps: a Pacific day lasts 23 or 25 hours twice a year.
+    const days = Array.from({ length: 7 }, (_, back) => new Date(Date.UTC(year, month - 1, date - back)).toISOString().slice(0, 10));
+    const stored = await this.state.storage.get(days.map(value => GEMINI_BUDGET_PREFIX + value));
+    const recordOf = value => stored.get(GEMINI_BUDGET_PREFIX + value) || {};
+    const today = recordOf(day);
+    const capOf = model => (Object.hasOwn(caps, model) ? caps[model] : null);
+    parisClockFormat ||= new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+    return {
+      version: 1,
+      mode: interactiveGeminiCapMode(this.env),
+      caps_source: source,
+      caps_ignored: ignored,
+      day_basis: "America/Los_Angeles",
+      pacific_day: day,
+      resets_at: new Date(resetsAt).toISOString(),
+      resets_paris: parisClockFormat.format(new Date(resetsAt)),
+      switched_off: Object.values(caps).every(cap => cap === 0),
+      models: [...new Set([...Object.keys(caps), ...Object.keys(today.models || {})])].map(model => {
+        const used = today.models?.[model] || 0;
+        const cap = capOf(model);
+        return { model, used, cap, left: cap === null ? 0 : Math.max(0, cap - used), capped_at: today.capped_at?.[model] || null };
+      }),
+      features: today.features || {},
+      refused: today.refused || {},
+      uncapped: today.uncapped || [],
+      history: days.slice(1).map(value => ({ pacific_day: value, used: recordOf(value).models || {}, refused: recordOf(value).refused || {} }))
     };
   }
 
@@ -1711,7 +1868,8 @@ export class ReportGate {
         return Response.json({ error: "Unsupported period." }, { status: 400 });
       }
 
-      return Response.json(await this.usageStats(period));
+      // The daily AI allowance comes along, the same for every period (it runs on the Pacific day).
+      return Response.json({ ...(await this.usageStats(period)), gemini_budget: await this.geminiBudgetView(now) });
     }
 
 
@@ -1803,6 +1961,8 @@ export class ReportGate {
       });
       return Response.json({ ok: true, reservation_id: reservationId });
     }
+
+    if (url.pathname === "/gemini-claim") return this.geminiClaim(body, now);
 
     if (url.pathname !== "/acquire") {
       return new Response("Not found", { status: 404 });
