@@ -44,6 +44,8 @@ const EVENTS=[
   record('future-only',{published:ago(-3*HOUR)}),
   record('edge-article',{published:ago(DAY)}),
   record('edge-arrival',{published:ago(4*DAY),added_at:ago(DAY)}),
+  record('arrived-now',{published:ago(3*DAY),added_at:NOW.toISOString()}),
+  record('event-dated',{event_date:ago(5*HOUR)}),
   record('held-late',{published:ago(2*DAY),added_at:ago(HOUR)},{held_for_corroboration:true}),
   record('held-fresh',{published:ago(2*HOUR)},{held_for_corroboration:true}),
   record('raid-late',{published:ago(3*DAY),added_at:ago(5*HOUR)},raid),
@@ -97,6 +99,8 @@ test('a late arrival is current in the period it reached CT Atlas, and counted o
   assert.ok(current.includes('undated')&&current.includes('no-article-date'),'without a readable article date, its arrival decides');
   assert.ok(current.includes('future-article'),'an article dated ahead of now, added an hour ago');
   assert.ok(current.includes('edge-article')&&current.includes('edge-arrival'),'the start of the period is in it');
+  assert.ok(current.includes('arrived-now'),'and so is its end');
+  assert.ok(current.includes('event-dated'),'an article date in another field than published');
   assert.ok(previous.includes('arrived-yesterday'),'an older article added yesterday is in the previous period');
   assert.ok(previous.includes('yesterday')&&previous.includes('yesterday-late')&&previous.includes('day-before'));
   for(const id of ['future-arrival','unreadable-arrival','future-only','held-late','held-fresh','ancient']){
