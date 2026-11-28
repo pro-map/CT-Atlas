@@ -524,6 +524,20 @@ class TemporaryFailureTests(unittest.TestCase):
         for n in range(1, 11):
             self.assertIs(saved[f"new{n}"]["ai_geo_complete"], True)
 
+    def test_the_first_fallback_request_goes_whatever_the_reserve(self):
+        # A catch-up run: thirteen batches and twelve requests. After the
+        # primary's 503 the first batch still gets its fallback request, and
+        # the last batches wait, as they would have without the 503.
+        saved, sent = self.run_main(self.events(13), failing=lambda model, n: n == 1)
+        self.assertEqual(sent, [self.PRIMARY] + [self.FALLBACK] * 11)
+        self.assertNotIn("No other request for this batch", self.output)
+        self.assertIn("Gemini request cap for this run reached.", self.output)
+        self.assertEqual(saved["new0"]["ai_geo_model"], self.FALLBACK)
+        for n in range(11):
+            self.assertIs(saved[f"new{n}"]["ai_geo_complete"], True)
+        for key in ("new11", "new12"):
+            self.assertIs(saved[key]["ai_geo_complete"], False, "it stays pending for the next run")
+
     def test_a_refresh_keeps_no_request_from_a_new_event(self):
         # The refresh's eleven events keep their AI points meanwhile: their
         # batches do not take the new event's fallback request.

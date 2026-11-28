@@ -956,10 +956,11 @@ class BatchRequests:
     """
     The requests one primary batch has sent.
 
-    Its first request always goes, within the run's cap. Any other one (a
-    retry, the fallback, a split half) goes only while it leaves a request
-    for each batch still to come, so one failing batch can no longer leave
-    the batches after it without a single request.
+    Its first request always goes, within the run's caps, and so does its
+    first one on the fallback after the primary failed it. Any other one (a
+    retry, a split half) goes only while it leaves a request for each batch
+    still to come, so one failing batch can no longer leave the batches
+    after it without a single request.
     """
 
     def __init__(
@@ -968,12 +969,21 @@ class BatchRequests:
     ):
         self.later_batches = later_batches
         self.sent = 0
+        # Its requests up to this count go whatever the reserve.
+        self.free = 1
+
+    def allow_next(
+        self,
+    ):
+        """The next request goes whatever the reserve."""
+
+        self.free = self.sent + 1
 
     def reserve_reached(
         self,
     ):
         return (
-            self.sent > 0
+            self.sent >= self.free
             and
             self.later_batches > 0
             and
@@ -1242,9 +1252,10 @@ def call_gemini_batch(
         if GEMINI_FAILED_REQUESTS >= MAX_FAILED_REQUESTS_PER_RUN:
             raise failure_cap_error()
 
-        # Any request after the batch's first leaves one for each later
-        # batch. A retry is checked after its wait: after a 429, the next
-        # batch then does not meet the same per-minute limit at once.
+        # Any request but the batch's first, and its first on the fallback,
+        # leaves one for each later batch (BatchRequests). A retry is
+        # checked after its wait: after a 429, the next batch then does not
+        # meet the same per-minute limit at once.
         if (
             batch_requests is not None
             and
@@ -1643,8 +1654,8 @@ def process_batch_with_fallback(
     again in this run, and the batch waits for a later run.
 
     later_batches is the number of batches still to come in this run: no
-    retry, fallback request or split half takes the request kept for each
-    of them (BatchRequests).
+    retry or split half takes the request kept for each of them
+    (BatchRequests).
     """
 
     can_fall_back = bool(
@@ -1702,19 +1713,16 @@ def process_batch_with_fallback(
         if not can_fall_back:
             return None, GEMINI_MODEL
 
-    # The primary has failed this batch and the fallback has not: the next
-    # batch goes to the fallback, even when the reserve leaves this batch
-    # without a fallback request.
-    if batch_requests.reserve_reached():
-        print(
-            f"   {batch_requests.reserve_error()}"
-        )
-
-        return None, GEMINI_FALLBACK_MODEL
-
     print(
         f"   Trying this batch on {GEMINI_FALLBACK_MODEL}."
     )
+
+    # The failover is not a retry of the primary: it goes whatever the
+    # reserve. If the fallback answers, the run answers as many batches
+    # either way, and the batch that waits is the last one instead of this
+    # one, which holds newer arrivals. Its retries and split halves keep
+    # the reserve.
+    batch_requests.allow_next()
 
     try:
         return (
