@@ -17,6 +17,15 @@
     try { map = new URLSearchParams(location.search).get("workspace") === "map"; } catch (error) {}
     window.ctAtlasRoute = map ? "map" : token ? "hub" : "login";
     if (window.ctAtlasRoute === "hub") location.replace("main.html");
+    // The back/forward cache brings a page back as it was left, without this script.
+    // A login page that comes back once the tab is signed in goes to the hub as well:
+    // it loaded no map, and nothing would load one.
+    window.addEventListener("pageshow", function (event) {
+        if (!event.persisted || window.ctAtlasRoute === "map") return;
+        var signedIn = "";
+        try { signedIn = sessionStorage.getItem("ct_map_session_token") || ""; } catch (error) {}
+        if (signedIn) location.replace("main.html");
+    });
 })();
 </script>
 <style>html{background:#0d1620}.ct-page-loading{display:none}html.ct-loading .ct-page-loading{position:fixed;inset:0;z-index:2147483646;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#0d1620;color:#edf3f6;font:11px Arial,sans-serif;letter-spacing:.24em}</style>
@@ -5026,11 +5035,20 @@ Visible rate
             sessionStorage.setItem(TOKEN_KEY, String(payload.session_token));
             sessionStorage.setItem(TOKEN_EXPIRY_KEY, String(payload.expires_at || ""));
             passwordInput.value = "";
+            if (window.ctAtlasRoute !== "map") {
+                // Off the map route the hub comes next. This page loaded no map, so it
+                // stays behind the access screen and leaves the history. Kept in it,
+                // Back from the hub brought it out of the back/forward cache unlocked
+                // and empty, with nothing to load the map.
+                sessionStorage.setItem(SESSION_KEY, "yes");
+                sessionStorage.setItem(SESSION_USER_KEY, String(payload.username || username).trim().toLowerCase());
+                error.textContent = "Opening CT Atlas…";
+                window.location.replace("main.html");
+                return;
+            }
             error.textContent = "";
-            unlock(payload.username || username);
             // The map route loaded the map behind the login: it is on screen now.
-            // From anywhere else the hub comes next.
-            if (window.ctAtlasRoute !== "map") window.location.href = "main.html";
+            unlock(payload.username || username);
         } catch (loginError) {
             console.error(loginError);
             error.textContent = loginError?.message || "Authentication unavailable. Please retry.";
