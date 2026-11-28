@@ -49,6 +49,20 @@ database_id = "7c00bac7-05b6-443c-a305-c2bd9352c857"
 # AUTH_USERS_EXTRA_JSON is an optional secret, same format, for accounts added later
 # (tools/make_auth_users.py); it never overrides an AUTH_USERS_JSON password.
 
+# Daily AI allowance (report-gate.js, gemini-budget.js): every Gemini request of Situation
+# Reports, Custom Intelligence and the AI exchange attribution, retries included, counts against
+# one cap per model a Pacific day, shared by every account, admin included. The caps live in the
+# code (DEFAULT_INTERACTIVE_GEMINI_CAPS: gemini-3.5-flash-lite 50, gemini-3.6-flash 18,
+# gemini-3.1-flash-lite 45), so the map's collection keeps its share of each model's free quota
+# (tests/workflow_hygiene_test.py). Two optional variables, set in the Cloudflare dashboard only,
+# never under [vars] here: the deploy runs wrangler deploy --keep-vars, which keeps a dashboard
+# value only while this file does not define its name. Each change deploys a new Worker version.
+#   GEMINI_INTERACTIVE_DAILY_CAPS  JSON {"<model>": <requests>}. It can only lower a cap; 0
+#                                  switches a model off, and 0 on all three switches AI off.
+#   GEMINI_INTERACTIVE_CAP_MODE    "count" counts without refusing, for emergencies only.
+#                                  Any other value enforces the caps.
+# README.md ("Daily AI allowance") has the details.
+
 
 # Crypto Intelligence provider secrets (configure in Cloudflare, never commit values):
 #   ETHERSCAN_API_KEY  -> Etherscan API V2 for Ethereum, Polygon and Arbitrum One.

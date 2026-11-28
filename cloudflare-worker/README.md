@@ -70,6 +70,85 @@ Validation: node --test tests/deep-search-recall.test.cjs (5 mocked tests).
 These verify priority, fallback requests, request limits, error handling and bounded
 PDF pagination. Live search recall and actual browser PDF rendering are not verified.
 
+## Daily AI allowance
+
+Since 27 Nov 2026 the Worker's interactive Gemini use has one daily cap per model, shared by
+every account, admin included, so that it can never eat the quota the map's collection needs.
+
+**What is counted.** Every request to Gemini for a Situation Report (`callGemini`), Custom
+Intelligence (`callGeminiJson`: the plan and the assessment) or the AI exchange attribution
+(`callAttributionModel`): first attempts, retries and fallbacks, whatever their outcome. Before
+each one, `gemini-budget.js` asks the `REPORT_GATE` Durable Object (`POST /gemini-claim`) for one
+request on the first model of the chain still under its cap. The gate counts it and names the
+model; a model at its cap is skipped for the next one. Cached answers (reports 8 h, Custom
+Intelligence 4 h, the attribution 24 h) send nothing, so they keep working when every model is
+capped. The map's collection runs in GitHub Actions and calls Google directly: it is never
+counted here, and the caps only leave it room.
+
+**The caps and why.** Each model has its own free quota.
+
+| Model | Free a day | The map's use on a bad day | Interactive cap |
+| --- | --- | --- | --- |
+| `gemini-3.5-flash-lite` | 500 | 447 | 50 |
+| `gemini-3.6-flash` | 20 | none (no batch job uses it) | 18 |
+| `gemini-3.1-flash-lite` | 500 | 439 (under 450 by contract) | 45 |
+
+On 3.5 Flash Lite the map's 447 are the article selection's 300, then geolocation,
+incident consolidation and the trend brief in the three timed slots, the recovery runs and
+unlogged consolidation retries. 3 requests are kept for differences between Google's count and
+ours. The caps are `DEFAULT_INTERACTIVE_GEMINI_CAPS` in `report-gate.js`. Raising one is a code
+change: `tests/workflow_hygiene_test.py` (`SelectionCapacityTests`) reads the map's budgets from
+the workflows and the Python code and fails when a cap and the map's bad day no longer fit.
+
+**The day** is Google's quota day, which starts at midnight in Los Angeles: 09:00 in Paris, or
+08:00 in the weeks when only one of the two has changed its clocks (two or three weeks in March,
+one week from the last Sunday of October). There is no reset job: claims simply start a new
+record, `gemini-budget:<YYYY-MM-DD>`, which holds counts only, no account and no question, and is
+deleted a week after its day ends. The admin panel's other figures stay on the Paris day.
+
+**When a request is refused**, nothing is sent. A refused report or search frees its permit and
+never reaches `/commit-report`, so the analyst's 5 a day and 20 minutes do not move. The route
+answers:
+
+| Case | Answer | Message, for Situation Reports |
+| --- | --- | --- |
+| Used up | 429 `ai_daily_cap`, with `Retry-After` | Today's AI allowance is used up. Situation Reports will work again at 09:00 Paris time, in about 12 h. The map keeps updating as usual. |
+| Switched off | 503 `ai_switched_off` | Situation Reports cannot run: the administrator has switched AI off for now. The map keeps updating as usual. |
+| A model without a cap | 503 `ai_model_not_configured` | Situation Reports cannot run: the daily AI allowance has no cap for the model it uses. Please tell the administrator. The map keeps updating as usual. |
+| The gate cannot count | 503 `ai_budget_unavailable` | The daily AI allowance could not be checked, so no AI request was sent. Please retry in a minute. |
+
+The allowance fails closed: when the gate cannot count (an error, no answer within 5 s, a 5xx, an
+old gate's 404 for a few seconds after a deploy), nothing is sent. In the admin search history, a
+refused report or search reads "Refused: daily AI allowance", or "Failed" in the last two cases.
+
+**The variables.** Both are optional. Set them in the Cloudflare dashboard (Workers & Pages →
+ct-report-generator → Settings → Variables and Secrets), never under `[vars]` in `wrangler.toml`:
+the deploy runs `wrangler deploy --keep-vars`, so a `[vars]` entry would overwrite the dashboard
+value at every deploy. A dashboard change deploys a new Worker version, so it follows the same
+timing rules as a deploy.
+
+- `GEMINI_INTERACTIVE_DAILY_CAPS`: a JSON object `{"<model>": <requests>}`, as text or as a JSON
+  variable. It can only lower a cap. A value above the code's cap, a model without one, and a
+  negative or non-numeric value are ignored and listed in the admin block. Unreadable JSON leaves
+  the code's caps, and the block says so.
+- `GEMINI_INTERACTIVE_CAP_MODE`: `count` (any case) counts every request but refuses none, and
+  sends a request even when the gate cannot count it. It is for emergencies only. Any other value,
+  `off` included, enforces the caps.
+
+**To switch interactive AI off**, set the three caps to 0:
+`{"gemini-3.5-flash-lite":0,"gemini-3.6-flash":0,"gemini-3.1-flash-lite":0}`. Delete the variable
+to come back to the code's caps. Also check that `GEMINI_MODEL`, `GEMINI_FALLBACK_MODEL` and
+`GEMINI_SECOND_FALLBACK_MODEL`, when set in the dashboard, name a model with a cap: while the caps
+are enforced, the allowance never grants a model without one.
+
+**The admin block.** ADMIN USAGE STATS → AI ALLOWANCE, under the summary figures, is the same for
+every period button. It shows the AI day and when it resets on the Paris clock, each model's
+requests against its cap, the refusals, the requests by feature and the six days before. A warning
+line says when it is counting only, when AI is switched off, when the caps come from the variable,
+which values of it were ignored, and which model has no cap. In the Worker's log, the gate notes
+when a model reaches its cap, and the Worker notes each refusal (feature, reason and day) and a
+gate it could not reach (the error's name only).
+
 ## Authentication secret
 
 The complete account roster is stored only in the Cloudflare Worker secret
