@@ -9,6 +9,8 @@ const fs=require('node:fs');
 const path=require('node:path');
 const vm=require('node:vm');
 
+const {pathToFileURL}=require('node:url');
+
 const plain=value=>JSON.parse(JSON.stringify(value));
 function source(file){
   return fs.readFileSync(file,'utf8')
@@ -118,6 +120,45 @@ test('the plan step plans, searches the archive and keeps the permit open, witho
   const failed=await failing.context.handleDeepSearch(request({step:'plan'}),{},ctx);
   assert.equal(failed.status,503);
   assert.ok(failing.calls.gate.some(call=>call.route==='/release'),'a failed plan gives the permit back');
+});
+
+test('a page from before the steps is told to reload: no permit, no model, no search',async()=>{
+  for(const body of [{},{step:''},{step:'search'}]){
+    const w=worker();
+    const response=await w.context.handleDeepSearch(request(body),{},ctx);
+    assert.equal(response.status,409,JSON.stringify(body));
+    assert.deepEqual(await response.json(),{error:'Reload CT Atlas'});
+    assert.deepEqual(w.calls.gate.map(call=>call.route),['/session-get'],'only the session is checked');
+    assert.equal(w.calls.model,0);
+    assert.deepEqual(w.calls.fetch,[]);
+  }
+  const anonymous=worker({gateAnswers:{'/session-get':{status:401,error:'no'}}});
+  assert.equal((await anonymous.context.handleDeepSearch(request({}),{},ctx)).status,401,'still behind the session check');
+});
+
+test('through the Worker entry, a request without a step reads nothing and keeps its CORS headers',async()=>{
+  const {default:entry}=await import(pathToFileURL(path.resolve('cloudflare-worker/index.js')).href);
+  const gate=[];
+  const stub={fetch:async url=>{
+    const route=new URL(url).pathname;
+    gate.push(route);
+    return Response.json(route==='/session-get'?{username:'analyst'}:{ok:true});
+  }};
+  const env={AUTH_USERS_JSON:JSON.stringify({analyst:'a'.repeat(64)}),ALLOWED_ORIGIN:'https://ct-atlas.test',
+    REPORT_GATE:{idFromName:()=>'global',get:()=>stub}};
+  const realFetch=globalThis.fetch;
+  const fetched=[];
+  globalThis.fetch=async url=>{fetched.push(String(url));throw new Error('nothing may be fetched');};
+  try{
+    const response=await entry.fetch(new Request('https://worker.test/deep-search',{method:'POST',
+      headers:{'Content-Type':'application/json','X-Session-Token':'session',Origin:'https://ct-atlas.test'},
+      body:JSON.stringify({user_id:'analyst',question:'Recent attacks reported in the Sahel'})}),env,{waitUntil(){}});
+    assert.equal(response.status,409);
+    assert.deepEqual(await response.json(),{error:'Reload CT Atlas'});
+    assert.equal(response.headers.get('Access-Control-Allow-Origin'),'https://ct-atlas.test');
+    assert.deepEqual(gate,['/session-get']);
+    assert.deepEqual(fetched,[],'neither the events database nor a search provider');
+  }finally{globalThis.fetch=realFetch;}
 });
 
 test('a cached stepped report comes back from the plan step and closes the search',async()=>{

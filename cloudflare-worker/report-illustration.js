@@ -21,6 +21,11 @@ const MAX_CANDIDATES = 6;
 // Articles inspected at once; the next ones only when none of these has a
 // usable picture.
 const CANDIDATE_BATCH = 3;
+// An article still being inspected after this long counts as having no picture,
+// so one stalled outlet cannot hold up its batch. An article takes up to three
+// fetches (a Google News link needs two to resolve), each hop limited to 10 s
+// by source-preview.js.
+const INSPECT_TIMEOUT_MS = 20000;
 // Under the image token's 24 h, so a cached answer never points at an
 // expired token. "No picture" is remembered for less.
 const ILLUSTRATION_CACHE_TTL_MS = 20 * 60 * 60 * 1000;
@@ -224,11 +229,19 @@ async function inspectCandidate(candidate) {
   return { candidate, image: await fetchArticleImage(articleUrl) };
 }
 
+// inspect(candidate), or no picture when it fails or is not done by the deadline.
+function inspectInTime(inspect, candidate) {
+  const none = { candidate, image: null };
+  const deadline = AbortSignal.timeout(INSPECT_TIMEOUT_MS);
+  const late = new Promise(resolve => deadline.addEventListener("abort", () => resolve(none), { once: true }));
+  return Promise.race([inspect(candidate).catch(() => none), late]);
+}
+
 async function findIllustration(candidates, inspect = inspectCandidate) {
   const results = [];
   for (let start = 0; start < candidates.length; start += CANDIDATE_BATCH) {
     const batch = candidates.slice(start, start + CANDIDATE_BATCH);
-    results.push(...await Promise.all(batch.map(candidate => inspect(candidate).catch(() => ({ candidate, image: null })))));
+    results.push(...await Promise.all(batch.map(candidate => inspectInTime(inspect, candidate))));
     const best = chooseIllustration(results);
     if (best) return best;
   }

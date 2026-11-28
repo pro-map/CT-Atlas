@@ -26,6 +26,9 @@ const MAX_NEIGHBOURS = 12;
 const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 const CHAINS = new Set(["bitcoin", "ethereum", "polygon", "arbitrum", "tron"]);
 const CONFIDENCE = new Set(["low", "moderate", "high"]);
+// Each attempt at the model gets this long (a 3,000-token answer): a stalled call
+// ends with an explained error instead of holding the page.
+const ATTRIBUTION_ATTEMPT_TIMEOUT_MS = 60000;
 
 const INSTRUCTION = `
 You are a blockchain-intelligence analyst. For each wallet below, an automatic
@@ -151,10 +154,14 @@ async function callAttributionModel(env, input) {
           model, input, system_instruction: INSTRUCTION, store: false,
           response_format: { type: "text", mime_type: "application/json", schema: SCHEMA },
           generation_config: { max_output_tokens: 3000, thinking_level: "minimal" }
-        })
+        }),
+        signal: AbortSignal.timeout(ATTRIBUTION_ATTEMPT_TIMEOUT_MS)
       });
     } catch (error) {
-      lastError = error;
+      // A stalled attempt ends at its timeout and is retried like a dropped connection.
+      lastError = error?.name === "TimeoutError"
+        ? new Error(`Gemini did not answer within ${ATTRIBUTION_ATTEMPT_TIMEOUT_MS / 1000} seconds.`)
+        : error;
       if (attempt < maxAttempts - 1) { await waitBeforeGeminiRetry(attempt, null, maxAttempts - 1); continue; }
       throw lastError;
     }

@@ -8,6 +8,10 @@ const ARTICLE_HTML_LIMIT = 350000;
 // Outlets turn away unknown agents; this is the form link previewers use.
 const PREVIEW_USER_AGENT = "Mozilla/5.0 (compatible; CT-Atlas-Preview/1.0; +https://pro-map.github.io/CT-Atlas/)";
 const IMAGE_BYTES_LIMIT = 1600000;
+// Each hop of fetchSafe, the reading of its answer included, unless the caller
+// passes its own signal: an outlet that never answers fails instead of holding
+// the request open.
+const FETCH_HOP_TIMEOUT_MS = 10000;
 
 function isPrivateIpv4(host) {
   const match = String(host || "").match(/^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/);
@@ -127,7 +131,9 @@ async function fetchSafe(url, init = {}, maxRedirects = 3) {
   let current = String(url || "");
   for (let hop = 0; hop <= maxRedirects; hop++) {
     if (!isSafePublicUrl(current)) throw new Error("Unsafe external URL.");
-    const response = await fetch(current, { ...init, redirect: "manual" });
+    const response = await fetch(current, {
+      ...init, redirect: "manual", signal: init.signal || AbortSignal.timeout(FETCH_HOP_TIMEOUT_MS)
+    });
     if (![301,302,303,307,308].includes(response.status)) return response;
     const location = response.headers.get("Location");
     if (!location) return response;

@@ -23,7 +23,7 @@ function load(){
     extractGeminiText:async payload=>payload.text,
     fetch:async(url,init)=>{geminiCalls++;const input=JSON.parse(init.body).input;
       return new Response(JSON.stringify({text:JSON.stringify({wallets:[{address:"TExch",service_type:"exchange_hot_wallet",likely_exchange:"OKX",confidence:"MODERATE",basis:["two OKX neighbours"],alternatives:["HTX"],echo:input.length}]})}),{status:200});},
-    Response,Request,JSON,Map,Set,Array,Object,Math,Number,String,Date,Promise,TextEncoder,crypto:globalThis.crypto,Uint8Array
+    Response,Request,JSON,Map,Set,Array,Object,Math,Number,String,Date,Promise,TextEncoder,crypto:globalThis.crypto,Uint8Array,AbortSignal
   });
   vm.runInContext(source,c);
   return {api:vm.runInContext("({parseWallets,sanitizeAttribution,handleExchangeAttribution,MAX_WALLETS})",c),gate,calls:()=>geminiCalls};
