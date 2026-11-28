@@ -1,7 +1,10 @@
 """Tests for tools/build_events_map.py: the map's attacks-only data file."""
 import importlib.util
 import json
+import os
 import re
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -792,6 +795,18 @@ class MapOnlyFieldTests(unittest.TestCase):
             status, written = self.build(full_database(), '--map-excluded', str(broken))
         self.assertEqual(status, 1)
         self.assertIsNone(written)
+
+    def test_no_map_code_reads_a_listed_field(self):
+        # tests/events-map-fields.test.cjs proves it. A change to the list alone starts
+        # these tests (python-tests.yml runs on tools/**) and no Node suite, so the proof
+        # runs from here too.
+        node = shutil.which('node')
+        if node is None and not os.environ.get('GITHUB_ACTIONS'):
+            self.skipTest('Node.js is not installed')
+        self.assertIsNotNone(node, 'the proof that the map reads no listed field runs on Node.js')
+        result = subprocess.run([node, '--test', 'tests/events-map-fields.test.cjs'], cwd=ROOT, capture_output=True,
+                                text=True, encoding='utf-8', errors='replace', timeout=300)
+        self.assertEqual(result.returncode, 0, result.stdout[-6000:] + result.stderr[-2000:])
 
 
 class PageWindowTests(unittest.TestCase):
