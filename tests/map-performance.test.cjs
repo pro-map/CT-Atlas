@@ -326,3 +326,9 @@ test("both basemap tile layers keep a larger tile buffer and skip mid-zoom refet
   assert.ok(norm.includes("keepBuffer: 6"));
   assert.ok(norm.includes("updateWhenZooming: false"));
 });
+
+test("the one-off notice of 24 Nov and its minute timer are gone, and so is the unused date parser",()=>{
+  // Inert since noon on 24 Nov, the notice still ran every minute in every tab.
+  assert.doesNotMatch(html,/mapNotice|updateMapNotice|MapNoticeBlink/);
+  assert.doesNotMatch(html,/parseEventOccurrenceDate/);
+});

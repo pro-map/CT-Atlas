@@ -226,6 +226,18 @@ test("the badge is real text on the page, next to the Published date, and reache
   assert.doesNotMatch(html.slice(html.indexOf("#dataStateBadge {"),html.indexOf("#dataStateBadge[hidden]")),/display: none/);
 });
 
+test("the Health panel names the models the map runs use, as update-map.yml sets them",()=>{
+  // Audit, 27 Nov: it said Gemini 3.6 Flash for the geolocation rescue, which is set to
+  // 3.8 Flash and paused until the project's billing is checked.
+  const workflow=fs.readFileSync(".github/workflows/update-map.yml","utf8");
+  const env=name=>{const found=workflow.match(new RegExp("^\\s+"+name+': "([^"]+)"',"m"));assert.ok(found,name);return found[1];};
+  const model=name=>env(name).replace(/^gemini-([\d.]+)-flash-lite$/,"$1 Flash-Lite").replace(/^gemini-([\d.]+)-flash$/,"$1 Flash");
+  const row=label=>{const found=html.match(new RegExp("<span>"+label+"</span><strong[^>]*>([^<]+)</strong>"));assert.ok(found,label);return found[1];};
+  assert.equal(row("Article selection"),"Gemini "+model("AI_SELECTION_MODEL")+" · overflow "+model("AI_SELECTION_OVERFLOW_MODEL"));
+  assert.equal(row("Geolocation primary"),"Gemini "+model("GEMINI_GEO_MODEL")+" · fallback "+model("GEMINI_GEO_FALLBACK_MODEL"));
+  assert.equal(row("Geolocation rescue"),"Gemini "+model("GEMINI_RESCUE_MODELS")+(env("GEMINI_RESCUE_BILLING_VERIFIED")==="true"?"":" · paused"));
+});
+
 test("the badge's two lines fit the header, so its text costs the map no height",()=>{
   // Measured at 1000-1920 px: at 118 px wide it took three lines and the header grew by 16.
   const css=html.replace(/\r\n/g,"\n");

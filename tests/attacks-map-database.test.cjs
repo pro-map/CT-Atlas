@@ -297,6 +297,37 @@ test('one set of Database filters drives the list, both exports, the Report Gene
   assert.match(fs.readFileSync('deep-search.js','utf8'),/const scope=databaseScope\(\)\.filters;\s*const base=\{\.\.\.scope,user_id:username,question\};/);
 });
 
+// Audit, 27 Nov: the report read every answer as JSON before its status, so an error
+// page from Cloudflare (HTML, as when the Worker runs out of CPU) showed up as
+// "Unexpected token '<'" instead of what went wrong.
+function reportRequest(answer){
+  const nodes={};
+  const values={reportRegion:'GLOBAL',reportTopic:'ALL',reportPeriod:'7',reportGroup:'ALL'};
+  const node=id=>nodes[id]??={textContent:'',className:'',innerHTML:'',hidden:true,disabled:false,checked:false,value:values[id]};
+  const c=vm.createContext({document:{getElementById:node},window:{},Number,JSON,Error,
+    REPORT_GENERATOR_API_URL:'https://worker.test/report',REPORT_GENERATOR_API_BASE:'https://worker.test',
+    reportGeneratorConfigured:()=>true,reportGeneratorUserId:()=>'analyst',buildReportSelection:async()=>({current_events:[]}),
+    reportSectionHtml:()=>'',reportSourcesHtml:()=>'',fetch:async()=>answer()});
+  vm.runInContext(extract('reportFailureText')+'async '+extract('generateCustomReport'),c);
+  return {run:()=>c.generateCustomReport(),status:node('reportGeneratorStatus'),button:node('reportGenerateButton')};
+}
+
+test('a report that fails on an error page says what failed, from the HTTP status',async()=>{
+  for(const [answer,text] of [
+    [()=>new Response('<html>Worker exceeded resource limits</html>',{status:503}),'The report service is unavailable (HTTP 503). Please retry in a few minutes.'],
+    [()=>new Response('<html>Bad gateway</html>',{status:502}),'The report service is unavailable (HTTP 502). Please retry in a few minutes.'],
+    [()=>Response.json({error:'Choose a shorter period.'},{status:400}),'Choose a shorter period.'],
+    [()=>new Response('not found',{status:404}),'Report generation failed (HTTP 404).'],
+    [()=>new Response('<html>proxy page</html>',{status:200}),'The report service sent an unreadable answer (HTTP 200). Please retry.'],
+  ]){
+    const h=reportRequest(answer);
+    await h.run();
+    assert.equal(h.status.textContent,text);
+    assert.equal(h.status.className,'report-status error');
+    assert.equal(h.button.disabled,false,'the button comes back');
+  }
+});
+
 test('the region list is filled once so opening the Report Generator never resets the analyst choice',()=>{
   assert.match(extract('populateReportRegions'),/if \(!select \|\| select\.dataset\.populated\)/);
 });
@@ -930,7 +961,7 @@ test('a new publication re-queries the Database list only while it is open',()=>
     mapDatabaseVersion:'2026-11-27T06:09:00Z',databaseSourceVersion:'2026-11-27T06:09:00Z',
     mapSnapshotStatusFinalizedAt:'',mapSnapshotBytesHash:'',chronologyOpen:false,databaseActivated:true,
     queryDatabase:force=>{queries.push(force);return Promise.resolve();},
-    linkDatabaseRowsToMap(){},renderDatabaseTotal(){},updateMapNotice(){},refreshDashboard(){},
+    linkDatabaseRowsToMap(){},renderDatabaseTotal(){},refreshDashboard(){},
     dataPublishedTime:()=>null,collectionStatusDate:()=>''});
   vm.runInContext(extract('databaseSnapshotCompatible')+extract('applyMapDatabase'),c);
   const snapshot=version=>({last_updated:version,events:[],recent_events:[],collection_status:{finalized_at:version}});
