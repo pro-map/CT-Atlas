@@ -35,8 +35,8 @@ OVERFLOW_DAY_BUDGET=max(0,int(os.getenv("AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET
 # (selection, incident consolidation, the trend brief): the geolocation and the
 # commit steps still need their time within the step's 240 min.
 OVERFLOW_DEADLINE_MINUTES=float(os.getenv("AI_SELECTION_OVERFLOW_DEADLINE_MINUTES","200") or 200)
-# The wait before the recent lane's second pass after temporary failures stopped
-# the lane; one that went on after a skipped batch waits a minute at most.
+# The wait before the recent lane's second pass when the lane ended on failed
+# batches; one whose last batch was answered after a skip waits a minute at most.
 RECENT_RETRY_WAIT_SECONDS=max(0.0,float(os.getenv("AI_SELECTION_RECENT_RETRY_WAIT_SECONDS","900") or 900))
 PROCESS_START=time.monotonic()
 PACIFIC=ZoneInfo("America/Los_Angeles")
@@ -210,13 +210,17 @@ def record_failure(reason,detail):
 
 
 LANE_SKIPPED_BATCH=False
+# Whether the lane's latest batch was skipped. A lane whose last batches were
+# skipped ended inside an outage, even with fewer than five in a row.
+LAST_BATCH_SKIPPED=False
 def batch_skipped(error):
     """collector.ai_select_events skipped one batch after a temporary error and
     goes on: a later, different failure must still be recorded, and the
     candidates left undecided are already explained by that error."""
-    global CURRENT_FAILURE,LANE_SKIPPED_BATCH
+    global CURRENT_FAILURE,LANE_SKIPPED_BATCH,LAST_BATCH_SKIPPED
     CURRENT_FAILURE=None
     LANE_SKIPPED_BATCH=True
+    LAST_BATCH_SKIPPED=True
 collector.selection_batch_skipped=batch_skipped
 
 
@@ -238,8 +242,9 @@ def check_lane_budget():
 
 
 def tracked_process_batch(batch):
+    global LAST_BATCH_SKIPPED
     try:
-        return PROCESS_BATCH(batch)
+        results=PROCESS_BATCH(batch)
     except RECOGNIZED_ERRORS as error:
         if CURRENT_FAILURE is None:
             if isinstance(error,collector.AISelectionTransientError):
@@ -250,6 +255,8 @@ def tracked_process_batch(batch):
                 reason="quota_429" if hit429 or overflow429 else "selection_quota"
             record_failure(reason,error)
         raise
+    LAST_BATCH_SKIPPED=False
+    return results
 collector.process_ai_selection_batch=tracked_process_batch
 
 def is_selection(kwargs):
@@ -465,8 +472,8 @@ def selection_budget_left():
 
 
 def _select_lane(events,lane):
-    global auto_count,partial,recent_count,backlog_count,ACTIVE_LANE,CURRENT_FAILURE,LANE_SKIPPED_BATCH
-    previous_lane=ACTIVE_LANE; ACTIVE_LANE=lane; CURRENT_FAILURE=None; LANE_SKIPPED_BATCH=False
+    global auto_count,partial,recent_count,backlog_count,ACTIVE_LANE,CURRENT_FAILURE,LANE_SKIPPED_BATCH,LAST_BATCH_SKIPPED
+    previous_lane=ACTIVE_LANE; ACTIVE_LANE=lane; CURRENT_FAILURE=None; LANE_SKIPPED_BATCH=False; LAST_BATCH_SKIPPED=False
     cache=collector.load_selection_cache(); auto=[]; cached_selected=[]; cached_rejected=[]; remaining=[]
     if lane=="maintenance":
         # An earlier relevance-only verdict does not establish the incident
@@ -567,10 +574,12 @@ def _select_recent(events):
     reviewed 64 articles on the recovered Gemini while 2,616 recent ones waited.
     """
     kept=_select_lane(events,"recent")
-    # The long wait is for a lane that stopped on failed batches in a row. A lane
-    # that skipped a batch and went on was talking to a working model: on 26
+    # The long wait is for a lane that ended inside an outage: five failed batches
+    # in a row stopped it, or its last batches were skipped. A lane whose last
+    # batch was answered after a skip was talking to a working model: on 26
     # November 2026 (12:17 slot) 40 of 3,669 waited 15 min for a 39-s second pass.
-    wait=RECENT_RETRY_WAIT_SECONDS if CURRENT_FAILURE is not None else min(60,RECENT_RETRY_WAIT_SECONDS)
+    ended_on_failure=CURRENT_FAILURE is not None or LAST_BATCH_SKIPPED
+    wait=RECENT_RETRY_WAIT_SECONDS if ended_on_failure else min(60,RECENT_RETRY_WAIT_SECONDS)
     resumes_at=(time.monotonic()-PROCESS_START+wait)/60
     if not recent_held_back() or not selection_budget_left() or resumes_at>=OVERFLOW_DEADLINE_MINUTES:
         return kept

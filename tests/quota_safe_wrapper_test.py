@@ -413,7 +413,9 @@ LANE_SELECTION = textwrap.dedent('''
             raise collector.AISelectionTransientError("Temporary provider failure")
         # "last_skipped": only the lane's last batch fails, once. "late_outage": one
         # batch is reviewed, then five fail in a row and the lane stops.
-        if (mode == "last_skipped" and len(batches) == 3) or (mode == "late_outage" and 2 <= len(batches) <= 6):
+        # "tail_outage": three batches are reviewed, then the last four fail.
+        if ((mode == "last_skipped" and len(batches) == 3) or (mode == "late_outage" and 2 <= len(batches) <= 6)
+                or (mode == "tail_outage" and 4 <= len(batches) <= 7)):
             raise collector.AISelectionTransientError("Temporary provider failure")
         if fail and mode == "incomplete":
             raise collector.AISelectionIncompleteError("Missing result in response")
@@ -457,7 +459,7 @@ LANE_SELECTION = textwrap.dedent('''
         result = collector.ai_select_events(events, lane="recent")
         result = result + collector.ai_select_events([event("b1", 20), event("b2", 19)], lane="backlog")
         result = result + collector.ai_select_events([event("m1", 45)], lane="maintenance")
-    elif mode == "late_outage":
+    elif mode in ("late_outage", "tail_outage"):
         events = [event("r%d" % n) for n in range(1, 8)]
         result = collector.ai_select_events(events, lane="recent")
     else:
@@ -761,11 +763,19 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         self.assertEqual((recent["new_reviews"], recent["pending"], recent["reasons"]), (3, 0, []))
         self.assertFalse(data["telemetry"]["partial"])
 
-    def test_a_last_batch_skipped_on_its_own_gets_the_short_wait_too(self):
-        data = self.lanes("last_skipped")
-        self.assertEqual(data["batches"], [["r1"], ["r2"], ["r3"], ["r3"]])
-        self.assertEqual(data["waits"], [60])
-        self.assertEqual(data["complete"], [True, True, True])
+    def test_a_lane_that_ends_on_skipped_batches_keeps_the_long_wait(self):
+        # Fewer than five failed batches in a row do not stop the lane, but when
+        # they are its last ones Gemini was still failing as the lane ended: a
+        # second pass a minute later would fail again, and those articles would
+        # wait 6 h for the next slot.
+        for mode, batches in (("last_skipped", ["r1", "r2", "r3", "r3"]),
+                              ("tail_outage", ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r4", "r5", "r6", "r7"])):
+            with self.subTest(mode=mode):
+                data = self.lanes(mode)
+                self.assertEqual(data["batches"], [[key] for key in batches])
+                self.assertEqual(data["waits"], [900])
+                self.assertEqual(data["telemetry"]["lanes"]["recent"]["pending"], 0,
+                                 "the second pass after the long wait reviews them")
 
     def test_an_outage_that_stops_the_lane_after_earlier_reviews_keeps_the_long_wait(self):
         data = self.lanes("late_outage")
