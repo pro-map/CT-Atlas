@@ -683,6 +683,14 @@ class SelectionCapacityTests(unittest.TestCase):
         dispatcher = (ROOT / "cloudflare-worker/schedule-dispatcher.js").read_text(encoding="utf-8")
         self.assertNotIn("cleanup-events.yml", dispatcher, "no timed slot starts it")
 
+    def test_a_change_to_the_caps_alone_runs_these_checks(self):
+        # The Worker deploy runs only the Node suite, so a commit that touches report-gate.js alone
+        # must still start this contract.
+        source = read("python-tests.yml")
+        for event in ("push", "pull_request"):
+            with self.subTest(event=event):
+                self.assertIn("cloudflare-worker/report-gate.js", trigger_paths(source, event))
+
     def test_every_model_with_an_interactive_cap_has_its_check_here(self):
         # A cap for another model needs its own check against the batch jobs' use of it.
         self.assertEqual(set(interactive_caps()), {"gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite"})
