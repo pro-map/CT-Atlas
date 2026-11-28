@@ -171,11 +171,13 @@ class GoogleNewsTests(unittest.TestCase):
         self.assertIn("deadline", str(raised.exception))
         self.assertIsInstance(raised.exception, collector.GoogleNewsUnavailable)
 
-    def small_wave(self, reply, deadline_after=None):
+    def small_wave(self, reply, deadline_after=None, deadline_at=None):
         """_collect_all_once over two of each kind of search, through the real
         phases, request layer and feed parser. Each answered query takes one
-        minute; the deadline falls after `deadline_after` multilingual queries.
-        reply(n) answers the n-th request."""
+        minute; the deadline falls after `deadline_after` multilingual queries,
+        or after `deadline_at` queries in all. reply(n) answers the n-th
+        request. Returns the records, the requested URLs, the planned queries
+        and how many of them are English."""
         requested = []
 
         def get(url, timeout):
@@ -197,8 +199,10 @@ class GoogleNewsTests(unittest.TestCase):
             planned = collector.planned_collection_query_count()
             english = planned - collector.multilingual_query_count()
             if deadline_after is not None:
-                stack.enter_context(patch.object(collector, "COLLECTION_DEADLINE_MINUTES", english + deadline_after))
-            return collector._collect_all_once(3), requested, planned
+                deadline_at = english + deadline_after
+            if deadline_at is not None:
+                stack.enter_context(patch.object(collector, "COLLECTION_DEADLINE_MINUTES", deadline_at))
+            return collector._collect_all_once(3), requested, planned, english
 
     @staticmethod
     def story(number):
@@ -211,10 +215,9 @@ class GoogleNewsTests(unittest.TestCase):
     def test_a_deadline_in_the_multilingual_phase_keeps_every_record_fetched_so_far(self):
         # The multilingual phase holds 976 of the 1,220 queries and runs last (minutes
         # 21 to 81 on 16 November). Reaching the deadline there dropped the whole wave.
-        number = lambda rows: [int(row["url"].rsplit("/", 1)[1]) for row in rows]
-        whole, _, _ = self.small_wave(self.story)
-        cut, requested, planned = self.small_wave(self.story, deadline_after=5)
-        self.assertEqual(number(cut), [n for n in number(whole) if n <= len(requested)],
+        whole, _, _, _ = self.small_wave(self.story)
+        cut, requested, planned, _ = self.small_wave(self.story, deadline_after=5)
+        self.assertEqual(self.numbers(cut), [n for n in self.numbers(whole) if n <= len(requested)],
                          "every record of every answered query, in order")
         self.assertLess(len(cut), len(whole))
         self.assertLessEqual({None, "official_primary_source_query", "targeted_source_query", "multilingual_discovery"},
@@ -223,6 +226,26 @@ class GoogleNewsTests(unittest.TestCase):
         self.assertEqual(collector.QUERY_STATS["successful"], len(requested), "no search after the deadline")
         self.assertEqual(collector.QUERY_STATS["queries_skipped"], planned - len(requested))
         self.assertGreater(collector.QUERY_STATS["queries_skipped"], 0)
+
+    @staticmethod
+    def numbers(rows):
+        """The request each record came from (story numbers its links)."""
+        return [int(row["url"].rsplit("/", 1)[1]) for row in rows]
+
+    def test_a_deadline_in_the_core_official_or_targeted_searches_keeps_what_they_fetched(self):
+        # These phases run before the multilingual one and outside its own catch:
+        # there the deadline reaches _collect_all_once, which must end the
+        # searches only, not the wave.
+        whole, every, planned, english = self.small_wave(self.story)
+        self.assertGreater(english, 6, "core, official and targeted searches")
+        for answered in range(1, english):
+            with self.subTest(answered=answered):
+                cut, requested, _, _ = self.small_wave(self.story, deadline_at=answered)
+                self.assertEqual(requested, every[:answered], "no search after the deadline, no multilingual one")
+                self.assertEqual(self.numbers(cut), [n for n in self.numbers(whole) if n <= answered],
+                                 "every record of every answered query, in order")
+                self.assertEqual(collector.QUERY_STATS["deadline_reached"], 1)
+                self.assertEqual(collector.QUERY_STATS["queries_skipped"], planned - answered)
 
     def test_a_sample_cut_by_the_deadline_still_faces_the_block_checks(self):
         consent = Response(200, b'<!DOCTYPE html><html><head><title>Before you continue to Google News</title>'

@@ -228,23 +228,28 @@ class DailyPipelineTests(unittest.TestCase):
         self.assertEqual([row["id"] for row in snapshots[0]], ["new", "old"])
         self.assertEqual(snapshots[0], snapshots[-1], "Unreviewed rows remain durable.")
 
-    def run_main_with_queue(self, collect_all):
-        """collector.main() over one queued article, every provider call stubbed."""
+    def run_main_with_queue(self, collect_all, select=None, writes=None):
+        """collector.main() over one queued article, every provider call stubbed.
+        select replaces the AI selection; writes, a list, receives a copy of
+        each file main() writes, as (path, data)."""
         waiting = {**article("waiting"), "published": (datetime.now(timezone.utc)-timedelta(days=1)).isoformat()}
         reviewed, published = [], []
-        def select(rows, lane=None):
+        def review(rows, lane=None):
             reviewed.extend((lane, row["id"]) for row in rows)
             return []
+        def write(path, data, *args, **kwargs):
+            if writes is not None:
+                writes.append((path, deepcopy(data)))
         patches = {
             "load_existing": lambda: [],
             "load_database_strict": lambda: {"events": [], "last_updated": "previous"},
             "collect_all": collect_all, "deduplicate_events": lambda rows: rows,
-            "ai_select_events": select, "deduplicate_incremental": lambda old, new: old,
+            "ai_select_events": select or review, "deduplicate_incremental": lambda old, new: old,
             "prune_old": lambda rows, aged=None: rows, "archive_aged_out_events": lambda rows: None,
             "load_incident_state": lambda: {}, "consolidate_incidents": lambda rows, state: (rows, {}),
             "save_incident_state": lambda *args: None, "generate_24h_trend_summary": lambda rows: {},
             "save_database": lambda *args, **kwargs: published.append(args),
-            "load_selection_cache": lambda: {"items": {}}, "atomic_json_write": lambda *args: None,
+            "load_selection_cache": lambda: {"items": {}}, "atomic_json_write": write,
         }
         from contextlib import ExitStack
         with ExitStack() as stack:
@@ -270,13 +275,15 @@ class DailyPipelineTests(unittest.TestCase):
         self.assertIn("source_errors", collector.COLLECTION_STATUS["reasons"])
         self.assertEqual(collector.COLLECTION_STATUS["status"], "partial")
 
+    @staticmethod
+    def stopped_at_the_deadline(days):
+        collector.QUERY_STATS.update(successful=1100, failed=0, deadline_reached=1, queries_skipped=120)
+        return [{**article("fetched"), "published": (datetime.now(timezone.utc)-timedelta(days=1)).isoformat()}]
+
     def test_a_collection_stopped_at_its_deadline_reviews_and_publishes_what_it_fetched(self):
         # Reaching the deadline used to drop every article the run had fetched.
-        def stopped(days):
-            collector.QUERY_STATS.update(successful=1100, failed=0, deadline_reached=1, queries_skipped=120)
-            return [{**article("fetched"), "published": (datetime.now(timezone.utc)-timedelta(days=1)).isoformat()}]
         self.addCleanup(collector.QUERY_STATS.clear)
-        reviewed, published = self.run_main_with_queue(stopped)
+        reviewed, published = self.run_main_with_queue(self.stopped_at_the_deadline)
         self.assertIn(("recent", "fetched"), reviewed)
         self.assertIn(("recent", "waiting"), reviewed)
         self.assertEqual(len(published), 1)
@@ -286,6 +293,19 @@ class DailyPipelineTests(unittest.TestCase):
         self.assertEqual(source["google"]["queries_skipped"], 120)
         self.assertIn("collection_deadline", collector.COLLECTION_STATUS["reasons"])
         self.assertEqual(collector.COLLECTION_STATUS["status"], "partial")
+
+    def test_a_run_paused_after_the_deadline_has_already_reported_a_partial_source(self):
+        # A selection that pauses (exit 75) leaves the status main() wrote before
+        # it. Without a source status there, finalize takes 0 errors for complete.
+        self.addCleanup(collector.QUERY_STATS.clear)
+        writes = []
+        with self.assertRaises(SystemExit) as paused:
+            self.run_main_with_queue(self.stopped_at_the_deadline, select=lambda rows, lane=None: None, writes=writes)
+        self.assertEqual(paused.exception.code, 75)
+        status = [data for path, data in writes if path == daily.STATUS_FILE][-1]
+        self.assertEqual(status["source"]["status"], "partial")
+        self.assertEqual(status["source"]["google"]["deadline_reached"], 1)
+        self.assertNotIn("failure", status["source"])
 
     def test_any_other_collection_crash_still_fails_the_run(self):
         def broken(days):
