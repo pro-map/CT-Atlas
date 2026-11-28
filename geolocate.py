@@ -1664,8 +1664,8 @@ def process_batch_with_fallback(
     gets MODEL_ATTEMPTS requests of its own. The run stays on the fallback
     while it answers: each further try of a failing primary would count
     toward the failed-request cap. A batch left unanswered sends the next
-    one to the primary, so a fallback that is down as well cannot end a run
-    the primary could finish.
+    one to the primary, so the run does not stay on a fallback that is
+    failing as well.
 
     The primary's quota (HTTP 429) stops the run through main()'s
     checkpoint. The fallback's quota does not: the fallback is not used
