@@ -933,19 +933,31 @@ const DEEP_SEARCH_MODEL_DEADLINE_MS = 150000;
 // can be temporarily overloaded ("high demand... please try again later", HTTP 429 or 5xx)
 // without the service itself being down -- retrying the same request against an alternate model,
 // with backoff, recovers from exactly that instead of failing the whole search on one bad call.
-async function callGeminiJson(env, instruction, input, schema, maxOutputTokens) {
+// `feature` names the step in the daily AI allowance; `need` is how many requests the chain must
+// still have room for before the first attempt goes out (the plan asks 2: itself and its assessment).
+async function callGeminiJson(env, instruction, input, schema, maxOutputTokens,
+    { feature = "deep_search_report", need = 1 } = {}) {
   const rotation = geminiModelRotation([DEEP_SEARCH_MODEL, DEEP_SEARCH_FALLBACK_MODEL, GEMINI_SECOND_FALLBACK_MODEL]);
-  // Still 4: each attempt is a subrequest, and a search can use 40 of the 50 allowed.
+  // 4 at most. Each attempt is one external subrequest (Gemini) and one call to the gate, which
+  // counts it against the daily AI allowance first.
   const maxAttempts = 4;
   const deadline = Date.now() + DEEP_SEARCH_MODEL_DEADLINE_MS;
   // The attempt's signal also covers reading the answer: a timeout before or after the
   // headers ends the attempt with this error.
   const stalled = model => new Error(`Gemini did not answer within ${DEEP_SEARCH_MODEL_ATTEMPT_MS / 1000} seconds on ${model}.`);
   let lastError = null;
+  const budget = env.__geminiBudget;
+  if (typeof budget?.claim !== "function") {
+    throw new Error("The daily AI allowance could not be checked, so no AI request was sent.");
+  }
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
     // A retry starts only while one whole attempt still fits before the deadline.
     if (attempt && Date.now() + DEEP_SEARCH_MODEL_ATTEMPT_MS > deadline) break;
-    const model = rotation.next();
+    // Fixed before the allowance is asked: a slow gate shortens this attempt, never the deadline.
+    const attemptEnd = Date.now() + DEEP_SEARCH_MODEL_ATTEMPT_MS;
+    // Counted before it is sent, whatever its outcome; a refusal throws and ends the call.
+    const model = await budget.claim(rotation.candidates(), { feature, need: attempt ? 1 : need });
+    rotation.use(model);
     let response;
     try {
       response = await fetch(GEMINI_URL, {
@@ -959,7 +971,7 @@ async function callGeminiJson(env, instruction, input, schema, maxOutputTokens) 
           response_format: { type: "text", mime_type: "application/json", schema },
           generation_config: { max_output_tokens: maxOutputTokens, thinking_level: "minimal" }
         }),
-        signal: AbortSignal.timeout(DEEP_SEARCH_MODEL_ATTEMPT_MS)
+        signal: AbortSignal.timeout(Math.max(1, attemptEnd - Date.now()))
       });
     } catch (error) {
       // A stalled attempt ends at its timeout. Like a dropped connection it is retried
@@ -1945,7 +1957,7 @@ async function writeDeepSearchReport(env, { question, scope, interpretedRequest,
   const generatedRaw = await callGeminiJson(
     env, REPORT_INSTRUCTION,
     "Write the intelligence assessment answering the analyst question from this evidence dataset and your own analytical knowledge (marked [GK]):\n\n" + JSON.stringify(dataset),
-    REPORT_SCHEMA, 9000
+    REPORT_SCHEMA, 9000, { feature: "deep_search_report" }
   );
   const generated = unwrapGeneratedReport(generatedRaw);
   if (!generated.analysis) throw new Error("Atlas AI generated an empty assessment.");
@@ -2092,6 +2104,8 @@ async function finishDeepSearch(env, ctx, { report, cacheKey, permitId, username
 }
 
 function deepSearchFailure(error, env) {
+  // The daily AI allowance's own answer (gemini-budget.js): its message and status.
+  if (typeof error?.toResponse === "function") return error.toResponse(env);
   console.error("Deep Search failure", error);
   const status = Number(error?.code) === 429 ? 429 : 503;
   return jsonResponse({
@@ -2113,11 +2127,12 @@ async function planDeepSearch(env, ctx, request) {
     const cachedReport = await serveCachedDeepSearch(env, ctx, { cacheKey: stepCacheKey, permitId, username, logOutcome });
     if (cachedReport) return cachedReport;
 
+    // need 2: a search starts only while the chain still has room for its assessment too.
     const planRaw = await callGeminiJson(
       env, PLAN_INSTRUCTION,
       `Analyst question: ${question}\nToday's date: ${isoDateOnly(new Date())}.` +
         (hasActiveDatabaseFilters(filters) ? `\nAnalyst's database scope (place · category · group): ${scope}.` : ""),
-      PLAN_SCHEMA, 6000
+      PLAN_SCHEMA, 6000, { feature: "deep_search_plan", need: 2 }
     );
     const plan = sanitizePlan(planRaw, question);
     if (!plan.queries.length) {
@@ -2140,7 +2155,8 @@ async function planDeepSearch(env, ctx, request) {
       corpus: { available: corpus.available === true, rows: Array.isArray(corpus.rows) ? corpus.rows : [] }
     }, 200, env);
   } catch (error) {
-    recordOutcome("failed");
+    // "capped" when the daily AI allowance refused the plan.
+    recordOutcome(error?.outcome || "failed");
     return deepSearchFailure(error, env);
   } finally {
     if (!keepPermit) ctx?.waitUntil?.(gateCall(env, "/release", { permitId, username }));
@@ -2171,7 +2187,8 @@ async function reportDeepSearch(env, ctx, request, body) {
     });
     return await finishDeepSearch(env, ctx, { report, cacheKey: stepCacheKey, permitId, username, logOutcome });
   } catch (error) {
-    recordOutcome("failed");
+    // "capped" when the daily AI allowance refused the assessment.
+    recordOutcome(error?.outcome || "failed");
     return deepSearchFailure(error, env);
   } finally {
     ctx?.waitUntil?.(gateCall(env, "/release", { permitId, username }));

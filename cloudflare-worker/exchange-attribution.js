@@ -143,8 +143,16 @@ async function callAttributionModel(env, input) {
   const rotation = geminiModelRotation([ATTRIBUTION_MODEL, GEMINI_SECOND_FALLBACK_MODEL]);
   const maxAttempts = 3;
   let lastError = null;
+  const budget = env.__geminiBudget;
+  if (typeof budget?.claim !== "function") {
+    throw new Error("The daily AI allowance could not be checked, so no AI request was sent.");
+  }
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
-    const model = rotation.next();
+    // Fixed before the allowance is asked: a slow gate shortens this attempt.
+    const attemptEnd = Date.now() + ATTRIBUTION_ATTEMPT_TIMEOUT_MS;
+    // Counted before it is sent, whatever its outcome; a refusal throws and ends the call.
+    const model = await budget.claim(rotation.candidates(), { feature: "crypto_attribution" });
+    rotation.use(model);
     let response;
     try {
       response = await fetch(GEMINI_URL, {
@@ -155,7 +163,7 @@ async function callAttributionModel(env, input) {
           response_format: { type: "text", mime_type: "application/json", schema: SCHEMA },
           generation_config: { max_output_tokens: 3000, thinking_level: "minimal" }
         }),
-        signal: AbortSignal.timeout(ATTRIBUTION_ATTEMPT_TIMEOUT_MS)
+        signal: AbortSignal.timeout(Math.max(1, attemptEnd - Date.now()))
       });
     } catch (error) {
       // A stalled attempt ends at its timeout and is retried like a dropped connection.
@@ -220,6 +228,8 @@ async function handleExchangeAttribution(request, env) {
     await gateCall(env, "/cache-put", { cacheKey, report: payload, expires_at: Date.now() + CACHE_TTL_MS }).catch(() => {});
     return jsonResponse(payload, 200, env);
   } catch (error) {
+    // The daily AI allowance's own answer (gemini-budget.js): its message, status and Retry-After.
+    if (typeof error?.toResponse === "function") return error.toResponse(env);
     return jsonResponse({ error: cleanText(error?.message, 200) || "AI attribution failed." }, 502, env);
   }
 }

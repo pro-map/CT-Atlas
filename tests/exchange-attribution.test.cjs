@@ -18,7 +18,7 @@ function load(){
     isAllowedUser:name=>name==="analyst",
     retiredChainError:()=>"",
     GEMINI_URL:"https://gemini.test",GEMINI_SECOND_FALLBACK_MODEL:"m2",
-    geminiModelRotation:models=>({next:()=>models[0],spent(){}}),
+    geminiModelRotation:models=>({next:()=>models[0],spent(){},candidates:()=>models,use(){}}),
     waitBeforeGeminiRetry:async()=>{},
     extractGeminiText:async payload=>payload.text,
     fetch:async(url,init)=>{geminiCalls++;const input=JSON.parse(init.body).input;
@@ -30,6 +30,8 @@ function load(){
 }
 
 const request=(body,token="tok")=>new Request("https://w.test/crypto-exchange-attribution",{method:"POST",headers:token?{"X-Session-Token":token}:{},body:JSON.stringify(body)});
+// The daily AI allowance (gemini-budget.js), granting each attempt the rotation's first model.
+const ENV={GEMINI_API_KEY:"k",__geminiBudget:{claim:async models=>models[0]}};
 
 test("only bounded, cleaned wallet facts reach the prompt",()=>{
   const {api}=load();
@@ -55,9 +57,9 @@ test("the model's answer is normalised: known confidence levels only, Unknown wh
 
 test("the endpoint needs a session, a supported chain, and answers with the assessed operator",async()=>{
   const {api,calls}=load();
-  assert.equal((await api.handleExchangeAttribution(request({user_id:"analyst",chain:"tron",wallets:[{address:"TExch"}]},""),{GEMINI_API_KEY:"k"})).status,401);
-  assert.equal((await api.handleExchangeAttribution(request({user_id:"analyst",chain:"dogecoin",wallets:[{address:"x"}]}),{GEMINI_API_KEY:"k"})).status,400);
-  const ok=await (await api.handleExchangeAttribution(request({user_id:"analyst",chain:"tron",wallets:[{address:"TExch",score:86,labelled_neighbours:[{address:"TOkx",name:"OKX",category:"EXCHANGE",source:"Published wallet list"}]}]}),{GEMINI_API_KEY:"k"})).json();
+  assert.equal((await api.handleExchangeAttribution(request({user_id:"analyst",chain:"tron",wallets:[{address:"TExch"}]},""),ENV)).status,401);
+  assert.equal((await api.handleExchangeAttribution(request({user_id:"analyst",chain:"dogecoin",wallets:[{address:"x"}]}),ENV)).status,400);
+  const ok=await (await api.handleExchangeAttribution(request({user_id:"analyst",chain:"tron",wallets:[{address:"TExch",score:86,labelled_neighbours:[{address:"TOkx",name:"OKX",category:"EXCHANGE",source:"Published wallet list"}]}]}),ENV)).json();
   assert.equal(ok.attributions[0].likely_exchange,"OKX");
   assert.equal(ok.attributions[0].confidence,"moderate");
   assert.match(ok.note,/Not a sourced attribution/);

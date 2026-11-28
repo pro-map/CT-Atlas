@@ -1139,7 +1139,7 @@ async function waitBeforeGeminiRetry(attempt, response, lastAttempt) {
 
 // The interactive features' last fallback. Gemini 3.1 Flash Lite has its own free
 // quota (500 requests/day), separate from 3.5 Flash Lite (primary) and 3.6 Flash
-// (first fallback, 20/day); the background jobs that share it stay under 400/day.
+// (first fallback, 20/day); the background jobs that share it stay under 450/day.
 const GEMINI_SECOND_FALLBACK_MODEL = "gemini-3.1-flash-lite";
 
 // Picks the model for each attempt of one Gemini request: the models take turns,
@@ -1191,11 +1191,20 @@ async function callGemini(env, input) {
   const maxAttempts = 5;
   const deadline = Date.now() + GEMINI_CALL_DEADLINE_MS;
   let lastError = null;
+  const budget = env.__geminiBudget;
+  if (typeof budget?.claim !== "function") {
+    throw new Error("The daily AI allowance could not be checked, so no AI request was sent.");
+  }
 
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
     // A retry starts only while one whole attempt still fits before the deadline.
     if (attempt && Date.now() + GEMINI_ATTEMPT_TIMEOUT_MS > deadline) break;
-    const model = rotation.next();
+    // Fixed before the allowance is asked: a slow gate shortens this attempt, never the deadline.
+    const attemptEnd = Date.now() + GEMINI_ATTEMPT_TIMEOUT_MS;
+    // Counted before it is sent, whatever its outcome. The gate names the model (one at its
+    // daily cap is skipped); a refusal throws and ends the call.
+    const model = await budget.claim(rotation.candidates(), { feature: "report" });
+    rotation.use(model);
     const body = {
       model,
       input: "Produce the requested analytical report using only this JSON dataset:\n\n" + JSON.stringify(input),
@@ -1220,7 +1229,7 @@ async function callGemini(env, input) {
           "Content-Type": "application/json"
         },
         body: JSON.stringify(body),
-        signal: AbortSignal.timeout(GEMINI_ATTEMPT_TIMEOUT_MS)
+        signal: AbortSignal.timeout(Math.max(1, attemptEnd - Date.now()))
       });
 
       if (response.status === 429 || response.status >= 500) {

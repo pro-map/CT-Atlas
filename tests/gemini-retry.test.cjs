@@ -58,17 +58,22 @@ async function withGeminiMocks(responses, run) {
   }
 }
 
+// The daily AI allowance grants each attempt the model the rotation offers first, as every
+// request would on a day with room left (tests/gemini-daily-cap-worker.test.cjs covers the rest).
+const GRANTING_ALLOWANCE = { claim: async candidates => candidates[0] };
+
 const ENV = {
   GEMINI_MODEL: "gemini-3.5-flash-lite",
   GEMINI_FALLBACK_MODEL: "gemini-3.6-flash",
-  GEMINI_API_KEY: "test-key"
+  GEMINI_API_KEY: "test-key",
+  __geminiBudget: GRANTING_ALLOWANCE
 };
 
 test("a Gemini 503 on configured 3.6 falls back to 3.5 Flash Lite", async () => {
   const { callGemini } = await loadShared();
   await withGeminiMocks([mockResponse(503), successResponse()], async ({ calls }) => {
     const result = await callGemini(
-      { GEMINI_MODEL: "gemini-3.6-flash", GEMINI_API_KEY: "test-key" },
+      { GEMINI_MODEL: "gemini-3.6-flash", GEMINI_API_KEY: "test-key", __geminiBudget: GRANTING_ALLOWANCE },
       { sample: true }
     );
     assert.deepEqual(calls, ["gemini-3.6-flash", "gemini-3.5-flash-lite"]);
