@@ -520,7 +520,7 @@ test('a list that no longer matches the filters is never shown or exported',()=>
 test('list clicks only zoom to events the map shows; the rest open their card',()=>{
   assert.match(extract('openDatabaseEvent'),/if \(isOnMapNow\(event\._mapEventKey\)\)[\s\S]*showDatabaseEventCard\(event\)/);
   const c=vm.createContext({selectedDays:1,mapCategoryScope:'ATTACKS'});
-  vm.runInContext(retirementRuleSource+extract('isMapAttackEvent')+extract('withinDays')+extract('inPeriod')+extract('databaseEventCardNote'),c);
+  vm.runInContext(retirementRuleSource+extract('isMapAttackEvent')+extract('inPeriod')+extract('databaseEventCardNote'),c);
   assert.match(c.databaseEventCardNote({primary_event_type:'ARREST'}),/attacks only/);
   assert.match(c.databaseEventCardNote({primary_event_type:'ATTACK',is_attack:true,latitude:1,longitude:2,published:'2020-01-01T00:00:00Z'}),/last 24 hours/);
   assert.match(c.databaseEventCardNote({primary_event_type:'ATTACK',is_attack:true,latitude:1,longitude:2,published:new Date().toISOString()}),/after the map was loaded/);
@@ -828,8 +828,6 @@ test('the "Show on map" selector defaults to all events and the map file covers 
   assert.match(html,/_filteredMappedEventsCache = mapScopeEvents\(\)\.filter\(/);
   assert.match(html,/const MAP_RECENT_EVENT_DAYS = 181;/);
   assert.match(fs.readFileSync('tools/build_events_map.py','utf8'),/^RECENT_DAYS = 181$/m);
-  // The coverage figures stay about attacks whatever the map shows.
-  assert.match(extract('updateCoverage'),/filteredAllEvents\(\)/);
 });
 
 test('attacks pulse in red on the map, clusters holding one too; the offices are small and static',()=>{
@@ -1233,8 +1231,8 @@ test('an open map ages a RadNuc item out of the 24h badge and marker cache witho
     {id:'stays',_mapKey:'stays',category:'Radiological/Nuclear',published:new Date(now-3600000).toISOString(),latitude:2,longitude:2},
   ];
   Object.assign(c,{
-    updateKPIs:()=>{}, updateFacetCounts:()=>{facets=vm.runInContext('mapScopeCandidates().filter(e=>withinDays(e.published,1)).length',c);},
-    renderEvents:()=>{draws++;},updateCoverage:()=>{},updateTopLocations:()=>{},
+    updateFacetCounts:()=>{facets=vm.runInContext('mapScopeCandidates().filter(e=>withinDays(e.published,1)).length',c);},
+    renderEvents:()=>{draws++;},
     updateCommandCenterPanels:()=>{},updateHealthStatusPanel:()=>{},renderHeaderSituationBrief:()=>{},
     renderDataStateBadge:()=>{},
   });

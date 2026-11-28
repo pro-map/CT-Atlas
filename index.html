@@ -5405,8 +5405,6 @@ function rebuildAgedMap() {
     if (!mapRebuildDeferred || mapPopupOpen || mapSpiderfied) return;
     mapRebuildDeferred = false;
     renderEvents();
-    updateCoverage();
-    updateTopLocations();
 }
 
 map.on("popupopen", () => { mapPopupOpen = true; });
@@ -6794,72 +6792,33 @@ function refreshMapPublication(force = false) {
 }
 
 
-function withinDays(
-    dateString,
-    days
-) {
-
-
-    if (
-        !dateString
-    ) {
-
-        return false;
-
-    }
-
-
-    const eventDate =
-        new Date(
-            dateString
-        );
-
-
-    if (
-        isNaN(
-            eventDate.getTime()
-        )
-    ) {
-
-        return false;
-
-    }
-
-
-    const cutoff =
-        new Date(
-
-            Date.now()
-
-            -
-
-            days
-            *
-            24
-            *
-            60
-            *
-            60
-            *
-            1000
-
-        );
-
-
-    return (
-        eventDate >= cutoff
-    );
-
-}
-
 // An event belongs to a period when its article falls in it OR when it reached
 // CT Atlas in it (added_at, set by the collector). From 12 to 26 Nov 2026 a
 // quarter of the attacks arrived with an article already more than a day old
 // (late sources, date-only timestamps, a late collection), so a "last 24 hours"
 // keyed on the article alone never showed them. Records collected before the
 // field existed have no added_at and follow their article only.
+//
+// The minute tick asks this some 56,000 times, and parsing both dates at every
+// call took half of its time. The later of the two times is kept per record, in
+// a WeakMap on this function: nothing is written on the record, so a spread or
+// JSON copy carries nothing stale. It is read again when either date changes.
+// An empty or unreadable date counts as never.
 function inPeriod(event, days) {
-    return withinDays(event?.published, days) || withinDays(event?.added_at, days);
+    const published = event?.published;
+    const added = event?.added_at;
+    const times = inPeriod.times || (inPeriod.times = new WeakMap());
+    const keyed = Object(event) === event;
+    let known = keyed ? times.get(event) : undefined;
+    if (!known || known.published !== published || known.added !== added) {
+        const time = value => {
+            const ms = value ? new Date(value).getTime() : NaN;
+            return Number.isNaN(ms) ? -Infinity : ms;
+        };
+        known = { published, added, ms: Math.max(time(published), time(added)) };
+        if (keyed) times.set(event, known);
+    }
+    return known.ms >= Date.now() - days * 86400000;
 }
 
 // "Added to CT Atlas ..." for an event that arrived more than a day after its
@@ -6950,20 +6909,22 @@ function normalizeCategoryName(category) {
 
 // Memoized on the event object itself: allEvents is loaded once from JSON and
 // never mutated afterward, so the derived category list never changes for a
-// given event -- but eventCategories() is called 15+ places across a single
-// refreshDashboard() (categoryMatches, updateFacetCounts, chronology,
-// command-center panels...), each redoing the same Set/regex work
+// given event -- but eventCategories() is called in many places across a single
+// refreshDashboard() (categoryMatches, updateFacetCounts, markers, chronology...),
+// each redoing the same Set/regex work
 // from scratch without this cache. Callers only ever read the returned array
 // (see the mutation-safety check kept in the map-performance test), never push
-// onto it, so returning the same cached array is safe.
+// onto it, so returning the same cached array is safe. The cache is read first:
+// only a record that passed the retirement check has one, so checking it again
+// was wasted work, repeated at every call of every minute tick.
 function eventCategories(
     event
 ) {
 
-    if (isRetiredJudicialEvent(event)) return [];
     if (event._categoriesCache) {
         return event._categoriesCache;
     }
+    if (isRetiredJudicialEvent(event)) return [];
 
     const rawCategories =
         Array.isArray(event.categories) && event.categories.length
@@ -7133,14 +7094,14 @@ function searchMatches(
 
 
 
-// filteredAllEvents()/filteredMappedEvents() are each called 5-6 separate times
-// across a single refreshDashboard() (renderEvents, updateCoverage,
-// updateTopLocations, chronologyBaseEvents...), every time re-scanning the full
-// ~4,700-event array with the same filter state. Cached here and invalidated
-// once at the top of refreshDashboard() (invalidateFilterCache()), so a single
-// filter/search/category/group change re-scans the array once instead of 5-6
-// times. selectedCategories()/selectedGroups() are also read from the DOM only
-// once per scan here instead of once per event (see categoryMatches/groupMatches).
+// filteredAllEvents()/filteredMappedEvents() are read several times in a single
+// refreshDashboard() or minute tick (renderEvents and its counter, the tick's
+// check for aged-out markers, isOnMapNow...), every time with the same filter
+// state. Cached here and invalidated once at the top of refreshDashboard()
+// (invalidateFilterCache()), so a single filter/search/category/group change
+// re-scans the events once. selectedCategories()/selectedGroups() are also read
+// from the DOM only once per scan here instead of once per event (see
+// categoryMatches/groupMatches).
 let _filteredAllEventsCache = null;
 let _filteredMappedEventsCache = null;
 let _mapScopeEventsCache = null;
@@ -7152,8 +7113,8 @@ function invalidateFilterCache() {
 }
 
 // What "Show on map" draws: "ALL" (the default), "ATTACKS", or one other
-// category. filteredAllEvents() stays attacks only: the coverage figures are about
-// attacks whatever the map shows.
+// category. filteredAllEvents() stays attacks only, the map file's events:
+// mapScopeEvents() adds the other categories from its recent_events.
 let mapCategoryScope = "ALL";
 
 const MAP_SCOPE_TITLES = {
@@ -7283,99 +7244,6 @@ function filteredMappedEvents() {
     );
 
     return _filteredMappedEventsCache;
-
-}
-
-
-
-function countMapped(
-    days
-) {
-
-
-    const selected =
-        selectedCategories();
-
-
-    return allEvents.filter(
-
-        event => {
-
-
-            const categories =
-                eventCategories(
-                    event
-                );
-
-
-            return (
-
-                event.excluded_from_map !== true
-
-                &&
-
-                event.latitude != null
-
-                &&
-
-                event.longitude != null
-
-                &&
-
-                inPeriod(event, days)
-
-                &&
-
-                categories.some(
-                    category =>
-                        selected.includes(
-                            category
-                        )
-                )
-
-            );
-
-        }
-
-    ).length;
-
-}
-
-
-
-function updateKPIs() {
-
-
-    document.getElementById(
-        "kpi24"
-    ).innerText =
-        countMapped(
-            1
-        );
-
-
-    document.getElementById(
-        "kpi7"
-    ).innerText =
-        countMapped(
-            7
-        );
-
-
-    document.getElementById(
-        "kpi30"
-    ).innerText =
-        countMapped(
-            30
-        );
-
-
-    document.getElementById(
-        "kpi120"
-    ).innerText =
-        countMapped(
-            120
-        );
 
 }
 
@@ -7931,7 +7799,7 @@ function renderEvents() {
     // login unlock swaps it from visibility:hidden to visible) with a momentarily
     // zero-height client rect: leaflet.heat sizes its canvas from that rect and throws
     // (IndexSizeError) if it is 0, which -- uncaught -- would abort every call after
-    // renderEvents() in refreshDashboard() (updateCoverage, renderChronology, etc.).
+    // renderEvents() in refreshDashboard() (the timeline, renderChronology, etc.).
     // Wrapping this in try/catch keeps that guarantee real instead of just commented.
     if (
         showHeat
@@ -8031,262 +7899,6 @@ function renderEvents() {
 
 }
 
-
-
-function updateCoverage() {
-
-    const events =
-        filteredAllEvents();
-
-
-    let city =
-        0;
-
-
-    let region =
-        0;
-
-
-    let country =
-        0;
-
-
-    let unknown =
-        0;
-
-
-    events.forEach(
-
-        event => {
-
-            if (
-                event.location_precision
-                ===
-                "city"
-            ) {
-
-                city++;
-
-            }
-
-
-            else if (
-                event.location_precision
-                ===
-                "region"
-            ) {
-
-                region++;
-
-            }
-
-
-            else if (
-                event.location_precision
-                ===
-                "country_capital"
-            ) {
-
-                country++;
-
-            }
-
-
-            else {
-
-                unknown++;
-
-            }
-
-        }
-
-    );
-
-
-    const total =
-        city
-        +
-        region
-        +
-        country
-        +
-        unknown;
-
-
-    const rate =
-
-        total
-
-        ?
-
-        (
-            (
-                city
-                +
-                region
-                +
-                country
-            )
-
-            /
-
-            total
-
-            *
-
-            100
-
-        ).toFixed(
-            1
-        )
-
-        :
-
-        "0.0";
-
-
-    document.getElementById(
-        "coverageCity"
-    ).innerText =
-        city;
-
-
-    document.getElementById(
-        "coverageRegion"
-    ).innerText =
-        region;
-
-
-    document.getElementById(
-        "coverageCountry"
-    ).innerText =
-        country;
-
-
-    document.getElementById(
-        "coverageUnknown"
-    ).innerText =
-        unknown;
-
-
-    document.getElementById(
-        "coverageRate"
-    ).innerText =
-
-        rate
-        +
-        "%";
-
-}
-
-
-function renderRanking(
-    elementId,
-    values
-) {
-
-
-    const element =
-        document.getElementById(
-            elementId
-        );
-
-
-    element.innerHTML =
-        "";
-
-
-    if (
-        values.length
-        ===
-        0
-    ) {
-
-
-        element.innerHTML = `
-
-        <li class="analytics-item">
-
-            <span class="analytics-name">
-                No data
-            </span>
-
-            <span class="analytics-value">
-                —
-            </span>
-
-        </li>
-
-        `;
-
-
-        return;
-
-    }
-
-
-    values.forEach(
-
-        item => {
-
-
-            const li =
-                document.createElement(
-                    "li"
-                );
-
-
-            li.className =
-                "analytics-item";
-
-
-            li.innerHTML = `
-
-                <span class="analytics-name">
-
-                    ${escapeHtml(item[0])}
-
-                </span>
-
-                <span class="analytics-value">
-
-                    ${item[1]}
-
-                </span>
-
-            `;
-
-
-            element.appendChild(
-                li
-            );
-
-        }
-
-    );
-
-}
-
-
-
-function updateTopLocations() {
-    const visible=filteredMappedEvents();
-    const countryCounts={};
-    const cityCounts={};
-    visible.forEach(event=>{
-        if(event.country && event.location_precision!=="unlocated"){
-            countryCounts[event.country]=(countryCounts[event.country]||0)+1;
-        }
-        if(event.city && event.location_precision==="city"){
-            const hotspot=event.city+(event.country?", "+event.country:"");
-            cityCounts[hotspot]=(cityCounts[hotspot]||0)+1;
-        }
-    });
-    const countries=Object.entries(countryCounts).sort((a,b)=>b[1]-a[1]).slice(0,5);
-    const hotspots=Object.entries(cityCounts).sort((a,b)=>b[1]-a[1]).slice(0,5);
-    renderRanking("topCountries",countries);
-    renderRanking("topHotspots",hotspots);
-}
 
 
 // ============================================================
@@ -9923,51 +9535,6 @@ function initialiseCommandCenterLayout() {
 }
 
 
-function visibleEventsForPeriod(
-    days
-) {
-
-    const selected =
-        selectedCategories();
-
-    return allEvents.filter(
-        event => {
-
-            if (
-                event.excluded_from_map === true
-                ||
-                event.location_precision === "unlocated"
-                ||
-                event.latitude == null
-                ||
-                event.longitude == null
-            ) {
-                return false;
-            }
-
-            const categories =
-                eventCategories(
-                    event
-                );
-
-            return (
-                inPeriod(event, days)
-                &&
-                categories.some(
-                    category =>
-                        selected.includes(
-                            category
-                        )
-                )
-            );
-
-        }
-    );
-
-}
-
-
-
 function parseEventOccurrenceDate(event) {
 
     const candidateFields = [
@@ -10177,25 +9744,10 @@ function shiftCalendarDateStringToDate(
 const TIMELINE_DAY_FORMAT = new Intl.DateTimeFormat("en-GB", { timeZone: "UTC", day: "2-digit", month: "short" });
 
 
+// Only the timeline under the map is on screen. The analytics rail beside it
+// (24h counts, countries, category bars, top lists) is hidden at every width,
+// so it is no longer computed, here or anywhere else.
 function updateCommandCenterPanels() {
-
-    const events24 =
-        visibleEventsForPeriod(
-            1
-        );
-
-    const countries24 =
-        new Set(
-            events24
-            .map(
-                event =>
-                    event.country
-            )
-            .filter(
-                Boolean
-            )
-        );
-
 
     const setText =
         (
@@ -10216,208 +9768,6 @@ function updateCommandCenterPanels() {
             }
 
         };
-
-
-    setText(
-        "rail24",
-        events24.length
-    );
-
-    setText(
-        "railCountries",
-        countries24.size
-    );
-
-    setText(
-        "summaryNewEvents",
-        events24.length
-    );
-
-
-    const categoryCounts =
-        {};
-
-    events24.forEach(
-        event => {
-
-            eventCategories(
-                event
-            ).forEach(
-                category => {
-
-                    categoryCounts[
-                        category
-                    ] =
-                        (
-                            categoryCounts[
-                                category
-                            ]
-                            ||
-                            0
-                        )
-                        +
-                        1;
-
-                }
-            );
-
-        }
-    );
-
-
-    setText(
-        "summaryAttacks",
-        categoryCounts[
-            "Attacks"
-        ]
-        ||
-        0
-    );
-
-
-    setText(
-        "summaryArrests",
-        categoryCounts[
-            "Arrests"
-        ]
-        ||
-        0
-    );
-
-    setText(
-        "summaryFinancing",
-        categoryCounts[
-            "Terrorist Financing"
-        ]
-        ||
-        0
-    );
-
-
-    const mapped =
-        allEvents.filter(
-            event =>
-                event.excluded_from_map !== true
-                &&
-                event.location_precision !== "unlocated"
-                &&
-                event.latitude != null
-                &&
-                event.longitude != null
-        ).length;
-
-    const total =
-        allEvents.length;
-
-    const coverageRate =
-        total
-        ?
-        (
-            mapped
-            /
-            total
-            *
-            100
-        ).toFixed(
-            1
-        )
-        :
-        "0.0";
-
-    setText(
-        "coverageStripValue",
-        coverageRate
-        +
-        "%"
-    );
-
-
-    const categoryMiniBars =
-        document.getElementById(
-            "categoryMiniBars"
-        );
-
-    if (
-        categoryMiniBars
-    ) {
-
-        const order = [
-            ["Attacks", "ATTACK"],
-            ["Counter Terrorism Action", "CT ACTION"],
-            ["Arrests", "ARREST"],
-            ["Terrorist Financing", "FINANCING"],
-            ["Weapons", "WEAPONS"],
-            ["Maritime Security", "MARITIME"],
-            ["Online / Cyber / AI", "ONLINE / CYBER / AI"],
-            ["Radiological/Nuclear", "RAD/NUC"],
-            ["Chemicals and Explosives", "CHEM/EXP"],
-            ["Biological Terrorism", "BIO"]
-        ];
-
-        const maxValue =
-            Math.max(
-                1,
-                ...order.map(
-                    item =>
-                        categoryCounts[
-                            item[
-                                0
-                            ]
-                        ]
-                        ||
-                        0
-                )
-            );
-
-        categoryMiniBars.innerHTML =
-            order
-            .slice(
-                0,
-                6
-            )
-            .map(
-                item => {
-
-                    const value =
-                        categoryCounts[
-                            item[
-                                0
-                            ]
-                        ]
-                        ||
-                        0;
-
-                    const width =
-                        (
-                            value
-                            /
-                            maxValue
-                            *
-                            100
-                        ).toFixed(
-                            1
-                        );
-
-                    return `
-                        <div class="category-mini-row">
-                            <span>${item[1]}</span>
-                            <div class="category-mini-track">
-                                <div
-                                    class="category-mini-fill"
-                                    style="width:${width}%"
-                                ></div>
-                            </div>
-                            <strong>${value}</strong>
-                        </div>
-                    `;
-
-                }
-            )
-            .join(
-                ""
-            );
-
-    }
 
 
     const timelineBars =
@@ -10780,6 +10130,31 @@ function updateFacetCounts() {
         selectedCategories();
 
 
+    // One pass over the "Show on map" scope serves every period button: only the
+    // period differs from one button to the next. The scope used to be filtered
+    // again for each button, four times a minute.
+    const candidates =
+        mapScopeCandidates().filter(
+            event =>
+                facetMappedEvent(
+                    event
+                )
+                &&
+                searchMatches(
+                    event
+                )
+                &&
+                eventCategories(
+                    event
+                ).some(
+                    category =>
+                        selected.includes(
+                            category
+                        )
+                )
+        );
+
+
     document.querySelectorAll(
         ".time-button"
     ).forEach(
@@ -10791,36 +10166,9 @@ function updateFacetCounts() {
                 );
 
             const count =
-                mapScopeCandidates().filter(
-                    event => {
-
-                        if (
-                            !facetMappedEvent(
-                                event
-                            )
-                            ||
-                            !inPeriod(event, days)
-                            ||
-                            !searchMatches(
-                                event
-                            )
-                        ) {
-                            return false;
-                        }
-
-                        const categories =
-                            eventCategories(
-                                event
-                            );
-
-                        return categories.some(
-                            category =>
-                                selected.includes(
-                                    category
-                                )
-                        );
-
-                    }
+                candidates.filter(
+                    event =>
+                        inPeriod(event, days)
                 ).length;
 
             const badge =
@@ -12936,6 +12284,8 @@ function scheduleDashboardRefresh(delay = 0) {
 
 // Rolling windows age while the page remains open. Refresh their counts every
 // minute, rebuilding markers only when membership changes so panning is kept.
+// The KPI tiles, the analytics rail and the coverage box are hidden at every
+// width: neither this tick nor refreshDashboard() computes them any more.
 let dashboardClockMinute = -1;
 
 function refreshTimeSensitiveDashboard() {
@@ -12945,7 +12295,6 @@ function refreshTimeSensitiveDashboard() {
     dashboardClockMinute = minute;
     const mappedBefore = filteredMappedEvents().map(event => event._mapKey).join("\n");
     invalidateFilterCache();
-    updateKPIs();
     updateFacetCounts();
     if (mappedBefore !== filteredMappedEvents().map(event => event._mapKey).join("\n")) mapRebuildDeferred = true;
     rebuildAgedMap();
@@ -12961,15 +12310,9 @@ function refreshDashboard() {
     dashboardClockMinute = Math.floor(Date.now() / 60000);
     invalidateFilterCache();
 
-    updateKPIs();
-
     updateFacetCounts();
 
     renderEvents();
-
-    updateCoverage();
-
-    updateTopLocations();
 
     updateCommandCenterPanels();
 

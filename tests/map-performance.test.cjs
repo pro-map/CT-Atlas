@@ -78,7 +78,7 @@ test("the heat layer can never abort refreshDashboard(): its construction is wra
     "on failure heatLayer must be reset to null, not left pointing at a half-built layer");
   // Regression guard: a 0-height map container at init throws IndexSizeError inside leaflet.heat's
   // own draw(); this must be a caught warning, never an uncaught exception that skips every call
-  // after renderEvents() in refreshDashboard() (updateCoverage, updateTrends, renderChronology...).
+  // after renderEvents() in refreshDashboard() (the timeline, the header brief, renderChronology...).
   assert.ok(heatBlock.includes("console.warn"));
   assert.ok(heatBlock.includes("Heat layer unavailable for this render"));
 });
@@ -142,7 +142,7 @@ test("renderEvents cancels pending slices before it clears the cluster",()=>{
 
 function agingHarness(){
   let draws=0;
-  const c=vm.createContext({renderEvents(){draws++;},updateCoverage(){},updateTopLocations(){}});
+  const c=vm.createContext({renderEvents(){draws++;}});
   vm.runInContext("let mapPopupOpen = false; let mapSpiderfied = false; let mapRebuildDeferred = true;"+extract("rebuildAgedMap"),c);
   return {c,draws:()=>draws,set:code=>vm.runInContext(code,c)};
 }
@@ -167,6 +167,84 @@ test("closing a popup lets a waiting rebuild run, after the next popup had the c
   assert.match(html,/map\.on\("popupclose", \(\) => \{ mapPopupOpen = false; setTimeout\(rebuildAgedMap, 0\); \}\);/);
   assert.match(html,/markerCluster\.on\("unspiderfied", \(\) => \{ mapSpiderfied = false; setTimeout\(rebuildAgedMap, 0\); \}\);/);
   assert.match(extract("refreshTimeSensitiveDashboard"),/mapRebuildDeferred = true;\s*rebuildAgedMap\(\);/);
+});
+
+// The minute tick took 137-309 ms (median 274) of every visible tab's main thread
+// on 27 Nov 2026, and a period click 0.4-0.9 s: the period buttons filtered the map
+// scope once each, every check re-read its dates, and hidden panels were recomputed.
+function facetHarness(events){
+  let scopes=0;
+  const buttons=[1,7,30,120].map(days=>{
+    const badge={textContent:""};
+    return {dataset:{days:String(days)},title:"",badge,querySelector:selector=>selector===".time-count"?badge:null};
+  });
+  const c=vm.createContext({Number,
+    document:{querySelectorAll:selector=>selector===".time-button"?buttons:[]},
+    initialiseFacetCountBadges(){},selectedCategories:()=>["Attacks","Arrests"],
+    mapScopeCandidates:()=>{scopes++;return events;},searchMatches:()=>true,eventCategories:event=>event.categories,
+    mapDataOlderThan:()=>false,dataPublishedTime:()=>null,mapDataFacts:null,collectionStatusDate:String});
+  vm.runInContext(extract("facetMappedEvent")+extract("inPeriod")+extract("updateFacetCounts"),c);
+  return {c,badges:()=>buttons.map(button=>button.badge.textContent),scopes:()=>scopes};
+}
+
+test("the four period buttons count the map scope in one pass, not one pass each",()=>{
+  const hour=3600000,day=24*hour,ago=ms=>new Date(Date.now()-ms).toISOString();
+  const h=facetHarness([
+    {categories:["Attacks"],published:ago(hour),latitude:1,longitude:1},
+    {categories:["Arrests"],published:ago(3*day),latitude:1,longitude:1},
+    {categories:["Arrests"],published:ago(20*day),added_at:ago(hour),latitude:1,longitude:1},
+    {categories:["Attacks"],published:ago(100*day),latitude:1,longitude:1},
+    {categories:["Weapons"],published:ago(hour),latitude:1,longitude:1},
+    {categories:["Attacks"],published:ago(hour),latitude:1,longitude:1,location_precision:"unlocated"},
+    {categories:["Attacks"],published:ago(hour)},
+  ]);
+  h.c.updateFacetCounts();
+  assert.equal(h.scopes(),1);
+  assert.deepEqual(h.badges(),["2","3","3","4"],"a late arrival counts in 24H; other categories and unplaced events do not");
+});
+
+test("a category list already worked out costs no retirement check",()=>{
+  // 65,000 retirement checks a tick, 45-50 ms, on records already cleared at load.
+  let checks=0;
+  const c=vm.createContext({isRetiredJudicialEvent:()=>{checks++;return false;},isJudicialCategory:()=>false,
+    normalizeCategoryName:String,eventLooksLikeMaritimePiracy:()=>false});
+  vm.runInContext(extract("eventCategories"),c);
+  const event={categories:["Attacks","Weapons"]};
+  for(let pass=0;pass<5;pass++)assert.deepEqual([...c.eventCategories(event)],["Attacks","Weapons"]);
+  assert.equal(checks,1,"checked once, when the list is worked out");
+});
+
+test("the minute tick and a rebuild no longer compute the panels hidden at every width",()=>{
+  const css=html.replace(/\r\n/g,"\n");
+  assert.match(css,/#sidebar \.kpis \{\n    display: none;\n\}/,"the KPI tiles");
+  assert.match(css,/\n#analyticsRail \{\n    display: none !important;\n\}/,"the analytics rail");
+  assert.match(css,/#sidebar \.coverage-box \{\n    display: none !important;\n\}/,"the coverage box");
+  const hidden=["updateKPIs","updateCoverage","updateTopLocations"];
+  const shown=["updateFacetCounts","renderEvents","updateCommandCenterPanels","updateHealthStatusPanel","renderHeaderSituationBrief","renderDataStateBadge"];
+  const calls=[];
+  const c=vm.createContext({Date,Math,allEvents:[{}],recentContextEvents:[],chronologyOpen:false,
+    mapRebuildDeferred:true,mapPopupOpen:false,mapSpiderfied:false,filteredMappedEvents:()=>[],invalidateFilterCache(){}});
+  for(const name of [...hidden,...shown])c[name]=()=>{calls.push(name);};
+  vm.runInContext("let dashboardClockMinute = -1;"+["rebuildAgedMap","refreshTimeSensitiveDashboard","refreshDashboard"].map(extract).join("\n"),c);
+  c.refreshTimeSensitiveDashboard();
+  c.refreshDashboard();
+  c.mapRebuildDeferred=true;
+  c.rebuildAgedMap();
+  assert.deepEqual(calls.filter(name=>hidden.includes(name)),[]);
+  for(const name of shown)assert.ok(calls.includes(name),name+" still runs");
+  for(const name of ["countMapped","visibleEventsForPeriod",...hidden])assert.doesNotMatch(html,new RegExp(`function ${name}\\(`));
+  // The command-centre panels write the timeline under the map, nothing else.
+  const read=new Set();
+  const nodes=new Map();
+  const node=id=>{read.add(id);if(!nodes.has(id))nodes.set(id,{textContent:"",innerHTML:""});return nodes.get(id);};
+  const panels=vm.createContext({Date,Intl,Map,Math,document:{getElementById:node},allEvents:[{published:new Date().toISOString()}]});
+  const start=html.indexOf("const PARIS_DAY_FORMAT");
+  vm.runInContext(html.slice(start,html.indexOf("function parisCalendarDateString(",start))+
+    html.slice(html.indexOf("const TIMELINE_DAY_FORMAT"),html.indexOf("function updateCommandCenterPanels("))+
+    ["parisCalendarDateString","shiftCalendarDateString","shiftCalendarDateStringToDate","updateCommandCenterPanels"].map(extract).join("\n"),panels);
+  panels.updateCommandCenterPanels();
+  assert.deepEqual([...read].sort(),["timelineBars","timelineStartLabel","timelineTodayLabel"]);
+  assert.equal(nodes.get("timelineTodayLabel").textContent,"Today 1");
 });
 
 test("a marker still waiting for its slice falls back to centring the map instead of throwing",()=>{
