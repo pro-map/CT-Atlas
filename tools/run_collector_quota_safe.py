@@ -31,10 +31,12 @@ MIN_GEMINI_INTERVAL=max(0.0,float(os.getenv("GEMINI_MIN_SECONDS_BETWEEN_CALLS","
 OVERFLOW_MODEL=os.getenv("AI_SELECTION_OVERFLOW_MODEL","").strip()
 OVERFLOW_RUN_BUDGET=max(0,int(os.getenv("AI_SELECTION_OVERFLOW_MAX_CALLS_PER_RUN","0") or 0)) if OVERFLOW_MODEL else 0
 OVERFLOW_DAY_BUDGET=max(0,int(os.getenv("AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET","0") or 0)) if OVERFLOW_MODEL else 0
-# No overflow request this late in a run: the geolocation and the commit
-# steps still need their time.
+# No Gemini request this late in a run, on either model and for any purpose
+# (selection, incident consolidation, the trend brief): the geolocation and the
+# commit steps still need their time within the step's 240 min.
 OVERFLOW_DEADLINE_MINUTES=float(os.getenv("AI_SELECTION_OVERFLOW_DEADLINE_MINUTES","200") or 200)
-# The wait before the recent lane's second pass after a temporary failure.
+# The wait before the recent lane's second pass when the lane ended on failed
+# batches; one whose last batch was answered after a skip waits a minute at most.
 RECENT_RETRY_WAIT_SECONDS=max(0.0,float(os.getenv("AI_SELECTION_RECENT_RETRY_WAIT_SECONDS","900") or 900))
 PROCESS_START=time.monotonic()
 PACIFIC=ZoneInfo("America/Los_Angeles")
@@ -89,13 +91,42 @@ if RESUME_PENDING:
     RUN_BUDGET,OVERFLOW_RUN_BUDGET=recovery_caps(START_USAGE,START_DAY,RUN_BUDGET,DAY_BUDGET,OVERFLOW_RUN_BUDGET,OVERFLOW_DAY_BUDGET)
     HISTORICAL_RUN_BUDGET=min(HISTORICAL_RUN_BUDGET,RUN_BUDGET+OVERFLOW_RUN_BUDGET)
     MAINTENANCE_RUN_BUDGET=0
+# The Pacific day the ledger counts for. START_DAY stays the day the run began:
+# release_slot() completes a slot of that day only.
+LEDGER_DAY=START_DAY
+
+def _roll_day():
+    """At Pacific midnight (09:00 Paris) the new quota day starts at zero: only
+    this run's later calls count for it, and none of its slots has run yet. A
+    run that crossed midnight used to stamp the old day's whole usage on the
+    new day, and the next slots found the day's budget spent."""
+    global LEDGER_DAY,START_CALLS,START_OVERFLOW
+    today=pacific_day()
+    if today!=LEDGER_DAY:
+        LEDGER_DAY=today
+        START_CALLS=-calls
+        START_OVERFLOW=-overflow_calls
+        COMPLETED_SLOTS.clear()
 
 def today_calls(): return START_CALLS+calls
 def today_overflow(): return START_OVERFLOW+overflow_calls
+def seconds_left(): return OVERFLOW_DEADLINE_MINUTES*60-(time.monotonic()-PROCESS_START)
 def overflow_left():
     if not OVERFLOW_MODEL or overflow429: return False
-    if (time.monotonic()-PROCESS_START)/60>=OVERFLOW_DEADLINE_MINUTES: return False
+    if seconds_left()<=0: return False
     return overflow_calls<OVERFLOW_RUN_BUDGET and today_overflow()<OVERFLOW_DAY_BUDGET
+
+def spent_caps():
+    """Every cap that is spent, for the stop message. On 25 November 2026 the
+    second pass stopped when the overflow's cap ran out, and the message named
+    only the primary's."""
+    caps=[]
+    for model,run_used,day_used,per_run,per_day in (
+            (collector.AI_SELECTION_MODEL,calls,today_calls(),RUN_BUDGET,DAY_BUDGET),
+            (OVERFLOW_MODEL,overflow_calls,today_overflow(),OVERFLOW_RUN_BUDGET,OVERFLOW_DAY_BUDGET)):
+        if model and run_used>=per_run: caps.append(f"{model} {per_run} calls/run")
+        if model and day_used>=per_day: caps.append(f"{model} {per_day} calls/Pacific day")
+    return "; ".join(caps)
 
 def mark_overflow(cache):
     """Reviews made this run by the overflow model record it."""
@@ -153,9 +184,10 @@ def runtime_telemetry():
 
 
 def inject(cache):
+    _roll_day()
     mark_overflow(cache)
-    cache["selection_quota_usage"]={"pacific_day":pacific_day(),"calls":today_calls(),"daily_budget":DAY_BUDGET,"overflow_calls":today_overflow(),"overflow_daily_budget":OVERFLOW_DAY_BUDGET,"last_updated":datetime.now(timezone.utc).isoformat()}
-    cache['selection_quota_usage']['completed_daily_slots']=sorted(COMPLETED_SLOTS) if pacific_day()==START_DAY else []
+    cache["selection_quota_usage"]={"pacific_day":LEDGER_DAY,"calls":today_calls(),"daily_budget":DAY_BUDGET,"overflow_calls":today_overflow(),"overflow_daily_budget":OVERFLOW_DAY_BUDGET,"last_updated":datetime.now(timezone.utc).isoformat()}
+    cache['selection_quota_usage']['completed_daily_slots']=sorted(COMPLETED_SLOTS)
     cache["selection_runtime_telemetry"]=runtime_telemetry()
     return cache
 
@@ -173,13 +205,17 @@ def record_failure(reason,detail):
 
 
 LANE_SKIPPED_BATCH=False
+# Whether the lane's latest batch was skipped. A lane whose last batches were
+# skipped ended inside an outage, even with fewer than five in a row.
+LAST_BATCH_SKIPPED=False
 def batch_skipped(error):
     """collector.ai_select_events skipped one batch after a temporary error and
     goes on: a later, different failure must still be recorded, and the
     candidates left undecided are already explained by that error."""
-    global CURRENT_FAILURE,LANE_SKIPPED_BATCH
+    global CURRENT_FAILURE,LANE_SKIPPED_BATCH,LAST_BATCH_SKIPPED
     CURRENT_FAILURE=None
     LANE_SKIPPED_BATCH=True
+    LAST_BATCH_SKIPPED=True
 collector.selection_batch_skipped=batch_skipped
 
 
@@ -201,8 +237,9 @@ def check_lane_budget():
 
 
 def tracked_process_batch(batch):
+    global LAST_BATCH_SKIPPED
     try:
-        return PROCESS_BATCH(batch)
+        results=PROCESS_BATCH(batch)
     except RECOGNIZED_ERRORS as error:
         if CURRENT_FAILURE is None:
             if isinstance(error,collector.AISelectionTransientError):
@@ -213,6 +250,8 @@ def tracked_process_batch(batch):
                 reason="quota_429" if hit429 or overflow429 else "selection_quota"
             record_failure(reason,error)
         raise
+    LAST_BATCH_SKIPPED=False
+    return results
 collector.process_ai_selection_batch=tracked_process_batch
 
 def is_selection(kwargs):
@@ -228,6 +267,20 @@ def pace():
         wait=last_gemini_call+MIN_GEMINI_INTERVAL-time.monotonic()
         if wait>0: time.sleep(wait)
     last_gemini_call=time.monotonic()
+# pace() does the pacing. The collector's own 8-s pause after every answer came
+# on top of it: 5 min a run on average, up to 11.7 min, all of it idle.
+collector.AI_SELECTION_PAUSE_SECONDS=0
+
+DEADLINE_DETAIL=f"CT Atlas deadline reached ({OVERFLOW_DEADLINE_MINUTES:g} min into the run); time is reserved for publication and geolocation."
+def bounded(kwargs):
+    """10 s to connect, and no longer to read than the time left (but at least
+    30 s): a request started at 199 min cannot run on to 203. A caller's own
+    shorter limit stays (the trend brief's 180 s)."""
+    timeout=kwargs.get("timeout")
+    read=timeout[1] if isinstance(timeout,tuple) else timeout
+    limit=min(240,max(30,seconds_left()))
+    if isinstance(read,(int,float)): limit=min(limit,read)
+    return dict(kwargs,timeout=(10,limit))
 
 def overflow_post(url,args,kwargs,primary_failure=None):
     """The same selection request on the overflow model, without mutating the
@@ -243,6 +296,7 @@ def overflow_post(url,args,kwargs,primary_failure=None):
     kwargs=dict(kwargs,json=dict(kwargs["json"],model=OVERFLOW_MODEL))
     OVERFLOW_IDS.update(EVENT_ID_RE.findall(str(kwargs["json"].get("input") or "")))
     pace()
+    kwargs=bounded(kwargs)
     try:
         r=POST(url,*args,**kwargs)
     except collector.requests.RequestException as error:
@@ -268,10 +322,16 @@ def post(url,*args,**kwargs):
     global calls,hit429,budget_hit,primary_spent
     gemini="generativelanguage.googleapis.com" in str(url)
     sel=gemini and is_selection(kwargs)
+    if gemini: _roll_day()
     if RESUME_PENDING and gemini and pacific_day()!=START_DAY:
         quota_stop('recovery_day_boundary','Recovery stopped at the Pacific day boundary; restart with a freshly read ledger.')
     if RESUME_PENDING and gemini and not sel:
         raise collector.AISelectionQuotaError('Queue-only recovery does not request trend or incident-maintenance AI.')
+    # Every Gemini request, on either model: the selection stops and publishes
+    # what it reviewed; consolidation and the trend brief take their fallbacks.
+    if gemini and seconds_left()<=0:
+        if sel: quota_stop("selection_deadline",DEADLINE_DETAIL)
+        raise collector.AISelectionQuotaError(DEADLINE_DETAIL)
     if sel:
         check_lane_budget()
         if primary_spent or calls>=RUN_BUDGET or today_calls()>=DAY_BUDGET:
@@ -282,14 +342,14 @@ def post(url,*args,**kwargs):
                 quota_stop("overflow_quota_429","Gemini overflow model returned 429 and no selection budget is left.")
             if primary_spent:
                 quota_stop("primary_quota_429","Gemini article-selection returned 429 and no overflow budget is left.")
-            if OVERFLOW_MODEL and (time.monotonic()-PROCESS_START)/60>=OVERFLOW_DEADLINE_MINUTES:
-                quota_stop("selection_deadline","CT Atlas overflow deadline reached; time is reserved for publication and geolocation.")
             if calls>=RUN_BUDGET:
-                quota_stop("run_budget",f"CT Atlas self-imposed selection budget reached ({RUN_BUDGET} calls/run).")
-            quota_stop("daily_budget",f"CT Atlas daily selection budget reached ({DAY_BUDGET} calls/Pacific day).")
+                quota_stop("run_budget",f"CT Atlas self-imposed selection budget reached ({spent_caps()}).")
+            quota_stop("daily_budget",f"CT Atlas daily selection budget reached ({spent_caps()}).")
         calls+=1
         LANE_CALLS[ACTIVE_LANE]["primary"]+=1
-    if gemini: pace()
+    if gemini:
+        pace()
+        kwargs=bounded(kwargs)
     try:
         r=POST(url,*args,**kwargs)
     except collector.requests.RequestException as error:
@@ -398,8 +458,8 @@ def selection_budget_left():
 
 
 def _select_lane(events,lane):
-    global auto_count,partial,recent_count,backlog_count,ACTIVE_LANE,CURRENT_FAILURE,LANE_SKIPPED_BATCH
-    previous_lane=ACTIVE_LANE; ACTIVE_LANE=lane; CURRENT_FAILURE=None; LANE_SKIPPED_BATCH=False
+    global auto_count,partial,recent_count,backlog_count,ACTIVE_LANE,CURRENT_FAILURE,LANE_SKIPPED_BATCH,LAST_BATCH_SKIPPED
+    previous_lane=ACTIVE_LANE; ACTIVE_LANE=lane; CURRENT_FAILURE=None; LANE_SKIPPED_BATCH=False; LAST_BATCH_SKIPPED=False
     cache=collector.load_selection_cache(); auto=[]; cached_selected=[]; cached_rejected=[]; remaining=[]
     if lane=="maintenance":
         # An earlier relevance-only verdict does not establish the incident
@@ -448,10 +508,12 @@ def _select_lane(events,lane):
     hits=len(cached_selected)+len(cached_rejected)
     print("\n"+"="*70+"\nCT ATLAS GEMINI BUDGET / "+lane.upper()+"\n"+"="*70)
     print(f"Threshold: {THRESHOLD}/100 | Batch: {BATCH} | Cache: {hits}/{len(events)} | Need new AI review: {len(remaining)} | Auto-accept: {len(auto)}")
-    print(f"Selection budget: {RUN_BUDGET}/run, {DAY_BUDGET}/Pacific day | Used before run: {START_CALLS}")
+    # After Pacific midnight START_CALLS is minus this run's earlier calls (see
+    # _roll_day): the new day had none before the run.
+    print(f"Selection budget: {RUN_BUDGET}/run, {DAY_BUDGET}/Pacific day | Used before run: {max(0,START_CALLS)}")
     if lane in ("backlog","maintenance"):
         print(f"Historical envelope: {HISTORICAL_RUN_BUDGET} calls/run total | Maintenance cap: {MAINTENANCE_RUN_BUDGET}")
-    if OVERFLOW_MODEL: print(f"Overflow: {OVERFLOW_MODEL}, {OVERFLOW_RUN_BUDGET}/run, {OVERFLOW_DAY_BUDGET}/Pacific day | Used before run: {START_OVERFLOW}")
+    if OVERFLOW_MODEL: print(f"Overflow: {OVERFLOW_MODEL}, {OVERFLOW_RUN_BUDGET}/run, {OVERFLOW_DAY_BUDGET}/Pacific day | Used before run: {max(0,START_OVERFLOW)}")
     try:
         try:
             if remaining and lane!="recent" and recent_held_back():
@@ -498,12 +560,18 @@ def _select_recent(events):
     reviewed 64 articles on the recovered Gemini while 2,616 recent ones waited.
     """
     kept=_select_lane(events,"recent")
-    resumes_at=(time.monotonic()-PROCESS_START+RECENT_RETRY_WAIT_SECONDS)/60
+    # The long wait is for a lane that ended inside an outage: five failed batches
+    # in a row stopped it, or its last batches were skipped. A lane whose last
+    # batch was answered after a skip was talking to a working model: on 26
+    # November 2026 (12:17 slot) 40 of 3,669 waited 15 min for a 39-s second pass.
+    ended_on_failure=CURRENT_FAILURE is not None or LAST_BATCH_SKIPPED
+    wait=RECENT_RETRY_WAIT_SECONDS if ended_on_failure else min(60,RECENT_RETRY_WAIT_SECONDS)
+    resumes_at=(time.monotonic()-PROCESS_START+wait)/60
     if not recent_held_back() or not selection_budget_left() or resumes_at>=OVERFLOW_DEADLINE_MINUTES:
         return kept
     waiting=[e for e in events if not LANE_RECORDS["recent"][original_fingerprint(e)]["reviewed"]]
-    print(f"Recent lane: {len(waiting)} candidate(s) held back by a temporary failure; second pass in {RECENT_RETRY_WAIT_SECONDS:.0f}s.")
-    time.sleep(RECENT_RETRY_WAIT_SECONDS)
+    print(f"Recent lane: {len(waiting)} candidate(s) held back by a temporary failure; second pass in {wait:.0f}s.")
+    time.sleep(wait)
     return kept+_select_lane(waiting,"recent")
 
 
@@ -569,7 +637,9 @@ def report_selection_failures():
 
 def release_slot():
     """A slot that ran gives up its reservation, even after a crash: recovery_caps
-    otherwise goes on reserving for it and recovery stays closed for the day."""
+    otherwise goes on reserving for it and recovery stays closed for the day.
+    A run that ends on the next Pacific day releases nothing: its slot belongs
+    to the day it started, and the new day's slots have not run."""
     slot=os.getenv('CT_ATLAS_SCHEDULE','')
     if not RESUME_PENDING and slot in SLOTS and pacific_day()==START_DAY:
         COMPLETED_SLOTS.add(slot)

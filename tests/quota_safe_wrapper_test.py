@@ -55,6 +55,30 @@ PACING = textwrap.dedent('''
 ''')
 
 
+# A Gemini answer adds no pause of its own on top of pace(): the collector's
+# selection and consolidation calls run for real against a fake POST.
+NO_PAUSE = textwrap.dedent('''
+    import importlib.util, json, os, sys
+    from types import SimpleNamespace
+    os.environ["GEMINI_API_KEY"] = "test-only"
+    root = sys.argv[1]
+    sys.path.insert(0, os.path.join(root, "tools"))
+    spec = importlib.util.spec_from_file_location("quota_safe", os.path.join(root, "tools", "run_collector_quota_safe.py"))
+    wrapper = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(wrapper)
+    collector = wrapper.collector
+    idle, paced = [], []
+    collector.time = SimpleNamespace(sleep=idle.append, monotonic=lambda: 0.0)
+    wrapper.time = SimpleNamespace(sleep=paced.append, monotonic=lambda: 0.0)
+    text = json.dumps({"results": [], "groups": []})
+    answer = {"steps": [{"type": "model_output", "content": [{"type": "text", "text": text}]}]}
+    wrapper.POST = lambda url, *args, **kwargs: SimpleNamespace(status_code=200, json=lambda: answer, text="")
+    collector.call_ai_selection_batch([{"event_id": "evt-1"}])
+    collector.call_gemini_json("Group the incidents below.", "{}", {"type": "object"})
+    print(json.dumps({"idle": idle, "paced": paced}))
+''')
+
+
 # Once 3.5 Flash Lite's selection budget is spent, or it answers 429, the
 # remaining selection requests go to the overflow model within its own budget.
 # Run from an empty directory: no real selection cache, so no usage carried in.
@@ -90,7 +114,7 @@ OVERFLOW = textwrap.dedent('''
         try:
             answers.append(wrapper.collector.requests.post(gemini, json=body).status_code)
         except wrapper.collector.AISelectionQuotaError as error:
-            errors.append(str(error)[:60])
+            errors.append(str(error)[:200])
         except wrapper.collector.requests.RequestException as error:
             errors.append("network: " + str(error)[:40])
     cache = {"items": {"fp-new": {"reviewed_at": "2999-01-01T00:00:00+00:00", "result": {"event_id": "evt-9"}},
@@ -101,6 +125,84 @@ OVERFLOW = textwrap.dedent('''
                       "overflow_calls": usage["overflow_calls"], "calls": usage["calls"],
                       "failures": dict(wrapper.SELECTION_FAILURES),
                       "marked": sorted(k for k, v in cache["items"].items() if v.get("model"))}))
+''')
+
+
+# The collector's own three attempts at one batch, through the real
+# call_ai_selection_batch. argv[2] gives the answers of the primary and of the
+# overflow model in turn (a status or "timeout"; the last one repeats). The
+# collector's 12- and 24-s waits are skipped.
+RETRIES = textwrap.dedent('''
+    import importlib.util, json, os, sys
+    from types import SimpleNamespace
+    os.environ.update({"GEMINI_API_KEY": "test-only", "AI_SELECTION_OVERFLOW_MODEL": "gemini-3.1-flash-lite",
+                       "AI_SELECTION_OVERFLOW_MAX_CALLS_PER_RUN": "20",
+                       "AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET": "50"})
+    root, answers = sys.argv[1], json.loads(sys.argv[2])
+    sys.path.insert(0, os.path.join(root, "tools"))
+    spec = importlib.util.spec_from_file_location("quota_safe", os.path.join(root, "tools", "run_collector_quota_safe.py"))
+    wrapper = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(wrapper)
+    collector = wrapper.collector
+    collector.time = SimpleNamespace(sleep=lambda seconds: None, monotonic=lambda: 0.0)
+    wrapper.time = SimpleNamespace(sleep=lambda seconds: None, monotonic=lambda: wrapper.PROCESS_START)
+    text = json.dumps({"results": []})
+    answer = {"steps": [{"type": "model_output", "content": [{"type": "text", "text": text}]}]}
+    sent = []
+    def fake_post(url, *args, **kwargs):
+        model = "primary" if kwargs["json"]["model"] == collector.AI_SELECTION_MODEL else "overflow"
+        status = answers[model].pop(0) if len(answers[model]) > 1 else answers[model][0]
+        sent.append([model, status])
+        if status == "timeout":
+            raise collector.requests.exceptions.ReadTimeout("slow")
+        return SimpleNamespace(status_code=status, json=lambda: answer, text="")
+    wrapper.POST = fake_post
+    try:
+        collector.call_ai_selection_batch([{"event_id": "evt-0"}])
+        outcome = "answered"
+    except collector.AISelectionTransientError:
+        outcome = "skipped"
+    print(json.dumps({"outcome": outcome, "sent": sent, "calls": [wrapper.calls, wrapper.overflow_calls]}))
+''')
+
+
+# Requests against the deadline, 200 min after the process started: the fake
+# clock stands at argv[2] minutes and each fake request takes argv[3] seconds.
+# A selection request, a consolidation request, a trend request (180 s of its
+# own) and a news feed go out in turn.
+DEADLINE = textwrap.dedent('''
+    import importlib.util, json, os, sys
+    from types import SimpleNamespace
+    os.environ.update({"AI_SELECTION_OVERFLOW_MODEL": "gemini-3.1-flash-lite",
+                       "AI_SELECTION_OVERFLOW_MAX_CALLS_PER_RUN": "5",
+                       "AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET": "50"})
+    root, minutes, takes = sys.argv[1], float(sys.argv[2]), float(sys.argv[3])
+    statuses = json.loads(sys.argv[4]) if len(sys.argv) > 4 else []
+    sys.path.insert(0, os.path.join(root, "tools"))
+    spec = importlib.util.spec_from_file_location("quota_safe", os.path.join(root, "tools", "run_collector_quota_safe.py"))
+    wrapper = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(wrapper)
+    wrapper.PROCESS_START, clock = 0.0, [minutes * 60]
+    wrapper.time = SimpleNamespace(monotonic=lambda: clock[0], sleep=lambda seconds: None)
+    sent = []
+    def fake_post(url, *args, **kwargs):
+        sent.append([url.split("/")[2], (kwargs.get("json") or {}).get("model"), kwargs.get("timeout")])
+        clock[0] += takes
+        return SimpleNamespace(status_code=statuses.pop(0) if statuses else 200, json=lambda: {}, text="")
+    wrapper.POST = fake_post
+    gemini = "https://generativelanguage.googleapis.com/v1beta/interactions"
+    selection = {"model": "gemini-3.5-flash-lite", "system_instruction": "You are the final editorial relevance filter",
+                 "input": "x"}
+    other = {"model": "gemini-3.5-flash-lite", "system_instruction": "Group the incidents below.", "input": "x"}
+    outcomes = []
+    for url, kwargs in ((gemini, {"json": selection, "timeout": 240}), (gemini, {"json": other, "timeout": 240}),
+                        (gemini, {"json": other, "timeout": 180}), ("https://news.example/rss", {"timeout": 20})):
+        try:
+            outcomes.append(wrapper.collector.requests.post(url, **kwargs).status_code)
+        except wrapper.collector.AISelectionQuotaError as error:
+            outcomes.append(str(error))
+    print(json.dumps({"outcomes": outcomes, "sent": sent, "budget_hit": wrapper.budget_hit,
+                      "reasons": [error["reason"] for error in wrapper.SELECTION_ERRORS["recent"]]}))
 ''')
 
 
@@ -119,6 +221,96 @@ QUOTA_RESTORE=textwrap.dedent('''
     wrapper=importlib.util.module_from_spec(spec)
     spec.loader.exec_module(wrapper)
     print(json.dumps({"primary":wrapper.today_calls(),"overflow":wrapper.today_overflow()}))
+''')
+
+
+# Runs around Pacific midnight (09:00 Paris), on a fake clock set in Pacific
+# time with FakeDateTime.at(). "slot": the 06:17 slot of a heavy day, the last
+# slot of its Pacific day, runs past midnight. "next": the 12:17 slot after it.
+# "recovery": a queue-only recovery run crosses midnight.
+BOUNDARY = textwrap.dedent('''
+    import contextlib, datetime as datetime_module, importlib.util, io, json, os, sys
+    from pathlib import Path
+    from types import SimpleNamespace
+    from zoneinfo import ZoneInfo
+    root, mode = sys.argv[1:3]
+    PACIFIC, UTC, Real = ZoneInfo("America/Los_Angeles"), datetime_module.timezone.utc, datetime_module.datetime
+    class FakeDateTime(Real):
+        offset = datetime_module.timedelta(0)
+        @classmethod
+        def now(cls, tz=None):
+            # In UTC, so that a summer test day does not shift a winter time by an hour.
+            return (Real.now(UTC) + cls.offset).astimezone(tz) if tz else Real.now() + cls.offset
+        @classmethod
+        def at(cls, *pacific_time):
+            cls.offset = Real(*pacific_time, tzinfo=PACIFIC) - Real.now(UTC)
+    os.environ.update({"GEMINI_MIN_SECONDS_BETWEEN_CALLS": "0",
+                       "AI_SELECTION_MAX_CALLS_PER_RUN": "100", "AI_SELECTION_DAILY_CALL_BUDGET": "300",
+                       "AI_SELECTION_OVERFLOW_MODEL": "gemini-3.1-flash-lite",
+                       "AI_SELECTION_OVERFLOW_MAX_CALLS_PER_RUN": "65",
+                       "AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET": "195",
+                       "CT_ATLAS_SCHEDULE": {"slot": "17 6 * * *", "next": "17 12 * * *"}.get(mode, "")})
+    ledger = Path("ai_article_selection_cache.json")
+    if mode == "slot":
+        ledger.write_text(json.dumps({"version": "any", "items": {}, "selection_quota_usage": {
+            "pacific_day": "2026-11-26", "calls": 200, "overflow_calls": 130,
+            "completed_daily_slots": ["17 12 * * *", "17 18 * * *"]}}))
+        FakeDateTime.at(2026, 11, 26, 21, 18)
+    elif mode == "recovery":
+        ledger.write_text(json.dumps({"version": "any", "items": {}, "selection_quota_usage": {
+            "pacific_day": "2026-11-26", "calls": 120, "overflow_calls": 30,
+            "completed_daily_slots": ["17 6 * * *", "17 12 * * *", "17 18 * * *"]}}))
+        FakeDateTime.at(2026, 11, 26, 23, 30)
+        sys.argv = [sys.argv[0], "resume-pending"]
+    else:
+        FakeDateTime.at(2026, 11, 27, 3, 17)
+    datetime_module.datetime = FakeDateTime  # the wrapper binds datetime as it loads
+    try:
+        sys.path.insert(0, os.path.join(root, "tools"))
+        spec = importlib.util.spec_from_file_location("quota_safe", os.path.join(root, "tools", "run_collector_quota_safe.py"))
+        wrapper = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(wrapper)
+    finally:
+        datetime_module.datetime = Real
+    # In "slot", the first five primary answers are 503s, each rescued by the overflow model.
+    failures = [503] * 5 if mode == "slot" else []
+    def fake_post(url, *args, **kwargs):
+        primary = kwargs["json"]["model"] == "gemini-3.5-flash-lite"
+        return SimpleNamespace(status_code=failures.pop(0) if primary and failures else 200, json=lambda: {}, text="")
+    wrapper.POST = fake_post
+    def select(count):
+        """count selection requests, each with its own body as each batch has;
+        the message of the error that stops them, if one does."""
+        for _ in range(count):
+            try:
+                wrapper.collector.requests.post("https://generativelanguage.googleapis.com/v1beta/interactions",
+                                                json={"model": "gemini-3.5-flash-lite", "input": "x",
+                                                      "system_instruction": "You are the final editorial relevance filter"})
+            except wrapper.collector.AISelectionQuotaError as error:
+                return str(error)
+        return None
+    def usage():
+        saved = json.loads(ledger.read_text())["selection_quota_usage"]
+        return {key: saved[key] for key in ("pacific_day", "calls", "overflow_calls", "completed_daily_slots")}
+    out = {}
+    if mode == "next":
+        out.update(stop=select(200), primary=wrapper.calls, overflow=wrapper.overflow_calls)
+    else:
+        select(60 if mode == "slot" else 30)
+        wrapper.save_cache({"items": {}})
+        out["before_midnight"] = usage()
+        FakeDateTime.at(2026, 11, 27, 0, 5)
+        wrapper.save_cache({"items": {}})
+        out["at_midnight"] = usage()
+        out["stop"] = select(60 if mode == "slot" else 5)
+        wrapper.save_cache({"items": {}})
+        wrapper.release_slot()
+        out["after_midnight"] = usage()
+        printed = io.StringIO()
+        with contextlib.redirect_stdout(printed):
+            wrapper._select_lane([], "backlog")
+        out["budget_line"] = [line for line in printed.getvalue().splitlines() if line.startswith("Selection budget")]
+    print(json.dumps(out))
 ''')
 
 
@@ -175,9 +367,11 @@ LANE_SELECTION = textwrap.dedent('''
     wrapper.official_result = lambda event: None
     waits = []
     # "late": the run reaches selection 195 minutes in, the wait would pass the deadline.
-    started = wrapper.PROCESS_START
-    wrapper.time = SimpleNamespace(monotonic=lambda: started + (195 * 60 if mode == "late" else 0),
-                                   sleep=lambda seconds: waits.append(seconds) if seconds > 60 else None)
+    # "deadline": selection starts 199 minutes in and each request takes 61 s.
+    # waits records the second pass's wait, not pace()'s few seconds.
+    clock = [wrapper.PROCESS_START + {"late": 195 * 60, "deadline": 199 * 60}.get(mode, 0)]
+    wrapper.time = SimpleNamespace(monotonic=lambda: clock[0],
+                                   sleep=lambda seconds: waits.append(seconds) if seconds >= 60 else None)
     cache = {"version": collector.AI_SELECTION_VERSION, "items": {}}
     collector.load_selection_cache = lambda: cache
     wrapper.SAVE_CACHE = lambda current: cache.update(current)
@@ -199,6 +393,8 @@ LANE_SELECTION = textwrap.dedent('''
     sent, batches = [], []
     def fake_post(url, *args, **kwargs):
         sent.append(wrapper.ACTIVE_LANE)
+        if mode == "deadline":
+            clock[0] += 61
         status = 429 if mode == "quota" and len(sent) == 2 else 200
         return SimpleNamespace(status_code=status, json=lambda: {}, text="")
     wrapper.POST = fake_post
@@ -210,6 +406,12 @@ LANE_SELECTION = textwrap.dedent('''
         if mode == "stubborn" and batches[-1] == ["r2"]:
             raise collector.AISelectionTransientError("Temporary provider failure")
         if (mode == "outage" and len(batches) <= 5) or (mode in ("long_outage", "late") and batches[-1][0].startswith("r")):
+            raise collector.AISelectionTransientError("Temporary provider failure")
+        # "last_skipped": only the lane's last batch fails, once. "late_outage": one
+        # batch is reviewed, then five fail in a row and the lane stops.
+        # "tail_outage": three batches are reviewed, then the last four fail.
+        if ((mode == "last_skipped" and len(batches) == 3) or (mode == "late_outage" and 2 <= len(batches) <= 6)
+                or (mode == "tail_outage" and 4 <= len(batches) <= 7)):
             raise collector.AISelectionTransientError("Temporary provider failure")
         if fail and mode == "incomplete":
             raise collector.AISelectionIncompleteError("Missing result in response")
@@ -253,6 +455,9 @@ LANE_SELECTION = textwrap.dedent('''
         result = collector.ai_select_events(events, lane="recent")
         result = result + collector.ai_select_events([event("b1", 20), event("b2", 19)], lane="backlog")
         result = result + collector.ai_select_events([event("m1", 45)], lane="maintenance")
+    elif mode in ("late_outage", "tail_outage"):
+        events = [event("r%d" % n) for n in range(1, 8)]
+        result = collector.ai_select_events(events, lane="recent")
     else:
         result = collector.ai_select_events(events, lane="recent")
     print(json.dumps({"retained": [item["id"] for item in result], "sent": sent, "batches": batches, "waits": waits,
@@ -282,6 +487,16 @@ class QuotaSafeWrapperTests(unittest.TestCase):
     def test_gemini_calls_are_paced_to_ten_a_minute(self):
         self.assertEqual(run(PACING)["sleeps"], [4.0])
 
+    def test_a_gemini_answer_adds_no_pause_of_its_own(self):
+        # The collector slept 8 s after every answer, on top of pace(): 5 min a
+        # run on average and up to 11.7 min, measured over 63 runs.
+        import os
+        import tempfile
+        with tempfile.TemporaryDirectory() as empty:
+            data = run(NO_PAUSE, os.getcwd(), cwd=empty)
+        self.assertFalse(any(data["idle"]), "no sleep after a selection or a consolidation answer")
+        self.assertEqual(data["paced"], [6.0], "pace() still spaces the two requests 6 s apart")
+
     def overflow(self, *args):
         import os
         import tempfile
@@ -293,6 +508,9 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         self.assertEqual(data["sent"], ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite"])
         self.assertEqual(len(data["errors"]), 1)
         self.assertIn("budget reached", data["errors"][0])
+        # 25 November 2026: the overflow's cap stopped the second pass, and the
+        # message named only the primary's.
+        self.assertIn("gemini-3.1-flash-lite 2 calls/run", data["errors"][0], "the overflow's spent cap is named too")
         self.assertEqual((data["calls"], data["overflow_calls"]), (1, 2))
         self.assertEqual(data["body_model"], "gemini-3.5-flash-lite", "the collector's own body is never changed")
         self.assertFalse(data["hit429"])
@@ -360,6 +578,57 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         self.assertEqual(data["sent"], ["gemini-3.5-flash-lite"])
         self.assertEqual((len(data["errors"]), data["overflow_calls"]), (3, 0))
 
+    def retries(self, answers):
+        import os
+        import tempfile
+        with tempfile.TemporaryDirectory() as empty:
+            return run(RETRIES, os.getcwd(), json.dumps(answers), cwd=empty)
+
+    def test_every_retry_on_a_failing_primary_tries_the_overflow_model_again(self):
+        # 28 November 2026, 06:17 slot: 21 of 26 primary calls failed, and the
+        # overflow model answered 20 of its 21. One failed detour must not leave
+        # the batch's other attempts to the primary alone.
+        for failure in (503, "timeout"):
+            with self.subTest(failure=failure):
+                data = self.retries({"primary": [failure], "overflow": [503, 200]})
+                self.assertEqual(data["outcome"], "answered")
+                self.assertEqual(data["sent"], [["primary", failure], ["overflow", 503],
+                                                ["primary", failure], ["overflow", 200]])
+                self.assertEqual(data["calls"], [2, 2])
+
+    def deadline(self, minutes, takes=0, statuses=None):
+        import os
+        import tempfile
+        with tempfile.TemporaryDirectory() as empty:
+            return run(DEADLINE, os.getcwd(), str(minutes), str(takes), json.dumps(statuses or []), cwd=empty)
+
+    def test_no_gemini_request_leaves_after_the_deadline(self):
+        # Replayed on a fake clock, a day of hanging requests ran the step into
+        # its 240-min limit, and nothing from the run reached the map.
+        data = self.deadline(200)
+        self.assertEqual(data["sent"], [["news.example", None, 20]], "only the news feed goes out")
+        for refused in data["outcomes"][:3]:
+            self.assertIn("deadline reached (200 min into the run)", refused)
+        self.assertEqual(data["reasons"], ["selection_deadline"], "the selection stops and publishes what it reviewed")
+        self.assertTrue(data["budget_hit"])
+
+    def test_each_gemini_request_ends_by_the_deadline(self):
+        for minutes, timeouts in ((0, [[10, 240], [10, 240], [10, 180], 20]),
+                                  (199, [[10, 60], [10, 60], [10, 60], 20]),
+                                  (199.95, [[10, 30], [10, 30], [10, 30], 20])):
+            with self.subTest(minutes=minutes):
+                data = self.deadline(minutes)
+                self.assertEqual([request[2] for request in data["sent"]], timeouts)
+                self.assertEqual(data["reasons"], [])
+
+    def test_the_detour_gets_only_the_time_left_after_the_primary(self):
+        # At 199 min the primary answers 503 after 50 s: the overflow has 10 s.
+        data = self.deadline(199, 50, [503])
+        self.assertEqual(data["sent"][:2], [["generativelanguage.googleapis.com", "gemini-3.5-flash-lite", [10, 60]],
+                                            ["generativelanguage.googleapis.com", "gemini-3.1-flash-lite", [10, 30]]])
+        self.assertEqual(data["outcomes"][0], 200, "the overflow's answer reaches the collector")
+        self.assertIn("deadline reached", data["outcomes"][1], "the next request would start after 200 min")
+
     def lanes(self, mode):
         import os
         import tempfile
@@ -391,6 +660,33 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         data = self.slot_crash("")
         self.assertEqual(data["slots"], ["17 6 * * *", "17 12 * * *"])
         self.assertEqual(data["caps"], [0, 0])
+
+    def boundary(self, *modes):
+        import os
+        import tempfile
+        with tempfile.TemporaryDirectory() as empty:
+            return [run(BOUNDARY, os.getcwd(), mode, cwd=empty) for mode in modes]
+
+    def test_a_run_across_pacific_midnight_charges_the_new_day_only_its_own_calls(self):
+        # Reproduced with a fake clock: the ledger said 300 primary and 155
+        # overflow calls for the new day against a true 40 and 20, and the
+        # 12:17 slot then got no primary call at all.
+        slot, following = self.boundary("slot", "next")
+        self.assertEqual(slot["before_midnight"], {"pacific_day": "2026-11-26", "calls": 260, "overflow_calls": 135,
+                                                   "completed_daily_slots": ["17 12 * * *", "17 18 * * *"]})
+        self.assertEqual(slot["at_midnight"], {"pacific_day": "2026-11-27", "calls": 0, "overflow_calls": 0,
+                                               "completed_daily_slots": []}, "a save after midnight starts the new day")
+        self.assertIsNone(slot["stop"])
+        self.assertEqual(slot["after_midnight"], {"pacific_day": "2026-11-27", "calls": 40, "overflow_calls": 20,
+                                                  "completed_daily_slots": []}, "the 06:17 slot is no slot of the new day")
+        self.assertEqual(slot["budget_line"], ["Selection budget: 100/run, 300/Pacific day | Used before run: 0"])
+        self.assertEqual((following["primary"], following["overflow"]), (100, 65), "the next slot gets its whole share")
+
+    def test_a_recovery_stopped_at_midnight_charges_the_new_day_nothing(self):
+        recovery, = self.boundary("recovery")
+        self.assertIn("Pacific day boundary", recovery["stop"])
+        self.assertEqual(recovery["after_midnight"], {"pacific_day": "2026-11-27", "calls": 0, "overflow_calls": 0,
+                                                      "completed_daily_slots": []})
 
     def test_recent_and_backlog_use_separate_newest_first_batches(self):
         data = self.lanes("mixed")
@@ -455,10 +751,34 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         self.assertEqual(data["batches"], [["r1"], ["r2"], ["r3"], ["r2"]])
         self.assertEqual(data["retained"], ["r1", "r3", "r2"])
         self.assertEqual(data["complete"], [True, True, True])
-        self.assertEqual(data["waits"], [900])
+        # 26 November 2026, 12:17 slot: 40 of 3,669 waited 15 min for a 39-s
+        # second pass, although every batch after the skip had been reviewed.
+        self.assertEqual(data["waits"], [60], "the lane went on after the skip, so the model was back")
         recent = data["telemetry"]["lanes"]["recent"]
         self.assertEqual((recent["new_reviews"], recent["pending"], recent["reasons"]), (3, 0, []))
         self.assertFalse(data["telemetry"]["partial"])
+
+    def test_a_lane_that_ends_on_skipped_batches_keeps_the_long_wait(self):
+        # Fewer than five failed batches in a row do not stop the lane, but when
+        # they are its last ones Gemini was still failing as the lane ended: a
+        # second pass a minute later would fail again, and those articles would
+        # wait 6 h for the next slot.
+        for mode, batches in (("last_skipped", ["r1", "r2", "r3", "r3"]),
+                              ("tail_outage", ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r4", "r5", "r6", "r7"])):
+            with self.subTest(mode=mode):
+                data = self.lanes(mode)
+                self.assertEqual(data["batches"], [[key] for key in batches])
+                self.assertEqual(data["waits"], [900])
+                self.assertEqual(data["telemetry"]["lanes"]["recent"]["pending"], 0,
+                                 "the second pass after the long wait reviews them")
+
+    def test_an_outage_that_stops_the_lane_after_earlier_reviews_keeps_the_long_wait(self):
+        data = self.lanes("late_outage")
+        self.assertEqual(data["batches"][:6], [["r%d" % n] for n in range(1, 7)], "r7 is never tried in the first pass")
+        self.assertEqual(data["waits"], [900])
+        self.assertEqual(data["batches"][6:], [["r%d" % n] for n in range(2, 8)])
+        recent = data["telemetry"]["lanes"]["recent"]
+        self.assertEqual((recent["new_reviews"], recent["pending"]), (7, 0))
 
     def test_after_an_outage_the_recovered_gemini_reviews_recent_articles_first(self):
         # 5 November 2026, 23:11 UTC: recent 0 reviewed, then backlog 64 reviewed
@@ -481,6 +801,14 @@ class QuotaSafeWrapperTests(unittest.TestCase):
         for lane, waiting in (("backlog", 2), ("maintenance", 1)):
             self.assertEqual(lanes[lane]["pending"], waiting)
             self.assertEqual(lanes[lane]["reasons"], ["transient_error"])
+
+    def test_the_deadline_publishes_what_the_selection_reviewed(self):
+        data = self.lanes("deadline")
+        self.assertEqual(data["sent"], ["recent"], "r2's request would start after 200 min")
+        self.assertEqual(data["retained"], ["r1"])
+        self.assertEqual(data["complete"], [True, False, False])
+        self.assertEqual(data["telemetry"]["lanes"]["recent"]["reasons"], ["selection_deadline"])
+        self.assertEqual(data["waits"], [])
 
     def test_no_second_pass_when_the_wait_would_run_past_the_deadline(self):
         data = self.lanes("late")
