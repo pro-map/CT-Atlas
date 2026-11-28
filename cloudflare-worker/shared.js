@@ -1272,7 +1272,10 @@ async function callGemini(env, input) {
       }
       return parsed;
     } catch (error) {
-      // A stalled attempt ends at its timeout and is retried like a dropped connection.
+      // A stalled attempt ends at its timeout, before or after the headers. Like a
+      // dropped connection it is retried only if a whole attempt still fits, and none
+      // does after 90 of the 150 s: the call ends with this error, and a stalled model
+      // gets no fallback.
       const timedOut = error?.name === "TimeoutError";
       lastError = timedOut
         ? new Error(`Gemini did not answer within ${GEMINI_ATTEMPT_TIMEOUT_MS / 1000} seconds on ${model}.`)

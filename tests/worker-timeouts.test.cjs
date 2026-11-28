@@ -130,6 +130,48 @@ test('a Deep Search model call that never answers ends after one 90-s attempt, w
   });
 });
 
+// Headers at once, then a body that never ends. As with the real fetch, the request's signal
+// also ends the reading of its body.
+function stalledBodyFetch(calls,status){
+  return (url,init={})=>{
+    calls.push(String(url));
+    const body=new ReadableStream({start(controller){
+      const signal=init.signal;
+      if(!signal)return;
+      const stop=()=>controller.error(signal.reason);
+      if(signal.aborted)stop();else signal.addEventListener('abort',stop,{once:true});
+    }});
+    return Promise.resolve(new Response(body,{status,headers:{'Content-Type':'application/json'}}));
+  };
+}
+
+test('a model answer that stalls after its headers ends the same way, with the same explained error',async()=>{
+  const shared=await loadShared();
+  const realFetch=globalThis.fetch;
+  try{
+    // An answer, or the reason for a refusal, that never finishes arriving.
+    for(const status of [200,400]){
+      for(const name of ['callGemini','callGeminiJson']){
+        const label=`${name}, HTTP ${status}`;
+        const calls=[];
+        await onMockedClock(async clock=>{
+          const fetch=stalledBodyFetch(calls,status);
+          globalThis.fetch=fetch;
+          const call=name==='callGemini'
+            ?shared.callGemini({GEMINI_API_KEY:'test'},{})
+            :deepSearchModel(shared,fetch,clock)({GEMINI_API_KEY:'test'},'Plan the search.','question',{},6000);
+          const result=await settleWithin(call,300000);
+          assert.ok(result.settled,`${label}: the call ended`);
+          assert.ok(result.elapsed<=150000,`${label}: it ended after ${result.elapsed} ms`);
+          assert.match(String(result.error?.message),/^Gemini did not answer within 90 seconds on gemini-3\.5-flash-lite\.$/,label);
+          assert.equal(calls.length,1,`${label}: no second attempt fits after a timeout`);
+          assert.deepEqual(clock.asked,[90000],label);
+        });
+      }
+    }
+  }finally{globalThis.fetch=realFetch;}
+});
+
 test('an exchange attribution that never answers is cut at 60 s an attempt',async()=>{
   const shared=await loadShared();
   const calls=[];

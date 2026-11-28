@@ -938,6 +938,9 @@ async function callGeminiJson(env, instruction, input, schema, maxOutputTokens) 
   // Still 4: each attempt is a subrequest, and a search can use 40 of the 50 allowed.
   const maxAttempts = 4;
   const deadline = Date.now() + DEEP_SEARCH_MODEL_DEADLINE_MS;
+  // The attempt's signal also covers reading the answer: a timeout before or after the
+  // headers ends the attempt with this error.
+  const stalled = model => new Error(`Gemini did not answer within ${DEEP_SEARCH_MODEL_ATTEMPT_MS / 1000} seconds on ${model}.`);
   let lastError = null;
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
     // A retry starts only while one whole attempt still fits before the deadline.
@@ -959,10 +962,10 @@ async function callGeminiJson(env, instruction, input, schema, maxOutputTokens) 
         signal: AbortSignal.timeout(DEEP_SEARCH_MODEL_ATTEMPT_MS)
       });
     } catch (error) {
-      // A stalled attempt ends at its timeout and is retried like a dropped connection.
-      lastError = error?.name === "TimeoutError"
-        ? new Error(`Gemini did not answer within ${DEEP_SEARCH_MODEL_ATTEMPT_MS / 1000} seconds on ${model}.`)
-        : error;
+      // A stalled attempt ends at its timeout. Like a dropped connection it is retried
+      // only if a whole attempt still fits, and none does after 90 of the 150 s: the
+      // call ends with this error, and a stalled model gets no fallback.
+      lastError = error?.name === "TimeoutError" ? stalled(model) : error;
       if (attempt < maxAttempts - 1) { await waitBeforeGeminiRetry(attempt, null, maxAttempts - 1); continue; }
       throw lastError;
     }
@@ -974,8 +977,17 @@ async function callGeminiJson(env, instruction, input, schema, maxOutputTokens) 
       if (attempt < maxAttempts - 1) { await waitBeforeGeminiRetry(attempt, response, maxAttempts - 1); continue; }
       throw lastError;
     }
-    if (!response.ok) throw new Error(`Gemini Deep Search error ${response.status}: ${cleanText(await response.text(), 600)}`);
-    const payload = await response.json();
+    let payload;
+    try {
+      if (!response.ok) throw new Error(`Gemini Deep Search error ${response.status}: ${cleanText(await response.text(), 600)}`);
+      payload = await response.json();
+    } catch (error) {
+      // An answer that stalls after its headers is a stalled attempt too.
+      if (error?.name !== "TimeoutError") throw error;
+      lastError = stalled(model);
+      if (attempt < maxAttempts - 1) { await waitBeforeGeminiRetry(attempt, null, maxAttempts - 1); continue; }
+      throw lastError;
+    }
     let raw;
     try {
       raw = (await extractGeminiText(payload)).trim().replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "");
