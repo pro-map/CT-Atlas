@@ -511,12 +511,51 @@ class StarvedRunTests(unittest.TestCase):
         self.assertIn('- "Refresh daily collection status"', mirror)
 
 
+def interactive_caps():
+    """The Worker's daily caps on interactive Gemini use (report-gate.js), kept on one line."""
+    gate = (ROOT / "cloudflare-worker/report-gate.js").read_text(encoding="utf-8")
+    line = re.search(r"(?m)^const DEFAULT_INTERACTIVE_GEMINI_CAPS = Object\.freeze\((\{[^\n]*\})\);$", gate)
+    return json.loads(line.group(1))
+
+
+def env_default(path, name):
+    """The default a Python file gives os.getenv(name, "<number>")."""
+    source = (ROOT / path).read_text(encoding="utf-8")
+    return int(re.search(rf'os\.getenv\(\s*"{name}",\s*"(\d+)"\s*,?\s*\)', source).group(1))
+
+
+def uncommented(source):
+    return "\n".join(line for line in source.splitlines() if not line.lstrip().startswith("#"))
+
+
 class SelectionCapacityTests(unittest.TestCase):
+    # A run's consolidation retries, which nothing counts: collector.call_gemini_json sends each
+    # window up to 5 times (AI_SELECTION_ATTEMPTS). In the 41 collection runs since 9 Nov 2026,
+    # 489 of 1,054 selection calls on 3.5 Flash Lite got a 503 (46%, temporary_failures in
+    # daily-collection-status.json), so a run's 10 windows cost about 18 requests.
+    CONSOLIDATION_RETRIES_PER_RUN = 8
+    # The 06:17 slot is the last of its quota day. Its recovery queues behind consolidate-incidents.yml
+    # (07:37, the same lock) and can start after the reset at 09:00 Paris: it then selects nothing
+    # but still geolocates, on the next quota day.
+    LATE_RECOVERIES = 1
+    # Kept for differences between Google's count and ours.
+    COUNTING_MARGIN = 3
+
     def setUp(self):
         self.source = read("update-map.yml")
 
     def value(self, name):
         return int(re.search(rf'(?m)^          {name}: "(\d+)"$', self.source).group(1))
+
+    def slots(self):
+        sys.path.insert(0, str(ROOT))
+        from daily_reliability import SLOTS
+        return len(SLOTS)
+
+    def geolocation_per_run(self):
+        # Retries and the fallback model included; update-map.yml leaves the default.
+        self.assertNotIn("AI_GEO_MAX_CALLS_PER_RUN", uncommented(self.source))
+        return env_default("geolocate.py", "AI_GEO_MAX_CALLS_PER_RUN")
 
     def test_one_run_can_clear_a_backlog_like_that_of_5_november(self):
         # About 2,500 reviews a day met about 2,600 arrivals, and 2,616 waiting
@@ -526,15 +565,27 @@ class SelectionCapacityTests(unittest.TestCase):
         self.assertEqual((self.value("AI_SELECTION_BATCH_SIZE"), per_run), (40, 165))
         self.assertGreater(per_run * self.value("AI_SELECTION_BATCH_SIZE"), 2616 + 1749)
 
-    def test_most_of_35_flash_lite_goes_to_the_map(self):
-        # Owner's decision of 24 Nov 2026: reports and Deep Search are rarely used.
-        # Of the model's free 500 a day, the collection's geolocation and incident
-        # consolidation take up to 12 and 10 a run (three slots and a recovery run);
-        # what is left stays for the Worker's reports and Deep Search.
+    def test_the_map_and_the_interactive_cap_fit_in_35_flash_lites_free_500(self):
+        # Owner's decisions of 24 Nov 2026 (most of the model to the map) and 27 Nov 2026 (one
+        # shared daily cap on the Worker's interactive use, admin included): on the map's worst
+        # day the collection and the capped reports, searches and attribution together stay
+        # within the model's free 500 a Pacific day.
+        slots = self.slots()
         selection = self.value("AI_SELECTION_DAILY_CALL_BUDGET")
-        other_collection = 4 * (12 + 10)
-        self.assertEqual(selection, 300)
-        self.assertGreaterEqual(500 - selection - other_collection, 100)
+        geolocation = self.geolocation_per_run()
+        collector = (ROOT / "collector.py").read_text(encoding="utf-8")
+        consolidation = env_default("collector.py", "INCIDENT_CONSOLIDATION_MAX_CALLS")
+        trend = int(re.search(r"(?m)^AI_TREND_ATTEMPTS = (\d+)$", collector).group(1))
+        for name in ("INCIDENT_CONSOLIDATION_MAX_CALLS", "AI_TREND_ATTEMPTS"):
+            self.assertNotIn(name, uncommented(self.source), name)
+        # Only a timed slot starts a recovery, so there is at most one per slot.
+        recovery = re.search(r"(?m)^    if: (.+)$", job(self.source, "recovery")).group(1)
+        self.assertIn("inputs.slot != ''", recovery)
+        timed_slots = slots * (geolocation + consolidation + trend)
+        recoveries = (slots + self.LATE_RECOVERIES) * geolocation  # a recovery geolocates only
+        retries = slots * self.CONSOLIDATION_RETRIES_PER_RUN
+        cap = interactive_caps()["gemini-3.5-flash-lite"]
+        self.assertLessEqual(selection + timed_slots + recoveries + retries + cap + self.COUNTING_MARGIN, 500)
 
     def test_the_wrapper_accepts_the_batch_size_as_set(self):
         wrapper = (ROOT / "tools/run_collector_quota_safe.py").read_text(encoding="utf-8")
@@ -548,16 +599,49 @@ class SelectionCapacityTests(unittest.TestCase):
                          ("AI_SELECTION_OVERFLOW_MAX_CALLS_PER_RUN", "AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET")):
             self.assertEqual(self.value(day), len(SLOTS) * self.value(run))
 
-    def test_background_use_of_31_flash_lite_stays_under_the_contract(self):
-        # Under 450 a day since 24 Nov 2026 (400 before): the rest of the free 500
-        # is the Worker's second fallback, which reports and Deep Search rarely reach.
+    def test_background_use_of_31_flash_lite_and_its_interactive_cap_fit_in_its_free_500(self):
+        # The background jobs stay under 450 a day (since 24 Nov 2026; 400 before). The rest
+        # is the Worker's last fallback, capped since 27 Nov 2026.
         self.assertFalse((WORKFLOWS / "enrich-archive.yml").exists())
-        archive = int(re.search(r'ARCHIVE_REVIEW_DAILY_CALLS: "(\d+)"', read("review-archive-backlog.yml")).group(1))
-        radnuc = int(re.search(r'ARCHIVE_REVIEW_DAILY_CALLS: "(\d+)"', read("daily-radnuc-background.yml")).group(1))
-        consolidation = 120
-        geolocation_fallback = 4 * 12  # three slots and a recovery run, at most the whole cap each
-        total = archive + radnuc + consolidation + self.value("AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET") + geolocation_fallback
-        self.assertLess(total, 450)
+        slots = self.slots()
+        review, radnuc = (re.findall(r'(?m)^ +ARCHIVE_REVIEW_DAILY_CALLS: "(\d+)"$', read(name))
+                          for name in ("review-archive-backlog.yml", "daily-radnuc-background.yml"))
+        self.assertEqual((len(review), len(radnuc)), (1, 1))
+        enrich = (ROOT / "tools/enrich_radnuc_background.py").read_text(encoding="utf-8")
+        allocation = int(re.search(r"(?m)^DAILY_ALLOCATION = (\d+)\b", enrich).group(1))
+        # The archive review and the RadNuc background share one ledger and one allocation,
+        # so their requests are counted once.
+        self.assertEqual({int(review[0]), int(radnuc[0]), allocation}, {allocation})
+        self.assertIn("ledger_path('archive-review'", enrich)
+        self.assertIn('ledger_path("archive-review"', (ROOT / "tools/review_pending_archive.py").read_text(encoding="utf-8"))
+        consolidation = env_default("tools/consolidate_incidents.py", "CONSOLIDATION_DAILY_CALLS")
+        self.assertNotIn("CONSOLIDATION_DAILY_CALLS", uncommented(read("consolidate-incidents.yml")))
+        # geolocate.py's per-run cap covers both its models: the slots, their recoveries and the late one.
+        geolocation_fallback = (2 * slots + self.LATE_RECOVERIES) * self.geolocation_per_run()
+        background = (self.value("AI_SELECTION_OVERFLOW_DAILY_CALL_BUDGET") + allocation + consolidation
+                      + geolocation_fallback)
+        cap = interactive_caps()["gemini-3.1-flash-lite"]
+        self.assertLess(background, 450)
+        self.assertLessEqual(cap, 50)
+        self.assertLessEqual(background + cap, 500)
+
+    def test_no_batch_job_uses_36_flash_so_the_worker_keeps_its_cap_of_it(self):
+        # Google gives 20 a day. The Worker's cap leaves 2 for the owner's checks in AI Studio
+        # and for differences in counting. tests/geolocate_rescue_test.py names the model to
+        # assert its absence, so tests/ is not searched.
+        self.assertLessEqual(interactive_caps()["gemini-3.6-flash"], 18)
+        named = [f"{path.relative_to(ROOT).as_posix()}: {line.strip()}"
+                 for path in sorted(WORKFLOWS.glob("*.yml"))
+                 for line in uncommented(path.read_text(encoding="utf-8")).splitlines()
+                 if "gemini-3.6-flash" in line]
+        named += [path.relative_to(ROOT).as_posix()
+                  for path in sorted([*ROOT.glob("*.py"), *(ROOT / "tools").glob("*.py")])
+                  if "gemini-3.6-flash" in path.read_text(encoding="utf-8")]
+        self.assertEqual(named, [])
+
+    def test_every_model_with_an_interactive_cap_has_its_check_here(self):
+        # A cap for another model needs its own check against the batch jobs' use of it.
+        self.assertEqual(set(interactive_caps()), {"gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite"})
 
     def test_older_work_stays_a_share_of_the_run_not_of_the_reservation(self):
         self.assertEqual(self.value("AI_SELECTION_HISTORICAL_MAX_CALLS_PER_RUN"), 20)

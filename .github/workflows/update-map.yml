@@ -161,10 +161,12 @@ jobs:
           AI_SELECTION_BATCH_SIZE: "40"
           # The owner moved most of 3.5 Flash Lite's free 500 a day to the map on
           # 24 Nov 2026, as reports and Deep Search are rarely used: 300 a Pacific
-          # day here (it was 60), up to about 90 for the collection's geolocation
-          # and incident consolidation (12 and 10 a run, three slots and a
-          # recovery run), and at least 110 left for the Worker's reports and
-          # Deep Search, which fall back to 3.6 Flash and 3.1 Flash Lite.
+          # day here (it was 60), and up to about 147 on a bad day for the rest of
+          # the collection (geolocation, incident consolidation and its retries,
+          # the trend brief, recovery runs). Since 27 Nov 2026 the Worker's
+          # interactive features are capped at 50 a Pacific day on this model
+          # (report-gate.js), then fall back to 3.6 Flash and 3.1 Flash Lite.
+          # tests/workflow_hygiene_test.py checks that the sum stays within 500.
           AI_SELECTION_MAX_CALLS_PER_RUN: "100"
           AI_SELECTION_DAILY_CALL_BUDGET: "300"
           # Candidates left when 3.5 Flash Lite's budget is spent go to 3.1 Flash
