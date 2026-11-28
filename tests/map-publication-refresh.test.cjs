@@ -18,7 +18,7 @@ const snapshot=(version,hash=version===before?'a':'b')=>({_publicationBytesHash:
 const target=(version,hash='a')=>({last_updated:version,collection_status_finalized_at:version,
     record_count:1,sha256_canonical_json:hash.repeat(64),sha256_bytes:hash.repeat(64)});
 function harness(){
-    let clock=1_000_000,publication=target(before),data=snapshot(after),loads=0,checks=0,applied=0,failure=false,uiVersion;
+    let clock=1_000_000,publication=target(before),data=snapshot(after),loads=0,checks=0,applied=0,badges=0,failure=false,uiVersion;
     const archiveRefreshes=[];
     const banner={hidden:true};
     const c=vm.createContext({Promise,Date:{now:()=>clock},console:{warn(){}},
@@ -33,12 +33,12 @@ function harness(){
         fetch:async(url,options)=>{checks++;assert.equal(url,'publication-manifest.json');assert.equal(options.cache,'no-store');
             if(failure)throw new Error('network unavailable');
             return {ok:true,json:async()=>({files:{'events-map.json':publication},...(uiVersion===undefined?{}:{ui_version:uiVersion})})};},
-        loadMapDatabase:async()=>{loads++;return data;},renderCollectionStatus(){},
+        loadMapDatabase:async()=>{loads++;return data;},renderCollectionStatus(){},renderDataStateBadge(){badges++;},
         applyMapDatabase:next=>{applied++;c.mapDatabaseVersion=next.last_updated;c.mapSnapshotStatusFinalizedAt=next.collection_status.finalized_at;c.mapSnapshotBytesHash=next._publicationBytesHash;c.allEvents=next.events;}
     });
     vm.runInContext(['mapPublicationMatches','deferMapRefresh','clearMapRefreshBackoff','applyPendingMapPublication','noteUiVersion','dismissUiUpdateBanner','refreshMapPublication'].map(extract).join('\n'),c);
     return {c,banner,advance(minutes=1){clock+=minutes*60000;},publish(value){publication=value;},dataset(value){data=value;},fail(value){failure=value;},
-        ui(value){uiVersion=value;},counts:()=>({loads,checks,applied}),archiveRefreshes};
+        ui(value){uiVersion=value;},counts:()=>({loads,checks,applied}),badges:()=>badges,archiveRefreshes};
 }
 test('unchanged publication polls a tiny manifest without downloading the map again',async()=>{
     const h=harness();await h.c.refreshMapPublication();
@@ -86,6 +86,20 @@ test('a publication waits while a popup is read or a stack is spiderfied, then s
         assert.deepEqual(h.archiveRefreshes,[true]);
         assert.equal(h.c.applyPendingMapPublication(),false,'shown once');
     }
+});
+test('a publication held for a popup reaches the badge at once; one shown at once redraws it anyway',async()=>{
+    // Review, 28 Nov: until the next minute tick, the badge named the run behind a
+    // waiting publication as missing (renderDataStateBadge counts mapPublicationPending).
+    const h=harness();await h.c.refreshMapPublication();
+    h.c.mapPopupOpen=true;h.publish(target(after,'b'));h.advance();
+    await h.c.refreshMapPublication();
+    assert.equal(h.c.mapPublicationPending.last_updated,after);
+    assert.equal(h.badges(),1);
+    const shown=harness();await shown.c.refreshMapPublication();
+    shown.publish(target(after,'b'));shown.advance();
+    await shown.c.refreshMapPublication();
+    assert.equal(shown.counts().applied,1);
+    assert.equal(shown.badges(),0,'applyMapDatabase redraws the dashboard, the badge with it');
 });
 test('a publication that waited behind an export selection is shown by the first poll after it',async()=>{
     const h=harness();await h.c.refreshMapPublication();

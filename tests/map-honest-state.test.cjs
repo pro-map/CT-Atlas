@@ -150,6 +150,46 @@ test("a slot keeps its own day's offset, so the night the clocks go back reads n
   assert.deepEqual(shownAt(summer,"2026-07-15T08:47:00+02:00")[1],"UPDATE LATE · 06:17 RUN MISSING · DATA TO 14 JUL, 18:58 PARIS");
 });
 
+// Review, 28 Nov: a publication downloaded while a popup is open waits for it to close
+// (applyPendingMapPublication). The badge read only the data on screen, so it named
+// the run behind the waiting publication as missing, then "NO UPDATE FOR 20 H".
+const morningRun={...goodRun,published_at:"2026-11-27T08:20:00+01:00"};
+const waitingAt=(shown,newest,time,days=7)=>(({level,text,detail})=>({level,text,detail}))(
+  statusContext().dataStateView(facts(shown),Date.parse(time),days,undefined,facts(newest)));
+
+test("a run whose publication waits for a popup to close is neither late nor missing",()=>{
+  assert.deepEqual(shownAt(eveningRun,"2026-11-27T08:50:00+01:00"),["warn","UPDATE LATE · 06:17 RUN MISSING"+eveningEnd],
+    "nothing newer held: the run is missing");
+  const waiting=waitingAt(eveningRun,morningRun,"2026-11-27T08:50:00+01:00");
+  assert.deepEqual([waiting.level,waiting.text],["ok","UPDATE OK · 13 H OLD"+eveningEnd],"the age and the date are the screen's");
+  assert.match(waiting.detail,/Published data: 27 Nov 2026, 08:20 Paris/);
+  assert.match(waiting.detail,/The map shows this publication once the open popup, stack or selection is closed$/);
+  const afternoonRun={...goodRun,published_at:"2026-11-27T13:30:00+01:00"};
+  assert.deepEqual((({level,text})=>[level,text])(waitingAt(eveningRun,afternoonRun,"2026-11-27T15:00:00+01:00")),
+    ["ok","UPDATE OK · 20 H OLD"+eveningEnd],"not NO UPDATE FOR 20 H: the 12:17 run published");
+  const eveningAfter={...goodRun,published_at:"2026-11-27T19:00:00+01:00"};
+  assert.equal(waitingAt(eveningRun,eveningAfter,"2026-11-27T20:00:00+01:00",1).text,
+    "UPDATE OK · 25 H OLD · NO DATA SINCE 26 NOV, 18:58 PARIS","a period the screen no longer reaches still says so");
+  const failed=waitingAt(eveningRun,{...morningRun,status:"failed",health:health("starved")},"2026-11-27T08:50:00+01:00");
+  assert.deepEqual([failed.level,failed.text],["bad","UPDATE FAILED · 13 H OLD"+eveningEnd],"the waiting run's own state");
+  assert.doesNotMatch(statusContext().dataStateView(facts(eveningRun),Date.parse("2026-11-27T08:50:00+01:00"),7).detail,/open popup/);
+});
+
+test("the badge counts the publication the page holds for an open popup",()=>{
+  const nodes=new Map([["dataStateBadge",{hidden:true,dataset:{}}],["healthDataState",{textContent:""}]]);
+  const c=statusContext({getElementById:id=>nodes.get(id)||null});
+  c.Date=class extends Date { static now(){return Date.parse("2026-11-27T08:50:00+01:00");} };
+  vm.runInContext("mapDataFacts = "+JSON.stringify(facts(eveningRun))+";",c);
+  vm.runInContext("mapPublicationPending = "+JSON.stringify({collection_status:morningRun,last_updated:morningRun.published_at,events:[],recent_events:[]})+";",c);
+  c.renderDataStateBadge();
+  assert.equal(nodes.get("dataStateBadge").textContent,"UPDATE OK · 13 H OLD"+eveningEnd);
+  assert.equal(nodes.get("dataStateBadge").dataset.state,"ok");
+  assert.equal(nodes.get("healthDataState").textContent,"UPDATE OK · 13 H OLD"+eveningEnd);
+  vm.runInContext("mapPublicationPending = null;",c);
+  c.renderDataStateBadge();
+  assert.equal(nodes.get("dataStateBadge").textContent,"UPDATE LATE · 06:17 RUN MISSING"+eveningEnd);
+});
+
 test("the badge says where the data ends as soon as it stops being current, on every period",()=>{
   const c=statusContext();
   assert.equal(c.dataStateView(facts(goodRun),hours(0.5),1).text,"UPDATE OK");

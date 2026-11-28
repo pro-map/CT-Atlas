@@ -6542,15 +6542,26 @@ function slotLabel(minutes) {
 // age the badge says how old the data is and where it ends.
 const MAP_WINDOW_NOTE_MS = 60 * 60 * 1000;
 
-function dataStateView(facts, now, days, updateTimes = mapUpdateTimes()) {
-    const view = collectionStatusView(facts);
-    const health = collectionHealth(facts?.collection_status);
-    const published = dataPublishedTime(facts);
+function ageLabel(age) {
+    const hours = Math.floor(age / 3600000);
+    return hours >= 48 ? Math.floor(hours / 24) + " DAYS" : hours + " H";
+}
+
+// facts: the data on screen. newest: the latest publication the page holds, which
+// differs only while one waits for a popup, a stack or a selection to close
+// (applyPendingMapPublication). The run's state, and whether a run is late or
+// missing, follow the newest: a run that has published did happen. Where the data
+// ends, and how old it is, follow the screen.
+function dataStateView(facts, now, days, updateTimes = mapUpdateTimes(), newest = facts) {
+    const view = collectionStatusView(newest);
+    const health = collectionHealth(newest?.collection_status);
+    const published = dataPublishedTime(newest);
     const age = published === null ? 0 : Math.max(0, now - published);
     const hours = Math.floor(age / 3600000);
-    const ageText = hours >= 48 ? Math.floor(hours / 24) + " DAYS" : hours + " H";
     const stale = age >= MAP_DATA_STALE_MS;
-    const aged = age >= MAP_WINDOW_NOTE_MS ? " · " + ageText + " OLD" : "";
+    const shown = dataPublishedTime(facts);
+    const shownAge = shown === null ? 0 : Math.max(0, now - shown);
+    const aged = shownAge >= MAP_WINDOW_NOTE_MS ? " · " + ageLabel(shownAge) + " OLD" : "";
     const problem = { failed: ["bad", "UPDATE FAILED"], stalled: ["bad", "UPDATE STALLED"], behind: ["warn", "UPDATE BEHIND"] }[health];
     // The latest run that should have published by now. A failed, stalled or
     // behind run says more, and so does data two runs old.
@@ -6559,7 +6570,7 @@ function dataStateView(facts, now, days, updateTimes = mapUpdateTimes()) {
     if (problem) {
         [level, text] = [hours >= 48 ? "bad" : problem[0], problem[1] + aged];
     } else if (stale) {
-        [level, text] = [hours >= 48 ? "bad" : "warn", "NO UPDATE FOR " + ageText];
+        [level, text] = [hours >= 48 ? "bad" : "warn", "NO UPDATE FOR " + ageLabel(age)];
     } else if (due && published < due.time) {
         // Without the age, which the date below gives: the badge keeps to two lines.
         [level, text] = ["warn", "UPDATE LATE · " + slotLabel(due.minutes) + " RUN MISSING"];
@@ -6570,22 +6581,33 @@ function dataStateView(facts, now, days, updateTimes = mapUpdateTimes()) {
     }
     if (aged) {
         // A period the data no longer reaches is empty for that reason, not a quiet one.
-        text += (age > days * 86400000 ? " · NO DATA SINCE " : " · DATA TO ")
-            + formatTrendGeneratedAt(published).toUpperCase() + " PARIS";
+        text += (shownAge > days * 86400000 ? " · NO DATA SINCE " : " · DATA TO ")
+            + formatTrendGeneratedAt(shown).toUpperCase() + " PARIS";
     }
-    return { level, text, detail: view.title + ". Last attempt: " + view.attempt + ". Published data: " + view.published + ". " + view.reasons };
+    let detail = view.title + ". Last attempt: " + view.attempt + ". Published data: " + view.published + ". " + view.reasons;
+    if (newest !== facts) detail += ". The map shows this publication once the open popup, stack or selection is closed";
+    return { level, text, detail };
 }
 
-// What the page knows about its data, kept apart from the event arrays.
+// What the page knows about its data, kept apart from the event arrays, and the
+// publication that waits to be shown (applyPendingMapPublication).
 let mapDataFacts = null;
+let mapPublicationPending = null;
+
+function mapFactsOf(data) {
+    return { collection_status: data.collection_status, last_updated: data.last_updated || data.updated_at };
+}
 
 function mapDataOlderThan(days) {
     const published = dataPublishedTime(mapDataFacts);
     return published !== null && Date.now() - published > days * 86400000;
 }
 
+// Before the waiting publication counted, a popup left open across a slot read
+// "UPDATE LATE · 18:17 RUN MISSING" (Chrome, 28 Nov) while the page held that run.
 function renderDataStateBadge() {
-    const view = dataStateView(mapDataFacts, Date.now(), selectedDays);
+    const newest = mapPublicationPending ? mapFactsOf(mapPublicationPending) : mapDataFacts;
+    const view = dataStateView(mapDataFacts, Date.now(), selectedDays, mapUpdateTimes(), newest);
     const badge = document.getElementById("dataStateBadge");
     if (badge) {
         badge.hidden = false;
@@ -6705,11 +6727,10 @@ function clearMapRefreshBackoff() {
 }
 
 // A new publication redraws every marker, which closed the popup being read and
-// folded a spiderfied stack. Downloaded and checked, it now waits until the
-// analyst has finished, like an event ageing out (rebuildAgedMap), and an
-// export selection keeps its snapshot as before. Returns whether it was shown.
-let mapPublicationPending = null;
-
+// folded a spiderfied stack. Downloaded and checked, it now waits in
+// mapPublicationPending until the analyst has finished, like an event ageing out
+// (rebuildAgedMap), and an export selection keeps its snapshot as before. The
+// badge already counts it (renderDataStateBadge). Returns whether it was shown.
 function applyPendingMapPublication() {
     const data = mapPublicationPending;
     if (!data || mapPopupOpen || mapSpiderfied || chronologySelectedKeys.size) return false;
@@ -6760,7 +6781,7 @@ function applyMapDatabase(data) {
             null;
 
 
-        mapDataFacts = { collection_status: data.collection_status, last_updated: data.last_updated || data.updated_at };
+        mapDataFacts = mapFactsOf(data);
         mapDatabaseVersion = String(data.last_updated || data.updated_at || "");
         mapSnapshotStatusFinalizedAt = String(data.collection_status?.finalized_at || "");
         mapSnapshotBytesHash = String(data._publicationBytesHash || "");
@@ -6934,9 +6955,10 @@ function refreshMapPublication(force = false) {
             if (chronologySelectedKeys.size) return;
             if (!fallback || version !== mapDatabaseVersion) {
                 // Shown now, or once the analyst has closed the popup or the
-                // spiderfied stack being read. A later one replaces it.
+                // spiderfied stack being read. A later one replaces it. While
+                // it waits, the badge counts its run at once, not at the next tick.
                 mapPublicationPending = data;
-                applyPendingMapPublication();
+                if (!applyPendingMapPublication()) renderDataStateBadge();
             }
             mapPublicationSignature = signature;
             clearMapRefreshBackoff();

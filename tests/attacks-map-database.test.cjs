@@ -963,7 +963,7 @@ test('a new publication re-queries the Database list only while it is open',()=>
     queryDatabase:force=>{queries.push(force);return Promise.resolve();},
     linkDatabaseRowsToMap(){},renderDatabaseTotal(){},refreshDashboard(){},
     dataPublishedTime:()=>null,collectionStatusDate:()=>''});
-  vm.runInContext(extract('databaseSnapshotCompatible')+extract('applyMapDatabase'),c);
+  vm.runInContext(extract('databaseSnapshotCompatible')+extract('mapFactsOf')+extract('applyMapDatabase'),c);
   const snapshot=version=>({last_updated:version,events:[],recent_events:[],collection_status:{finalized_at:version}});
   c.applyMapDatabase(snapshot('2026-11-27T12:17:00Z'));
   assert.deepEqual(queries,[],'a closed list waits for its next use');
