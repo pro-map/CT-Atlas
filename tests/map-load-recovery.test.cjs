@@ -120,7 +120,7 @@ const retryIn=node=>node.children.find(child=>typeof child!=="string");
 
 test("a total failure is visible in the header, with a Retry that works",async()=>{
   let fail=true;
-  const h=pageHarness(async()=>{if(fail)throw new Error("all three files failed");return {events:[]};});
+  const h=pageHarness(async()=>{if(fail)throw new Error("both map files failed");return {events:[]};});
   await h.c.startMapLoad();
   assert.equal(h.node("lastUpdated").textContent.trim(),"Database unavailable");
   const button=retryIn(h.node("lastUpdated"));
@@ -204,26 +204,48 @@ test("two clicks on Retry share one attempt",async()=>{
 test("map files revalidate instead of downloading whole: every visit cost 3.8 MB for data that changes twice a day",()=>{
   assert.match(extract("loadMapDatabase"),/fetch\("events-map\.json", \{ cache: "no-cache", signal \}\)/);
   assert.match(extract("loadEventsDatabase"),/"events-lite\.json", \{ cache: "no-cache", signal \}/);
-  assert.match(extract("loadEventsDatabase"),/"events\.json", \{ cache: "no-cache", signal \}/);
   assert.match(extract("refreshMapPublication"),/fetch\("publication-manifest\.json", \{ cache: "no-store" \}\)/);
   assert.match(extract("readMapSnapshotResponse"),/digest\("SHA-256", bytes\)/,"the integrity check stays on the received bytes");
 });
 
-test("the fallback chain runs after a stall: map hangs, lite answers",async()=>{
+function chainContext(answer){
   const requests=[];
   const h=clockContext({window:{},Date,Number,Array,TextDecoder,crypto:globalThis.crypto,
     fetch:(url,options)=>{
       requests.push(url);
-      if(url==="events-map.json")return hangingFetch()(url,options);
-      return Promise.resolve({ok:true,json:async()=>({events:[{id:"a",category:"Attacks",published:new Date().toISOString()}]})});
+      return answer(url,options);
     }});
   vm.runInContext(["isJudicialCategory","isRetiredJudicialEvent","isMapAttackEvent","removeRetiredJudicialData","eventMatchKey","readMapSnapshotResponse","loadEventsDatabase","loadMapDatabase"].map(extract).join("\n")+
     "const MAP_RECENT_EVENT_DAYS = 181;",h.context);
+  return {...h,requests};
+}
+const database=()=>Promise.resolve({ok:true,json:async()=>({events:[{id:"a",category:"Attacks",published:new Date().toISOString()}]})});
+
+test("the fallback chain runs after a stall: map hangs, lite answers",async()=>{
+  const h=chainContext((url,options)=>url==="events-map.json"?hangingFetch()(url,options):database());
   const load=vm.runInContext("loadMapDatabase()",h.context);
   await tick();
   h.advance(30000);
   const data=await load;
-  assert.deepEqual(requests,["events-map.json","events-lite.json"]);
+  assert.deepEqual(h.requests,["events-map.json","events-lite.json"]);
   assert.equal(h.context.window.eventsDataSource,"events-lite.json");
   assert.equal(data.events.length,1);
+});
+
+test("after the map file and the lite file, the page shows RETRY: it never downloads events.json",async()=>{
+  // Audit, 27 Nov: a stall on the map file and an error on the lite file sent the page
+  // to events.json, 20.7 MB compressed and another map (3,099 points instead of 2,686),
+  // at every retry. The publication gate needs all three files, so only a bad link
+  // gets here, where the biggest download was the least likely to succeed.
+  const h=chainContext((url,options)=>{
+    if(url==="events-map.json")return hangingFetch()(url,options);
+    if(url==="events-lite.json")return Promise.resolve({ok:false,status:503,json:async()=>{throw new SyntaxError("not JSON");}});
+    return database();
+  });
+  const load=settled(vm.runInContext("loadMapDatabase()",h.context));
+  await tick();
+  h.advance(30000);
+  assert.equal(await load,"rejected");
+  assert.deepEqual(h.requests,["events-map.json","events-lite.json"]);
+  assert.equal(h.pending(),0,"no download left waiting");
 });

@@ -118,7 +118,7 @@ test('without events-map.json the map filters events-lite.json with the same rul
   assert.equal(data.trend_summary.overview,'whole database');
 });
 
-test('the lite fallback honours the stamped follow-ups; the full events.json fallback keeps every record',async()=>{
+test('the lite fallback honours the stamped follow-ups, and events.json never draws the map',async()=>{
   const now=new Date().toISOString();
   const attack={primary_event_type:'ATTACK',is_attack:true,published:now,category:'Attacks',incident_id:'inc-1'};
   const records=[{id:'point',...attack,update_type:'INITIAL'},{id:'follow-up',...attack,update_type:'FOLLOW_UP',attack_update:true}];
@@ -127,9 +127,8 @@ test('the lite fallback honours the stamped follow-ups; the full events.json fal
   assert.deepEqual(data.events.map(e=>e.id),['point']);
   assert.deepEqual(data.recent_events.map(e=>e.id),['follow-up']);
   assert.equal(data.database_summary.total_events,2,'the Database totals stay record-based');
-  const full=await runLoader({'events.json':{events:records.map(({attack_update,...record})=>record)}});
-  assert.equal(full.source,'events.json');
-  assert.deepEqual(full.data.events.map(e=>e.id),['point','follow-up']);
+  // Without the derived flags it drew every follow-up as a point of its own.
+  await assert.rejects(runLoader({'events.json':{events:records.map(({attack_update,...record})=>record)}}));
 });
 
 test('the start-up chain uses the map loader and gives every event a unique key',()=>{
@@ -1390,7 +1389,7 @@ test('old map files discard retired Judicial rows and remove their counts and de
   assert.deepEqual(data.trend_summary.developments,[{event_id:'attack'}]);
 });
 
-test('both lite and full fallbacks reject retired Judicial events and keep operational category matches',async()=>{
+test('the lite fallback rejects retired Judicial events and keeps operational category matches',async()=>{
   const now=new Date().toISOString();
   const database={events:[
     {id:'court',title:'Verdict',primary_event_type:'JUDICIAL',categories:['Weapons'],published:now},
@@ -1398,14 +1397,12 @@ test('both lite and full fallbacks reject retired Judicial events and keep opera
     {id:'arrest',title:'Fresh arrest',primary_event_type:'ARREST',category:'Legal / Judicial',published:now},
     {id:'weapons',title:'Seizure',primary_event_type:'OTHER_CT',categories:['Legal / Judicial','Weapons'],published:now},
   ]};
-  for(const file of ['events-lite.json','events.json']){
-    const {data,source}=await runLoader({[file]:database});
-    assert.equal(source,file);
-    assert.deepEqual(data.recent_events.map(e=>e.id),['arrest','weapons']);
-    assert.deepEqual(data.recent_events.map(e=>e.categories),[['Arrests'],['Weapons']]);
-    assert.equal(data.database_summary.total_events,2);
-    assert.deepEqual(data.database_summary.by_category,{Arrests:1,Weapons:1});
-  }
+  const {data,source}=await runLoader({'events-lite.json':database});
+  assert.equal(source,'events-lite.json');
+  assert.deepEqual(data.recent_events.map(e=>e.id),['arrest','weapons']);
+  assert.deepEqual(data.recent_events.map(e=>e.categories),[['Arrests'],['Weapons']]);
+  assert.equal(data.database_summary.total_events,2);
+  assert.deepEqual(data.database_summary.by_category,{Arrests:1,Weapons:1});
 });
 
 test('the old all-events map scope cannot show or count judicial records',()=>{

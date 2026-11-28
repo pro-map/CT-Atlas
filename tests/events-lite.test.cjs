@@ -8,9 +8,10 @@ const {spawnSync}=require('node:child_process');
 
 // events-lite.json is the active events.json scope minus the collector's bookkeeping fields
 // (tools/events-lite-excluded-fields.json). These tests prove that removing them changes
-// nothing the map, the report generator, Quick Ask or Deep Search produce, and that every
-// consumer falls back to the full file when the lite one is unavailable. Judicial
-// retirement is the shared event policy, applied independently by all consumers.
+// nothing the map, the report generator, Quick Ask or Deep Search produce, that the Worker's
+// loader falls back to the full file when the lite one is unavailable, and that the map
+// stops at the lite file instead. Judicial retirement is the shared event policy, applied
+// independently by all consumers.
 
 const read=file=>fs.readFileSync(file,'utf8');
 const excluded=JSON.parse(read('tools/events-lite-excluded-fields.json'));
@@ -344,7 +345,10 @@ test('the map loads events-lite.json first and records which file it used',async
  assert.equal(h.window.eventsDataSource,'events-lite.json');
 });
 
-test('the map falls back to events.json when the lite file is missing or unusable',async()=>{
+// Audit, 27 Nov: after the lite file, the map went on to events.json, 20.7 MB compressed
+// and another map. The publication gate needs all three files, so only a bad link gets
+// there: the page now stops at the lite file and shows RETRY.
+test('the map stops at events-lite.json: a missing or unusable lite file fails the load, and events.json is never fetched',async()=>{
  const unusable={
   '404':jsonResponse({},false,404),
   'not JSON':brokenJson,
@@ -355,15 +359,15 @@ test('the map falls back to events.json when the lite file is missing or unusabl
  };
  for(const [label,liteRoute] of Object.entries(unusable)){
   const h=loaderHarness({'events-lite.json':liteRoute,'events.json':jsonResponse(FULL)});
-  assert.deepEqual(await h.load(),FULL,label);
-  assert.deepEqual(h.calls,['events-lite.json','events.json'],label);
-  assert.equal(h.window.eventsDataSource,'events.json',label);
+  await assert.rejects(h.load(),undefined,label);
+  assert.deepEqual(h.calls,['events-lite.json'],label);
+  assert.equal(h.window.eventsDataSource,undefined,label);
  }
 });
 
-test('the map still reports an error when neither file can be loaded',async()=>{
- const h=loaderHarness({'events-lite.json':jsonResponse({},false,404),'events.json':jsonResponse({},false,500)});
- await assert.rejects(h.load(),/Unable to load events\.json/);
+test('the map reports which file failed',async()=>{
+ await assert.rejects(loaderHarness({'events-lite.json':jsonResponse({},false,404)}).load(),/events-lite\.json unavailable/);
+ await assert.rejects(loaderHarness({'events-lite.json':jsonResponse({events:[]})}).load(),/events-lite\.json invalid/);
 });
 
 test('the map fallback removes Judicial records across topics and retains real incidents',async()=>{
@@ -373,20 +377,17 @@ test('the map fallback removes Judicial records across topics and retains real i
   {id:'arrest',title:'Actual arrest',primary_event_type:'ARREST',category:'Legal / Judicial'},
   {id:'attack',title:'Actual attack',primary_event_type:'ATTACK',categories:['Attacks','Legal / Judicial']}
  ],last_updated:'old'};
- for(const fallback of [false,true]){
-  const h=loaderHarness({'events-lite.json':fallback?jsonResponse({},false,404):jsonResponse(oldSnapshot),
-    'events.json':jsonResponse(oldSnapshot)});
-  const result=await h.load();
-  assert.deepEqual(result.events.map(event=>event.id),['arrest','attack']);
-  assert.equal(result.events[0].category,'Arrests');
-  assert.deepEqual(result.events[1].categories,['Attacks']);
-  assert.equal(h.window.eventsDataSource,fallback?'events.json':'events-lite.json');
- }
+ const h=loaderHarness({'events-lite.json':jsonResponse(oldSnapshot)});
+ const result=await h.load();
+ assert.deepEqual(result.events.map(event=>event.id),['arrest','attack']);
+ assert.equal(result.events[0].category,'Arrests');
+ assert.deepEqual(result.events[1].categories,['Attacks']);
+ assert.equal(h.window.eventsDataSource,'events-lite.json');
 });
 
-test('events.json is fetched in exactly one place in the map, and the startup chain uses the loader',()=>{
+test('the map never fetches events.json, and the startup chain uses the loader',()=>{
  const html=read('index.html');
- assert.equal((html.match(/fetch\(\s*"events\.json"\s*,/g)||[]).length,1);
+ assert.equal((html.match(/fetch\(\s*"events\.json"\s*,/g)||[]).length,0);
  assert.equal((html.match(/fetch\(\s*"events-lite\.json"\s*,/g)||[]).length,1);
  assert.match(html,/loadEventsDatabase\(\)\s*\.then\(/);
 });
