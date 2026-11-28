@@ -3206,11 +3206,12 @@ def main():
 
                 completed += 1
 
+            # Gemini omitted them, or the reserve for later batches kept
+            # a split half from being sent.
             if missing:
                 print(
-                    f"   Gemini omitted {len(missing)} event(s) "
-                    "from this batch; they remain unlocated and "
-                    "will be retried on a later run."
+                    f"   {len(missing)} event(s) of this batch got no "
+                    "answer; they stay pending for a later run."
                 )
 
                 print(

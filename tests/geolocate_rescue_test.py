@@ -511,6 +511,24 @@ class TemporaryFailureTests(unittest.TestCase):
         for event_id in first:
             self.assertIs(saved[event_id]["ai_geo_complete"], False, "it stays pending for the next run")
 
+    def test_a_split_keeps_the_answers_it_has_when_the_reserve_stops_a_half(self):
+        # Eleven batches of eight and twelve requests: the first batch comes
+        # back incomplete as a whole, its first half is answered, and its
+        # second half would take the last batch's request.
+        first = {f"new{n}" for n in range(8)}
+        saved, sent = self.run_main(self.events(88), batch_size=8,
+                                    incomplete=lambda ids: set(ids) == first)
+        self.assertEqual(len(sent), 12)
+        for n in range(4):
+            self.assertIs(saved[f"new{n}"]["ai_geo_complete"], True, "the answer already paid for is kept")
+        for n in range(4, 8):
+            self.assertIs(saved[f"new{n}"]["ai_geo_complete"], False, "it stays pending for the next run")
+        for n in range(8, 88):
+            self.assertIs(saved[f"new{n}"]["ai_geo_complete"], True)
+        # Gemini did not omit them: they were not sent again.
+        self.assertIn("4 event(s) of this batch got no answer; they stay pending for a later run.", self.output)
+        self.assertNotIn("Gemini omitted", self.output)
+
     def test_a_fallback_retry_leaves_a_request_for_every_later_batch(self):
         # Eleven batches and twelve requests: after the primary's 503, the
         # fallback's own 503 is not retried, as that would take the last
