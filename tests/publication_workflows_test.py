@@ -338,6 +338,33 @@ HEARTBEAT = "Check that the dispatcher started a timed run in the last 8 hours"
 DISPATCHER = ROOT / "cloudflare-worker/schedule-dispatcher.js"
 
 
+def dispatcher_slots(source):
+    """(hour, minute, dispatch window in minutes) of every slot in SCHEDULE_SLOTS. A slot
+    sets its own windowMinutes, gets it from a helper such as retriedLonger({ ... }), or
+    keeps DISPATCH_WINDOW_MINUTES. A slot or a helper this cannot read fails the test."""
+    numbers = {name: int(value) for name, value in re.findall(r"(?m)^const ([A-Z][A-Z0-9_]*) = (\d+);", source)}
+
+    def minutes(word):
+        if not word.isdigit() and word not in numbers:
+            raise AssertionError(f"no number for the window {word}")
+        return int(word) if word.isdigit() else numbers[word]
+
+    helpers = {name: minutes(window) for name, window in re.findall(
+        r"(?m)^const (\w+) = slot => \(\{ \.\.\.slot, windowMinutes: (\w+) \}\);$", source)}
+    table = re.search(r"(?ms)^const SCHEDULE_SLOTS = Object\.freeze\(\[\n(.*?)^\]\);", source)[1]
+    slots = []
+    for helper, hour, minute, rest in re.findall(
+            r'(?m)^[ \t]*(?:(\w+)\()?\{ workflow: "[^"]+", hour: (\d+), minute: (\d+)(.*)$', table):
+        own = re.search(r"windowMinutes: (\w+)", rest)
+        if helper and helper not in helpers:
+            raise AssertionError(f"cannot read the window {helper}() gives a slot")
+        window = minutes(own[1]) if own else helpers[helper] if helper else minutes("DISPATCH_WINDOW_MINUTES")
+        slots.append((int(hour), int(minute), window))
+    if len(slots) != table.count("workflow:"):
+        raise AssertionError(f"read {len(slots)} of the {table.count('workflow:')} slots in SCHEDULE_SLOTS")
+    return slots
+
+
 class DispatcherHeartbeatTests(unittest.TestCase):
     """live-smoke's check that the report Worker still starts the timed runs. Its
     script runs here with gh replaced by a stub; nothing reaches GitHub."""
@@ -411,12 +438,7 @@ class DispatcherHeartbeatTests(unittest.TestCase):
         # dispatcher always created a run in the 8 hours before any smoke run.
         source = DISPATCHER.read_text(encoding="utf-8")
         self.assertRegex(source, r"const slotTitle = slot => `Slot \$\{", "the title the check looks for")
-        default = int(re.search(r"(?m)^const DISPATCH_WINDOW_MINUTES = (\d+);", source)[1])
-        slots = []
-        for hour, minute, rest in re.findall(
-                r'(?m)^[ \t]*\{ workflow: "[^"]+", hour: (\d+), minute: (\d+)(.*)$', source):
-            late = re.search(r"windowMinutes: (\d+)", rest)
-            slots.append((int(hour), int(minute), int(late[1]) if late else default))
+        slots = dispatcher_slots(source)
         self.assertGreaterEqual(len(slots), 10)
         window = timedelta(hours=int(re.search(r"-d '-(\d+) hours'", step(self.job, HEARTBEAT))[1]))
         paris = ZoneInfo("Europe/Paris")
@@ -426,6 +448,25 @@ class DispatcherHeartbeatTests(unittest.TestCase):
         waits = [later + late - earlier for (earlier, _), (later, late) in zip(starts, starts[1:])]
         self.assertGreaterEqual(max(waits), timedelta(hours=6), "the night's gap was not found")
         self.assertLess(max(waits), window)
+
+    def test_the_timetable_reading_sees_every_slot_and_its_window(self):
+        source = textwrap.dedent("""\
+            const DISPATCH_WINDOW_MINUTES = 29;
+            const LONGER_WINDOW_MINUTES = 89;
+            const retriedLonger = slot => ({ ...slot, windowMinutes: LONGER_WINDOW_MINUTES });
+            const SCHEDULE_SLOTS = Object.freeze([
+              { workflow: "update-map.yml", hour: 6, minute: 17, inputs: { mode: "daily" } },
+              retriedLonger({ workflow: "update-map.yml", hour: 12, minute: 17, inputs: { mode: "daily" } }),
+              { workflow: "refresh-sanctions.yml", hour: 4, minute: 47, windowMinutes: 50 }
+            ]);
+            """)
+        self.assertEqual(dispatcher_slots(source), [(6, 17, 29), (12, 17, 89), (4, 47, 50)])
+        for name, edited in {"a helper it cannot read": source.replace("retriedLonger({", "retriedOnce({"),
+                             "a slot written another way": source.replace('{ workflow: "refresh', '{workflow: "refresh'),
+                             "a window with no number": source.replace("windowMinutes: 50", "windowMinutes: LATE")
+                             }.items():
+            with self.subTest(case=name), self.assertRaises(AssertionError):
+                dispatcher_slots(edited)
 
 
 if __name__ == "__main__":
