@@ -201,7 +201,7 @@ test("matching ETag avoids downloading chunk bodies", async () => {
 
 test("the weak ETag a browser got from Cloudflare also answers 304", async () => {
   // Live on events.json: W/"sha256-..." returned 200 and 13.3 MB. events-lite.json
-  // and events-map.json reach this chunked path around 30 Dec.
+  // and events-map.json reach this chunked path about 22-27 Dec 2026.
   for (const filename of ["events.json", "events-lite.json", "events-map.json"]) {
     const { env, requests, manifest } = fixture(Buffer.from('{"events":[]}'), 7, filename);
     const response = await call(new Request(`https://mirror.test/${filename}`, {

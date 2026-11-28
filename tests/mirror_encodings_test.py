@@ -193,7 +193,7 @@ class CompressedDownloadCheckTests(unittest.TestCase):
         self.assertIn("Every download matched the publication manifest.", printed)
 
     def test_compressed_bodies_cut_short_with_a_clean_end_fail_and_show_their_sizes(self):
-        # What the mirror did on 27 Nov: HTTP 200, a whole gzip or brotli stream, a third of the file.
+        # What the mirror did on 27 Nov: HTTP 200, a whole compressed stream, a third of the file.
         for encoding in self.ENCODINGS:
             if encoding != "identity":
                 self.site.plans[encoding] = ["whole", "cut"]
