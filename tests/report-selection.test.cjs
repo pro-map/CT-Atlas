@@ -40,7 +40,7 @@ test('an honest selection comes out of the Worker exactly as the page built it',
   const {compactEvent,COVERAGE_NOTE}=await load('shared.js');
   const now=new Date();
   const db=database(now.getTime());
-  for(const [periodDays,compare] of [[7,true],[30,false],[90,true]]){
+  for(const [periodDays,compare] of [[1,true],[7,true],[30,false],[90,true]]){
     const params={region:'GLOBAL',topic:'ALL',actorGroup:'ALL',periodDays,compare,coverageNote:COVERAGE_NOTE};
     const sent=plain(reportSelection(db,params,now));
     assert.ok(!sent.current_events.some(event=>event.id==='held'),'held reports stay out');
@@ -61,20 +61,26 @@ test('an honest selection comes out of the Worker exactly as the page built it',
   assert.deepEqual(plain(compactEvent(db.events[0])),plain(reportSelection(db,params,now).current_events[0]));
 });
 
-test('a late arrival is in the period it reached CT Atlas, and the Worker keeps it there',async()=>{
+test('a late arrival is in the period it reached CT Atlas, and the Worker keeps it there with its added_at',async()=>{
   const {reportSelection,acceptReportSelection}=await load('report-selection.js');
   const {COVERAGE_NOTE}=await load('shared.js');
   const now=new Date();
   const db=database(now.getTime());
+  const stored=db.events.find(event=>event.id==='late');
   const params={region:'GLOBAL',topic:'ALL',actorGroup:'ALL',periodDays:1,compare:true,coverageNote:COVERAGE_NOTE};
   const sent=plain(reportSelection(db,params,now));
   assert.ok(sent.current_events.some(event=>event.id==='late'),'an article of two days ago, added three hours ago');
   assert.ok(!sent.previous_events.some(event=>event.id==='late'),'not also in the previous period by its article');
   const accepted=acceptReportSelection(sent,params,now);
   const late=accepted.currentSourced.find(event=>event.id==='late');
-  assert.equal(late.date,db.events.find(event=>event.id==='late').published,'it keeps its article date');
+  assert.equal(late.date,stored.published,'it keeps its article date');
   assert.ok(Date.parse(late.date)<accepted.currentStart.getTime());
+  assert.equal(late.added_at,stored.added_at,'and the model reads when it reached CT Atlas');
+  assert.ok(Date.parse(late.added_at)>=accepted.currentStart.getTime());
   assert.ok(!accepted.previousSourced.some(event=>event.id==='late'));
+  const week={...params,periodDays:7};
+  const weekly=acceptReportSelection(plain(reportSelection(db,week,now)),week,now);
+  assert.ok(!('added_at' in weekly.currentSourced.find(event=>event.id==='late')),'its article date places it in 7 days');
 });
 
 test('the Worker caps an altered selection and keeps its own ids and coverage note',async()=>{
@@ -82,7 +88,7 @@ test('the Worker caps an altered selection and keeps its own ids and coverage no
   const {MAX_EVENTS_CURRENT,MAX_EVENTS_PREVIOUS,COVERAGE_NOTE}=await load('shared.js');
   const long='x'.repeat(5000);
   const event=index=>({id:'e'+index,title:long,summary:long,categories:Array(30).fill(long),country:long,url:long,
-    date:'not a date',source_count:-4,relevance:1e9,source_id:'S99',injected:'ignored'});
+    date:'not a date',added_at:index?'2026-11-27T07:05:48+01:00':long,source_count:-4,relevance:1e9,source_id:'S99',injected:'ignored'});
   const sent={
     database_version:long,
     current_events:Array.from({length:MAX_EVENTS_CURRENT+40},(_,index)=>event(index)),
@@ -104,6 +110,8 @@ test('the Worker caps an altered selection and keeps its own ids and coverage no
   assert.equal(first.url.length,1200);
   assert.equal(first.categories.length,8);
   assert.equal(first.date,'');
+  assert.ok(!('added_at' in first),'an arrival time that cannot be read is dropped');
+  assert.equal(accepted.currentSourced[1].added_at,'2026-11-27T06:05:48.000Z');
   assert.equal(first.source_count,1);
   assert.equal(first.relevance,100);
   assert.ok(!('injected' in first));

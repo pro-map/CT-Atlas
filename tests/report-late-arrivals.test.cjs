@@ -1,10 +1,10 @@
 // A Situation Report counts the records the Database list shows for the same filters, held
 // reports aside. An incident that reaches CT Atlas after its article is a day old is in the
-// periods of the day it arrived (added_at), in a report as on the map and in the list. On
-// 27 Nov 2026 at 12:07 UTC the list showed 138 records for the last 24 hours, 2 of them
-// held, and the report counted 93: it left out 43, 15 of them attacks, and counted 33 of
-// those in the previous period instead. See tests/late-additions.test.cjs for the map and
-// the list.
+// periods of the day it arrived (added_at), in a report as on the map and in the list, and
+// the model reads when it arrived. On 27 Nov 2026 at 12:07 UTC the list showed 138 records
+// for the last 24 hours, 2 of them held, and the report counted 93: it left out 43, 15 of
+// them attacks, and counted 33 of those in the previous period instead. See
+// tests/late-additions.test.cjs for the map and the list.
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
@@ -113,6 +113,44 @@ test('a late arrival is current in the period it reached CT Atlas, and counted o
   assert.equal(alone.previous_stats.record_count,0);
 });
 
+// The model reads each record's article date against the period it is listed in. A record
+// that only its arrival places there carries its added_at: the model can then tell an older
+// incident that reached CT Atlas in the period from one that happened in it.
+function assertArrivalsSent(selection,periodDays,now,source,label){
+  const end=now.getTime(), start=end-periodDays*DAY;
+  for(const [events,from,to] of [[selection.current_events,start,end],[selection.previous_events,start-periodDays*DAY,start]]){
+    for(const event of events){
+      const date=Date.parse(event.date);
+      if(date>=from&&date<=to) assert.ok(!('added_at' in event),`${event.id}, ${label}: placed by its article date`);
+      else assert.equal(event.added_at,new Date(source.get(event.id).added_at).toISOString(),`${event.id}, ${label}`);
+    }
+  }
+}
+
+test('a record that only its arrival places in its period goes to the model with its added_at',async()=>{
+  const {reportSelection}=await load('report-selection.js');
+  const {ALLOWED_PERIODS}=await load('shared.js');
+  const source=new Map(EVENTS.map(event=>[event.id,event]));
+  for(const periodDays of ALLOWED_PERIODS){
+    for(const scope of SCOPES){
+      const selection=reportSelection(DATABASE,{...scope,periodDays,compare:true},NOW);
+      assertArrivalsSent(selection,periodDays,NOW,source,`${JSON.stringify(scope)}, ${periodDays} days`);
+    }
+  }
+  const day=reportSelection(DATABASE,{...SCOPES[0],periodDays:1,compare:true},NOW);
+  const sent=id=>[...day.current_events,...day.previous_events].find(event=>event.id===id);
+  assert.equal(sent('late').added_at,ago(3*HOUR),'an article of two days ago, added three hours ago');
+  assert.equal(sent('arrived-yesterday').added_at,ago(30*HOUR),'in the previous period by its arrival');
+  assert.equal(sent('undated').date,'');
+  assert.equal(sent('undated').added_at,ago(HOUR),'no readable article date');
+  assert.equal(sent('future-article').added_at,ago(HOUR),'an article dated ahead of now');
+  for(const id of ['fresh','event-dated','edge-article','yesterday','yesterday-late','day-before']){
+    assert.ok(!('added_at' in sent(id)),`${id}: its article date places it`);
+  }
+  const week=reportSelection(DATABASE,{...SCOPES[0],periodDays:7,compare:true},NOW);
+  assert.ok(!('added_at' in week.current_events.find(event=>event.id==='late')),'a late arrival its article date places');
+});
+
 test('the current and previous periods together hold what the Database lists for twice the period',async()=>{
   const {reportSelection}=await load('report-selection.js');
   const {matchesDatabaseFilters}=await load('shared.js');
@@ -134,12 +172,14 @@ test('on the real database, a report counts what the Database list shows for 24 
   const db=JSON.parse(fs.readFileSync(realDatabasePath(),'utf8'));
   const now=new Date(db.last_updated);
   assert.ok(!Number.isNaN(now.getTime()),'the database says when it was last updated');
+  const source=new Map(db.events.map(event=>[String(event.id),event]));
   for(const periodDays of [1,7]){
     const listed=(await databaseList(db,SCOPES[0],periodDays,now)).filter(row=>!row.held_for_corroboration);
     const selection=reportSelection(db,{...SCOPES[0],periodDays,compare:true},now);
     assert.equal(selection.current_stats.record_count,listed.length,`${periodDays} days`);
     const listedIds=new Set(listed.map(row=>row.id));
     assert.deepEqual(selection.current_events.filter(event=>!listedIds.has(event.id)),[],`${periodDays} days`);
+    assertArrivalsSent(selection,periodDays,now,source,`real database, ${periodDays} days`);
   }
 });
 

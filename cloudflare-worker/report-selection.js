@@ -58,18 +58,30 @@ function reportSelection(db, { region, topic, actorGroup, periodDays, compare },
   const inside = (date, start, end) => Boolean(date) && !Number.isNaN(date.getTime())
     && date.getTime() >= start.getTime() && date.getTime() <= end.getTime();
   const current = [], previous = [];
+  // A record that only its arrival places in its period goes to the model with its
+  // added_at: its article date alone falls outside the period it is listed in.
+  const arrivals = new Map();
   for (const event of matching) {
-    const dates = [parseEventDate(event), event.added_at ? new Date(event.added_at) : null];
-    if (dates.some(date => inside(date, currentStart, now))) current.push(event);
-    else if (compare && dates.some(date => inside(date, previousStart, currentStart))) previous.push(event);
+    const article = parseEventDate(event);
+    const added = event.added_at ? new Date(event.added_at) : null;
+    const place = (list, start, end) => {
+      const byArticle = inside(article, start, end);
+      if (!byArticle && !inside(added, start, end)) return false;
+      list.push(event);
+      if (!byArticle) arrivals.set(event, added.toISOString());
+      return true;
+    };
+    if (!place(current, currentStart, now) && compare) place(previous, previousStart, currentStart);
   }
   current.sort((a, b) => priority(b) - priority(a));
   previous.sort((a, b) => priority(b) - priority(a));
+  const send = event => arrivals.has(event)
+    ? { ...compactEvent(event), added_at: arrivals.get(event) } : compactEvent(event);
   const currentEvents = current.slice(0, MAX_EVENTS_CURRENT);
   return {
     database_version: databaseVersion,
-    current_events: currentEvents.map(compactEvent),
-    previous_events: compare ? previous.slice(0, MAX_EVENTS_PREVIOUS).map(compactEvent) : [],
+    current_events: currentEvents.map(send),
+    previous_events: compare ? previous.slice(0, MAX_EVENTS_PREVIOUS).map(send) : [],
     current_stats: stats(current),
     previous_stats: stats(previous),
     // The original-language headlines, for story matching against the archive only.
@@ -82,10 +94,13 @@ function count(value) {
   return Number.isFinite(number) && number >= 0 ? Math.min(Math.floor(number), 1e7) : 0;
 }
 
-// Exactly compactEvent's fields, capped the same way.
+// Exactly the fields reportSelection sends, capped the same way: compactEvent's, and the
+// added_at of a record that only its arrival places in its period. A page opened before
+// added_at was sent sends none, and its selection comes out as it went in.
 function cleanEvent(event) {
   const value = event && typeof event === "object" ? event : {};
   const date = Date.parse(String(value.date || ""));
+  const addedAt = Date.parse(String(value.added_at || ""));
   const relevance = Number(value.relevance);
   return {
     id: cleanText(value.id, 120),
@@ -108,7 +123,8 @@ function cleanEvent(event) {
     source: cleanText(value.source, 140),
     url: cleanText(value.url, 1200),
     source_count: Math.max(1, count(value.source_count) || 1),
-    relevance: Number.isFinite(relevance) ? Math.max(0, Math.min(100, relevance)) : 0
+    relevance: Number.isFinite(relevance) ? Math.max(0, Math.min(100, relevance)) : 0,
+    ...(Number.isFinite(addedAt) ? { added_at: new Date(addedAt).toISOString() } : {})
   };
 }
 
