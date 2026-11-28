@@ -57,3 +57,13 @@
 .admin-history-details dd{margin:0;color:#d5e3ea;font-size:10.5px;overflow-wrap:anywhere}
 .admin-history-empty{padding:18px;color:#8aa3b2;font-size:11px;text-align:center}
 @media(max-width:640px){#adminHistoryWindow{top:12px;max-height:calc(100dvh - 24px)}#adminHistoryRows{padding:8px 10px 12px}}
+/* AI ALLOWANCE: the day's shared Gemini cap per model, under the summary strip. */
+#adminAiAllowance{margin:0 0 11px;padding:9px 11px 10px;background:#081720;border:1px solid rgba(96,132,154,.18);border-left:3px solid #4b7d98;color:#c5d5de;font-size:10px;line-height:1.5}
+#adminAiAllowance[hidden]{display:none}
+.admin-ai-title{color:#94afbe;font-size:8.5px;font-weight:850;letter-spacing:.09em}
+.admin-ai-line{margin-top:3px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.admin-ai-models{color:#e8f2f7;font-size:11.5px;font-weight:700}
+.admin-ai-full,.admin-ai-refused{color:#e2c469}
+.admin-ai-off,.admin-ai-uncapped{color:#7c98a8}
+.admin-ai-warning{margin-top:5px;padding-left:7px;border-left:2px solid #b28842;color:#d2b16e;font-weight:750;overflow-wrap:anywhere}
+.admin-ai-note{margin-top:5px;color:#70899a;font-size:8.5px}

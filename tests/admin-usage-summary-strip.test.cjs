@@ -48,6 +48,33 @@ test("loadAdmin populates all 4 metrics from usagePayload.summary for the curren
   assert.ok(/catch\(error\)\{[\s\S]*adminActiveUsers[\s\S]*\}/.test(fnBody),"the error path must reset the summary metrics, not leave a previous period's numbers on screen");
 });
 
+// The AI ALLOWANCE block (the shared daily Gemini cap, admin included) comes right under the strip.
+// tests/admin-ai-allowance.test.cjs checks what it shows.
+test("the AI ALLOWANCE block follows the summary strip, outside it, right before the status line",()=>{
+  const element='<div id="adminAiAllowance" hidden></div>';
+  const summary=client.indexOf('<div id="adminUsageSummary"');
+  const allowance=client.indexOf(element);
+  const status=client.indexOf('<div id="adminUsageStatus"');
+  assert.ok(summary!==-1&&allowance!==-1&&status!==-1,"missing one of the three elements");
+  assert.ok(summary<allowance&&allowance<status,"the block sits between the summary strip and the status line");
+  // Every div the strip opens is closed before the block starts: it follows the strip, not inside it.
+  const strip=client.slice(summary,allowance);
+  assert.equal((strip.match(/<div\b/g)||[]).length,(strip.match(/<\/div>/g)||[]).length);
+  assert.doesNotMatch(client.slice(allowance+element.length,status),/</,"nothing between the block and the status line");
+  assert.ok(css.includes("#adminAiAllowance[hidden]{display:none}"),"hidden until there is something to show");
+});
+
+test("loadAdmin renders usagePayload.gemini_budget with the summary and clears it when a load fails",()=>{
+  const fnStart=client.indexOf("async function loadAdmin");
+  const fnBody=client.slice(fnStart,client.indexOf("\ndocument.addEventListener",fnStart));
+  const success=fnBody.slice(fnBody.indexOf("const summary=usagePayload.summary"),fnBody.indexOf("}catch(error){"));
+  assert.ok(success.includes("renderAiAllowance(usagePayload.gemini_budget);"),"the block is rendered from /usage-stats");
+  const failure=fnBody.slice(fnBody.indexOf("}catch(error){"));
+  assert.ok(failure.includes("renderAiAllowance(null);"),"a failed load must not leave an earlier day's allowance on screen");
+  const signedOut=fnBody.slice(0,fnBody.indexOf("const request=++adminLoadRequest;"));
+  assert.ok(signedOut.includes("renderAiAllowance(null);"),"nor does a signed-out panel");
+});
+
 test("usage-admin.css already ships the 4-column summary grid this strip relies on",()=>{
   assert.ok(css.includes("#adminUsageSummary{display:grid"));
   assert.ok(css.includes(".admin-usage-metric{"));

@@ -33,6 +33,8 @@ on:
       - "tools/**"
       - "tests/**"
       - "requirements.txt"
+      # The Worker's interactive AI caps, which SelectionCapacityTests checks against the map's budgets.
+      - "cloudflare-worker/report-gate.js"
       - ".github/workflows/python-tests.yml"
   pull_request:
     paths:
@@ -59,6 +61,7 @@ on:
       - "tools/**"
       - "tests/**"
       - "requirements.txt"
+      - "cloudflare-worker/report-gate.js"
   workflow_dispatch:
 
 permissions:

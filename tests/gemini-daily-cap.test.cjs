@@ -566,6 +566,19 @@ test("report-gate.js keeps exactly one export and its single import line: the al
   assert.doesNotMatch(source, /\bimport\s*\(/);
 });
 
+test("the caps stay on the one line the Python contract reads, and that line holds the caps the gate enforces", async () => {
+  // tests/workflow_hygiene_test.py (SelectionCapacityTests) checks the caps against the map's own
+  // Gemini budgets by reading this line with the same expression. The Worker deploy runs only this
+  // suite, so a line it could no longer read must fail here.
+  const source = fs.readFileSync(GATE_PATH, "utf8");
+  const declarations = source.match(/^.*\bDEFAULT_INTERACTIVE_GEMINI_CAPS\s*=.*$/gm) || [];
+  assert.equal(declarations.length, 1, "declared once");
+  const line = declarations[0].match(/^const DEFAULT_INTERACTIVE_GEMINI_CAPS = Object\.freeze\((\{[^\n]*\})\);$/);
+  assert.ok(line, "const DEFAULT_INTERACTIVE_GEMINI_CAPS = Object.freeze({...}); on one line, with nothing after it");
+  const { DEFAULT_INTERACTIVE_GEMINI_CAPS } = await helpers();
+  assert.deepEqual(JSON.parse(line[1]), { ...DEFAULT_INTERACTIVE_GEMINI_CAPS }, "JSON the contract can parse, equal to the caps in force");
+});
+
 test("the classic-script loader of the crypto-gate and tab-access tests still runs the file, and /gemini-claim answers through it", async () => {
   // The same stripping as tests/crypto-gate.test.cjs and tests/tab-access.test.cjs.
   const source = fs.readFileSync(GATE_PATH, "utf8")

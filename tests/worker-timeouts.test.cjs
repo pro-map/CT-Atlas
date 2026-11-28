@@ -8,6 +8,8 @@ const fs=require('node:fs');
 const vm=require('node:vm');
 
 const START=Date.parse('2026-11-27T12:00:00Z');
+// The daily AI allowance (gemini-budget.js), granting each attempt the rotation's first model at once.
+const GRANTING={claim:async candidates=>candidates[0]};
 const strip=source=>source
   .replace(/import\s*\{[\s\S]*?\}\s*from\s*["']\.\/[^"']+["'];\s*/g,'')
   .replace(/export\s*\{[\s\S]*?\};?\s*$/,'')
@@ -76,7 +78,7 @@ test('a report model call that never answers ends after one 90-s attempt, within
   globalThis.fetch=stalledFetch(calls);
   try{
     await onMockedClock(async({asked})=>{
-      const result=await settleWithin(callGemini({GEMINI_API_KEY:'test'},{}),300000);
+      const result=await settleWithin(callGemini({GEMINI_API_KEY:'test',__geminiBudget:GRANTING},{}),300000);
       assert.ok(result.settled,'the call ended');
       assert.ok(result.elapsed<=150000,`it ended after ${result.elapsed} ms`);
       assert.match(String(result.error?.message),/^Gemini did not answer within 90 seconds on gemini-3\.5-flash-lite\.$/);
@@ -95,12 +97,38 @@ test('a report model call retries a quick failure, never an attempt that would e
   globalThis.fetch=(url,init)=>calls.length?stalled(url,init):(calls.push(String(url)),Promise.resolve(new Response('busy',{status:503})));
   try{
     await onMockedClock(async({asked})=>{
-      const result=await settleWithin(callGemini({GEMINI_API_KEY:'test'},{}),300000);
+      const result=await settleWithin(callGemini({GEMINI_API_KEY:'test',__geminiBudget:GRANTING},{}),300000);
       assert.ok(result.settled,'the call ended');
       assert.ok(result.elapsed<=150000,`it ended after ${result.elapsed} ms`);
       assert.match(String(result.error?.message),/did not answer within 90 seconds on gemini-3\.6-flash/);
       assert.equal(calls.length,2,'the 503 is retried, the timed-out retry is not');
       assert.deepEqual(asked,[90000,90000]);
+    });
+  }finally{globalThis.fetch=realFetch;}
+});
+
+test('a slow daily AI allowance shortens the attempt it counts, so the report call still ends within 150 s',async()=>{
+  const {callGemini}=await loadShared();
+  const realFetch=globalThis.fetch;
+  const calls=[];
+  const stalled=stalledFetch(calls);
+  // A 503 after 51 s, then a model that never answers.
+  globalThis.fetch=(url,init)=>calls.length?stalled(url,init):(calls.push(String(url)),
+    new Promise(resolve=>setTimeout(()=>resolve(new Response('busy',{status:503,headers:{'retry-after':'0'}})),51000)));
+  try{
+    await onMockedClock(async({asked})=>{
+      // Each claim is answered after 4.9 s, just inside the allowance's own 5-s limit.
+      const claimWait=4900;
+      const claims=[];
+      const slow={claim:candidates=>new Promise(resolve=>{claims.push(candidates);setTimeout(()=>resolve(candidates[0]),claimWait);})};
+      const result=await settleWithin(callGemini({GEMINI_API_KEY:'test',__geminiBudget:slow},{}),300000);
+      assert.ok(result.settled,'the call ended');
+      assert.ok(result.elapsed<=150000,`it ended after ${result.elapsed} ms`);
+      assert.match(String(result.error?.message),/did not answer within 90 seconds on gemini-3\.6-flash/);
+      assert.equal(claims.length,2,'each attempt is counted before it is sent');
+      assert.equal(calls.length,2);
+      assert.equal(asked.length,2);
+      for(const ms of asked)assert.ok(ms<=90000-claimWait,`an attempt was given ${ms} ms, the claim's wait included`);
     });
   }finally{globalThis.fetch=realFetch;}
 });
@@ -121,7 +149,7 @@ test('a Deep Search model call that never answers ends after one 90-s attempt, w
   const calls=[];
   await onMockedClock(async clock=>{
     const callGeminiJson=deepSearchModel(shared,stalledFetch(calls),clock);
-    const result=await settleWithin(callGeminiJson({GEMINI_API_KEY:'test'},'Plan the search.','question',{},6000),300000);
+    const result=await settleWithin(callGeminiJson({GEMINI_API_KEY:'test',__geminiBudget:GRANTING},'Plan the search.','question',{},6000),300000);
     assert.ok(result.settled,'the call ended');
     assert.ok(result.elapsed<=150000,`it ended after ${result.elapsed} ms`);
     assert.match(String(result.error?.message),/^Gemini did not answer within 90 seconds on gemini-3\.5-flash-lite\.$/);
@@ -158,8 +186,8 @@ test('a model answer that stalls after its headers ends the same way, with the s
           const fetch=stalledBodyFetch(calls,status);
           globalThis.fetch=fetch;
           const call=name==='callGemini'
-            ?shared.callGemini({GEMINI_API_KEY:'test'},{})
-            :deepSearchModel(shared,fetch,clock)({GEMINI_API_KEY:'test'},'Plan the search.','question',{},6000);
+            ?shared.callGemini({GEMINI_API_KEY:'test',__geminiBudget:GRANTING},{})
+            :deepSearchModel(shared,fetch,clock)({GEMINI_API_KEY:'test',__geminiBudget:GRANTING},'Plan the search.','question',{},6000);
           const result=await settleWithin(call,300000);
           assert.ok(result.settled,`${label}: the call ended`);
           assert.ok(result.elapsed<=150000,`${label}: it ended after ${result.elapsed} ms`);
@@ -187,7 +215,7 @@ test('an exchange attribution that never answers is cut at 60 s an attempt',asyn
     vm.runInContext(strip(fs.readFileSync('cloudflare-worker/exchange-attribution.js','utf8')),context);
     const request=new Request('https://worker.test/crypto-exchange-attribution',{method:'POST',headers:{'X-Session-Token':'session'},
       body:JSON.stringify({user_id:'analyst',chain:'tron',wallets:[{address:'TExchange'}]})});
-    const result=await settleWithin(context.handleExchangeAttribution(request,{GEMINI_API_KEY:'test'}),600000);
+    const result=await settleWithin(context.handleExchangeAttribution(request,{GEMINI_API_KEY:'test',__geminiBudget:GRANTING}),600000);
     assert.ok(result.settled,'the page gets an answer');
     assert.equal(result.value.status,502);
     assert.match((await result.value.json()).error,/^Gemini did not answer within 60 seconds\.$/);

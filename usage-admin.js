@@ -228,7 +228,7 @@ const ADMIN_HISTORY_FIELDS=[
   ["results","Results shown"],["kind","Type"],["chain","Chain"],["chain_hint","Chain selected"],["origin","Origin"],["limit","Transactions"],
   ["period","Period found"],["title","Result"],["outcome","Outcome"]
 ];
-const ADMIN_OUTCOMES={cached:"Served from cache",generated:"Generated",no_events:"No matching events",failed:"Failed"};
+const ADMIN_OUTCOMES={cached:"Served from cache",generated:"Generated",no_events:"No matching events",failed:"Failed",capped:"Refused: daily AI allowance"};
 const ADMIN_MAIN_FIELD={deep_search:"question",event_list:"text",blockchain:"query"};
 
 function adminHistoryValue(name,value){
@@ -358,6 +358,96 @@ function renderAdminConnected(connected){
   list.innerHTML=adminConnectedChips(connected);
 }
 
+// AI ALLOWANCE: the shared daily cap on every Gemini request of Situation Reports, Custom
+// Intelligence and the AI exchange attribution, for every account, admin included (gemini_budget
+// in /usage-stats). It runs on Google's quota day, which starts at midnight in Los Angeles, so it
+// is the same for every period button. Built as text, never as HTML.
+const AI_ALLOWANCE_FEATURES=[["report","Situation Reports"],["deep_search_plan","Custom Intelligence plans"],
+  ["deep_search_report","Custom Intelligence assessments"],["crypto_attribution","AI exchange attribution"],["other","Other"]];
+const AI_ALLOWANCE_MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+function aiCount(value){const count=Number(value);return Number.isFinite(count)?count:0;}
+function aiTotal(counts){return Object.values(counts&&typeof counts==="object"?counts:{}).reduce((sum,value)=>sum+aiCount(value),0);}
+// "gemini-3.5-flash-lite" reads "3.5 Flash Lite".
+function aiModelName(model){
+  return String(model||"").replace(/^gemini-/,"").split("-").filter(Boolean).map(part=>part[0].toUpperCase()+part.slice(1)).join(" ");
+}
+// "2026-11-27" reads "27 Nov".
+function aiDayLabel(day){
+  const match=/^\d{4}-(\d{2})-(\d{2})$/.exec(String(day||""));
+  const month=match&&AI_ALLOWANCE_MONTHS[Number(match[1])-1];
+  return month?Number(match[2])+" "+month:String(day||"");
+}
+// "45 min" under an hour and a half, whole hours after that, as the Worker's refusals say it.
+function aiRoughly(ms){
+  const minutes=Math.max(1,Math.ceil(ms/60000));
+  return minutes<90?Math.ceil(minutes/5)*5+" min":Math.round(minutes/60)+" h";
+}
+function aiParisTime(iso){
+  try{return new Date(iso).toLocaleTimeString("en-GB",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});}
+  catch(_){return "";}
+}
+
+function renderAiAllowance(view,now=Date.now()){
+  const box=document.getElementById("adminAiAllowance");
+  if(!box)return;
+  box.textContent="";
+  // An older Worker sends no gemini_budget: no block rather than a wrong one.
+  if(!view||typeof view!=="object"||!Array.isArray(view.models)){box.hidden=true;return;}
+  // One line: an optional label, then its parts joined by " · "; a part [text, class] is a span.
+  const add=(className,parts,label="")=>{
+    const line=document.createElement("div");
+    line.className=className;
+    if(label)line.append(label);
+    parts.forEach((part,index)=>{
+      if(index)line.append(" · ");
+      if(!Array.isArray(part)){line.append(String(part));return;}
+      const span=document.createElement("span");
+      span.className=part[1];
+      span.textContent=part[0];
+      line.append(span);
+    });
+    box.append(line);
+  };
+  const features=view.features&&typeof view.features==="object"?view.features:{};
+  const refused=view.refused&&typeof view.refused==="object"?view.refused:{};
+  const resetsAt=Date.parse(view.resets_at);
+  add("admin-ai-title",["AI ALLOWANCE","AI day "+aiDayLabel(view.pacific_day),
+    (view.resets_paris?"resets "+view.resets_paris+" Paris":"resets at midnight in Los Angeles")+
+    (Number.isFinite(resetsAt)?" (in "+aiRoughly(resetsAt-now)+")":"")]);
+  const refusedToday=aiTotal(refused);
+  add("admin-ai-line admin-ai-models",[...view.models.map(row=>{
+    const name=aiModelName(row?.model),used=aiCount(row?.used);
+    if(row?.cap===null||row?.cap===undefined)return [name+" "+used+" / no cap","admin-ai-uncapped"];
+    const cap=aiCount(row.cap);
+    if(cap===0)return [name+" "+used+" / 0 (off)","admin-ai-off"];
+    if(used<cap)return name+" "+used+" / "+cap;
+    const at=row.capped_at?aiParisTime(row.capped_at):"";
+    return [name+" "+used+" / "+cap+(at?" (cap reached "+at+")":" (cap reached)"),"admin-ai-full"];
+  }),refusedToday?["refused "+refusedToday,"admin-ai-refused"]:"refused 0"]);
+  // The four features always, "Other" only when something was counted or refused under it.
+  add("admin-ai-line",AI_ALLOWANCE_FEATURES.filter(([key])=>key!=="other"||aiCount(features.other)||aiCount(refused.other)).map(([key,label])=>{
+    const no=aiCount(refused[key]),text=label+" "+aiCount(features[key]);
+    return no?[text+" ("+no+" refused)","admin-ai-refused"]:text;
+  }),"By feature: ");
+  const history=Array.isArray(view.history)?view.history:[];
+  if(history.length)add("admin-ai-line",history.map(day=>{
+    const no=aiTotal(day?.refused);
+    return aiDayLabel(day?.pacific_day)+" "+aiTotal(day?.used)+(no?" ("+no+" refused)":"");
+  }),"Previous days: ");
+  const source=String(view.caps_source||"");
+  const ignored=Array.isArray(view.caps_ignored)?view.caps_ignored:[];
+  const uncapped=Array.isArray(view.uncapped)?view.uncapped:[];
+  const counting=view.mode==="count";
+  if(counting)add("admin-ai-warning",["COUNTING ONLY: caps not enforced (GEMINI_INTERACTIVE_CAP_MODE=count)"]);
+  if(view.switched_off===true)add("admin-ai-warning",["AI switched off: every cap is 0"]);
+  if(source&&source!=="default")add("admin-ai-warning",["Caps: "+source]);
+  if(ignored.length)add("admin-ai-warning",["Ignored in GEMINI_INTERACTIVE_DAILY_CAPS: "+ignored.join("; ")]);
+  if(uncapped.length)add("admin-ai-warning",["No cap for: "+uncapped.join(", ")+(counting?" (counted only: nothing is refused)":" (its requests are refused)")]);
+  add("admin-ai-note",[(source.startsWith("default")?"Caps from the code. ":"")+"One allowance for every account, admin included; cached answers are not counted."]);
+  box.hidden=false;
+}
+
 function refreshAdminButton(){
   const button=document.getElementById("adminUsageButton");
   if(button)button.hidden=!isAdmin();
@@ -404,6 +494,7 @@ function injectAdminUi(){
             '<div class="admin-usage-metric"><span>REPORT REQUESTS</span><strong id="adminReportRequests">—</strong></div>'+
             '<div class="admin-usage-metric"><span>AI REPORTS</span><strong id="adminAiReports">—</strong></div>'+
           '</div>'+
+          '<div id="adminAiAllowance" hidden></div>'+
           '<div id="adminUsageStatus">Select a period to load usage statistics.</div>'+
           '<div id="adminConnectedPanel" class="admin-connected-panel is-empty" aria-live="polite">'+
             '<div id="adminConnectedTitle" class="admin-connected-title">CONNECTED THIS PERIOD</div>'+
@@ -546,6 +637,7 @@ async function loadAdmin(period){
     if(rows)rows.innerHTML="";
     if(featureRows)featureRows.innerHTML="";
     renderAdminConnected(null);
+    renderAiAllowance(null);
     return;
   }
 
@@ -594,6 +686,8 @@ async function loadAdmin(period){
     setMetric("adminSearches",summary.searches);
     setMetric("adminReportRequests",summary.report_requests);
     setMetric("adminAiReports",summary.reports_generated);
+    // The same for every period: the allowance counts Google's (Pacific) quota day.
+    renderAiAllowance(usagePayload.gemini_budget);
 
     if(featureRows){
       const users=adminConnectedFirst(usageUsers,connected);
@@ -619,6 +713,7 @@ async function loadAdmin(period){
     if(rows)rows.innerHTML="";
     if(featureRows)featureRows.innerHTML="";
     renderAdminConnected(null);
+    renderAiAllowance(null);
     ["adminActiveUsers","adminSearches","adminReportRequests","adminAiReports"].forEach(id=>{
       const el=document.getElementById(id);
       if(el){el.textContent="—";el.classList.remove("admin-usage-nonzero");}

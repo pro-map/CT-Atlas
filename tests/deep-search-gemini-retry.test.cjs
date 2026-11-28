@@ -39,6 +39,9 @@ function harness(fetchImpl){
   return vm.runInContext('({callGeminiJson,DEEP_SEARCH_MODEL,DEEP_SEARCH_FALLBACK_MODEL})',c);
 }
 
+// The daily AI allowance (gemini-budget.js), granting each attempt the rotation's first model.
+const ENV={GEMINI_API_KEY:'x',__geminiBudget:{claim:async candidates=>candidates[0]}};
+
 function geminiResponse(text,status=200){
   return new Response(JSON.stringify({candidates:[{content:{parts:[{text}]}}]}),{status});
 }
@@ -51,7 +54,7 @@ test('a single 503 is retried against the fallback model and succeeds',async()=>
     if(calls.length===1) return new Response('overloaded',{status:503});
     return geminiResponse(JSON.stringify({answer:'ok'}));
   });
-  const result=await h.callGeminiJson({GEMINI_API_KEY:'x'},'instr','input',{},100);
+  const result=await h.callGeminiJson(ENV,'instr','input',{},100);
   assert.deepEqual(JSON.parse(JSON.stringify(result)),{answer:'ok'});
   assert.equal(calls.length,2);
   assert.equal(calls[0],h.DEEP_SEARCH_MODEL,'first attempt must use the primary model');
@@ -61,7 +64,7 @@ test('a single 503 is retried against the fallback model and succeeds',async()=>
 test('exhausting every retry on repeated 503s throws, mentioning the temporary error',async()=>{
   const h=harness(async()=>new Response('{"error":{"message":"gemini-3.5-flash-lite is currently experiencing high demand","code":"service_unavailable"}}',{status:503}));
   await assert.rejects(
-    h.callGeminiJson({GEMINI_API_KEY:'x'},'instr','input',{},100),
+    h.callGeminiJson(ENV,'instr','input',{},100),
     /temporary error 503/
   );
 });
@@ -69,7 +72,7 @@ test('exhausting every retry on repeated 503s throws, mentioning the temporary e
 test('a 429 that never clears throws with .code === 429 so the caller maps it to HTTP 429, not 503',async()=>{
   const h=harness(async()=>new Response('rate limited',{status:429}));
   await assert.rejects(
-    h.callGeminiJson({GEMINI_API_KEY:'x'},'instr','input',{},100),
+    h.callGeminiJson(ENV,'instr','input',{},100),
     (error)=>{ assert.equal(error.code,429); assert.match(error.message,/quota\/capacity temporarily unavailable/i); return true; }
   );
 });
@@ -81,7 +84,7 @@ test('a 429 that clears on retry succeeds like any other transient error',async(
     if(calls===1) return new Response('rate limited',{status:429});
     return geminiResponse(JSON.stringify({answer:'recovered'}));
   });
-  const result=await h.callGeminiJson({GEMINI_API_KEY:'x'},'instr','input',{},100);
+  const result=await h.callGeminiJson(ENV,'instr','input',{},100);
   assert.deepEqual(JSON.parse(JSON.stringify(result)),{answer:'recovered'});
   assert.equal(calls,2);
 });
@@ -89,7 +92,7 @@ test('a 429 that clears on retry succeeds like any other transient error',async(
 test('a non-retryable client error (e.g. 400) fails immediately, without retrying',async()=>{
   let calls=0;
   const h=harness(async()=>{ calls++; return new Response('bad request',{status:400}); });
-  await assert.rejects(h.callGeminiJson({GEMINI_API_KEY:'x'},'instr','input',{},100),/Gemini Deep Search error 400/);
+  await assert.rejects(h.callGeminiJson(ENV,'instr','input',{},100),/Gemini Deep Search error 400/);
   assert.equal(calls,1,'a 400 is not transient -- retrying it would just waste the whole attempt budget on a request that will never succeed');
 });
 
@@ -100,7 +103,7 @@ test('malformed JSON in an otherwise-ok response is retried, not a hard crash',a
     if(calls===1) return geminiResponse('not valid json{{{');
     return geminiResponse(JSON.stringify({answer:'valid on retry'}));
   });
-  const result=await h.callGeminiJson({GEMINI_API_KEY:'x'},'instr','input',{},100);
+  const result=await h.callGeminiJson(ENV,'instr','input',{},100);
   assert.deepEqual(JSON.parse(JSON.stringify(result)),{answer:'valid on retry'});
   assert.equal(calls,2);
 });
@@ -112,7 +115,7 @@ test('with the primary and 3.6 Flash out of quota, Deep Search falls back to 3.1
     if(calls.length<=2) return new Response('quota',{status:429});
     return geminiResponse(JSON.stringify({answer:'third model'}));
   });
-  const result=await h.callGeminiJson({GEMINI_API_KEY:'x'},'instr','input',{},100);
+  const result=await h.callGeminiJson(ENV,'instr','input',{},100);
   assert.deepEqual(JSON.parse(JSON.stringify(result)),{answer:'third model'});
   assert.deepEqual(calls,[h.DEEP_SEARCH_MODEL,h.DEEP_SEARCH_FALLBACK_MODEL,'gemini-3.1-flash-lite']);
 });

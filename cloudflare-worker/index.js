@@ -23,6 +23,7 @@ import { handleFeedback, FEEDBACK_VERSION } from "./feedback.js";
 import { handleCrypto, CRYPTO_VERSION } from "./crypto.js";
 import { RISK_VERSION } from "./crypto-risk.mjs";
 import { handleExchangeAttribution, EXCHANGE_ATTRIBUTION_VERSION } from "./exchange-attribution.js";
+import { interactiveGeminiBudget } from "./gemini-budget.js";
 import { SANCTIONS_VERSION, sanctionsHealth } from "./sanctions.js";
 import { handleHealthStatus } from "./health-status.js";
 import { handleCryptoWorkspace, CRYPTO_WORKSPACE_VERSION } from "./crypto-workspace.js";
@@ -71,6 +72,9 @@ return withCryptoProviderStatus(request, env, async () => {
 // concurrent requests in the same isolate must never see each other's
 // Origin. See corsHeaders() in shared.js for how this is consumed.
 env = { ...env, __requestOrigin: request.headers.get("Origin") || "" };
+// The interactive features' shared daily Gemini allowance (gemini-budget.js): every model
+// request asks it first, for every account. The pages never load it.
+env.__geminiBudget = interactiveGeminiBudget(env);
 const url = new URL(request.url);
 const route = async () => {
 if (request.method === "OPTIONS") {
@@ -322,6 +326,8 @@ throw new Error(commitError?.error || "Unable to finalize report allowance.");
 await gateCall(env, "/usage-increment", { username, metrics: { reports_generated: 1 }, log_update: logOutcome("generated", report.title) });
 return jsonResponse({ ...report, cached: false }, 200, env);
 } catch (error) {
+// The daily AI allowance's own answer (gemini-budget.js): its message, status and Retry-After.
+if (typeof error?.toResponse === "function") { recordOutcome(error.outcome || "failed"); return error.toResponse(env); }
 console.error(error);
 recordOutcome("failed");
 const status = Number(error?.code) === 429 ? 429 : 503;
@@ -342,6 +348,8 @@ return jsonResponse({ error: "The service is briefly unavailable. Please retry."
 });
 },
 async scheduled(controller, env, ctx) {
+  // No job here calls Gemini, and the jobs get no daily AI allowance (gemini-budget.js): a model
+  // request from one would be refused before it was sent, never sent uncounted.
   // Cloudflare calls this once per cron expression. Without this branch the ten-minute
   // dispatcher cron would also run the crypto monitor, 144 extra times a day.
   if (controller.cron === DISPATCH_CRON) {
