@@ -254,6 +254,7 @@ class RunCapTests(unittest.TestCase):
              mock.patch.object(geolocate, "MAX_CALLS_PER_RUN", cap), \
              mock.patch.object(geolocate, "GEMINI_REQUESTS_SENT", 0), \
              mock.patch.object(geolocate, "GEMINI_FAILED_REQUESTS", 0), \
+             mock.patch.object(geolocate, "GEMINI_FALLBACK_SPENT", False), \
              mock.patch.object(geolocate.requests, "post", side_effect=post), \
              mock.patch.object(geolocate.time, "sleep"), \
              contextlib.redirect_stdout(io.StringIO()) as output:
@@ -365,7 +366,7 @@ class TemporaryFailureTests(unittest.TestCase):
     PRIMARY, FALLBACK = "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"
 
     def run_main(self, events, *, failing=lambda model, n: False, fallback=FALLBACK, cap=12,
-                 batch_size=1, incomplete=lambda ids: False):
+                 batch_size=1, incomplete=lambda ids: False, daily_quota=lambda model, n: False):
         directory = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, directory, True)
         path = os.path.join(directory, "events.json")
@@ -379,6 +380,9 @@ class TemporaryFailureTests(unittest.TestCase):
             self.requested.append(request_ids(json))
             if failing(json["model"], len(sent)):
                 return mock.Mock(status_code=503, headers={}, text="unavailable")
+            if daily_quota(json["model"], len(sent)):
+                return mock.Mock(status_code=429, headers={}, text=(
+                    '{"error": {"details": [{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]}}'))
             if incomplete(self.requested[-1]):
                 return incomplete_reply()
             return gemini_reply(country_answers(json))
@@ -391,6 +395,7 @@ class TemporaryFailureTests(unittest.TestCase):
              mock.patch.object(geolocate, "MAX_CALLS_PER_RUN", cap), \
              mock.patch.object(geolocate, "GEMINI_REQUESTS_SENT", 0), \
              mock.patch.object(geolocate, "GEMINI_FAILED_REQUESTS", 0), \
+             mock.patch.object(geolocate, "GEMINI_FALLBACK_SPENT", False), \
              mock.patch.object(geolocate, "GEMINI_MODEL", self.PRIMARY), \
              mock.patch.object(geolocate, "GEMINI_FALLBACK_MODEL", fallback), \
              mock.patch.object(geolocate.requests, "post", side_effect=post), \
@@ -458,6 +463,38 @@ class TemporaryFailureTests(unittest.TestCase):
         for n in range(1, 7):
             self.assertIs(saved[f"new{n}"]["ai_geo_complete"], True)
             self.assertEqual(saved[f"new{n}"]["ai_geo_model"], self.PRIMARY)
+
+    def test_the_fallbacks_daily_quota_leaves_the_run_to_the_primary(self):
+        # 3.1 Flash Lite's day is shared with the selection overflow, the
+        # background jobs and the Worker: one 503 on the primary must not
+        # end geolocation when that day is spent.
+        saved, sent = self.run_main(self.events(5), failing=lambda model, n: n in (1, 4),
+                                    daily_quota=lambda model, n: model == self.FALLBACK)
+        # The primary's second 503 is retried on it: the fallback is not
+        # asked again in this run.
+        self.assertEqual(sent, [self.PRIMARY, self.FALLBACK] + [self.PRIMARY] * 5)
+        self.assertIn(f"{self.FALLBACK} is not used again in this run.", self.output)
+        self.assertNotIn("Gemini quota/capacity temporarily unavailable.", self.output)
+        self.assertIs(saved["new0"]["ai_geo_complete"], False, "it stays pending for the next run")
+        for n in range(1, 5):
+            self.assertIs(saved[f"new{n}"]["ai_geo_complete"], True)
+            self.assertEqual(saved[f"new{n}"]["ai_geo_model"], self.PRIMARY)
+
+    def test_a_run_on_the_fallback_goes_back_to_the_primary_when_its_quota_is_spent(self):
+        saved, sent = self.run_main(self.events(4), failing=lambda model, n: n == 1,
+                                    daily_quota=lambda model, n: model == self.FALLBACK and n == 3)
+        self.assertEqual(sent, [self.PRIMARY, self.FALLBACK, self.FALLBACK, self.PRIMARY, self.PRIMARY])
+        self.assertEqual(saved["new0"]["ai_geo_model"], self.FALLBACK)
+        self.assertIs(saved["new1"]["ai_geo_complete"], False, "it stays pending for the next run")
+        for key in ("new2", "new3"):
+            self.assertIs(saved[key]["ai_geo_complete"], True)
+            self.assertEqual(saved[key]["ai_geo_model"], self.PRIMARY)
+
+    def test_the_primarys_daily_quota_still_stops_the_run(self):
+        saved, sent = self.run_main(self.events(3), daily_quota=lambda model, n: model == self.PRIMARY)
+        self.assertEqual(sent, [self.PRIMARY])
+        self.assertIn("Gemini quota/capacity temporarily unavailable.", self.output)
+        self.assertTrue(all(event["ai_geo_complete"] is False for event in saved.values()))
 
     def test_with_six_batches_and_twelve_requests_every_batch_gets_one(self):
         # A batch that keeps coming back incomplete is split again and again:

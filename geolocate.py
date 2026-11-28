@@ -154,6 +154,11 @@ GEMINI_REQUESTS_SENT = 0
 MAX_FAILED_REQUESTS_PER_RUN = 5
 GEMINI_FAILED_REQUESTS = 0
 
+# Set when the fallback's quota answers 429 (per day at once, or per minute
+# through all its retries). The fallback is not used again in this run and
+# the primary carries on alone, as with no fallback set.
+GEMINI_FALLBACK_SPENT = False
+
 try:
     sys.stdout.reconfigure(
         line_buffering=True,
@@ -1601,6 +1606,21 @@ def process_batch_resilient(
         return results
 
 
+def stop_using_fallback(
+    error,
+):
+    """The fallback's quota answered 429: the primary carries on alone."""
+
+    global GEMINI_FALLBACK_SPENT
+
+    GEMINI_FALLBACK_SPENT = True
+
+    print(
+        f"   {error} {GEMINI_FALLBACK_MODEL} is not used "
+        "again in this run."
+    )
+
+
 def process_batch_with_fallback(
     batch,
     model,
@@ -1618,6 +1638,10 @@ def process_batch_with_fallback(
     one to the primary, so a fallback that is down as well cannot end a run
     the primary could finish.
 
+    The primary's quota (HTTP 429) stops the run through main()'s
+    checkpoint. The fallback's quota does not: the fallback is not used
+    again in this run, and the batch waits for a later run.
+
     later_batches is the number of batches still to come in this run: no
     retry, fallback request or split half takes the request kept for each
     of them (BatchRequests).
@@ -1625,6 +1649,8 @@ def process_batch_with_fallback(
 
     can_fall_back = bool(
         GEMINI_FALLBACK_MODEL
+        and
+        not GEMINI_FALLBACK_SPENT
         and
         model != GEMINI_FALLBACK_MODEL
     )
@@ -1650,6 +1676,20 @@ def process_batch_with_fallback(
     except GeminiReserveError as error:
         print(
             f"   {error}"
+        )
+
+        return None, GEMINI_MODEL
+
+    except GeminiCallCapError:
+        raise
+
+    except GeminiQuotaError as error:
+        # The primary's own quota stops the run; the fallback's does not.
+        if model == GEMINI_MODEL:
+            raise
+
+        stop_using_fallback(
+            error
         )
 
         return None, GEMINI_MODEL
@@ -1693,6 +1733,16 @@ def process_batch_with_fallback(
     except GeminiReserveError as error:
         print(
             f"   {error}"
+        )
+
+        return None, GEMINI_MODEL
+
+    except GeminiCallCapError:
+        raise
+
+    except GeminiQuotaError as error:
+        stop_using_fallback(
+            error
         )
 
         return None, GEMINI_MODEL
