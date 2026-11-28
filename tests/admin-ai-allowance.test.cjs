@@ -237,6 +237,18 @@ test("loadAdmin shows the block from /usage-stats for every period, hides it for
   assert.equal(box.children.length,0,"a signed-out panel shows nothing of the last session");
 });
 
+test("the pages ask for usage-admin.js and usage-admin.css under new versions, so browsers load the block",()=>{
+  // The versions of the files without the block: a browser holding them would keep the old files.
+  const before={"usage-admin.js":"retired-ip-20261106","usage-admin.css":"usage-history-20261006"};
+  for(const page of ["index.html","main.html"]){
+    const html=fs.readFileSync(page,"utf8");
+    for(const [file,old] of Object.entries(before)){
+      const version=html.match(new RegExp(file.replace(".","\\.")+"\\?v=([^\"]+)\""))?.[1];
+      assert.ok(version&&version!==old,page+" asks for "+file+" under "+version);
+    }
+  }
+});
+
 test("the block reads the real gate's view: what /usage-stats sends after a day of claims",async()=>{
   const sharedSource=fs.readFileSync(path.join(__dirname,"../cloudflare-worker/shared.js"),"utf8");
   const gateSource=fs.readFileSync(path.join(__dirname,"../cloudflare-worker/report-gate.js"),"utf8");
