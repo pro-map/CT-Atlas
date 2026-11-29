@@ -5048,11 +5048,15 @@ Visible rate
             }
             error.textContent = "";
             // The map route loaded the map behind the login: it is on screen now.
+            const opening = document.body.classList.contains("locked");
             unlock(payload.username || username);
             // A new session on this page: tab-access.js counts the map once per
             // session token. Its own wait for a session gives up 30 s after load,
             // and a sign-in here no longer goes through the hub and a new page.
-            window.CTAtlasTabAccess?.record();
+            // Only the answer that opened the map counts. Review, 29 Nov: a double
+            // submit (a double click, or Enter then a click, before the first
+            // answer) makes two sessions, and the second answer counted the map again.
+            if (opening) window.CTAtlasTabAccess?.record();
         } catch (loginError) {
             console.error(loginError);
             error.textContent = loginError?.message || "Authentication unavailable. Please retry.";

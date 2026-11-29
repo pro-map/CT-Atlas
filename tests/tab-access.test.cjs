@@ -179,6 +179,23 @@ test('each new session on the same map page records again: after SIGN OUT, and a
  assert.deepEqual(page.records().map(record=>record.token),['token-1','token-2','token-3']);
 });
 
+// Review, 29 Nov: ACCESS ATLAS stays enabled and the password filled until the answer,
+// so a double click, or Enter then a click, sends two sign-ins. Each answer brings its
+// own session, and each counted the map: one visit, two records.
+test('a double submit of the map\'s sign-in records the map once',async()=>{
+ for(const after of [2*1000,31*1000]){// while the load's own wait for a session runs, and after it
+  const page=fakePage('map',{login:true});
+  await page.advance(after);
+  await Promise.all([page.signIn('group-i-1'),page.signIn('group-i-1')]);
+  assert.equal(page.locked(),false,'the map is on screen');
+  await page.advance(60*1000);
+  assert.deepEqual(page.records().map(record=>record.token),['token-1'],`${after/1000} s after load`);
+  await page.signOut();
+  await page.signIn('group-i-1');
+  assert.deepEqual(page.records().map(record=>record.token),['token-1','token-3'],'a sign-in after SIGN OUT counts again');
+ }
+});
+
 test('a map reopened with its session records once, at load',async()=>{
  const page=fakePage('map',{login:true,session:{token:'token-0',username:'group-i-1'}});
  await page.advance(60*1000);
@@ -199,5 +216,5 @@ test('both pages that load tab-access.js ask for the copy that records per sessi
  for(const page of ['index.html','crypto.html']){
   assert.match(fs.readFileSync(page,'utf8'),/<script src="tab-access\.js\?v=per-session-20261129" defer><\/script>/,page);
  }
- assert.match(mapLoginScript(),/unlock\(payload\.username \|\| username\);\s*(?:\/\/[^\n]*\n\s*)*window\.CTAtlasTabAccess\?\.record\(\);/);
+ assert.match(mapLoginScript(),/const opening = document\.body\.classList\.contains\("locked"\);\s*unlock\(payload\.username \|\| username\);\s*(?:\/\/[^\n]*\n\s*)*if \(opening\) window\.CTAtlasTabAccess\?\.record\(\);/);
 });

@@ -149,7 +149,8 @@ function login(route){
   const nodes={"access-username":{value:" Analyst "},"access-password":{value:"test-only",focus(){}},"access-error":{textContent:""}};
   const c=vm.createContext({sessionStorage,navigator:{userAgent:"test"},JSON,Date,String,Error,console:{error(){}},
     window:{ctAtlasRoute:route,location:{get href(){return state.href;},set href(value){state.href=value;},replace:url=>state.replaced.push(url)}},
-    document:{getElementById:id=>nodes[id]||null},API_BASE:"https://worker",
+    // The page is locked while its access screen shows.
+    document:{body:{classList:{contains:name=>name==="locked"}},getElementById:id=>nodes[id]||null},API_BASE:"https://worker",
     TOKEN_KEY:"ct_map_session_token",TOKEN_EXPIRY_KEY:"ct_map_session_expires",SESSION_KEY:"ct_map_authorized",SESSION_USER_KEY:"ct_map_username",
     fetch:async()=>Response.json({session_token:"fresh",username:"Analyst",expires_at:"2099-01-01T00:00:00Z"}),
     unlock(user){state.unlocked.push(user);}});
