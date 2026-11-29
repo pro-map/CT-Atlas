@@ -8,6 +8,8 @@ const fs=require('node:fs');
 const vm=require('node:vm');
 
 const START=Date.parse('2026-11-27T12:00:00Z');
+// Node's own setTimeout, taken before any test mocks it: real waits, outside the mocked clock.
+const realSetTimeout=setTimeout;
 // The daily AI allowance (gemini-budget.js), granting each attempt the rotation's first model at once.
 const GRANTING={claim:async candidates=>candidates[0]};
 const strip=source=>source
@@ -57,9 +59,16 @@ async function onMockedClock(run){
 }
 
 // Moves the mocked clock a second at a time until the promise settles or limitMs has passed.
-async function settleWithin(promise,limitMs){
+// ready() says when the code under test waits on the mocked clock. Until then the clock stays
+// still and the test waits in real time, at most 10 s: a crypto.subtle digest runs on Node's
+// thread pool, which the mocked clock cannot move. On 28 Nov 2026 a loaded runner ticked the
+// whole limit away before an attribution's first request had started.
+async function settleWithin(promise,limitMs,ready=()=>true){
   let outcome=null;
   promise.then(value=>{outcome={value};},error=>{outcome={error};});
+  for(let waited=0;!outcome&&!ready()&&waited<10000;waited+=5){
+    await new Promise(resolve=>realSetTimeout(resolve,5));
+  }
   const start=Date.now();
   for(;;){
     await new Promise(resolve=>setImmediate(resolve));
@@ -203,10 +212,14 @@ test('a model answer that stalls after its headers ends the same way, with the s
 test('an exchange attribution that never answers is cut at 60 s an attempt',async()=>{
   const shared=await loadShared();
   const calls=[];
+  // The cache key's digest takes 200 ms of real time here, as on a loaded runner: the clock must
+  // not move until the first request has started.
+  const slowCrypto={subtle:{digest:(algorithm,data)=>new Promise(resolve=>realSetTimeout(resolve,200))
+    .then(()=>globalThis.crypto.subtle.digest(algorithm,data))}};
   await onMockedClock(async clock=>{
     const context=vm.createContext({
       fetch:stalledFetch(calls),AbortSignal:clock.AbortSignal,setTimeout,Date,console,Response,Request,TextEncoder,
-      crypto:globalThis.crypto,GEMINI_URL:shared.GEMINI_URL,cleanText:shared.cleanText,jsonResponse:shared.jsonResponse,
+      crypto:slowCrypto,GEMINI_URL:shared.GEMINI_URL,cleanText:shared.cleanText,jsonResponse:shared.jsonResponse,
       extractGeminiText:shared.extractGeminiText,waitBeforeGeminiRetry:shared.waitBeforeGeminiRetry,
       geminiModelRotation:shared.geminiModelRotation,GEMINI_SECOND_FALLBACK_MODEL:shared.GEMINI_SECOND_FALLBACK_MODEL,
       normalizeUsername:value=>String(value||'').trim().toLowerCase(),isAllowedUser:()=>true,retiredChainError:()=>'',
@@ -215,7 +228,7 @@ test('an exchange attribution that never answers is cut at 60 s an attempt',asyn
     vm.runInContext(strip(fs.readFileSync('cloudflare-worker/exchange-attribution.js','utf8')),context);
     const request=new Request('https://worker.test/crypto-exchange-attribution',{method:'POST',headers:{'X-Session-Token':'session'},
       body:JSON.stringify({user_id:'analyst',chain:'tron',wallets:[{address:'TExchange'}]})});
-    const result=await settleWithin(context.handleExchangeAttribution(request,{GEMINI_API_KEY:'test',__geminiBudget:GRANTING}),600000);
+    const result=await settleWithin(context.handleExchangeAttribution(request,{GEMINI_API_KEY:'test',__geminiBudget:GRANTING}),600000,()=>calls.length>0);
     assert.ok(result.settled,'the page gets an answer');
     assert.equal(result.value.status,502);
     assert.match((await result.value.json()).error,/^Gemini did not answer within 60 seconds\.$/);
