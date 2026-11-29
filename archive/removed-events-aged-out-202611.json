@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-11-29T05:59:00.605297+00:00",
+  "removed_at": "2026-11-29T11:52:17.676244+00:00",
   "reason": "Aged out of the map's 180-day retention; kept for the background archive.",
   "events": [
     {
@@ -3976,6 +3976,212 @@
           "url": "https://www.skai.gr/news/world/italia-ypo-prosorini-kratisi-neos-20-eton-sto-milano-gia-diethni-tromokratia"
         }
       ]
+    },
+    {
+      "id": "a1aae111dcb9d3a5",
+      "incident_id": "inc-a0d488b12ea99995",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG5aZG9nYy1qV0FQem02UzNkdEhXUEhrdFV1N3laTkR2RXBQdVhoMnItbWxwaXhKTzlXcEZ2TGRINEZsSGZTZEJtZVZDcVVyaW5VVk9BOUFCamJKLVdTRVFPS3hIX1A1b25Cdkx5WnVPTHlHbjZ2ZmduV0hGX1VkRnl0LW9xSGtXOHpiT242SElMdVFsbUJHakVkbGVSQXBmNGE3a1lhTUJpVll2THVPdzJRQXc0dXZ1N05scA?oc=5",
+      "title": "Somalia security operations kill at least 28 al-Shabaab terrorists",
+      "summary": "Security operations by Somali forces and international partners resulted in the deaths of at least 28 al-Shabaab militants, including a senior leader.",
+      "original_title": "Somalia security operations kill at least 28 al-Shabaab terrorists",
+      "original_language": "en",
+      "source": "Hiiraan Online",
+      "published": "2026-06-02T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "region": "Central Somalia / Lower Shabelle",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Reports a concrete, dated counter-terrorism operation resulting in the deaths of multiple al-Shabaab militants and a senior leader.",
+      "related_articles": [
+        {
+          "title": "NISA, International Partners Kill 29 Al-Shabaab Militants in Central Somalia Operations",
+          "original_title": "NISA, International Partners Kill 29 Al-Shabaab Militants in Central Somalia Operations",
+          "original_language": "en",
+          "summary": "NISA, International Partners Kill 29 Al-Shabaab Militants in Central Somalia Operations Somali National News Agency",
+          "published": "2026-06-03T07:00:00+00:00",
+          "source": "Somali National News Agency",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkV0Szg1SVJYTnliN2xVZXdRLXFNWktrai1YUlEwWGxmQlZBNW9GY3RUTF8tVEN4U0RsUUFZN21xNVRmWThnb08yUDE2dm1sLUNjcDNkdDRrR0c1RElTVFI4RWdSRVJmTjBWTFhGd2NMWEtMc2gxeTlMY1NtTnFnQjA4dDlfQnh2WERRUjlQTTBPQ3pwOTUteWhhUnZxSFBOTkc0NW5tREVDdjdKZnVoZTdiVG4?oc=5"
+        },
+        {
+          "title": "NISA, International Partners Eliminate Senior Al-Shabaab Leader in Lower Shabelle Operation",
+          "original_title": "NISA, International Partners Eliminate Senior Al-Shabaab Leader in Lower Shabelle Operation",
+          "original_language": "en",
+          "summary": "NISA, International Partners Eliminate Senior Al-Shabaab Leader in Lower Shabelle Operation Somali National News Agency",
+          "published": "2026-06-08T07:00:00+00:00",
+          "source": "Somali National News Agency",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSl9iRXNiNmpFR0J6WHczX3N4M1YxYUN6dmxQRE9lNG1qZlhOd3RSdXFLRExpN29VZHd3cGx4RHpvZThvaW5iV2x2dTdDQ2ZzUXYwdkM1MmY4Q2oySmVNUnVSQkl3ekFLRjNaYWkwWHhmV2cwME5LdldNNVN2UXFXSzlXU25vQW50OVlMUVlTUWYtWGJCSk5KQThwMFpIZU82Ull2MU5VQ0ZScERKN0Raa2R1bVdkVEhOWlE?oc=5"
+        },
+        {
+          "title": "NISA Says Senior Al-Shabaab Commander Killed In Lower Shabelle Operation",
+          "original_title": "NISA Says Senior Al-Shabaab Commander Killed In Lower Shabelle Operation",
+          "original_language": "en",
+          "summary": "NISA Says Senior Al-Shabaab Commander Killed In Lower Shabelle Operation Goobjoog English",
+          "published": "2026-06-09T07:00:00+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRFdnR01na2lsUTZfVDVkNktEZXpUWWMxMi0td3NBbzZkOXVfSm1ad0dIOHEyNkJEUmlTWkZBUGVDZlJ1SlZMaTlyX0FVUVFqWFNZY3VaTkhGRDllSElDcEdtdWZSZ1R2TUdTcW1tZjAxc2V1Z0dQMTQtSHZ0OE9mVGY5cm44bVJtb0FwRENWbmU0VmJWV3V1aFphNXJPdw?oc=5"
+        },
+        {
+          "title": "Somali Army Launches Operations Against Al-Shabaab in Hiraan Region",
+          "original_title": "Somali Army Launches Operations Against Al-Shabaab in Hiraan Region",
+          "original_language": "en",
+          "summary": "The Somali National Army has initiated targeted counter-terrorism operations against al-Shabaab militants in the Hiraan region.",
+          "published": "2026-06-02T07:00:00+00:00",
+          "source": "Shabelle Media Network",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeEdqSnZmZm51LWpfVTBBeEFNUnlNT0dGV3RfaS1lWWhGZWlnbEFpbzFxc2pLbDNvcUxSRmhjSkVBQWlpb3dBZkRPVnJNbHJDTDFQRVdNLWRneG15c0gxSzRfdkZmNGlBdVdNNlhmTHRJaW9KUUJTSE95ZzMyV3F3UE95U0Q4QjJBdmlFdFY2V1RGSVFURUpSYTJ3?oc=5"
+        },
+        {
+          "title": "Somalia intelligence destroys Al-Shabaab facilities",
+          "original_title": "Somalia intelligence, partners destroy key Al-Shabaab facilities in central region",
+          "original_language": "en",
+          "summary": "Somalia intelligence services, with partners, destroyed key Al-Shabaab facilities in the central region of the country.",
+          "published": "2026-06-02T07:00:00+00:00",
+          "source": "Shabelle Media",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWnFCY3pQYi1jb3d0dnJyc2R1ZXE0eEVJMmFIX2g1Q1ItZDJnVkxrTTNRdlR3VDJHNUVrdnMtSm1aNHhNbW96U2lnd2w1emphQjB6RmNtQjVaWmxyQlA3UmhJeGJXcHVIcXBxUWhBWXQ4ZzZSUWJZNkNyN3RBeV9CclUwWk9Oc1pVME9iN2t6ZXY3WWQ0d3ZMODZlbURkUm5xUVZNbTVpaVp2d1p2?oc=5"
+        },
+        {
+          "title": "NISA kills senior Al-Shabaab commander in Somalia",
+          "original_title": "NISA Kills Senior Al-Shabaab Explosives Commander in Operations That Leave 29 Militants Dead",
+          "original_language": "en",
+          "summary": "Somali intelligence agency NISA conducted operations resulting in the death of a senior Al-Shabaab explosives commander and 29 other militants.",
+          "published": "2026-06-03T07:00:00+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVFpd2VQMEFnbjNmYVdyY3R1aHdvZ01DU1U0ZFpWa0dsY3BKQ1FkUzBoQlR3dzJQS01KLWh5THV5LTJUWXl0VGVMVWVmYWh4NFptUnZKbmlLSElEbEF1Mm1CLWZ0U0Ztcm4waW53eG45MnkyWE50d0VpWmpnOVhLVW41a3VIOFNIMlNBTE9aLVFpX3RNZUNGUU5wd0xvUVUyeG90Z3hsa3Y1MVZRaXNvbjNVNEZ6RU4w?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "02083d4cd0060e23",
+      "incident_id": "inc-23227b216877d1e9",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkgxVWRzRVJ0Ukp4RGh1eWgtQTJFVGQ4M1VXNWVsTWtrTWlqWWNSbGRBUFlZWVl0YVQzN1lwZl9zaUc4Mnhib040R0ltdXBybGdsa2huU1FncXY1UU8tVkM3UUQyenFFNHk5NzhydVJJSFFhaUM3elRUVjlrd3M2LTJ4d3JFY0gwTFFidmU0ZUNiNV9Ga3Y4RV9FVjA?oc=5",
+      "title": "PMF says three ISIS militants killed in western Nineveh operation",
+      "summary": "Iraq's Popular Mobilization Forces (PMF) announced that three ISIS militants were killed during a military counter-terrorism operation in western Nineveh.",
+      "original_title": "Shafaq News..PMF says three ISIS militants killed in western Nineveh operation",
+      "original_language": "en",
+      "source": "shafaq.com",
+      "published": "2026-06-02T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Iraq",
+      "region": "Nineveh",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a specific counter-terrorism operation by Iraqi forces killing three ISIS militants.",
+      "related_articles": []
+    },
+    {
+      "id": "bba4e18d94b8dee8",
+      "incident_id": "inc-c24287b039f4c889",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVUtckxzZU9JNVdHZU1QT0Z4UzZ4UWgtRzJMVGo5R1BMYTQwYXpEdl9wbncwVW9qQVdXYzFvRHM0NHZOaUJnNzNmcEJrYnJOdXdwcmRlU2dLRW9mcVI1Ri1VM2ZsVE9Bdy1HSTJWRE5pTmMzVUd5cWxWOGw3VDRuNVgtSF9xNG1PVllYTGd3RUxKeFVDQjVXRURVMNIBoAFBVV95cUxQWVRra3pPUDFUS181aVp1LUxmRVVXZUg4aU1jR1lScU1fTWkzSlRPSlBKdUxfYjVObDVHY1puc0ExQ0NmOF9lVUpJcTMyMGxmbzk2NERQSktuOUZSaUZnYmVObHRuZHdQWldGc2lqQWNCLWxzV20zc01IOG5BWUQxbGxfaGJEMzVSM2FvZWM5WHlhSklaSFA5dzFMS3Z5STJT?oc=5",
+      "title": "Extreme Right-Wing Terror Suspect Arrested in Police Raid on Village",
+      "summary": "Police carried out a raid on a quiet village resulting in the arrest of a suspect linked to extreme right-wing terrorism.",
+      "original_title": "'Extreme right-wing' terror suspect arrested as police carry out raid on quiet village",
+      "original_language": "en",
+      "source": "Coventry Telegraph",
+      "published": "2026-06-02T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "United Kingdom",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a counter-terrorism police raid and arrest of an extreme right-wing terror suspect.",
+      "related_articles": []
+    },
+    {
+      "id": "273639d4d4540359",
+      "incident_id": "inc-37881ee0bc249894",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2x3aFl5ZVpyN25MY0k5WlFIQlZNTEFtRWlQLXVQOWNIU2FiTkxJVnNySFZ4SWJnclA3Y25PNnp5eGk5alByYnhNSWpQa3l1SFF0d2FNaWwwVUs3a1NNUE9xQUIwc2wtSXZRazM0X0xlRUYyUnZWR2tpUUxBREVPMV9YTGdFZ3dQcFB5TQ?oc=5",
+      "title": "DAESH operation in 21 provinces: 70 detained",
+      "summary": "Turkish security forces detained 70 suspects in coordinated counter-terrorism operations against DAESH (ISIS) across 21 provinces.",
+      "original_title": "21 ilde DEAŞ operasyonu: 70 gözaltı",
+      "original_language": "tr",
+      "source": "TRT Haber",
+      "published": "2026-06-02T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Turkey",
+      "ai_relevance_score": 88,
+      "ai_relevance_reason": "Reports a widespread coordinated counter-terrorism operation resulting in 70 detentions.",
+      "related_articles": []
+    },
+    {
+      "id": "c220ec4b9248ae6b",
+      "incident_id": "inc-d224f01fb4e2ef63",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTV9LUXlncjRsLXg4X1NHelJraFcwWnd1T2pDZFJsWE1QQmJIaDdzNGl5ZF9KYTRoQXZKOWN0d05rWlMxNUh1M0dfQnZIYVRjd1FfT3NXa2dNUk5qVHYtZmZKakhXNzJzMjZaMGVaVzdyeTU0eXNrS2hOUC1FYUpHVHNDOUlrVmhadUIxb3ctS0xIRDY4WXBTNGJ1V1hySHlYblRINTdtdw?oc=5",
+      "title": "19-year-old resident of Donetsk detained for justifying terrorism on social networks",
+      "summary": "A 19-year-old resident of Donetsk was detained by authorities for posting content on social media that justified terrorism.",
+      "original_title": "19-летний житель Донецка задержан за оправдание терроризма в соцсетях",
+      "original_language": "ru",
+      "source": "Донецкое Агентство Новостей",
+      "published": "2026-06-02T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Ukraine",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete arrest of a suspect for online terrorist justification.",
+      "related_articles": []
+    },
+    {
+      "id": "4b434a07056f8aa7",
+      "incident_id": "inc-35f60bd356bdda5a",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcDktTm1rQWdiVlRNNndHVkZfUTJ2OENlSktqMnNWYTNDSDZSM1k3WWstWXNQR29KcWEtZTl6bGFRM0F6YzZlRXFVMUkwUTROODFxeWktYUJNZzFrMHhYZVYwU3I3UjE5bVlSR1BqMXUxUWs2U2R0aHN0amlfRmNmWXBkTQ?oc=5",
+      "title": "Pirate Attack Foiled Amidst Heightened Security Risks",
+      "summary": "A maritime pirate attack was successfully foiled amid heightened regional security risks.",
+      "original_title": "Pirate Attack Foiled Amidst Heightened Security Risks",
+      "original_language": "en",
+      "source": "Marine Link",
+      "published": "2026-06-02T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Reports a concrete foiled maritime pirate attack.",
+      "related_articles": []
+    },
+    {
+      "id": "975ad5983c2665b8",
+      "incident_id": "inc-9da4b2617f13d778",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQkJDN0tENTI2VFg2R2hudzVCR1VTVUpmMFRlVXEwSGNZaXZqeFplLTZWSFZ4VERMSVE0YUFHWGxJUUNzZEpTU203c2hQQVk1NzR1c3NueElfeUxMQXlhZFF4a2YtaUhVVDQyYktxYjdkRzRadWhTZnRINUFVM2tFZ19rV2d4ZXlpSWpfc2JGQlQwM1k?oc=5",
+      "title": "Iran-linked actor claims targeting of second MSC vessel",
+      "summary": "Iran has claimed to have targeted a second vessel managed by MSC in a maritime incident.",
+      "original_title": "Iran claims to have targeted a second MSC ship",
+      "original_language": "en",
+      "source": "Seatrade Maritime News",
+      "published": "2026-06-02T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "country": "Iran",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports an attack on commercial shipping within the maritime security scope.",
+      "related_articles": []
     }
   ]
 }
