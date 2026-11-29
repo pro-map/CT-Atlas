@@ -5454,12 +5454,27 @@ function addMarkersInChunks(markers) {
 // A rebuild closes an open popup and folds a spiderfied stack. When the only reason
 // is that an event aged out of the window, or that a new publication came in
 // (applyPendingMapPublication), it waits until the analyst has finished.
+//
+// Whether a stack is open is asked of the cluster plugin (mapStackOpen): spiderfy()
+// sets its _spiderfied the moment a stack starts to fan out, and every fold clears
+// it, the one inside clearLayers() included. The page used to keep a flag of its own
+// from the plugin's events, but 'spiderfied' fires only once the 200 ms fan-out has
+// ended. Review, 29 Nov: a click that closed a popup and opened a stack let a waiting
+// publication redraw inside those 200 ms. The redraw folded the stack just opened,
+// the late event then marked a stack as open with none on screen, and from then on
+// every publication waited for a fold that never came, the badge reading UPDATE OK
+// over an old DATA TO. _spiderfied is not public API: tests/map-performance.test.cjs
+// checks that the pinned plugin (vendor/leaflet.markercluster-1.5.3) still sets and
+// clears it this way.
 let mapPopupOpen = false;
-let mapSpiderfied = false;
 let mapRebuildDeferred = false;
 
+function mapStackOpen() {
+    return Boolean(markerCluster._spiderfied);
+}
+
 function rebuildAgedMap() {
-    if (mapPopupOpen || mapSpiderfied) return;
+    if (mapPopupOpen || mapStackOpen()) return;
     // A waiting publication redraws everything, the aged events with it.
     if (applyPendingMapPublication() || !mapRebuildDeferred) return;
     mapRebuildDeferred = false;
@@ -5469,8 +5484,10 @@ function rebuildAgedMap() {
 map.on("popupopen", () => { mapPopupOpen = true; });
 // Later in the same tick: moving to another marker closes one popup, then opens the next.
 map.on("popupclose", () => { mapPopupOpen = false; setTimeout(rebuildAgedMap, 0); });
-markerCluster.on("spiderfied", () => { mapSpiderfied = true; });
-markerCluster.on("unspiderfied", () => { mapSpiderfied = false; setTimeout(rebuildAgedMap, 0); });
+// A fold has ended, so a waiting rebuild may run: after a timeout, because a fold
+// without animation (clearLayers(), the end of a zoom) fires this event before it
+// clears _spiderfied.
+markerCluster.on("unspiderfied", () => { setTimeout(rebuildAgedMap, 0); });
 
 // ============================================================
 // OFFICES
@@ -6729,11 +6746,12 @@ function clearMapRefreshBackoff() {
 // A new publication redraws every marker, which closed the popup being read and
 // folded a spiderfied stack. Downloaded and checked, it now waits in
 // mapPublicationPending until the analyst has finished, like an event ageing out
-// (rebuildAgedMap), and an export selection keeps its snapshot as before. The
-// badge already counts it (renderDataStateBadge). Returns whether it was shown.
+// (rebuildAgedMap), and an export selection keeps its snapshot as before. A stack
+// still fanning out counts as open (mapStackOpen). The badge already counts the
+// publication (renderDataStateBadge). Returns whether it was shown.
 function applyPendingMapPublication() {
     const data = mapPublicationPending;
-    if (!data || mapPopupOpen || mapSpiderfied || chronologySelectedKeys.size) return false;
+    if (!data || mapPopupOpen || mapStackOpen() || chronologySelectedKeys.size) return false;
     mapPublicationPending = null;
     renderCollectionStatus(data);
     applyMapDatabase(data);
