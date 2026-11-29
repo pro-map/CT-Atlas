@@ -69,3 +69,135 @@ test('tab access rejects values outside the two active workspaces',async()=>{
  assert.equal(result,false);
  assert.equal(storage.values.size,0);
 });
+
+// The pages' side: tab-access.js in a fake page, with the session in sessionStorage,
+// the Worker's answers and every request on a list, and the timers on a clock the
+// test advances. On the map, the page's own sign-in script (index.html) runs first,
+// as it does in the page: the inline script before the deferred tab-access.js.
+const pageHtml=fs.readFileSync('index.html','utf8');
+const tabAccessScript=fs.readFileSync('tab-access.js','utf8');
+
+function mapLoginScript(){
+ const sign=pageHtml.indexOf('async function tryAccess()');
+ const start=pageHtml.lastIndexOf('(function () {',sign);
+ const end=pageHtml.indexOf('})()',pageHtml.indexOf('restoreSession();',sign));
+ assert.ok(sign>0&&start>0&&end>sign,'the map page\'s sign-in script');
+ const script=pageHtml.slice(start,end+4);
+ assert.match(script,/const TOKEN_KEY = "ct_map_session_token";/);
+ return script;
+}
+
+function fakePage(tab,{session=null,login=false}={}){
+ const store=new Map(),elements=new Map(),requests=[],timers=[];
+ let now=0,order=0,logins=0;
+ const element=id=>{
+  if(!elements.has(id)){
+   const listeners={};
+   elements.set(id,{value:'',textContent:'',hidden:false,style:{},focus(){},listeners,
+    addEventListener(type,listener){(listeners[type]||=[]).push(listener);}});
+  }
+  return elements.get(id);
+ };
+ const classes=new Set(['locked']);
+ const window={ctAtlasRoute:tab==='map'?'map':undefined,dispatchEvent(){},location:{replace(url){throw new Error('left for '+url);}}};
+ const c=vm.createContext({window,
+  document:{readyState:'interactive',addEventListener(){},getElementById:element,
+   body:{dataset:{ctTab:tab},classList:{add:name=>classes.add(name),remove:name=>classes.delete(name),contains:name=>classes.has(name)}}},
+  sessionStorage:{getItem:key=>store.has(key)?store.get(key):null,setItem:(key,value)=>store.set(key,String(value)),removeItem:key=>store.delete(key)},
+  setTimeout:(fn,ms=0)=>{const timer={at:now+ms,order:order++,fn};timers.push(timer);return timer;},
+  clearTimeout:timer=>{const index=timers.indexOf(timer);if(index>=0)timers.splice(index,1);},
+  fetch:async(url,options={})=>{
+   const path=new URL(url).pathname;
+   requests.push({path,options});
+   if(path==='/auth-login'){
+    const {username}=JSON.parse(options.body);
+    return {ok:true,status:200,json:async()=>({session_token:'token-'+(++logins),username,expires_at:'2026-11-30T12:00:00Z'})};
+   }
+   if(path==='/session-check')return {ok:true,status:200,json:async()=>({ok:true,username:store.get('ct_map_username'),expires_at:'2026-11-30T12:00:00Z'})};
+   return {ok:true,status:200,json:async()=>({})};
+  },
+  navigator:{userAgent:'test'},Event:class{constructor(type){this.type=type;}},console:{error(){},warn(){}}});
+ if(session){store.set('ct_map_session_token',session.token);store.set('ct_map_username',session.username);}
+ if(login)vm.runInContext(mapLoginScript(),c);
+ vm.runInContext(tabAccessScript,c);
+ const settle=()=>new Promise(resolve=>setImmediate(resolve));
+ const click=async id=>{for(const listener of element(id).listeners.click||[])await listener();await settle();};
+ return {
+  window,
+  records:()=>requests.filter(request=>request.path==='/usage-record').map(request=>({token:request.options.headers['X-Session-Token'],body:JSON.parse(request.options.body)})),
+  error:()=>element('access-error').textContent,
+  locked:()=>classes.has('locked'),
+  // Types a username and a placeholder password, then clicks SIGN IN.
+  async signIn(username){element('access-username').value=username;element('access-password').value='test-only';await click('access-button');},
+  signOut:()=>click('logoutButton'),
+  // What usage-auth-fix.js does when the session expires (lockLocalSession).
+  expire(){for(const key of ['ct_map_authorized','ct_map_username','ct_map_session_token','ct_map_session_expires'])store.delete(key);classes.add('locked');},
+  settle,
+  async advance(ms){
+   const until=now+ms;
+   for(;;){
+    await settle();
+    timers.sort((a,b)=>a.at-b.at||a.order-b.order);
+    if(!timers.length||timers[0].at>until)break;
+    const timer=timers.shift();
+    now=timer.at;
+    timer.fn();
+   }
+   now=until;
+   await settle();
+  }
+ };
+}
+
+// Audit, 29 Nov: the map records its tab once per page and waits 30 s for a session.
+// Since a sign-in on the map route opens the map in place instead of going through
+// the hub, a sign-in after those 30 s, and any new one after an expiry or SIGN OUT
+// on the same page, was never counted.
+test('a sign-in on the map more than 30 s after the page loaded records the map once',async()=>{
+ const page=fakePage('map',{login:true});// index.html?workspace=map, signed out: the map behind its login
+ await page.advance(31*1000);
+ assert.equal(page.locked(),true);
+ assert.deepEqual(page.records(),[],'nobody has signed in');
+ await page.signIn('Group-I-1');
+ assert.equal(page.error(),'');
+ assert.equal(page.locked(),false,'the map is on screen');
+ assert.deepEqual(page.records(),[{token:'token-1',body:{username:'group-i-1',action:'tab_access',tab:'map'}}]);
+ await page.window.CTAtlasTabAccess.record();
+ await page.advance(60*1000);
+ assert.equal(page.records().length,1,'a second record() with the same token sends nothing');
+});
+
+test('each new session on the same map page records again: after SIGN OUT, and after an expiry',async()=>{
+ const page=fakePage('map',{login:true});
+ await page.signIn('group-i-1');
+ await page.signOut();
+ assert.equal(page.locked(),true);
+ await page.signIn('group-i-1');
+ page.expire();
+ await page.signIn('group-i-1');
+ await page.advance(60*1000);
+ assert.deepEqual(page.records().map(record=>record.token),['token-1','token-2','token-3']);
+});
+
+test('a map reopened with its session records once, at load',async()=>{
+ const page=fakePage('map',{login:true,session:{token:'token-0',username:'group-i-1'}});
+ await page.advance(60*1000);
+ assert.equal(page.locked(),false);
+ assert.deepEqual(page.records(),[{token:'token-0',body:{username:'group-i-1',action:'tab_access',tab:'map'}}]);
+});
+
+test('the crypto page still records once, at load',async()=>{
+ const page=fakePage('crypto',{session:{token:'token-0',username:'group-s-11'}});
+ await page.settle();
+ await page.window.CTAtlasTabAccess.record();
+ await page.advance(60*1000);
+ assert.deepEqual(page.records(),[{token:'token-0',body:{username:'group-s-11',action:'tab_access',tab:'crypto'}}]);
+});
+
+test('both pages that load tab-access.js ask for the copy that records per session',()=>{
+ // A cached copy would go on recording once per page.
+ for(const page of ['index.html','crypto.html']){
+  assert.match(fs.readFileSync(page,'utf8'),/<script src="tab-access\.js\?v=per-session-20261129" defer><\/script>/,page);
+ }
+ assert.match(mapLoginScript(),/unlock\(payload\.username \|\| username\);\s*(?:\/\/[^\n]*\n\s*)*window\.CTAtlasTabAccess\?\.record\(\);/);
+});

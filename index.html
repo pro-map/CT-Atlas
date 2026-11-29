@@ -3944,7 +3944,7 @@ html, body {
 <script src="report-illustration.js?v=20261002" defer></script>
 <script src="usage-admin.js?v=ai-allowance-20261128" defer></script>
 <script src="usage-auth-fix.js?v=20261128" defer></script>
-<script src="tab-access.js?v=retired-ip-20261106" defer></script>
+<script src="tab-access.js?v=per-session-20261129" defer></script>
 
 <style>
 /* ============================================================
@@ -5049,6 +5049,10 @@ Visible rate
             error.textContent = "";
             // The map route loaded the map behind the login: it is on screen now.
             unlock(payload.username || username);
+            // A new session on this page: tab-access.js counts the map once per
+            // session token. Its own wait for a session gives up 30 s after load,
+            // and a sign-in here no longer goes through the hub and a new page.
+            window.CTAtlasTabAccess?.record();
         } catch (loginError) {
             console.error(loginError);
             error.textContent = loginError?.message || "Authentication unavailable. Please retry.";
