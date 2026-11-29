@@ -29,14 +29,14 @@ function harness(){
         mapDatabaseVersion:before,mapSnapshotStatusFinalizedAt:before,mapSnapshotBytesHash:'a'.repeat(64),mapInitialLoadComplete:true,
         allEvents:snapshot(before).events,recentContextEvents:[],mapPublicationSignature:'',
         mapPublicationCheckedAt:0,mapPublicationPromise:null,MAP_PUBLICATION_POLL_MS:60000,chronologySelectedKeys:new Set(),
-        mapPopupOpen:false,mapSpiderfied:false,mapPublicationPending:null,
+        mapPopupOpen:false,markerCluster:{_spiderfied:null},mapPublicationPending:null,
         fetch:async(url,options)=>{checks++;assert.equal(url,'publication-manifest.json');assert.equal(options.cache,'no-store');
             if(failure)throw new Error('network unavailable');
             return {ok:true,json:async()=>({files:{'events-map.json':publication},...(uiVersion===undefined?{}:{ui_version:uiVersion})})};},
         loadMapDatabase:async()=>{loads++;return data;},renderCollectionStatus(){},renderDataStateBadge(){badges++;},
         applyMapDatabase:next=>{applied++;c.mapDatabaseVersion=next.last_updated;c.mapSnapshotStatusFinalizedAt=next.collection_status.finalized_at;c.mapSnapshotBytesHash=next._publicationBytesHash;c.allEvents=next.events;}
     });
-    vm.runInContext(['mapPublicationMatches','deferMapRefresh','clearMapRefreshBackoff','applyPendingMapPublication','noteUiVersion','readOwnUiVersion','dismissUiUpdateBanner','refreshMapPublication'].map(extract).join('\n'),c);
+    vm.runInContext(['mapPublicationMatches','deferMapRefresh','clearMapRefreshBackoff','mapStackOpen','applyPendingMapPublication','noteUiVersion','readOwnUiVersion','dismissUiUpdateBanner','refreshMapPublication'].map(extract).join('\n'),c);
     return {c,banner,advance(minutes=1){clock+=minutes*60000;},publish(value){publication=value;},dataset(value){data=value;},fail(value){failure=value;},
         ui(value){uiVersion=value;},counts:()=>({loads,checks,applied}),badges:()=>badges,archiveRefreshes};
 }
@@ -70,16 +70,18 @@ test('a new publication asks for the archive total at once; an unchanged or unus
 test('a publication waits while a popup is read or a stack is spiderfied, then shows once, from one download',async()=>{
     // Reproduced on the 27 Nov map: applying a publication closed the popup being
     // read and folded the spiderfied stack, as an event ageing out once did.
-    for(const reading of ['mapPopupOpen','mapSpiderfied']){
+    // A stack is open while the cluster plugin has one spiderfied (mapStackOpen).
+    const readings={popup:(c,open)=>{c.mapPopupOpen=open;},stack:(c,open)=>{c.markerCluster._spiderfied=open?{}:null;}};
+    for(const [reading,set] of Object.entries(readings)){
         const h=harness();await h.c.refreshMapPublication();
-        h.c[reading]=true;h.publish(target(after,'b'));h.advance();
+        set(h.c,true);h.publish(target(after,'b'));h.advance();
         await h.c.refreshMapPublication();
         assert.deepEqual(h.counts(),{loads:1,checks:2,applied:0},reading);
         assert.equal(h.c.mapDatabaseVersion,before,'the map keeps the snapshot being read');
         assert.deepEqual(h.archiveRefreshes,[]);
         h.advance();await h.c.refreshMapPublication();
         assert.deepEqual(h.counts(),{loads:1,checks:3,applied:0},'no download every minute while it waits');
-        h.c[reading]=false;
+        set(h.c,false);
         assert.equal(h.c.applyPendingMapPublication(),true);
         assert.equal(h.counts().applied,1);
         assert.equal(h.c.mapDatabaseVersion,after);

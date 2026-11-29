@@ -142,8 +142,8 @@ test("renderEvents cancels pending slices before it clears the cluster",()=>{
 
 function agingHarness(){
   let draws=0;
-  const c=vm.createContext({renderEvents(){draws++;},applyPendingMapPublication:()=>false});
-  vm.runInContext("let mapPopupOpen = false; let mapSpiderfied = false; let mapRebuildDeferred = true;"+extract("rebuildAgedMap"),c);
+  const c=vm.createContext({renderEvents(){draws++;},applyPendingMapPublication:()=>false,markerCluster:{_spiderfied:null}});
+  vm.runInContext("let mapPopupOpen = false; let mapRebuildDeferred = true;"+extract("mapStackOpen")+extract("rebuildAgedMap"),c);
   return {c,draws:()=>draws,set:code=>vm.runInContext(code,c)};
 }
 
@@ -153,41 +153,101 @@ test("an event ageing out waits for an open popup or a spiderfied stack, then th
   h.set("mapPopupOpen = true");
   h.c.rebuildAgedMap();
   assert.equal(h.draws(),0);
-  h.set("mapPopupOpen = false; mapSpiderfied = true");
+  h.set("mapPopupOpen = false; markerCluster._spiderfied = {}");
   h.c.rebuildAgedMap();
   assert.equal(h.draws(),0);
-  h.set("mapSpiderfied = false");
+  h.set("markerCluster._spiderfied = null");
   h.c.rebuildAgedMap();
   assert.equal(h.draws(),1);
   h.c.rebuildAgedMap();
   assert.equal(h.draws(),1,"once per change");
 });
 
-test("closing a popup lets a waiting rebuild run, after the next popup had the chance to open",()=>{
+test("closing a popup or folding a stack lets a waiting rebuild run, after the next one had the chance to open",()=>{
   assert.match(html,/map\.on\("popupclose", \(\) => \{ mapPopupOpen = false; setTimeout\(rebuildAgedMap, 0\); \}\);/);
-  assert.match(html,/markerCluster\.on\("unspiderfied", \(\) => \{ mapSpiderfied = false; setTimeout\(rebuildAgedMap, 0\); \}\);/);
+  assert.match(html,/markerCluster\.on\("unspiderfied", \(\) => \{ setTimeout\(rebuildAgedMap, 0\); \}\);/);
   assert.match(extract("refreshTimeSensitiveDashboard"),/mapRebuildDeferred = true;\s*rebuildAgedMap\(\);/);
+  // Whether a stack is open comes from the plugin: its 'spiderfied' event is late.
+  assert.match(extract("mapStackOpen"),/return Boolean\(markerCluster\._spiderfied\);/);
+  assert.doesNotMatch(html,/markerCluster\.on\("spiderfied"|mapSpiderfied/);
 });
 
-// The page's own popup and spiderfy handlers, rebuildAgedMap and the publication
-// that waits for them; the map and the cluster only record the handlers.
+test("the pinned cluster plugin sets and clears the stack state the way mapStackOpen() reads it",()=>{
+  // _spiderfied is the plugin's own field, not public API: these are the lines of
+  // vendor/leaflet.markercluster-1.5.3 the page relies on. Another version must be
+  // checked again.
+  const scripts=html.match(/src="vendor\/leaflet\.markercluster-[^"]*"/g);
+  assert.deepEqual(scripts,['src="vendor/leaflet.markercluster-1.5.3/leaflet.markercluster.js"']);
+  const plugin=fs.readFileSync("vendor/leaflet.markercluster-1.5.3/leaflet.markercluster.js","utf8");
+  // spiderfy() folds any other stack and sets _spiderfied before its fan-out starts...
+  assert.match(plugin,/spiderfy:function\(\)\{if\(this\._group\._spiderfied!==this&&!this\._group\._inZoomAnimation\)\{[^}]*this\._group\._unspiderfy\(\),e=\(this\._group\._spiderfied=this\)[^}]*this\._animationSpiderfy\(t,e\)\}\}/);
+  // ...and the animated fan-out fires 'spiderfied' 200 ms later;
+  assert.match(plugin,/setTimeout\(function\(\)\{l\._animationEnd\(\),l\.fire\("spiderfied",\{cluster:h,markers:e\}\)\},200\)/);
+  // an animated fold clears _spiderfied as it starts;
+  assert.match(plugin,/unspiderfy:function\(e\)\{this\._group\._inZoomAnimation\|\|\(this\._animationUnspiderfy\(e\),this\._group\._spiderfied=null\)\}/);
+  // a fold without animation fires 'unspiderfied', then clears it;
+  assert.match(plugin,/i\.fire\("unspiderfied",\{cluster:this,markers:s\}\),i\._ignoreMove=!1,i\._spiderfied=null\}/);
+  // and clearLayers() is such a fold.
+  assert.match(plugin,/clearLayers:function\(\)\{[^}]*this\._noanimationUnspiderfy&&this\._noanimationUnspiderfy\(\)/);
+});
+
+// The page's own popup and stack handlers, rebuildAgedMap and the publication that
+// waits for them, around a model of the pinned plugin's spiderfier (checked above):
+// spiderfy() folds any open stack, sets _spiderfied at once and fires 'spiderfied'
+// when its 200 ms fan-out ends; an animated fold clears it at once and fires
+// 'unspiderfied' when its own 200 ms end; neither starts while another animation
+// runs; clearLayers() folds at once, firing 'unspiderfied' before it clears
+// _spiderfied. As in the page, renderEvents() clears the cluster, and applying a
+// publication redraws the markers. Timers run on a clock the test advances.
 function readingHarness(){
   const handlers={},timers=[],shown=[];
-  let draws=0;
+  let now=0,order=0,draws=0,animations=0;
+  const fire=name=>{for(const handler of handlers[name]||[])handler();};
+  const later=(fn,ms=0)=>{timers.push({at:now+ms,order:order++,fn});};
   const on=target=>(type,handler)=>{(handlers[target+" "+type]||=[]).push(handler);};
-  const c=vm.createContext({map:{on:on("map")},markerCluster:{on:on("cluster")},setTimeout:fn=>{timers.push(fn);},
+  const cluster={_spiderfied:null,on:on("cluster"),
+    // layoutMs: the fan-out's own work, between the fold of the previous stack and
+    // the start of its 200 ms.
+    spiderfy(stack,layoutMs=0){
+      if(cluster._spiderfied===stack||animations)return;
+      cluster.unspiderfy();
+      now+=layoutMs;
+      cluster._spiderfied=stack;animations++;
+      later(()=>{animations--;fire("cluster spiderfied");},200);
+    },
+    unspiderfy(){
+      if(!cluster._spiderfied||animations)return;
+      cluster._spiderfied=null;animations++;
+      later(()=>{animations--;fire("cluster unspiderfied");},200);
+    },
+    clearLayers(){
+      if(!cluster._spiderfied)return;
+      fire("cluster unspiderfied");
+      cluster._spiderfied=null;
+    }};
+  const c=vm.createContext({map:{on:on("map")},markerCluster:cluster,setTimeout:later,
     chronologySelectedKeys:new Set(),renderCollectionStatus(){},refreshDatabaseArchiveTotal(){}});
-  // As in the page, applying a publication redraws the markers, and a redraw
-  // settles any rebuild that was waiting.
-  c.renderEvents=()=>{draws++;vm.runInContext("mapRebuildDeferred = false;",c);};
+  // A redraw also settles any rebuild that was waiting.
+  c.renderEvents=()=>{draws++;vm.runInContext("mapRebuildDeferred = false;",c);cluster.clearLayers();};
   c.applyMapDatabase=data=>{shown.push(data.version);c.renderEvents();};
   const start=html.indexOf('map.on("popupopen"');
   const end=html.indexOf("\n",html.indexOf('markerCluster.on("unspiderfied"'));
-  vm.runInContext("let mapPopupOpen = false; let mapSpiderfied = false; let mapRebuildDeferred = false; let mapPublicationPending = null;"+
-    extract("rebuildAgedMap")+extract("applyPendingMapPublication")+html.slice(start,end),c);
-  return {c,shown,draws:()=>draws,set:code=>vm.runInContext(code,c),
-    fire(name){for(const handler of handlers[name]||[])handler();},
-    flush(){while(timers.length)timers.shift()();}};
+  vm.runInContext("let mapPopupOpen = false; let mapRebuildDeferred = false; let mapPublicationPending = null;"+
+    extract("mapStackOpen")+extract("rebuildAgedMap")+extract("applyPendingMapPublication")+html.slice(start,end),c);
+  return {c,cluster,shown,draws:()=>draws,set:code=>vm.runInContext(code,c),fire,
+    // A downloaded publication, as refreshMapPublication() hands it over.
+    publish:version=>vm.runInContext(`mapPublicationPending = {version: ${JSON.stringify(version)}}; applyPendingMapPublication();`,c),
+    advance(ms=0){
+      const until=now+ms;
+      for(;;){
+        timers.sort((a,b)=>a.at-b.at||a.order-b.order);
+        if(!timers.length||timers[0].at>until)break;
+        const next=timers.shift();
+        now=Math.max(now,next.at);
+        next.fn();
+      }
+      now=until;
+    }};
 }
 
 test("a new publication waits for the popup or the spiderfied stack being read, then the map shows it",()=>{
@@ -197,18 +257,77 @@ test("a new publication waits for the popup or the spiderfied stack being read, 
   h.set('mapPublicationPending = {version: "13:01"};');
   h.c.rebuildAgedMap();
   assert.deepEqual(h.shown,[],"the minute tick leaves it waiting");
-  h.fire("map popupclose");h.fire("map popupopen");h.flush();
+  h.fire("map popupclose");h.fire("map popupopen");h.advance();
   assert.deepEqual(h.shown,[],"moving to another marker is still reading");
-  h.fire("map popupclose");h.flush();
+  h.fire("map popupclose");h.advance();
   assert.deepEqual(h.shown,["13:01"]);
-  h.fire("cluster spiderfied");
+  h.cluster.spiderfy("Kidal");h.advance(200);
   h.set('mapPublicationPending = {version: "19:08"}; mapRebuildDeferred = true;');
   h.c.rebuildAgedMap();
   assert.deepEqual(h.shown,["13:01"]);
-  h.fire("cluster unspiderfied");h.flush();
+  h.cluster.unspiderfy();h.advance(200);
   assert.deepEqual(h.shown,["13:01","19:08"]);
   h.c.rebuildAgedMap();
   assert.equal(h.draws(),2,"one redraw per publication, the events that aged meanwhile with it");
+});
+
+// Review, 29 Nov, reproduced in headless Chrome with the pinned plugin: the page kept
+// its own flag from the plugin's events, and 'spiderfied' comes at the end of the
+// 200 ms fan-out. A redraw inside those 200 ms folded the stack, the late event then
+// marked a stack as open with none on screen, and every later publication waited
+// for good under a badge reading UPDATE OK.
+test("a redraw inside a stack's fan-out leaves no stack marked open: the next publication shows at once",()=>{
+  const h=readingHarness();
+  h.cluster.spiderfy("Kidal");
+  h.c.renderEvents();// a period or filter change: clearLayers() fires 'unspiderfied' and clears _spiderfied
+  h.advance(0);
+  assert.equal(h.cluster._spiderfied,null);
+  h.advance(200);// the fan-out's late 'spiderfied'
+  assert.equal(h.publish("19:08"),true,"nothing is open: shown at once");
+  assert.deepEqual(h.shown,["19:08"]);
+});
+
+test("a click that closes a popup and opens a stack keeps the publication waiting, and the stack open",()=>{
+  const h=readingHarness();
+  h.fire("map popupopen");
+  assert.equal(h.publish("13:01"),false);
+  // One click: Leaflet's preclick closes the popup, then the click opens the stack.
+  h.fire("map popupclose");h.cluster.spiderfy("Kidal");
+  h.advance(0);
+  assert.deepEqual(h.shown,[],"the stack fanning out is being read");
+  h.advance(200);
+  assert.equal(h.cluster._spiderfied,"Kidal","no redraw folded it");
+  h.cluster.unspiderfy();h.advance(200);
+  assert.deepEqual(h.shown,["13:01"],"shown once the stack is folded");
+  assert.equal(h.publish("19:08"),true,"and the next one at once");
+});
+
+test("a publication that arrives while a stack fans out waits for it, and shows after 'unspiderfied'",()=>{
+  const h=readingHarness();
+  h.cluster.spiderfy("Kidal");
+  assert.equal(h.publish("13:01"),false,"the stack being opened is being read");
+  h.advance(200);
+  assert.equal(h.cluster._spiderfied,"Kidal","it did not snap shut");
+  assert.deepEqual(h.shown,[]);
+  h.cluster.unspiderfy();h.advance(200);
+  assert.deepEqual(h.shown,["13:01"]);
+  assert.equal(h.draws(),1);
+});
+
+test("opening a second stack keeps the publication waiting for that one",()=>{
+  // The first stack's fold ends before the second's fan-out: its 'unspiderfied'
+  // ran the waiting rebuild while the plugin already had the second stack open.
+  const h=readingHarness();
+  h.cluster.spiderfy("Kidal");h.advance(200);
+  assert.equal(h.publish("13:01"),false);
+  h.cluster.spiderfy("Gao",10);// folds Kidal: its fold ends 10 ms before Gao's fan-out
+  h.advance(195);
+  assert.deepEqual(h.shown,[],"Gao is being read");
+  h.advance(10);
+  assert.equal(h.cluster._spiderfied,"Gao");
+  h.cluster.unspiderfy();h.advance(200);
+  assert.deepEqual(h.shown,["13:01"]);
+  assert.equal(h.publish("19:08"),true);
 });
 
 test("a rebuild no longer builds every popup: each one is built when it opens",()=>{
@@ -284,10 +403,10 @@ test("the minute tick and a rebuild no longer compute the panels hidden at every
   const shown=["updateFacetCounts","renderEvents","updateCommandCenterPanels","updateHealthStatusPanel","renderHeaderSituationBrief","renderDataStateBadge"];
   const calls=[];
   const c=vm.createContext({Date,Math,allEvents:[{}],recentContextEvents:[],chronologyOpen:false,
-    mapRebuildDeferred:true,mapPopupOpen:false,mapSpiderfied:false,filteredMappedEvents:()=>[],invalidateFilterCache(){},
+    mapRebuildDeferred:true,mapPopupOpen:false,markerCluster:{_spiderfied:null},filteredMappedEvents:()=>[],invalidateFilterCache(){},
     applyPendingMapPublication:()=>false});
   for(const name of [...hidden,...shown])c[name]=()=>{calls.push(name);};
-  vm.runInContext("let dashboardClockMinute = -1;"+["rebuildAgedMap","refreshTimeSensitiveDashboard","refreshDashboard"].map(extract).join("\n"),c);
+  vm.runInContext("let dashboardClockMinute = -1;"+["mapStackOpen","rebuildAgedMap","refreshTimeSensitiveDashboard","refreshDashboard"].map(extract).join("\n"),c);
   c.refreshTimeSensitiveDashboard();
   c.refreshDashboard();
   c.mapRebuildDeferred=true;

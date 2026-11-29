@@ -3944,7 +3944,7 @@ html, body {
 <script src="report-illustration.js?v=20261002" defer></script>
 <script src="usage-admin.js?v=ai-allowance-20261128" defer></script>
 <script src="usage-auth-fix.js?v=20261128" defer></script>
-<script src="tab-access.js?v=retired-ip-20261106" defer></script>
+<script src="tab-access.js?v=per-session-20261129" defer></script>
 
 <style>
 /* ============================================================
@@ -5048,7 +5048,15 @@ Visible rate
             }
             error.textContent = "";
             // The map route loaded the map behind the login: it is on screen now.
+            const opening = document.body.classList.contains("locked");
             unlock(payload.username || username);
+            // A new session on this page: tab-access.js counts the map once per
+            // session token. Its own wait for a session gives up 30 s after load,
+            // and a sign-in here no longer goes through the hub and a new page.
+            // Only the answer that opened the map counts. Review, 29 Nov: a double
+            // submit (a double click, or Enter then a click, before the first
+            // answer) makes two sessions, and the second answer counted the map again.
+            if (opening) window.CTAtlasTabAccess?.record();
         } catch (loginError) {
             console.error(loginError);
             error.textContent = loginError?.message || "Authentication unavailable. Please retry.";
@@ -5454,12 +5462,27 @@ function addMarkersInChunks(markers) {
 // A rebuild closes an open popup and folds a spiderfied stack. When the only reason
 // is that an event aged out of the window, or that a new publication came in
 // (applyPendingMapPublication), it waits until the analyst has finished.
+//
+// Whether a stack is open is asked of the cluster plugin (mapStackOpen): spiderfy()
+// sets its _spiderfied the moment a stack starts to fan out, and every fold clears
+// it, the one inside clearLayers() included. The page used to keep a flag of its own
+// from the plugin's events, but 'spiderfied' fires only once the 200 ms fan-out has
+// ended. Review, 29 Nov: a click that closed a popup and opened a stack let a waiting
+// publication redraw inside those 200 ms. The redraw folded the stack just opened,
+// the late event then marked a stack as open with none on screen, and from then on
+// every publication waited for a fold that never came, the badge reading UPDATE OK
+// over an old DATA TO. _spiderfied is not public API: tests/map-performance.test.cjs
+// checks that the pinned plugin (vendor/leaflet.markercluster-1.5.3) still sets and
+// clears it this way.
 let mapPopupOpen = false;
-let mapSpiderfied = false;
 let mapRebuildDeferred = false;
 
+function mapStackOpen() {
+    return Boolean(markerCluster._spiderfied);
+}
+
 function rebuildAgedMap() {
-    if (mapPopupOpen || mapSpiderfied) return;
+    if (mapPopupOpen || mapStackOpen()) return;
     // A waiting publication redraws everything, the aged events with it.
     if (applyPendingMapPublication() || !mapRebuildDeferred) return;
     mapRebuildDeferred = false;
@@ -5469,8 +5492,10 @@ function rebuildAgedMap() {
 map.on("popupopen", () => { mapPopupOpen = true; });
 // Later in the same tick: moving to another marker closes one popup, then opens the next.
 map.on("popupclose", () => { mapPopupOpen = false; setTimeout(rebuildAgedMap, 0); });
-markerCluster.on("spiderfied", () => { mapSpiderfied = true; });
-markerCluster.on("unspiderfied", () => { mapSpiderfied = false; setTimeout(rebuildAgedMap, 0); });
+// A fold has ended, so a waiting rebuild may run: after a timeout, because a fold
+// without animation (clearLayers(), the end of a zoom) fires this event before it
+// clears _spiderfied.
+markerCluster.on("unspiderfied", () => { setTimeout(rebuildAgedMap, 0); });
 
 // ============================================================
 // OFFICES
@@ -5808,11 +5833,16 @@ let databaseActivated = false;
 let databaseArchiveTotal = null;
 let databaseArchiveByKind = {};
 let databaseArchiveLoadedAt = 0;
+let databaseArchiveFailures = 0;
 let databaseArchivePromise = null;
 // The archive total changes a few times a day (map runs, RadNuc runs, the
 // nightly sync). Asked every minute, it cost each open tab about 360 Worker
 // requests a day; a new publication asks for it at once (refreshMapPublication).
 const DATABASE_ARCHIVE_REFRESH_MS = 30 * 60 * 1000;
+// After a failed request, sooner (databaseArchiveHoldMs).
+const DATABASE_ARCHIVE_RETRY_MS = [1, 2, 4, 8, 16].map(minutes => minutes * 60 * 1000);
+// Each hold ends this much early, so the minute tick nearest to its end asks.
+const DATABASE_ARCHIVE_EARLY_MS = 30 * 1000;
 
 
 let selectedDays = 7;
@@ -6729,11 +6759,12 @@ function clearMapRefreshBackoff() {
 // A new publication redraws every marker, which closed the popup being read and
 // folded a spiderfied stack. Downloaded and checked, it now waits in
 // mapPublicationPending until the analyst has finished, like an event ageing out
-// (rebuildAgedMap), and an export selection keeps its snapshot as before. The
-// badge already counts it (renderDataStateBadge). Returns whether it was shown.
+// (rebuildAgedMap), and an export selection keeps its snapshot as before. A stack
+// still fanning out counts as open (mapStackOpen). The badge already counts the
+// publication (renderDataStateBadge). Returns whether it was shown.
 function applyPendingMapPublication() {
     const data = mapPublicationPending;
-    if (!data || mapPopupOpen || mapSpiderfied || chronologySelectedKeys.size) return false;
+    if (!data || mapPopupOpen || mapStackOpen() || chronologySelectedKeys.size) return false;
     mapPublicationPending = null;
     renderCollectionStatus(data);
     applyMapDatabase(data);
@@ -12109,14 +12140,32 @@ function onDatabaseFiltersChanged() {
     databaseQueryTimer = setTimeout(() => queryDatabase().catch(() => {}), 250);
 }
 
+// How long the last request holds. A failed one (the Worker's CPU limit, an HTTP
+// error, offline, an answer without the archive) is asked again after 1, 2, 4, 8,
+// then 16 minutes, and from then on at the refresh's own 30; an answer ends the
+// backoff. Review, 29 Nov: a failure held like an answer, so one failed request
+// left the total without the archived articles for the whole half-hour.
+// There is no timer of its own: the minute tick asks. Every hold, the refresh's
+// own included, ends half a minute early (DATABASE_ARCHIVE_EARLY_MS), so the tick
+// nearest to its end asks: a hold counts from the end of the request, and the tick
+// 1 or 30 minutes after a request started comes a little less than that after it
+// ended. Review, 29 Nov: held in full, the 30-minute holds asked every 31 minutes,
+// after an answer as at the end of the backoff, and the retries would have waited
+// 2, 3, 5, 9 and 17 minutes.
+function databaseArchiveHoldMs() {
+    const retry = databaseArchiveFailures > 0 ? DATABASE_ARCHIVE_RETRY_MS[databaseArchiveFailures - 1] : undefined;
+    return (retry === undefined ? DATABASE_ARCHIVE_REFRESH_MS : retry) - DATABASE_ARCHIVE_EARLY_MS;
+}
+
 // Refresh the archive independently of map data: daily background collection
 // changes this count without publishing a new events-map.json.
 function refreshDatabaseArchiveTotal(force = false) {
     if (databaseArchivePromise) return databaseArchivePromise;
     if (!force && databaseArchiveLoadedAt
-        && Date.now() - databaseArchiveLoadedAt < DATABASE_ARCHIVE_REFRESH_MS) {
+        && Date.now() - databaseArchiveLoadedAt < databaseArchiveHoldMs()) {
         return Promise.resolve();
     }
+    let answered = false;
     databaseArchivePromise = fetch(REPORT_GENERATOR_API_BASE + "/database-stats", { cache: "no-store" })
         .then(response => response.ok ? response.json() : null)
         .then(payload => {
@@ -12125,14 +12174,17 @@ function refreshDatabaseArchiveTotal(force = false) {
             if (corpus?.available && Number.isFinite(total) && total >= 0) {
                 databaseArchiveTotal = total;
                 databaseArchiveByKind = corpus.by_kind || {};
+                answered = true;
             }
         })
         .catch(() => {})
         .finally(() => {
             // An outage must not erase the last good archive count. The first
-            // failed request falls back to events alone and retries at the next
-            // refresh, or with the next publication.
+            // failed request falls back to events alone. A failure is asked again
+            // sooner than the refresh (databaseArchiveHoldMs), or with the next
+            // publication.
             if (databaseArchiveTotal === null) databaseArchiveTotal = 0;
+            databaseArchiveFailures = answered ? 0 : databaseArchiveFailures + 1;
             databaseArchiveLoadedAt = Date.now();
             databaseArchivePromise = null;
             renderDatabaseTotal();
@@ -12436,7 +12488,8 @@ document.addEventListener("DOMContentLoaded", () => {
         document.addEventListener("visibilitychange", refreshVisibleArchive);
         window.addEventListener("focus", refreshVisibleArchive);
         // Every minute, for the publication check and the periods' clock. The
-        // archive total keeps its own 30 minutes (DATABASE_ARCHIVE_REFRESH_MS).
+        // archive total keeps its own 30 minutes (DATABASE_ARCHIVE_REFRESH_MS),
+        // sooner after a failed request (databaseArchiveHoldMs).
         setInterval(refreshVisibleArchive, 60 * 1000);
     }
 
