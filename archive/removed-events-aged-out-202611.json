@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-11-28T11:54:29.719399+00:00",
+  "removed_at": "2026-11-29T05:59:00.605297+00:00",
   "reason": "Aged out of the map's 180-day retention; kept for the background archive.",
   "events": [
     {
@@ -3943,6 +3943,37 @@
           "published": "2026-06-02T07:00:00+00:00",
           "source": "zagazola.org",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVjYxVEhIcjNzci1hQjhxdHJUSGxCV19XSTNQZEoxbG1RXzJzY1daOWxqaGkzWmdlVDJMZkRxLTBsQmk5Yno2VzRoMzVEd05YOWhOMnFiUFZnQldxNEJseDVFdVZYT2hFNW5vX2V4SEFRd1p2RWJXMWM1c2xPamZPVGxjdU1GZmF1Q3ozM3VIZGkwRW0zOUVSbHBDTUd0ZElFSlRIWlNhLTJFd3M?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b79f6daaf7ba2d2e",
+      "incident_id": "inc-1911f180b9818759",
+      "url": "https://www.tanea.gr/2026/06/02/world/italia-ypo-prosorini-kratisi-20xronos-sto-milano-katigoreitai-gia-diethni-tromokratia/",
+      "title": "Italy: 20-year-old remanded in custody in Milan, accused of international terrorism",
+      "summary": "A 20-year-old man was placed in pre-trial detention in Milan, Italy, facing charges of international terrorism.",
+      "original_title": "Ιταλία : Υπό προσωρινή κράτηση 20χρονος στο Μιλάνο - Κατηγορείται για διεθνή τρομοκρατία",
+      "original_language": "el",
+      "source": "tanea.gr",
+      "published": "2026-06-01T22:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Italy",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete arrest and pre-trial detention of a terrorism suspect.",
+      "related_articles": [
+        {
+          "title": "Italy: 20-year-old young man remanded in custody in Milan for international terrorism",
+          "original_title": "Ιταλία : Υπό προσωρινή κράτηση νέος 20 ετών στο Μιλάνο , για διεθνή τρομοκρατία",
+          "original_language": "el",
+          "summary": "A 20-year-old was remanded in custody in Milan under accusations of international terrorism.",
+          "published": "2026-06-01T22:00:00+00:00",
+          "source": "skai.gr",
+          "url": "https://www.skai.gr/news/world/italia-ypo-prosorini-kratisi-neos-20-eton-sto-milano-gia-diethni-tromokratia"
         }
       ]
     }
