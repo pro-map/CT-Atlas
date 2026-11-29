@@ -5825,11 +5825,14 @@ let databaseActivated = false;
 let databaseArchiveTotal = null;
 let databaseArchiveByKind = {};
 let databaseArchiveLoadedAt = 0;
+let databaseArchiveFailures = 0;
 let databaseArchivePromise = null;
 // The archive total changes a few times a day (map runs, RadNuc runs, the
 // nightly sync). Asked every minute, it cost each open tab about 360 Worker
 // requests a day; a new publication asks for it at once (refreshMapPublication).
 const DATABASE_ARCHIVE_REFRESH_MS = 30 * 60 * 1000;
+// After a failed request, sooner (databaseArchiveHoldMs).
+const DATABASE_ARCHIVE_RETRY_MS = [1, 2, 4, 8, 16].map(minutes => minutes * 60 * 1000);
 
 
 let selectedDays = 7;
@@ -12127,14 +12130,28 @@ function onDatabaseFiltersChanged() {
     databaseQueryTimer = setTimeout(() => queryDatabase().catch(() => {}), 250);
 }
 
+// How long the last request holds. A failed one (the Worker's CPU limit, an HTTP
+// error, offline, an answer without the archive) is asked again after 1, 2, 4, 8,
+// then 16 minutes, and from then on at the refresh's own 30; an answer ends the
+// backoff. Review, 29 Nov: a failure held like an answer, so one failed request
+// left the total without the archived articles for the whole half-hour.
+// There is no timer of its own: the minute tick asks. Each retry is due half a
+// minute early, so the tick nearest to it asks: the tick after a failed request
+// comes a minute after that request started, a little less after it failed.
+function databaseArchiveHoldMs() {
+    const retry = databaseArchiveFailures > 0 ? DATABASE_ARCHIVE_RETRY_MS[databaseArchiveFailures - 1] : undefined;
+    return retry === undefined ? DATABASE_ARCHIVE_REFRESH_MS : retry - 30 * 1000;
+}
+
 // Refresh the archive independently of map data: daily background collection
 // changes this count without publishing a new events-map.json.
 function refreshDatabaseArchiveTotal(force = false) {
     if (databaseArchivePromise) return databaseArchivePromise;
     if (!force && databaseArchiveLoadedAt
-        && Date.now() - databaseArchiveLoadedAt < DATABASE_ARCHIVE_REFRESH_MS) {
+        && Date.now() - databaseArchiveLoadedAt < databaseArchiveHoldMs()) {
         return Promise.resolve();
     }
+    let answered = false;
     databaseArchivePromise = fetch(REPORT_GENERATOR_API_BASE + "/database-stats", { cache: "no-store" })
         .then(response => response.ok ? response.json() : null)
         .then(payload => {
@@ -12143,14 +12160,17 @@ function refreshDatabaseArchiveTotal(force = false) {
             if (corpus?.available && Number.isFinite(total) && total >= 0) {
                 databaseArchiveTotal = total;
                 databaseArchiveByKind = corpus.by_kind || {};
+                answered = true;
             }
         })
         .catch(() => {})
         .finally(() => {
             // An outage must not erase the last good archive count. The first
-            // failed request falls back to events alone and retries at the next
-            // refresh, or with the next publication.
+            // failed request falls back to events alone. A failure is asked again
+            // sooner than the refresh (databaseArchiveHoldMs), or with the next
+            // publication.
             if (databaseArchiveTotal === null) databaseArchiveTotal = 0;
+            databaseArchiveFailures = answered ? 0 : databaseArchiveFailures + 1;
             databaseArchiveLoadedAt = Date.now();
             databaseArchivePromise = null;
             renderDatabaseTotal();
@@ -12454,7 +12474,8 @@ document.addEventListener("DOMContentLoaded", () => {
         document.addEventListener("visibilitychange", refreshVisibleArchive);
         window.addEventListener("focus", refreshVisibleArchive);
         // Every minute, for the publication check and the periods' clock. The
-        // archive total keeps its own 30 minutes (DATABASE_ARCHIVE_REFRESH_MS).
+        // archive total keeps its own 30 minutes (DATABASE_ARCHIVE_REFRESH_MS),
+        // sooner after a failed request (databaseArchiveHoldMs).
         setInterval(refreshVisibleArchive, 60 * 1000);
     }
 

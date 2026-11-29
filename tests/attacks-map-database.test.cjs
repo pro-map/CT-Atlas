@@ -173,6 +173,7 @@ const pageConstant=name=>{
   return vm.runInNewContext(declaration[1]);
 };
 const ARCHIVE_REFRESH_MS=pageConstant('DATABASE_ARCHIVE_REFRESH_MS');
+const ARCHIVE_RETRY_MS=pageConstant('DATABASE_ARCHIVE_RETRY_MS');
 
 function archiveCounter(fetch){
   const node={textContent:'',hidden:true};
@@ -182,10 +183,11 @@ function archiveCounter(fetch){
     Date:{now:()=>now},
     REPORT_GENERATOR_API_BASE:'https://worker',
     databaseEventTotal:4388,databaseArchiveTotal:null,databaseArchiveByKind:{},
-    databaseArchiveLoadedAt:0,databaseArchivePromise:null,DATABASE_ARCHIVE_REFRESH_MS:ARCHIVE_REFRESH_MS,
+    databaseArchiveLoadedAt:0,databaseArchiveFailures:0,databaseArchivePromise:null,
+    DATABASE_ARCHIVE_REFRESH_MS:ARCHIVE_REFRESH_MS,DATABASE_ARCHIVE_RETRY_MS:ARCHIVE_RETRY_MS,
     fetch
   });
-  vm.runInContext(extract('refreshDatabaseArchiveTotal')+extract('renderDatabaseTotal'),c);
+  vm.runInContext(extract('databaseArchiveHoldMs')+extract('refreshDatabaseArchiveTotal')+extract('renderDatabaseTotal'),c);
   return {c,node,advance:ms=>{now+=ms;}};
 }
 
@@ -265,6 +267,48 @@ test('initial stats failure is throttled and recovers, while later failure keeps
     assert.equal(node.textContent,lastGood);
     assert.match(node.title,/including 17 RadNuc/);
   }
+});
+
+test('a failed archive count is asked again after 1, 2, 4, 8 and 16 minutes, then every 30, and an answer ends the backoff',async()=>{
+  // Review, 29 Nov: a failure held like an answer, so one failed /database-stats (the
+  // Worker's CPU limit, a 5xx, offline) left the total without the archived articles
+  // for the whole half-hour, where it had been a minute.
+  let mode='offline',minute=0;
+  const asked=[];
+  const {c,node,advance}=archiveCounter(async()=>{
+    asked.push(minute);
+    if(mode==='offline')throw new Error('offline');
+    if(mode==='http-error')return {ok:false,status:503};
+    if(mode==='unavailable')return {ok:true,json:async()=>({background_corpus:{available:false}})};
+    return archiveResponse(8958,17);
+  });
+  // The page's minute tick, which makes the non-forced calls.
+  const ticks=async(count=1)=>{for(let i=0;i<count;i++){minute++;advance(60*1000);await c.refreshDatabaseArchiveTotal();}};
+  const waits=()=>asked.slice(1).map((at,i)=>at-asked[i]);
+  await c.refreshDatabaseArchiveTotal();
+  assert.equal(node.textContent,(4388).toLocaleString('en-GB'),'the events alone meanwhile');
+  advance(20*1000);await c.refreshDatabaseArchiveTotal();advance(-20*1000);
+  assert.deepEqual(asked,[0],'a focus or a click soon after asks nothing');
+  await ticks();
+  assert.deepEqual(asked,[0,1],'the next minute tick asks again');
+  mode='http-error';await ticks(30);
+  mode='unavailable';await ticks(60);
+  assert.deepEqual(waits(),[1,2,4,8,16,30,30],'every kind of failure backs off, up to the refresh');
+  mode='ok';await ticks(30);
+  assert.equal(asked.at(-1),121);
+  assert.equal(node.textContent,(4388+8958).toLocaleString('en-GB'));
+  await ticks(29);
+  assert.equal(asked.at(-1),121,'an answer holds for the whole refresh');
+  await ticks();
+  assert.equal(asked.at(-1),151);
+  mode='offline';await ticks(30);
+  assert.equal(asked.at(-1),181);
+  assert.equal(node.textContent,(4388+8958).toLocaleString('en-GB'),'an outage keeps the last good count');
+  await ticks();
+  assert.equal(asked.at(-1),182,'the answer reset the backoff: one minute again');
+  await c.refreshDatabaseArchiveTotal(true);
+  assert.deepEqual(asked.slice(-2),[182,182],'a publication still asks at once');
+  assert.equal(c.databaseArchiveFailures,3);
 });
 
 test('simultaneous archive refreshes share one request',async()=>{
