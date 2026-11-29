@@ -174,10 +174,14 @@ const pageConstant=name=>{
 };
 const ARCHIVE_REFRESH_MS=pageConstant('DATABASE_ARCHIVE_REFRESH_MS');
 const ARCHIVE_RETRY_MS=pageConstant('DATABASE_ARCHIVE_RETRY_MS');
+const ARCHIVE_EARLY_MS=pageConstant('DATABASE_ARCHIVE_EARLY_MS');
 
-function archiveCounter(fetch){
+// requestMs: how long each request takes on the test clock. tick(): the page's minute
+// tick, which makes the non-forced calls, on the whole minute however long the
+// requests took.
+function archiveCounter(fetch,{requestMs=0}={}){
   const node={textContent:'',hidden:true};
-  let now=100000;
+  let now=100000,ticked=now;
   const c=vm.createContext({
     document:{getElementById:id=>id==='databaseTotalCount'?node:null},
     Date:{now:()=>now},
@@ -185,10 +189,12 @@ function archiveCounter(fetch){
     databaseEventTotal:4388,databaseArchiveTotal:null,databaseArchiveByKind:{},
     databaseArchiveLoadedAt:0,databaseArchiveFailures:0,databaseArchivePromise:null,
     DATABASE_ARCHIVE_REFRESH_MS:ARCHIVE_REFRESH_MS,DATABASE_ARCHIVE_RETRY_MS:ARCHIVE_RETRY_MS,
-    fetch
+    DATABASE_ARCHIVE_EARLY_MS:ARCHIVE_EARLY_MS,
+    fetch:(...args)=>{now+=requestMs;return fetch(...args);}
   });
   vm.runInContext(extract('databaseArchiveHoldMs')+extract('refreshDatabaseArchiveTotal')+extract('renderDatabaseTotal'),c);
-  return {c,node,advance:ms=>{now+=ms;}};
+  const tick=()=>{ticked+=60*1000;now=ticked;return c.refreshDatabaseArchiveTotal();};
+  return {c,node,advance:ms=>{now+=ms;},tick};
 }
 
 const archiveResponse=(total,radnuc=0)=>({ok:true,json:async()=>({background_corpus:{available:true,total,by_kind:{radnuc_background:radnuc}}})});
@@ -218,7 +224,8 @@ test('an open page refreshes an independent archive addition after the freshness
   await c.refreshDatabaseArchiveTotal();
   const before=node.textContent;
   total+=17;
-  advance(ARCHIVE_REFRESH_MS-1);
+  // Half a minute early, for the minute tick nearest to the end (databaseArchiveHoldMs).
+  advance(ARCHIVE_REFRESH_MS-ARCHIVE_EARLY_MS-1);
   await c.refreshDatabaseArchiveTotal();
   assert.equal(node.textContent,before);
   assert.equal(calls,1,'recent stats reused');
@@ -235,14 +242,14 @@ test('an open tab asks for the archive total every 30 minutes, not on each minut
   const tick=/setInterval\(refreshVisibleArchive, ([^)]+)\);/.exec(html);
   assert.ok(tick,'the minute tick');
   assert.equal(vm.runInNewContext(tick[1]),60*1000,'the publication check and the clock still run every minute');
+  // Review, 29 Nov: each request takes time, and a hold counted in full from its end
+  // let the tick at 30 minutes pass: one request every 31 minutes.
   let calls=0;
-  const {c,advance}=archiveCounter(async()=>{calls++;return archiveResponse(8958,17);});
+  const {c,tick:minuteTick}=archiveCounter(async()=>{calls++;return archiveResponse(8958,17);},{requestMs:2000});
   await c.refreshDatabaseArchiveTotal();
-  for(let minute=1;minute<=120;minute++){
-    advance(60*1000);
-    await c.refreshDatabaseArchiveTotal();
-  }
+  for(let minute=1;minute<=120;minute++)await minuteTick();
   assert.equal(calls,5,'two hours: at load, then every half-hour');
+  assert.ok(ARCHIVE_EARLY_MS>0&&ARCHIVE_EARLY_MS<ARCHIVE_RETRY_MS[0],'every hold still holds');
 });
 
 test('initial stats failure is throttled and recovers, while later failure keeps the last good count',async()=>{
@@ -273,17 +280,18 @@ test('a failed archive count is asked again after 1, 2, 4, 8 and 16 minutes, the
   // Review, 29 Nov: a failure held like an answer, so one failed /database-stats (the
   // Worker's CPU limit, a 5xx, offline) left the total without the archived articles
   // for the whole half-hour, where it had been a minute.
+  // Each request takes 2 s. With requests that took no time, holds counted in full
+  // from the end of the request (2, 3, 5, 9, 17, then 31 minutes apart) passed too.
   let mode='offline',minute=0;
   const asked=[];
-  const {c,node,advance}=archiveCounter(async()=>{
+  const {c,node,advance,tick}=archiveCounter(async()=>{
     asked.push(minute);
     if(mode==='offline')throw new Error('offline');
     if(mode==='http-error')return {ok:false,status:503};
     if(mode==='unavailable')return {ok:true,json:async()=>({background_corpus:{available:false}})};
     return archiveResponse(8958,17);
-  });
-  // The page's minute tick, which makes the non-forced calls.
-  const ticks=async(count=1)=>{for(let i=0;i<count;i++){minute++;advance(60*1000);await c.refreshDatabaseArchiveTotal();}};
+  },{requestMs:2000});
+  const ticks=async(count=1)=>{for(let i=0;i<count;i++){minute++;await tick();}};
   const waits=()=>asked.slice(1).map((at,i)=>at-asked[i]);
   await c.refreshDatabaseArchiveTotal();
   assert.equal(node.textContent,(4388).toLocaleString('en-GB'),'the events alone meanwhile');

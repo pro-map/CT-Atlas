@@ -5841,6 +5841,8 @@ let databaseArchivePromise = null;
 const DATABASE_ARCHIVE_REFRESH_MS = 30 * 60 * 1000;
 // After a failed request, sooner (databaseArchiveHoldMs).
 const DATABASE_ARCHIVE_RETRY_MS = [1, 2, 4, 8, 16].map(minutes => minutes * 60 * 1000);
+// Each hold ends this much early, so the minute tick nearest to its end asks.
+const DATABASE_ARCHIVE_EARLY_MS = 30 * 1000;
 
 
 let selectedDays = 7;
@@ -12143,12 +12145,16 @@ function onDatabaseFiltersChanged() {
 // then 16 minutes, and from then on at the refresh's own 30; an answer ends the
 // backoff. Review, 29 Nov: a failure held like an answer, so one failed request
 // left the total without the archived articles for the whole half-hour.
-// There is no timer of its own: the minute tick asks. Each retry is due half a
-// minute early, so the tick nearest to it asks: the tick after a failed request
-// comes a minute after that request started, a little less after it failed.
+// There is no timer of its own: the minute tick asks. Every hold, the refresh's
+// own included, ends half a minute early (DATABASE_ARCHIVE_EARLY_MS), so the tick
+// nearest to its end asks: a hold counts from the end of the request, and the tick
+// 1 or 30 minutes after a request started comes a little less than that after it
+// ended. Review, 29 Nov: held in full, the 30-minute holds asked every 31 minutes,
+// after an answer as at the end of the backoff, and the retries would have waited
+// 2, 3, 5, 9 and 17 minutes.
 function databaseArchiveHoldMs() {
     const retry = databaseArchiveFailures > 0 ? DATABASE_ARCHIVE_RETRY_MS[databaseArchiveFailures - 1] : undefined;
-    return retry === undefined ? DATABASE_ARCHIVE_REFRESH_MS : retry - 30 * 1000;
+    return (retry === undefined ? DATABASE_ARCHIVE_REFRESH_MS : retry) - DATABASE_ARCHIVE_EARLY_MS;
 }
 
 // Refresh the archive independently of map data: daily background collection
