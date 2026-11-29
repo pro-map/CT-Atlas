@@ -18,22 +18,27 @@ const snapshot=(version,hash=version===before?'a':'b')=>({_publicationBytesHash:
 const target=(version,hash='a')=>({last_updated:version,collection_status_finalized_at:version,
     record_count:1,sha256_canonical_json:hash.repeat(64),sha256_bytes:hash.repeat(64)});
 function harness(){
-    let clock=1_000_000,publication=target(before),data=snapshot(after),loads=0,checks=0,applied=0,failure=false;
+    let clock=1_000_000,publication=target(before),data=snapshot(after),loads=0,checks=0,applied=0,badges=0,failure=false,uiVersion;
+    const archiveRefreshes=[];
+    const banner={hidden:true};
     const c=vm.createContext({Promise,Date:{now:()=>clock},console:{warn(){}},
-        document:{visibilityState:'visible'},window:{eventsDataSource:'events-map.json'},
+        refreshDatabaseArchiveTotal:(force=false)=>{archiveRefreshes.push(force);return Promise.resolve();},
+        document:{visibilityState:'visible',getElementById:id=>id==='uiUpdateBanner'?banner:null},window:{eventsDataSource:'events-map.json'},
+        mapUiVersion:'',mapUiLatestVersion:'',mapUiDismissedVersion:'',
         mapLoadFailed:false,mapRefreshFailures:0,mapRefreshRetryAt:0,mapRefreshFailedSignature:'',MAP_REFRESH_BACKOFF_MS:[300000,900000,3600000],
         mapDatabaseVersion:before,mapSnapshotStatusFinalizedAt:before,mapSnapshotBytesHash:'a'.repeat(64),mapInitialLoadComplete:true,
         allEvents:snapshot(before).events,recentContextEvents:[],mapPublicationSignature:'',
         mapPublicationCheckedAt:0,mapPublicationPromise:null,MAP_PUBLICATION_POLL_MS:60000,chronologySelectedKeys:new Set(),
+        mapPopupOpen:false,mapSpiderfied:false,mapPublicationPending:null,
         fetch:async(url,options)=>{checks++;assert.equal(url,'publication-manifest.json');assert.equal(options.cache,'no-store');
             if(failure)throw new Error('network unavailable');
-            return {ok:true,json:async()=>({files:{'events-map.json':publication}})};},
-        loadMapDatabase:async()=>{loads++;return data;},renderCollectionStatus(){},
+            return {ok:true,json:async()=>({files:{'events-map.json':publication},...(uiVersion===undefined?{}:{ui_version:uiVersion})})};},
+        loadMapDatabase:async()=>{loads++;return data;},renderCollectionStatus(){},renderDataStateBadge(){badges++;},
         applyMapDatabase:next=>{applied++;c.mapDatabaseVersion=next.last_updated;c.mapSnapshotStatusFinalizedAt=next.collection_status.finalized_at;c.mapSnapshotBytesHash=next._publicationBytesHash;c.allEvents=next.events;}
     });
-    vm.runInContext(extract('mapPublicationMatches')+extract('deferMapRefresh')+extract('clearMapRefreshBackoff')+extract('refreshMapPublication'),c);
-    return {c,advance(minutes=1){clock+=minutes*60000;},publish(value){publication=value;},dataset(value){data=value;},fail(value){failure=value;},
-        counts:()=>({loads,checks,applied})};
+    vm.runInContext(['mapPublicationMatches','deferMapRefresh','clearMapRefreshBackoff','applyPendingMapPublication','noteUiVersion','readOwnUiVersion','dismissUiUpdateBanner','refreshMapPublication'].map(extract).join('\n'),c);
+    return {c,banner,advance(minutes=1){clock+=minutes*60000;},publish(value){publication=value;},dataset(value){data=value;},fail(value){failure=value;},
+        ui(value){uiVersion=value;},counts:()=>({loads,checks,applied}),badges:()=>badges,archiveRefreshes};
 }
 test('unchanged publication polls a tiny manifest without downloading the map again',async()=>{
     const h=harness();await h.c.refreshMapPublication();
@@ -46,6 +51,80 @@ test('a new publication refreshes the loaded map exactly once',async()=>{
     await Promise.all([h.c.refreshMapPublication(),h.c.refreshMapPublication()]);
     assert.deepEqual(h.counts(),{loads:1,checks:2,applied:1});assert.equal(h.c.mapDatabaseVersion,after);
     h.advance();await h.c.refreshMapPublication();assert.equal(h.counts().loads,1);
+});
+test('a new publication asks for the archive total at once; an unchanged or unusable one does not',async()=>{
+    // The total is otherwise asked every 30 minutes, and the map run behind a publication changes it.
+    const h=harness();await h.c.refreshMapPublication();
+    h.advance();await h.c.refreshMapPublication();
+    assert.deepEqual(h.archiveRefreshes,[],'nothing new published');
+    h.publish(target(after,'b'));h.dataset(snapshot(before));h.advance();
+    await h.c.refreshMapPublication();
+    assert.deepEqual(h.archiveRefreshes,[],'a download that does not match the manifest is not applied');
+    h.dataset(snapshot(after));h.advance(5);
+    await h.c.refreshMapPublication();
+    assert.equal(h.counts().applied,1);
+    assert.deepEqual(h.archiveRefreshes,[true]);
+    h.advance();await h.c.refreshMapPublication();
+    assert.deepEqual(h.archiveRefreshes,[true],'once per publication');
+});
+test('a publication waits while a popup is read or a stack is spiderfied, then shows once, from one download',async()=>{
+    // Reproduced on the 27 Nov map: applying a publication closed the popup being
+    // read and folded the spiderfied stack, as an event ageing out once did.
+    for(const reading of ['mapPopupOpen','mapSpiderfied']){
+        const h=harness();await h.c.refreshMapPublication();
+        h.c[reading]=true;h.publish(target(after,'b'));h.advance();
+        await h.c.refreshMapPublication();
+        assert.deepEqual(h.counts(),{loads:1,checks:2,applied:0},reading);
+        assert.equal(h.c.mapDatabaseVersion,before,'the map keeps the snapshot being read');
+        assert.deepEqual(h.archiveRefreshes,[]);
+        h.advance();await h.c.refreshMapPublication();
+        assert.deepEqual(h.counts(),{loads:1,checks:3,applied:0},'no download every minute while it waits');
+        h.c[reading]=false;
+        assert.equal(h.c.applyPendingMapPublication(),true);
+        assert.equal(h.counts().applied,1);
+        assert.equal(h.c.mapDatabaseVersion,after);
+        assert.deepEqual(h.archiveRefreshes,[true]);
+        assert.equal(h.c.applyPendingMapPublication(),false,'shown once');
+    }
+});
+test('a publication held for a popup reaches the badge at once; one shown at once redraws it anyway',async()=>{
+    // Review, 28 Nov: until the next minute tick, the badge named the run behind a
+    // waiting publication as missing (renderDataStateBadge counts mapPublicationPending).
+    const h=harness();await h.c.refreshMapPublication();
+    h.c.mapPopupOpen=true;h.publish(target(after,'b'));h.advance();
+    await h.c.refreshMapPublication();
+    assert.equal(h.c.mapPublicationPending.last_updated,after);
+    assert.equal(h.badges(),1);
+    const shown=harness();await shown.c.refreshMapPublication();
+    shown.publish(target(after,'b'));shown.advance();
+    await shown.c.refreshMapPublication();
+    assert.equal(shown.counts().applied,1);
+    assert.equal(shown.badges(),0,'applyMapDatabase redraws the dashboard, the badge with it');
+});
+test('a publication that waited behind an export selection is shown by the first poll after it',async()=>{
+    const h=harness();await h.c.refreshMapPublication();
+    h.c.mapPopupOpen=true;h.publish(target(after,'b'));h.advance();
+    await h.c.refreshMapPublication();
+    h.c.chronologySelectedKeys.add('selected-record');h.c.mapPopupOpen=false;
+    assert.equal(h.c.applyPendingMapPublication(),false,'the selection keeps its snapshot');
+    h.advance();await h.c.refreshMapPublication();
+    assert.equal(h.counts().applied,0);
+    h.c.chronologySelectedKeys.clear();await h.c.refreshMapPublication();
+    assert.equal(h.counts().applied,1);
+    assert.equal(h.counts().loads,1,'from the download made while the popup was open');
+    assert.equal(h.c.mapDatabaseVersion,after);
+});
+test('a later publication replaces the one waiting: one redraw, of the latest',async()=>{
+    const h=harness();await h.c.refreshMapPublication();
+    h.c.mapPopupOpen=true;h.publish(target(after,'b'));h.advance();
+    await h.c.refreshMapPublication();
+    const later='2026-11-02T18:00:00Z';
+    h.publish(target(later,'c'));h.dataset(snapshot(later,'c'));h.advance();
+    await h.c.refreshMapPublication();
+    assert.equal(h.counts().loads,2);
+    h.c.mapPopupOpen=false;h.c.applyPendingMapPublication();
+    assert.equal(h.counts().applied,1);
+    assert.equal(h.c.mapDatabaseVersion,later);
 });
 test('out-of-sync and failed publications preserve the previous data and retry later',async()=>{
     const h=harness();await h.c.refreshMapPublication();h.publish(target(after,'b'));h.dataset(snapshot(before));h.advance();
@@ -121,6 +200,57 @@ test('a failed first load is retried by the minute poll, then with the backoff',
     h.advance(4);await h.c.refreshMapPublication();assert.equal(starts,2);
     assert.equal(h.counts().checks,0,'nothing on screen: the manifest cannot help');
 });
+// Audit, 27 Nov: a tab open all day kept its old page code after each UI deploy, and
+// imported newer modules beside it, with nothing to say so.
+test('a new UI version in the manifest shows the reload banner; the page\'s own version, or none, shows nothing',async()=>{
+    const h=harness();await h.c.refreshMapPublication();
+    assert.equal(h.banner.hidden,true,'a manifest without ui_version changes nothing');
+    h.ui('a1');h.advance();await h.c.refreshMapPublication();
+    assert.equal(h.banner.hidden,true,'the first version seen is the page\'s own');
+    h.advance();await h.c.refreshMapPublication();
+    assert.equal(h.banner.hidden,true,'a data-only deploy keeps it');
+    h.ui('b2');h.advance();await h.c.refreshMapPublication();
+    assert.equal(h.banner.hidden,false);
+    assert.deepEqual(h.counts(),{loads:0,checks:4,applied:0},'the manifest poll alone: no map download, no redraw');
+    h.ui('a1');h.advance();await h.c.refreshMapPublication();
+    assert.equal(h.banner.hidden,true,'back to the code the page runs');
+});
+test('a hidden banner stays hidden for that version, and a later one shows it again',async()=>{
+    const h=harness();h.ui('a1');await h.c.refreshMapPublication();
+    h.ui('b2');h.advance();await h.c.refreshMapPublication();
+    assert.equal(h.banner.hidden,false);
+    h.c.dismissUiUpdateBanner();
+    assert.equal(h.banner.hidden,true);
+    h.advance();await h.c.refreshMapPublication();
+    assert.equal(h.banner.hidden,true,'not again at the next poll');
+    h.ui('c3');h.advance();await h.c.refreshMapPublication();
+    assert.equal(h.banner.hidden,false);
+});
+test('a tab opened in the background takes its own UI version at load, not at its first visible poll',async()=>{
+    // Review, 28 Nov: polls skip hidden tabs, so a tab opened behind the hub and first
+    // looked at after a UI deploy took the new version for its own and never said so.
+    const h=harness();h.ui('a1');h.c.document.visibilityState='hidden';
+    await h.c.readOwnUiVersion();
+    assert.equal(h.c.mapUiVersion,'a1');
+    assert.equal(h.banner.hidden,true);
+    h.ui('b2');h.advance(120);
+    await h.c.refreshMapPublication();
+    assert.equal(h.counts().checks,1,'the hidden tab does not poll');
+    h.c.document.visibilityState='visible';
+    await h.c.refreshMapPublication();
+    assert.equal(h.banner.hidden,false,'it runs a1 while b2 is published');
+    h.ui('c3');await h.c.readOwnUiVersion();
+    assert.equal(h.c.mapUiVersion,'a1','read once: a later answer is no longer the page\'s own');
+    const failed=harness();failed.fail(true);
+    await failed.c.readOwnUiVersion();
+    assert.equal(failed.c.mapUiVersion,'','an unreachable manifest leaves it to the first poll');
+    assert.match(html,/if \(mapRouteActive\(\)\) \{\s*readOwnUiVersion\(\);/,'on the map route only, at load');
+});
+test('the page never reloads by itself: only the banner\'s button does',()=>{
+    assert.doesNotMatch(['noteUiVersion','dismissUiUpdateBanner','refreshMapPublication','applyMapDatabase','applyPendingMapPublication'].map(extract).join('\n'),/reload\(/);
+    assert.match(html,/getElementById\("uiUpdateReload"\)\?\.addEventListener\("click", \(\) => window\.location\.reload\(\)\);/);
+    assert.match(html,/<div id="uiUpdateBanner" role="status" hidden>/);
+});
 test('the loader hashes the original UTF-8 bytes without changing returned JSON fields',async()=>{
     const crypto=require('node:crypto');const text=JSON.stringify(snapshot(before));
     const c=vm.createContext({crypto:crypto.webcrypto,TextDecoder,Uint8Array});
@@ -131,7 +261,7 @@ test('the loader hashes the original UTF-8 bytes without changing returned JSON 
     assert.deepEqual(JSON.parse(JSON.stringify(data)),expected);
 });
 test('the existing visible-page refresh checks publications without navigation or filter resets',()=>{
-    assert.match(html,/refreshDatabaseArchiveTotal\(\);\s*refreshMapPublication\(\);\s*refreshVisibleDatabaseBackground\(\);/);
+    assert.match(html,/refreshDatabaseArchiveTotal\(\);\s*refreshMapPublication\(\);\s*refreshTimeSensitiveDashboard\(\);/);
     assert.doesNotMatch(extract('applyMapDatabase'),/selectedDays\s*=|mapCategoryScope\s*=|location\.reload|fitBounds|setView/);
     assert.match(extract('loadEventsDatabase'),/"events\.json", \{ cache: "no-cache", signal \}/);
 });

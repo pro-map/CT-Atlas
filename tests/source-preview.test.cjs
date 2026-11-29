@@ -58,7 +58,7 @@ test("frontend contains authenticated hub and source visual surfaces",()=>{
   const deep=fs.readFileSync("deep-search.js","utf8");
   const pdf=fs.readFileSync("pdf-export.js","utf8");
   const main=fs.readFileSync("main.html","utf8");
-  assert.ok(index.includes('window.location.href = "main.html"'));
+  assert.ok(index.includes('window.location.replace("main.html")'));
   assert.ok(index.includes('id="mainHubButton"'));
   assert.ok(main.includes("Intelligence Map"));
   assert.ok(main.includes("Crypto Intelligence"));

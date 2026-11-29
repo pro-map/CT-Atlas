@@ -135,6 +135,62 @@ test("a total failure is visible in the header, with a Retry that works",async()
   assert.equal(vm.runInContext("mapLoadFailed",h.c),false);
 });
 
+// The page's code from start to the end of its first {} block.
+function block(start){
+  assert.ok(start>=0,"code not found");
+  let depth=0,i=html.indexOf("{",start);
+  for(;i<html.length;i++){
+    if(html[i]==="{")depth++;
+    else if(html[i]==="}"&&--depth===0)break;
+  }
+  return html.slice(start,i+1);
+}
+
+// Audit, 27 Nov: the login screen and the bare domain loaded the map behind the access
+// screen (5.7 MB, its hash and parse, 32 tiles) and asked the Worker for the archive
+// total, for visitors on their way to the hub.
+function boot(route){
+  const loads=[];
+  let layers=0;
+  const tiles=["base","labels"];
+  const handlers={};
+  const c=vm.createContext({
+    window:{ctAtlasRoute:route,addEventListener:type=>loads.push("window "+type)},
+    L:{tileLayer:()=>{const name=tiles[layers++];return {addTo(){loads.push(name+" tiles");return this;}};}},
+    map:{},TILE_LOAD_TUNING:{},startMapLoad:()=>loads.push("map file"),readOwnUiVersion:()=>loads.push("publication manifest"),
+    setInterval:(callback,ms)=>loads.push("every "+ms/1000+" s"),
+    // keydown: the event card's Escape, which loads nothing.
+    document:{getElementById:()=>null,addEventListener:(type,handler)=>{
+      if(type==="DOMContentLoaded")handlers.ready=handler;else if(type!=="keydown")loads.push("document "+type);}},
+    populateReportRegions(){},updateReportScopeSummary(){},updateReportComparisonAvailability(){}});
+  const tileStart=html.indexOf("const englishBaseLayer =");
+  const tileGuard=html.indexOf("if (mapRouteActive()) {",tileStart);
+  assert.ok(tileGuard>tileStart,"the tiles wait for the route");
+  const startUp=html.match(/^if \(mapRouteActive\(\)\) startMapLoad\(\);/m);
+  assert.ok(startUp,"the start-up load waits for the route");
+  const ready=html.lastIndexOf('document.addEventListener("DOMContentLoaded", () => {',html.indexOf("const refreshVisibleArchive = () => {"));
+  vm.runInContext(extract("mapRouteActive")+html.slice(tileStart,tileGuard)+block(tileGuard)+"\n"+startUp[0]+"\n"+block(ready)+");",c);
+  handlers.ready();
+  return loads;
+}
+
+test("the login screen and the bare domain load no map file, no tiles and no minute refresh",()=>{
+  assert.deepEqual(boot("login"),[]);
+  assert.deepEqual(boot("hub"),[],"the page is leaving for the hub");
+  assert.deepEqual(boot("map"),["base tiles","labels tiles","map file","publication manifest","document visibilitychange","window focus","every 60 s"],
+    "signed in or not, the map route loads as before, and reads its own UI version once");
+});
+
+test("a map without tiles still has a maximum zoom, so the marker clusters can be added",()=>{
+  // Seen in Chrome on the login route: without the tiles' maximum, markercluster
+  // threw "Map has no maxZoom specified" and stopped the rest of the page's script.
+  const call=block(html.indexOf("const map = L.map("));
+  const options=vm.runInNewContext("("+call.slice(call.indexOf("{"))+")");
+  const tiles=[...html.slice(html.indexOf("const englishBaseLayer ="),html.indexOf("if (mapRouteActive()) {")).matchAll(/maxZoom:\s*(\d+)/g)].map(match=>Number(match[1]));
+  assert.deepEqual(tiles,[16,16]);
+  assert.equal(options.maxZoom,16);
+});
+
 test("two clicks on Retry share one attempt",async()=>{
   let loads=0,finish;
   const h=pageHarness(()=>{loads++;return new Promise(resolve=>{finish=resolve;});});
