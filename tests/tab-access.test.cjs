@@ -87,8 +87,9 @@ function mapLoginScript(){
  return script;
 }
 
-function fakePage(tab,{session=null,login=false}={}){
- const store=new Map(),elements=new Map(),requests=[],timers=[];
+// route: window.ctAtlasRoute, which index.html sets first thing in its <head>.
+function fakePage(tab,{session=null,login=false,route=tab==='map'?'map':undefined}={}){
+ const store=new Map(),elements=new Map(),requests=[],timers=[],navigations=[];
  let now=0,order=0,logins=0;
  const element=id=>{
   if(!elements.has(id)){
@@ -99,7 +100,8 @@ function fakePage(tab,{session=null,login=false}={}){
   return elements.get(id);
  };
  const classes=new Set(['locked']);
- const window={ctAtlasRoute:tab==='map'?'map':undefined,dispatchEvent(){},location:{replace(url){throw new Error('left for '+url);}}};
+ // location.replace() only notes the next page: this one stays until that page is there.
+ const window={ctAtlasRoute:route,dispatchEvent(){},location:{replace(url){navigations.push(url);}}};
  const c=vm.createContext({window,
   document:{readyState:'interactive',addEventListener(){},getElementById:element,
    body:{dataset:{ctTab:tab},classList:{add:name=>classes.add(name),remove:name=>classes.delete(name),contains:name=>classes.has(name)}}},
@@ -123,7 +125,7 @@ function fakePage(tab,{session=null,login=false}={}){
  const settle=()=>new Promise(resolve=>setImmediate(resolve));
  const click=async id=>{for(const listener of element(id).listeners.click||[])await listener();await settle();};
  return {
-  window,
+  window,navigations,
   records:()=>requests.filter(request=>request.path==='/usage-record').map(request=>({token:request.options.headers['X-Session-Token'],body:JSON.parse(request.options.body)})),
   error:()=>element('access-error').textContent,
   locked:()=>classes.has('locked'),
@@ -201,6 +203,23 @@ test('a map reopened with its session records once, at load',async()=>{
  await page.advance(60*1000);
  assert.equal(page.locked(),false);
  assert.deepEqual(page.records(),[{token:'token-0',body:{username:'group-i-1',action:'tab_access',tab:'map'}}]);
+});
+
+// Review, 29 Nov: index.html is also the login page (signed out, no ?workspace=map) and
+// the bare domain's way to the hub (signed in), with data-ct-tab="map" on every route.
+// A sign-in on the login page stores the session and leaves for the hub: until main.html
+// took over, the load's wait for a session found that session and counted a map nobody
+// opened. The map the hub then opens counts on its own page (the test above).
+test('the login page and the way to the hub count no map',async()=>{
+ const login=fakePage('map',{login:true,route:'login'});
+ await login.advance(5*1000);
+ await login.signIn('group-i-1');
+ assert.deepEqual(login.navigations,['main.html'],'on to the hub');
+ await login.advance(60*1000);// however long main.html takes to come
+ assert.deepEqual(login.records(),[],'the login page');
+ const hub=fakePage('map',{login:true,route:'hub',session:{token:'token-0',username:'group-i-1'}});
+ await hub.advance(60*1000);
+ assert.deepEqual(hub.records(),[],'signed in without ?workspace=map: on the way to the hub');
 });
 
 test('the crypto page still records once, at load',async()=>{
