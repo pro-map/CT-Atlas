@@ -18,7 +18,7 @@ const html=read('index.html');
 const used=names=>new RegExp(`(?<![\\w$])(?<!(?<!\\.)\\.)(?:${names.join('|')})(?![\\w$])`);
 const MAP_EVENTS=['allEvents','recentContextEvents'];
 // They hand the map's events out: a function calling one handles them too.
-const HANDED_OUT=['filteredAllEvents','filteredMappedEvents','mapScopeEvents','mapScopeCandidates','visibleEventsForPeriod'];
+const HANDED_OUT=['filteredAllEvents','filteredMappedEvents','mapScopeEvents','mapScopeCandidates'];
 // Where the walk stops: the map's events never go further. Each reason is a test below.
 const STOPS={
   queryDatabase:'lists rows of events-lite.json (databaseResults)',
