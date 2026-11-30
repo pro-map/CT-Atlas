@@ -12,12 +12,11 @@ normalizeUsername,
 isAllowedUser,
 sha256,
 gateCall,
-fetchEventsDatabase,
 citationMetrics,
 callGemini,
 COVERAGE_NOTE
 } from "./shared.js";
-import { reportSelection, acceptReportSelection } from "./report-selection.js";
+import { acceptReportSelection } from "./report-selection.js";
 import { handleDeepSearch, DEEP_SEARCH_VERSION } from "./deep-search.js";
 import { handleFeedback, FEEDBACK_VERSION } from "./feedback.js";
 import { handleCrypto, CRYPTO_VERSION } from "./crypto.js";
@@ -35,15 +34,6 @@ import { handleSourceImage, SOURCE_PREVIEW_VERSION } from "./source-preview.js";
 import { handleReportIllustration, illustrationCandidates, REPORT_ILLUSTRATION_VERSION } from "./report-illustration.js";
 import { fetchBackgroundContext, corpusStats } from "./background-corpus.js";
 import { handleDatabaseEvents } from "./database-query.js";
-
-// Unused: /report answers 409 to a page that sends no selection. It stays, with its imports of
-// fetchEventsDatabase and reportSelection, only while tests/events-lite.test.cjs expects this file
-// to read the database through fetchEventsDatabase: delete it, both imports and that expectation
-// together.
-async function selectionFromDatabase(env, params, now) {
-const eventsDatabase = await fetchEventsDatabase(env);
-return eventsDatabase.ok ? reportSelection(eventsDatabase.db, params, now) : null;
-}
 
 // All a report takes from the database: its cached answer or, failing that, the selection the
 // page built (report-selection.js) from the events database it loaded. The Worker never parses

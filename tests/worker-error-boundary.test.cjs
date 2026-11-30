@@ -1,6 +1,6 @@
 // The report Worker's entry (cloudflare-worker/index.js) and what sits around it: the answer to a
-// failing gate, the dispatcher flag in /health, a page too old for /report, and the Crypto page's
-// session check. Every account, password and token here is invented.
+// failing gate, the dispatcher flag in /health, a page too old for /report or /database-events,
+// and the Crypto page's session check. Every account, password and token here is invented.
 const {test}=require("node:test");
 const assert=require("node:assert/strict");
 const crypto=require("node:crypto");
@@ -140,6 +140,48 @@ test("a report request without a selection is told to reload CT Atlas, before it
   assert.equal(unreadable.response.status,400,"a selection that cannot be read is a different answer");
   assert.ok(unreadable.calls.includes("/acquire")&&unreadable.calls.includes("/release"));
   assert.deepEqual(unreadable.reads,[]);
+});
+
+// Since 16 Nov 2026 the page builds the Database list itself and asks the Worker only for the
+// RadNuc background articles (background_only). A page from before asked for the whole list, which
+// took parsing the database: 300-600 ms of CPU on a plan that allows 10 ms a request.
+async function databaseRequest(body){
+  const {default:app}=await entry;
+  const calls=[],reads=[];
+  let queries=0;
+  const gate={idFromName:name=>name,get:()=>({fetch:async url=>{
+    calls.push(new URL(url).pathname);
+    return Response.json({ok:true,username:"analyst"});
+  }})};
+  const env={ALLOWED_ORIGIN:ORIGIN,AUTH_USERS_JSON:ROSTER,REPORT_GATE:gate,
+    EVENTS_URL:"https://ct-atlas.com/events.json",EVENTS_LITE_URL:"https://ct-atlas.com/events-lite.json",
+    BACKGROUND_DB:{prepare:()=>{queries++;throw new Error("D1 unavailable in this test");}}};
+  const realFetch=globalThis.fetch;
+  globalThis.fetch=async url=>{reads.push(String(url));throw new TypeError("no network in this test");};
+  try{
+    const response=await app.fetch(request("POST","/database-events",{user_id:"analyst",topic:"ALL",...body}),env,ctx);
+    return {response,calls,reads,queries};
+  }finally{globalThis.fetch=realFetch;}
+}
+
+test("a Database list request without background_only is told to reload CT Atlas, and nothing is read",async()=>{
+  for(const body of [{},{period_days:180,min_database_version:"2026-11-30T06:17:00Z"},{background_only:false},{background_only:"true"}]){
+    const {response,calls,reads,queries}=await databaseRequest(body);
+    assert.equal(response.status,409,JSON.stringify(body));
+    assert.equal(response.headers.get("Access-Control-Allow-Origin"),ORIGIN);
+    assert.deepEqual(await response.json(),{error:"Reload CT Atlas"});
+    assert.deepEqual(calls,["/session-get"],"only the session is checked");
+    assert.deepEqual(reads,[],"the events database is never downloaded");
+    assert.equal(queries,0,"and the archive is not queried");
+  }
+  // The request the page sends still gets the archive's answer, and nothing else.
+  const page=await databaseRequest({period_days:1,background_only:true});
+  assert.equal(page.response.status,200);
+  const answer=await page.response.json();
+  assert.deepEqual(Object.keys(answer).sort(),["background_articles","version"]);
+  assert.equal(answer.background_articles.reason,"unavailable","the archive failed in this test");
+  assert.equal(page.queries,1);
+  assert.deepEqual(page.reads,[]);
 });
 
 // ---------------------------------------------------------------- the Crypto page's session check

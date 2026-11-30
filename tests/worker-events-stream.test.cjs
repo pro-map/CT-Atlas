@@ -10,10 +10,10 @@ const {pathToFileURL}=require('node:url');
 // The Worker parses the events database from its byte stream, one event at a time, because
 // response.json() held the whole text beside the parsed records: with the text on the V8
 // heap, 144 MB for a 42.8 MB file against a 128 MB limit shared by concurrent requests, and
-// already 144 MB for the full events.json it falls back to. The Database list goes out the same
-// way, a batch of rows at a time, and reports let the records go before they wait on the model.
-// These tests hold the reader to what JSON.parse returns on the real files, the list to the
-// bytes of one JSON.stringify, and all of them to their memory at plateau size.
+// already 144 MB for the full events.json it falls back to. The page now runs that reader
+// (database-query.js passes it on), and no Worker route reads the database any more.
+// These tests hold the reader to what JSON.parse returns on the real files and to its memory
+// at plateau size, and the list the page builds to the bytes of the Worker's own answer.
 
 const source=fs.readFileSync('cloudflare-worker/shared.js','utf8').replace(/export /g,'');
 // Results and errors are built inside the vm realm: compare plain data, and errors by name.
@@ -197,8 +197,8 @@ test('a body that turns out malformed is cancelled, not left open for the rest o
 
 const strip=text=>text.replace(/^import[\s\S]*?from "\.\/[^"]+";\s*/gm,'').replace(/export\s*\{[\s\S]*?\};?\s*$/,'').replace(/^export /gm,'');
 
-// The handler as it was when it built the whole answer at once, kept as the reference for every
-// byte the stream sends.
+// The Worker's handler as it was when it built the whole answer at once, kept as the reference
+// for every byte of the list the page now builds.
 const EAGER_LIST=String.raw`
 async function eagerList(body,db,env,now){
  const all=db.events;
@@ -227,7 +227,9 @@ async function eagerList(body,db,env,now){
 }
 `;
 
-function listWorker(db,{cap}={}){
+// database-query.js as the page runs it (index.html, fetchDatabaseAnswer): the background
+// articles, from the Worker in the RadNuc scope, then the list built around them.
+function listPage(db,{cap}={}){
  const now=db.last_updated;
  class FixedDate extends Date{
   constructor(...args){super(...(args.length?args:[now]));}
@@ -239,12 +241,14 @@ function listWorker(db,{cap}={}){
  if(cap)text=text.replace(/const MAX_DATABASE_RESULTS = \d+;/,`const MAX_DATABASE_RESULTS = ${cap};`);
  const names=text.match(/^import\s*\{([\s\S]*?)\}\s*from\s*"\.\/shared.js"/m)[1].split(',').map(name=>name.trim()).filter(Boolean);
  const imported=Object.fromEntries(names.map(name=>[name,vm.runInContext(name,shared)]));
- const context=vm.createContext({...imported,Date:FixedDate,Intl,console,isAllowedUser:()=>true,
-  gateCall:async()=>({ok:true,json:async()=>({username:'group-p-1'})}),
-  fetchEventsDatabase:async()=>({ok:true,db})});
+ const context=vm.createContext({...imported,Date:FixedDate,Intl,console});
  vm.runInContext(strip(text)+EAGER_LIST,context);
- const request=body=>({json:async()=>({user_id:'group-p-1',...body}),headers:new Headers({'X-Session-Token':'s'})});
- return {context,now:new FixedDate(),list:(body,env)=>context.handleDatabaseEvents(request(body),env)};
+ const list=async(body,env)=>{
+  const at=new FixedDate();
+  const background=await context.fetchRadnucBackground(env,context.parseDatabaseFilters(body),at);
+  return JSON.stringify(context.databaseAnswer(db,body,at,background));
+ };
+ return {context,now:new FixedDate(),list};
 }
 
 function fakeBackground(rows,failure=false){
@@ -254,9 +258,8 @@ function fakeBackground(rows,failure=false){
  })})};
 }
 
-test('the list streams the same bytes, status and headers as one JSON.stringify of the whole answer',async()=>{
+test('the page builds the same bytes as one JSON.stringify of the whole answer the Worker built',async()=>{
  const db=JSON.parse(liteBytes.toString('utf8'));
- const env={ALLOWED_ORIGIN:'https://x.test'};
  const country=db.events.find(event=>event.country).country;
  const articles=Array.from({length:700},(_,index)=>({title:`Guidance é中😀 "${index}"`,summary:'Technical guide',source:'IAEA',
   url:index%5?`https://example.test/${index}`:'javascript:alert(1)',
@@ -275,53 +278,13 @@ test('the list streams the same bytes, status and headers as one JSON.stringify 
   ['a failing archive',{period_days:30},fakeBackground([],true)],
   ['a cut list',{period_days:180},fakeBackground(articles),300]
  ]){
-  const {context,now,list}=listWorker(db,{cap});
-  const full={...env,...(background?{BACKGROUND_DB:background}:{})};
-  const expected=Buffer.from(await context.eagerList(body,db,full,now));
-  const response=await list(body,full);
-  const got=Buffer.from(await response.arrayBuffer());
-  assert.equal(response.status,200,label);
-  assert.deepEqual([...response.headers],[...context.jsonResponse({},200,full).headers],label);
+  const {context,now,list}=listPage(db,{cap});
+  const env=background?{BACKGROUND_DB:background}:{};
+  const expected=await context.eagerList(body,db,env,now);
+  const got=await list(body,env);
   assert.equal(got.length,expected.length,label);
-  assert.ok(got.equals(expected),label);
-  assert.ok(got.indexOf('"database_total":')<400,label);
+  assert.ok(got===expected,label);
  }
-});
-
-test('a batch that fails midway leaves a body that never parses, so it cannot pass for a shorter list',async()=>{
- const db=JSON.parse(liteBytes.toString('utf8'));
- const {context,list}=listWorker(db);
- vm.runInContext("const realRow=databaseEventRow;databaseEventRow=(event,index)=>{if(index===1000)throw new Error('row failed');return realRow(event,index);};",context);
- const response=await list({period_days:180},{});
- assert.equal(response.status,200,'the status went out with the first batch');
- const reader=response.body.getReader();
- const received=[];
- // How the read ends is the engine's: Node rejects it, workerd ends the body as if it were whole.
- // Only the parse is the same on both, so only the parse is held here.
- try{for(;;){const {value,done}=await reader.read();if(done)break;received.push(value);}}catch{}
- const partial=Buffer.concat(received);
- assert.ok(partial.length>1000,'the batches before it were sent');
- assert.throws(()=>JSON.parse(partial.toString('utf8')),SyntaxError);
-});
-
-test('a client that stops reading stops the list: rows are built only as they are read',async()=>{
- const db=JSON.parse(liteBytes.toString('utf8'));
- const {context,list}=listWorker(db);
- vm.runInContext('globalThis.rowsBuilt=0;const realRow=databaseEventRow;databaseEventRow=(event,index)=>{rowsBuilt++;return realRow(event,index);};',context);
- const batch=vm.runInContext('ROW_BATCH',context);
- assert.ok(db.events.length>10*batch,'the list must be far longer than what may run ahead');
- const reader=(await list({},{})).body.getReader();
- const afterPause=async()=>{
-  for(let tick=0;tick<20;tick++)await new Promise(resolve=>setImmediate(resolve));
-  return vm.runInContext('rowsBuilt',context);
- };
- await reader.read();
- const paused=await afterPause();
- assert.ok(paused<=2*batch,`${paused} rows built after one read`);
- await reader.read();
- const resumed=await afterPause();
- assert.ok(resumed>paused&&resumed<=3*batch,`${resumed} rows built after two reads`);
- await reader.cancel();
 });
 
 // ---------------------------------------------------------------- the report route
@@ -427,23 +390,17 @@ const PLATEAU_EVENTS=21700;
 // nothing exact about the Worker's own 128 MB.
 // The read: one parsed copy is 62 MB, a second one held through a refresh makes 114.
 const READ_BUDGET_MB=88;
-// The list: 68 MB, the records plus their selection. Building every row first makes 95, a clone
-// of the body in the route 89, and buffering it there 162.
-const LIST_BUDGET_MB=80;
 // The fallback: 98 MB with every field but related_articles, 160 with that field.
 const FALLBACK_BUDGET_MB=128;
-// Largest batch sent, and largest text built: a whole answer is 40 MB.
-const LIST_PIECE_LIMIT=2e6;
 
 const MEMORY_CHILD=String.raw`
-const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
-const {pathToFileURL}=require('node:url');
+const fs=require('node:fs'),vm=require('node:vm');
 const [,file,mode]=process.argv;
 const stages=[];
-function measure(stage,sent=0){
+function measure(stage){
  global.gc();global.gc();
  const {heapUsed,arrayBuffers,external}=process.memoryUsage();
- stages.push({stage,sent,mb:(heapUsed+arrayBuffers+external)/1048576});
+ stages.push({stage,mb:(heapUsed+arrayBuffers+external)/1048576});
 }
 function fileBody(){
  const fd=fs.openSync(file,'r');
@@ -461,34 +418,6 @@ vm.runInContext(strip(fs.readFileSync('cloudflare-worker/shared.js','utf8')),sha
 // The end of a parse is when a copy held from before would sit beside the new one.
 vm.runInContext('const realParse=parseEventsStream;let parses=0;parseEventsStream=async body=>{const parsed=await realParse(body);measure("end of parse "+(++parses));return parsed;};',shared);
 const env={EVENTS_URL:'https://x.test/events.json',EVENTS_LITE_URL:'https://x.test/events-lite.json',ALLOWED_ORIGIN:'https://x.test'};
-// The list goes through the real route: anything there that buffers or clones the body counts.
-async function list(){
- globalThis.fetch=fetchFile;
- const realStringify=JSON.stringify;
- let largestText=0;
- JSON.stringify=function(...args){const text=realStringify.apply(this,args);largestText=Math.max(largestText,text?.length||0);return text;};
- // Making the streamed Response is the handler's last act: its selection is still in the frame.
- const RealResponse=Response;
- globalThis.Response=class extends RealResponse{constructor(body,init){if(body instanceof ReadableStream)measure('selected');super(body,init);}};
- const gate={fetch:async url=>Response.json(new URL(url).pathname==='/session-get'?{username:'analyst'}:{ok:true})};
- const {default:worker}=await import(pathToFileURL(path.resolve('cloudflare-worker/index.js')).href);
- const response=await worker.fetch(new Request('https://x.test/database-events',{method:'POST',headers:{'X-Session-Token':'s'},body:JSON.stringify({user_id:'analyst',period_days:180})}),
-  {...env,AUTH_USERS_JSON:JSON.stringify({analyst:'a'.repeat(64)}),REPORT_GATE:{idFromName:()=>'global',get:()=>gate}},{waitUntil(){}});
- if(response.status!==200)throw new Error('status '+response.status);
- measure('route returned');
- const reader=response.body.getReader();
- let head='',sent=0,batches=0,largestChunk=0;
- for(;;){
-  const {value,done}=await reader.read();
-  if(done)break;
-  if(!head)head=Buffer.from(value.subarray(0,800)).toString();
-  sent+=value.length;
-  largestChunk=Math.max(largestChunk,value.length);
-  if(++batches%8===0)measure('sent',sent);
- }
- measure('all sent',sent);
- return {count:Number(head.match(/"database_total":(\d+)/)[1]),sent,largestChunk,largestText};
-}
 async function read(){
  const fetchEventsDatabase=vm.runInContext('fetchEventsDatabase',shared);
  // A version newer than the file makes load() read it a second time, on the versioned URL.
@@ -498,7 +427,7 @@ async function read(){
  measure('read');
  return {count:result.db.events.length};
 }
-(mode==='list'?list():read()).then(result=>console.log(JSON.stringify({...result,stages})),error=>{console.error(error);process.exit(2);});
+read().then(result=>console.log(JSON.stringify({...result,stages})),error=>{console.error(error);process.exit(2);});
 `;
 
 function liveBytes(file,mode){
@@ -547,18 +476,6 @@ test(`a version refresh stays under ${READ_BUDGET_MB} MB: it never holds two par
  assert.equal(count,0,'the stale copy must not be served');
  assert.ok(stages.length>=2,trail);
  assert.ok(peak<READ_BUDGET_MB,trail);
-});
-
-test(`the Database list, the heaviest caller, stays under ${LIST_BUDGET_MB} MB and lets records go as it sends`,()=>{
- const {count,peak,trail,stages,sent,largestChunk,largestText}=liveBytes(plateau(),'list');
- assert.equal(count,PLATEAU_EVENTS);
- assert.equal(stages[0].stage,'selected',trail);
- assert.ok(sent>30e6,`${sent} bytes is not the whole list`);
- assert.ok(peak<LIST_BUDGET_MB,trail);
- assert.ok(largestChunk<LIST_PIECE_LIMIT,`${largestChunk} bytes in one batch`);
- assert.ok(largestText<LIST_PIECE_LIMIT,`${largestText} characters in one text`);
- const halfway=stages.find(stage=>stage.sent>=sent/2);
- assert.ok(halfway.mb<peak*0.75,trail);
 });
 
 test(`the fallback to the pretty-printed events.json stays under ${FALLBACK_BUDGET_MB} MB: no related_articles`,()=>{

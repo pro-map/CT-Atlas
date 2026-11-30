@@ -208,13 +208,21 @@ test('the background answer and every preflight let the browser keep the preflig
 });
 
 
-test('the authenticated response merges background into the same count and selectable rows',async()=>{
+// The list as the page builds it (index.html, fetchDatabaseAnswer): the events database it loads
+// with fetchEventsDatabase, and the background articles the Worker sends it (background_only).
+async function pageList(context,body,env){
+  const response=await context.handleDatabaseEvents(request({...body,background_only:true}),env);
+  assert.equal(response.status,200);
+  const {background_articles:background}=await response.json();
+  const {db}=await context.fetchEventsDatabase();
+  return plain(context.databaseAnswer(db,body,new FixedDate(),background));
+}
+
+test('the page merges the background it is sent into the same count and selectable rows',async()=>{
   const events=[{id:'event-1',title:'RadNuc suspect arrested',category:'Radiological/Nuclear',actor_group:'Unknown',published:'2026-10-13T09:00:00Z',url:'https://example.test/event'}];
   const {context}=reader({events});
   const db=fakeDb({total:17,added:17,rows:[article]});
-  const response=await context.handleDatabaseEvents(request({topic:filters.topic,period_days:1}),{BACKGROUND_DB:db});
-  const result=await response.json();
-  assert.equal(response.status,200);
+  const result=await pageList(context,{topic:filters.topic,period_days:1},{BACKGROUND_DB:db});
   assert.equal(result.database_total,1);
   assert.equal(result.total,18);
   assert.equal(result.operational_total,1);
@@ -232,19 +240,16 @@ test('the authenticated response merges background into the same count and selec
 test('All categories includes RadNuc background sorted together by publication date',async()=>{
   const events=[{id:'event-1',title:'Operational event',category:'Arrests',published:'2026-10-13T07:00:00Z'}];
   const {context}=reader({events});
-  const response=await context.handleDatabaseEvents(request({topic:'ALL',period_days:1}),{BACKGROUND_DB:fakeDb({rows:[article]})});
-  const result=await response.json();
+  const result=await pageList(context,{topic:'ALL',period_days:1},{BACKGROUND_DB:fakeDb({rows:[article]})});
   assert.equal(result.total,2);
   assert.deepEqual(result.events.map(row=>row.title),[article.title,events[0].title]);
   assert.equal(result.events[0].latitude,null);
   assert.equal(result.events[0].actor_group,undefined);
 });
 
-test('D1 failure does not fail the event database response',async()=>{
+test('D1 failure does not fail the list',async()=>{
   const {context}=reader({events:[]});
-  const response=await context.handleDatabaseEvents(request({topic:filters.topic}),{BACKGROUND_DB:fakeDb({failure:true})});
-  const result=await response.json();
-  assert.equal(response.status,200);
+  const result=await pageList(context,{topic:filters.topic},{BACKGROUND_DB:fakeDb({failure:true})});
   assert.equal(result.total,0);
   assert.equal(result.background_articles.available,false);
   assert.equal(result.background_articles.reason,'unavailable');
