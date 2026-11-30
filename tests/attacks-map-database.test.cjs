@@ -128,7 +128,7 @@ test('the lite fallback honours the stamped follow-ups, and events.json never dr
   assert.deepEqual(data.recent_events.map(e=>e.id),['follow-up']);
   assert.equal(data.database_summary.total_events,2,'the Database totals stay record-based');
   // Without the derived flags it drew every follow-up as a point of its own.
-  await assert.rejects(runLoader({'events.json':{events:records.map(({attack_update,...record})=>record)}}));
+  await assert.rejects(runLoader({'events.json':{events:records.map(({attack_update,...record})=>record)}}),/events-lite\.json unavailable/);
 });
 
 test('the start-up chain uses the map loader and gives every event a unique key',()=>{
