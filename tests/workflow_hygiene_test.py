@@ -347,6 +347,22 @@ class LockHolderTimeoutTests(unittest.TestCase):
                     self.assertGreaterEqual(job_limit(block), 25)
         self.assertGreaterEqual(checked, 8)
 
+    def test_a_job_that_checks_its_pages_deploy_leaves_room_for_the_whole_check(self):
+        # tools/daily_publication_audit.py verify checks for VERIFY_WINDOW seconds, then may
+        # finish one more pause of 60 s and one more attempt of three reads, 60 s each at
+        # worst. Before it come about 2 min of setup and deploy-pages' two attempts.
+        window = re.search(r"(?m)^VERIFY_WINDOW = (\d+)$",
+                           (ROOT / "tools/daily_publication_audit.py").read_text(encoding="utf-8"))
+        self.assertIsNotNone(window, "the publication check names its window")
+        needed = 2 + 20.5 + (int(window[1]) + 60 + 3 * 60) / 60
+        checked = 0
+        for key, block in self.lock_jobs().items():
+            if "daily_publication_audit.py verify" in block and "uses: ./.github/actions/deploy-pages" in block:
+                checked += 1
+                with self.subTest(job=key):
+                    self.assertGreaterEqual(job_limit(block), needed)
+        self.assertGreaterEqual(checked, 7)
+
     def test_a_job_that_checks_nothing_out_gets_minutes_not_hours(self):
         small = {key: job_limit(block) for key, block in self.lock_jobs().items()
                  if "actions/checkout@" not in block}

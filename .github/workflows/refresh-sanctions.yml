@@ -124,8 +124,9 @@ jobs:
     needs: refresh
     if: ${{ needs.refresh.outputs.pages == 'true' }}
     runs-on: ubuntu-24.04
-    # Room for deploy-pages' two attempts of up to 10 min each, 30 s apart.
-    timeout-minutes: 25
+    # Room for deploy-pages' two attempts of up to 10 min each, 30 s apart, and for the
+    # publication check: it waits up to 11 min for Pages to serve the files, 15 at most.
+    timeout-minutes: 40
     permissions:
       contents: read
       pages: write
