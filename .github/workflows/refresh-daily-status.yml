@@ -32,8 +32,8 @@ jobs:
     runs-on: ubuntu-24.04
     # Its deploy starts 1-2 min in, and deploy-pages may try twice, up to 10 min each
     # and 30 s apart: at 15 min a stalled first attempt left no time for the second.
-    # The publication check then waits up to 11 min for Pages to serve the files, 15
-    # at most.
+    # The publication check then waits up to 11 min for Pages to serve the files, and
+    # up to 15 when Pages does not answer.
     timeout-minutes: 40
     steps:
       - name: Checkout current main
