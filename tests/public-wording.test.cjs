@@ -27,6 +27,7 @@ const CONFIG_JSON=new Set([
   'radnuc-keywords.json',
   'threat-category-keywords.json',
   'tools/events-lite-excluded-fields.json',
+  'tools/events-map-excluded-fields.json',
 ]);
 
 const tracked=execFileSync('git',['ls-files','-z'],{encoding:'utf8'}).split('\0').filter(Boolean);

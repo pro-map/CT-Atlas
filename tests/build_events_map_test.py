@@ -1,14 +1,25 @@
 """Tests for tools/build_events_map.py: the map's attacks-only data file."""
 import importlib.util
 import json
+import os
+import re
+import shutil
+import subprocess
+import sys
 import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from unittest.mock import patch
 
 spec = importlib.util.spec_from_file_location('build_events_map', 'tools/build_events_map.py')
 m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT / 'tools') not in sys.path:
+    sys.path.insert(0, str(ROOT / 'tools'))
+import daily_publication_audit as audit  # noqa: E402
 
 
 def event(event_id, **fields):
@@ -636,6 +647,174 @@ class SiblingLocationTests(unittest.TestCase):
         self.assertEqual(self.drawn(attack('point', place=KARAK), attack('a', update='FOLLOW_UP', place=far))['city'], 'Karak')
         self.assertEqual(self.drawn(attack('point', place=AMMAN),
                                     attack('a', update='FOLLOW_UP', place=KARAK, geolocation_review_required=True))['city'], 'Amman')
+
+
+MAP_ONLY = m.load_map_excluded()
+# The listed fields attack_points.py reads to place points and hold reports: given
+# real values below, so that the full rows are built as on the real database.
+POINT_RULE_FIELDS = ('update_type', 'incident_anchor', 'country_code', 'sources', 'primary_source_published')
+
+
+def days_ago(days):
+    # The command line builds its window from the clock, so these records follow it.
+    return (datetime.now(timezone.utc) - timedelta(days=days)).replace(microsecond=0).isoformat()
+
+
+def full_record(event_id, published, place, **fields):
+    """A record with every field of the map-only list, as events.json has them."""
+    other = {name: f'{name} of {event_id}' for name in MAP_ONLY if name not in POINT_RULE_FIELDS}
+    return {**other, 'id': event_id, 'published': published, 'primary_source_published': published,
+            'title': f'Title of {event_id}', 'summary': f'Summary of {event_id}',
+            'original_title': f'Original title of {event_id}', 'original_summary': f'Original summary of {event_id}',
+            'url': f'https://news.example.test/{event_id}', 'related_articles': [{'title': 'Folded copy'}],
+            **place, **fields}
+
+
+def full_database():
+    """A point drawn on its arrest's city, its follow-up, a held report the Situation
+    brief cites, and a CT operation elsewhere."""
+    paris = {'latitude': 48.85, 'longitude': 2.35, 'location_precision': 'city', 'city': 'Paris', 'country_code': 'FR'}
+    church = dict(primary_event_type='ATTACK', is_attack=True, category='Attacks', incident_id='inc-karak',
+                  incident_anchor='Funeral shooting at a church in Karak')
+    return {
+        'last_updated': days_ago(0),
+        'trend_summary': {'overview': 'Situation brief', 'developments': [{'event_id': 'held'}]},
+        'events': [
+            full_record('point', days_ago(3), AMMAN, update_type='INITIAL', source='Reuters', sources=['Reuters'], **church),
+            full_record('arrest', days_ago(2), KARAK, primary_event_type='ARREST', category='Arrests', incident_id='inc-karak',
+                        update_type='ARREST_UPDATE', incident_anchor=church['incident_anchor'], source='AFP', sources=['AFP']),
+            full_record('follow-up', days_ago(2), AMMAN, update_type='FOLLOW_UP', source='AFP', sources=['AFP'], **church),
+            full_record('held', days_ago(1), KARAK, primary_event_type='ATTACK', is_attack=True, category='Attacks',
+                        incident_id='inc-held', update_type='INITIAL', incident_anchor='Bomb in Karak',
+                        source='Haber 7', sources=['Haber 7']),
+            full_record('operation', days_ago(1), paris, primary_event_type='CT_OPERATION',
+                        category='Counter Terrorism Action', incident_id='inc-paris', update_type='INITIAL',
+                        incident_anchor='Raid in Paris', source='Le Monde', sources=['Le Monde']),
+        ],
+    }
+
+
+class MapOnlyFieldTests(unittest.TestCase):
+    """events-map.json leaves out, on top of events-lite.json's list, the fields only the
+    Database panel, its exports and the reports read: they load events-lite.json."""
+
+    def build(self, database, *options):
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp) / 'events.json'
+            target = Path(tmp) / 'events-map.json'
+            source.write_text(json.dumps(database), encoding='utf-8')
+            status = m.main(['--input', str(source), '--output', str(target), *options])
+            return status, json.loads(target.read_text(encoding='utf-8')) if target.exists() else None
+
+    def full_build(self, database):
+        output = m.build_map(database, m.lite.load_excluded())
+        m.validate(output, database)
+        return output
+
+    def test_the_map_file_leaves_out_exactly_the_listed_fields(self):
+        database = full_database()
+        full = self.full_build(database)
+        status, written = self.build(database)
+        self.assertEqual(status, 0)
+        self.assertEqual([e['id'] for e in written['events']], ['point'])
+        self.assertEqual([e['id'] for e in written['recent_events']], ['arrest', 'follow-up', 'held', 'operation'])
+        for key in ('events', 'recent_events'):
+            for before, after in zip(full[key], written[key]):
+                self.assertTrue(set(MAP_ONLY) <= set(before), 'the full rows carry every listed field')
+                self.assertEqual(after, {name: value for name, value in before.items() if name not in MAP_ONLY})
+        self.assertEqual(written['map']['map_excluded_fields'], MAP_ONLY)
+        self.assertEqual({k: v for k, v in written.items() if k not in ('events', 'recent_events', 'map')},
+                         {k: v for k, v in full.items() if k not in ('events', 'recent_events', 'map')})
+
+    def test_what_the_builder_the_gate_and_the_page_read_stays(self):
+        _, written = self.build(full_database())
+        point = written['events'][0]
+        self.assertEqual((point['incident_id'], point['location_from_record'], point['city']), ('inc-karak', 'arrest', 'Karak'))
+        held = next(e for e in written['recent_events'] if e['id'] == 'held')
+        self.assertIs(held['held_for_corroboration'], True)
+        self.assertIs(held['attack_update'], True)
+        for row in written['events'] + written['recent_events']:
+            # The popup, the heat and the piracy rules of the page read these.
+            for name in ('summary', 'original_title', 'original_summary', 'url', 'source', 'published', 'title'):
+                self.assertIn(name, row, name)
+
+    def test_validate_checks_the_full_rows_before_the_list_is_applied(self):
+        seen = []
+        check = m.validate
+
+        def spy(output, database):
+            seen.append({name for row in output['events'] + output['recent_events'] for name in row})
+            return check(output, database)
+
+        with patch.object(m, 'validate', side_effect=spy):
+            status, written = self.build(full_database())
+        self.assertEqual(status, 0)
+        self.assertEqual(len(seen), 1)
+        self.assertTrue(set(MAP_ONLY) <= seen[0])
+        self.assertFalse(set(MAP_ONLY) & {name for row in written['events'] + written['recent_events'] for name in row})
+
+    def test_the_published_files_pass_the_publication_gate(self):
+        # What .github/actions/build-events-lite runs: both builders, then the manifest.
+        database = full_database()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            audit.write(root / 'events.json', database)
+            audit.write(root / 'events-lite.json', m.lite.build_lite(database, m.lite.load_excluded()))
+            self.assertEqual(m.main(['--input', str(root / 'events.json'), '--output', str(root / 'events-map.json')]), 0)
+            with patch.object(audit, 'shrink_problems', return_value=[]):
+                result = audit.manifest(root, root / 'publication-manifest.json')
+            self.assertEqual(result['files']['events-map.json']['record_count'], 5)
+            # The point is drawn on its arrest's city: without location_from_record the
+            # gate compares it with its own coordinates and refuses the publication.
+            mapped = audit.read(root / 'events-map.json')
+            del mapped['events'][0]['location_from_record']
+            audit.write(root / 'events-map.json', mapped)
+            with patch.object(audit, 'shrink_problems', return_value=[]):
+                with self.assertRaisesRegex(ValueError, 'Derived data differs: events-map.json/point/latitude'):
+                    audit.manifest(root, root / 'publication-manifest.json')
+
+    def test_the_list_never_names_what_validate_the_gate_or_the_page_reads(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'events-map-excluded-fields.json'
+            for name in ('incident_id', 'location_from_record', 'attack_update', 'held_for_corroboration',
+                         'id', 'published', 'title'):
+                with self.subTest(name=name):
+                    path.write_text(json.dumps(['sources', name]), encoding='utf-8')
+                    with self.assertRaisesRegex(ValueError, name):
+                        m.load_map_excluded(path)
+            for broken in ([], ['sources', 'sources'], 'sources', ['sources', '']):
+                with self.subTest(broken=broken):
+                    path.write_text(json.dumps(broken), encoding='utf-8')
+                    with self.assertRaises(ValueError):
+                        m.load_map_excluded(path)
+
+    def test_the_command_line_writes_nothing_with_a_broken_list(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            broken = Path(tmp) / 'list.json'
+            broken.write_text(json.dumps(['sources', 'incident_id']), encoding='utf-8')
+            status, written = self.build(full_database(), '--map-excluded', str(broken))
+        self.assertEqual(status, 1)
+        self.assertIsNone(written)
+
+    def test_no_map_code_reads_a_listed_field(self):
+        # tests/events-map-fields.test.cjs proves it. A change to the list alone starts
+        # these tests (python-tests.yml runs on tools/**) and no Node suite, so the proof
+        # runs from here too.
+        node = shutil.which('node')
+        if node is None and not os.environ.get('GITHUB_ACTIONS'):
+            self.skipTest('Node.js is not installed')
+        self.assertIsNotNone(node, 'the proof that the map reads no listed field runs on Node.js')
+        result = subprocess.run([node, '--test', 'tests/events-map-fields.test.cjs'], cwd=ROOT, capture_output=True,
+                                text=True, encoding='utf-8', errors='replace', timeout=300)
+        self.assertEqual(result.returncode, 0, result.stdout[-6000:] + result.stderr[-2000:])
+
+
+class PageWindowTests(unittest.TestCase):
+    def test_the_page_asks_for_the_window_the_builder_writes(self):
+        # index.html falls back to the larger events-lite.json when the map file covers
+        # fewer days than its own constant: the two must change in the same deploy.
+        page = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertEqual(re.findall(r'\bconst MAP_RECENT_EVENT_DAYS = (\d+);', page), [str(m.RECENT_DAYS)])
 
 
 if __name__ == '__main__':
