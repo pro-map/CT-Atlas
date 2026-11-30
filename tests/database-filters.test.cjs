@@ -256,8 +256,7 @@ test('Deep Search takes its database evidence from the page and numbers it first
   // evidence (pageDatabaseEvidence), and a page from before the steps is told to reload.
   const handler=source.slice(source.indexOf('export async function handleDeepSearch('));
   assert.doesNotMatch(handler,/readDatabaseEvidence|fetchEventsDatabase|retrieveNews/);
-  const calls=(source.match(/readDatabaseEvidence\(/g)||[]).length-(source.match(/function readDatabaseEvidence\(/g)||[]).length;
-  assert.equal(calls,0,'nothing in the Worker reads the database for a search');
+  assert.doesNotMatch(source,/\breadDatabaseEvidence\b|\bfetchEventsDatabase\b/,'nothing in the Worker reads the database for a search');
   const client=fs.readFileSync('deep-search.js','utf8');
   assert.match(client,/core\.assembleDeepSearch\(\{\.\.\.core\.pageDatabaseEvidence\(db,plan,searchWindow,scope\),plan,priorityLanguages,retrieval,corpus\}\)/);
   const assembly=source.slice(source.indexOf('export function assembleDeepSearch('));

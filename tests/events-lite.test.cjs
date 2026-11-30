@@ -292,11 +292,18 @@ test('fetchEventsDatabase reports failure when the full file is unavailable too'
  assert.deepEqual(result,{ok:false,status:503,db:null,source:'full'});
 });
 
-test('the Worker consumers go through fetchEventsDatabase, not straight to EVENTS_URL',()=>{
- const source=read('cloudflare-worker/deep-search.js');
- assert.match(source,/fetchEventsDatabase\(env\)/);
- assert.doesNotMatch(source,/fetch\(\s*env\.EVENTS_URL/);
- assert.match(source.split('} from "./shared.js"')[0],/\bfetchEventsDatabase\b/,'deep-search.js imports it');
+// fetchEventsDatabase is the page's loader (database-query.js passes it on), and no Worker module
+// reads the events database: one parse costs 300-600 ms of CPU on a plan that allows 10 ms a
+// request. The page builds the Database list, a report's selection and Deep Search's evidence
+// from its own copy, and the routes tell a page too old for that to reload (409).
+test('no Worker module reads the events database, and only database-query.js names the loader',()=>{
+ const naming=[];
+ for(const file of fs.readdirSync('cloudflare-worker').filter(f=>/\.m?js$/.test(f)&&f!=='shared.js')){
+  const source=read(`cloudflare-worker/${file}`);
+  assert.doesNotMatch(source,/\bfetchEventsDatabase\s*\(|\bEVENTS_(?:LITE_)?URL\b/,file);
+  if(/\bfetchEventsDatabase\b/.test(source))naming.push(file);
+ }
+ assert.deepEqual(naming,['database-query.js']);
 });
 
 // A report is written from the selection the page sends (report-selection.js), and a page

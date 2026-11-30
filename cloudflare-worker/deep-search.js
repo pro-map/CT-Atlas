@@ -6,7 +6,6 @@ import {
   normalizeUsername,
   isAllowedUser,
   gateCall,
-  fetchEventsDatabase,
   parseEventDate,
   isRetiredJudicialEvent,
   extractGeminiText,
@@ -1524,17 +1523,6 @@ export function databaseEvidence(db, plan, window, filters) {
 // The page's call: the Database panel's raw filters, parsed as the Worker parses them.
 export function pageDatabaseEvidence(db, plan, window, rawFilters) {
   return databaseEvidence(db, plan, window, parseDatabaseFilters({ ...rawFilters, period_days: null }));
-}
-
-// Unused: a request without a step is refused (handleDeepSearch). It goes with the next change
-// to tests/events-lite.test.cjs, which still expects this file to read the events database.
-async function readDatabaseEvidence(env, plan, window, filters) {
-  let db = null;
-  try {
-    const eventsDatabase = await fetchEventsDatabase(env);
-    if (eventsDatabase.ok) db = eventsDatabase.db;
-  } catch (_) {}
-  return databaseEvidence(db, plan, window, filters);
 }
 
 // An external article that the Atlas comparison matched to one of the
