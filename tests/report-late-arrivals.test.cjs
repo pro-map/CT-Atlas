@@ -5,6 +5,11 @@
 // for the last 24 hours, 2 of them held, and the report counted 93: it left out 43, 15 of
 // them attacks, and counted 33 of those in the previous period instead. See
 // tests/late-additions.test.cjs for the map and the list.
+
+// The page's source list dates a card in the reader's time zone: this file reads it in UTC,
+// as CI does, so that its days hold on any machine (Node applies a TZ set at run time, on
+// Windows too).
+process.env.TZ='UTC';
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
@@ -256,7 +261,7 @@ test('a report lists when each late arrival reached CT Atlas, as the model read 
 // under the key of the same selection: the version in the key makes it a miss for the 8 hours
 // (CACHE_TTL_MS) it would otherwise still be served.
 test('a report cached before late arrivals were explained is a cache miss',async()=>{
-  const {sha256,COVERAGE_NOTE}=await load('shared.js');
+  const {sha256,COVERAGE_NOTE,REPORT_GENERATOR_VERSION}=await load('shared.js');
   const {reportSelection,acceptReportSelection}=await load('report-selection.js');
   const params={...SCOPES[0],periodDays:1,compare:true};
   const selection=JSON.parse(JSON.stringify(reportSelection(DATABASE,params,NOW)));
@@ -265,7 +270,8 @@ test('a report cached before late arrivals were explained is a cache miss',async
   const selectionHash=await sha256(JSON.stringify([input.currentSourced,input.previousSourced,input.currentStats,
     input.previousStats,input.storyEvents.map(event=>event.original_title)]));
   const key=version=>sha256(JSON.stringify({...params,databaseVersion:input.databaseVersion,selection:selectionHash,version}));
-  assert.equal(cacheKey,await key('report-v14-late-arrivals'));
+  // tests/background-corpus.test.cjs pins the version itself.
+  assert.equal(cacheKey,await key(REPORT_GENERATOR_VERSION));
   assert.notEqual(cacheKey,await key('report-v13-no-judicial'));
 });
 
@@ -289,7 +295,7 @@ function sourceCards(sources){
 }
 
 test('the source list says when a late arrival reached CT Atlas, dated like its article',()=>{
-  // Noon UTC: the same day in any time zone the page is read in.
+  // Read in UTC (process.env.TZ at the top of this file): noon UTC is another day from UTC+12.
   assert.deepEqual(sourceCards([
     {id:'S01',title:'Older attack',source:'Outlet',date:'2026-11-25T12:00:00.000Z',added_at:'2026-11-27T12:00:00.000Z',country:'Somalia'},
     {id:'S02',title:'Attack of the day',source:'Outlet',date:'2026-11-27T12:00:00.000Z',country:'Somalia'},
