@@ -10,12 +10,11 @@
 // background articles (background_only), a D1 query. The Worker runs on
 // Cloudflare's Free plan, 10 ms of CPU a request: one parse of the database costs
 // it 300-600 ms, so from November 2026 Cloudflare cut the list after a few
-// requests and the page showed "Failed to fetch". The full route stays for pages
-// opened before that change.
+// requests and the page showed "Failed to fetch". A request for the whole list,
+// from a page opened before that change, is told to reload (409).
 import {
   cleanText,
   jsonResponse,
-  jsonStreamResponse,
   gateCall,
   normalizeUsername,
   isAllowedUser,
@@ -37,8 +36,6 @@ const DATABASE_QUERY_VERSION = "database-query-v7-late-additions";
 // cap only guards against a runaway response.
 const MAX_DATABASE_RESULTS = 32000;
 const MAX_BACKGROUND_RESULTS = 8000;
-// Rows built and sent at a time. Every field of a row is capped, so this bounds a batch.
-const ROW_BATCH = 256;
 const RADNUC_CATEGORY = "Radiological/Nuclear";
 const BACKGROUND_SCOPE_SQL = `kind = 'radnuc_background'
   AND category = 'Radiological/Nuclear' AND primary_event_type = 'BACKGROUND_INFO'`;
@@ -231,31 +228,9 @@ async function authenticate(request, body, env) {
   return null;
 }
 
-// A list's JSON, a batch at a time and without its brackets. Each entry is dropped as its row
-// goes out, so memory falls as the answer is sent.
-function* rowBatches(entries, toRow) {
-  for (let start = 0; start < entries.length; start += ROW_BATCH) {
-    const rows = entries.slice(start, start + ROW_BATCH).map(toRow);
-    entries.fill(null, start, start + ROW_BATCH);
-    yield (start ? "," : "") + JSON.stringify(rows).slice(1, -1);
-  }
-}
-
-// The text of JSON.stringify({ ...summary, events, background_articles }), piece by piece: the
-// rows, their text and the whole body cost more than the records they come from, and together
-// passed the Worker's 128 MB before the database reached its plateau.
-function* databaseEventsJson(summary, entries, backgroundArticles) {
-  const [beforeItems, afterItems] = JSON.stringify({ ...backgroundArticles, items: [] }).split('"items":[]');
-  yield `${JSON.stringify(summary).slice(0, -1)},"events":[`;
-  yield* rowBatches(entries, entry => entry.event ? databaseEventRow(entry.event, entry.index) : entry);
-  yield `],"background_articles":${beforeItems}"items":[`;
-  yield* rowBatches(backgroundArticles.items, row => row);
-  yield `]${afterItems}}`;
-}
-
 // One list for one set of filters: its summary and its entries in list order. An
 // entry is a background row, or an event with its index and the date that places it
-// (its row is built when it is sent).
+// (databaseAnswer builds its row).
 function selectDatabaseEntries(db, filters, now, backgroundArticles) {
   const all = Array.isArray(db) ? db : (Array.isArray(db?.events) ? db.events : []);
 
@@ -314,22 +289,12 @@ async function handleDatabaseEvents(request, env) {
   const authError = await authenticate(request, body, env);
   if (authError) return authError;
 
-  const filters = parseDatabaseFilters(body);
-  const now = new Date();
-
   // The page lists the events itself and asks only for the archive: never read the
   // events database here (see the top of this file).
-  if (body.background_only === true) {
-    const backgroundArticles = await fetchRadnucBackground(env, filters, now);
-    return jsonResponse({ version: DATABASE_QUERY_VERSION, background_articles: backgroundArticles }, 200, env);
-  }
+  if (body.background_only !== true) return jsonResponse({ error: "Reload CT Atlas" }, 409, env);
 
-  const eventsDatabase = await fetchEventsDatabase(env, { minVersion: cleanText(body.min_database_version, 100) });
-  if (!eventsDatabase.ok) return jsonResponse({ error: "Unable to read the events database." }, 503, env);
-
-  const backgroundArticles = await fetchRadnucBackground(env, filters, now);
-  const { summary, entries } = selectDatabaseEntries(eventsDatabase.db, filters, now, backgroundArticles);
-  return jsonStreamResponse(databaseEventsJson(summary, entries, backgroundArticles), 200, env);
+  const backgroundArticles = await fetchRadnucBackground(env, parseDatabaseFilters(body), new Date());
+  return jsonResponse({ version: DATABASE_QUERY_VERSION, background_articles: backgroundArticles }, 200, env);
 }
 
 // The page imports this file too (index.html, loadDatabaseQueryModule): it needs the

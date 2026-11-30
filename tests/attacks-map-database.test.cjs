@@ -697,11 +697,19 @@ function workerContext(events,sessionUser='analyst'){
     gateCall:async()=>({ok:true,json:async()=>({username:sessionUser})}),
     fetchEventsDatabase:async()=>({ok:true,db:{last_updated:'2026-09-30T10:00:00Z',events}}),
     jsonResponse:(body,status)=>({status,body}),
-    jsonStreamResponse:(pieces,status)=>({status,body:JSON.parse([...pieces].join(''))}),
     Response,console
   });
   vm.runInContext(strip(fs.readFileSync('cloudflare-worker/database-query.js','utf8')),c);
   return c;
+}
+
+// The list as the page builds it (index.html, fetchDatabaseAnswer): from the events database it
+// loaded, with the background articles, which only a RadNuc-scope list asks the Worker for.
+async function pageList(c,body){
+  const {db}=await c.fetchEventsDatabase();
+  const now=new Date();
+  const background=await c.fetchRadnucBackground({},c.parseDatabaseFilters(body),now);
+  return plain(c.databaseAnswer(db,body,now,background));
 }
 
 test('a global list over 8,000 rows comes back whole, so its export loses nothing',async()=>{
@@ -710,14 +718,14 @@ test('a global list over 8,000 rows comes back whole, so its export loses nothin
   const events=Array.from({length:9000},(_,index)=>({id:'e'+index,title:'Event '+index,category:'Attacks',
     published:new Date(start+index).toISOString()}));
   const c=workerContext(events);
-  const result=plain(await c.handleDatabaseEvents({json:async()=>({user_id:'analyst',period_days:7}),headers:{get:()=>'token'}},{}));
-  assert.equal(result.body.total,9000);
-  assert.equal(result.body.events.length,9000);
-  assert.equal(result.body.truncated,false);
+  const result=await pageList(c,{user_id:'analyst',period_days:7});
+  assert.equal(result.total,9000);
+  assert.equal(result.events.length,9000);
+  assert.equal(result.truncated,false);
   assert.ok(vm.runInContext('MAX_DATABASE_RESULTS',c)>=22500+8000,'180 days at 125 events a day, plus every background row');
 });
 
-test('/database-events filters every category and lists the groups of the scope',async()=>{
+test('the Database list filters every category and lists the groups of the scope',async()=>{
   const now=new Date().toISOString();
   const events=[
     {id:'1',title:'Al-Shabaab attack',country:'Somalia',category:'Attacks',actor_group:'Al-Shabaab',published:now,related_articles:['never sent']},
@@ -726,20 +734,18 @@ test('/database-events filters every category and lists the groups of the scope'
     {id:'4',title:'Kenya raid',country:'Kenya',category:'Attacks',actor_group:'Al-Shabaab',published:now},
   ];
   const c=workerContext(events);
-  const request=body=>({json:async()=>body,headers:{get:()=>'token'}});
-  const result=plain(await c.handleDatabaseEvents(request({user_id:'analyst',region:'Somalia',topic:'Attacks',actor_group:'Al-Shabaab',period_days:7}),{}));
-  assert.equal(result.status,200);
-  assert.equal(result.body.total,1);
-  assert.deepEqual(result.body.events.map(e=>e.id),['1']);
-  assert.deepEqual(result.body.groups,[{name:'Al-Shabaab',count:1},{name:'Unspecified / no named group',count:1}]);
-  assert.equal(result.body.events[0].key,'db-0');
-  assert.ok(!('related_articles' in result.body.events[0]),'rows carry explicit fields only');
+  const result=await pageList(c,{user_id:'analyst',region:'Somalia',topic:'Attacks',actor_group:'Al-Shabaab',period_days:7});
+  assert.equal(result.total,1);
+  assert.deepEqual(result.events.map(e=>e.id),['1']);
+  assert.deepEqual(result.groups,[{name:'Al-Shabaab',count:1},{name:'Unspecified / no named group',count:1}]);
+  assert.equal(result.events[0].key,'db-0');
+  assert.ok(!('related_articles' in result.events[0]),'rows carry explicit fields only');
 
-  const unauthenticated=plain(await c.handleDatabaseEvents({json:async()=>({user_id:'analyst'}),headers:{get:()=>''}},{}));
+  const unauthenticated=plain(await c.handleDatabaseEvents({json:async()=>({user_id:'analyst',background_only:true}),headers:{get:()=>''}},{}));
   assert.equal(unauthenticated.status,401);
 });
 
-test('/database-events with no category filter returns every category, newest first',async()=>{
+test('the Database list with no category filter returns every category, newest first',async()=>{
   const recent=new Date(Date.now()-3600e3).toISOString();
   const older=new Date(Date.now()-2*86400e3).toISOString();
   const events=[
@@ -748,24 +754,23 @@ test('/database-events with no category filter returns every category, newest fi
     {id:'c',title:'Piracy',country:'Mali',primary_event_type:'PIRACY',category:'Maritime Piracy',published:recent},
   ];
   const c=workerContext(events);
-  const result=plain(await c.handleDatabaseEvents({json:async()=>({user_id:'analyst',topic:'ALL',period_days:7}),headers:{get:()=>'token'}},{}));
-  assert.equal(result.status,200);
-  assert.equal(result.body.total,3);
-  assert.deepEqual(result.body.events.map(e=>e.id).slice(-1),['a']);
-  assert.deepEqual(new Set(result.body.events.map(e=>e.id)),new Set(['a','b','c']));
-  const byId=Object.fromEntries(result.body.events.map(e=>[e.id,e]));
+  const result=await pageList(c,{user_id:'analyst',topic:'ALL',period_days:7});
+  assert.equal(result.total,3);
+  assert.deepEqual(result.events.map(e=>e.id).slice(-1),['a']);
+  assert.deepEqual(new Set(result.events.map(e=>e.id)),new Set(['a','b','c']));
+  const byId=Object.fromEntries(result.events.map(e=>[e.id,e]));
   assert.equal(byId.a.url,'https://example.com/a');
   assert.equal(byId.b.url,'','non-http(s) URLs are dropped');
   assert.equal(byId.a.match_key,vm.runInContext('eventUniqueKey',c)(events[0]));
 });
 
-test('/database-events keeps follow-ups in the list and tells the page which they are',async()=>{
+test('the Database list keeps follow-ups and tells the page which they are',async()=>{
   const now=new Date().toISOString();
   const attack={country:'Mali',primary_event_type:'ATTACK',is_attack:true,category:'Attacks',published:now,incident_id:'inc-1'};
   const c=workerContext([{id:'point',title:'Attack',...attack},{id:'update',title:'Funeral',...attack,attack_update:true}]);
-  const result=plain(await c.handleDatabaseEvents({json:async()=>({user_id:'analyst',topic:'Attacks',period_days:7}),headers:{get:()=>'token'}},{}));
-  assert.equal(result.body.total,2);
-  const byId=Object.fromEntries(result.body.events.map(e=>[e.id,e]));
+  const result=await pageList(c,{user_id:'analyst',topic:'Attacks',period_days:7});
+  assert.equal(result.total,2);
+  const byId=Object.fromEntries(result.events.map(e=>[e.id,e]));
   assert.equal(byId.point.attack_update,false);
   assert.equal(byId.update.attack_update,true);
   assert.equal(byId.update.incident_id,'inc-1');
@@ -798,31 +803,27 @@ test('a background-only request never reads the events database and still needs 
   assert.equal(reads,0);
 });
 
-test('the page builds exactly the list the Worker route sends for the same database',async()=>{
-  const day=86400000,now=Date.now();
-  const events=[
-    {id:'a1',title:'Attack in Mogadishu',category:'Attacks',categories:['Attacks'],is_attack:true,primary_event_type:'ATTACK',
-      country:'Somalia',actor_group:'Al-Shabaab',published:new Date(now-2*3600000).toISOString(),url:'https://example.test/a1',latitude:2,longitude:45},
-    {id:'r1',title:'Arrest in Paris',category:'Arrests',categories:['Arrests'],primary_event_type:'ARREST',
-      country:'France',published:new Date(now-3*day).toISOString(),url:'javascript:alert(1)'},
-    {id:'n1',title:'Seized source',category:'CBRN',categories:['CBRN'],cbrn_subgroups:['RADNUC'],actor_scope:'NON_STATE',
-      primary_event_type:'CBRN',country:'Georgia',published:new Date(now-20*day).toISOString()},
-    {id:'old',title:'Too old',category:'Attacks',published:new Date(now-200*day).toISOString()},
-  ];
-  const c=workerContext(events);
+test('a request for the whole list is told to reload, and reads neither the events database nor the archive',async()=>{
+  // Since 16 Nov 2026 the page builds the list (pageList above) and asks only for the background
+  // articles. Answering a page from before that parsed the database: 300-600 ms of CPU on a plan
+  // that allows 10 ms a request.
+  const c=workerContext([{id:'a',title:'x',published:new Date().toISOString()}]);
+  let reads=0,queries=0;
+  c.fetchEventsDatabase=async()=>{reads++;throw new Error('the events database must not be read');};
+  const archive={prepare:()=>{queries++;throw new Error('the archive must not be queried');}};
   const request=body=>({json:async()=>body,headers:{get:()=>'token'}});
   for(const body of [
+    {user_id:'analyst'},
     {user_id:'analyst',region:'GLOBAL',topic:'ALL',actor_group:'ALL',period_days:1},
-    {user_id:'analyst',region:'GLOBAL',topic:'ALL',actor_group:'ALL',period_days:30},
-    {user_id:'analyst',region:'GLOBAL',topic:'Attacks',actor_group:'Al-Shabaab',period_days:7},
-    {user_id:'analyst',region:'GLOBAL',topic:'RADNUC',actor_group:'ALL',period_days:90},
+    {user_id:'analyst',region:'GLOBAL',topic:'RADNUC',actor_group:'ALL',period_days:90,min_database_version:'2026-11-30T06:17:00Z'},
+    {user_id:'analyst',topic:'ALL',period_days:1,background_only:false},
+    {user_id:'analyst',topic:'ALL',period_days:1,background_only:'true'},
   ]){
-    const routed=plain(await c.handleDatabaseEvents(request(body),{}));
-    assert.equal(routed.status,200);
-    const background=await c.fetchRadnucBackground({},c.parseDatabaseFilters(body),new Date());
-    const built=plain(c.databaseAnswer({last_updated:'2026-09-30T10:00:00Z',events},body,new Date(),background));
-    assert.deepEqual(built,routed.body,JSON.stringify(body));
+    const result=plain(await c.handleDatabaseEvents(request(body),{BACKGROUND_DB:archive}));
+    assert.deepEqual(result,{status:409,body:{error:'Reload CT Atlas'}},JSON.stringify(body));
   }
+  assert.equal(reads,0);
+  assert.equal(queries,0);
 });
 
 // ---- "Show on map": attacks by default, every category or one on demand ----
@@ -975,15 +976,14 @@ test('RADNUC Database queries preserve subgroup metadata and return the same eve
   const hit={id:'rad',title:'Dirty bomb plot foiled',published:now,category:'CBRN',categories:['CBRN','Arrests'],
     cbrn_subgroups:['RADNUC'],actor_scope:'NON_STATE',primary_event_type:'ARREST',latitude:1,longitude:2};
   const c=workerContext([hit,{...hit,id:'chemical',cbrn_subgroups:[]},{...hit,id:'state',actor_scope:'STATE_ONLY'}]);
-  const result=plain(await c.handleDatabaseEvents({json:async()=>({user_id:'analyst',topic:'RADNUC',period_days:90}),headers:{get:()=>'token'}},{}));
-  assert.equal(result.status,200);
-  assert.deepEqual(result.body.events.map(e=>e.id),['rad']);
-  assert.deepEqual(result.body.events[0].cbrn_subgroups,['RADNUC']);
-  assert.equal(result.body.events[0].actor_scope,'NON_STATE');
+  const result=await pageList(c,{user_id:'analyst',topic:'RADNUC',period_days:90});
+  assert.deepEqual(result.events.map(e=>e.id),['rad']);
+  assert.deepEqual(result.events[0].cbrn_subgroups,['RADNUC']);
+  assert.equal(result.events[0].actor_scope,'NON_STATE');
   const h=mapScopeHarness();
   h.context.radHit=hit;
   vm.runInContext('attacks=[]; allEvents=[]; recentContextEvents=[radHit];',h.context);
-  assert.deepEqual(plain(h.ids('RADNUC',90)).mapped,result.body.events.map(e=>e.id));
+  assert.deepEqual(plain(h.ids('RADNUC',90)).mapped,result.events.map(e=>e.id));
 });
 
 test('Database results cannot be reused after the map publishes a newer snapshot or the cache expires',()=>{

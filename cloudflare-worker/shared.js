@@ -1395,8 +1395,8 @@ async function parseEventsStream(body) {
 }
 
 // Reads the events database. The page loads it this way (database-query.js passes it
-// on) for the Database list, reports and Custom Intelligence; in the Worker, only the
-// routes kept for pages older than that still call it. It prefers
+// on) for the Database list, reports and Custom Intelligence; in the Worker, no route
+// calls it any more (none can parse the database within its CPU limit). It prefers
 // events-lite.json (only the event fields the Worker reads, ~64% smaller; built at
 // publication time from the very events.json being deployed, so it is never older than
 // it) and falls back to the full events.json when the lite file is not configured,
