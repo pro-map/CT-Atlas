@@ -104,6 +104,14 @@ test('the Database list says so: a report counts the same records, by the same p
   assert.match(header,/A report on the same filters leaves them out, and otherwise counts the same records of the events database: report-selection\.js writes out the same rule\./);
 });
 
+test('report-selection.js says so too: a report is written from the records of the Database list',()=>{
+  // Its header comment said that the selection followed the Report Generator's own rules.
+  const source=fs.readFileSync('cloudflare-worker/report-selection.js','utf8');
+  const header=source.slice(0,source.indexOf('\nimport')).replace(/^\/\/ ?/gm,'').replace(/\s+/g,' ');
+  assert.doesNotMatch(header,/own rules/);
+  assert.match(header,/^The events a Report Generator report is written from: the records the Database list shows for the same place, category, group and period \(by article date or added_at\), held reports aside, /);
+});
+
 test('a late arrival is current in the period it reached CT Atlas, and counted once',async()=>{
   const {reportSelection}=await load('report-selection.js');
   const params={...SCOPES[0],periodDays:1,compare:true};
