@@ -6723,6 +6723,9 @@ const MAP_PUBLICATION_POLL_MS = 60 * 1000;
 // not check again. Review, 29 Nov: held for the whole minute, a tick that fired a
 // few ms early against the last tick's stamp was skipped (headless Chrome on the
 // live page: tick 2), and a new publication reached the tab up to a minute late.
+// A focus more than half a minute after a tick does check, and the next tick, less
+// than half a minute later, does not, so two checks can be up to a minute and a half
+// apart; held for the whole minute, they were up to two minutes apart.
 const MAP_PUBLICATION_EARLY_MS = 30 * 1000;
 
 // A disagreement a download cannot settle (the CDN caught between two files, a page
