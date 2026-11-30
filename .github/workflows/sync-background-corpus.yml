@@ -9,7 +9,8 @@ run-name: ${{ inputs.slot && format('Slot {0}', inputs.slot) || github.workflow 
 # commits. Stored rows the dedup rules reject (off-topic reviews, second
 # copies of a story) are deleted (cleanup "apply", the default since the
 # owner validated the plan on 2026-10-02); a manual run can choose "plan" to
-# only report them.
+# only report them. A push only reports them too: a wrong rule merged in the
+# dedup or sync code then shows in that run's plan before a timed run applies it.
 on:
   push:
     branches:
@@ -57,7 +58,7 @@ jobs:
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-      ARCHIVE_CLEANUP: ${{ inputs.cleanup || 'apply' }}
+      ARCHIVE_CLEANUP: ${{ github.event_name == 'push' && 'plan' || inputs.cleanup || 'apply' }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6

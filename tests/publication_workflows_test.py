@@ -1,11 +1,18 @@
 """Which runs republish the site, and that every Pages publisher reaches the mirror.
 
-Offline text checks of the workflow files (no YAML dependency, no network).
+Offline text checks of the workflow files (no YAML dependency, no network). Some
+steps' shell scripts also run here, with stubs in place of the network.
 """
 import fnmatch
+import os
 import re
+import subprocess
+import tempfile
+import textwrap
 import unittest
+from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = ROOT / ".github/workflows"
@@ -56,6 +63,22 @@ def step(source, name):
 def step_if(text):
     match = re.search(r"(?m)^        if: (.+)$", text)
     return match[1].strip() if match else ""
+
+
+def run_script(text):
+    """A step's run: | block, as the runner's bash receives it."""
+    lines = []
+    for line in text.split("        run: |\n", 1)[1].splitlines():
+        if line.strip() and not line.startswith("          "):
+            break
+        lines.append(line)
+    return textwrap.dedent("\n".join(lines)) + "\n"
+
+
+def runner_bash(script, env):
+    """bash as GitHub runs a step: -e and pipefail on."""
+    return subprocess.run(["bash", "--noprofile", "--norc", "-eo", "pipefail", "-c", script],
+                          capture_output=True, text=True, check=False, env={**os.environ, **env})
 
 
 def deploys_pages(source):
@@ -181,7 +204,8 @@ class StatusRefreshPublicationTests(unittest.TestCase):
         decision = step(source, "Decide whether GitHub Pages needs this refresh")
         self.assertIn("id: publish", decision)
         for condition in ('CHANGED: ${{ steps.commit.outputs.changed }}', '[ "$CHANGED" = "true" ]',
-                          '[ "$EVENT" = "workflow_dispatch" ]', '[ "$TRIGGER_CONCLUSION" != "success" ]'):
+                          '[ "$EVENT" = "workflow_dispatch" ]', '[ "$TRIGGER_CONCLUSION" != "success" ]',
+                          "daily_publication_audit.py served-revision --url https://ct-atlas.com"):
             self.assertIn(condition, decision)
         for name in ("Configure GitHub Pages", "Build active map and Database data", "Upload website",
                      "Deploy GitHub Pages", "Verify the data actually served by GitHub Pages",
@@ -197,6 +221,69 @@ class StatusRefreshPublicationTests(unittest.TestCase):
         verify = step(source, "Verify the data actually served by GitHub Pages")
         self.assertIn('tools/daily_publication_audit.py verify --url "${{ steps.deployment.outputs.page_url }}" '
                       '--expected publication-manifest.json', verify)
+
+
+class StatusRefreshDecisionTests(unittest.TestCase):
+    """The decision step's own script. Stubs answer for the revision ct-atlas.com
+    serves and for main's, and record each time the script asks the site."""
+    MAIN = "a" * 40
+
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.output = Path(folder.name) / "github-output.txt"
+        self.asked = Path(folder.name) / "asked.txt"
+
+    def decide(self, *, served, event="workflow_run", conclusion="failure", changed=""):
+        """Whether the step sets pages=true, and what it asked the audit tool."""
+        for path in (self.output, self.asked):
+            path.write_text("", encoding="utf-8")
+        # served=None: the audit tool fails before it prints anything.
+        answer = "return 1" if served is None else f"echo '{served}'"
+        stubs = (f'python3() {{ echo "$*" >> "{self.asked.as_posix()}"; {answer}; }}\n'
+                 f'git() {{ if [ "$*" = "rev-parse HEAD" ]; then echo {self.MAIN}; fi; }}\n')
+        script = run_script(step(read(REFRESH), "Decide whether GitHub Pages needs this refresh"))
+        result = runner_bash(stubs + script, {"GITHUB_OUTPUT": self.output.as_posix(), "EVENT": event,
+                                              "TRIGGER_CONCLUSION": conclusion, "CHANGED": changed})
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        return "pages=true\n" in self.output.read_text(encoding="utf-8"), self.asked.read_text(encoding="utf-8")
+
+    def test_a_red_run_that_already_published_main_is_not_redeployed(self):
+        # 25 Nov: run 45525549840 deployed, then went red in its health job. The
+        # refresh redeployed the same revision, lost the Pages artifact race, and the
+        # mirror, which follows only green runs, skipped both for 19 hours.
+        for conclusion in ("failure", "cancelled", "timed_out"):
+            with self.subTest(conclusion=conclusion):
+                pages, asked = self.decide(served=self.MAIN, conclusion=conclusion)
+                self.assertFalse(pages)
+                self.assertEqual(asked, "tools/daily_publication_audit.py served-revision --url https://ct-atlas.com\n")
+
+    def test_a_red_run_whose_deploy_is_missing_is_still_republished(self):
+        cases = {"the site serves an older revision": "b" * 40, "the manifest cannot be read": "",
+                 "the check itself fails": None}
+        for name, served in cases.items():
+            with self.subTest(case=name):
+                pages, asked = self.decide(served=served)
+                self.assertTrue(pages)
+                self.assertIn("served-revision", asked)
+
+    def test_a_new_status_or_a_manual_run_publishes_without_asking_the_site(self):
+        cases = {"a new status after a green run": {"changed": "true", "conclusion": "success"},
+                 "a new status after a red run": {"changed": "true"},
+                 "a manual run": {"event": "workflow_dispatch", "conclusion": ""}}
+        for name, case in cases.items():
+            with self.subTest(case=name):
+                pages, asked = self.decide(served=self.MAIN, **case)
+                self.assertTrue(pages)
+                self.assertEqual(asked, "")
+
+    def test_nothing_new_after_a_green_run_or_a_push_neither_asks_nor_publishes(self):
+        for name, case in {"a green map update": {"conclusion": "success"},
+                           "a push": {"event": "push", "conclusion": ""}}.items():
+            with self.subTest(case=name):
+                pages, asked = self.decide(served="b" * 40, **case)
+                self.assertFalse(pages)
+                self.assertEqual(asked, "", "no fetch and no deploy where none happened before")
 
 
 class DeliberateShrinkTests(unittest.TestCase):
@@ -238,6 +325,148 @@ class LiveMapAlarmTests(unittest.TestCase):
         # Eleven minutes of retries cover Pages' max-age=600.
         job = read("live-smoke.yml").split("\n  map-publication:\n")[1]
         self.assertGreater(int(re.search(r"timeout-minutes: (\d+)", job)[1]), 12)
+
+    def test_the_worker_must_say_it_can_start_the_timed_runs(self):
+        # Every timed workflow starts from the Worker's dispatcher; /health says whether it can.
+        health = step(read("live-smoke.yml"), "Check Worker health")
+        keys = re.search(r"for \(const key of (\[[^\]]*\])\)", health)[1]
+        self.assertIn('"schedule_dispatcher_configured"', keys)
+        self.assertIn('if (health[key] !== true) throw new Error("Worker health flag is not true: " + key);', health)
+
+
+HEARTBEAT = "Check that the dispatcher started a timed run in the last 8 hours"
+DISPATCHER = ROOT / "cloudflare-worker/schedule-dispatcher.js"
+
+
+def dispatcher_slots(source):
+    """(hour, minute, dispatch window in minutes) of every slot in SCHEDULE_SLOTS. A slot
+    sets its own windowMinutes, gets it from a helper such as retriedLonger({ ... }), or
+    keeps DISPATCH_WINDOW_MINUTES. A slot or a helper this cannot read fails the test."""
+    numbers = {name: int(value) for name, value in re.findall(r"(?m)^const ([A-Z][A-Z0-9_]*) = (\d+);", source)}
+
+    def minutes(word):
+        if not word.isdigit() and word not in numbers:
+            raise AssertionError(f"no number for the window {word}")
+        return int(word) if word.isdigit() else numbers[word]
+
+    helpers = {name: minutes(window) for name, window in re.findall(
+        r"(?m)^const (\w+) = slot => \(\{ \.\.\.slot, windowMinutes: (\w+) \}\);$", source)}
+    table = re.search(r"(?ms)^const SCHEDULE_SLOTS = Object\.freeze\(\[\n(.*?)^\]\);", source)[1]
+    slots = []
+    for helper, hour, minute, rest in re.findall(
+            r'(?m)^[ \t]*(?:(\w+)\()?\{ workflow: "[^"]+", hour: (\d+), minute: (\d+)(.*)$', table):
+        own = re.search(r"windowMinutes: (\w+)", rest)
+        if helper and helper not in helpers:
+            raise AssertionError(f"cannot read the window {helper}() gives a slot")
+        window = minutes(own[1]) if own else helpers[helper] if helper else minutes("DISPATCH_WINDOW_MINUTES")
+        slots.append((int(hour), int(minute), window))
+    if len(slots) != table.count("workflow:"):
+        raise AssertionError(f"read {len(slots)} of the {table.count('workflow:')} slots in SCHEDULE_SLOTS")
+    return slots
+
+
+class DispatcherHeartbeatTests(unittest.TestCase):
+    """live-smoke's check that the report Worker still starts the timed runs. Its
+    script runs here with gh replaced by a stub; nothing reaches GitHub."""
+
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.temp = Path(folder.name)
+        source = read("live-smoke.yml")
+        self.job = source[source.index("\n  map-publication:\n"):]
+
+    def heartbeat(self, *answers):
+        """Runs the step. Each gh call gets the next answer: its output, or "error"."""
+        calls, sleeps, replies = (self.temp / name for name in ("calls.txt", "sleeps.txt", "answers.txt"))
+        for path in (calls, sleeps):
+            path.write_text("", encoding="utf-8")
+        replies.write_text("".join(answer + "\n" for answer in answers), encoding="utf-8")
+        stubs = ('gh() { printf "%s\\n" "$*" >> "$CALLS"; '
+                 'answer="$(sed -n "$(( $(wc -l < "$CALLS") ))p" "$REPLIES")"; '
+                 'if [ "$answer" = error ]; then echo "gh: HTTP 502" >&2; return 1; fi; echo "$answer"; }\n'
+                 'sleep() { echo "$1" >> "$SLEEPS"; }\n')
+        result = runner_bash(stubs + run_script(step(self.job, HEARTBEAT)),
+                             {"CALLS": calls.as_posix(), "SLEEPS": sleeps.as_posix(), "REPLIES": replies.as_posix(),
+                              "GITHUB_REPOSITORY": "pro-map/CT-Atlas"})
+        return result, calls.read_text(encoding="utf-8").splitlines(), sleeps.read_text(encoding="utf-8").split()
+
+    def test_a_timed_run_in_the_last_8_hours_passes(self):
+        result, calls, sleeps = self.heartbeat("3")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertNotIn("::", result.stdout)
+        [call] = calls
+        self.assertIn("api repos/pro-map/CT-Atlas/actions/runs?event=workflow_dispatch&per_page=100&created=>=", call)
+        self.assertIn('select(.display_title | startswith("Slot "))', call)
+        since = datetime.strptime(re.search(r"created=>=(\S+)", call)[1], "%Y-%m-%dT%H:%M:%SZ")
+        hours = (datetime.now(timezone.utc).replace(tzinfo=None) - since).total_seconds() / 3600
+        self.assertAlmostEqual(hours, 8, delta=0.1)
+        self.assertEqual(sleeps, [])
+
+    def test_no_timed_run_in_8_hours_fails_the_smoke_run_at_once(self):
+        result, calls, _ = self.heartbeat("0")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("::error title=No timed run for 8 hours::", result.stdout)
+        self.assertEqual(len(calls), 1, "a count of zero is an answer, not an error to retry")
+
+    def test_an_api_that_gives_no_count_is_tried_three_times_then_only_warns(self):
+        for name, answers in {"errors": ("error",) * 3, "no number": ("null", "", "null")}.items():
+            with self.subTest(case=name):
+                result, calls, sleeps = self.heartbeat(*answers)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertIn("::warning title=Dispatcher not checked::", result.stdout)
+                self.assertNotIn("::error", result.stdout)
+                self.assertEqual(len(calls), 3)
+                self.assertEqual(sleeps, ["15", "30"])
+
+    def test_one_failed_call_is_retried(self):
+        result, calls, sleeps = self.heartbeat("error", "2")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertNotIn("::", result.stdout)
+        self.assertEqual((len(calls), sleeps), (2, ["15"]))
+
+    def test_it_runs_on_every_smoke_run_with_the_right_to_list_runs(self):
+        check = step(self.job, HEARTBEAT)
+        self.assertIn("if: ${{ !cancelled() }}", check, "a stale map must not hide a stopped dispatcher")
+        self.assertIn("GH_TOKEN: ${{ github.token }}", check)
+        self.assertRegex(self.job.split("    steps:\n")[0], r"(?m)^    permissions:\n      contents: read\n(?:.*\n)*?"
+                                                            r"      actions: read\n")
+
+    def test_the_window_outlasts_the_longest_wait_between_two_slots(self):
+        # A slot's run is created within its dispatch window after the slot. If every
+        # slot's window ends less than 8 hours after the slot before it, a working
+        # dispatcher always created a run in the 8 hours before any smoke run.
+        source = DISPATCHER.read_text(encoding="utf-8")
+        self.assertRegex(source, r"const slotTitle = slot => `Slot \$\{", "the title the check looks for")
+        slots = dispatcher_slots(source)
+        self.assertGreaterEqual(len(slots), 10)
+        window = timedelta(hours=int(re.search(r"-d '-(\d+) hours'", step(self.job, HEARTBEAT))[1]))
+        paris = ZoneInfo("Europe/Paris")
+        starts = sorted((datetime.combine(date(2026, 11, 1) + timedelta(days=day), time(hour, minute, tzinfo=paris))
+                         .astimezone(timezone.utc), timedelta(minutes=late))
+                        for day in range(400) for hour, minute, late in slots)
+        waits = [later + late - earlier for (earlier, _), (later, late) in zip(starts, starts[1:])]
+        self.assertGreaterEqual(max(waits), timedelta(hours=6), "the night's gap was not found")
+        self.assertLess(max(waits), window)
+
+    def test_the_timetable_reading_sees_every_slot_and_its_window(self):
+        source = textwrap.dedent("""\
+            const DISPATCH_WINDOW_MINUTES = 29;
+            const LONGER_WINDOW_MINUTES = 89;
+            const retriedLonger = slot => ({ ...slot, windowMinutes: LONGER_WINDOW_MINUTES });
+            const SCHEDULE_SLOTS = Object.freeze([
+              { workflow: "update-map.yml", hour: 6, minute: 17, inputs: { mode: "daily" } },
+              retriedLonger({ workflow: "update-map.yml", hour: 12, minute: 17, inputs: { mode: "daily" } }),
+              { workflow: "refresh-sanctions.yml", hour: 4, minute: 47, windowMinutes: 50 }
+            ]);
+            """)
+        self.assertEqual(dispatcher_slots(source), [(6, 17, 29), (12, 17, 89), (4, 47, 50)])
+        for name, edited in {"a helper it cannot read": source.replace("retriedLonger({", "retriedOnce({"),
+                             "a slot written another way": source.replace('{ workflow: "refresh', '{workflow: "refresh'),
+                             "a window with no number": source.replace("windowMinutes: 50", "windowMinutes: LATE")
+                             }.items():
+            with self.subTest(case=name), self.assertRaises(AssertionError):
+                dispatcher_slots(edited)
 
 
 if __name__ == "__main__":

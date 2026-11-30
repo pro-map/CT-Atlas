@@ -56,15 +56,19 @@ jobs:
       - name: Materialize events.json from the store
         run: python3 events_store.py materialize
 
+      # --test-force-exit and the limit: an open timer or socket left by a test would
+      # otherwise hold the Worker deployment lock forever.
       - name: Run the Node regression suite
-        run: node --test tests/*.test.cjs
+        timeout-minutes: 10
+        run: node --test --test-force-exit tests/*.test.cjs
 
       - name: Name the failing Node tests
         # Job logs are not public, annotations are.
         if: failure()
+        timeout-minutes: 10
         shell: bash
         run: |
-          node --test --test-reporter=tap tests/*.test.cjs > node-suite.txt 2>&1 || true
+          node --test --test-force-exit --test-reporter=tap tests/*.test.cjs > node-suite.txt 2>&1 || true
           summary="$(grep -E -A3 '^ *(not ok|error:)' node-suite.txt | grep -v '^--' | head -n 60 | cut -c1-200 | awk '{printf "%s%%0A", $0}')"
           echo "::error title=Node suite::${summary:-the suite failed but named no test}"
 

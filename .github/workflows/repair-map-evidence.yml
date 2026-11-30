@@ -72,17 +72,44 @@ jobs:
           assert not again['after']['duplicate_original_article_groups']
           # No output path outside events and the evidence archive is staged below.
           PY
-      - name: Preserve full original data and correction evidence
+      - name: Preserve the correction evidence
         if: always()
         uses: actions/upload-artifact@v6
         with:
           name: map-evidence-recovery-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/daily-before.json
             ${{ runner.temp }}/map-evidence-receipt.json
             archive/map-evidence-repair-*.json
           retention-days: 7
           if-no-files-found: error
+      # Whether this run changes the data, known before anything is pushed, so that
+      # the snapshot below goes up first. The commit step stages again and finds the
+      # same changes.
+      - name: Stage the corrected database
+        id: stage
+        run: |
+          set -euo pipefail
+          python3 events_store.py stage
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      # The full original data (about 20 MB zipped): the recovery copy of a run that
+      # changes the data or does not finish cleanly. A run with nothing left to
+      # correct leaves main as it was, so it keeps none. It goes up before the push:
+      # a red repair job skips the deploy and the mirror, so a failed upload after
+      # the push would leave main corrected and the site not.
+      - name: Preserve the full original data of a run that changes it or fails
+        if: ${{ always() && (steps.stage.outcome != 'success' || steps.stage.outputs.changed == 'true') }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: map-evidence-snapshot-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/daily-before.json
+          retention-days: 7
+          # Missing only when the run failed before its snapshot: the evidence step
+          # above already reports that.
+          if-no-files-found: ignore
       - name: Commit bounded repair without overwriting concurrent data
         id: commit
         run: |
@@ -109,7 +136,10 @@ jobs:
     needs: repair
     # Publish only a pushed repair; a manual run still republishes main.
     if: ${{ needs.repair.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' }}
-    runs-on: ubuntu-latest
+    # The image of the UI, status and OFAC deploys; ubuntu-latest is now 26.04.
+    runs-on: ubuntu-24.04
+    # Room for deploy-pages' two attempts and the verify retries, not for 6 hours.
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

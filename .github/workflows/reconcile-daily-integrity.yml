@@ -1,12 +1,9 @@
 name: Reconcile daily dataset integrity
+# By hand only. Every map update runs the category `repair --apply` itself after
+# its collection (update-map.yml); only the one-record known-geography fix
+# (--repair-known-geography) is left to a manual run. The push runs of November
+# changed nothing: each one only queued a member of the shared lock and a mirror run.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "daily_reliability.py"
-      - "threat_categories.py"
-      - "tools/daily_publication_audit.py"
-      - ".github/workflows/reconcile-daily-integrity.yml"
   workflow_dispatch:
 permissions:
   contents: write
@@ -43,15 +40,40 @@ jobs:
           python tools/daily_publication_audit.py snapshot
           python tools/daily_publication_audit.py repair --apply --repair-known-geography --output "archive/daily-integrity-repair-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
           python tools/daily_publication_audit.py receipt --output "$RUNNER_TEMP/maintenance-receipt.json"
-      - name: Preserve recovery and exact field-change evidence
+      - name: Preserve the exact field-change evidence
         if: always()
         uses: actions/upload-artifact@v6
         with:
           name: daily-integrity-repair-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/daily-before.json
             ${{ runner.temp }}/maintenance-receipt.json
             archive/daily-integrity-repair-*.json
+          retention-days: 7
+          if-no-files-found: ignore
+      # Whether this run changes the data, known before anything is pushed, so that
+      # the snapshot below goes up first. The commit step stages again and finds the
+      # same changes.
+      - name: Stage the reconciled database
+        id: stage
+        run: |
+          set -euo pipefail
+          python3 events_store.py stage
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      # The full database as it was before the repair (about 20 MB zipped): the
+      # recovery copy of a run that changes the data or does not finish cleanly. A
+      # run that finds nothing to repair leaves main as it was, so it keeps none. It
+      # goes up before the push: a red repair job skips the deploy and the mirror, so
+      # a failed upload after the push would leave main repaired and the site not.
+      - name: Preserve the full snapshot of a run that changes the data or fails
+        if: ${{ always() && (steps.stage.outcome != 'success' || steps.stage.outputs.changed == 'true') }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: daily-integrity-snapshot-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/daily-before.json
           retention-days: 7
           if-no-files-found: ignore
       - name: Commit the bounded repair without overwriting concurrent data
@@ -80,7 +102,10 @@ jobs:
     needs: repair
     # Publish only a pushed repair; a manual run still republishes main.
     if: ${{ needs.repair.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' }}
-    runs-on: ubuntu-latest
+    # The image of the UI, status and OFAC deploys; ubuntu-latest is now 26.04.
+    runs-on: ubuntu-24.04
+    # Room for deploy-pages' two attempts and the verify retries, not for 6 hours.
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

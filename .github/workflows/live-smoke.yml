@@ -175,7 +175,8 @@ jobs:
           node - <<'NODE'
           const fs = require("fs");
           const health = JSON.parse(fs.readFileSync("/tmp/health.json", "utf8"));
-          for (const key of ["ok", "deep_search"]) {
+          // schedule_dispatcher_configured: without it the Worker starts no timed workflow.
+          for (const key of ["ok", "deep_search", "schedule_dispatcher_configured"]) {
             if (health[key] !== true) throw new Error("Worker health flag is not true: " + key);
           }
           if (!health.crypto_version) throw new Error("Crypto backend version missing");
@@ -238,6 +239,10 @@ jobs:
   map-publication:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    permissions:
+      contents: read
+      # The dispatcher check lists this repository's workflow runs.
+      actions: read
     steps:
       - name: Checkout the publication checks
         uses: actions/checkout@v6
@@ -245,4 +250,33 @@ jobs:
           ref: main
       - name: Check the map served by ct-atlas.com and the mirror
         run: python3 tools/daily_publication_audit.py live --url "https://ct-atlas.com" --mirror-url "https://ct-atlas-mirror.fairpeace.workers.dev"
+      # The report Worker starts every timed run, titled "Slot <cron>"
+      # (cloudflare-worker/schedule-dispatcher.js), and two of its slots are at most
+      # 6 hours apart, 7 on the night the clocks go back. None in 8 hours means the
+      # dispatcher stopped (a revoked token, its switch off, a cron that no longer
+      # fires), which the map age above shows only a day later. Only a count of zero
+      # fails the run: an API that gives no count three times is a warning.
+      - name: Check that the dispatcher started a timed run in the last 8 hours
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          since="$(date -u -d '-8 hours' +%FT%TZ)"
+          for attempt in 1 2 3; do
+            if count="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?event=workflow_dispatch&per_page=100&created=>=$since" \
+                 --jq '[.workflow_runs[] | select(.display_title | startswith("Slot "))] | length')" &&
+               [[ "$count" =~ ^[0-9]+$ ]]; then
+              if [ "$count" -gt 0 ]; then
+                echo "The dispatcher started $count timed runs since $since."
+                exit 0
+              fi
+              echo "::error title=No timed run for 8 hours::The report Worker started no run titled 'Slot ...' since $since. Check its GITHUB_DISPATCH_TOKEN secret, SCHEDULE_DISPATCH_ENABLED and its cron triggers."
+              exit 1
+            fi
+            echo "GitHub's API gave no run count (try $attempt of 3)."
+            if [ "$attempt" -lt 3 ]; then
+              sleep $((attempt * 15))
+            fi
+          done
+          echo "::warning title=Dispatcher not checked::GitHub's API gave no run count 3 times; the timed runs of the last 8 hours were not counted."
 

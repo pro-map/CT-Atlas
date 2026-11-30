@@ -22,8 +22,9 @@ READER_TOOLS = re.compile(
     r"enrich_radnuc_background|sync_background_corpus|build_events_lite|build_events_map|"
     r"normalize_actor_group|recover_from_history|compact_mirror_json)\.py"
     r"|" + RUN + r"tools/daily_publication_audit\.py (?:snapshot|repair|receipt|manifest)"
-    # The whole suites read the real file; single test files run by the data jobs do not.
-    r"|node --test tests/\*\.test\.cjs|pytest tests/")
+    # The whole suites read the real file, whatever their options; single test files
+    # run by the data jobs do not.
+    r"|node --test(?: --[\w=-]+)* tests/\*\.test\.cjs|pytest tests/")
 # A bare events.json (not /tmp/events.json or a URL) inside an inline Python script.
 BARE_DATABASE = re.compile(r"(?<![\w/.-])events\.json\b")
 # They materialize themselves.
@@ -75,6 +76,7 @@ class ReadersMaterializeFirstTests(unittest.TestCase):
 
     def test_the_scan_sees_the_kinds_of_reader(self):
         for text in ("run: python -u tools/run_collector_quota_safe.py", "run: node --test tests/*.test.cjs",
+                     "run: node --test --test-force-exit tests/*.test.cjs",
                      "run: python tools/daily_publication_audit.py snapshot", "run: python -m pytest tests/ -q",
                      "run: |\n  python - <<'PY'\n  data = open('events.json').read()\n  PY"):
             with self.subTest(text=text):

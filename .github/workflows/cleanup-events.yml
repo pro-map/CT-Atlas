@@ -118,7 +118,8 @@ jobs:
   deploy:
     needs: cleanup
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # Room for deploy-pages' two attempts of up to 10 min each, 30 s apart.
+    timeout-minutes: 25
     permissions:
       contents: read
       pages: write

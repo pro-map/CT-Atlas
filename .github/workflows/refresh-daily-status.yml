@@ -8,11 +8,9 @@ on:
       - "tools/finalize_daily_status.py"
       - ".github/workflows/refresh-daily-status.yml"
   workflow_run:
-    # Not "Daily RadNuc background archive": it starts 10 min after the map
-    # update's slot and finishes long before it (1-8 min against 60-80), so the
-    # refresh after the map update already publishes the new RadNuc row; a late
-    # one waits for the next map update. Its own trigger only queued one more
-    # member of the shared lock, where a later arrival cancels a pending run.
+    # Not "Daily RadNuc background archive": the refresh after the next map
+    # update publishes its new RadNuc row (tools/finalize_daily_status.py reads
+    # it), so its own trigger would only queue one more member of the shared lock.
     workflows: ["Daily CT Intelligence Map Update"]
     types: [completed]
     branches: [main]
@@ -32,7 +30,9 @@ jobs:
   refresh:
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.head_repository.full_name == github.repository }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # Its deploy starts 1-2 min in, and deploy-pages may try twice, up to 10 min each
+    # and 30 s apart: at 15 min a stalled first attempt left no time for the second.
+    timeout-minutes: 25
     steps:
       - name: Checkout current main
         uses: actions/checkout@v6
@@ -80,15 +80,27 @@ jobs:
           TRIGGER_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
         run: |
           # An unchanged status is already published: redeploying it would only
-          # add a Pages and a mirror deploy. A manual run, and the run after a map
-          # update that did not succeed (its own deploy may be missing), still
-          # republish main as a safety net.
-          if [ "$CHANGED" = "true" ] || [ "$EVENT" = "workflow_dispatch" ] ||
-             { [ "$EVENT" = "workflow_run" ] && [ "$TRIGGER_CONCLUSION" != "success" ]; }; then
+          # add a Pages and a mirror deploy. A manual run still republishes main.
+          if [ "$CHANGED" = "true" ] || [ "$EVENT" = "workflow_dispatch" ]; then
             echo "pages=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "GitHub Pages keeps its current publication."
+            exit 0
           fi
+          # A map update that did not succeed may have stopped before its deploy:
+          # republish main as a safety net, unless ct-atlas.com already serves it.
+          # A run that went red only in its health job has already published. On
+          # 25 Nov the redundant redeploy after one failed as well, and the mirror,
+          # which follows only green runs, skipped both. An unreadable revision
+          # publishes.
+          if [ "$EVENT" = "workflow_run" ] && [ "$TRIGGER_CONCLUSION" != "success" ]; then
+            served="$(python3 tools/daily_publication_audit.py served-revision --url https://ct-atlas.com || true)"
+            if [ -z "$served" ] || [ "$served" != "$(git rev-parse HEAD)" ]; then
+              echo "ct-atlas.com serves ${served:-an unknown revision}, not main; republishing main."
+              echo "pages=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "ct-atlas.com already serves main at $served."
+          fi
+          echo "GitHub Pages keeps its current publication."
       - name: Configure GitHub Pages
         if: steps.publish.outputs.pages == 'true'
         uses: actions/configure-pages@v6

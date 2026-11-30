@@ -4,6 +4,7 @@ import ast
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -15,6 +16,8 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = ROOT / ".github/workflows"
 COMPOSITE = "./.github/actions/build-events-lite"
+# Their deploy jobs run on ubuntu-24.04, like the UI, status and OFAC deploys.
+PINNED_DATA_DEPLOYS = ("update-map.yml", "reconcile-daily-integrity.yml", "repair-map-evidence.yml")
 
 
 def read(name):
@@ -61,8 +64,8 @@ def run_order(block):
     return order
 
 
-# The Node suite counts: several of its tests spawn python3 themselves.
-PYTHON = re.compile(r"(?<![\w.-])python3?(?:\.\d+)?(?![\w.-])|\bnode --test tests/\*\.test\.cjs")
+# The Node suite counts, whatever its options: several of its tests spawn python3 themselves.
+PYTHON = re.compile(r"(?<![\w.-])python3?(?:\.\d+)?(?![\w.-])|\bnode --test(?: --[\w=-]+)* tests/\*\.test\.cjs")
 
 
 def python_commands(step):
@@ -176,11 +179,22 @@ class RunnerImageTests(unittest.TestCase):
                           action_source(COMPOSITE))
         self.assertNotIn("setup-python", stripped)
         with mock.patch(__name__ + ".action_source", return_value=stripped):
-            for name in ("update-map.yml", "cleanup-events.yml", "reconcile-daily-integrity.yml",
-                         "repair-map-evidence.yml"):
+            # Its deploy job still rides the moving label.
+            commands = undeclared_python(read("cleanup-events.yml"))["deploy"]
+            self.assertIn("if python3 tools/build_events_lite.py; then", commands)
+            for name in PINNED_DATA_DEPLOYS:
                 with self.subTest(workflow=name):
-                    commands = undeclared_python(read(name))["deploy"]
+                    # On the moving label they would meet whichever Python it carries.
+                    moving = re.sub(r"(?m)^    runs-on: ubuntu-24\.04", "    runs-on: ubuntu-latest", read(name))
+                    commands = undeclared_python(moving)["deploy"]
                     self.assertIn("if python3 tools/build_events_lite.py; then", commands)
+
+    def test_the_data_deploys_ride_the_image_of_the_other_publishers(self):
+        # ubuntu-latest became ubuntu-26.04 while the UI, status and OFAC deploys stayed on
+        # 24.04 (67783e9): one site was published from two images.
+        for name in PINNED_DATA_DEPLOYS:
+            with self.subTest(workflow=name):
+                self.assertTrue(pinned(jobs(read(name))["deploy"]))
 
     def test_the_scan_fails_a_job_on_the_system_python(self):
         setup = "uses: actions/setup-python@v6"
@@ -194,7 +208,8 @@ class RunnerImageTests(unittest.TestCase):
 
     def test_the_scan_sees_every_way_of_calling_python(self):
         for command in ("python3 <<'PY'", 'python3 "tools/check.py"', "python3 $RUNNER_TEMP/check.py",
-                        "python3.12 tools/check.py", "/usr/bin/python3 -V", "node --test tests/*.test.cjs"):
+                        "python3.12 tools/check.py", "/usr/bin/python3 -V", "node --test tests/*.test.cjs",
+                        "node --test --test-force-exit --test-reporter=tap tests/*.test.cjs > suite.txt"):
             with self.subTest(command=command):
                 self.assertEqual(undeclared_python(workflow("ubuntu-latest", "run: " + command)), {"check": [command]})
         shell = workflow("ubuntu-latest", "shell: python\n        run: print(1)")
@@ -207,7 +222,10 @@ class RunnerImageTests(unittest.TestCase):
         self.assertNotEqual(stripped, source)
         for edited in (stripped, stripped.replace("runs-on: ubuntu-24.04", "runs-on: ubuntu-latest")):
             self.assertEqual(undeclared_python(edited),
-                             {"deploy": ["python3 events_store.py materialize", "node --test tests/*.test.cjs"]})
+                             {"deploy": ["python3 events_store.py materialize",
+                                         "node --test --test-force-exit tests/*.test.cjs",
+                                         "node --test --test-force-exit --test-reporter=tap tests/*.test.cjs "
+                                         "> node-suite.txt 2>&1 || true"]})
 
     def test_the_scan_treats_any_runner_but_a_numbered_image_as_moving(self):
         command = "run: python3 tools/check.py"
@@ -256,6 +274,105 @@ class RunnerImageTests(unittest.TestCase):
         for name in ("Validate Worker JavaScript", "Run the Node regression suite",
                      "Run the Python release checks"):
             self.assertLess(names.index(name), names.index("Deploy Worker"))
+
+
+def lock_block(indent):
+    """A concurrency: block at this indent that takes the data lock, its keys in any order."""
+    return re.compile(rf"(?m)^{indent}concurrency:[ \t]*(?:#.*)?\n(?:(?:{indent}  [\w-]+:.*|[ \t]*#.*)\n)*?"
+                      rf"{indent}  group: [\"']?ct-map-update-main[\"']?[ \t]*(?:#.*)?$")
+
+
+WORKFLOW_LOCK, JOB_LOCK = lock_block(""), lock_block("    ")
+
+
+def lock_holders(source):
+    """{job: its lines} for the jobs in the data lock: every job of a workflow that
+    declares it, and a job that declares it for itself."""
+    everyone = WORKFLOW_LOCK.search(source)
+    return {name: block for name, block in jobs(source).items() if everyone or JOB_LOCK.search(block)}
+
+
+# A finished one-off migration that only runs by hand, left as it is for the owner.
+UNBOUNDED_LEFT_TO_OWNER = {("retire-judicial.yml", "deploy")}
+# The whole Node suite, whatever its options.
+SUITE = re.compile(r"\bnode --test\b[^\n]*\btests/\*\.test\.cjs")
+
+
+def job_limit(block):
+    match = re.search(r"(?m)^    timeout-minutes: (\d+)[ \t]*$", block)
+    return int(match[1]) if match else None
+
+
+class LockHolderTimeoutTests(unittest.TestCase):
+    """While a job of the ct-map-update-main lock runs, every map slot, status refresh
+    and OFAC run queued behind it waits, and GitHub stops a job with no limit only
+    after 360 minutes."""
+
+    def lock_jobs(self):
+        found = {}
+        for path in sorted(WORKFLOWS.glob("*.yml")):
+            found.update({(path.name, name): block
+                          for name, block in lock_holders(path.read_text(encoding="utf-8")).items()})
+        self.assertGreater(len(found), 15, "the lock scan found too few jobs to be trusted")
+        return found
+
+    def test_the_scan_finds_the_lock_for_a_workflow_or_for_one_job(self):
+        # deploy-report-worker.yml declares its own lock on one job: the data lock can
+        # be taken that way too.
+        source = ("on: push\njobs:\n"
+                  "  build:\n    runs-on: ubuntu-24.04\n    steps: []\n"
+                  "  deploy:\n    runs-on: ubuntu-24.04\n    concurrency:  # The data lock.\n      # Shared with the data writers.\n"
+                  "      queue: max\n      group: ct-map-update-main\n      cancel-in-progress: false\n    steps: []\n"
+                  "  worker:\n    runs-on: ubuntu-24.04\n    concurrency:\n"
+                  "      group: ct-atlas-shared-worker-deployment\n    steps: []\n")
+        self.assertEqual(set(lock_holders(source)), {"deploy"})
+        whole = source.replace("jobs:\n", "concurrency:\n  group: \"ct-map-update-main\"\n  queue: max\njobs:\n", 1)
+        self.assertEqual(set(lock_holders(whole)), {"build", "deploy", "worker"})
+        other = source.replace("group: ct-map-update-main", "group: ct-map-update-main-preview")
+        self.assertEqual(lock_holders(other), {})
+
+    def test_no_job_in_the_data_lock_can_hold_it_for_hours(self):
+        unbounded = sorted(key for key, block in self.lock_jobs().items() if job_limit(block) is None)
+        self.assertEqual(unbounded, sorted(UNBOUNDED_LEFT_TO_OWNER))
+
+    def test_a_job_that_deploys_pages_leaves_room_for_its_second_attempt(self):
+        # .github/actions/deploy-pages tries twice, 30 s apart, and deploy-pages itself
+        # gives up after 10 minutes. Two status refreshes did stall that long (10 min 15 s
+        # and 10 min 23 s): their 15-minute job leaves no time for a second attempt.
+        checked = 0
+        for key, block in self.lock_jobs().items():
+            if "uses: ./.github/actions/deploy-pages" in block and key not in UNBOUNDED_LEFT_TO_OWNER:
+                checked += 1
+                with self.subTest(job=key):
+                    self.assertGreaterEqual(job_limit(block), 25)
+        self.assertGreaterEqual(checked, 8)
+
+    def test_a_job_that_checks_nothing_out_gets_minutes_not_hours(self):
+        small = {key: job_limit(block) for key, block in self.lock_jobs().items()
+                 if "actions/checkout@" not in block}
+        self.assertLessEqual({("update-map.yml", name) for name in ("validate_mode", "recovery", "health")},
+                             set(small))
+        for key, limit in small.items():
+            with self.subTest(job=key):
+                self.assertLessEqual(limit, 5)
+
+    def test_every_run_of_the_whole_node_suite_ends_when_its_tests_do(self):
+        # A test that leaves a timer or a socket open keeps node --test running for good
+        # (reproduced), and the UI deploy runs the suite inside the lock. --test-force-exit
+        # ends the run once every test is done; the step limit stops one that never ends.
+        found = 0
+        for path in sorted(WORKFLOWS.glob("*.yml")):
+            for step in steps(path.read_text(encoding="utf-8")):
+                for line in step.splitlines():
+                    if SUITE.search(line) and not line.lstrip().startswith("#"):
+                        found += 1
+                        with self.subTest(workflow=path.name, step=step_name(step)):
+                            self.assertIn("--test-force-exit", line)
+                            limit = re.search(r"(?m)^        timeout-minutes: (\d+)[ \t]*$", step)
+                            self.assertIsNotNone(limit, "the step has no limit of its own")
+                            self.assertLessEqual(int(limit[1]), 10)
+        # The UI deploy and the Worker deploy, each with its failure re-run, and the preflight.
+        self.assertGreaterEqual(found, 5)
 
 
 class WorkerSecretGateTests(unittest.TestCase):
@@ -314,6 +431,331 @@ class PythonTestTriggerTests(unittest.TestCase):
                 for glob in ("*.py", "*.json", ".github/workflows/**", ".github/actions/**",
                              "tools/**", "tests/**", "requirements.txt"):
                     self.assertIn(glob, paths)
+
+    def test_a_branch_commit_runs_them_once_through_its_pull_request(self):
+        # A push to a pull request's branch started them twice, once per event.
+        source = read("python-tests.yml")
+        push = source.split("\n  push:\n", 1)[1].split("\n  pull_request:\n", 1)[0]
+        self.assertIn("    branches: [main]\n", push)
+        pull = source.split("\n  pull_request:\n", 1)[1].split("\n  workflow_dispatch:", 1)[0]
+        self.assertNotIn("branches", pull, "a pull request into any branch still runs them")
+
+    def test_a_workflow_edit_is_checked_against_the_dispatcher(self):
+        # GitHub answers 422 to every timed run of a workflow whose inputs or run-name
+        # no longer match the dispatcher. Only the Worker deploy ran this test, and a
+        # change to a workflow alone does not start that deploy.
+        source = read("python-tests.yml")
+        [check] = [step for step in steps(source) if "node --test tests/schedule-dispatcher.test.cjs" in step]
+        self.assertIn("if: ${{ !cancelled() }}", check, "a failing Python test must not hide it")
+        self.assertTrue((ROOT / "tests/schedule-dispatcher.test.cjs").is_file())
+        for event in ("push", "pull_request"):
+            with self.subTest(event=event):
+                self.assertIn(".github/workflows/**", trigger_paths(source, event))
+
+
+def events(source):
+    """The events under the top-level on: block."""
+    block = re.search(r"(?m)^on:\n((?:[ \t].*\n|\n)+)", source)[1]
+    return re.findall(r"(?m)^  ([\w-]+):", block)
+
+
+def github_paths_match(path, pattern):
+    """GitHub's paths filter: * stops at a slash, ** does not."""
+    return re.fullmatch(re.escape(pattern).replace(r"\*\*", ".*").replace(r"\*", "[^/]*"), path) is not None
+
+
+class PushTriggerTests(unittest.TestCase):
+    """A merge queues every workflow whose push paths it touches, and in the data lock
+    first in, first out. These push runs only repeated what a timed run or the
+    Python tests already do."""
+
+    def test_jobs_a_slot_or_the_tests_already_cover_start_only_when_dispatched(self):
+        # Consolidation watched its own files, never the rule version in collector.py,
+        # and queued a Gemini run after plumbing edits. The RadNuc push job re-ran one
+        # test of python-tests. Every map update runs reconcile's category repair itself;
+        # only its one-record known-geography fix is left to a manual run.
+        for name in ("consolidate-incidents.yml", "daily-radnuc-background.yml", "reconcile-daily-integrity.yml"):
+            with self.subTest(workflow=name):
+                source = read(name)
+                self.assertEqual(events(source), ["workflow_dispatch"])
+                self.assertNotIn("github.event_name == 'push'", source, "a branch left for a push that never comes")
+        self.assertIn("tools/daily_publication_audit.py repair --apply", read("update-map.yml"))
+
+    def test_the_evidence_repair_keeps_its_push_trigger(self):
+        # Five of its November push runs committed real corrections.
+        self.assertEqual(events(read("repair-map-evidence.yml")), ["push", "workflow_dispatch"])
+
+    def test_python_tests_run_on_every_push_the_radnuc_job_watched(self):
+        paths = trigger_paths(read("python-tests.yml"), "push")
+        for changed in ("radnuc_background.py", "radnuc_background_topics.py", "radnuc-background-keywords.json",
+                        "tools/enrich_radnuc_background.py", "tools/news_search.py",
+                        ".github/workflows/daily-radnuc-background.yml"):
+            with self.subTest(path=changed):
+                self.assertTrue(any(github_paths_match(changed, pattern) for pattern in paths))
+        # pytest collects *_test.py.
+        self.assertTrue((ROOT / "tests/radnuc_background_test.py").is_file())
+
+    def test_the_paths_reading_follows_github(self):
+        self.assertTrue(github_paths_match("tools/news_search.py", "tools/**"))
+        self.assertFalse(github_paths_match("tools/news_search.py", "*.py"))
+        self.assertTrue(github_paths_match("radnuc_background.py", "*.py"))
+
+
+def expression(text, context):
+    """The part of GitHub's expression syntax the conditions below use: || and && (each
+    gives one of its operands), == and !=, parentheses, quoted strings, always() and
+    context names. A missing name is empty, as in GitHub."""
+    tokens = re.findall(r"\|\||&&|==|!=|\(|\)|'[^']*'|always\(\)|[\w.-]+", text)
+    position = 0
+
+    def take():
+        nonlocal position
+        position += 1
+        return tokens[position - 1]
+
+    def peek():
+        return tokens[position] if position < len(tokens) else None
+
+    def value():
+        token = take()
+        if token == "(":
+            inner = either()
+            take()
+            return inner
+        if token == "always()":
+            return True
+        return token[1:-1] if token.startswith("'") else context.get(token, "")
+
+    def comparison():
+        left = value()
+        while peek() in ("==", "!="):
+            operator, right = take(), value()
+            left = left == right if operator == "==" else left != right
+        return left
+
+    def both():
+        result = comparison()
+        while peek() == "&&":
+            take()
+            right = comparison()
+            result = right if result else result
+        return result
+
+    def either():
+        result = both()
+        while peek() == "||":
+            take()
+            right = both()
+            result = result or right
+        return result
+
+    return either()
+
+
+class BackgroundCorpusSyncTests(unittest.TestCase):
+    def cleanup(self, **context):
+        line = re.search(r"(?m)^      ARCHIVE_CLEANUP: \$\{\{ (.+) \}\}$", read("sync-background-corpus.yml"))[1]
+        return expression(line, context)
+
+    def test_a_push_only_plans_the_d1_deletions(self):
+        # A merged dedup or sync rule deleted stored articles at once (up to 20,000 a
+        # run) before anyone saw a plan. A timed run sends only its slot, so GitHub
+        # fills in the default cleanup and it applies them; a manual run chooses.
+        self.assertIn("push", events(read("sync-background-corpus.yml")))
+        self.assertEqual(self.cleanup(**{"github.event_name": "push"}), "plan")
+        self.assertEqual(self.cleanup(**{"github.event_name": "workflow_dispatch", "inputs.cleanup": "apply",
+                                         "inputs.slot": "47 20 * * *"}), "apply")
+        self.assertEqual(self.cleanup(**{"github.event_name": "workflow_dispatch", "inputs.cleanup": "plan"}), "plan")
+        self.assertEqual(self.cleanup(**{"github.event_name": "workflow_dispatch"}), "apply")
+        sync = (ROOT / "tools/sync_background_corpus.py").read_text(encoding="utf-8")
+        self.assertIn('default=os.getenv("ARCHIVE_CLEANUP") or "plan"', sync, "the step's only switch")
+
+    def test_the_expression_reading_follows_github(self):
+        self.assertEqual(expression("a == 'x' && 'y' || 'z'", {"a": "x"}), "y")
+        self.assertEqual(expression("a == 'x' && 'y' || 'z'", {"a": "w"}), "z")
+        self.assertEqual(expression("b || 'z'", {}), "z")
+        self.assertIs(expression("always() && (a != 'x' || b == 'y')", {"a": "x", "b": "y"}), True)
+        self.assertIs(expression("always() && (a != 'x' || b == 'y')", {"a": "x"}), False)
+
+
+# Each repair workflow and the report its repair writes, for run 7, attempt 1.
+REPAIRS = {"reconcile-daily-integrity.yml": "archive/daily-integrity-repair-7-1.json",
+           "repair-map-evidence.yml": "archive/map-evidence-repair-7-1.json"}
+
+
+def repair_steps(name):
+    """The steps of a repair workflow's repair job, unnamed ones included, in order."""
+    return re.split(r"(?m)^      - ", job(read(name), "repair"))[1:]
+
+
+def snapshot_condition(name):
+    """The condition of the repair job's upload of the whole database."""
+    [snapshot] = [step for step in repair_steps(name)
+                  if "uses: actions/upload-artifact@" in step and "daily-before.json" in step]
+    return re.search(r"(?m)^        if: \$\{\{ (.+) \}\}$", snapshot)[1]
+
+
+class RepairSnapshotTests(unittest.TestCase):
+    """Reconcile and repair upload the whole database as it was before their repair
+    (about 20 MB zipped). 26 runs since 1 Nov changed nothing and still kept one."""
+
+    def uploads(self, name):
+        repair = repair_steps(name)
+        uploads = [step for step in repair if "uses: actions/upload-artifact@" in step]
+        [snapshot] = [step for step in uploads if "daily-before.json" in step]
+        [evidence] = [step for step in uploads if "daily-before.json" not in step]
+        [stage] = [step for step in repair if "id: stage\n" in step]
+        [commit] = [step for step in repair if "id: commit\n" in step]
+        # Its condition reads the stage step, and it goes up before the commit step pushes.
+        self.assertLess(repair.index(stage), repair.index(snapshot))
+        self.assertLess(repair.index(snapshot), repair.index(commit))
+        return snapshot, evidence
+
+    def test_a_repair_keeps_its_snapshot_only_when_it_changes_the_data_or_does_not_finish(self):
+        for name in REPAIRS:
+            _, evidence = self.uploads(name)
+            condition = snapshot_condition(name)
+            # The stage step's outcome, and whether it staged a change.
+            for (outcome, changed), kept in {("success", "false"): False, ("success", "true"): True,
+                                             ("failure", ""): True, ("skipped", ""): True,
+                                             ("cancelled", ""): True}.items():
+                with self.subTest(workflow=name, outcome=outcome, changed=changed):
+                    context = {"steps.stage.outcome": outcome, "steps.stage.outputs.changed": changed}
+                    self.assertIs(bool(expression(condition, context)), kept)
+            with self.subTest(workflow=name, step="evidence"):
+                self.assertIn("if: always()", evidence, "the small receipts are kept every time")
+                self.assertIn("-repair-*.json", evidence)
+
+    def test_nothing_after_the_push_can_fail_the_repair_job(self):
+        # A red repair job skips the deploy, whose condition has no status function, and
+        # the mirror follows only green runs. A step that failed after the push would leave
+        # main corrected while ct-atlas.com and the mirror keep the old records until the
+        # next deploy.
+        for name in REPAIRS:
+            with self.subTest(workflow=name):
+                repair = repair_steps(name)
+                pushing = [index for index, step in enumerate(repair) if "bash tools/push_data_commit.sh" in step]
+                self.assertEqual(pushing, [len(repair) - 1], "the push is the last step of the job")
+
+
+def database_bytes(value):
+    """events.json as every writer formats it (events_store.canonical)."""
+    return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+
+
+class RepairCommitTests(unittest.TestCase):
+    """Each repair's stage step and then its commit step, run one after the other as
+    the runner runs them, in a checkout of a store-mode main with the real
+    events_store.py and size check. A stub stands in for the push script."""
+    DATABASE = {"last_updated": "2026-11-28T00:00:00+00:00", "number_of_events": 2, "events": [
+        {"id": "n1", "title": "Event n1", "published": "2026-11-20T10:00:00Z", "threat_categories": ["Attack"]},
+        {"id": "o1", "title": "Event o1", "published": "2026-10-02T08:00:00Z", "threat_categories": ["Arrest"]}]}
+
+    @classmethod
+    def setUpClass(cls):
+        folder = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(folder.cleanup)
+        cls.temp = Path(folder.name)
+        # Who commits, for every Git command below, without one more command to configure it.
+        cls.env = {**os.environ, "GITHUB_ACTIONS": "", "GIT_AUTHOR_NAME": "Test", "GIT_AUTHOR_EMAIL": "test@example.test",
+                   "GIT_COMMITTER_NAME": "Test", "GIT_COMMITTER_EMAIL": "test@example.test",
+                   "GIT_CONFIG_COUNT": "1", "GIT_CONFIG_KEY_0": "commit.gpgsign", "GIT_CONFIG_VALUE_0": "false"}
+        main = cls.main = cls.temp / "main"
+        (main / "tools").mkdir(parents=True)
+        for name in ("events_store.py", ".gitattributes", "tools/check_committed_sizes.py"):
+            (main / name).write_bytes((ROOT / name).read_bytes())
+        (main / ".gitignore").write_text("/events.json.store-base\n", encoding="utf-8", newline="\n")
+        (main / "events.json").write_bytes(database_bytes(cls.DATABASE))
+        cls.git(main, "init", "--quiet", "--initial-branch=main")
+        cls.git(main, "add", "--", ".")
+        cls.git(main, "commit", "--quiet", "-m", "Seed")
+        # The expand and the contract commits: since then data/events/ is the database.
+        # The contract leaves events.json and the record of the store it was built
+        # from, as materialize does after a checkout.
+        for direction in ("expand", "contract"):
+            cls.store(main, "migrate", direction)
+            cls.git(main, "commit", "--quiet", "-m", direction.capitalize())
+
+    @classmethod
+    def git(cls, repo, *args):
+        return subprocess.run(["git", *args], cwd=repo, check=True, capture_output=True, text=True,
+                              env=cls.env).stdout.strip()
+
+    @classmethod
+    def store(cls, repo, *args):
+        result = subprocess.run([sys.executable, "events_store.py", *args], cwd=repo, capture_output=True, text=True,
+                                env=cls.env)
+        assert result.returncode == 0, result.stdout + result.stderr
+
+    def checkout(self, name):
+        """A copy of main's materialized checkout, as the repair job starts."""
+        repo = self.temp / name
+        shutil.copytree(self.main, repo)
+        return repo
+
+    def run_step(self, repo, name, step_id):
+        """What the step wrote to GITHUB_OUTPUT, once it has passed."""
+        [step] = [step for step in repair_steps(name) if f"id: {step_id}\n" in step]
+        script = textwrap.dedent(step.split("        run: |\n", 1)[1])
+        output = self.temp / f"{repo.name}-{step_id}-output.txt"
+        output.write_text("", encoding="utf-8")
+        stubs = ('python3() { "' + Path(sys.executable).as_posix() + '" "$@"; }\n'
+                 'bash() { echo "$*" >> "$PUSHES"; }\n')
+        result = subprocess.run(["bash", "-e", "-c", stubs + script], cwd=repo, capture_output=True, text=True,
+                                env={**self.env, "GITHUB_OUTPUT": output.as_posix(), "GITHUB_RUN_ID": "7",
+                                     "GITHUB_RUN_ATTEMPT": "1", "PUSHES": self.pushes(repo).as_posix()})
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        return dict(line.split("=", 1) for line in output.read_text(encoding="utf-8").splitlines())
+
+    def pushes(self, repo):
+        return self.temp / f"{repo.name}-pushes.txt"
+
+    def pushed(self, repo):
+        path = self.pushes(repo)
+        return path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+
+    @staticmethod
+    def keeps_snapshot(name, staged):
+        """Whether the upload of the whole database runs after this stage step."""
+        context = {"steps.stage.outcome": "success", "steps.stage.outputs.changed": staged.get("changed", "")}
+        return bool(expression(snapshot_condition(name), context))
+
+    def test_a_repair_that_changes_the_data_is_staged_first_then_committed_and_pushed(self):
+        for name, report in REPAIRS.items():
+            with self.subTest(workflow=name):
+                repo = self.checkout(Path(name).stem + "-changed")
+                before = self.git(repo, "rev-parse", "HEAD")
+                # The repair: another category on one record, and its report.
+                value = json.loads((repo / "events.json").read_text(encoding="utf-8"))
+                value["events"][1]["threat_categories"] = ["Attack"]
+                (repo / "events.json").write_bytes(database_bytes(value))
+                (repo / report).write_text("{}\n", encoding="utf-8")
+                staged = self.run_step(repo, name, "stage")
+                self.assertEqual(staged, {"changed": "true"})
+                self.assertTrue(self.keeps_snapshot(name, staged))
+                self.assertEqual(self.pushed(repo), [])
+                # The commit step stages again, finds the same changes and commits them.
+                committed = self.run_step(repo, name, "commit")
+                head = self.git(repo, "rev-parse", "HEAD")
+                self.assertEqual(committed, {"changed": "true", "data_sha": head})
+                self.assertEqual(self.git(repo, "rev-parse", "HEAD^"), before)
+                self.assertEqual(set(self.git(repo, "show", "--name-only", "--format=", "HEAD").split()),
+                                 {"data/events/2026-10.jsonl", "data/events/meta.json", report})
+                self.store(repo, "check")
+                self.assertEqual(self.pushed(repo), ["tools/push_data_commit.sh"])
+
+    def test_a_repair_with_nothing_to_change_neither_keeps_a_snapshot_nor_commits(self):
+        for name, report in REPAIRS.items():
+            with self.subTest(workflow=name):
+                repo = self.checkout(Path(name).stem + "-unchanged")
+                before = self.git(repo, "rev-parse", "HEAD")
+                (repo / report).write_text("{}\n", encoding="utf-8")
+                staged = self.run_step(repo, name, "stage")
+                self.assertEqual(staged, {"changed": "false"})
+                self.assertFalse(self.keeps_snapshot(name, staged))
+                self.assertEqual(self.run_step(repo, name, "commit"), {"data_sha": before})
+                self.assertEqual(self.git(repo, "rev-parse", "HEAD"), before)
+                self.assertEqual(self.pushed(repo), [])
 
 
 class CollectionFailFastTests(unittest.TestCase):
@@ -506,7 +948,11 @@ class StarvedRunTests(unittest.TestCase):
         refresh = read("refresh-daily-status.yml")
         self.assertIn('workflows: ["Daily CT Intelligence Map Update"]', refresh)
         self.assertIn("types: [completed]", refresh, "it runs after any conclusion, red included")
-        self.assertIn('[ "$TRIGGER_CONCLUSION" != "success" ]', refresh, "and then republishes main")
+        # It republishes main when the red run's own deploy is missing, and stays green
+        # without a deploy when the run published before its health job failed: the
+        # mirror follows that green refresh either way.
+        self.assertIn('[ "$TRIGGER_CONCLUSION" != "success" ]', refresh)
+        self.assertIn("daily_publication_audit.py served-revision --url https://ct-atlas.com", refresh)
         mirror = read("deploy-cloudflare-mirror.yml")
         self.assertIn('- "Refresh daily collection status"', mirror)
 
