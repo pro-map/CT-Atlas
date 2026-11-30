@@ -8,9 +8,9 @@ The plan the owner approved on 2026-11-07 for moving the map database out of a s
 | Phase | What | When | State |
 | --- | --- | --- | --- |
 | 0 | Hardening: shared push script, fail-closed readers, staged size checks, mirror rehearsal over 25 MiB | by 2026-11-11 | merged 2026-11-07 (222772c) |
-| 1 | Store code and workflow glue, legacy mode: `events_store.py`, materialize/stage/check in every job, the migration workflow, the guard test, AGENTS.md | by 2026-11-14 | this change |
-| 2 | Expand: the owner dispatches `migrate-events-store.yml` (direction `expand`), then at least 5 days of dual-write | about 2026-11-17 | not started |
-| 3 | Contract: stop tracking `events.json` | 2026-11-24 to 26, at the latest 2026-12-08 | not started |
+| 1 | Store code and workflow glue, legacy mode: `events_store.py`, materialize/stage/check in every job, the migration workflow, the guard test, AGENTS.md | by 2026-11-14 | merged 2026-11-11 (f38054c) |
+| 2 | Expand: the owner dispatches `migrate-events-store.yml` (direction `expand`), then at least 5 days of dual-write | about 2026-11-17 | expand 2026-11-14 (aa52a43) |
+| 3 | Contract: stop tracking `events.json` | 2026-11-24 to 26, at the latest 2026-12-08 | contract 2026-11-27 (204ff1a) |
 | 4 | Watch 2 weeks, then remove the legacy and dual code | after 2027-01-15 | not started |
 
 Measured on 2026-11-11: `events.json` is 50,080,729 bytes (47.8 MiB), 7,232 events, growing
@@ -20,13 +20,18 @@ project's size check warns at 80 MiB (about 2026-12-24) and GitHub refuses the p
 by month the same data is 7 files, the largest 22.6 MiB (2026-10), plus a 24 KB
 `meta.json`; the real file rebuilds byte for byte.
 
+Measured in November 2026: `events.json` grows 0.9 to 1.1 MB a day (66,749,900 bytes and
+9,523 events at the contract on 2026-11-27; 69,355,276 bytes and 9,836 events on
+2026-11-30).
+
 ## Why
 
 - `events.json` keeps every event of the last 180 days with its related articles, and it
   has no plateau before about April 2027.
-- `events-lite.json` and `events-map.json` (about 13-14 MB) reach the mirror's 25 MiB
-  per-file cap around the end of December; the chunked path that serves them was
-  rehearsed end to end in phase 0.
+- `events-lite.json` and `events-map.json` (about 19.5 MB on 2026-11-30) reach the
+  mirror's 25 MiB per-file cap around 22 to 27 Dec 2026; the chunked path that serves them
+  was rehearsed end to end in phase 0. The fix for the mirror's chunked files is a separate
+  pull request from the 2026-11-27 stability audit.
 - Status-only commits (47 of 109 in 14 days) each rewrite the whole 45+ MB file.
 
 ## The decision
@@ -202,7 +207,9 @@ uncontract rollback open for 4 to 6 weeks). The sequence is in section D. Exit c
 - consolidate commits month files plus `meta.json`;
 - deploy verify, the mirror run and live-smoke are green;
 - the Pages manifest `record_count` equals the previous count plus that day's additions;
-- the largest committed file is under 25 MiB.
+- the largest month file is under 40 MiB, and no committed file is over 80 MiB. December's
+  month file will reach about 26 MiB, which `check_committed_sizes` only warns about at
+  40 MiB.
 
 **Phase 4**: watch for 2 weeks, then after 2027-01-15 (owner's decision) remove the legacy
 and dual branches from `events_store.py` and the workflows, and remove `events.json` from
@@ -216,6 +223,10 @@ only reaches 100 MiB around 2027-01-27 and would change every writer's bytes.
 
 T-2 days: the owner sends the agent message (below) and announces a freeze window from
 T-1 h to T+3 h: no human or agent pushes touching `events.json` or `data/events`.
+
+Operating rule: dispatch `migrate-events-store.yml` only while the owner is at the screen,
+and cancel the run if it is not approved within 15 minutes. A run waiting for approval
+holds the map's `ct-map-update-main` lock (1 h 39 min on 2026-11-27).
 
 1. Dispatch `migrate-events-store.yml` with `direction=contract` and `dry_run=true`. The
    workflow is in the `ct-map-update-main` lock (queue: max, cancel-in-progress: false),
@@ -263,8 +274,8 @@ contract commits.
   and removes the `.gitignore` lines, then commits. The verification requires the new
   `events.json` to equal `build --ref` of the commit before. Dual-write resumes,
   consistent immediately. This works only while the rebuilt file stays under about
-  95 MiB, so until about 2027-01-05 at the 14-day rate; after that the only option is to
-  fix forward.
+  95 MiB, so until about 27 Dec 2026 to 2 Jan 2027 at the 0.9 to 1.1 MB a day measured in
+  November 2026; after that the only option is to fix forward.
 - **R2, code rollback**: never revert the `events_store.py` or workflow code while
   authority is `"store"`; run R1 first. If someone reverts anyway: the old code finds no
   `events.json`, and the snapshot step and the guards fail closed; a reverted contract

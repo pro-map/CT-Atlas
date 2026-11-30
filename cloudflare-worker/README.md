@@ -38,6 +38,10 @@ This folder contains the upgraded Cloudflare Worker used by CT Atlas.
 
 ## Deploy to the existing Worker
 
+> **Superseded** by [`.github/workflows/deploy-report-worker.yml`](../.github/workflows/deploy-report-worker.yml),
+> which deploys the Worker on every push to main that touches its paths (`cloudflare-worker/**`
+> among them). The manual steps below are kept for reference only.
+
 Deploy these four files to the existing `ct-report-generator` Worker, with `index.js` as the entry module.
 
 Preserve the existing Worker bindings and variables, especially:
@@ -52,7 +56,7 @@ Do not create a new Durable Object namespace if the existing Worker already has 
 
 ## Important
 
-GitHub Pages deployment does not deploy Cloudflare Workers. The Worker files in this folder must therefore be deployed separately to the existing Cloudflare Worker before server-side 20-minute enforcement and the Admin Usage dashboard become authoritative.
+GitHub Pages deployment does not deploy Cloudflare Workers. `.github/workflows/deploy-report-worker.yml` deploys the Worker files in this folder to the existing Cloudflare Worker; it supersedes the manual deploy above.
 
 ## Deep Search v5.9
 
