@@ -6088,10 +6088,10 @@ function removeRetiredJudicialData(data) {
     return result;
 }
 
-// A stalled connection never rejects by itself, so neither the fallbacks nor the
+// A stalled connection never rejects by itself, so neither the fallback nor the
 // retry would run and the page stayed on "Loading database..." until reloaded. The
 // clock restarts on every chunk: it stops a silent server, not a slow link, which
-// needs minutes for the full file on a poor connection.
+// needs minutes for either map file on a poor connection.
 const MAP_DOWNLOAD_STALL_MS = 30 * 1000;
 
 function guardMapDownload(start) {

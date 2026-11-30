@@ -4,9 +4,10 @@ description: >
   neither the map nor the Worker read) and events-map.json (only the attacks the map shows,
   plus a whole-database summary) from the events.json in the checkout, right before the site
   is published. Builders retain their fallbacks; final integrity validation blocks incomplete publication. The
-  map and the Worker fall back to the next larger file. It also leaves the background jobs'
-  data (archive/, quota/) out of the published site: nothing on the site reads it, and it
-  grows every night.
+  map falls back from events-map.json to events-lite.json and stops there: it never reads
+  events.json. The Database panel and the Worker fall back from events-lite.json to
+  events.json. It also leaves the background jobs' data (archive/, quota/) out of the
+  published site: nothing on the site reads it, and it grows every night.
 runs:
   using: composite
   steps:
@@ -28,7 +29,7 @@ runs:
           echo "events-lite.json built."
         else
           rm -f events-lite.json
-          echo "::warning::events-lite.json could not be built; the map and the Worker will use the full events.json."
+          echo "::warning::events-lite.json could not be built; the Database panel and the Worker will use the full events.json, and the map has no file to fall back on."
         fi
     - name: Build events-map.json
       shell: bash
