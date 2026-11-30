@@ -6120,10 +6120,14 @@ function guardMapDownload(start) {
 // database without the collector's bookkeeping fields, which loadMapDatabase reduces
 // to the map's shape. It is derived at publication time from the events.json being
 // deployed, so it is never older than it. Nothing comes after it: a publication always
-// has all three files, so only a bad link gets here, where events.json (20.7 MB
-// compressed) was the download least likely to succeed, and it drew another map, with
-// no attack_update flags or borrowed locations (3,099 points instead of 2,686 on
-// 27 Nov). A failure here shows RETRY (startMapLoad).
+// has all three files, so only a bad link makes both of the map's files fail, and on
+// that link events.json (20.7 MB compressed) was the download least likely to succeed.
+// It also drew another map, with no attack_update flags or borrowed locations (3,099
+// points instead of 2,686 on 27 Nov). Until the map has loaded once, a failure here
+// shows RETRY (startMapLoad); after that, a refresh (refreshMapPublication) keeps the
+// map on screen and retries with its backoff. Neither file is committed: a local
+// preview of the map needs tools/build_events_lite.py and tools/build_events_map.py
+// run first.
 // no-cache, not no-store: the browser revalidates on every load, so nothing stale is
 // shown, and an unchanged file costs a 304 instead of 5.8 MB.
 function loadEventsDatabase() {
