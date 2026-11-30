@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-11-29T11:52:17.676244+00:00",
+  "removed_at": "2026-11-30T11:55:12.649357+00:00",
   "reason": "Aged out of the map's 180-day retention; kept for the background archive.",
   "events": [
     {
@@ -4181,6 +4181,182 @@
       "country": "Iran",
       "ai_relevance_score": 70,
       "ai_relevance_reason": "Reports an attack on commercial shipping within the maritime security scope.",
+      "related_articles": []
+    },
+    {
+      "id": "8db9dc7d48180692",
+      "incident_id": "inc-daa0da48161ed7de",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNXhpcFFFeUxlZEVISUpjS1JQU2tqdkRqSEdfMms3WXQ0OHhnWUZmVXpQLXJCWDdjZF8wbFdVUjl5VERmYjVYRzlUa0JFb1Nyb2NiYXA2QnlxN1EybkZWOS0xTmVLRHhyOHdsMUprV0QybFBjcFphWlhCWGt5Wmh0elF3VnpYX0JmVml0SkZZYmtMR2txa1ZORXV2X25JMDBIQmc1VjZPWGF3Z1NIMjRfMUs1N1ZZUHpKMUItWmRiZExuOGZJdVlzeVo3dEg3eDdv?oc=5",
+      "title": "Hezbollah Launches Cross-Border Attack Amid Israeli Strikes in Lebanon",
+      "summary": "Hezbollah carried out cross-border rocket or military attacks amidst ongoing Israeli strikes in Lebanon.",
+      "original_title": "Hezbollah launches cross-border attack as Israeli strikes kill nine in Lebanon",
+      "original_language": "en",
+      "source": "France 24",
+      "published": "2026-06-03T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Hezbollah",
+      "primary_event_type": "ATTACK",
+      "country": "Lebanon",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete cross-border attack by Hezbollah.",
+      "related_articles": []
+    },
+    {
+      "id": "22be0910a6fb2035",
+      "incident_id": "inc-6a714299856704e4",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVDk0YjhqdVFTclVBZ1YwM0h1SVlaem9MZ0tHVFo4S1lxeUVCLXpIQzY3Vm03ZHlFbDhZLVFkN3V2Sksyb0sxbHRIM2FUbkp0bkdnSGY0eERDZ1Y0dG4yS3BLVEZZQ0NReUo4NFdMeXNtUjRhbi1QZG00XzlFSW4zdTRiNS1zbTRJemN5R3VpMDdjVTNrQktFTURSaU10NmdPLWhlWUhqdkNqZ2ZIQ0VNSWZUN3R6Zzdid2E4clJRWmtMRHViemVScW1QWHY5UHpXaGp5S1JmeE5lSEM5ZW95NDhhRQ?oc=5",
+      "title": "Islamic State Issues Direct Threat Against Pope Leo XIV Ahead of Spain Trip",
+      "summary": "The Islamic State terrorist group issued a direct propaganda threat online against Pope Leo XIV before his planned trip to Spain.",
+      "original_title": "\"Fais que ses jours soient les derniers\" : l’État islamique menace directement le pape Léon XIV avant son voyage en Espagne",
+      "original_language": "fr",
+      "source": "Tribune Chrétienne",
+      "published": "2026-06-03T07:00:00+00:00",
+      "category": "Online / Cyber / AI",
+      "categories": [
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ONLINE_CYBER_AI",
+      "country": "Spain",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Reports a direct terrorist propaganda threat issued by ISIS.",
+      "related_articles": [
+        {
+          "title": "Pope's visit to Spain: Leo XIV threatened by Islamic State",
+          "original_title": "Visite du pape en Espagne : Léon XIV menacé par l'État islamique",
+          "original_language": "fr",
+          "summary": "The Islamic State has issued online propaganda threats regarding the upcoming papal visit to Spain.",
+          "published": "2026-06-04T07:00:00+00:00",
+          "source": "Europe 1",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNGtVZ0xoanR2ak9HYzNiNUNiRFpiV25Wak91VTYzcG8zWGtfUV92Q1lMNGhuNWJfYmZiS3NYeUhkY2k4TjlhdXVCbjdyeFVqek5BRWJPQl9WYk4xbGJUb1lHekxvSUprSEk4dDhzUl9qUkNaaGtRRDZvOEIwelpTMHVDTVpPRU03RjhQZnB1R3dTZVJ2Yk1LanhCLXlWVGlDLUhuSWItQ1jSAa4BQVVfeXFMT1ZHcTFJMVRPZUdmMkNSUUk1dVRIbXJIWk56enJITWZVSHpETnhsa3VHTWJGWHFpV3VYWThoWTlQZ1VxMzZCUTZDVU9iNjRzdkdRblFIa0pVRndMcTNMc0dGYWduQV9EZ1RzbTR2bzdNcWZIS2ltOGdydFdEUnA4UVB2N01Zc0V2NHFqejBncU04VzlReVg3UXBwNjJ6bUFNaG5iQmN1dVBpSGEzYUZ3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f813180fcd7d9b71",
+      "incident_id": "inc-767b528e962f8c1b",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRHlEYkR1ZHVtV1p4TXBMMTAzZWtSTDRfN3AzbnVaaDhvaHd3cl9oV2VGLXVFREFZZFNvWnQwMGZwWVpnMXZzbnViamEyRWM0OXUxU2RPSlNBaGxEa3MwUEU3NEFNNnFHWW5fWUJwU01IaWlxdElzLWItMFl2VGI3WlZBQnFfaXdDLW9uYUs2eDhLNnNVbHg4Q1N5ZEpHLWNkeW1JczNtd1FraDNSQWM2QUI1VXprNGt6clA4RA?oc=5",
+      "title": "Troops Arrest Suspected Terrorist Logistics Supplier, Informant in Maiduguri",
+      "summary": "Military troops in Maiduguri arrested a suspected terrorist logistics supplier and an informant.",
+      "original_title": "Troops Arrest Suspected Terrorist Logistics Supplier, Informant in Maiduguri",
+      "original_language": "en",
+      "source": "zagazola.org",
+      "published": "2026-06-03T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Nigeria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete military arrest of terrorist logistics suppliers and informants.",
+      "related_articles": []
+    },
+    {
+      "id": "5040a7799937f698",
+      "incident_id": "inc-d5f220a793746ee3",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcHhNZ1RWbjJPNEw4aHluaUIzRDRldjdzbFJnclBoTFIwdHczdVIxUzFLSHpEclg3Wm92OE1hd0o5U3VSSGxvZ1dEN3hJZS1IcjVhQkxfMWlFUF9WSEpsRXlXbVJJV1Z3cTJ6TF95d3lxNlJFM0xQZzFod012TGVmUTFvdWxnUG5qT2c?oc=5",
+      "title": "Mozambique: Insurgents loot farmland, steal crops",
+      "summary": "Insurgents in Cabo Delgado, Mozambique, raided and looted farmland, stealing crops from local residents.",
+      "original_title": "Mozambique: Insurgents loot farmland, steal crops",
+      "original_language": "en",
+      "source": "CLUB OF MOZAMBIQUE",
+      "published": "2026-06-03T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ATTACK",
+      "country": "Mozambique",
+      "region": "Cabo Delgado",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete operational raid and looting incident by militant insurgents in Cabo Delgado.",
+      "related_articles": []
+    },
+    {
+      "id": "ca01d3eb312d5442",
+      "incident_id": "inc-599b8bb9d3aa63c7",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUVdVWjBieEZUZHVZbk1uU3o2aV9HaXpDaXJxQmRkeXNKOFhGWnZjWTNmRUR0QlVjY2wyTGl3LVBSY0wxZktJSWFXeEtXOW1VbFpYWTZ4S2xpQnpSZVNfQWlsZm9wRTBTNDh0eHhsMjN5dHlvelhpSXQ0SGR4RkNzTF80RDBialVieXpVbGMzRGc1b1FzNWE3UXdRYjQ2RTRob1RHekxwWVE0aVJCRE9lOG5DZlNwV2xSWTVLcXpTQdIB0wFBVV95cUxOVGsxVFFTb1VWdy1hT1hEbTN6WlNrMEx4d3pROVU1S1EyRi1PUkJxV25TZGsydzFQaE83am1tQzk0b2ZINm14MVVfMWZQVTV3cXdxekZScmFiU1plRnFoWnlEX1JaVkFnNzFCLWZjR09uZ2pyMElKVHd1eFlJUnZfa1JIcFA0cndhQUp1WVFLbzFTRWhzN3lzVzhsaTBZNlhpUU9DTkZqazExaXpnQVB3UnV6dFVidUQ3Y01oM3BqbHItWWNldUxCdkp4UER2WFpqTG9V?oc=5",
+      "title": "Bradenton man arrested for attempting to sell stolen radiological device",
+      "summary": "A man in Bradenton, Florida, was arrested after he attempted to list a stolen radiological device for sale on Facebook Marketplace.",
+      "original_title": "Bradenton man arrested after stolen radiological device listed on Facebook Marketplace",
+      "original_language": "en",
+      "source": "ABC7 WWSB",
+      "published": "2026-06-03T07:00:00+00:00",
+      "category": "Radiological/Nuclear",
+      "categories": [
+        "Radiological/Nuclear"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "United States",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports on the arrest of an individual trafficking a stolen radiological device, which falls under nuclear safety/security concerns.",
+      "related_articles": [
+        {
+          "title": "Bradenton man arrested for stolen radioactive device",
+          "original_title": "Bradenton man arrested after listing stolen radioactive device for sale on Facebook: FHP",
+          "original_language": "en",
+          "summary": "A Florida man was taken into custody by authorities after listing a stolen radioactive device for sale online.",
+          "published": "2026-06-03T07:00:00+00:00",
+          "source": "WFLA",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObFlGbEtwNFdpLS1YLUZTRDkxZXh5aDBEeDhtT1ZzdUZobTRTLTJGY21kVEZ3dGlMeDNHckJla0MzUHVjMk1qZEdUcktzYWpNV2RsZXFDSU5tbDJaTlNnS2UyMnBJeFFuanVjV2R5QnlHQmJIUFZ5di1jVlJqbE9Demc4bjhxWUtUd2wzN0VUczFHYm1XaXhFZjZZY3c1VnNzd3prZ1IxNm1nSWpjUmpkLXpHV09lZl9idEZxY08wUmlBajBJSU5zRlJIRDJlcUZIaVhfVTlmRdIB3AFBVV95cUxOU3JxdmlXVUY3a0pTTDRTSERjRkxTV0wyOFNOME9CeE0tY2RuTi1RNHNyaTRiM1E0ZXdaR3JLZ2xoSTFhODVQTXVJbVFUS19EZHpHR1R6UGdYMkUyVmV0QW5UTHBCWEduRnNfMlY1U2xVb0xQTDY2dWpzdWw1WjRlT2xBV0RpZ3VBVkpfS0h0SXZSRHRBVi1aVDhack1IOXRGbVdfalhacG8xMWcxRXBMbmNiMnV4RE9SSnF4M1hrUkQ4Y0ptN0tBX21Wb3V4ZUQ5Y1liU240dFk2ZGxM?oc=5"
+        },
+        {
+          "title": "Police report on stolen radioactive device sale",
+          "original_title": "A Florida suspect stole a radioactive device to sell on Facebook, police say",
+          "original_language": "en",
+          "summary": "Law enforcement officials confirmed the arrest of a suspect attempting to sell a stolen radioactive device online.",
+          "published": "2026-06-03T07:00:00+00:00",
+          "source": "Miami Herald",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MX2RvMVpPWWRTMU52bEMwOE0wbkE2MzNhOHFJOVVaN2c5S1hLQVNreVhyT0VyaXZINHlVdDVPSW00VXY3aDNPWmVlS0Q5c0tUWWF5U0pjVHVRWVBBWHk3MklNcVdxM0lfaEl6ZVhBZ0htQUJy0gF0QVVfeXFMT1VjTTZmUVJBV0FfUnBGR2pKZVdiVXdkaXkzcDB3Sk96X1ZxcnlhcFA3c2htdVdJdER5cVUwaEZSQkIycEh4S1FSdEhNcDZCRDJVWnNvM3JGd3ZjUXNES09ZbVdtUTVjQTBHeno3OWlpcUJZQ1k?oc=5"
+        },
+        {
+          "title": "Arrest in Florida over stolen radioactive device",
+          "original_title": "Stolen Radioactive Device Listed For Sale On Facebook Leads To Bradenton Man’s Arrest",
+          "original_language": "en",
+          "summary": "Patch reports that a man in Bradenton has been arrested for listing a stolen radioactive device for sale on social media.",
+          "published": "2026-06-03T07:00:00+00:00",
+          "source": "Patch",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUo0TVloLWZrc0RiQ242TVFmWXBQZFFFeVlBUVNRZU90YS1LT0w5VndHX2M2VVdzblhXS3ZpUjdlQTZkTHVmTGxoYWc0WlpIWUx6cDlxZTYxNUpPc1U4X1NfVTFDajJKOENvVi11cUh5NlEtU0FhLXdkTnlnR2Nta0tqcjhLNnRkZ05oYmxPSTFMVHpwb3NFNGgzQmtzU3pBa2ZhcTUwSGlpOE5GQm1F?oc=5"
+        },
+        {
+          "title": "Florida man arrested for selling stolen radioactive device",
+          "original_title": "Florida man arrested trying to sell stolen radioactive device on Facebook: FHP",
+          "original_language": "en",
+          "summary": "Authorities arrested a Florida suspect for attempting to sell a stolen radioactive item via Facebook.",
+          "published": "2026-06-04T07:00:00+00:00",
+          "source": "FOX 13 Tampa Bay",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTExIR0poa3FHMl9UMVZlSDVraWYyeTVZWlExaTdkOTQ0ZHlwZzZ1bDN3SmExZEdHVjJkZnRibzFlcE1jM00wbVFEcnh5b3FxR1V6NXZWVVF6R1lhSlhzT1ZsWVU5ZDM2enZtcFluTElZYmxzYnh6NFpsNTZJcmdvU2lhYTN2d3YyOFNVVENYNDhmOXRFUHVpMTQ3R1lQNjRld3NoNA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c6bd411800f39383",
+      "incident_id": "inc-b4e67b96072156e4",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTmctYXpKLTgyclNzemw5VEtCUVFCcmdnVmdQd0RyaDRDWmNBVEo5WVo5eWR4aU8zd2hQT2NJbThvMnVSMzh5MThRSFFtWmVqLXNDVmFHWjFzSnB4eS1TVGdrMjFDN2hkbVVDQWdZZWx4Um02VmpOeS1lTjEzZGxISmtsUUNEeDBIWURFVVc5X1AzcDdHbGdyWENNY3JvRXl2RHBqZFRSeGtwWkxkQWNnb1Nqb3NzRU5JbWRqRzE2Wi1Rdk5JbEtSS2pPMkw3b3B0TWdaT1pnUQ?oc=5",
+      "title": "Military air strikes neutralise insurgent commanders in Lake Chad",
+      "summary": "Military air strikes in the Lake Chad region neutralized over 50 insurgents and key commanders.",
+      "original_title": "Military Air Strikes Neutralise Key Terrorist Commanders, Over 50 Insurgents in Lake Chad Region",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-06-03T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Chad",
+      "region": "Lake Chad",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete military operation against non-state insurgents.",
       "related_articles": []
     }
   ]
