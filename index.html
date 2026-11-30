@@ -6088,10 +6088,10 @@ function removeRetiredJudicialData(data) {
     return result;
 }
 
-// A stalled connection never rejects by itself, so neither the fallbacks nor the
+// A stalled connection never rejects by itself, so neither the fallback nor the
 // retry would run and the page stayed on "Loading database..." until reloaded. The
 // clock restarts on every chunk: it stops a silent server, not a slow link, which
-// needs minutes for the full file on a poor connection.
+// needs minutes for either map file on a poor connection.
 const MAP_DOWNLOAD_STALL_MS = 30 * 1000;
 
 function guardMapDownload(start) {
@@ -6116,11 +6116,20 @@ function guardMapDownload(start) {
 }
 
 
-// The map reads events-lite.json: only the fields it uses (~64% smaller than events.json).
-// It is derived at publication time from the events.json being deployed, so it is never older
-// than it; if it is missing or unusable, fall back to the full file.
+// The map's second file, when events-map.json fails: events-lite.json, the whole
+// database without the collector's bookkeeping fields, which loadMapDatabase reduces
+// to the map's shape. It is derived at publication time from the events.json being
+// deployed, so it is never older than it. Nothing comes after it: a publication always
+// has all three files, so only a bad link makes both of the map's files fail, and on
+// that link events.json (20.7 MB compressed) was the download least likely to succeed.
+// It also drew another map, with no attack_update flags or borrowed locations (3,099
+// points instead of 2,686 on 27 Nov). Until the map has loaded once, a failure here
+// shows RETRY (startMapLoad); after that, a refresh (refreshMapPublication) keeps the
+// map on screen and retries with its backoff. Neither file is committed: a local
+// preview of the map needs tools/build_events_lite.py and tools/build_events_map.py
+// run first.
 // no-cache, not no-store: the browser revalidates on every load, so nothing stale is
-// shown, and an unchanged file costs a 304 instead of 3.8 MB.
+// shown, and an unchanged file costs a 304 instead of 5.8 MB.
 function loadEventsDatabase() {
 
     return guardMapDownload((signal, watch) => fetch(
@@ -6172,34 +6181,7 @@ function loadEventsDatabase() {
 
         }
     )
-    .catch(
-        () => guardMapDownload((signal, watch) => fetch(
-            "events.json", { cache: "no-cache", signal }
-        )
-        .then(
-            watch
-        )
-        .then(
-            response => {
-
-                if (
-                    !response.ok
-                ) {
-
-                    throw new Error(
-                        "Unable to load events.json"
-                    );
-
-                }
-
-                window.eventsDataSource =
-                    "events.json";
-
-                return response.json();
-
-            }
-        ))
-    ).then(removeRetiredJudicialData);
+    .then(removeRetiredJudicialData);
 
 }
 
@@ -6209,7 +6191,7 @@ function loadEventsDatabase() {
 // primary_event_type fall back to the "Attacks" category. attack_update marks a
 // follow-up of an attack that has its point: one point per incident. Same rule
 // as attack_points.py. The flag exists only in events-map.json and
-// events-lite.json, so the last-resort events.json fallback draws every record.
+// events-lite.json, the two files the map reads.
 function isMapAttackEvent(event) {
     if (event.attack_update === true) return false;
     if (String(event.reported_status || "").trim().toUpperCase() === "HOAX") return false;
@@ -6240,7 +6222,7 @@ const MAP_RECENT_EVENT_DAYS = 181;
 
 // The map's own file (events-map.json, built at publication time: attacks, plus
 // the other categories of the last 181 days) or, if it is missing or unusable,
-// the full database reduced to the same shape here.
+// events-lite.json reduced to the same shape here.
 // Keep a fingerprint of the received bytes before internal map keys are attached.
 function readMapSnapshotResponse(response) {
     if (typeof response.arrayBuffer !== "function" || !globalThis.crypto?.subtle) return response.json();

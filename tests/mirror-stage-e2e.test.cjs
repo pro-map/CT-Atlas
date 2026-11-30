@@ -595,7 +595,8 @@ for (const [fault, [damage, outcome]] of Object.entries(FAULTS)) {
       }
       const stopped = mapPage(base);
       await assert.rejects(stopped.run("loadMapDatabase()"));
-      assert.deepEqual(stopped.requests, ["events-map.json", "events-lite.json", "events.json"]);
+      // The page stops at the lite file and shows RETRY: it never asks for events.json.
+      assert.deepEqual(stopped.requests, ["events-map.json", "events-lite.json"]);
       assert.deepEqual(await reportWorker(base), { ok: false, status: 503, db: null, source: "full" });
 
       breakFiles(["events-map.json"]);
@@ -606,12 +607,10 @@ for (const [fault, [damage, outcome]] of Object.entries(FAULTS)) {
       assert.deepEqual(ids(reduced.recent_events), ids(expected["events-map.json"].document.recent_events));
 
       breakFiles(["events-map.json", "events-lite.json"]);
-      const fromFull = mapPage(base);
-      const full = await fromFull.run("loadMapDatabase()");
-      assert.equal(fromFull.window.eventsDataSource, "events.json");
-      // Without the derived attack_update flags, follow-ups move from the context to the points.
-      const map = expected["events-map.json"].document;
-      assert.deepEqual([...ids(full.events), ...ids(full.recent_events)].sort(), [...ids(map.events), ...ids(map.recent_events)].sort());
+      // With both map files broken the page stops; the report Worker reads the whole file.
+      const withoutMapFiles = mapPage(base);
+      await assert.rejects(withoutMapFiles.run("loadMapDatabase()"));
+      assert.deepEqual(withoutMapFiles.requests, ["events-map.json", "events-lite.json"]);
       const report = await reportWorker(base);
       assert.deepEqual([report.ok, report.source], [true, "full"]);
       const source = expected["events.json"].document;
