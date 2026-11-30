@@ -118,8 +118,10 @@ jobs:
   deploy:
     needs: cleanup
     runs-on: ubuntu-latest
-    # Room for deploy-pages' two attempts of up to 10 min each, 30 s apart.
-    timeout-minutes: 25
+    # Room for deploy-pages' two attempts of up to 10 min each, 30 s apart, and for the
+    # publication check: it waits up to 11 min for Pages to serve the files, and up to 15
+    # when Pages does not answer.
+    timeout-minutes: 40
     permissions:
       contents: read
       pages: write
