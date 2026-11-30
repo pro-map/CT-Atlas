@@ -22,9 +22,9 @@ carries them. Both exist only in the derived files.
 
 It is a DERIVED file, generated at publication time from the events.json being deployed and
 never committed: it can therefore never be older than the database it was built from. The
-collector keeps working on the full events.json untouched. The Database panel and the Worker
-(fetchEventsDatabase, cloudflare-worker/shared.js) fall back to the full file whenever the
-lite one is missing or invalid. The map reads it only when events-map.json fails, and stops
+collector keeps working on the full events.json untouched. The Database panel (its loader,
+fetchEventsDatabase in cloudflare-worker/shared.js, runs in the page) falls back to the full
+file whenever the lite one is missing or invalid. The map reads it only when events-map.json fails, and stops
 there: it never downloads events.json.
 
 Standard library only:

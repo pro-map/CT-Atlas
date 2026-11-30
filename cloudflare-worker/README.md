@@ -43,7 +43,6 @@ Deploy these four files to the existing `ct-report-generator` Worker, with `inde
 Preserve the existing Worker bindings and variables, especially:
 
 - Durable Object binding: `REPORT_GATE`
-- `EVENTS_URL`
 - `GEMINI_API_KEY`
 - `GEMINI_MODEL` if configured
 - `ALLOWED_ORIGIN` if configured

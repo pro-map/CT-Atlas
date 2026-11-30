@@ -4,7 +4,7 @@
 // was down from 27 Oct to 1 Nov 2026 while only events.json could be chunked). A synthetic
 // database goes through the real tools/deploy_mirror.sh --prepare-only; the staged folder
 // becomes the ASSETS of the staged Worker behind a local HTTP server; every route the map
-// page, the report Worker and the publication audit read must return the builders' exact
+// page, its Database panel and the publication audit read must return the builders' exact
 // bytes, or fail loudly.
 // The suite lowers the cap to 256 KiB so that the files stay small. The same test at the
 // real cap (about 250 MB written, a minute or more):
@@ -343,9 +343,9 @@ function mapPage(base) {
   return { context, window, requests, run: code => vm.runInContext(code, context) };
 }
 
-// The report Worker's fetchEventsDatabase (cloudflare-worker/shared.js), pointed at the mirror.
-// In production it reads ct-atlas.com (cloudflare-worker/wrangler.toml), not the mirror.
-async function reportWorker(base) {
+// The Database panel's loader: fetchEventsDatabase (cloudflare-worker/shared.js), which the page
+// imports and points at the host that served it, here the mirror. No Worker route calls it.
+async function databaseLoader(base) {
   const { fetchEventsDatabase } = await import(pathToFileURL(path.join(ROOT, "cloudflare-worker/shared.js")).href);
   return fetchEventsDatabase({ EVENTS_URL: base + "events.json", EVENTS_LITE_URL: base + "events-lite.json" });
 }
@@ -465,13 +465,13 @@ test("the staged folder holds each publication file as the chunks its manifest n
   assert.ok(fs.readFileSync(path.join(staging, workerFile)).equals(fs.readFileSync(path.join(ROOT, "tools/mirror-worker.mjs"))));
 });
 
-test("every route the page, the report Worker and the audit request streams back the exact bytes", async () => {
+test("every route the page, its Database panel and the audit request streams back the exact bytes", async () => {
   for (const name of DATASETS) {
     const etag = `"sha256-${expected[name].sha256}"`;
     const identity = { "Accept-Encoding": "identity" };
     for (const [route, headers] of [
       [name, {}], // the map page
-      [`${name}?ct_atlas_version=${Date.now()}`, {}], // the report Worker, past a stale cache
+      [`${name}?ct_atlas_version=${Date.now()}`, {}], // the Database panel, past a stale cache
       [`${name}?integrity=${process.hrtime.bigint()}`, { "Cache-Control": "no-cache", ...identity }], // the audit
     ]) {
       const { response, bytes, error } = await get(base + route, headers);
@@ -551,8 +551,8 @@ test("the map page reads each chunked file whole, and the map matches the public
   assert.equal(JSON.stringify(lite), JSON.stringify(expected["events-lite.json"].document));
 });
 
-test("the report Worker reads the chunked lite file whole", async () => {
-  const result = await reportWorker(base);
+test("the Database panel reads the chunked lite file whole", async () => {
+  const result = await databaseLoader(base);
   assert.deepEqual([result.ok, result.status, result.source], [true, 200, "lite"]);
   assert.equal(JSON.stringify(result.db), JSON.stringify(expected["events-lite.json"].document));
 });
@@ -597,7 +597,7 @@ for (const [fault, [damage, outcome]] of Object.entries(FAULTS)) {
       await assert.rejects(stopped.run("loadMapDatabase()"));
       // The page stops at the lite file and shows RETRY: it never asks for events.json.
       assert.deepEqual(stopped.requests, ["events-map.json", "events-lite.json"]);
-      assert.deepEqual(await reportWorker(base), { ok: false, status: 503, db: null, source: "full" });
+      assert.deepEqual(await databaseLoader(base), { ok: false, status: 503, db: null, source: "full" });
 
       breakFiles(["events-map.json"]);
       const fromLite = mapPage(base);
@@ -607,14 +607,14 @@ for (const [fault, [damage, outcome]] of Object.entries(FAULTS)) {
       assert.deepEqual(ids(reduced.recent_events), ids(expected["events-map.json"].document.recent_events));
 
       breakFiles(["events-map.json", "events-lite.json"]);
-      // With both map files broken the page stops; the report Worker reads the whole file.
+      // With both map files broken the map stops; the Database panel reads the whole file.
       const withoutMapFiles = mapPage(base);
       await assert.rejects(withoutMapFiles.run("loadMapDatabase()"));
       assert.deepEqual(withoutMapFiles.requests, ["events-map.json", "events-lite.json"]);
-      const report = await reportWorker(base);
-      assert.deepEqual([report.ok, report.source], [true, "full"]);
+      const panel = await databaseLoader(base);
+      assert.deepEqual([panel.ok, panel.source], [true, "full"]);
       const source = expected["events.json"].document;
-      assert.equal(JSON.stringify(report.db),
+      assert.equal(JSON.stringify(panel.db),
         JSON.stringify({ ...source, events: source.events.map(({ related_articles, ...kept }) => kept) }));
     } finally {
       assets.faults.clear();
