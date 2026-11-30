@@ -12,8 +12,10 @@ on:
     # timed map update checks out main (cloudflare-worker/schedule-dispatcher.js),
     # and that update publishes the new RadNuc row itself
     # (tools/finalize_daily_status.py reads it). A RadNuc run that ends while a
-    # map update is running is published by the refresh after that update. Its
-    # own trigger would only queue one more member of the shared lock.
+    # map update is running is published by the refresh after that update. A
+    # refresh triggered by RadNuc would not wait for a map update: it would publish
+    # the row by itself, with one more commit, Pages deploy and mirror deploy, and
+    # every open map downloading events-map.json again (the cost #112 removed).
     workflows: ["Daily CT Intelligence Map Update"]
     types: [completed]
     branches: [main]
