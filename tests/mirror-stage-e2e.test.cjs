@@ -632,7 +632,8 @@ test("the publication audit confirms the rehearsal mirror, and refuses it with a
   const proof = JSON.parse(fs.readFileSync(receipt, "utf8"));
   assert.equal(proof.publication_confirmed, true);
   assert.deepEqual(Object.keys(proof.files).sort(), [...DATASETS].sort());
-  const live = JSON.parse(confirmed.stdout);
+  // verify prints a line per attempt and file before it; the live check's JSON comes last.
+  const live = JSON.parse(confirmed.stdout.trim().split("\n").at(-1));
   assert.deepEqual([live.served, live.named], [expected["events-map.json"].sha256, expected["events-map.json"].sha256],
     "the live check must hash the map file its manifest names");
 

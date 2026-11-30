@@ -47,6 +47,15 @@ MAX_MAP_AGE_HOURS = 16
 MIN_RECORDS_24H = 30
 # The mirror followed Pages within 9 minutes on every run since its last repair.
 MIRROR_CATCH_UP_HOURS = 2
+# deploy-pages reports success before Pages answers every request with the new files.
+# On 30 Nov 2026 the map run 46358600609 still got an events.json (69 MB) other than the
+# deployed one 72 s after the deploy, when both derived files already matched, and gave
+# up; a redeploy of the same files matched 3 minutes later. Pages sends max-age=600 and
+# can answer an ?integrity= URL from its CDN's cache, so verify() checks for 11 minutes,
+# as live_check() does: up to 15 attempts, 4, 8, 16, 32 and then 60 s apart, fewer when
+# the answers are slow.
+VERIFY_WINDOW = 660
+VERIFY_ATTEMPTS = 15
 
 
 def read(path):
@@ -210,15 +219,21 @@ def manifest(directory, output, now=None):
     return result
 
 
-def verify(url, expected_path, output, attempts=5, sleep=time.sleep):
+def verify(url, expected_path, output, attempts=VERIFY_ATTEMPTS, sleep=time.sleep, clock=time.monotonic):
+    """Downloads each published file until it matches the manifest; a file that matched
+    is not downloaded again. Prints one line per attempt and file, and rewrites the
+    receipt after every attempt."""
     if not url.startswith('https://'):
         raise ValueError('An HTTPS deployment URL is required')
     expected = read(expected_path); result = {'url': url, 'publication_confirmed': False, 'files': {}}
-    for attempt in range(attempts):
-        errors = {}; verified = {}
+    if not set(expected['files']) <= set(FILES):
+        raise ValueError('Unexpected manifest path')
+    verified, started = set(), clock()
+    for attempt in range(1, attempts+1):
+        errors = {}
         for name, target in expected['files'].items():
-            if name not in FILES:
-                raise ValueError('Unexpected manifest path')
+            if name in verified:
+                continue
             try:
                 request = urllib.request.Request(url.rstrip('/')+'/'+name+'?integrity='+str(time.time_ns()),
                     headers={'Cache-Control': 'no-cache', 'Accept-Encoding': 'identity',
@@ -236,16 +251,24 @@ def verify(url, expected_path, output, attempts=5, sleep=time.sleep):
                 data = json.loads(content)
                 if digest(data) != target['sha256_canonical_json'] or len(rows(data, name=='events-map.json')) != target['record_count']:
                     raise ValueError('Published data differs from expected deployment')
-                verified[name] = target
+                verified.add(name)
+                outcome = name+' matches the deployment'
             except Exception as error:
                 errors[name] = type(error).__name__+': '+str(error)[:160]
-        result.update(checked_at=datetime.now(timezone.utc).isoformat(), attempt=attempt+1,
-                      files=verified, errors=errors, publication_confirmed=not errors)
+                outcome = name+': '+errors[name]
+            print(f'Attempt {attempt} of {attempts} at {clock()-started:.0f} s: {outcome}', flush=True)
+        result.update(checked_at=datetime.now(timezone.utc).isoformat(), attempt=attempt,
+                      files={name: target for name, target in expected['files'].items() if name in verified},
+                      errors=errors, publication_confirmed=not errors)
         write(output, result)
         if not errors:
             return result
-        if attempt+1 < attempts:
-            sleep(min(60, 4*2**attempt))
+        elapsed = clock()-started
+        if attempt == attempts or elapsed >= VERIFY_WINDOW:
+            print(f"Gave up at attempt {attempt} of {attempts}, after {elapsed:.0f} s: "
+                  f"{', '.join(errors)} not served as deployed.", flush=True)
+            break
+        sleep(min(60, 4*2**(attempt-1)))
     raise RuntimeError('Deployment content verification failed; see receipt')
 
 

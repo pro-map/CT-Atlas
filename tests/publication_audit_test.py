@@ -215,6 +215,117 @@ class PublicationAuditTests(unittest.TestCase):
             audit.served_revision("http://mirror.example.test")
 
 
+class DeploymentCheckTests(unittest.TestCase):
+    """verify() against a site that serves an older events.json for a while after the
+    deploy, as on 30 Nov 2026, when the check of map run 46358600609 gave up after 72 s.
+    Time moves when verify pauses, and during a download when one is given a duration."""
+    NEW = {"events.json": {"last_updated": "2026-11-30T05:59:31+00:00", "events": [{"id": "a"}, {"id": "b"}]},
+           "events-lite.json": {"events": [{"id": "a"}, {"id": "b"}]},
+           "events-map.json": {"events": [{"id": "a"}], "recent_events": [{"id": "b"}]}}
+    OLD = {"last_updated": "2026-11-29T17:59:00+00:00", "events": [{"id": "a"}]}
+    DIFFERS = "ValueError: Published data differs from expected deployment"
+
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        root = Path(directory.name)
+        self.expected, self.output = root / "publication-manifest.json", root / "publication-receipt-pages.json"
+        self.manifest = {name: {"sha256_canonical_json": audit.digest(document),
+                                "size_bytes": len(json.dumps(document).encode()),
+                                "record_count": len(audit.rows(document, name == "events-map.json"))}
+                         for name, document in self.NEW.items()}
+        audit.write(self.expected, {"files": self.manifest})
+        self.now, self.pauses, self.downloads, self.receipts = 0, [], [], []
+
+    def sleep(self, seconds):
+        self.pauses.append(seconds)
+        self.now += seconds
+
+    def verify(self, stale_until=0, download=0, failure=None, **options):
+        """Runs verify() against a site that serves the previous events.json until
+        stale_until s after the first attempt. Keeps every download, the receipt written
+        after each attempt and the lines printed."""
+        def urlopen(request, timeout):
+            name = request.full_url.rsplit("/", 1)[1].split("?", 1)[0]
+            self.downloads.append(name)
+            stale = name == "events.json" and self.now < stale_until
+            self.now += download
+            if failure:
+                raise failure
+            return io.BytesIO(json.dumps(self.OLD if stale else self.NEW[name]).encode())
+        write = audit.write
+        def kept(path, value):
+            self.receipts.append(json.loads(json.dumps(value)))
+            write(path, value)
+        with patch.object(audit.urllib.request, "urlopen", side_effect=urlopen), \
+                patch.object(audit, "write", side_effect=kept), contextlib.redirect_stdout(io.StringIO()) as printed:
+            try:
+                return audit.verify("https://ct-atlas.com/", self.expected, self.output, sleep=self.sleep, **options)
+            finally:
+                self.printed = printed.getvalue().splitlines()
+
+    def test_a_file_served_late_passes_on_the_last_attempt(self):
+        # The longest wait the check is sized for: a copy of the previous file cached
+        # just after the deploy may be served until max-age=600 runs out.
+        result = self.verify(stale_until=601)
+        self.assertTrue(result["publication_confirmed"])
+        self.assertEqual(result["attempt"], 15)
+        self.assertEqual(sum(self.pauses), 660)
+
+    def test_a_file_that_never_matches_fails_once_the_window_is_over(self):
+        with self.assertRaisesRegex(RuntimeError, "Deployment content verification failed; see receipt"):
+            self.verify(stale_until=float("inf"))
+        self.assertEqual(self.pauses, [4, 8, 16, 32] + [60] * 10)
+        self.assertEqual(sum(self.pauses), audit.VERIFY_WINDOW)
+        self.assertGreater(audit.VERIFY_WINDOW, 600, "Pages' max-age")
+        receipt = audit.read(self.output)
+        self.assertEqual((receipt["attempt"], receipt["publication_confirmed"]), (15, False))
+        self.assertEqual(receipt["errors"], {"events.json": self.DIFFERS})
+        self.assertEqual(list(receipt["files"]), ["events-lite.json", "events-map.json"])
+        self.assertRegex(self.printed[-1],
+                         r"^Gave up at attempt 15 of 15, after \d+ s: events\.json not served as deployed\.$")
+
+    def test_a_file_that_matched_is_not_downloaded_again(self):
+        self.verify(stale_until=30)
+        self.assertEqual(self.receipts[-1]["attempt"], 5)
+        self.assertEqual({name: self.downloads.count(name) for name in self.NEW},
+                         {"events.json": 5, "events-lite.json": 1, "events-map.json": 1})
+
+    def test_the_receipt_names_the_attempt_that_confirmed_the_publication(self):
+        # About as long as on 30 Nov: a redeploy of the same files matched at 06:05, 3 min
+        # after the deploy whose check gave up.
+        result = self.verify(stale_until=150)
+        self.assertEqual([(receipt["attempt"], receipt["publication_confirmed"]) for receipt in self.receipts],
+                         [(1, False), (2, False), (3, False), (4, False), (5, False), (6, False), (7, True)])
+        self.assertEqual(result, audit.read(self.output))
+        self.assertEqual(list(result), ["url", "publication_confirmed", "files", "checked_at", "attempt", "errors"])
+        self.assertEqual((result["files"], result["errors"]), (self.manifest, {}))
+        waiting = self.receipts[5]
+        self.assertEqual((list(waiting["files"]), waiting["errors"]),
+                         (["events-lite.json", "events-map.json"], {"events.json": self.DIFFERS}))
+
+    def test_each_attempt_prints_a_line_for_each_file_it_checks(self):
+        self.verify(stale_until=20)
+        self.assertEqual([re.sub(r" at \d+ s:", ":", line) for line in self.printed], [
+            "Attempt 1 of 15: events.json: " + self.DIFFERS,
+            "Attempt 1 of 15: events-lite.json matches the deployment",
+            "Attempt 1 of 15: events-map.json matches the deployment",
+            "Attempt 2 of 15: events.json: " + self.DIFFERS,
+            "Attempt 3 of 15: events.json: " + self.DIFFERS,
+            "Attempt 4 of 15: events.json matches the deployment"])
+
+    def test_a_site_that_does_not_answer_is_given_up_with_the_window(self):
+        # Each read waits out its 60 s timeout: 15 such attempts would hold the job 56 min.
+        with self.assertRaises(RuntimeError):
+            self.verify(download=60, failure=TimeoutError("timed out"), clock=lambda: self.now)
+        self.assertEqual(self.pauses, [4, 8, 16])
+        self.assertEqual(self.now, 748)
+        self.assertLessEqual(self.now, audit.VERIFY_WINDOW + 60 + 3 * 60)
+        self.assertEqual(self.printed[0], "Attempt 1 of 15 at 60 s: events.json: TimeoutError: timed out")
+        self.assertEqual(self.printed[-1], "Gave up at attempt 4 of 15, after 748 s: "
+                                           "events.json, events-lite.json, events-map.json not served as deployed.")
+
+
 class PublicationGateTests(unittest.TestCase):
     """The audit ran the real builders on 7 damaged copies of events.json (6 Nov 2026):
     all 7 exited 0 and would have deployed. The site it compares with is 100 records."""
