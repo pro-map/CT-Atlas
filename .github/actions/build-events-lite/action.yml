@@ -5,8 +5,8 @@ description: >
   plus a whole-database summary) from the events.json in the checkout, right before the site
   is published. Builders retain their fallbacks; final integrity validation blocks incomplete publication. The
   map falls back from events-map.json to events-lite.json and stops there: it never reads
-  events.json. The Database panel falls back from events-lite.json to events.json. It
-  also leaves the background jobs' data (archive/, quota/) out of the
+  events.json. The Database panel falls back from events-lite.json to events.json. The
+  action also leaves the background jobs' data (archive/, quota/) out of the
   published site: nothing on the site reads it, and it grows every night. Last, it removes
   the bytecode the job's Python runs left in the checkout (__pycache__/).
 runs:
@@ -30,7 +30,7 @@ runs:
           echo "events-lite.json built."
         else
           rm -f events-lite.json
-          echo "::warning::events-lite.json could not be built; the Database panel will use the full events.json, and the map has no file to fall back on."
+          echo "::warning::events-lite.json could not be built; the publication check below will stop this deploy."
         fi
     - name: Build events-map.json
       shell: bash
@@ -39,7 +39,7 @@ runs:
           echo "events-map.json built."
         else
           rm -f events-map.json
-          echo "::warning::events-map.json could not be built; the map will filter events-lite.json itself."
+          echo "::warning::events-map.json could not be built; the publication check below will stop this deploy."
         fi
     - name: Validate the publication dataset and record its manifest
       shell: bash

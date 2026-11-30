@@ -1331,13 +1331,15 @@ async function callGemini(env, input) {
   throw lastError || new Error("Gemini request failed.");
 }
 // Parses a database file from its byte stream with one event's text in memory at a time:
-// response.json() holds the whole text beside the parsed records, which brings the Worker
-// towards its 128 MB limit. Each event is parsed on its own; the rest of the file, its
-// "events" array left empty, is parsed at the end, keys after "events" included. The result
-// is what JSON.parse returns, and a malformed or cut-off file throws as it would, so a
-// truncated publication can never pass for a shorter list. Any JSON spacing is accepted.
-// Nothing in the Worker reads related_articles, the largest field of events.json and absent
-// from the lite file: dropping it per event keeps the fallback to that file within the limit.
+// response.json() holds the whole text beside the parsed records, which brought the Worker
+// towards its 128 MB limit while it still read the database. Only the page runs it now
+// (fetchEventsDatabase), and keeps that economy. Each event is parsed on its own; the rest
+// of the file, its "events" array left empty, is parsed at the end, keys after "events"
+// included. The result is what JSON.parse returns, and a malformed or cut-off file throws as
+// it would, so a truncated publication can never pass for a shorter list. Any JSON spacing
+// is accepted. No reader of the database uses related_articles, the largest field of
+// events.json and absent from the lite file: dropping it per event keeps the fallback to
+// that file small.
 async function parseEventsStream(body) {
   const QUOTE = 34, BACKSLASH = 92, COMMA = 44, COLON = 58;
   const OPEN_ARRAY = 91, CLOSE_ARRAY = 93, OPEN_OBJECT = 123, CLOSE_OBJECT = 125;

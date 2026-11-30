@@ -6,10 +6,10 @@ Retired Judicial records are omitted independently of the one-off source
 migration, and their secondary category labels are stripped from real
 operational records. Every other active event and field is preserved.
 
-Why: events.json is ~20 MB (5 MB gzipped) because each event also carries ~31 collector
-bookkeeping fields (related_articles alone is 27% of the bytes) that neither the map nor
-the Worker (reports, deep search, quick ask) ever reads. The lite file is ~7-8 MB (~2.5 MB
-gzipped) and parses ~2.4x faster.
+Why: each event of events.json also carries 31 collector bookkeeping fields (related_articles
+alone is over a third of the bytes) that neither the map nor the page's Database list, reports
+and Custom Intelligence ever read. On 30 Nov 2026 events.json was 69.7 MB (21.6 MB gzipped)
+and the lite file 19.6 MB (6.0 MB gzipped).
 
 The list names what is REMOVED, not what is kept: any field that is not listed (including one
 the collector adds tomorrow) stays, so a consumer can never lose data it starts to read.

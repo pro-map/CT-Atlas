@@ -5,8 +5,9 @@ compatibility_flags = []
 
 [vars]
 EVENTS_URL = "https://ct-atlas.com/events.json"
-# Lightweight copy of the events database (only the fields the Worker reads), published next to
-# events.json. The Worker falls back to EVENTS_URL if it is missing or unusable.
+# Lightweight copy of the events database, published next to events.json. No Worker route
+# reads either URL any more: the page loads both files from its own host.
+# tests/events-lite.test.cjs pins both lines.
 EVENTS_LITE_URL = "https://ct-atlas.com/events-lite.json"
 SANCTIONS_URL = "https://ct-atlas.com/sanctions-crypto.json"
 GEMINI_MODEL = "gemini-3.5-flash-lite"

@@ -182,7 +182,7 @@ function writeDatabase(file, now) {
     put((index ? ",\n    " : "    ") + JSON.stringify(event, null, 2).replace(/\n/g, "\n    "),
       (index ? "," : "") + JSON.stringify(event));
   }
-  // A key after "events", as in the real file: the Worker's stream parser must reach it.
+  // A key after "events", as in the real file: the Database panel's stream parser must reach it.
   const [pretty, compact] = member("geolocation", { method: "rehearsal", version: "1" });
   put("\n  ],\n" + pretty + "\n}\n", "]," + compact + "}\n");
   fs.closeSync(fd);
