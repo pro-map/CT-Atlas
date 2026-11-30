@@ -269,9 +269,9 @@ function selectDatabaseEntries(db, filters, now, backgroundArticles) {
   return { summary, entries: entries.slice(0, MAX_DATABASE_RESULTS) };
 }
 
-// The page's list: the object the Worker's streamed answer parses into, built in the
-// browser from the events database the page loaded and the background articles the
-// Worker sent (background_only). Every row is a fresh object, as after JSON.parse.
+// The page's list, built in the browser from the events database the page loaded and
+// the background articles the Worker sent (background_only). Every row is a fresh
+// object, as after JSON.parse.
 function databaseAnswer(db, body, now, backgroundArticles) {
   const filters = parseDatabaseFilters(body);
   const { summary, entries } = selectDatabaseEntries(db, filters, now, backgroundArticles);

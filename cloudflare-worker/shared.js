@@ -280,6 +280,9 @@ function jsonResponse(body, status, env) {
 // jsonResponse for an answer too large to exist whole: `pieces` yields its JSON text in order,
 // and each piece is made only when the stream is ready for it. A piece that throws after the
 // status has gone out cuts the body short, so the client's JSON parse fails.
+// Nothing calls it since /database-events stopped sending the whole list. It stays exported
+// for an older database-query.js still in a browser's cache, which imports it: this file's
+// exports are pinned for open tabs (tests/gemini-daily-cap-worker.test.cjs).
 function jsonStreamResponse(pieces, status, env) {
   const encoder = new TextEncoder();
   const body = new ReadableStream({
