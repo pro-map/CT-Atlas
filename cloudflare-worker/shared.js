@@ -20,7 +20,7 @@ const FEEDBACK_GLOBAL_DAILY_LIMIT = 200;
 // Bump whenever the report SHAPE changes (new fields, schema, citation
 // rules) so an existing cache entry from before the change is never served
 // as-is -- folded into the cache key in index.js's /report handler.
-const REPORT_GENERATOR_VERSION = "report-v13-no-judicial";
+const REPORT_GENERATOR_VERSION = "report-v14-late-arrivals";
 
 // One roster secret, {"username":"sha256(password)"}, validated; throws on any problem.
 function parseAuthRoster(raw, name) {

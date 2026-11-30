@@ -197,6 +197,7 @@ async function generatedReport(params,selection){
     await Promise.allSettled(pending);
     assert.deepEqual(elsewhere,[],'nothing but Gemini is fetched');
     return {status:response.status,report:await response.json(),requests,
+      cacheKey:gate.find(call=>call.route==='/cache-get')?.payload.cacheKey,
       cached:gate.find(call=>call.route==='/cache-put')?.payload.report};
   }finally{
     globalThis.fetch=realFetch;
@@ -226,6 +227,23 @@ test('a report lists when each late arrival reached CT Atlas, as the model read 
     else assert.ok(!('added_at' in listed),`${event.id}: its article date places it`);
   });
   assert.deepEqual(cached.sources,report.sources,'and so does the report served from the cache');
+});
+
+// A report cached before these changes was written without that sentence and lists no added_at,
+// under the key of the same selection: the version in the key makes it a miss for the 8 hours
+// (CACHE_TTL_MS) it would otherwise still be served.
+test('a report cached before late arrivals were explained is a cache miss',async()=>{
+  const {sha256,COVERAGE_NOTE}=await load('shared.js');
+  const {reportSelection,acceptReportSelection}=await load('report-selection.js');
+  const params={...SCOPES[0],periodDays:1,compare:true};
+  const selection=JSON.parse(JSON.stringify(reportSelection(DATABASE,params,NOW)));
+  const {cacheKey}=await generatedReport(params,selection);
+  const input=acceptReportSelection(selection,{...params,coverageNote:COVERAGE_NOTE},NOW);
+  const selectionHash=await sha256(JSON.stringify([input.currentSourced,input.previousSourced,input.currentStats,
+    input.previousStats,input.storyEvents.map(event=>event.original_title)]));
+  const key=version=>sha256(JSON.stringify({...params,databaseVersion:input.databaseVersion,selection:selectionHash,version}));
+  assert.equal(cacheKey,await key('report-v14-late-arrivals'));
+  assert.notEqual(cacheKey,await key('report-v13-no-judicial'));
 });
 
 // The page's source list (reportSourcesHtml in index.html), run on its own.
