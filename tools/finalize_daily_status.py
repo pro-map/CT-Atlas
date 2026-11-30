@@ -27,7 +27,8 @@ import events_store
 
 LANES = ("recent", "backlog", "maintenance")
 DERIVED_REASONS = {"recent_pending", "backlog_pending", "maintenance_pending", "category_pending",
-                   "geolocation_pending", "geolocation_review_required", "source_errors", "radnuc_background_partial"}
+                   "geolocation_pending", "geolocation_review_required", "source_errors", "radnuc_background_partial",
+                   "collection_deadline"}
 DAY = timedelta(hours=24)
 MEDIAN_DAYS = 14
 # Run health. On the 46 stored runs from 14 October to 5 November 2026 these give
@@ -74,6 +75,13 @@ def known_lane(value):
         return False
     candidates, reviewed, pending = (count(value.get(name)) for name in ("candidates", "reviewed", "pending"))
     return None not in (candidates, reviewed, pending) and reviewed + pending == candidates
+
+
+def deadline_reached(source):
+    """The news searches stopped at the collection deadline, keeping what they
+    had fetched (collector.note_collection_deadline)."""
+    google = source.get("google") if isinstance(source, dict) else None
+    return isinstance(google, dict) and bool(google.get("deadline_reached"))
 
 
 def located(event):
@@ -147,6 +155,8 @@ def run_health(status, events):
         degraded.append("reviews_below_arrivals")
     if (status.get("source") or {}).get("status") == "failed":
         degraded.append("source_failed")
+    if deadline_reached(status.get("source")):
+        degraded.append("collection_deadline")
     geolocation = status.get("geolocation") or {}
     if geolocation.get("status") == "failed" or count(geolocation.get("pending")):
         degraded.append("geolocation_incomplete")
@@ -263,6 +273,8 @@ def finalize(database_path, *, collect_outcome, geolocate_outcome, started_at,
     status["source"] = source
     if source.get("errors") or count(source.get("failed_requests")) or source.get("status") in ("partial", "failed"):
         reasons.append("source_errors")
+    if deadline_reached(source):
+        reasons.append("collection_deadline")
     original_ids = {str(event.get("id")) for event in baseline["events"] if event.get("id") is not None}
     original_by_id = {str(event["id"]): event for event in baseline["events"] if event.get("id") is not None}
     # Events a forced geolocation refresh has not reached yet are pending too.

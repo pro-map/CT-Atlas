@@ -1,18 +1,24 @@
 """Durability of the scheduled collection: the committed AI selection cache
 stays small (decisions unused for 21 days are dropped, the file is written
 compact), every events.json writer produces the same bytes, Google News
-failures end a wave early instead of running into the step timeout, and one
+failures end a wave early instead of running into the step timeout, the
+collection deadline keeps what the searches fetched before it, and one
 temporary Gemini error no longer abandons the rest of a selection lane."""
 import importlib.util
 import itertools
 import json
 import os
+import subprocess
 import tempfile
 import time
 import unittest
+from contextlib import ExitStack
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
+
+import daily_pipeline
 
 spec = importlib.util.spec_from_file_location("collector", "collector.py")
 collector = importlib.util.module_from_spec(spec)
@@ -160,9 +166,98 @@ class GoogleNewsTests(unittest.TestCase):
     def test_the_collection_stops_at_its_deadline(self):
         collector.COLLECTION_STARTED = time.monotonic() - (collector.COLLECTION_DEADLINE_MINUTES + 1) * 60
         self.answer(200)
-        with self.assertRaises(collector.GoogleNewsUnavailable) as raised:
+        with self.assertRaises(collector.CollectionDeadline) as raised:
             collector._request_google_news_network("https://news.google.com/rss/search?q=x")
         self.assertIn("deadline", str(raised.exception))
+        self.assertIsInstance(raised.exception, collector.GoogleNewsUnavailable)
+
+    def small_wave(self, reply, deadline_after=None, deadline_at=None):
+        """_collect_all_once over two of each kind of search, through the real
+        phases, request layer and feed parser. Each answered query takes one
+        minute; the deadline falls after `deadline_after` multilingual queries,
+        or after `deadline_at` queries in all. reply(n) answers the n-th
+        request. Returns the records, the requested URLs, the planned queries
+        and how many of them are English."""
+        requested = []
+
+        def get(url, timeout):
+            requested.append(url)
+            return reply(len(requested))
+        collector.session = SimpleNamespace(get=get)
+        collector.COLLECTION_STARTED = 0.0
+        collector.time = SimpleNamespace(sleep=self.sleeps.append, monotonic=lambda: 60.0 * (
+            collector.QUERY_STATS["successful"] + collector.QUERY_STATS["failed"]))
+        collector.QUERY_STATS.clear()
+        profiles = [{**profile, "queries": profile["queries"][:3], "sites": profile.get("sites", [])[:1]}
+                    for profile in collector.MULTILINGUAL_PROFILES[:2]]
+        with ExitStack() as stack:
+            stack.enter_context(patch.object(collector, "CORE_SEARCH_QUERIES", {
+                name: collector.CORE_SEARCH_QUERIES[name][:2] for name in ("Attacks", "Arrests")}))
+            stack.enter_context(patch.object(collector, "OFFICIAL_BROAD_QUERIES", collector.OFFICIAL_BROAD_QUERIES[:2]))
+            stack.enter_context(patch.object(collector, "TARGETED_SOURCE_SITES", collector.TARGETED_SOURCE_SITES[:2]))
+            stack.enter_context(patch.object(collector, "MULTILINGUAL_PROFILES", profiles))
+            planned = collector.planned_collection_query_count()
+            english = planned - collector.multilingual_query_count()
+            if deadline_after is not None:
+                deadline_at = english + deadline_after
+            if deadline_at is not None:
+                stack.enter_context(patch.object(collector, "COLLECTION_DEADLINE_MINUTES", deadline_at))
+            return collector._collect_all_once(3), requested, planned, english
+
+    @staticmethod
+    def story(number):
+        return Response(200, (
+            '<?xml version="1.0"?><rss version="2.0"><channel><title>News</title><item>'
+            '<title>Police arrest ISIS suspect - Outlet</title>'
+            f'<link>https://news.example/{number}</link>'
+            '<pubDate>Thu, 05 Nov 2026 10:00:00 GMT</pubDate></item></channel></rss>').encode())
+
+    def test_a_deadline_in_the_multilingual_phase_keeps_every_record_fetched_so_far(self):
+        # The multilingual phase holds 976 of the 1,220 queries and runs last (minutes
+        # 21 to 81 on 16 November). Reaching the deadline there dropped the whole wave.
+        whole, _, _, _ = self.small_wave(self.story)
+        cut, requested, planned, _ = self.small_wave(self.story, deadline_after=5)
+        self.assertEqual(self.numbers(cut), [n for n in self.numbers(whole) if n <= len(requested)],
+                         "every record of every answered query, in order")
+        self.assertLess(len(cut), len(whole))
+        self.assertLessEqual({None, "official_primary_source_query", "targeted_source_query", "multilingual_discovery"},
+                             {row.get("acquisition_channel") for row in cut}, "core, official, targeted and multilingual")
+        self.assertEqual(collector.QUERY_STATS["deadline_reached"], 1)
+        self.assertEqual(collector.QUERY_STATS["successful"], len(requested), "no search after the deadline")
+        self.assertEqual(collector.QUERY_STATS["queries_skipped"], planned - len(requested))
+        self.assertGreater(collector.QUERY_STATS["queries_skipped"], 0)
+
+    @staticmethod
+    def numbers(rows):
+        """The request each record came from (story numbers its links)."""
+        return [int(row["url"].rsplit("/", 1)[1]) for row in rows]
+
+    def test_a_deadline_in_the_core_official_or_targeted_searches_keeps_what_they_fetched(self):
+        # These phases run before the multilingual one and outside its own catch:
+        # there the deadline reaches _collect_all_once, which must end the
+        # searches only, not the wave.
+        whole, every, planned, english = self.small_wave(self.story)
+        self.assertGreater(english, 6, "core, official and targeted searches")
+        for answered in range(1, english):
+            with self.subTest(answered=answered):
+                cut, requested, _, _ = self.small_wave(self.story, deadline_at=answered)
+                self.assertEqual(requested, every[:answered], "no search after the deadline, no multilingual one")
+                self.assertEqual(self.numbers(cut), [n for n in self.numbers(whole) if n <= answered],
+                                 "every record of every answered query, in order")
+                self.assertEqual(collector.QUERY_STATS["deadline_reached"], 1)
+                self.assertEqual(collector.QUERY_STATS["queries_skipped"], planned - answered)
+
+    def test_a_sample_cut_by_the_deadline_still_faces_the_block_checks(self):
+        consent = Response(200, b'<!DOCTYPE html><html><head><title>Before you continue to Google News</title>'
+                                b'</head><body><form action="https://consent.google.com/save"></form></body></html>')
+        for reply, refusal in ((lambda number: consent, "soft block"),
+                               (lambda number: Response(503), "Too many Google News queries failed (")):
+            with self.subTest(refusal=refusal):
+                with self.assertRaises(collector.GoogleNewsUnavailable) as raised:
+                    self.small_wave(reply, deadline_after=5)
+                self.assertIn(refusal, str(raised.exception))
+                self.assertNotIsInstance(raised.exception, collector.CollectionDeadline)
+                self.assertEqual(collector.QUERY_STATS["deadline_reached"], 1)
 
     def wave(self, *replies):
         # Every planned query of a real wave, through the real feed parser.
@@ -204,6 +299,52 @@ class GoogleNewsTests(unittest.TestCase):
         finally:
             collector._collect_all_once = saved_once
         self.assertEqual(len(calls), 1)
+
+
+class DeadlineStatusTests(unittest.TestCase):
+    """What the status says of a run whose searches stopped at the deadline."""
+
+    def finalize(self, sidecar):
+        spec = importlib.util.spec_from_file_location("finalize_daily_status", "tools/finalize_daily_status.py")
+        finalize = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(finalize)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "events.json").write_text(json.dumps({"last_updated": NOW.isoformat(), "events": []}),
+                                              encoding="utf-8")
+            for command in (["git", "init", "--quiet"], ["git", "config", "user.email", "test@example.test"],
+                            ["git", "config", "user.name", "Test"], ["git", "add", "events.json"],
+                            ["git", "commit", "--quiet", "-m", "Published snapshot"]):
+                subprocess.run(command, cwd=root, check=True, capture_output=True)
+            (root / "status.json").write_text(json.dumps(sidecar), encoding="utf-8")
+            return finalize.finalize(root / "events.json", collect_outcome="success", geolocate_outcome="success",
+                                     started_at=sidecar["run_started_at"], repository=root,
+                                     cache_path=root / "cache.json", status_path=root / "status.json",
+                                     radnuc_path=root / "radnuc.json")
+
+    @staticmethod
+    def finished(**google):
+        lanes = {lane: {"candidates": 0, "reviewed": 0, "pending": 0} for lane in ("recent", "backlog", "maintenance")}
+        return daily_pipeline.finish_status(daily_pipeline.begin_status(NOW), {"lanes": lanes, "reasons": []},
+                                            {"successful": 1100, "failed": 0, **google}, {}, NOW)
+
+    def test_a_run_stopped_at_its_deadline_is_partial_and_degraded_not_failed(self):
+        status = self.finished(deadline_reached=1, queries_skipped=120)
+        self.assertEqual(status["source"]["status"], "partial")
+        self.assertNotIn("failure", status["source"])
+        self.assertEqual((status["status"], status["reasons"]), ("partial", ["collection_deadline"]))
+        result = self.finalize(status)
+        self.assertEqual(result["status"], "partial")
+        self.assertIn("collection_deadline", result["reasons"])
+        self.assertEqual((result["health"]["state"], result["health"]["reasons"]), ("degraded", ["collection_deadline"]))
+
+    def test_the_deadline_reason_comes_from_the_searches_not_from_an_old_status(self):
+        status = self.finished()
+        self.assertEqual(status["source"]["status"], "complete")
+        status["reasons"].append("collection_deadline")
+        result = self.finalize(status)
+        self.assertNotIn("collection_deadline", result["reasons"])
+        self.assertEqual(result["health"]["state"], "healthy")
 
 
 class TransientSelectionTests(unittest.TestCase):
