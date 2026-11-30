@@ -4,6 +4,7 @@ import hashlib
 import io
 import json
 import os
+import posixpath
 import re
 import subprocess
 import sys
@@ -135,6 +136,64 @@ class PublicationAuditTests(unittest.TestCase):
                 compact = mirror.compact_json_bytes((root / ("source-" + name)).read_bytes())
                 self.assertEqual(result["files"][name]["sha256_bytes"], hashlib.sha256(compact).hexdigest())
             self.assertEqual(result["files"]["events-map.json"]["record_count"], 1)
+
+    def deploy(self, root, data, ui):
+        """Writes what a deploy publishes into root: the three datasets built from data,
+        and the UI files of ui ({path: text}). Returns the manifest."""
+        excluded = light.load_excluded()
+        audit.write(root / "events.json", data)
+        audit.write(root / "events-lite.json", light.build_lite(data, excluded))
+        audit.write(root / "events-map.json", map_file.build_map(data, excluded, now=datetime(2026, 11, 3, tzinfo=timezone.utc)))
+        for name, text in ui.items():
+            (root / name).parent.mkdir(parents=True, exist_ok=True)
+            (root / name).write_bytes(text.encode("utf-8"))
+        return audit.manifest(root, root / "publication-manifest.json")
+
+    def test_the_ui_version_changes_with_the_code_and_never_with_the_data(self):
+        # A tab keeps the code it loaded for its whole session, and most deploys publish
+        # data alone. The commit cannot tell them apart: every data commit moves it.
+        data = {"events": [{"id": "a", "title": "Attack", "published": "2026-11-01", "summary": "Example", **POINT}]}
+        ui = {name: f"// {name}\n" for name in audit.UI_FILES}
+        with tempfile.TemporaryDirectory() as pages, tempfile.TemporaryDirectory() as mirror:
+            site = Path(pages)
+            first = self.deploy(site, data, ui)
+            version = first["ui_version"]
+            self.assertRegex(version, r"^[0-9a-f]{64}$")
+            self.assertEqual(audit.read(site / "publication-manifest.json")["ui_version"], version)
+            # The mirror publishes the same files from its own folder.
+            self.assertEqual(self.deploy(Path(mirror), data, ui)["ui_version"], version)
+            # A data deploy: new records, and files no page loads.
+            data["events"].append({"id": "b", "title": "Attack", "published": "2026-11-02", "summary": "Example", **POINT})
+            (site / "robots.txt").write_text("User-agent: *\n", encoding="utf-8")
+            (site / "_events").mkdir()
+            (site / "_events" / "events-map-0000000000000000-00000.bin").write_bytes(b"{}")
+            after = self.deploy(site, data, {})
+            self.assertNotEqual(after["files"]["events.json"]["sha256_canonical_json"],
+                                first["files"]["events.json"]["sha256_canonical_json"])
+            self.assertEqual(after["ui_version"], version)
+            for name in ("index.html", "workspace-ui.js", "deep-search.css", "cloudflare-worker/shared.js"):
+                with self.subTest(changed=name):
+                    self.assertNotEqual(self.deploy(site, data, {name: ui[name] + "// fixed\n"})["ui_version"], version)
+                    self.assertEqual(self.deploy(site, data, {name: ui[name]})["ui_version"], version)
+            # A page taken down is a change too.
+            (site / "privacy.html").unlink()
+            self.assertNotEqual(self.deploy(site, data, {})["ui_version"], version)
+
+    def test_the_ui_version_covers_every_script_and_style_the_pages_load(self):
+        # Followed as a browser would: the pages, what they load, what those scripts add,
+        # and the Worker modules they import. Vendor folders are left out on purpose.
+        asset = re.compile(r"""["'](?:\./)?([\w./-]+\.(?:js|css))(?:\?[^"']*)?["']""")
+        loaded, waiting = set(), ["index.html", "main.html", "crypto.html", "privacy.html"]
+        while waiting:
+            name = waiting.pop()
+            if name in loaded or not (ROOT / name).is_file():
+                continue
+            loaded.add(name)
+            folder = posixpath.dirname(name)
+            waiting += [posixpath.normpath(posixpath.join(folder, found))
+                        for found in asset.findall((ROOT / name).read_text(encoding="utf-8"))
+                        if not found.startswith("vendor/")]
+        self.assertEqual(sorted(loaded), sorted(audit.UI_FILES))
 
     def test_served_revision_reads_the_deployed_manifest_and_never_guesses(self):
         revision = "0123456789abcdef0123456789abcdef01234567"
@@ -435,23 +494,23 @@ class LivePublicationTests(unittest.TestCase):
     def test_a_healthy_publication_is_green(self):
         self.assertEqual(self.problems("2026-11-05T06:47:00+00:00"), [])
 
-    def test_the_longest_gap_github_produced_is_not_an_alarm(self):
-        # GitHub starts slot 1 up to 10.2 h late: 18.7 h overnight is the norm, and the
-        # next update after 29 Oct 17:25 came 23.8 h later, across a failed run.
-        for now in ("2026-11-05T18:18:00+00:00", "2026-11-05T23:24:00+00:00"):
-            with self.subTest(now=now):
-                self.assertEqual(self.problems(now), [])
+    def test_the_longest_normal_gap_is_not_an_alarm(self):
+        # The Worker starts the runs on time since 26 Nov: 12.0 h overnight, a little more
+        # after a slow morning run. Here 12.5 h.
+        self.assertEqual(self.problems("2026-11-05T12:06:00+00:00"), [])
 
     def test_a_repair_does_not_silence_the_frozen_map_alarm(self):
-        main = self.site(self.MAIN, updated="2026-11-05T23:36:00+00:00")
+        main = self.site(self.MAIN, updated="2026-11-05T12:00:00+00:00")
         main["map"]["collection_status"]["published_at"] = "2026-11-04T23:36:00+00:00"
-        found = self.problems("2026-11-06T02:00:00+00:00", main=main)
-        self.assertTrue(any("the map was last updated 26.4 h ago" in problem for problem in found), found)
+        found = self.problems("2026-11-05T16:36:00+00:00", main=main)
+        self.assertTrue(any("the map was last updated 17.0 h ago" in problem for problem in found), found)
 
     def test_a_frozen_map_turns_the_run_red(self):
-        found = self.problems("2026-11-06T02:00:00+00:00")
+        # 17 h is longer than any normal gap: a run was missed. With the 26 h set for
+        # GitHub's late schedule this stayed green for 9 more hours.
+        found = self.problems("2026-11-05T16:36:00+00:00")
         self.assertEqual(len(found), 1)
-        self.assertIn("the map was last updated 26.4 h ago", found[0])
+        self.assertIn("the map was last updated 17.0 h ago", found[0])
 
     def test_the_starved_runs_of_5_nov_turn_the_run_red(self):
         # Green all day: the header said Published 6 Nov and the card said partial, as
@@ -470,13 +529,24 @@ class LivePublicationTests(unittest.TestCase):
         self.assertEqual(self.problems("2026-11-05T06:47:00+00:00", self.site(self.MAIN, events=recent + older)), [])
         self.assertEqual(len(self.problems("2026-11-05T06:47:00+00:00", self.site(self.MAIN, events=recent[1:] + older))), 1)
 
+    def test_a_late_arrival_counts_in_the_24_h_it_reached_the_map(self):
+        # Since 26 Nov the map's periods count a record by its article OR by its arrival
+        # (added_at): a quarter of the attacks arrive more than a day after their article.
+        old = "2026-11-01T12:00:00+00:00"
+        arrived = [dict(event, added_at="2026-11-04T22:52:00+00:00") for event in self.records(30, old)]
+        self.assertEqual(self.problems("2026-11-05T06:47:00+00:00", self.site(self.MAIN, events=arrived)), [])
+        # An arrival before the window counts no more than an old article.
+        arrived[0]["added_at"] = "2026-11-02T12:00:00+00:00"
+        self.assertEqual(audit.records_24h(self.site(self.MAIN, events=arrived)["map"]), 29)
+
     def test_the_count_is_not_measured_from_now(self):
-        # The run of 2 Nov 20:33: 22.5 h after the one before. A smoke run just before it
-        # finds 24 h back from now almost empty, on a healthy map.
-        main = self.site(self.MAIN, updated="2026-11-01T22:04:00+00:00", attempt="2026-11-01T21:10:00+00:00",
-                         created="2026-11-01T22:08:00+00:00", events=self.records(83, "2026-11-01T14:00:00+00:00"))
-        mirror = self.site(self.MIRROR, created="2026-11-01T22:09:00+00:00")
-        self.assertEqual(self.problems("2026-11-02T18:47:00+00:00", main, mirror), [])
+        # The run of 26 Nov 17:18, published at 18:06, and the next, published at 06:06. A
+        # smoke run just before the second, counting 24 h back from now, misses what the
+        # first collected from before 06:00 on 26 Nov: here every record of a healthy map.
+        main = self.site(self.MAIN, updated="2026-11-26T18:06:00+00:00", attempt="2026-11-26T17:18:00+00:00",
+                         created="2026-11-26T18:09:00+00:00", events=self.records(83, "2026-11-26T05:00:00+00:00"))
+        mirror = self.site(self.MIRROR, created="2026-11-26T18:10:00+00:00")
+        self.assertEqual(self.problems("2026-11-27T06:00:00+00:00", main, mirror), [])
 
     def test_the_count_is_not_measured_from_last_updated(self):
         # A write outside collection moves last_updated and keeps last_attempt_at, as

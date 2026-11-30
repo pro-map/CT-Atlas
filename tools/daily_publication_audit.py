@@ -18,15 +18,30 @@ sys.path.insert(0, str(ROOT))
 from attack_points import _located, held_indexes, is_map_attack, published_at
 from daily_reliability import digest, metadata_repair, publication_delta, rows, timing, repair_known_city
 FILES = ('events.json', 'events-lite.json', 'events-map.json')
+# The code an open tab runs: the pages, the scripts and styles they load, and the report
+# Worker modules they import. A tab keeps it for its whole session, up to 12 h. Vendor
+# folders carry their version in the path, so a new copy changes the page that names it.
+# tests/publication_audit_test.py checks that this list follows the pages.
+UI_FILES = ('index.html', 'main.html', 'crypto.html', 'privacy.html',
+            'crypto-report.js', 'crypto.js', 'deep-search.js', 'feedback.js', 'pdf-export.js',
+            'report-illustration.js', 'sound-effects.js', 'tab-access.js', 'tab-health.js',
+            'usage-admin.js', 'usage-auth-fix.js', 'workspace-ui.js',
+            'crypto.css', 'deep-search.css', 'feedback.css', 'tab-health.css', 'usage-admin.css',
+            'workspace-ui.css',
+            'cloudflare-worker/background-corpus.js', 'cloudflare-worker/database-query.js',
+            'cloudflare-worker/deep-search.js', 'cloudflare-worker/report-illustration.js',
+            'cloudflare-worker/report-selection.js', 'cloudflare-worker/shared.js',
+            'cloudflare-worker/source-preview.js')
 # The site the mirror follows, so both publication gates compare with it: a mirror
 # compared with itself would refuse the shrink a retirement has just published.
 LIVE_SITE = 'https://ct-atlas.com'
 MIN_RECORD_SHARE = 0.9
 MIN_LOCATED_SHARE = 0.5
 MAX_UNREADABLE_DATES = 0.01
-# Gaps between map updates, 5 Oct to 5 Nov: usually 18.7 h overnight, because GitHub
-# starts the first slot hours late, and 23.8 h at worst, across a failed run.
-MAX_MAP_AGE_HOURS = 26
+# Gaps between map updates since the Worker starts the runs on time (26 Nov): 5.8 h by
+# day and 12.0 h overnight, about 14 h after the slowest run (2 h 06 min). An older map
+# has missed a run.
+MAX_MAP_AGE_HOURS = 16
 # Records of the 24 h before each of 46 collection runs: median 92, lowest 47, except
 # 21 and 7 on the starved runs of 5 Nov.
 MIN_RECORDS_24H = 30
@@ -139,6 +154,16 @@ def shrink_problems(files):
         return []
 
 
+def ui_version(directory):
+    """SHA-256 of the sorted (path, SHA-256) pairs of the UI files a directory publishes.
+    Data alone never changes it, so a tab can tell new code from a new map. A file the
+    directory lacks is left out: the migration's dry runs publish data only."""
+    root = Path(directory)
+    pairs = sorted((name, hashlib.sha256((root / name).read_bytes()).hexdigest())
+                   for name in UI_FILES if (root / name).is_file())
+    return hashlib.sha256(''.join(f'{name}\t{sha}\n' for name, sha in pairs).encode('utf-8')).hexdigest()
+
+
 def manifest(directory, output, now=None):
     now = now or datetime.now(timezone.utc)
     root = Path(directory)
@@ -163,6 +188,8 @@ def manifest(directory, output, now=None):
                     raise ValueError(f'Derived data differs: {name}/{identifier}/{field}')
     result = {'version': 1, 'created_at': now.isoformat(),
               'source_revision': subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip(),
+              # Not source_revision: every data commit moves that.
+              'ui_version': ui_version(root),
               'files': {name: {'sha256_canonical_json': digest(document),
                               'sha256_bytes': hashlib.sha256(payloads[name]).hexdigest(),
                               'size_bytes': len(payloads[name]),
@@ -267,10 +294,13 @@ def moment(value):
 def records_24h(document):
     """Records of the 24 h before the last collection run. Not before now: late in a long
     gap that window holds hours no run has reached yet, and a healthy map looks starved.
-    Not before last_updated either: a repair moves it without collecting anything."""
+    Not before last_updated either: a repair moves it without collecting anything.
+    A record counts by its article or by its arrival (added_at), as in the map's periods,
+    so the check counts the 24 h analysts see."""
     since = moment(document['collection_status']['last_attempt_at']) - timedelta(hours=24)
-    dates = [published_at(event) for event in document['events'] + document['recent_events']]
-    return sum(1 for when in dates if when and when >= since)
+    def recent(event):
+        return any(when and when >= since for when in (published_at(event), moment(event.get('added_at'))))
+    return sum(1 for event in document['events'] + document['recent_events'] if recent(event))
 
 
 def live_problems(main, mirror, now):
@@ -285,8 +315,8 @@ def live_problems(main, mirror, now):
     count = records_24h(main['map'])
     if count < MIN_RECORDS_24H:
         problems.append(f'only {count} records were published in the 24 h before the last collection run')
-    # Comparing the two created_at alone would read an 18.7 h overnight gap as lag in
-    # the minute before the mirror follows Pages, so the clock starts at the publication.
+    # Comparing the two created_at alone would read the overnight gap as lag in the
+    # minute before the mirror follows Pages, so the clock starts at the publication.
     ours, theirs = main['manifest'], mirror['manifest']
     if ours['files']['events.json']['sha256_canonical_json'] != theirs['files']['events.json']['sha256_canonical_json']:
         published, mirrored = moment(ours['created_at']), moment(theirs['created_at'])
