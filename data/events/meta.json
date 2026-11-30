@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "deec6740a9d3b29e81662e51bace9b9f2a24dec33d133c369bad0743304ddcc3",
+  "events_sha256": "92219fcd570dd91afdf5abff51823d227a5cef3b66ee2268d36a03ea2191aed9",
   "top_level_keys": [
     "project",
     "database_type",
@@ -336,27 +336,27 @@
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-11-30T09:28:25.479246+00:00",
+          "last_attempt_at": "2026-11-30T15:28:29.472447+00:00",
           "status": "partial",
-          "reviewed": 132,
-          "pending": 495,
-          "candidates": 627,
-          "recent_pending": 57,
-          "backlog_pending": 438,
+          "reviewed": 80,
+          "pending": 494,
+          "candidates": 574,
+          "recent_pending": 71,
+          "backlog_pending": 423,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 50,
-            "searched_queries": 50,
+            "attempted_queries": 42,
+            "searched_queries": 42,
             "failed_queries": 0,
-            "pending_queries": 0,
-            "complete": true,
-            "stop_code": ""
+            "pending_queries": 8,
+            "complete": false,
+            "stop_code": "http_503"
           },
-          "stop_code": "budget_reached"
+          "stop_code": "http_503"
         }
       ],
-      "finalized_at": "2026-11-30T11:56:54.952099+00:00",
+      "finalized_at": "2026-11-30T15:49:27.663374+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "health": {
