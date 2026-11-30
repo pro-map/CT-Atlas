@@ -265,8 +265,9 @@ def verify(url, expected_path, output, attempts=VERIFY_ATTEMPTS, sleep=time.slee
             return result
         elapsed = clock()-started
         if attempt == attempts or elapsed >= VERIFY_WINDOW:
-            print(f"Gave up at attempt {attempt} of {attempts}, after {elapsed:.0f} s: "
-                  f"{', '.join(errors)} not served as deployed.", flush=True)
+            # An annotation, which the run's page shows: the error raised below names no file.
+            print(f"::error title=Publication not confirmed::Gave up at attempt {attempt} of {attempts}, "
+                  f"after {elapsed:.0f} s: {', '.join(errors)} not served as deployed.", flush=True)
             break
         sleep(min(60, 4*2**(attempt-1)))
     raise RuntimeError('Deployment content verification failed; see receipt')

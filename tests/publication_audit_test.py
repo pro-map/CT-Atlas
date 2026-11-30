@@ -282,8 +282,9 @@ class DeploymentCheckTests(unittest.TestCase):
         self.assertEqual((receipt["attempt"], receipt["publication_confirmed"]), (15, False))
         self.assertEqual(receipt["errors"], {"events.json": self.DIFFERS})
         self.assertEqual(list(receipt["files"]), ["events-lite.json", "events-map.json"])
-        self.assertRegex(self.printed[-1],
-                         r"^Gave up at attempt 15 of 15, after \d+ s: events\.json not served as deployed\.$")
+        # A workflow command, so the run's page names the file without opening the log.
+        self.assertRegex(self.printed[-1], r"^::error title=Publication not confirmed::"
+                         r"Gave up at attempt 15 of 15, after \d+ s: events\.json not served as deployed\.$")
 
     def test_a_file_that_matched_is_not_downloaded_again(self):
         self.verify(stale_until=30)
@@ -322,8 +323,8 @@ class DeploymentCheckTests(unittest.TestCase):
         self.assertEqual(self.now, 748)
         self.assertLessEqual(self.now, audit.VERIFY_WINDOW + 60 + 3 * 60)
         self.assertEqual(self.printed[0], "Attempt 1 of 15 at 60 s: events.json: TimeoutError: timed out")
-        self.assertEqual(self.printed[-1], "Gave up at attempt 4 of 15, after 748 s: "
-                                           "events.json, events-lite.json, events-map.json not served as deployed.")
+        self.assertEqual(self.printed[-1], "::error title=Publication not confirmed::Gave up at attempt 4 of 15, "
+                                           "after 748 s: events.json, events-lite.json, events-map.json not served as deployed.")
 
 
 class PublicationGateTests(unittest.TestCase):
