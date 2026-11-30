@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
   "status": "partial",
-  "run_started_at": "2026-11-30T11:18:42.554449+00:00",
-  "last_attempt_at": "2026-11-30T11:18:42.554449+00:00",
-  "published_at": "2026-11-30T11:55:39.910160+00:00",
+  "run_started_at": "2026-11-30T17:18:40.513419+00:00",
+  "last_attempt_at": "2026-11-30T17:18:40.513419+00:00",
+  "published_at": "2026-11-30T17:51:43.796051+00:00",
   "recent": {
-    "candidates": 3275,
-    "reviewed": 3275,
-    "cached": 2327,
-    "new_reviews": 948,
+    "candidates": 3316,
+    "reviewed": 3316,
+    "cached": 2314,
+    "new_reviews": 1002,
     "official_auto_accepted": 0,
-    "retained": 183,
-    "rejected": 3092,
+    "retained": 196,
+    "rejected": 3120,
     "pending": 0,
     "status": "complete",
-    "calls": 24,
-    "primary_calls": 24,
-    "overflow_calls": 0,
+    "calls": 28,
+    "primary_calls": 26,
+    "overflow_calls": 2,
     "reasons": [],
-    "window_start": "2026-11-27T11:18:42.554449+00:00",
-    "window_end": "2026-11-30T11:18:42.554449+00:00"
+    "window_start": "2026-11-27T17:18:40.513419+00:00",
+    "window_end": "2026-11-30T17:18:40.513419+00:00"
   },
   "backlog": {
-    "candidates": 692,
-    "reviewed": 692,
-    "cached": 653,
-    "new_reviews": 39,
+    "candidates": 649,
+    "reviewed": 649,
+    "cached": 629,
+    "new_reviews": 20,
     "official_auto_accepted": 0,
     "retained": 0,
-    "rejected": 692,
+    "rejected": 649,
     "pending": 0,
     "status": "complete",
     "calls": 1,
@@ -54,25 +54,23 @@
   "source": {
     "google": {
       "retry_waves": 0,
-      "successful": 1218,
-      "empty_feeds": 534,
-      "throttled": 15,
-      "deduplicated_urls": 288,
-      "failed": 2
+      "successful": 1220,
+      "empty_feeds": 539,
+      "throttled": 5,
+      "deduplicated_urls": 288
     },
     "gdelt": {},
-    "errors": 2,
-    "status": "partial"
+    "errors": 0,
+    "status": "complete"
   },
   "reasons": [
-    "source_errors",
     "category_pending",
     "geolocation_review_required"
   ],
   "queue_filter": {
-    "expired": 6524,
-    "retired": 486,
-    "cancelled_history": 484,
+    "expired": 6314,
+    "retired": 474,
+    "cancelled_history": 474,
     "duplicates": 0,
     "from_queue": {
       "expired": 0,
@@ -85,15 +83,15 @@
     "primary": {
       "per_run": 100,
       "per_day": 300,
-      "used_this_run": 25,
-      "used_today": 25
+      "used_this_run": 27,
+      "used_today": 52
     },
     "overflow": {
       "model": "gemini-3.1-flash-lite",
       "per_run": 65,
       "per_day": 195,
-      "used_this_run": 0,
-      "used_today": 0
+      "used_this_run": 2,
+      "used_today": 2
     },
     "historical_calls_per_run": 20,
     "historical_calls_used": 1,
@@ -102,12 +100,12 @@
   "geolocation": {
     "status": "complete",
     "pending": 0,
-    "located": 9444,
-    "unlocated": 434,
-    "completed_unlocated": 434,
+    "located": 9490,
+    "unlocated": 438,
+    "completed_unlocated": 438,
     "outcome": "success",
-    "processed_this_run": 48,
-    "review_required": 292
+    "processed_this_run": 50,
+    "review_required": 296
   },
   "categories": [
     {
@@ -132,15 +130,18 @@
       "stop_code": "http_503"
     }
   ],
-  "finalized_at": "2026-11-30T15:49:27.663374+00:00",
+  "finalized_at": "2026-11-30T17:52:51.458985+00:00",
   "collect_outcome": "success",
   "geolocate_outcome": "success",
+  "temporary_failures": {
+    "gemini-3.5-flash-lite:503": 2
+  },
   "health": {
     "state": "healthy",
     "reasons": [],
-    "events_published_last_24h": 101,
-    "events_published_median_14d": 145.0,
-    "new_reviews": 948,
+    "events_published_last_24h": 112,
+    "events_published_median_14d": 138.0,
+    "new_reviews": 1002,
     "recent_pending": 0,
     "review_share": 1.0,
     "thresholds": {

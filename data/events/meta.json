@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "92219fcd570dd91afdf5abff51823d227a5cef3b66ee2268d36a03ea2191aed9",
+  "events_sha256": "317eaca51b102f6ef8f2ba1a89dcd389d8a00550342660f5547ed7e01182dec9",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-11": {
-      "events": 4024,
-      "bytes": 24244703,
-      "sha256": "b76e7232da35ca44d4b3e421d9578734d3ceb6e51e651bd0281752081667c408"
+      "events": 4074,
+      "bytes": 24579409,
+      "sha256": "e5570a33f3284dfc8182a5b0982966842a90de85a5097391f10ea7313b8d9a31"
     },
     "2026-10": {
       "events": 3616,
@@ -225,34 +225,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-11-30T11:18:42.554449+00:00",
-      "last_attempt_at": "2026-11-30T11:18:42.554449+00:00",
-      "published_at": "2026-11-30T11:55:39.910160+00:00",
+      "run_started_at": "2026-11-30T17:18:40.513419+00:00",
+      "last_attempt_at": "2026-11-30T17:18:40.513419+00:00",
+      "published_at": "2026-11-30T17:51:43.796051+00:00",
       "recent": {
-        "candidates": 3275,
-        "reviewed": 3275,
-        "cached": 2327,
-        "new_reviews": 948,
+        "candidates": 3316,
+        "reviewed": 3316,
+        "cached": 2314,
+        "new_reviews": 1002,
         "official_auto_accepted": 0,
-        "retained": 183,
-        "rejected": 3092,
+        "retained": 196,
+        "rejected": 3120,
         "pending": 0,
         "status": "complete",
-        "calls": 24,
-        "primary_calls": 24,
-        "overflow_calls": 0,
+        "calls": 28,
+        "primary_calls": 26,
+        "overflow_calls": 2,
         "reasons": [],
-        "window_start": "2026-11-27T11:18:42.554449+00:00",
-        "window_end": "2026-11-30T11:18:42.554449+00:00"
+        "window_start": "2026-11-27T17:18:40.513419+00:00",
+        "window_end": "2026-11-30T17:18:40.513419+00:00"
       },
       "backlog": {
-        "candidates": 692,
-        "reviewed": 692,
-        "cached": 653,
-        "new_reviews": 39,
+        "candidates": 649,
+        "reviewed": 649,
+        "cached": 629,
+        "new_reviews": 20,
         "official_auto_accepted": 0,
         "retained": 0,
-        "rejected": 692,
+        "rejected": 649,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -278,25 +278,23 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1218,
-          "empty_feeds": 534,
-          "throttled": 15,
-          "deduplicated_urls": 288,
-          "failed": 2
+          "successful": 1220,
+          "empty_feeds": 539,
+          "throttled": 5,
+          "deduplicated_urls": 288
         },
         "gdelt": {},
-        "errors": 2,
-        "status": "partial"
+        "errors": 0,
+        "status": "complete"
       },
       "reasons": [
-        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 6524,
-        "retired": 486,
-        "cancelled_history": 484,
+        "expired": 6314,
+        "retired": 474,
+        "cancelled_history": 474,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -309,15 +307,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 25,
-          "used_today": 25
+          "used_this_run": 27,
+          "used_today": 52
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 0,
-          "used_today": 0
+          "used_this_run": 2,
+          "used_today": 2
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -326,12 +324,12 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 9444,
-        "unlocated": 434,
-        "completed_unlocated": 434,
+        "located": 9490,
+        "unlocated": 438,
+        "completed_unlocated": 438,
         "outcome": "success",
-        "processed_this_run": 48,
-        "review_required": 292
+        "processed_this_run": 50,
+        "review_required": 296
       },
       "categories": [
         {
@@ -356,15 +354,18 @@
           "stop_code": "http_503"
         }
       ],
-      "finalized_at": "2026-11-30T15:49:27.663374+00:00",
+      "finalized_at": "2026-11-30T17:52:51.458985+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
+      "temporary_failures": {
+        "gemini-3.5-flash-lite:503": 2
+      },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 101,
-        "events_published_median_14d": 145.0,
-        "new_reviews": 948,
+        "events_published_last_24h": 112,
+        "events_published_median_14d": 138.0,
+        "new_reviews": 1002,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -380,63 +381,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 30 Nov, 12:55 Paris: Recent high-priority counter-terrorism and security developments include a militant attack targeting coal miners in Pakistan resulting in 11 deaths, an armed assault by Boko Haram in Cameroon leaving three dead and fifty children abducted, and a major counter-terrorism raid in Colombia where police captured five FARC dissidents alongside drone manufacturing equipment.",
+      "overview": "As of 30 Nov, 18:51 Paris: Recent intelligence highlights high-impact security developments, including a militant attack in Pakistan that killed 11 coal miners, an armed assault in Sanam, Niger, resulting in 13 soldier fatalities, and major counter-terrorism raids in Switzerland that led to six arrests.",
       "developments": [
         {
           "event_id": "276581a038fa3c52",
           "severity": "CRITICAL",
           "category": "Attacks",
           "headline": "Militant attack on coal miners in Pakistan kills 11",
-          "detail": "Gunmen launched a deadly assault targeting coal miners in Pakistan, resulting in the deaths of 11 workers.",
+          "detail": "Gunmen launched an attack targeting coal miners in Pakistan, resulting in the deaths of 11 workers.",
           "location": "Pakistan"
         },
         {
-          "event_id": "285bbdd89b9e79d9",
+          "event_id": "f33f829ee862225d",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "3 dead, 50 children abducted, 80 houses burned in Boko Haram attack",
-          "detail": "Boko Haram militants killed 3 people, abducted 50 children, and burned 80 houses during an attack in the Far North region of Cameroon.",
-          "location": "Cameroon, Far North"
+          "headline": "At least 13 Niger soldiers killed in Sanam armed attack",
+          "detail": "At least 13 soldiers were killed in an armed attack by militants in Sanam, western Niger.",
+          "location": "Niger, Sanam"
         },
         {
-          "event_id": "8b84b0de40840489",
+          "event_id": "36e39b8f9c570eb2",
           "severity": "HIGH",
-          "category": "Counter Terrorism Action",
-          "headline": "Police capture five FARC dissidents and seize drone manufacturing equipment",
-          "detail": "National Police captured five suspected members of the Urías Rondón front of the FARC dissidents and seized an arsenal, 3D printers, and drone explosives.",
-          "location": "Colombia, Pasto"
-        },
-        {
-          "event_id": "2e119824368101a4",
-          "severity": "HIGH",
-          "category": "Attacks",
-          "headline": "Settlers burn 30 vehicles in a terrorist attack in Surif town, Hebron",
-          "detail": "Israeli settlers burned 30 vehicles in an attack in the town of Surif in the Hebron governorate.",
-          "location": "Palestinian Territory, Surif City"
+          "category": "Arrests",
+          "headline": "Swiss arrest six in probe into suspected IS and Al Qaeda activity",
+          "detail": "Swiss federal authorities arrested six individuals during counter-terrorism raids investigating suspected activities linked to Islamic State and Al Qaeda.",
+          "location": "Switzerland"
         },
         {
           "event_id": "5f295f71df59837f",
           "severity": "HIGH",
-          "category": "Counter Terrorism Action",
+          "category": "Chemicals and Explosives",
           "headline": "Jakarta police seize pipe bombs and arrest suspects in counter-terrorism raid",
           "detail": "Polda Metro Jaya successfully seized five assembled pipe bombs and arrested four terrorism suspects during a counter-terrorism raid.",
-          "location": "Indonesia"
+          "location": "Indonesia, Jakarta"
         },
         {
-          "event_id": "3d3d84ac8474d54b",
+          "event_id": "9baf30ba1179968f",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Coalition announces Jazan refinery subjected to Houthi attack and warns of military response",
+          "detail": "The Arab coalition announced that the Jazan refinery was targeted by a Houthi attack, warning of a potential military response.",
+          "location": "Saudi Arabia, Jizan"
+        },
+        {
+          "event_id": "aee6d3cbaff23673",
           "severity": "SIGNIFICANT",
-          "category": "Arrests",
-          "headline": "Capture of alias Gafas, drone instructor for FARC dissidents linked to August 7 Pasto attack",
-          "detail": "Colombian authorities arrested alias Gafas, a drone instructor for FARC dissident factions linked to a prior attack.",
-          "location": "Colombia, Pasto"
+          "category": "Attacks",
+          "headline": "Teenager in Kursk Region planned school terrorist attack",
+          "detail": "Law enforcement arrested a teenager who planned an attack on a school in Kursk Region.",
+          "location": "Russia, Kursk"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-11-30T11:55:33.072146+00:00",
+      "generated_at": "2026-11-30T17:51:37.138933+00:00",
       "candidate_events": 80,
-      "top_hash": "1f018d231cfde6c65f8b9986512c58fcffdca30037be7b29a4a9b17d989796f1",
+      "top_hash": "e844b70aa2441c9aadff491b884deb515cda7df2330e67e7b6e1c565f78c28eb",
       "top_event_count": 10,
       "reused": false
     },
@@ -714,10 +715,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 97,
-      "corroboration_hold_listed_outlet": 4,
-      "already_reviewed_articles": 1821,
-      "duplicate_input_articles": 4945
+      "corroboration_hold_same_minute_burst": 139,
+      "corroboration_hold_listed_outlet": 3,
+      "already_reviewed_articles": 1812,
+      "duplicate_input_articles": 5538
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -799,8 +800,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-11-30T11:55:39.910160+00:00",
-    "number_of_events": 9878,
+    "last_updated": "2026-11-30T17:51:43.796051+00:00",
+    "number_of_events": 9928,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -813,22 +814,22 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 9830,
-      "ai_processed_this_run": 48,
-      "ai_pending_at_start": 48,
-      "city": 3592,
-      "region": 3113,
-      "country_capital": 2739,
-      "unlocated": 434,
-      "mapped_total": 9444,
-      "high_confidence": 8549,
-      "medium_confidence": 961,
-      "low_confidence": 368,
+      "cached_events": 9878,
+      "ai_processed_this_run": 50,
+      "ai_pending_at_start": 50,
+      "city": 3603,
+      "region": 3130,
+      "country_capital": 2757,
+      "unlocated": 438,
+      "mapped_total": 9490,
+      "high_confidence": 8589,
+      "medium_confidence": 967,
+      "low_confidence": 372,
       "methods": {
-        "ai_country_capital": 2738,
-        "ai_city_geonames": 3441,
-        "ai_region_coordinates": 3110,
-        "unresolved_city_no_capital_fallback": 258,
+        "ai_country_capital": 2756,
+        "ai_city_geonames": 3452,
+        "ai_region_coordinates": 3127,
+        "unresolved_city_no_capital_fallback": 262,
         "ai_unlocated": 137,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 119,
