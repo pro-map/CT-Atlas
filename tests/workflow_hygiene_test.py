@@ -320,6 +320,13 @@ class PagesBytecodeTests(unittest.TestCase):
                     checked += 1
                     with self.subTest(workflow=path.name, job=name):
                         self.assertEqual(published_bytecode(block), [])
+                        # pytest, one Node test file or a script that starts python3 write
+                        # bytecode too, and the scan above sees none of them: the removal
+                        # must be the step right before the upload, under its condition or none.
+                        order = run_order(block)
+                        upload = next(index for index, step in enumerate(order) if PAGES_UPLOAD.search(step))
+                        self.assertRegex(order[upload - 1], BYTECODE_REMOVAL)
+                        self.assertIn(step_conditions(order[upload - 1]), ([], step_conditions(order[upload])))
         self.assertGreaterEqual(checked, 8, "the upload scan found too few jobs to be trusted")
 
     def test_the_removal_deletes_the_bytecode_and_nothing_the_site_serves(self):
