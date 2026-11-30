@@ -300,7 +300,9 @@ const periodLabel = periodDays === 1 ? "last 24 hours" : `last ${periodDays} day
 const meta = `${region === "GLOBAL" ? "Global" : region} · ${topic === "ALL" ? "All CT activity" : topic}${actorGroup === "ALL" ? "" : ` · ${actorGroup}`} · ${periodLabel}${compare ? " vs previous equivalent period" : ""} · generated ${new Date().toISOString()}`;
 const analysisText = String(generated.analysis || "").trim();
 const grounding = citationMetrics(analysisText, [...allSourced.map(e => e.source_id), ...contextItems.map(item => item.context_id)]);
-const eventSources = allSourced.map(e => ({ id: e.source_id, title: e.title, source: e.source, url: e.url, date: e.date, country: e.country, source_count: e.source_count, relevance: e.relevance }));
+// Only a late arrival has an added_at, a record whose article date is outside the period it is
+// listed in (report-selection.js): the page's source list says when it reached CT Atlas.
+const eventSources = allSourced.map(e => ({ id: e.source_id, title: e.title, source: e.source, url: e.url, date: e.date, ...(e.added_at ? { added_at: e.added_at } : {}), country: e.country, source_count: e.source_count, relevance: e.relevance }));
 const contextSources = contextItems.map(item => ({ id: item.context_id, title: item.title, source: item.source, url: item.url, date: item.date, country: item.country, kind: "context", context_kind: item.kind }));
 const sources = [...eventSources, ...contextSources];
 // The page fetches the report's picture from these (/report-illustration):

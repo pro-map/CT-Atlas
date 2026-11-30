@@ -9,6 +9,7 @@ const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
+const vm=require('node:vm');
 const {pathToFileURL}=require('node:url');
 const {realDatabasePath}=require('./helpers/real-database.cjs');
 
@@ -162,6 +163,105 @@ test('the model is told that a record with added_at is an older event that reach
   assert.match(told[0],/: write it as an earlier event that reached CT Atlas late, with its own date, /);
   assert.match(told[0],/, and never present it as new activity in the period\.$/);
   assert.equal(told[0].split(/[.?!] /).length,1,'one sentence');
+});
+
+// A report through the Worker entry (index.js), with a fake gate and a fake Gemini as in
+// tests/gemini-daily-cap-worker.test.cjs: what the model got, and the report the page and the
+// cache got back.
+async function generatedReport(params,selection){
+  const {default:worker}=await load('index.js');
+  const gate=[],requests=[],elsewhere=[],pending=[];
+  const answers={'/session-get':{username:'analyst'},'/acquire':{permit_id:'permit'},'/cache-get':{hit:false}};
+  const stub={fetch:async(url,init)=>{
+    const route=new URL(url).pathname, payload=JSON.parse(init.body);
+    gate.push({route,payload});
+    return Response.json(route==='/gemini-claim'?{ok:true,model:payload.candidates[0]}:answers[route]||{ok:true});
+  }};
+  const realFetch=globalThis.fetch;
+  globalThis.fetch=async(url,init)=>{
+    if(!String(url).startsWith('https://generativelanguage.googleapis.com/')){
+      elsewhere.push(String(url));
+      throw new TypeError('no network in this test');
+    }
+    requests.push(JSON.parse(init.body));
+    return Response.json({output_text:JSON.stringify({title:'Report',analysis:'An older attack reached CT Atlas in the period [S01].'})});
+  };
+  try{
+    const body={user_id:'analyst',region:params.region,topic:params.topic,actor_group:params.actorGroup,
+      period_days:params.periodDays,compare:params.compare,selection};
+    const env={AUTH_USERS_JSON:JSON.stringify({analyst:'a'.repeat(64)}),ALLOWED_ORIGIN:'https://x.test',
+      GEMINI_API_KEY:'invented-key',REPORT_GATE:{idFromName:name=>name,get:()=>stub}};
+    const response=await worker.fetch(new Request('https://worker.test/report',{method:'POST',
+      headers:{'Content-Type':'application/json','X-Session-Token':'invented-token'},body:JSON.stringify(body)}),
+      env,{waitUntil:promise=>pending.push(promise)});
+    await Promise.allSettled(pending);
+    assert.deepEqual(elsewhere,[],'nothing but Gemini is fetched');
+    return {status:response.status,report:await response.json(),requests,
+      cached:gate.find(call=>call.route==='/cache-put')?.payload.report};
+  }finally{
+    globalThis.fetch=realFetch;
+  }
+}
+
+test('a report lists when each late arrival reached CT Atlas, as the model read it',async()=>{
+  const {reportSelection}=await load('report-selection.js');
+  const params={...SCOPES[0],periodDays:1,compare:true};
+  const selection=JSON.parse(JSON.stringify(reportSelection(DATABASE,params,NOW)));
+  const sent=[...selection.current_events,...selection.previous_events];
+  assert.ok(selection.current_events.some(event=>event.added_at)&&selection.previous_events.some(event=>event.added_at),
+    'late arrivals in both periods');
+  const {status,report,requests,cached}=await generatedReport(params,selection);
+  assert.equal(status,200);
+  assert.equal(requests.length,1);
+  assert.match(requests[0].system_instruction,/A record that carries added_at was added to CT Atlas/);
+  const dataset=JSON.parse(requests[0].input.slice(requests[0].input.indexOf('{')));
+  const read=[...dataset.current_period.priority_events,...dataset.comparison_period.priority_events];
+  assert.deepEqual(read.map(event=>event.added_at),sent.map(event=>event.added_at),'the model reads each added_at');
+  assert.equal(report.sources.length,sent.length);
+  sent.forEach((event,index)=>{
+    const listed=report.sources[index];
+    assert.equal(listed.title,event.title);
+    assert.equal(listed.date,event.date,`${event.id} keeps its article date`);
+    if(event.added_at) assert.equal(listed.added_at,event.added_at,`${event.id}: only its arrival places it`);
+    else assert.ok(!('added_at' in listed),`${event.id}: its article date places it`);
+  });
+  assert.deepEqual(cached.sources,report.sources,'and so does the report served from the cache');
+});
+
+// The page's source list (reportSourcesHtml in index.html), run on its own.
+function sourceCards(sources){
+  const html=fs.readFileSync('index.html','utf8');
+  const extract=name=>{
+    const start=html.indexOf(`function ${name}(`);
+    assert.ok(start>=0,name);
+    let depth=0,i=html.indexOf('{',start);
+    for(;i<html.length;i++){
+      if(html[i]==='{')depth++;
+      else if(html[i]==='}'&&--depth===0)break;
+    }
+    return html.slice(start,i+1);
+  };
+  const context=vm.createContext({document:{getElementById:()=>null}});
+  vm.runInContext(['escapeHtml','safeHttpUrl','reportSourcesHtml'].map(extract).join('\n'),context);
+  return context.reportSourcesHtml(sources,{cited_source_ids:[]}).split('<article').slice(1)
+    .map(card=>card.match(/class="deep-evidence-meta">([^<]*)</)[1]);
+}
+
+test('the source list says when a late arrival reached CT Atlas, dated like its article',()=>{
+  // Noon UTC: the same day in any time zone the page is read in.
+  assert.deepEqual(sourceCards([
+    {id:'S01',title:'Older attack',source:'Outlet',date:'2026-11-25T12:00:00.000Z',added_at:'2026-11-27T12:00:00.000Z',country:'Somalia'},
+    {id:'S02',title:'Attack of the day',source:'Outlet',date:'2026-11-27T12:00:00.000Z',country:'Somalia'},
+    {id:'S03',title:'No article date',source:'Outlet',date:'',added_at:'2026-11-27T12:00:00.000Z',country:'Mali'},
+    {id:'S04',title:'Unreadable arrival',source:'Outlet',date:'2026-11-25T12:00:00.000Z',added_at:'garbage'},
+    {id:'C01',title:'Context',source:'Paper',date:'2026-11-25T12:00:00.000Z',kind:'context',context_kind:'related_article'},
+  ]),[
+    '25 Nov 2026 · Added to CT Atlas 27 Nov 2026 · Somalia',
+    '27 Nov 2026 · Somalia',
+    'Date unavailable · Added to CT Atlas 27 Nov 2026 · Mali',
+    '25 Nov 2026',
+    '25 Nov 2026',
+  ]);
 });
 
 test('the current and previous periods together hold what the Database lists for twice the period',async()=>{
