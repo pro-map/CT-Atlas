@@ -7,7 +7,8 @@ description: >
   map falls back from events-map.json to events-lite.json and stops there: it never reads
   events.json. The Database panel and the Worker fall back from events-lite.json to
   events.json. It also leaves the background jobs' data (archive/, quota/) out of the
-  published site: nothing on the site reads it, and it grows every night.
+  published site: nothing on the site reads it, and it grows every night. Last, it removes
+  the bytecode the job's Python runs left in the checkout (__pycache__/).
 runs:
   using: composite
   steps:
@@ -55,3 +56,14 @@ runs:
         # The monthly store events.json was rebuilt from; the site serves events.json.
         rm -rf data/events
         rm -f events.json.store-base
+    # upload-pages-artifact publishes the whole checkout, hidden files aside, and each
+    # python3 run of the job leaves bytecode next to the repository modules it imports:
+    # the builders above, the UI deploy's Node suite, the status refresh's tests. The
+    # site served __pycache__/*.cpython-312.pyc and tools/__pycache__/*.pyc (29 Nov).
+    # This is the last step before every upload, so it removes them whatever wrote
+    # them; tests/workflow_hygiene_test.py fails a job that runs Python after it.
+    - name: Leave Python's bytecode out of the site
+      shell: bash
+      run: |
+        # Every __pycache__ directory, and a .pyc outside one, as .gitignore lists them.
+        find . -path ./.git -prune -o \( -name __pycache__ -o -name '*.pyc' \) -prune -exec rm -rf {} +
