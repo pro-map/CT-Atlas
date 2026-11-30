@@ -8,9 +8,12 @@ on:
       - "tools/finalize_daily_status.py"
       - ".github/workflows/refresh-daily-status.yml"
   workflow_run:
-    # Not "Daily RadNuc background archive": the refresh after the next map
-    # update publishes its new RadNuc row (tools/finalize_daily_status.py reads
-    # it), so its own trigger would only queue one more member of the shared lock.
+    # Not "Daily RadNuc background archive": its timed runs end before the next
+    # timed map update checks out main (cloudflare-worker/schedule-dispatcher.js),
+    # and that update publishes the new RadNuc row itself
+    # (tools/finalize_daily_status.py reads it). A RadNuc run that ends while a
+    # map update is running is published by the refresh after that update. Its
+    # own trigger would only queue one more member of the shared lock.
     workflows: ["Daily CT Intelligence Map Update"]
     types: [completed]
     branches: [main]

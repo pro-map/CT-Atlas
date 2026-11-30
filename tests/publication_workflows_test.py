@@ -179,8 +179,9 @@ class MirrorTriggerTests(unittest.TestCase):
 
 class StatusRefreshPublicationTests(unittest.TestCase):
     def test_refresh_follows_the_map_update_and_not_the_radnuc_archive(self):
-        # RadNuc finishes during the map update, whose own refresh publishes its
-        # row; a RadNuc-triggered refresh only queued one more lock member.
+        # A timed RadNuc run ends before the next timed map update checks out main,
+        # and that update publishes its row (finalize_daily_status.py reads it); a
+        # RadNuc-triggered refresh only queued one more lock member.
         listed = items(trigger(read(REFRESH), "workflow_run"), "workflows")
         if not listed:
             listed = re.findall(r'"([^"]+)"', re.search(r"(?m)^    workflows: (\[.*\])", read(REFRESH))[1])
