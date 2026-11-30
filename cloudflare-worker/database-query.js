@@ -1,9 +1,10 @@
 // The Database panel's event list and exports: the whole events database
 // (every category, not just the attacks the map shows) filtered by place,
-// category, group and period (matchesDatabaseFilters). The list shows held
-// reports, with their held_for_corroboration flag. Reports leave them out and
-// choose their events by report-selection.js's own rule, so a report can cover
-// fewer events than the list on the same filters.
+// category, group and period (matchesDatabaseFilters): a record is in a period
+// when its article date or its added_at, the time CT Atlas added it, falls in
+// it. The list shows held reports, with their held_for_corroboration flag. A
+// report on the same filters leaves them out, and otherwise counts the same
+// records of the events database: report-selection.js writes out the same rule.
 //
 // The page builds the list itself (databaseAnswer, imported by index.html) from
 // the published events-lite.json, and asks the Worker only for the RadNuc

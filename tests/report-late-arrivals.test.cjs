@@ -89,6 +89,16 @@ test('a report counts exactly the records the Database list shows on the same fi
   assert.ok(day.some(row=>row.id==='held-late'&&row.held_for_corroboration),'the list shows a held report with its flag');
 });
 
+test('the Database list says so: a report counts the same records, by the same period rule',()=>{
+  // Its header comment said that a report chose its events by a rule of its own, and so could
+  // cover fewer events than the list on the same filters.
+  const source=fs.readFileSync('cloudflare-worker/database-query.js','utf8');
+  const header=source.slice(0,source.indexOf('\nimport')).replace(/^\/\/ ?/gm,'').replace(/\s+/g,' ');
+  assert.doesNotMatch(header,/own rule|fewer events than the list/);
+  assert.match(header,/a record is in a period when its article date or its added_at, the time CT Atlas added it, falls in it\./);
+  assert.match(header,/A report on the same filters leaves them out, and otherwise counts the same records of the events database: report-selection\.js writes out the same rule\./);
+});
+
 test('a late arrival is current in the period it reached CT Atlas, and counted once',async()=>{
   const {reportSelection}=await load('report-selection.js');
   const params={...SCOPES[0],periodDays:1,compare:true};
