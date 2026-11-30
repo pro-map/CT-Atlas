@@ -66,9 +66,11 @@ python3 tools/compact_mirror_json.py --input "$DERIVED/events-map.json" --output
 
 python3 tools/daily_publication_audit.py manifest --directory "$STAGING" --output "$STAGING/publication-manifest.json"
 
-# The pages request the logo as "CT-ATLAS.png" (exact case), the file the logo
-# workflow versions. GitHub Pages serves it regardless of case, but Cloudflare
-# Workers assets are an exact-match lookup, so stage that exact name.
+# The pages request the 256 px logo, "CT-ATLAS-256.png", the file the logo
+# workflow versions on the map (refresh-logo-only.yml). No page, Worker or
+# workflow requests the 2 MB master "CT-ATLAS.png" any more, but GitHub Pages
+# publishes it with the rest of the checkout, so the mirror keeps it at the same
+# URL. Cloudflare Workers assets are an exact-match lookup: stage the exact names.
 cp CT-ATLAS.png "$STAGING/CT-ATLAS.png"
 cp CT-ATLAS-256.png "$STAGING/CT-ATLAS-256.png"
 
