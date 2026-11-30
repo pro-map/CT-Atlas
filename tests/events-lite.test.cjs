@@ -8,8 +8,8 @@ const {spawnSync}=require('node:child_process');
 
 // events-lite.json is the active events.json scope minus the collector's bookkeeping fields
 // (tools/events-lite-excluded-fields.json). These tests prove that removing them changes
-// nothing the map, the report generator, Quick Ask or Deep Search produce, that the Worker's
-// loader falls back to the full file when the lite one is unavailable, and that the map
+// nothing the map, the report generator, Quick Ask or Deep Search produce, that the Database
+// panel's loader falls back to the full file when the lite one is unavailable, and that the map
 // stops at the lite file instead. Judicial retirement is the shared event policy, applied
 // independently by all consumers.
 
@@ -230,7 +230,7 @@ test('Deep Search: same Atlas records to compare against from lite as from full'
  assert.equal(candidates(lite),fromFull);
 });
 
-// ---------------------------------------------------------------- Worker loading and fallback
+// ---------------------------------------- Database panel loading and fallback (no Worker route)
 
 function fetchHarness(routes){
  const calls=[];
@@ -246,7 +246,7 @@ function fetchHarness(routes){
  // Results are built inside the vm realm: normalise them so deepEqual compares plain data.
  return {call:async (env,options)=>JSON.parse(JSON.stringify(await vm.runInContext('fetchEventsDatabase',c)(env,options))),calls};
 }
-// The browser loader calls json(); the Worker reads the byte stream.
+// fetchEventsDatabase reads the byte stream; a loader that calls json() gets the same body.
 const jsonResponse=(body,ok=true,status=200)=>({ok,status,json:async()=>body,get body(){return new Response(JSON.stringify(body)).body;}});
 const brokenJson={ok:true,status:200,json:async()=>{throw new SyntaxError('Unexpected token');},get body(){return new Response('<!doctype html>').body;}};
 const ENV={EVENTS_URL:'https://x.test/events.json',EVENTS_LITE_URL:'https://x.test/events-lite.json'};

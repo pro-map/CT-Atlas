@@ -114,7 +114,7 @@ jobs:
           NODE
 
       # events-lite.json is derived from events.json when the site is published. If it is
-      # missing, the Database panel and the Worker use events.json and the map has no file to
+      # missing, the Database panel uses events.json and the map has no file to
       # fall back on when events-map.json fails (warning only), but a lite file that disagrees
       # with events.json must never be served. Retried because the two files can sit in the
       # CDN cache a few minutes apart right after a publication.
@@ -125,7 +125,7 @@ jobs:
             curl --fail --silent --show-error --max-time 90 -o /tmp/events.json https://ct-atlas.com/events.json || exit 1
             status="$(curl --silent --show-error --max-time 90 -o /tmp/events-lite.json -w '%{http_code}' https://ct-atlas.com/events-lite.json)"
             if [ "$status" != "200" ]; then
-              echo "::warning::events-lite.json is not published (HTTP $status); the Database panel and the Worker use the full events.json, and the map has no file to fall back on."
+              echo "::warning::events-lite.json is not published (HTTP $status); the Database panel uses the full events.json, and the map has no file to fall back on."
               exit 0
             fi
             if python3 - <<'PY'

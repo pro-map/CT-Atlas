@@ -276,6 +276,101 @@ class RunnerImageTests(unittest.TestCase):
             self.assertLess(names.index(name), names.index("Deploy Worker"))
 
 
+# It tars the whole checkout, hidden files aside.
+PAGES_UPLOAD = re.compile(r"(?m)^ *(?:- )?uses: actions/upload-pages-artifact@")
+# The composite's removal of Python's bytecode from the checkout.
+BYTECODE_REMOVAL = re.compile(r"(?m)^ *find \. [^\n]*-name __pycache__[^\n]* -exec rm -rf \{\} \+[ \t]*$")
+
+
+def step_conditions(step):
+    return sorted(line.strip() for line in re.findall(r"(?m)^ *if:.*$", step))
+
+
+def published_bytecode(block):
+    """The Python commands whose bytecode a job's upload of the site would carry: those
+    run since the last removal of it, in the order the runner meets the steps, a local
+    composite's own included. A removal under a condition the upload does not share may
+    not run before it, so it removes nothing. None for a job that uploads no site."""
+    order = run_order(block)
+    for index, upload in enumerate(order):
+        if PAGES_UPLOAD.search(upload):
+            since = []
+            for step in order[:index]:
+                commands = python_commands(step)
+                removal = BYTECODE_REMOVAL.search(step)
+                if removal and step_conditions(step) in ([], step_conditions(upload)):
+                    since = [command for command in commands if step.rindex(command) > removal.start()]
+                else:
+                    since += commands
+            return since
+    return None
+
+
+class PagesBytecodeTests(unittest.TestCase):
+    """Each python3 run leaves bytecode next to the repository modules it imports, and
+    on 29 Nov ct-atlas.com served __pycache__/*.cpython-312.pyc and
+    tools/__pycache__/*.pyc: the publication composite's own builders write them in
+    every deploy job, the UI deploy's Node suite and the status refresh's tests more."""
+
+    def test_no_pages_upload_carries_python_bytecode(self):
+        checked = 0
+        for path in sorted(WORKFLOWS.glob("*.yml")):
+            for name, block in jobs(path.read_text(encoding="utf-8")).items():
+                if PAGES_UPLOAD.search(block):
+                    checked += 1
+                    with self.subTest(workflow=path.name, job=name):
+                        self.assertEqual(published_bytecode(block), [])
+                        # pytest, one Node test file or a script that starts python3 write
+                        # bytecode too, and the scan above sees none of them: the removal
+                        # must be the step right before the upload, under its condition or none.
+                        order = run_order(block)
+                        upload = next(index for index, step in enumerate(order) if PAGES_UPLOAD.search(step))
+                        self.assertRegex(order[upload - 1], BYTECODE_REMOVAL)
+                        self.assertIn(step_conditions(order[upload - 1]), ([], step_conditions(order[upload])))
+        self.assertGreaterEqual(checked, 8, "the upload scan found too few jobs to be trusted")
+
+    def test_the_removal_deletes_the_bytecode_and_nothing_the_site_serves(self):
+        [step] = [step for step in run_order(action_source(COMPOSITE)) if BYTECODE_REMOVAL.search(step)]
+        script = textwrap.dedent(step.split("run: |\n", 1)[1])
+        kept = ["index.html", "attack_points.py", "tools/build_events_map.py", "tests/finalize_daily_status_test.py",
+                "vendor/leaflet-1.9.4/leaflet.js", "events-map.json"]
+        removed = ["__pycache__/attack_points.cpython-312.pyc", "tools/__pycache__/build_events_map.cpython-312.pyc",
+                   "tests/__pycache__/finalize_daily_status_test.cpython-312.pyc", "legacy_module.pyc"]
+        with tempfile.TemporaryDirectory() as temp:
+            tree = Path(temp)
+            for name in kept + removed:
+                (tree / name).parent.mkdir(parents=True, exist_ok=True)
+                (tree / name).write_bytes(b"x")
+            # bash as GitHub runs a step: -e and pipefail on.
+            result = subprocess.run(["bash", "--noprofile", "--norc", "-eo", "pipefail", "-c", script], cwd=tree,
+                                    capture_output=True, text=True, check=False)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            left = sorted(path.relative_to(tree).as_posix() for path in tree.rglob("*") if path.is_file())
+            self.assertEqual(left, sorted(kept))
+            self.assertEqual(list(tree.rglob("__pycache__")), [])
+
+    def test_the_scan_sees_python_run_after_the_removal(self):
+        upload, build = "uses: actions/upload-pages-artifact@v5", "uses: " + COMPOSITE
+        command, suite = "run: python3 tools/check.py", "run: node --test --test-force-exit tests/*.test.cjs"
+
+        def published(*job_steps):
+            return published_bytecode(jobs(workflow("ubuntu-24.04", *job_steps))["check"])
+
+        self.assertEqual(published(command, suite, build, upload), [])
+        self.assertEqual(published(build, command, upload), ["python3 tools/check.py"])
+        self.assertEqual(published(suite, upload), ["node --test --test-force-exit tests/*.test.cjs"])
+        removal = "run: |\n          find . -name __pycache__ -prune -exec rm -rf {} +\n"
+        self.assertEqual(published(command, removal + "          python3 tools/later.py", upload),
+                         ["python3 tools/later.py"])
+        self.assertEqual(published(command, removal + "          true", upload), [])
+        # A composite that may be skipped while the upload runs: the status refresh
+        # guards both with the same condition.
+        pushed = "\n        if: github.event_name == 'push'"
+        self.assertIn("python3 tools/check.py", published(command, build + pushed, upload))
+        self.assertEqual(published(command, build + pushed, upload + pushed), [])
+        self.assertIsNone(published(command, build))
+
+
 def lock_block(indent):
     """A concurrency: block at this indent that takes the data lock, its keys in any order."""
     return re.compile(rf"(?m)^{indent}concurrency:[ \t]*(?:#.*)?\n(?:(?:{indent}  [\w-]+:.*|[ \t]*#.*)\n)*?"

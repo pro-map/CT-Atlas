@@ -1280,9 +1280,10 @@ function splitGdeltRowsByLanguage(globalWave, query, languages) {
 // Worker's relay (step "fetch"), so that the page runs the searches and parses them.
 export async function retrieveNews(plan, window, priorityLanguages = [], fetcher = fetch) {
   // Bound search well below Cloudflare's 50-subrequest-per-invocation ceiling.
-  // A full handleDeepSearch call also makes ~9 NON-search subrequests
-  // (session-get, acquire, cache-get, plan Gemini call, events.json fetch,
-  // report Gemini call, cache-put, commit-report, release), so the search
+  // A whole Deep Search in one Worker call (now refused with 409: the page runs the steps,
+  // and each search through the relay is a Worker request of its own) also made ~9
+  // NON-search subrequests (session-get, acquire, cache-get, plan Gemini call, events.json
+  // fetch, report Gemini call, cache-put, commit-report, release), so the search
   // phase must never approach 50 on its own:
   // 28 Google News + up to 5 priority Google rescues + up to 5 GDELT
   // date chunks + 1 ACLED call, then only the Bing rescues that fit in 40.

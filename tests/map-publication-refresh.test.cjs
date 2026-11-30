@@ -17,6 +17,10 @@ const before='2026-11-01T22:04:19Z',after='2026-11-02T08:00:00Z';
 const snapshot=(version,hash=version===before?'a':'b')=>({_publicationBytesHash:hash.repeat(64),last_updated:version,collection_status:{finalized_at:version},events:[{id:version}],recent_events:[]});
 const target=(version,hash='a')=>({last_updated:version,collection_status_finalized_at:version,
     record_count:1,sha256_canonical_json:hash.repeat(64),sha256_bytes:hash.repeat(64)});
+// The page's own timing of the check: MAP_PUBLICATION_POLL_MS and its margin.
+const pollConstants=Object.fromEntries([...html.matchAll(/^const (MAP_PUBLICATION_\w+_MS) = ([^;]+);/gm)]
+    .map(([,name,value])=>[name,vm.runInNewContext(value)]));
+assert.equal(pollConstants.MAP_PUBLICATION_POLL_MS,60*1000,'advance() moves the clock one poll');
 function harness(){
     let clock=1_000_000,publication=target(before),data=snapshot(after),loads=0,checks=0,applied=0,badges=0,failure=false,uiVersion;
     const archiveRefreshes=[];
@@ -28,7 +32,7 @@ function harness(){
         mapLoadFailed:false,mapRefreshFailures:0,mapRefreshRetryAt:0,mapRefreshFailedSignature:'',MAP_REFRESH_BACKOFF_MS:[300000,900000,3600000],
         mapDatabaseVersion:before,mapSnapshotStatusFinalizedAt:before,mapSnapshotBytesHash:'a'.repeat(64),mapInitialLoadComplete:true,
         allEvents:snapshot(before).events,recentContextEvents:[],mapPublicationSignature:'',
-        mapPublicationCheckedAt:0,mapPublicationPromise:null,MAP_PUBLICATION_POLL_MS:60000,chronologySelectedKeys:new Set(),
+        mapPublicationCheckedAt:0,mapPublicationPromise:null,...pollConstants,chronologySelectedKeys:new Set(),
         mapPopupOpen:false,markerCluster:{_spiderfied:null},mapPublicationPending:null,
         fetch:async(url,options)=>{checks++;assert.equal(url,'publication-manifest.json');assert.equal(options.cache,'no-store');
             if(failure)throw new Error('network unavailable');
@@ -37,7 +41,8 @@ function harness(){
         applyMapDatabase:next=>{applied++;c.mapDatabaseVersion=next.last_updated;c.mapSnapshotStatusFinalizedAt=next.collection_status.finalized_at;c.mapSnapshotBytesHash=next._publicationBytesHash;c.allEvents=next.events;}
     });
     vm.runInContext(['mapPublicationMatches','deferMapRefresh','clearMapRefreshBackoff','mapStackOpen','applyPendingMapPublication','noteUiVersion','readOwnUiVersion','dismissUiUpdateBanner','refreshMapPublication'].map(extract).join('\n'),c);
-    return {c,banner,advance(minutes=1){clock+=minutes*60000;},publish(value){publication=value;},dataset(value){data=value;},fail(value){failure=value;},
+    return {c,banner,advance(minutes=1){clock+=minutes*60000;},advanceMs(ms){clock+=ms;},
+        publish(value){publication=value;},dataset(value){data=value;},fail(value){failure=value;},
         ui(value){uiVersion=value;},counts:()=>({loads,checks,applied}),badges:()=>badges,archiveRefreshes};
 }
 test('unchanged publication polls a tiny manifest without downloading the map again',async()=>{
@@ -45,6 +50,21 @@ test('unchanged publication polls a tiny manifest without downloading the map ag
     assert.deepEqual(h.counts(),{loads:0,checks:1,applied:0});
     await h.c.refreshMapPublication();assert.equal(h.counts().checks,1);
     h.advance();await h.c.refreshMapPublication();assert.deepEqual(h.counts(),{loads:0,checks:2,applied:0});
+});
+test('the minute tick checks even when it fires a little early, and a call soon after a check does not',async()=>{
+    // Review, 29 Nov: setInterval fired a few ms early against the last tick's stamp, the
+    // one-minute hold skipped that tick (tick 2, headless Chrome on the live page), and a
+    // new publication reached the tab up to a minute late. The hold is still there for
+    // the other callers: a focus, a return to the tab.
+    const h=harness();await h.c.refreshMapPublication();
+    h.advanceMs(1000);await h.c.refreshMapPublication();
+    assert.equal(h.counts().checks,1,'a call 1 s after a check does not check again');
+    h.advanceMs(60000-1-1000);await h.c.refreshMapPublication();
+    assert.equal(h.counts().checks,2,'a tick 1 ms early checks');
+    for(let tick=0;tick<10;tick++){h.advanceMs(60000-1);await h.c.refreshMapPublication();}
+    assert.equal(h.counts().checks,12,'every tick of a timer 1 ms early each minute checks, not every other one');
+    h.publish(target(after,'b'));h.advanceMs(60000-1);await h.c.refreshMapPublication();
+    assert.deepEqual(h.counts(),{loads:1,checks:13,applied:1},'a new publication is shown at the next tick');
 });
 test('a new publication refreshes the loaded map exactly once',async()=>{
     const h=harness();await h.c.refreshMapPublication();h.publish(target(after,'b'));h.advance();

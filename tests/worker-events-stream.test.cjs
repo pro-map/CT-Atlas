@@ -7,10 +7,10 @@ const vm=require('node:vm');
 const {spawnSync}=require('node:child_process');
 const {pathToFileURL}=require('node:url');
 
-// The Worker parses the events database from its byte stream, one event at a time, because
-// response.json() held the whole text beside the parsed records: with the text on the V8
-// heap, 144 MB for a 42.8 MB file against a 128 MB limit shared by concurrent requests, and
-// already 144 MB for the full events.json it falls back to. The page now runs that reader
+// The Worker used to parse the events database from its byte stream, one event at a time,
+// because response.json() held the whole text beside the parsed records: with the text on the
+// V8 heap, 144 MB for a 42.8 MB file against a 128 MB limit shared by concurrent requests, and
+// already 144 MB for the full events.json it fell back to. The page now runs that reader
 // (database-query.js passes it on), and no Worker route reads the database any more.
 // These tests hold the reader to what JSON.parse returns on the real files and to its memory
 // at plateau size, and the list the page builds to the bytes of the Worker's own answer.
