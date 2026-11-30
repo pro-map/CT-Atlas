@@ -910,6 +910,15 @@ function citationMetrics(analysis, validIds) {
 const COVERAGE_EXPANDED_AT = Date.parse("2026-10-13T00:00:00Z");
 const COVERAGE_NOTE = "This period includes records from before collection expanded on 13 Oct 2026, when the map ran about a quarter of today's search queries. Its counts are not comparable with later periods.";
 
+// When CT Atlas collected a record: its added_at (recorded since 26 Nov 2026), else
+// its article date. A late arrival is counted in the period it reached CT Atlas,
+// and an older article found then was found by today's queries: it never marks
+// that period as collected more narrowly.
+function collectedAt(event) {
+  const added = event?.added_at ? new Date(event.added_at).getTime() : NaN;
+  return Number.isNaN(added) ? parseEventDate(event)?.getTime() : added;
+}
+
 function stats(events) {
   const activeEvents = events.filter(event => !isRetiredJudicialEvent(event));
   const category = {};
@@ -960,7 +969,7 @@ function stats(events) {
     record_count: activeEvents.length,
     categories: category,
     top_countries_by_incident_activity: countries,
-    ...(activeEvents.some(e => parseEventDate(e)?.getTime() < COVERAGE_EXPANDED_AT) ? { coverage_note: COVERAGE_NOTE } : {})
+    ...(activeEvents.some(e => collectedAt(e) < COVERAGE_EXPANDED_AT) ? { coverage_note: COVERAGE_NOTE } : {})
   };
 }
 

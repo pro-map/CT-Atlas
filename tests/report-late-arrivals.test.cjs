@@ -337,6 +337,48 @@ test('on the real database, a report counts what the Database list shows for 24 
   }
 });
 
+// The note that a period's counts are not comparable, for it reaches back before collection
+// expanded on 13 Oct 2026 (coverage_note), goes by when CT Atlas collected each record. On the
+// database of 30 Nov 05:59 UTC, two late arrivals with articles of 15 Jun and 20 Jul, added on
+// 28 and 29 Nov, put it on the current period of Global 7- and 30-day reports and on the
+// previous one of a Global 24-hour report, and the prompt has the model call such a period
+// collected more narrowly.
+test('a late arrival never marks its period as collected before the 13 Oct expansion',async()=>{
+  const {stats}=await load('shared.js');
+  const {reportSelection}=await load('report-selection.js');
+  const noted=events=>'coverage_note' in stats(events);
+  const june=record('june',{published:'2026-06-15T07:00:00Z',added_at:ago(5*HOUR)});
+  const october=record('october',{published:'2026-10-05T10:00:00Z'});
+  assert.equal(noted([june]),false,'an old article found by today\'s queries');
+  assert.equal(noted([october]),true,'an article from before the expansion, without added_at');
+  assert.equal(noted([{...june,added_at:'garbage'}]),true,'an unreadable added_at: its article date');
+  assert.equal(noted([record('early',{published:'2026-10-01T10:00:00Z',added_at:'2026-10-02T10:00:00Z'})]),true,
+    'added before the expansion');
+  assert.equal(noted([record('edge',{published:'2026-06-15T07:00:00Z',added_at:'2026-10-13T00:00:00Z'})]),false,
+    'added as it began');
+  const db={last_updated:NOW.toISOString(),events:[june,october,record('fresh',{published:ago(HOUR)})]};
+  for(const periodDays of [7,30]){
+    const selection=reportSelection(db,{...SCOPES[0],periodDays,compare:true},NOW);
+    assert.ok(selection.current_events.some(event=>event.id==='june'),`${periodDays} days`);
+    assert.ok(!('coverage_note' in selection.current_stats),`${periodDays} days`);
+  }
+  const month=reportSelection(db,{...SCOPES[0],periodDays:30,compare:true},NOW);
+  assert.ok(month.previous_events.some(event=>event.id==='october'),'28 Sep to 28 Oct');
+  assert.ok('coverage_note' in month.previous_stats,'reaches back before the expansion');
+});
+
+test('on the real database, the current 7 and 30 days are never marked as collected before the expansion',async()=>{
+  // Both start after 13 Oct 2026, and CT Atlas collected all they count since.
+  const {reportSelection}=await load('report-selection.js');
+  const db=JSON.parse(fs.readFileSync(realDatabasePath(),'utf8'));
+  const now=new Date(db.last_updated);
+  for(const periodDays of [7,30]){
+    assert.ok(now.getTime()-periodDays*DAY>Date.parse('2026-10-13T00:00:00Z'),`${periodDays} days`);
+    const selection=reportSelection(db,{...SCOPES[0],periodDays,compare:false},now);
+    assert.ok(!('coverage_note' in selection.current_stats),`${periodDays} days`);
+  }
+});
+
 test('the selection imports only names that the shared.js of an open tab already has',()=>{
   // shared.js exported these before the page began to build the selection (16 Nov 2026). A tab
   // keeps the shared.js it loaded first until it is reloaded, and a name added since would fail
