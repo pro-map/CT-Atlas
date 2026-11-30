@@ -293,12 +293,17 @@ test('fetchEventsDatabase reports failure when the full file is unavailable too'
 });
 
 test('the Worker consumers go through fetchEventsDatabase, not straight to EVENTS_URL',()=>{
- for(const file of ['index.js','deep-search.js']){
-  const source=read(`cloudflare-worker/${file}`);
-  assert.match(source,/fetchEventsDatabase\(env\)/,file);
-  assert.doesNotMatch(source,/fetch\(\s*env\.EVENTS_URL/,file);
-  assert.match(source.split('} from "./shared.js"')[0],/\bfetchEventsDatabase\b/,`${file} imports it`);
- }
+ const source=read('cloudflare-worker/deep-search.js');
+ assert.match(source,/fetchEventsDatabase\(env\)/);
+ assert.doesNotMatch(source,/fetch\(\s*env\.EVENTS_URL/);
+ assert.match(source.split('} from "./shared.js"')[0],/\bfetchEventsDatabase\b/,'deep-search.js imports it');
+});
+
+// A report is written from the selection the page sends (report-selection.js), and a page
+// that sends none is told to reload: the report route has no database to read.
+test('the report route never reads the events database',()=>{
+ const source=read('cloudflare-worker/index.js');
+ assert.doesNotMatch(source,/\bfetchEventsDatabase\b|\breportSelection\b|env\.EVENTS_(?:LITE_)?URL/);
 });
 
 test('wrangler.toml points EVENTS_LITE_URL next to EVENTS_URL',()=>{

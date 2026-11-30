@@ -152,8 +152,7 @@ function cleanStats(value, coverageNote) {
   };
 }
 
-// What the Worker writes a report from, built only from a selection it has cleaned:
-// the same object for a selection the page sent and for one the Worker made itself.
+// What the Worker writes a report from: the selection the page sent, once cleaned.
 function acceptReportSelection(selection, { periodDays, compare, coverageNote }, now = new Date()) {
   if (!selection || typeof selection !== "object" || !Array.isArray(selection.current_events)) return null;
   const { currentStart, previousStart } = periodBounds(periodDays, now);
