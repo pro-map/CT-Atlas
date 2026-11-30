@@ -1,6 +1,7 @@
-// The events a Report Generator report is written from, chosen with the Report
-// Generator's own rules: place, category and group, the period and the previous
-// equivalent one, the highest-priority records first, and the statistics of each.
+// The events a Report Generator report is written from: the records the Database
+// list shows for the same place, category, group and period (by article date or
+// added_at), held reports aside, and those of the previous equivalent period, the
+// highest-priority records first, with the statistics of each.
 //
 // The page builds this selection itself (index.html, generateCustomReport) from
 // the events database it already loads for the Database panel, and sends it with

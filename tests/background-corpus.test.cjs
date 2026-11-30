@@ -274,7 +274,7 @@ test('the report prompt asks for a longer, analytical assessment with context ru
   for(const heading of ['ANALYTICAL INTERPRETATION','STRATEGIC CONTEXT','BACKGROUND CONTEXT RULES']) assert.ok(prompt.includes(heading),heading);
   assert.match(prompt,/Never count context items/);
   assert.match(prompt,/\[S03, C02\]/);
-  assert.equal(shared.constant('REPORT_GENERATOR_VERSION'),'report-v13-no-judicial');
+  assert.equal(shared.constant('REPORT_GENERATOR_VERSION'),'report-v14-late-arrivals');
 });
 
 test('the /report route feeds background context to Gemini and lists it as sources',()=>{

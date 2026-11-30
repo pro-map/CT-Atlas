@@ -11275,6 +11275,18 @@ function reportSourcesHtml(sources, grounding) {
                     :
                     "Date unavailable";
 
+                // A late arrival, whose article date is outside the report period: the
+                // Worker sends when CT Atlas added it (report-selection.js).
+                const addedLabel =
+                    Number.isFinite(Date.parse(item.added_at))
+                    ?
+                    " · Added to CT Atlas " + new Date(item.added_at).toLocaleDateString(
+                        "en-GB",
+                        { day: "2-digit", month: "short", year: "numeric" }
+                    )
+                    :
+                    "";
+
                 const relevanceLabel =
                     Number(item.relevance)
                     ?
@@ -11309,7 +11321,7 @@ function reportSourcesHtml(sources, grounding) {
                             <span class="report-source-badge">${escapeHtml(corroborationLabel)}${escapeHtml(relevanceLabel)}</span>
                         </div>
                         <div class="deep-evidence-title">${escapeHtml(item.title || "")}</div>
-                        <div class="deep-evidence-meta">${escapeHtml(dateLabel)}${item.country ? " · " + escapeHtml(item.country) : ""}</div>
+                        <div class="deep-evidence-meta">${escapeHtml(dateLabel)}${escapeHtml(addedLabel)}${item.country ? " · " + escapeHtml(item.country) : ""}</div>
                         <div class="deep-evidence-links">
                             ${safeHttpUrl(item.url) ? `<a href="${escapeHtml(safeHttpUrl(item.url))}" target="_blank" rel="noopener noreferrer">OPEN ARTICLE</a>` : ""}
                         </div>

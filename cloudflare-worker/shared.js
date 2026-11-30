@@ -20,7 +20,7 @@ const FEEDBACK_GLOBAL_DAILY_LIMIT = 200;
 // Bump whenever the report SHAPE changes (new fields, schema, citation
 // rules) so an existing cache entry from before the change is never served
 // as-is -- folded into the cache key in index.js's /report handler.
-const REPORT_GENERATOR_VERSION = "report-v13-no-judicial";
+const REPORT_GENERATOR_VERSION = "report-v14-late-arrivals";
 
 // One roster secret, {"username":"sha256(password)"}, validated; throws on any problem.
 function parseAuthRoster(raw, name) {
@@ -189,6 +189,11 @@ materially relevant to the selected topic.
 A record with an empty city and location_precision "country" reports no city:
 its map marker sits on the capital only as a placeholder. Write the country,
 and name a city only if the record's title or summary states it.
+
+A record that carries added_at was added to CT Atlas during its period
+although its article date is older, and its period's stats count it: write it
+as an earlier event that reached CT Atlas late, with its own date, and never
+present it, or the counts that include it, as new activity in the period.
 
 Do not invent facts, casualty figures, attribution, coordination, causes or
 predictions. Preserve uncertainty. Use only the supplied records, statistics
@@ -905,6 +910,15 @@ function citationMetrics(analysis, validIds) {
 const COVERAGE_EXPANDED_AT = Date.parse("2026-10-13T00:00:00Z");
 const COVERAGE_NOTE = "This period includes records from before collection expanded on 13 Oct 2026, when the map ran about a quarter of today's search queries. Its counts are not comparable with later periods.";
 
+// When CT Atlas collected a record: its added_at (recorded since 26 Nov 2026), else
+// its article date. A late arrival is counted in the period it reached CT Atlas,
+// and an older article found then was found by today's queries: it never marks
+// that period as collected more narrowly.
+function collectedAt(event) {
+  const added = event?.added_at ? new Date(event.added_at).getTime() : NaN;
+  return Number.isNaN(added) ? parseEventDate(event)?.getTime() : added;
+}
+
 function stats(events) {
   const activeEvents = events.filter(event => !isRetiredJudicialEvent(event));
   const category = {};
@@ -955,7 +969,7 @@ function stats(events) {
     record_count: activeEvents.length,
     categories: category,
     top_countries_by_incident_activity: countries,
-    ...(activeEvents.some(e => parseEventDate(e)?.getTime() < COVERAGE_EXPANDED_AT) ? { coverage_note: COVERAGE_NOTE } : {})
+    ...(activeEvents.some(e => collectedAt(e) < COVERAGE_EXPANDED_AT) ? { coverage_note: COVERAGE_NOTE } : {})
   };
 }
 
