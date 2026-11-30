@@ -752,7 +752,8 @@ class LivePublicationTests(unittest.TestCase):
                 reader.assert_not_called()
 
     def test_the_sites_are_read_at_the_urls_users_fetch(self):
-        # verify reads ?integrity= URLs, which bypass the CDN cache users go through.
+        # The URLs users fetch, with no query. verify adds ?integrity= to its own, but
+        # Pages' CDN ignores the query, so both go through the cache users go through.
         body = json.dumps({"events": []}).encode()
         requests = []
         def opened(request, timeout):

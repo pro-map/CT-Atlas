@@ -247,7 +247,9 @@ async function watchMapFreshness(env, scheduledTime, fetcher) {
   try {
     const slot = mapSlotToCheck(scheduledTime);
     if (!slot) return;
-    // A URL of its own, so that no cache can answer with an older manifest.
+    // A URL of its own for the slot. Pages' CDN ignores the query, though, and can answer
+    // with a copy cached before the last deploy (max-age=600), so a run that published
+    // just before this check, hours after its slot, can still be reported missing.
     const response = await fetcher(`${SITE}/publication-manifest.json?watch=${slot.startedAt}`, {
       headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS)
     });
