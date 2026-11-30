@@ -6717,6 +6717,13 @@ let mapPublicationSignature = "";
 let mapPublicationCheckedAt = 0;
 let mapPublicationPromise = null;
 const MAP_PUBLICATION_POLL_MS = 60 * 1000;
+// A check holds off the next one for half a minute less than the poll, as the
+// archive holds do (DATABASE_ARCHIVE_EARLY_MS): the minute tick still checks when it
+// fires a little early, and a focus or a return to the tab soon after a check does
+// not check again. Review, 29 Nov: held for the whole minute, a tick that fired a
+// few ms early against the last tick's stamp was skipped (headless Chrome on the
+// live page: tick 2), and a new publication reached the tab up to a minute late.
+const MAP_PUBLICATION_EARLY_MS = 30 * 1000;
 
 // A disagreement a download cannot settle (the CDN caught between two files, a page
 // on a fallback) used to fetch 12 to 44 MB per tab every minute. The manifest stays
@@ -6931,7 +6938,8 @@ function refreshMapPublication(force = false) {
     // One that waited for an export selection to end.
     applyPendingMapPublication();
     if (mapPublicationPromise) return mapPublicationPromise;
-    if (!force && mapPublicationCheckedAt && Date.now() - mapPublicationCheckedAt < MAP_PUBLICATION_POLL_MS) {
+    if (!force && mapPublicationCheckedAt &&
+        Date.now() - mapPublicationCheckedAt < MAP_PUBLICATION_POLL_MS - MAP_PUBLICATION_EARLY_MS) {
         return Promise.resolve();
     }
     mapPublicationCheckedAt = Date.now();
