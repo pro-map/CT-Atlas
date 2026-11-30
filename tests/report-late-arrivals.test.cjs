@@ -163,16 +163,29 @@ test('a record that only its arrival places in its period goes to the model with
 });
 
 // The prompt says what that added_at means, in one sentence of its body: such a record is an
-// older event that reached CT Atlas in its period, and a report never presents it as new.
+// older event that reached CT Atlas in its period, and a report never presents it as new. Nor
+// the counts that include it: its period's stats count it (stats(current) in
+// report-selection.js), and the model reads only some of the records they count.
 test('the model is told that a record with added_at is an older event that reached CT Atlas late',async()=>{
   const {SYSTEM_INSTRUCTION}=await load('shared.js');
   const told=SYSTEM_INSTRUCTION.split(/\n\s*\n/).map(text=>text.replace(/\s+/g,' ').trim())
     .filter(text=>text.includes('added_at'));
   assert.equal(told.length,1,'one paragraph names added_at');
-  assert.match(told[0],/^A record that carries added_at was added to CT Atlas during its period although its article date is older: /);
+  assert.match(told[0],/^A record that carries added_at was added to CT Atlas during its period although its article date is older, /);
+  assert.match(told[0],/, and its period's stats count it: /);
   assert.match(told[0],/: write it as an earlier event that reached CT Atlas late, with its own date, /);
-  assert.match(told[0],/, and never present it as new activity in the period\.$/);
+  assert.match(told[0],/, and never present it, or the counts that include it, as new activity in the period\.$/);
   assert.equal(told[0].split(/[.?!] /).length,1,'one sentence');
+});
+
+test('a late arrival is counted in the stats of the period it is listed in, as the prompt says',async()=>{
+  const {reportSelection}=await load('report-selection.js');
+  const params={...SCOPES[0],periodDays:1,compare:true};
+  const counted=reportSelection(DATABASE,params,NOW).current_stats;
+  const without=reportSelection({...DATABASE,events:EVENTS.filter(event=>event.id!=='late')},params,NOW).current_stats;
+  const attacks=stats=>stats.top_countries_by_incident_activity.find(row=>row.name==='Somalia').unique_attacks;
+  assert.equal(counted.record_count,without.record_count+1,'its record');
+  assert.equal(attacks(counted),attacks(without)+1,'and its attack');
 });
 
 // A report through the Worker entry (index.js), with a fake gate and a fake Gemini as in

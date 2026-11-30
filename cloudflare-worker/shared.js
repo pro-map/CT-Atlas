@@ -191,9 +191,9 @@ its map marker sits on the capital only as a placeholder. Write the country,
 and name a city only if the record's title or summary states it.
 
 A record that carries added_at was added to CT Atlas during its period
-although its article date is older: write it as an earlier event that reached
-CT Atlas late, with its own date, and never present it as new activity in the
-period.
+although its article date is older, and its period's stats count it: write it
+as an earlier event that reached CT Atlas late, with its own date, and never
+present it, or the counts that include it, as new activity in the period.
 
 Do not invent facts, casualty figures, attribution, coordination, causes or
 predictions. Preserve uncertainty. Use only the supplied records, statistics
