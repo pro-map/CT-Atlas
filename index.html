@@ -4742,7 +4742,7 @@ Visible rate
         <div class="health-row"><span>Configured source coverage</span><strong id="healthCollectionLanguages">20 languages / 21 codes</strong></div>
         <div class="health-row"><span>Translation configured</span><strong id="healthTranslatedLanguages">19 languages → English</strong></div>
         <div class="health-row"><span>Search queries</span><strong id="healthQueryCount">—</strong></div>
-        <div class="health-row"><span>Retention window</span><strong id="healthRetention">180 days</strong></div>
+        <div class="health-row"><span>Retention window</span><strong id="healthRetention">120 days</strong></div>
       </div>
 
       <div class="health-section">
@@ -6216,12 +6216,12 @@ function eventMatchKey(event) {
     return [clean(event?.id), Number.isFinite(time) ? time : "", clean(event?.title)].join("|");
 }
 
-// Other categories' events of the map's longest period (30 days), plus a
+// Other categories' events of the map's longest period (4 months, 120 days), plus a
 // day of slack between two publications (tools/build_events_map.py).
-const MAP_RECENT_EVENT_DAYS = 181;
+const MAP_RECENT_EVENT_DAYS = 121;
 
 // The map's own file (events-map.json, built at publication time: attacks, plus
-// the other categories of the last 181 days) or, if it is missing or unusable,
+// the other categories of the last 121 days) or, if it is missing or unusable,
 // events-lite.json reduced to the same shape here.
 // Keep a fingerprint of the received bytes before internal map keys are attached.
 function readMapSnapshotResponse(response) {
@@ -6250,7 +6250,7 @@ function loadMapDatabase() {
             throw new Error("events-map.json invalid");
         }
         if (!(Number(data.map?.recent_events_days) >= MAP_RECENT_EVENT_DAYS)) {
-            throw new Error("events-map.json does not cover the 30-day all-events window");
+            throw new Error("events-map.json does not cover the map's longest period");
         }
         window.eventsDataSource = "events-map.json";
         return removeRetiredJudicialData(data);
@@ -10147,7 +10147,7 @@ let ctAtlasRuntimeConfig = {
   translated_languages: 19,
   language_variants: 21,
   translated_language_variants: 20,
-  retention_days: 180
+  retention_days: 120
 };
 
 function applyCtAtlasRuntimeConfig(config) {
@@ -10165,7 +10165,7 @@ function applyCtAtlasRuntimeConfig(config) {
   set("healthCollectionLanguages", Number(ctAtlasRuntimeConfig.collection_languages || 20) + " languages / " + Number(ctAtlasRuntimeConfig.language_variants || 21) + " codes");
   set("healthTranslatedLanguages", Number(ctAtlasRuntimeConfig.translated_languages || 19) + " languages → English");
   set("railTranslationLanguages", Number(ctAtlasRuntimeConfig.translated_languages || 19));
-  set("healthRetention", Number(ctAtlasRuntimeConfig.retention_days || 180) + " days");
+  set("healthRetention", Number(ctAtlasRuntimeConfig.retention_days || 120) + " days");
   const note = document.getElementById("healthStatusNote");
   if (note && ctAtlasRuntimeConfig.timezone) {
     note.textContent = "Language counts describe configured searches, not completed coverage; some editions search specialist topics only. Status also reflects the database loaded by this page. Schedule timezone: " + ctAtlasRuntimeConfig.timezone + ". External services such as Gemini and GitHub may experience delays, quota changes or service changes.";
@@ -10889,7 +10889,7 @@ function populateReportRegions() {
 }
 
 
-const REPORT_DATABASE_COVERAGE_DAYS = 180;
+const REPORT_DATABASE_COVERAGE_DAYS = 120;
 
 function updateReportComparisonAvailability() {
 

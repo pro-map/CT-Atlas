@@ -15,8 +15,19 @@ test('runtime configuration is internally consistent',()=>{
   assert.equal(config.translated_language_variants,20);
   assert.equal(new Set(config.language_codes.map(code=>code.split('-')[0])).size,config.collection_languages);
   assert.ok(config.language_codes.includes('zh') && config.language_codes.includes('zh-Hant'));
-  assert.equal(config.retention_days,180);
+  assert.equal(config.retention_days,120);
   assert.deepEqual(config.update_times,['06:17','12:17','18:17']);
+});
+
+test('the page and the privacy notice state the retention the collector prunes with',()=>{
+  const retention=Number(fs.readFileSync('collector.py','utf8').match(/^RETENTION_DAYS = (\d+)$/m)[1]);
+  assert.equal(config.retention_days,retention);
+  // What the page shows and uses before ct-atlas-runtime.json loads, or when it cannot.
+  assert.ok(html.includes('<strong id="healthRetention">'+retention+' days</strong>'),'Health panel default');
+  assert.match(html,new RegExp('\\bretention_days: '+retention+'\\s*\\};'),'embedded runtime default');
+  assert.ok(html.includes('Number(ctAtlasRuntimeConfig.retention_days || '+retention+')'),'Health panel fallback');
+  assert.ok(html.includes('const REPORT_DATABASE_COVERAGE_DAYS = '+retention+';'),'report comparison coverage');
+  assert.ok(fs.readFileSync('privacy.html','utf8').includes('retained on a rolling '+retention+'-day'),'privacy notice');
 });
 
 test('the times shown to users are the map slots the report Worker starts',()=>{
@@ -50,6 +61,7 @@ test('status and summary describe configured languages and both Chinese scripts,
   assert.equal(elements.healthCollectionLanguages.textContent,'20 languages / 21 codes');
   assert.equal(elements.healthTranslatedLanguages.textContent,'19 languages → English');
   assert.equal(elements.railTranslationLanguages.textContent,19);
+  assert.equal(elements.healthRetention.textContent,'120 days');
   assert.match(elements.healthStatusNote.textContent,/configured searches, not completed coverage/);
   assert.match(html,/id="railTranslationLanguages"/);
 });

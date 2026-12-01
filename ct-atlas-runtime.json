@@ -32,7 +32,7 @@
     "zh",
     "zh-Hant"
   ],
-  "retention_days": 180,
+  "retention_days": 120,
   "git_pages_enabled": true,
   "language_variants": 21,
   "translated_language_variants": 20,

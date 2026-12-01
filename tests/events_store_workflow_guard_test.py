@@ -82,7 +82,7 @@ class ReadersMaterializeFirstTests(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertTrue(reads_database(text))
         for text in ("run: python3 tools/daily_publication_audit.py verify --url x",
-                     "run: grep -q '^RECENT_DAYS = 181$' tools/build_events_map.py",
+                     "run: grep -q '^RECENT_DAYS = 121$' tools/build_events_map.py",
                      "run: python -m py_compile collector.py geolocate.py",
                      "run: |\n  python3 - <<'PY'\n  open('/tmp/events.json')\n  PY",
                      "uses: ./.github/actions/build-events-lite", "run: bash tools/deploy_mirror.sh",

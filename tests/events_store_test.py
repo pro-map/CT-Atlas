@@ -323,6 +323,19 @@ class StoreRepositoryTests(unittest.TestCase):
         self.repo.commit("Age out September")
         self.assertEqual(self.run_quietly(store.check, self.repo.path), "dual")
 
+    def test_a_month_that_ages_out_is_deleted_in_store_mode(self):
+        # The cut from 180 to 120 days deletes the store's first month files in
+        # production: stage removes them, and check and build_ref read the store without them.
+        self.expand()
+        self.contract()
+        self.repo.write(without(database(*SEED), "s1"))
+        self.stage(ALLOW_SHRINK="1")
+        self.assertIn("data/events/2026-09.jsonl", self.repo.staged())
+        self.assertFalse((self.repo.path / store.STORE / "2026-09.jsonl").exists())
+        self.repo.commit("Age out September")
+        self.assertEqual(self.run_quietly(store.check, self.repo.path), "store")
+        self.assertEqual(store.build_ref(self.repo.path, "HEAD"), (self.repo.path / "events.json").read_bytes())
+
     def test_a_large_shrink_needs_allow_shrink(self):
         self.expand()
         self.repo.write(without(database(*SEED), "s1"))

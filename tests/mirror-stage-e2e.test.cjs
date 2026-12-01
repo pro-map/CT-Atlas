@@ -164,7 +164,7 @@ function writeDatabase(file, now) {
   const stamp = new Date(now - 10 * MINUTE).toISOString();
   const head = {
     project: "CT Atlas mirror rehearsal",
-    retention_days: 180,
+    retention_days: 120,
     collection_status: { schema_version: 2, status: "complete", last_attempt_at: new Date(now - 70 * MINUTE).toISOString(),
       published_at: stamp, finalized_at: stamp },
     trend_summary: { overview: words(1, 40), developments: [{ event_id: syntheticEvent(CITED, now).id, headline: words(2, 8) }] },

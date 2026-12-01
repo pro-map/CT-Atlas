@@ -50,20 +50,24 @@ test("the CI pins agree with the new default so the deploy and smoke checks do n
   assert.ok(html.includes("let selectedDays = 7;"),"the deploy grep needs this exact line");
 });
 
-test("the 6-month rolling retention already exists: the collector prunes events older than RETENTION_DAYS at every save",()=>{
+test("the 120-day rolling retention: the collector prunes events older than RETENTION_DAYS at every save",()=>{
   const collector=fs.readFileSync("collector.py","utf8");
-  assert.match(collector,/^RETENTION_DAYS = 180$/m);
+  assert.match(collector,/^RETENTION_DAYS = 120$/m);
   assert.match(collector,/def prune_old\(events, aged_out=None\):[\s\S]{0,700}timedelta\(\s*days=RETENTION_DAYS/);
   assert.match(collector,/events = prune_old\(\s*events,\s*aged_out,\s*\)/);
   // Aged-out events leave the map, not CT Atlas: they go to the background archive.
   assert.match(collector,/archive_aged_out_events\(aged_out\)/);
   const runtime=JSON.parse(fs.readFileSync("ct-atlas-runtime.json","utf8"));
-  assert.equal(runtime.retention_days,180);
-  // The stored database must actually respect it (a stale file would show accumulation).
+  assert.equal(runtime.retention_days,120);
+  // The stored database must respect the retention it was last pruned with (a stale file
+  // would show accumulation): its own retention_days, which the collector writes at every
+  // save. Until the first collection after the cut from 180 days that is still 180, and the
+  // pull request's checks and the deploys of its merge run this test on that database.
   const db=JSON.parse(fs.readFileSync(require("./helpers/real-database.cjs").realDatabasePath(),"utf8"));
+  assert.ok([120,180].includes(db.retention_days),"events.json says it keeps "+db.retention_days+" days");
   const oldest=db.events.map(event=>Date.parse(event.published)).filter(Number.isFinite).sort((a,b)=>a-b)[0];
   const slackDays=3; // updates run twice a day; allow for a missed run or two
-  assert.ok(Date.now()-oldest<=(180+slackDays)*86400000,"events.json holds data older than the retention window");
+  assert.ok(Date.now()-oldest<=(db.retention_days+slackDays)*86400000,"events.json holds data older than its retention window");
 });
 
 test("heat zones and the offices layer are always on (no toggles), and a missing heat plugin cannot break the map",()=>{
