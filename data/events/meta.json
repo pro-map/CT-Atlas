@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "317eaca51b102f6ef8f2ba1a89dcd389d8a00550342660f5547ed7e01182dec9",
+  "events_sha256": "182de7395d2b08e42f2b3297a56300da275e0a3bf65a41c870b3efd5b99a1b9f",
   "top_level_keys": [
     "project",
     "database_type",
@@ -40,10 +40,15 @@
     "geolocation"
   ],
   "months": {
+    "2026-12": {
+      "events": 6,
+      "bytes": 20441,
+      "sha256": "70693e2b029fd841ad2de1aeb800554aa8010c2f837b3527f3439d3e75d4a1c0"
+    },
     "2026-11": {
-      "events": 4074,
-      "bytes": 24579409,
-      "sha256": "e5570a33f3284dfc8182a5b0982966842a90de85a5097391f10ea7313b8d9a31"
+      "events": 4107,
+      "bytes": 24850961,
+      "sha256": "8aa8e519d33ecec10d459bdc0695db11e57c0cba934547bb0035fa85d3ceb3b9"
     },
     "2026-10": {
       "events": 3616,
@@ -225,34 +230,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-11-30T17:18:40.513419+00:00",
-      "last_attempt_at": "2026-11-30T17:18:40.513419+00:00",
-      "published_at": "2026-11-30T17:51:43.796051+00:00",
+      "run_started_at": "2026-12-01T05:18:50.592223+00:00",
+      "last_attempt_at": "2026-12-01T05:18:50.592223+00:00",
+      "published_at": "2026-12-01T05:53:48.593768+00:00",
       "recent": {
-        "candidates": 3316,
-        "reviewed": 3316,
-        "cached": 2314,
-        "new_reviews": 1002,
+        "candidates": 3337,
+        "reviewed": 3337,
+        "cached": 2246,
+        "new_reviews": 1091,
         "official_auto_accepted": 0,
-        "retained": 196,
-        "rejected": 3120,
+        "retained": 176,
+        "rejected": 3161,
         "pending": 0,
         "status": "complete",
         "calls": 28,
-        "primary_calls": 26,
-        "overflow_calls": 2,
+        "primary_calls": 28,
+        "overflow_calls": 0,
         "reasons": [],
-        "window_start": "2026-11-27T17:18:40.513419+00:00",
-        "window_end": "2026-11-30T17:18:40.513419+00:00"
+        "window_start": "2026-11-28T05:18:50.592223+00:00",
+        "window_end": "2026-12-01T05:18:50.592223+00:00"
       },
       "backlog": {
-        "candidates": 649,
-        "reviewed": 649,
-        "cached": 629,
-        "new_reviews": 20,
+        "candidates": 646,
+        "reviewed": 646,
+        "cached": 624,
+        "new_reviews": 22,
         "official_auto_accepted": 0,
         "retained": 0,
-        "rejected": 649,
+        "rejected": 646,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -279,8 +284,8 @@
         "google": {
           "retry_waves": 0,
           "successful": 1220,
-          "empty_feeds": 539,
-          "throttled": 5,
+          "empty_feeds": 519,
+          "throttled": 9,
           "deduplicated_urls": 288
         },
         "gdelt": {},
@@ -292,9 +297,9 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 6314,
-        "retired": 474,
-        "cancelled_history": 474,
+        "expired": 6255,
+        "retired": 482,
+        "cancelled_history": 480,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -307,14 +312,14 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 27,
-          "used_today": 52
+          "used_this_run": 29,
+          "used_today": 81
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 2,
+          "used_this_run": 0,
           "used_today": 2
         },
         "historical_calls_per_run": 20,
@@ -324,11 +329,11 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 9490,
+        "located": 9529,
         "unlocated": 438,
         "completed_unlocated": 438,
         "outcome": "success",
-        "processed_this_run": 50,
+        "processed_this_run": 40,
         "review_required": 296
       },
       "categories": [
@@ -354,18 +359,15 @@
           "stop_code": "http_503"
         }
       ],
-      "finalized_at": "2026-11-30T17:52:51.458985+00:00",
+      "finalized_at": "2026-12-01T05:54:45.368776+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
-      "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 2
-      },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 112,
-        "events_published_median_14d": 138.0,
-        "new_reviews": 1002,
+        "events_published_last_24h": 109,
+        "events_published_median_14d": 143.0,
+        "new_reviews": 1091,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -381,14 +383,14 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 30 Nov, 18:51 Paris: Recent intelligence highlights high-impact security developments, including a militant attack in Pakistan that killed 11 coal miners, an armed assault in Sanam, Niger, resulting in 13 soldier fatalities, and major counter-terrorism raids in Switzerland that led to six arrests.",
+      "overview": "As of 01 Dec, 06:53 Paris: Recent intelligence highlights high-impact security developments, including an armed militant attack leaving 11 coal miners dead in Pakistan, a deadly militant ambush resulting in 13 soldier fatalities in Sanam, Niger, and coordinated counter-terrorism raids in Switzerland that led to six arrests and the closure of a mosque.",
       "developments": [
         {
           "event_id": "276581a038fa3c52",
           "severity": "CRITICAL",
           "category": "Attacks",
           "headline": "Militant attack on coal miners in Pakistan kills 11",
-          "detail": "Gunmen launched an attack targeting coal miners in Pakistan, resulting in the deaths of 11 workers.",
+          "detail": "Gunmen launched a deadly attack targeting coal miners, resulting in the deaths of 11 workers.",
           "location": "Pakistan"
         },
         {
@@ -397,15 +399,15 @@
           "category": "Attacks",
           "headline": "At least 13 Niger soldiers killed in Sanam armed attack",
           "detail": "At least 13 soldiers were killed in an armed attack by militants in Sanam, western Niger.",
-          "location": "Niger, Sanam"
+          "location": "Niger"
         },
         {
-          "event_id": "36e39b8f9c570eb2",
+          "event_id": "be90c6a6272aab10",
           "severity": "HIGH",
           "category": "Arrests",
-          "headline": "Swiss arrest six in probe into suspected IS and Al Qaeda activity",
-          "detail": "Swiss federal authorities arrested six individuals during counter-terrorism raids investigating suspected activities linked to Islamic State and Al Qaeda.",
-          "location": "Switzerland"
+          "headline": "Swiss Counter-Terrorism Operation: Six Arrests and Northern Mosque Closed",
+          "detail": "Swiss authorities conducted an anti-terrorism operation leading to six arrests and the closure of a mosque in the north.",
+          "location": "Switzerland, Schaffhausen"
         },
         {
           "event_id": "5f295f71df59837f",
@@ -416,28 +418,28 @@
           "location": "Indonesia, Jakarta"
         },
         {
-          "event_id": "9baf30ba1179968f",
+          "event_id": "d9193562e878c2c4",
           "severity": "HIGH",
-          "category": "Attacks",
-          "headline": "Coalition announces Jazan refinery subjected to Houthi attack and warns of military response",
-          "detail": "The Arab coalition announced that the Jazan refinery was targeted by a Houthi attack, warning of a potential military response.",
-          "location": "Saudi Arabia, Jizan"
+          "category": "Counter Terrorism Action",
+          "headline": "Police close Christmas market in Trier due to concrete danger",
+          "detail": "German police closed the Trier Christmas market following indications of a possible threat situation.",
+          "location": "Germany, Trier"
         },
         {
-          "event_id": "aee6d3cbaff23673",
-          "severity": "SIGNIFICANT",
+          "event_id": "45b332b65605538d",
+          "severity": "HIGH",
           "category": "Attacks",
-          "headline": "Teenager in Kursk Region planned school terrorist attack",
-          "detail": "Law enforcement arrested a teenager who planned an attack on a school in Kursk Region.",
-          "location": "Russia, Kursk"
+          "headline": "Explosive drones kill NCO and injure six soldiers in southern Bolivar",
+          "detail": "Explosive drones launched in southern Bolivar killed an army non-commissioned officer and wounded six soldiers.",
+          "location": "Colombia, Bolivar"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-11-30T17:51:37.138933+00:00",
+      "generated_at": "2026-12-01T05:53:42.110286+00:00",
       "candidate_events": 80,
-      "top_hash": "e844b70aa2441c9aadff491b884deb515cda7df2330e67e7b6e1c565f78c28eb",
+      "top_hash": "90bf6b59eb844a4a43c05b32714cae26270ba2ca992f42e13d9e64fa8c982df3",
       "top_event_count": 10,
       "reused": false
     },
@@ -715,10 +717,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 139,
-      "corroboration_hold_listed_outlet": 3,
-      "already_reviewed_articles": 1812,
-      "duplicate_input_articles": 5538
+      "corroboration_hold_same_minute_burst": 96,
+      "corroboration_hold_listed_outlet": 1,
+      "already_reviewed_articles": 1842,
+      "duplicate_input_articles": 6154
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -800,8 +802,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-11-30T17:51:43.796051+00:00",
-    "number_of_events": 9928,
+    "last_updated": "2026-12-01T05:53:48.593768+00:00",
+    "number_of_events": 9967,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -814,21 +816,21 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 9878,
-      "ai_processed_this_run": 50,
-      "ai_pending_at_start": 50,
-      "city": 3603,
-      "region": 3130,
-      "country_capital": 2757,
+      "cached_events": 9927,
+      "ai_processed_this_run": 40,
+      "ai_pending_at_start": 40,
+      "city": 3617,
+      "region": 3144,
+      "country_capital": 2768,
       "unlocated": 438,
-      "mapped_total": 9490,
-      "high_confidence": 8589,
-      "medium_confidence": 967,
+      "mapped_total": 9529,
+      "high_confidence": 8622,
+      "medium_confidence": 973,
       "low_confidence": 372,
       "methods": {
-        "ai_country_capital": 2756,
-        "ai_city_geonames": 3452,
-        "ai_region_coordinates": 3127,
+        "ai_region_coordinates": 3141,
+        "ai_country_capital": 2767,
+        "ai_city_geonames": 3466,
         "unresolved_city_no_capital_fallback": 262,
         "ai_unlocated": 137,
         "source_name_geonames_correction": 26,
