@@ -130,3 +130,61 @@ test('the page labels an archived incident and an article before the database wi
   assert.deepEqual(badge({atlas_status:'already_in_atlas',search_engine:'google_news'}),[' matched','MATCHED IN CT ATLAS']);
   assert.match(client,/over the last 4 months/,'the example question stays inside the database window');
 });
+
+// A tab keeps its code for hours, so a Worker deployed meanwhile can send a status the tab's
+// renderer does not know: on 1 Dec 2026 older tabs showed archived_in_atlas and before_database
+// as MATCHED IN CT ATLAS. A status the page does not know, or none, is neither a match nor a gap.
+test('the page shows a status it does not know, or none, as neither a match nor a gap',()=>{
+  const client=fs.readFileSync('deep-search.js','utf8');
+  const context=vm.createContext({fmtDate:v=>v,engineLabel:v=>v});
+  // The page's own esc(): the label of an unknown status is the Worker's text.
+  vm.runInContext(client.slice(client.indexOf('function esc('),client.indexOf('\nfunction token(')),context);
+  const start=client.indexOf('function evidenceHtml(');
+  vm.runInContext(client.slice(start,client.indexOf('\nfunction render(',start)),context);
+  const html=item=>{
+    context.payload={evidence:[{id:'S01',title:'An article',search_engine:'google_news',...item}]};
+    return vm.runInContext('evidenceHtml(payload)',context);
+  };
+  const badge=item=>html(item).match(/<span class="deep-gap-badge([^"]*)">([^<]*)<\/span>/).slice(1);
+  assert.deepEqual(badge({atlas_status:'some_future_status'}),['','SOME FUTURE STATUS']);
+  for(const missing of [{},{atlas_status:''},{atlas_status:null}]){
+    assert.deepEqual(badge(missing),['','CT ATLAS STATUS UNKNOWN'],JSON.stringify(missing));
+  }
+  // A database event still says where it comes from, but is no match on a status the page does not know.
+  assert.deepEqual(badge({atlas_status:'some_future_status',search_engine:'ct_atlas_database'}),['','CT ATLAS DATABASE']);
+  assert.deepEqual(badge({atlas_status:'already_in_atlas',search_engine:'ct_atlas_database'}),[' matched','CT ATLAS DATABASE']);
+
+  // No match line either, even with a match id. A status named like a built-in property is unknown too.
+  const match={atlas_match_id:'ct-1',atlas_match_title:'Militants attack army post near Gao',atlas_match_score:90};
+  for(const status of [undefined,'some_future_status','constructor','__proto__','toString']){
+    assert.doesNotMatch(html({atlas_status:status,...match}),/MATCHED IN CT ATLAS|POTENTIAL ATLAS GAP|deep-gap-badge (?:gap|matched)|Atlas match/,String(status));
+  }
+  assert.match(html({atlas_status:'already_in_atlas',...match}),/Atlas match: Militants attack army post near Gao \(90%\)/);
+
+  // The Worker's text is never markup, and a long status is capped.
+  const hostile=html({atlas_status:'<img src=x onerror=alert(1)>&"\''});
+  assert.doesNotMatch(hostile,/<img/i);
+  assert.match(hostile,/<span class="deep-gap-badge">&lt;IMG SRC=X ONERROR=ALERT\(1\)&gt;&amp;&quot;&#039;<\/span>/);
+  assert.deepEqual(badge({atlas_status:'x'.repeat(200)}),['','X'.repeat(40)]);
+});
+
+// The page and the Worker are deployed apart, and nothing else compares their statuses: a status
+// the Worker adds needs its badge in ATLAS_BADGES in the same change, or new tabs show it in raw
+// words. The scan reads what the Worker assigns to atlas_status or compares it with, and what
+// unmatchedAtlasStatus returns. Both ways, so a scan that stops seeing one fails too.
+test('the page has a badge for exactly the statuses the Worker gives',()=>{
+  const code=fs.readFileSync('cloudflare-worker/deep-search.js','utf8');
+  const from=code.indexOf('\nfunction unmatchedAtlasStatus(');
+  assert.ok(from>=0,'unmatchedAtlasStatus was renamed or moved: update this scan');
+  const given=new Set([
+    ...[...code.matchAll(/atlas_status\s*(?::|[!=]==?)\s*(?:[\w.]+\s*\?\s*)?"([^"]*)"/g)].map(m=>m[1]),
+    ...[...code.slice(from,code.indexOf('\n}\n',from)).matchAll(/(?:return|\?|:)\s*"([^"]*)"/g)].map(m=>m[1])
+  ]);
+  const client=fs.readFileSync('deep-search.js','utf8');
+  const context=vm.createContext({});
+  const start=client.indexOf('function evidenceHtml(');
+  vm.runInContext(client.slice(start,client.indexOf('\nfunction render(',start)),context);
+  // background_only has its own branch at the top of atlasBadge.
+  const labelled=[...vm.runInContext('ATLAS_BADGES',context).keys(),'background_only'];
+  assert.deepEqual([...given].sort(),labelled.sort());
+});

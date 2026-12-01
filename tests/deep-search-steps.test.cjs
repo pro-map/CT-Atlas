@@ -322,7 +322,7 @@ test('the page runs the steps with the Worker module, and the site and mirror se
   assert.match(run,/core\.retrieveNews\(plan,searchWindow,priorityLanguages,relay\)/);
   assert.match(run,/core\.assembleDeepSearch\(\{\.\.\.core\.pageDatabaseEvidence\(db,plan,searchWindow,scope\),plan,priorityLanguages,retrieval,corpus\}\)/);
   assert.match(run,/step\(\{\.\.\.base,step:"report",permit_id:permitId,log_id:logId,/);
-  assert.match(fs.readFileSync('usage-auth-fix.js','utf8'),/script\.src="deep-search\.js\?v=20261201";/);
+  assert.match(fs.readFileSync('usage-auth-fix.js','utf8'),/script\.src="deep-search\.js\?v=20261202";/);
   assert.match(fs.readFileSync('index.html','utf8'),/events: \(\) => loadDatabaseQueryModule\(\)\.then\(loadDatabaseEvents\)/);
 
   // Every module the page imports, through deep-search.js and the others, is staged and watched.
