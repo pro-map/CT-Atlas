@@ -324,9 +324,58 @@ class LiveMapAlarmTests(unittest.TestCase):
                       '--mirror-url "https://ct-atlas-mirror.fairpeace.workers.dev"', command)
 
     def test_the_job_outlasts_its_retries(self):
-        # Eleven minutes of retries cover Pages' max-age=600.
+        # Eleven minutes of retries cover Pages' max-age=600. On a push they come after
+        # the wait for its map: a push run gets the minutes the other runs have for them
+        # and the dispatcher check, past the longest wait.
         job = read("live-smoke.yml").split("\n  map-publication:\n")[1]
-        self.assertGreater(int(re.search(r"timeout-minutes: (\d+)", job)[1]), 12)
+        limits = re.search(r"(?m)^    timeout-minutes: \$\{\{ github\.event_name == 'push' && (\d+) \|\| (\d+) \}\}$", job)
+        self.assertIsNotNone(limits, "only a push run waits, so scheduled and manual runs keep their limit")
+        push, other = int(limits[1]), int(limits[2])
+        self.assertGreater(other, 12)
+        wait = re.search(r"(?m)^PUSH_WAIT = (\d+)$", (ROOT / "tools/daily_publication_audit.py").read_text(encoding="utf-8"))
+        self.assertIsNotNone(wait, "the wait for a push's map names its limit")
+        self.assertGreaterEqual(push, int(wait[1]) / 60 + other)
+
+    def test_a_scheduled_or_manual_run_cannot_cancel_a_push_run(self):
+        # A push run waits for its map, and GitHub starts the scheduled runs hours late:
+        # on 29 Nov one was created at 20:57:19, before the UI deploy of the push 7d2e392
+        # ended at 20:57:51, and would have cancelled the push's run before its check.
+        block = re.search(r"(?m)^concurrency:\n((?:  .*\n)+)", read("live-smoke.yml"))[1]
+        groups = re.fullmatch(r"  group: \$\{\{ github\.event_name == 'push' && '([\w-]+)' \|\| '([\w-]+)' \}\}\n"
+                              r"  cancel-in-progress: true\n", block)
+        self.assertIsNotNone(groups, block)
+        push, other = groups.groups()
+        self.assertNotEqual(push, other)
+        # Scheduled and manual runs keep their group, so they still replace each other.
+        self.assertEqual(other, "ct-atlas-live-smoke")
+
+    def test_the_wait_lists_the_runs_of_the_ui_deploy(self):
+        # Under any other name the listing fails every round, and a push to the Worker
+        # alone would wait 30 minutes for a map it never deploys.
+        tool = (ROOT / "tools/daily_publication_audit.py").read_text(encoding="utf-8")
+        self.assertEqual(re.search(r"(?m)^UI_DEPLOY = '([^']+)'$", tool)[1], UI)
+        # The wait lists the runs a push to main started.
+        self.assertEqual(items(trigger(read(UI), "push"), "branches"), ["main"])
+
+    def test_a_push_is_checked_on_the_map_it_deployed(self):
+        # On 1 Dec the check of the push 9019586 passed on the map that push replaced,
+        # 90 s before Pages published the new one.
+        job = read("live-smoke.yml").split("\n  map-publication:\n")[1]
+        wait = step(job, "Wait for the map this push deployed")
+        check = step(job, "Check the map served by ct-atlas.com and the mirror")
+        order = [text.split("\n", 1)[0] for text in steps(job)]
+        self.assertEqual(order.index("name: Wait for the map this push deployed") + 1,
+                         order.index("name: Check the map served by ct-atlas.com and the mirror"))
+        # Scheduled and manual runs check the map at once, as before.
+        self.assertEqual(step_if(wait), "github.event_name == 'push'")
+        self.assertEqual(step_if(check), "")
+        self.assertIn('daily_publication_audit.py wait-for-push --revision "$GITHUB_SHA" ', wait)
+        # It lists the push's UI deploy runs and compares commits with the job's token.
+        self.assertIn("GH_TOKEN: ${{ github.token }}", wait)
+        # It waits for the sites the check reads.
+        sites = re.findall(r'--(?:mirror-)?url "([^"]+)"', check)
+        self.assertEqual(len(sites), 2)
+        self.assertEqual(re.findall(r'--(?:mirror-)?url "([^"]+)"', wait), sites)
 
     def test_the_worker_must_say_it_can_start_the_timed_runs(self):
         # Every timed workflow starts from the Worker's dispatcher; /health says whether it can.

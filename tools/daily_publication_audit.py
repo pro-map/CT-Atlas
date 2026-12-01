@@ -56,6 +56,19 @@ MIRROR_CATCH_UP_HOURS = 2
 # the answers are slow.
 VERIFY_WINDOW = 660
 VERIFY_ATTEMPTS = 15
+# A push that changes the pages publishes them, with a map rebuilt from main, through
+# this workflow, and the mirror follows its success. It usually publishes 3-4 minutes
+# after the push, later when it queues behind a map run for the shared lock
+# (ct-map-update-main). The other pushes live-smoke follows, to the report Worker or to
+# live-smoke.yml itself, publish no map.
+UI_DEPLOY = 'deploy-current-ct-atlas-ui.yml'
+# GitHub creates the runs of a push together: the UI deploy and live-smoke runs of
+# 9019586 (1 Dec 2026) were created in the same second. A push with no UI deploy run
+# listed after this has none.
+PUSH_DEPLOY_GRACE = 120
+# Past this the live check reads the map as served, as on a scheduled run.
+PUSH_WAIT = 1800
+PUSH_POLL = 30
 
 
 def read(path):
@@ -371,14 +384,113 @@ def live_check(url, mirror_url, attempts=12, sleep=time.sleep, now=None):
     raise RuntimeError('Live publication check failed: ' + '; '.join(problems))
 
 
+def is_revision(value):
+    return isinstance(value, str) and len(value) == 40 and all(c in '0123456789abcdef' for c in value)
+
+
+def live_revision(url):
+    """Source revision of the manifest a site serves at the URL users fetch, so through
+    the CDN cache, as read_live() reads it; None when unknown."""
+    try:
+        request = urllib.request.Request(url.rstrip('/')+'/publication-manifest.json',
+            headers={'Accept-Encoding': 'identity', 'User-Agent': 'CT-Atlas-Publication-Check/1.0'})
+        with urllib.request.urlopen(request, timeout=30) as response:
+            revision = json.loads(response.read(1024 * 1024)).get('source_revision')
+    except Exception:
+        return None
+    return revision if is_revision(revision) else None
+
+
+def github_api(path):
+    """One GET of GitHub's REST API, with the job's token (GH_TOKEN) when there is one.
+    Raises when there is no answer. Never log the token or any response headers."""
+    request = urllib.request.Request(os.getenv('GITHUB_API_URL', 'https://api.github.com').rstrip('/')+'/'+path,
+        headers={'Accept': 'application/vnd.github+json', 'User-Agent': 'CT-Atlas-Publication-Check/1.0'})
+    if os.getenv('GH_TOKEN'):
+        request.add_header('Authorization', 'Bearer '+os.environ['GH_TOKEN'])
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.load(response)
+
+
+def wait_for_push(url, mirror_url, revision, repository, api=github_api, read=live_revision,
+                  sleep=time.sleep, clock=time.monotonic):
+    """Holds the live check of a push until both sites serve the map that push deployed.
+    On 1 Dec the check of 9019586 passed at 06:51:10 on the map the merge replaced: the
+    mirror deployed the new one at 06:51:38 and Pages at 06:52:42. A deploy checks out
+    main, so a manifest may name a later commit of main, which contains the push. A push
+    that deployed no map, a failed deploy or PUSH_WAIT without the map end the wait, never
+    with an error: the live check then reads the map as served, as on a scheduled run.
+    Returns why the wait ended."""
+    if not (url.startswith('https://') and mirror_url.startswith('https://')):
+        raise ValueError('An HTTPS deployment URL is required')
+    if not is_revision(revision) or not repository:
+        print('::warning title=Map of this push not checked::No pushed revision or repository was given; '
+              'the live check reads the map as served.', flush=True)
+        return 'unknown'
+    contains, run, started = {}, None, clock()
+
+    def site(address, value):
+        host = address.split('://', 1)[1].strip('/')
+        if value is None:
+            return host+' serves no readable manifest'
+        relation = 'the push' if value == revision else \
+            {True: 'contains the push', False: 'without the push'}.get(contains.get(value), 'not compared')
+        return f'{host} serves {value[:7]} ({relation})'
+
+    while True:
+        served = {address: read(address) for address in (url, mirror_url)}
+        for value in set(served.values()) - set(contains) - {None}:
+            try:
+                # "ahead": the site's commit descends from the push. A commit's answer never
+                # changes, so each is asked once; one the API did not answer is asked again.
+                contains[value] = value == revision or \
+                    api(f'repos/{repository}/compare/{revision}...{value}')['status'] in ('ahead', 'identical')
+            except Exception:
+                pass
+        elapsed = clock() - started
+        sites = ', '.join(site(address, value) for address, value in served.items())
+        if all(contains.get(value) for value in served.values()):
+            print(f'At {elapsed:.0f} s: {sites}. The live check reads the map of this push.', flush=True)
+            return 'deployed'
+        listed = False
+        if not (run and run.get('status') == 'completed'):
+            try:
+                runs = api(f'repos/{repository}/actions/workflows/{UI_DEPLOY}/runs?event=push&head_sha={revision}')
+                run, listed = (runs['workflow_runs'] or [None])[0], True
+            except Exception:
+                pass
+        if run:
+            deploy = f"the push's UI deploy, run {run.get('id')}, is {run.get('status')}"
+            if run.get('status') == 'completed':
+                deploy += f" ({run.get('conclusion')})"
+        else:
+            deploy = 'the push has no UI deploy run yet' if listed else "GitHub did not list the push's UI deploy runs"
+        print(f'At {elapsed:.0f} s: {sites}; {deploy}.', flush=True)
+        if listed and run is None and elapsed >= PUSH_DEPLOY_GRACE:
+            print(f'The push {revision[:7]} started no UI deploy, so it published no map: '
+                  'the live check reads the map as served.', flush=True)
+            return 'no deploy'
+        if run and run.get('status') == 'completed' and run.get('conclusion') != 'success':
+            print(f"::warning title=Map of this push not checked::The UI deploy of {revision[:7]} (run {run.get('id')}) "
+                  f"ended with {run.get('conclusion')}; the live check reads the map as served.", flush=True)
+            return 'deploy failed'
+        if elapsed >= PUSH_WAIT:
+            print(f'::warning title=Map of this push not checked::After {elapsed / 60:.0f} minutes {sites}, and {deploy}. '
+                  'The live check reads the map as served.', flush=True)
+            return 'late'
+        sleep(PUSH_POLL)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('mode', choices=['snapshot', 'repair', 'receipt', 'manifest', 'verify', 'served-revision', 'live'])
+    p.add_argument('mode', choices=['snapshot', 'repair', 'receipt', 'manifest', 'verify', 'served-revision', 'live',
+                                    'wait-for-push'])
     p.add_argument('--before', default=os.getenv('RUNNER_TEMP', '.')+'/daily-before.json')
     p.add_argument('--output', default='publication-audit.json')
     p.add_argument('--directory', default='.')
     p.add_argument('--url')
     p.add_argument('--mirror-url')
+    p.add_argument('--revision')
     p.add_argument('--expected', default='publication-manifest.json')
     p.add_argument('--apply', action='store_true')
     p.add_argument('--repair-known-geography', action='store_true')
@@ -390,5 +502,7 @@ def main():
     elif a.mode=='verify': verify(a.url or '', a.expected, a.output)
     elif a.mode=='served-revision': print(served_revision(a.url or '') or '')
     elif a.mode=='live': live_check(a.url or '', a.mirror_url or '')
+    elif a.mode=='wait-for-push':
+        wait_for_push(a.url or '', a.mirror_url or '', a.revision or '', os.getenv('GITHUB_REPOSITORY', ''))
 
 if __name__=='__main__': main()
