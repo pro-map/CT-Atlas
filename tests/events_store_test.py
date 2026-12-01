@@ -335,7 +335,7 @@ class StoreRepositoryTests(unittest.TestCase):
         self.stage()
         self.repo.commit("Ten more November events")
         self.repo.write(without(database(*november, *SEED), "s1"))
-        self.stage()
+        self.stage(ALLOW_SHRINK="")
         self.assertIn("data/events/2026-09.jsonl", self.repo.staged())
         self.assertFalse((self.repo.path / store.STORE / "2026-09.jsonl").exists())
         self.repo.commit("Age out September")
