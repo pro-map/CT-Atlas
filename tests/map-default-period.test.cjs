@@ -61,10 +61,10 @@ test("the 120-day rolling retention: the collector prunes events older than RETE
   assert.equal(runtime.retention_days,120);
   // The stored database must respect the retention it was last pruned with (a stale file
   // would show accumulation): its own retention_days, which the collector writes at every
-  // save. Until the first collection after the cut from 180 days that is still 180, and the
-  // pull request's checks and the deploys of its merge run this test on that database.
+  // save: 120 since the first collection after the cut from 180 days (1 Dec 2026, data
+  // commit 29ea084).
   const db=JSON.parse(fs.readFileSync(require("./helpers/real-database.cjs").realDatabasePath(),"utf8"));
-  assert.ok([120,180].includes(db.retention_days),"events.json says it keeps "+db.retention_days+" days");
+  assert.equal(db.retention_days,120,"events.json says it keeps "+db.retention_days+" days");
   const oldest=db.events.map(event=>Date.parse(event.published)).filter(Number.isFinite).sort((a,b)=>a-b)[0];
   const slackDays=3; // updates run twice a day; allow for a missed run or two
   assert.ok(Date.now()-oldest<=(db.retention_days+slackDays)*86400000,"events.json holds data older than its retention window");
