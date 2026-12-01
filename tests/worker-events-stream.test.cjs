@@ -376,8 +376,9 @@ test('JSON.parse never receives more than a small part of a file',async()=>{
  }
 });
 
-// 3.35 x the 6,481 events of 2026-11-06, the size the 180-day window settles at. It is a fixed
-// number so that the test does not tighten as the database grows. Real events are repeated
+// 3.35 x the 6,481 events of 2026-11-06, the size the 180-day window was expected to settle at;
+// the 120-day window levels off near 16,600, which leaves a margin. It is a fixed number so
+// that the test does not tighten as the database grows. Real events are repeated
 // under new ids, which costs the same heap: JSON.parse does not share long strings.
 const PLATEAU_EVENTS=21700;
 

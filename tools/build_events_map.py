@@ -62,12 +62,12 @@ from attack_points import (  # noqa: E402
 )
 from retired_categories import active_event, is_retired_judicial_event  # noqa: E402
 FORMAT = "events-map-v1"
-# The database keeps 180 days (RETENTION_DAYS in collector.py), plus a day of
-# slack: the site is republished at least twice a day. The map's longest period
-# is 4 months. index.html falls back to the larger events-lite.json when this
-# window is shorter than its MAP_RECENT_EVENT_DAYS, so the two change in the
-# same deploy (tests/build_events_map_test.py checks that they agree).
-RECENT_DAYS = 181
+# The database keeps 120 days (RETENTION_DAYS in collector.py), the map's longest
+# period (4 months), plus a day of slack: the site is republished at least twice a
+# day. index.html falls back to the larger events-lite.json when this window is
+# shorter than its MAP_RECENT_EVENT_DAYS, so the two change in the same deploy
+# (tests/build_events_map_test.py checks that they agree).
+RECENT_DAYS = 121
 
 _spec = importlib.util.spec_from_file_location("build_events_lite", Path(__file__).resolve().parent / "build_events_lite.py")
 lite = importlib.util.module_from_spec(_spec)

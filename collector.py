@@ -68,7 +68,7 @@ except Exception:
 # ============================================================
 
 OUTPUT_FILE = "events.json"
-RETENTION_DAYS = 180
+RETENTION_DAYS = 120
 DAILY_LOOKBACK_DAYS = 3
 
 GOOGLE_NEWS_BASE = "https://news.google.com/rss/search"
@@ -5324,7 +5324,7 @@ CLOUDFLARE_D1_DATABASE_ID = "7c00bac7-05b6-443c-a305-c2bd9352c857"
 # travel as escaped SQL literals packed under a byte budget rather than as
 # bound parameters (18 columns would allow only 5 rows per statement).
 CLOUDFLARE_D1_MAX_STATEMENT_BYTES = 90_000
-# The map keeps 180 days; the background corpus is meant to grow far larger.
+# The map keeps RETENTION_DAYS (120 days); the background corpus is meant to grow far larger.
 BACKGROUND_ARTICLES_D1_RETENTION_DAYS = 730
 
 BACKGROUND_ARTICLES_D1_COLUMNS = (
@@ -10589,7 +10589,7 @@ def main():
             75
         )
 
-    # Progressive migration of the retained six-month database to the
+    # Progressive migration of the retained database to the
     # incident/case model. Prioritise legacy records whose old category could
     # distort attack/CT-operation counts. ai_select_events mutates the supplied
     # event objects in place, so we keep the historical record even if a fresh

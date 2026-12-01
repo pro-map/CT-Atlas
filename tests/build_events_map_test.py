@@ -93,7 +93,7 @@ class MapAttackTests(unittest.TestCase):
         )
         self.assertEqual(output['map']['recent_events_days'], m.RECENT_DAYS)
 
-    def test_six_month_context_keeps_every_category_and_radnuc_metadata(self):
+    def test_four_month_context_keeps_every_category_and_radnuc_metadata(self):
         database = sample_database()
         for ident, kind, category, published in (
             ('radnuc60', 'CBRN', 'CBRN', '2026-08-01T08:00:00Z'),
@@ -124,7 +124,7 @@ class MapAttackTests(unittest.TestCase):
         self.assertNotIn('attack', recent_ids)
         m.validate(output, database)
 
-    def test_six_month_payload_includes_all_categories_and_event_types(self):
+    def test_four_month_payload_includes_all_categories_and_event_types(self):
         now = datetime(2026, 10, 8, 12, tzinfo=timezone.utc)
         topics = [
             ('ATTACK', 'Attacks'), ('ATTEMPTED_ATTACK', 'Attacks'),
@@ -139,18 +139,18 @@ class MapAttackTests(unittest.TestCase):
         ]
         records = [event(str(i), primary_event_type=kind, category=category,
                          is_attack=kind == 'ATTACK',
-                         published=(now - timedelta(days=179)).isoformat())
+                         published=(now - timedelta(days=119)).isoformat())
                    for i, (kind, category) in enumerate(topics)]
         records += [event('boundary', primary_event_type='ARREST', category='Arrests',
-                          published=(now - timedelta(days=180)).isoformat()),
+                          published=(now - timedelta(days=120)).isoformat()),
                     event('expired', primary_event_type='ARREST', category='Arrests',
-                          published=(now - timedelta(days=182)).isoformat())]
+                          published=(now - timedelta(days=122)).isoformat())]
         db = {'events': records}
         output = m.build_map(db, [], now=now)
         ids = [e['id'] for e in output['events'] + output['recent_events']]
         self.assertEqual(set(ids), {str(i) for i in range(len(topics))} | {'boundary'})
         self.assertEqual(len(ids), len(set(ids)), 'No attack duplicated as context')
-        self.assertEqual(output['map']['recent_events_days'], 181)
+        self.assertEqual(output['map']['recent_events_days'], 121)
         m.validate(output, db)
 
     def test_retired_judicial_records_are_filtered_under_all_topics(self):
@@ -815,6 +815,20 @@ class PageWindowTests(unittest.TestCase):
         # fewer days than its own constant: the two must change in the same deploy.
         page = (ROOT / 'index.html').read_text(encoding='utf-8')
         self.assertEqual(re.findall(r'\bconst MAP_RECENT_EVENT_DAYS = (\d+);', page), [str(m.RECENT_DAYS)])
+
+    def test_the_window_is_the_retention_plus_a_day(self):
+        # The map file holds the other categories of the whole database (the map's
+        # longest period), plus a day of slack between two publications.
+        collector = (ROOT / 'collector.py').read_text(encoding='utf-8')
+        retention = int(re.search(r'^RETENTION_DAYS = (\d+)$', collector, re.M).group(1))
+        self.assertEqual(m.RECENT_DAYS, retention + 1)
+
+    def test_the_live_smoke_test_checks_the_same_window(self):
+        # live-smoke.yml checks the deployed page after a merge. tests/runtime-smoke.test.cjs
+        # runs its inline Node script on index.html; no pull request check runs its bash greps
+        # (tests/deploy-checks.test.cjs runs the UI deploy's own greps only).
+        smoke = (ROOT / '.github' / 'workflows' / 'live-smoke.yml').read_text(encoding='utf-8')
+        self.assertEqual(set(re.findall(r'const MAP_RECENT_EVENT_DAYS = (\d+);', smoke)), {str(m.RECENT_DAYS)})
 
 
 if __name__ == '__main__':

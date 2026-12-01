@@ -83,16 +83,20 @@ async function runLoader(responses){
       return {ok:true,status:200,json:async()=>body};
     }
   });
-  vm.runInContext(retirementDataSource+extract('isMapAttackEvent')+'const MAP_DOWNLOAD_STALL_MS = 30000;'+extract('guardMapDownload')+extract('loadEventsDatabase')+'const MAP_RECENT_EVENT_DAYS = 181;'+extract('readMapSnapshotResponse')+extract('loadMapDatabase'),c);
+  vm.runInContext(retirementDataSource+extract('isMapAttackEvent')+'const MAP_DOWNLOAD_STALL_MS = 30000;'+extract('guardMapDownload')+extract('loadEventsDatabase')+'const MAP_RECENT_EVENT_DAYS = 121;'+extract('readMapSnapshotResponse')+extract('loadMapDatabase'),c);
   const data=await vm.runInContext('loadMapDatabase()',c);
   return {data:plain(data),source:c.window.eventsDataSource};
 }
 
 test('the map reads events-map.json when it is published',async()=>{
-  const mapFile={events:[{id:'a'}],recent_events:[],map:{recent_events_days:181},database_summary:{total_events:9},trend_summary:{overview:'x'}};
+  const mapFile={events:[{id:'a'}],recent_events:[],map:{recent_events_days:121},database_summary:{total_events:9},trend_summary:{overview:'x'}};
   const {data,source}=await runLoader({'events-map.json':mapFile});
   assert.equal(source,'events-map.json');
   assert.deepEqual(data,mapFile);
+  // Pages, the mirror and CDN copies can serve a file built for a longer window between a
+  // deploy and the next map run: it covers more than the page asks for, so it still serves.
+  const before=await runLoader({'events-map.json':{...mapFile,map:{recent_events_days:181}}});
+  assert.equal(before.source,'events-map.json','a file built before the cut (181 days) still serves the map');
 });
 
 test('without events-map.json the map filters events-lite.json with the same rule',async()=>{
@@ -722,7 +726,7 @@ test('a global list over 8,000 rows comes back whole, so its export loses nothin
   assert.equal(result.total,9000);
   assert.equal(result.events.length,9000);
   assert.equal(result.truncated,false);
-  assert.ok(vm.runInContext('MAX_DATABASE_RESULTS',c)>=22500+8000,'180 days at 125 events a day, plus every background row');
+  assert.ok(vm.runInContext('MAX_DATABASE_RESULTS',c)>=22500+8000,'120 days at up to about 185 events a day (138 in November 2026), plus every background row');
 });
 
 test('the Database list filters every category and lists the groups of the scope',async()=>{
@@ -867,7 +871,7 @@ function mapScopeHarness(){
   };
 }
 
-test('the map shows all events by default and filters every category over 1, 7, 30, 90 or 180 days',()=>{
+test('the map shows all events by default and filters every category over 1, 7, 30, 90 or 120 days',()=>{
   const h=mapScopeHarness();
   assert.deepEqual(plain(h.ids('ATTACKS',1)).mapped,['a1']);
   assert.deepEqual(plain(h.ids('ATTACKS',7)).mapped,['a1','a7']);
@@ -876,6 +880,7 @@ test('the map shows all events by default and filters every category over 1, 7, 
   assert.deepEqual(plain(h.ids('ALL',30)).mapped,['a1','a7','r1','r20']);
   assert.deepEqual(plain(h.ids('Arrests',30)).mapped,['r1','r20']);
   assert.deepEqual(plain(h.ids('Arrests',90)).mapped,['r1','r20','r31']);
+  assert.deepEqual(plain(h.ids('Arrests',120)).mapped,['r1','r20','r31']);
   const arrests=plain(h.ids('Arrests',7));
   assert.deepEqual(arrests.mapped,['r1'],'one category: no attacks');
   assert.deepEqual(arrests.scope,['r1','u1'],'the counter also counts events without a location');
@@ -903,14 +908,14 @@ test('a follow-up in recent_events is never drawn or counted, in any scope, and 
   assert.ok(!candidates.includes('update')&&!candidates.includes('plot-update'));
 });
 
-test('the "Show on map" selector defaults to all events and the map file covers 180 days of other categories',()=>{
+test('the "Show on map" selector defaults to all events and the map file covers 120 days of other categories',()=>{
   const select=html.slice(html.indexOf('<select id="mapCategory">'),html.indexOf('</select>',html.indexOf('<select id="mapCategory">')));
   assert.match(select,/<option value="ATTACKS">Attacks only<\/option>/);
   assert.match(select,/<option value="ALL" selected>All events<\/option>/);
   assert.match(html,/let mapCategoryScope = "ALL";/);
   assert.match(html,/_filteredMappedEventsCache = mapScopeEvents\(\)\.filter\(/);
-  assert.match(html,/const MAP_RECENT_EVENT_DAYS = 181;/);
-  assert.match(fs.readFileSync('tools/build_events_map.py','utf8'),/^RECENT_DAYS = 181$/m);
+  assert.match(html,/const MAP_RECENT_EVENT_DAYS = 121;/);
+  assert.match(fs.readFileSync('tools/build_events_map.py','utf8'),/^RECENT_DAYS = 121$/m);
 });
 
 test('attacks pulse in red on the map, clusters holding one too; the offices are small and static',()=>{
@@ -1034,39 +1039,39 @@ test('CBRN contextual Database rows link to their actual map markers',()=>{
 });
 
 
-test('six-month map filtering includes every category and excludes events older than 180 days',()=>{
+test('four-month map filtering includes every category and excludes events older than 120 days',()=>{
   const h=mapScopeHarness();
   const day=86400000;
   const categories=['Counter Terrorism Action','Arrests','Terrorist Financing',
     'Weapons','Maritime Security','Radiological/Nuclear','Chemicals and Explosives','Biological Terrorism','Online / Cyber / AI'];
-  h.context.sixMonthOthers=categories.map((category,i)=>({id:'six-'+i,category,
-    published:new Date(Date.now()-179*day).toISOString(),latitude:1,longitude:1}));
-  h.context.sixMonthOthers.push({id:'expired',category:'Arrests',
-    published:new Date(Date.now()-181*day).toISOString(),latitude:1,longitude:1});
-  h.context.sixMonthAttack={id:'six-attack',category:'Attacks',categories:['Attacks','Weapons'],
-    published:new Date(Date.now()-179*day).toISOString(),latitude:1,longitude:1};
-  vm.runInContext('recentContextEvents.push(...sixMonthOthers); attacks.push(sixMonthAttack);',h.context);
-  const all=plain(h.ids('ALL',180)).mapped;
-  assert.ok(all.includes('six-attack'));
+  h.context.fourMonthOthers=categories.map((category,i)=>({id:'four-'+i,category,
+    published:new Date(Date.now()-119*day).toISOString(),latitude:1,longitude:1}));
+  h.context.fourMonthOthers.push({id:'expired',category:'Arrests',
+    published:new Date(Date.now()-121*day).toISOString(),latitude:1,longitude:1});
+  h.context.fourMonthAttack={id:'four-attack',category:'Attacks',categories:['Attacks','Weapons'],
+    published:new Date(Date.now()-119*day).toISOString(),latitude:1,longitude:1};
+  vm.runInContext('recentContextEvents.push(...fourMonthOthers); attacks.push(fourMonthAttack);',h.context);
+  const all=plain(h.ids('ALL',120)).mapped;
+  assert.ok(all.includes('four-attack'));
   assert.ok(!all.includes('expired'));
   for(const [i,category] of categories.entries()){
-    assert.ok(all.includes('six-'+i),category+' missing from all events');
-    assert.ok(plain(h.ids(category,180)).mapped.includes('six-'+i),category+' filter lost historical event');
-    assert.ok(!plain(h.ids(category,90)).mapped.includes('six-'+i),category+' ignored the 90-day cutoff');
+    assert.ok(all.includes('four-'+i),category+' missing from all events');
+    assert.ok(plain(h.ids(category,120)).mapped.includes('four-'+i),category+' filter lost historical event');
+    assert.ok(!plain(h.ids(category,90)).mapped.includes('four-'+i),category+' ignored the 90-day cutoff');
   }
-  assert.ok(plain(h.ids('Weapons',180)).mapped.includes('six-attack'),
+  assert.ok(plain(h.ids('Weapons',120)).mapped.includes('four-attack'),
     'A multi-category attack must remain visible in its relevant thematic filter');
   assert.equal(all.length,new Set(all).size,'No duplicate records in the all-events map');
 });
 
-test('the browser rejects an outdated 91-day payload and loads the full six-month data',async()=>{
+test('the browser rejects an outdated 91-day payload and loads the full four-month data',async()=>{
   const old={id:'older-arrest',title:'Historical arrest',category:'Arrests',primary_event_type:'ARREST',
-    published:new Date(Date.now()-150*86400000).toISOString()};
+    published:new Date(Date.now()-100*86400000).toISOString()};
   const stale={events:[],recent_events:[],map:{recent_events_days:91}};
   const {data:loaded,source}=await runLoader({'events-map.json':stale,'events-lite.json':{events:[old]}});
   assert.equal(source,'events-lite.json');
   assert.ok(loaded.recent_events.some(e=>e.id==='older-arrest'));
-  assert.equal(loaded.map.recent_events_days,181);
+  assert.equal(loaded.map.recent_events_days,121);
 });
 
 test('RadNuc context is selectable and exported on the same Excel sheet as operational records',()=>{
@@ -1373,7 +1378,7 @@ test('old map files discard retired Judicial rows and remove their counts and de
       {id:'legacy',title:'Trial',category:'Legal / Judicial',published:now},
       {id:'arrest',title:'Arrest',primary_event_type:'ARREST',categories:['Legal / Judicial'],published:now},
     ],
-    map:{source_event_count:4,recent_events_days:181},
+    map:{source_event_count:4,recent_events_days:121},
     database_summary:{total_events:4,by_category:{Attacks:1,Weapons:1,'Legal / Judicial':2}},
     trend_summary:{developments:[{event_id:'court'},{event_id:'attack'}]},
   };
@@ -1407,7 +1412,7 @@ test('the lite fallback rejects retired Judicial events and keeps operational ca
 
 test('the old all-events map scope cannot show or count judicial records',()=>{
   const h=mapScopeHarness();
-  assert.ok(!plain(h.ids('ALL',180)).scope.includes('l1'));
+  assert.ok(!plain(h.ids('ALL',120)).scope.includes('l1'));
   assert.ok(!plain(vm.runInContext('mapScopeCandidates().map(e=>e.id)',h.context)).includes('l1'));
   assert.equal(plain(h.ids('Legal / Judicial',7)).state,'ATTACKS');
 });

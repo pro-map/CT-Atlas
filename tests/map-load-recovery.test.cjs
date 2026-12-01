@@ -216,7 +216,7 @@ function chainContext(answer){
       return answer(url,options);
     }});
   vm.runInContext(["isJudicialCategory","isRetiredJudicialEvent","isMapAttackEvent","removeRetiredJudicialData","eventMatchKey","readMapSnapshotResponse","loadEventsDatabase","loadMapDatabase"].map(extract).join("\n")+
-    "const MAP_RECENT_EVENT_DAYS = 181;",h.context);
+    "const MAP_RECENT_EVENT_DAYS = 121;",h.context);
   return {...h,requests};
 }
 const database=()=>Promise.resolve({ok:true,json:async()=>({events:[{id:"a",category:"Attacks",published:new Date().toISOString()}]})});

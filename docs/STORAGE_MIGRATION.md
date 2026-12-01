@@ -26,12 +26,14 @@ Measured in November 2026: `events.json` grows 0.9 to 1.1 MB a day (66,749,900 b
 
 ## Why
 
-- `events.json` keeps every event of the last 180 days with its related articles, and it
-  has no plateau before about April 2027.
-- `events-lite.json` and `events-map.json` (about 19.5 MB on 2026-11-30) reach the
-  mirror's 25 MiB per-file cap around 22 to 27 Dec 2026; the chunked path that serves them
-  was rehearsed end to end in phase 0. The fix for the mirror's chunked files is a separate
-  pull request from the 2026-11-27 stability audit.
+- `events.json` keeps every event of the last 120 days (180 before the cut) with its
+  related articles. At 120 days it levels off from about mid-February 2027, still over
+  100 MiB (about 110-122 MiB at 138-146 records a day).
+- `events-lite.json` (about 19.5 MB on 2026-11-30) reaches the mirror's 25 MiB per-file
+  cap around 22 to 27 Dec 2026. At 120 days `events-map.json` (about 14.6 MB) levels off
+  close to that cap and may be served in chunks from about February-March 2027. The chunked
+  path that serves them was rehearsed end to end in phase 0. The fix for the mirror's
+  chunked files is a separate pull request from the 2026-11-27 stability audit.
 - Status-only commits (47 of 109 in 14 days) each rewrite the whole 45+ MB file.
 
 ## The decision
@@ -72,8 +74,8 @@ the mirror's `<stem>-shards.json` byte chunks.
 Why A wins: zero writer logic changes; the published bytes and URLs are identical; a
 missing materialize fails loudly instead of giving silently wrong data; the largest
 committed file drops from one file growing to about 150 MiB to one month of about
-22-23 MiB at today's rate; retention bounds the store to 7-8 files; status-only commits
-shrink from 44 MB to about 21 KB.
+22-23 MiB at today's rate; retention bounds the store to 5-6 files (7-8 at 180 days);
+status-only commits shrink from 44 MB to about 21 KB.
 
 What the review found wrong or weak in each design, and how the plan answers it:
 
@@ -317,9 +319,10 @@ contract commits.
 
 ## G. What this does not solve (follow-ups, not blockers)
 
-- The published `events.json` keeps growing on Pages toward about 150-161 MiB around
-  2027-04/05. GitHub documents no per-file limit for Pages (checked 2026-11-07). On the
-  mirror it is chunked, about 18 chunks.
+- At 120 days the published `events.json` levels off on Pages at about 110-122 MiB
+  (138-146 records a day) from about mid-February 2027 (at 180 days it would have grown to
+  about 166-174 MiB around April 2027). GitHub documents no per-file limit for Pages
+  (checked 2026-11-07). On the mirror it is chunked.
 - The Worker's full-file fallback and `events-lite.json` parsing approach the 128 MB
   isolate memory at the plateau (Node estimates). Keep the memory tests' budgets.
 - Repository size, about 223 MiB on 2026-11-07, heads for the 1 GB recommendation around
