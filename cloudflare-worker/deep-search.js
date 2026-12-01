@@ -40,7 +40,7 @@ const DEEP_SEARCH_MODEL = "gemini-3.5-flash-lite";
 // "high demand" condition callGemini() (Report Generator, shared.js) already retries around.
 // Gemini 3.1 Flash Lite (GEMINI_SECOND_FALLBACK_MODEL) is the last resort: its own quota.
 const DEEP_SEARCH_FALLBACK_MODEL = "gemini-3.6-flash";
-export const DEEP_SEARCH_VERSION = "deep-search-v20-bing-when-google-refuses";
+export const DEEP_SEARCH_VERSION = "deep-search-v21-database-window";
 // Archive rows (corpus_kind) that are not incident reports.
 const NOT_ILLUSTRATIONS = new Set(["removed_event", "rejected_candidate", "historical_review", "radnuc_background"]);
 
@@ -832,6 +832,15 @@ SOURCE / CONFIDENCE NOTES
 The field atlas_status is an approximate machine comparison against CT Atlas.
 "potential_gap" means only that no sufficiently similar map event was
 automatically matched; it is not proof that CT Atlas missed the event.
+"archived_in_atlas" is an "archived_incident" record that no database record
+matched: CT Atlas's own archive holds that incident, so it is never a potential
+CT Atlas gap.
+"before_database" means the record was published before database_coverage_start,
+the oldest record the CT Atlas database keeps (it keeps a rolling 120 days): no
+database record can match it, so it is neither matched nor a gap, and CT Atlas's
+archive may hold it. Never list either under POTENTIAL CT ATLAS GAPS, and never
+read the absence of database records before database_coverage_start as a change
+in activity.
 `;
 
 function decodeXml(value) {
@@ -1448,6 +1457,20 @@ function candidateMapEvents(db, window) {
   });
 }
 
+// The oldest record the database keeps. It holds a rolling window (RETENTION_DAYS in
+// collector.py, 120 days), so an article published before this date cannot match a database
+// event, and finding no match for it says nothing about a CT Atlas gap (compareWithAtlas).
+// "" when no event is dated.
+function oldestRecordDate(db) {
+  const all = Array.isArray(db) ? db : (Array.isArray(db?.events) ? db.events : []);
+  let oldest = Infinity;
+  for (const event of all) {
+    const time = parseEventDate(event)?.getTime();
+    if (Number.isFinite(time) && time < oldest) oldest = time;
+  }
+  return Number.isFinite(oldest) ? new Date(oldest).toISOString() : "";
+}
+
 // Database first: CT Atlas's own verified events that fall inside the
 // analyst's Database-panel scope (place, category, group), inside the
 // question's period, and that concern the question -- they must contain the
@@ -1510,12 +1533,13 @@ function databaseEvidenceRows(db, plan, window, filters) {
 }
 
 // The database's part of a search: the evidence events inside the analyst's scope and the
-// question's period, and every map event the external results are compared with. The page
-// runs it on the database it loads (db null when it could not).
+// question's period, every map event the external results are compared with, and the date
+// the database starts at. The page runs it on the database it loads (db null when it could not).
 export function databaseEvidence(db, plan, window, filters) {
   const source = db || { events: [] };
   return {
     databaseVersion: db ? cleanText(db.updated_at || db.generated_at || db.last_updated || "unknown", 100) : "unavailable",
+    databaseCoverageStart: oldestRecordDate(source),
     databaseRows: databaseEvidenceRows(source, plan, window, filters),
     mapEvents: candidateMapEvents(source, window)
   };
@@ -1544,7 +1568,26 @@ function foldIntoDatabaseEvidence(databaseRows, externalRows) {
   return remaining;
 }
 
-function compareWithAtlas(rows, mapEvents) {
+// atlas_status, for the report and the page:
+//   already_in_atlas   a database event matched it;
+//   archived_in_atlas  CT Atlas's own archived incident report (corpus_kind
+//                      "archived_incident": it passed the map's selection, then aged out of
+//                      the map or never reached it) that no database event matched: CT Atlas
+//                      holds it, so it is no gap;
+//   before_database    published before coverageStart, the oldest record the database keeps:
+//                      no database event can match it, so it is neither a match nor a gap;
+//   potential_gap      anything else no database event matched;
+//   background_only    RadNuc background, never compared.
+// A database event that does match wins over the last three.
+function unmatchedAtlasStatus(row, coverageStart) {
+  if (row.corpus_kind === "archived_incident") return "archived_in_atlas";
+  const published = Date.parse(String(row.published || ""));
+  return Number.isFinite(coverageStart) && Number.isFinite(published) && published < coverageStart
+    ? "before_database" : "potential_gap";
+}
+
+function compareWithAtlas(rows, mapEvents, coverageStart = "") {
+  const start = Date.parse(String(coverageStart || ""));
   return rows.map(row => {
     if (row.corpus_kind === "radnuc_background") {
       return {
@@ -1570,7 +1613,7 @@ function compareWithAtlas(rows, mapEvents) {
     const matched = best && bestScore >= 0.64;
     return {
       ...row,
-      atlas_status: matched ? "already_in_atlas" : "potential_gap",
+      atlas_status: matched ? "already_in_atlas" : unmatchedAtlasStatus(row, start),
       atlas_match_id: matched ? best.id : "",
       atlas_match_key: matched ? best.key : "",
       atlas_match_title: matched ? best.title : "",
@@ -1772,7 +1815,8 @@ function languageDiagnostics(plan, retrieval, priorityLanguages = []) {
 
 // Everything between the searches and the model: the external results compared with the
 // map, the evidence pack (database events first) and the retrieval summary.
-export function assembleDeepSearch({ databaseVersion, databaseRows, mapEvents, plan, priorityLanguages, retrieval, corpus }) {
+export function assembleDeepSearch({ databaseVersion, databaseCoverageStart = "", databaseRows, mapEvents, plan,
+  priorityLanguages, retrieval, corpus }) {
   const unique = deduplicateRows([...retrieval.rows, ...corpus.rows]);
   // No reporting at all can mean two very different things: genuinely no
   // open-source coverage, or every search request rejected by a provider
@@ -1782,7 +1826,7 @@ export function assembleDeepSearch({ databaseVersion, databaseRows, mapEvents, p
   // which of the two it is: never read as "no coverage exists".
   const noCurrentReporting = !unique.length && !databaseRows.length;
   const likelyTransientFetchIssue = noCurrentReporting && isLikelyTransientFetchIssue(retrieval.waves);
-  const compared = compareWithAtlas(unique, mapEvents);
+  const compared = compareWithAtlas(unique, mapEvents, databaseCoverageStart);
   const externalRows = foldIntoDatabaseEvidence(databaseRows, compared);
   const evidence = [
     ...databaseRows.map(evidenceItem),
@@ -1791,6 +1835,7 @@ export function assembleDeepSearch({ databaseVersion, databaseRows, mapEvents, p
   const fromEngine = engine => retrieval.rows.filter(row => row.search_engine === engine).length;
   return {
     database_version: databaseVersion,
+    database_coverage_start: databaseCoverageStart,
     database_evidence_count: databaseRows.length,
     languages_searched: languageDiagnostics(plan, retrieval, priorityLanguages),
     priority_languages: priorityLanguages,
@@ -1882,6 +1927,7 @@ export function acceptDeepSearchAssembly(raw) {
   const languages = Array.isArray(raw.languages_searched) ? raw.languages_searched : [];
   return {
     database_version: cleanText(raw.database_version, 100) || "unavailable",
+    database_coverage_start: isoTime(raw.database_coverage_start),
     database_evidence_count: Math.min(cleanCount(raw.database_evidence_count), evidence.length),
     languages_searched: languages.slice(0, DEEP_SEARCH_LANGUAGE_CODES.length)
       .filter(row => DEEP_SEARCH_LANGUAGE_CODES.includes(row?.code))
@@ -1912,15 +1958,17 @@ export function acceptDeepSearchAssembly(raw) {
 
 const DEEP_SEARCH_PERIOD_MODES = new Set(["global", "relative", "absolute"]);
 
+// A date the page sent, as an ISO string, or "" when it is not one.
+function isoTime(text) {
+  const time = Date.parse(String(text || ""));
+  return Number.isFinite(time) ? new Date(time).toISOString() : "";
+}
+
 function cleanDetectedPeriod(value) {
   const period = value && typeof value === "object" ? value : {};
-  const iso = text => {
-    const time = Date.parse(String(text || ""));
-    return Number.isFinite(time) ? new Date(time).toISOString() : "";
-  };
   return {
     mode: DEEP_SEARCH_PERIOD_MODES.has(period.mode) ? period.mode : "relative",
-    start: iso(period.start), end: iso(period.end),
+    start: isoTime(period.start), end: isoTime(period.end),
     label: cleanText(period.label, 200)
   };
 }
@@ -1937,6 +1985,7 @@ async function writeDeepSearchReport(env, { question, scope, interpretedRequest,
     database_scope: scope,
     database_evidence_count: assembly.database_evidence_count,
     database_version: assembly.database_version,
+    ...(assembly.database_coverage_start ? { database_coverage_start: assembly.database_coverage_start } : {}),
     language_search_coverage: assembly.languages_searched,
     priority_languages: assembly.priority_languages,
     ...(retrievalNote ? { retrieval_note: retrievalNote } : {}),

@@ -54,7 +54,7 @@ function inject(){
             </div>
             <label class="deep-field deep-question-field">
               <span>ANALYST QUESTION</span>
-              <textarea id="deepSearchQuestion" rows="5" maxlength="1200" placeholder="Example: ISIS-K facilitation networks in Afghanistan and Pakistan over the last 6 months. Or: Al-Shabaab attacks in Somalia since 2022."></textarea>
+              <textarea id="deepSearchQuestion" rows="5" maxlength="1200" placeholder="Example: ISIS-K facilitation networks in Afghanistan and Pakistan over the last 4 months. Or: Al-Shabaab attacks in Somalia since 2022."></textarea>
             </label>
             <div id="deepSearchMethod">
               Custom Intelligence first takes the matching events from the CT Atlas database (within the DATABASE panel's place, category and group) as its primary evidence, then runs two native-language Google News searches in each of the 14 supported language/script options, including <strong>Chinese (Simplified)</strong> and <strong>Chinese (Traditional)</strong>, plus ACLED and GDELT (chunked across longer periods for real historical depth). Languages relevant to the country in the analyst question receive priority rescue searches through Bing News as well when Google coverage comes up sparse, before deduplication, CT Atlas comparison and source-cited analysis. Reports remain in English. GDELT Chinese results may not specify the writing system; they are counted once under Chinese, not as verified Simplified or Traditional coverage.
@@ -305,8 +305,13 @@ function evidenceHtml(payload){
     const gap=item.atlas_status==="potential_gap";
     const fromDatabase=item.search_engine==="ct_atlas_database";
     const backgroundOnly=item.atlas_status==="background_only"||item.corpus_kind==="radnuc_background";
-    const gapLabel=backgroundOnly?"BACKGROUND · ARCHIVE ONLY":(fromDatabase?"CT ATLAS DATABASE":(gap?"POTENTIAL ATLAS GAP":"MATCHED IN CT ATLAS"));
-    const gapClass=backgroundOnly?"":(gap&&!fromDatabase?" gap":" matched");
+    // Neither a match nor a gap: CT Atlas's own archived incident, or an article older than
+    // the oldest record the database keeps (cloudflare-worker/deep-search.js, compareWithAtlas).
+    const archived=item.atlas_status==="archived_in_atlas";
+    const beforeDatabase=item.atlas_status==="before_database";
+    const gapLabel=backgroundOnly?"BACKGROUND · ARCHIVE ONLY":(fromDatabase?"CT ATLAS DATABASE":(archived?"CT ATLAS ARCHIVE":
+      (beforeDatabase?"BEFORE DATABASE WINDOW":(gap?"POTENTIAL ATLAS GAP":"MATCHED IN CT ATLAS"))));
+    const gapClass=backgroundOnly||beforeDatabase?"":(gap&&!fromDatabase?" gap":" matched");
     const extras=Array.isArray(item.additional_sources)?item.additional_sources:[];
     return `
       <article class="deep-evidence${citedClass}">
@@ -364,7 +369,7 @@ function render(rawPayload){
 // whole search. It plans, relays each search provider's answer and writes the assessment;
 // this page parses the searches, reads its copy of the CT Atlas database and assembles the
 // evidence with the Worker's own functions. Bump the version when that file changes.
-const DEEP_SEARCH_MODULE="./cloudflare-worker/deep-search.js?v=20261116b";
+const DEEP_SEARCH_MODULE="./cloudflare-worker/deep-search.js?v=20261201";
 let coreModulePromise=null;
 function loadCore(){
   if(!coreModulePromise)coreModulePromise=import(DEEP_SEARCH_MODULE).catch(error=>{
