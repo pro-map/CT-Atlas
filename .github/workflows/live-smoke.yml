@@ -26,8 +26,12 @@ on:
 permissions:
   contents: read
 
+# A newer run cancels an older one of its group. Pushes have their own group: a push run
+# waits up to 30 minutes for its deploy before it checks the map, and GitHub starts the
+# scheduled runs hours late (on 29 Nov one started 2 h 10 min late, while the push
+# 7d2e392 was still deploying). The runs only read, so they may overlap.
 concurrency:
-  group: ct-atlas-live-smoke
+  group: ${{ github.event_name == 'push' && 'ct-atlas-live-smoke-push' || 'ct-atlas-live-smoke' }}
   cancel-in-progress: true
 
 jobs:
@@ -236,19 +240,34 @@ jobs:
           done
 
   # Its own job, so that a failure above cannot hide a stale map, and because its
-  # retries outlast the CDN cache (max-age=600) and the 12 minutes above.
+  # retries outlast the CDN cache (max-age=600) and the 12 minutes above. A push run
+  # first waits up to 30 minutes for the push's map, so it gets 35 minutes more.
   map-publication:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: ${{ github.event_name == 'push' && 55 || 20 }}
     permissions:
       contents: read
-      # The dispatcher check lists this repository's workflow runs.
+      # The wait for a push's deploy and the dispatcher check list this repository's
+      # workflow runs.
       actions: read
     steps:
       - name: Checkout the publication checks
         uses: actions/checkout@v6
         with:
           ref: main
+      # A push starts this run and its deploy together, so the check below would read the
+      # map the push replaces: on 1 Dec it passed at 06:51:10, and Pages published the new
+      # map at 06:52:42. "Deploy current CT Atlas UI" publishes 3-4 minutes after a push,
+      # later when a map run holds the shared lock, and the mirror follows it. So wait
+      # until both sites' manifests name the pushed commit or a later one of main. A push
+      # that started no UI deploy waits only the 2 minutes GitHub may take to list one. A
+      # failed deploy, or 30 minutes without the new map, is a warning, never a failure:
+      # the check then reads the map as served, as on a scheduled run.
+      - name: Wait for the map this push deployed
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/daily_publication_audit.py wait-for-push --revision "$GITHUB_SHA" --url "https://ct-atlas.com" --mirror-url "https://ct-atlas-mirror.fairpeace.workers.dev"
       - name: Check the map served by ct-atlas.com and the mirror
         run: python3 tools/daily_publication_audit.py live --url "https://ct-atlas.com" --mirror-url "https://ct-atlas-mirror.fairpeace.workers.dev"
       # The report Worker starts every timed run, titled "Slot <cron>"

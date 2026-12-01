@@ -302,16 +302,10 @@ function evidenceHtml(payload){
   const ordered=[...evidence].sort((a,b)=>(cited.has(b.id)?1:0)-(cited.has(a.id)?1:0));
   return ordered.map(item=>{
     const citedClass=cited.has(item.id)?" cited":"";
-    const gap=item.atlas_status==="potential_gap";
     const fromDatabase=item.search_engine==="ct_atlas_database";
-    const backgroundOnly=item.atlas_status==="background_only"||item.corpus_kind==="radnuc_background";
-    // Neither a match nor a gap: CT Atlas's own archived incident, or an article older than
-    // the oldest record the database keeps (cloudflare-worker/deep-search.js, compareWithAtlas).
-    const archived=item.atlas_status==="archived_in_atlas";
-    const beforeDatabase=item.atlas_status==="before_database";
-    const gapLabel=backgroundOnly?"BACKGROUND · ARCHIVE ONLY":(fromDatabase?"CT ATLAS DATABASE":(archived?"CT ATLAS ARCHIVE":
-      (beforeDatabase?"BEFORE DATABASE WINDOW":(gap?"POTENTIAL ATLAS GAP":"MATCHED IN CT ATLAS"))));
-    const gapClass=backgroundOnly||beforeDatabase?"":(gap&&!fromDatabase?" gap":" matched");
+    const [gapLabel,gapClass]=atlasBadge(item);
+    // Only a match names the CT Atlas event it matched, whatever else carries a match id.
+    const atlasMatch=item.atlas_status==="already_in_atlas"&&item.atlas_match_id&&!fromDatabase;
     const extras=Array.isArray(item.additional_sources)?item.additional_sources:[];
     return `
       <article class="deep-evidence${citedClass}">
@@ -325,11 +319,35 @@ function evidenceHtml(payload){
         ${item.summary?`<div class="deep-evidence-summary">${esc(item.summary)}</div>`:""}
         <div class="deep-evidence-links">
           ${item.url?`<a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">OPEN ARTICLE</a>`:""}
-          ${item.atlas_match_id&&!fromDatabase?`<span>Atlas match: ${esc(item.atlas_match_title||item.atlas_match_id)} (${Number(item.atlas_match_score||0)}%)</span>`:""}
+          ${atlasMatch?`<span>Atlas match: ${esc(item.atlas_match_title||item.atlas_match_id)} (${Number(item.atlas_match_score||0)}%)</span>`:""}
         </div>
         ${extras.length?`<details><summary>${extras.length} additional merged source${extras.length===1?"":"s"}</summary>${extras.map(source=>`<div class="deep-extra-source">${esc(source.source||"Source")} · ${esc(fmtDate(source.published))}${source.url?` · <a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">open</a>`:""}</div>`).join("")}</details>`:""}
       </article>`;
   }).join("");
+}
+
+// The badge of an evidence item, [label, class], from its atlas_status (the Worker lists them
+// above unmatchedAtlasStatus in cloudflare-worker/deep-search.js). " matched" is what CT Atlas
+// holds: a database event matched it, or its own archive has the incident. An article older
+// than the oldest record the database keeps is neither a match nor a gap.
+const ATLAS_BADGES=new Map([
+  ["already_in_atlas",["MATCHED IN CT ATLAS"," matched"]],
+  ["archived_in_atlas",["CT ATLAS ARCHIVE"," matched"]],
+  ["before_database",["BEFORE DATABASE WINDOW",""]],
+  ["potential_gap",["POTENTIAL ATLAS GAP"," gap"]]
+]);
+function atlasBadge(item){
+  if(item.atlas_status==="background_only"||item.corpus_kind==="radnuc_background")return ["BACKGROUND · ARCHIVE ONLY",""];
+  const known=ATLAS_BADGES.get(item.atlas_status);
+  // An event of the database itself is in CT Atlas: matched, unless its status is neutral here.
+  if(item.search_engine==="ct_atlas_database")return ["CT ATLAS DATABASE",known&&known[1]?" matched":""];
+  if(known)return known;
+  // Any other status comes from a Worker deployed after this tab opened (a tab keeps its code
+  // for hours). It used to fall through to MATCHED IN CT ATLAS: on 1 Dec 2026 such tabs showed
+  // archived_in_atlas and before_database as matches. It is neutral, in the Worker's own words,
+  // capped and escaped since the payload carries it. With no status the page cannot tell.
+  const words=String(item.atlas_status??"").replace(/[\s_]+/g," ").trim().toUpperCase().slice(0,40);
+  return [words?esc(words):"CT ATLAS STATUS UNKNOWN",""];
 }
 
 function render(rawPayload){

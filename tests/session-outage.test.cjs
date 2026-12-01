@@ -207,11 +207,11 @@ test("Custom Intelligence loads once the map is unlocked, and never behind a log
   const map=authWrapper("map");
   assert.deepEqual(map.appended,[],"nothing behind the login screen");
   map.unlock();
-  assert.deepEqual(map.appended,["deep-search.js?v=20261201"]);
+  assert.deepEqual(map.appended,["deep-search.js?v=20261202"]);
   map.unlock();
   assert.equal(map.appended.length,1,"loaded once");
-  assert.deepEqual(authWrapper("map",{locked:false}).appended,["deep-search.js?v=20261201"],"unlocked before the wrapper ran");
-  assert.deepEqual(authWrapper(undefined,{locked:false}).appended,["deep-search.js?v=20261201"],"a page cached from before the route script");
+  assert.deepEqual(authWrapper("map",{locked:false}).appended,["deep-search.js?v=20261202"],"unlocked before the wrapper ran");
+  assert.deepEqual(authWrapper(undefined,{locked:false}).appended,["deep-search.js?v=20261202"],"a page cached from before the route script");
   for(const away of ["login","hub"]){
     const h=authWrapper(away);
     h.unlock();

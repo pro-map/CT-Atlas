@@ -771,5 +771,209 @@ class LivePublicationTests(unittest.TestCase):
                 audit.read_live("https://ct-atlas.com")
 
 
+class PushWaitTests(unittest.TestCase):
+    """wait_for_push() on 1 Dec 2026: 9019586 was pushed at 06:50:46 and the live check
+    passed at 06:51:10, on the map of f0c1840 it replaced. The mirror's own push run
+    deployed the new map at 06:51:38, Pages at 06:52:42, and the UI deploy ended at
+    06:52:53. Here the wait starts at 06:51:00. Time moves only when the wait pauses."""
+    MAIN, MIRROR = "https://ct-atlas.com", "https://ct-atlas-mirror.fairpeace.workers.dev"
+    REPOSITORY = "pro-map/CT-Atlas"
+    PUSHED = "9019586e08f24e28b8bd04f04182666e3274b235"
+    BEFORE = "f0c18404b27a170d5d3dfb49b068f40d788feb9c"
+    LATER = "29ea084ca18ae9db1635a65f9ce87fa1ab0c3ff4"
+    RUNS = f"repos/pro-map/CT-Atlas/actions/workflows/deploy-current-ct-atlas-ui.yml/runs?event=push&head_sha={PUSHED}"
+
+    def setUp(self):
+        self.now, self.pauses, self.calls, self.answering = 0, [], [], True
+        # What each site serves, and the push's UI deploy run, from a time on.
+        self.sites = {self.MAIN: [(0, self.BEFORE), (102, self.PUSHED)],
+                      self.MIRROR: [(0, self.BEFORE), (38, self.PUSHED)]}
+        self.deploy = [(0, self.ui_run("in_progress")), (113, self.ui_run("completed", "success"))]
+        self.compared = {self.BEFORE: "behind", self.LATER: "ahead"}
+
+    @staticmethod
+    def ui_run(status, conclusion=None):
+        return {"id": 46593614536, "status": status, "conclusion": conclusion}
+
+    @staticmethod
+    def at(timeline, now):
+        return [value for start, value in timeline if start <= now][-1]
+
+    def api(self, path):
+        self.calls.append(path)
+        if not self.answering:
+            raise OSError("HTTP Error 502: Bad Gateway")
+        if path == self.RUNS:
+            run = self.at(self.deploy, self.now)
+            return {"total_count": int(run is not None), "workflow_runs": [run] if run else []}
+        head = re.fullmatch(r"repos/pro-map/CT-Atlas/compare/\w+\.\.\.(\w+)", path)[1]
+        return {"status": self.compared[head], "files": []}
+
+    def sleep(self, seconds):
+        self.pauses.append(seconds)
+        self.now += seconds
+
+    def wait(self, revision=PUSHED):
+        with contextlib.redirect_stdout(io.StringIO()) as printed:
+            try:
+                ended = audit.wait_for_push(self.MAIN, self.MIRROR, revision, self.REPOSITORY, api=self.api,
+                                            read=lambda url: self.at(self.sites[url], self.now),
+                                            sleep=self.sleep, clock=lambda: self.now)
+            finally:
+                self.printed = printed.getvalue().splitlines()
+        # The push is the base, so "ahead" means a site's commit contains it. Checked here,
+        # not in api(): wait_for_push() takes an error raised there for no answer.
+        bases = {path.split("/compare/")[1].split("...")[0] for path in self.calls if "/compare/" in path}
+        self.assertLessEqual(bases, {revision})
+        return ended
+
+    def test_the_push_of_1_dec_is_checked_on_its_own_map(self):
+        self.assertEqual(self.wait(), "deployed")
+        self.assertEqual(self.pauses, [30] * 4)
+        self.assertEqual(self.printed[2], "At 60 s: ct-atlas.com serves f0c1840 (without the push), "
+                         "ct-atlas-mirror.fairpeace.workers.dev serves 9019586 (the push); "
+                         "the push's UI deploy, run 46593614536, is in_progress.")
+        self.assertEqual(self.printed[-1], "At 120 s: ct-atlas.com serves 9019586 (the push), "
+                         "ct-atlas-mirror.fairpeace.workers.dev serves 9019586 (the push). "
+                         "The live check reads the map of this push.")
+        # A commit's answer never changes: the one served before is compared once.
+        self.assertEqual(self.calls, [f"repos/pro-map/CT-Atlas/compare/{self.PUSHED}...{self.BEFORE}"] + [self.RUNS] * 4)
+        self.assertNotIn("::", "\n".join(self.printed))
+
+    def test_a_later_commit_of_main_counts_and_one_without_the_push_does_not(self):
+        # A deploy checks out main, which a data commit may have moved past the push.
+        self.sites = {self.MAIN: [(0, self.LATER)], self.MIRROR: [(0, self.LATER)]}
+        for status in ("ahead", "identical"):
+            with self.subTest(status=status):
+                self.calls, self.compared[self.LATER] = [], status
+                self.assertEqual(self.wait(), "deployed")
+                self.assertEqual(self.calls, [f"repos/pro-map/CT-Atlas/compare/{self.PUSHED}...{self.LATER}"])
+                self.assertIn("ct-atlas.com serves 29ea084 (contains the push)", self.printed[-1])
+        for status in ("behind", "diverged"):
+            with self.subTest(status=status):
+                self.now, self.compared[self.LATER] = 0, status
+                self.assertEqual(self.wait(), "late")
+                self.assertIn("ct-atlas.com serves 29ea084 (without the push)", self.printed[-1])
+
+    def test_a_push_that_started_no_ui_deploy_waits_only_the_grace(self):
+        # A change to the report Worker or to live-smoke.yml alone publishes no map.
+        self.deploy, self.sites = [(0, None)], {self.MAIN: [(0, self.BEFORE)], self.MIRROR: [(0, self.BEFORE)]}
+        self.assertEqual(self.wait(), "no deploy")
+        self.assertEqual(self.pauses, [30] * 4)
+        self.assertEqual(sum(self.pauses), audit.PUSH_DEPLOY_GRACE)
+        self.assertIn("the push has no UI deploy run yet.", self.printed[0])
+        self.assertEqual(self.printed[-1], "The push 9019586 started no UI deploy, so it published no map: "
+                                           "the live check reads the map as served.")
+        self.assertNotIn("::", "\n".join(self.printed))
+
+    def test_a_deploy_run_listed_just_before_the_grace_ends_is_waited_for(self):
+        self.deploy = [(0, None), (100, self.ui_run("queued")), (200, self.ui_run("completed", "success"))]
+        self.sites = {self.MAIN: [(0, self.BEFORE), (230, self.PUSHED)], self.MIRROR: [(0, self.BEFORE), (330, self.PUSHED)]}
+        self.assertEqual(self.wait(), "deployed")
+        self.assertEqual(self.now, 330)
+        # Once the run is over, it is not asked again.
+        self.assertEqual(self.calls.count(self.RUNS), 8)
+
+    def test_a_failed_deploy_ends_the_wait_with_a_warning_and_never_fails_the_run(self):
+        for conclusion in ("failure", "cancelled", "timed_out"):
+            with self.subTest(conclusion=conclusion):
+                self.now = 0
+                self.deploy = [(0, self.ui_run("in_progress")), (113, self.ui_run("completed", conclusion))]
+                self.sites = {self.MAIN: [(0, self.BEFORE)], self.MIRROR: [(0, self.BEFORE), (38, self.PUSHED)]}
+                self.assertEqual(self.wait(), "deploy failed")
+                self.assertEqual(self.now, 120)
+                self.assertEqual(self.printed[-1], "::warning title=Map of this push not checked::The UI deploy of "
+                                 f"9019586 (run 46593614536) ended with {conclusion}; the live check reads the map as served.")
+        # A deploy that failed after publishing, in its check, still published the map.
+        self.now, self.deploy = 0, [(0, self.ui_run("completed", "failure"))]
+        self.sites = {self.MAIN: [(0, self.PUSHED)], self.MIRROR: [(0, self.PUSHED)]}
+        self.assertEqual(self.wait(), "deployed")
+
+    def test_a_deploy_queued_behind_the_map_lock_is_given_up_after_30_minutes(self):
+        # A map run holds ct-map-update-main for up to 150 minutes.
+        self.deploy, self.sites = [(0, self.ui_run("pending"))], {self.MAIN: [(0, self.BEFORE)], self.MIRROR: [(0, self.BEFORE)]}
+        self.assertEqual(self.wait(), "late")
+        self.assertEqual(sum(self.pauses), audit.PUSH_WAIT)
+        self.assertEqual(self.printed[-1], "::warning title=Map of this push not checked::After 30 minutes ct-atlas.com "
+                         "serves f0c1840 (without the push), ct-atlas-mirror.fairpeace.workers.dev serves f0c1840 "
+                         "(without the push), and the push's UI deploy, run 46593614536, is pending. "
+                         "The live check reads the map as served.")
+        self.assertEqual(sum("::" in line for line in self.printed), 1)
+
+    def test_an_api_that_does_not_answer_never_fails_the_wait(self):
+        self.answering = False
+        # The pushed commit itself needs no comparison.
+        self.assertEqual(self.wait(), "deployed")
+        self.assertIn("ct-atlas.com serves f0c1840 (not compared)", self.printed[0])
+        self.assertIn("GitHub did not list the push's UI deploy runs", self.printed[0])
+        self.now, self.pauses = 0, []
+        self.sites = {self.MAIN: [(0, self.BEFORE)], self.MIRROR: [(0, self.BEFORE)]}
+        self.assertEqual(self.wait(), "late")
+        self.assertEqual(sum(self.pauses), audit.PUSH_WAIT)
+        self.assertTrue(self.printed[-1].startswith("::warning title=Map of this push not checked::"))
+        self.assertNotIn("502", "\n".join(self.printed))
+
+    def test_a_site_without_a_readable_manifest_is_waited_for(self):
+        self.sites[self.MIRROR] = [(0, None), (150, self.PUSHED)]
+        self.assertEqual(self.wait(), "deployed")
+        self.assertEqual(self.now, 150)
+        self.assertIn("ct-atlas-mirror.fairpeace.workers.dev serves no readable manifest", self.printed[0])
+
+    def test_nothing_is_awaited_without_a_pushed_revision_or_a_repository(self):
+        for revision, repository in (("", self.REPOSITORY), ("HEAD", self.REPOSITORY), (self.PUSHED, "")):
+            with self.subTest(revision=revision, repository=repository), \
+                    contextlib.redirect_stdout(io.StringIO()) as printed:
+                self.assertEqual(audit.wait_for_push(self.MAIN, self.MIRROR, revision, repository,
+                                                     api=self.api, sleep=self.sleep), "unknown")
+                self.assertIn("::warning title=Map of this push not checked::", printed.getvalue())
+        self.assertEqual((self.calls, self.pauses), ([], []))
+        for urls in (("http://ct-atlas.com", self.MIRROR), (self.MAIN, "")):
+            with self.subTest(urls=urls), self.assertRaises(ValueError):
+                audit.wait_for_push(*urls, self.PUSHED, self.REPOSITORY, api=self.api, sleep=self.sleep)
+
+    def test_the_sites_are_read_at_the_urls_users_fetch(self):
+        # As the live check reads them, through the CDN cache: the wait ends when the
+        # check can see the new manifest, not merely when the deploy is done.
+        requests = []
+        def opened(request, timeout):
+            requests.append(request)
+            return io.BytesIO(json.dumps({"source_revision": self.PUSHED}).encode())
+        with patch.object(audit.urllib.request, "urlopen", side_effect=opened):
+            self.assertEqual(audit.live_revision("https://ct-atlas.com/"), self.PUSHED)
+        self.assertEqual([request.full_url for request in requests], ["https://ct-atlas.com/publication-manifest.json"])
+        for body in (b"{}", b"[]", b"not json", json.dumps({"source_revision": "HEAD"}).encode(),
+                     json.dumps({"source_revision": self.PUSHED.upper()}).encode()):
+            with self.subTest(body=body), patch.object(audit.urllib.request, "urlopen", return_value=io.BytesIO(body)):
+                self.assertIsNone(audit.live_revision(self.MAIN))
+        with patch.object(audit.urllib.request, "urlopen", side_effect=OSError("offline")):
+            self.assertIsNone(audit.live_revision(self.MAIN))
+
+    def test_the_api_gets_the_job_token_in_a_header_only(self):
+        requests = []
+        def opened(request, timeout):
+            requests.append(request)
+            return io.BytesIO(b'{"status": "ahead"}')
+        with patch.object(audit.urllib.request, "urlopen", side_effect=opened):
+            with patch.dict(os.environ, {"GH_TOKEN": "job-token", "GITHUB_API_URL": "https://api.github.com"}):
+                self.assertEqual(audit.github_api(f"repos/pro-map/CT-Atlas/compare/{self.PUSHED}...{self.LATER}"),
+                                 {"status": "ahead"})
+            # A try from a laptop asks the public API with no token.
+            with patch.dict(os.environ, {"GH_TOKEN": ""}):
+                audit.github_api(self.RUNS)
+        self.assertEqual(requests[0].full_url,
+                         f"https://api.github.com/repos/pro-map/CT-Atlas/compare/{self.PUSHED}...{self.LATER}")
+        self.assertEqual(requests[0].get_header("Authorization"), "Bearer job-token")
+        self.assertNotIn("job-token", requests[0].full_url)
+        self.assertIsNone(requests[1].get_header("Authorization"))
+
+    def test_the_mode_waits_for_the_revision_given_in_the_runs_repository(self):
+        argv = ["daily_publication_audit.py", "wait-for-push", "--revision", self.PUSHED,
+                "--url", self.MAIN, "--mirror-url", self.MIRROR]
+        with patch.object(sys, "argv", argv), patch.dict(os.environ, {"GITHUB_REPOSITORY": self.REPOSITORY}), \
+                patch.object(audit, "wait_for_push") as waited:
+            audit.main()
+        waited.assert_called_once_with(self.MAIN, self.MIRROR, self.PUSHED, self.REPOSITORY)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -17,7 +17,7 @@ The sync also passes the map's events (map_stories) and the kinds it no longer
 keeps (drop_kinds):
 
 - on_map: a row repeating an event of the map is removed -- the event is the
-  story's record. When the event ages out of the map's 180 days, the collector
+  story's record. When the event ages out of the map's retention, the collector
   archives it (removed-events-aged-out-*.json) and the sync files it as an
   archived incident, so the story is never lost;
 - other_outlet_report: other outlets' reports on a map incident
