@@ -12,7 +12,7 @@ out of the map is archived then, as an archived incident.
 
 Sources (earlier ones win when two share a URL):
   removed_event      events archived by tools/cleanup_existing_events.py,
-                     map events that aged out of the 180-day retention
+                     map events that aged out of the map's retention
                      (archive/removed-events-aged-out-YYYYMM.json, written by
                      the collector's prune_old step), and former map events
                      recovered from events.json's git history by
@@ -176,7 +176,7 @@ def former_event_verdict(event, threshold, aged_out=False, incidents=None, alias
         (below the threshold, or out of scope once translated), so it is
         reporting outside the map's scope, or noise at score 0;
       - a fresh archive review (pending_review) is filed by review_verdict;
-      - an event that aged out of the 180-day map, or was recovered from the
+      - an event that aged out of the map's retention, or was recovered from the
         map's history, was a CT incident on the map: an archived incident;
       - anything else keeps the old filing (removed_event)."""
     reason = str(event.get("_cleanup_reason") or "")
