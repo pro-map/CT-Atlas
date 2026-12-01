@@ -32,8 +32,8 @@ import {
 
 const DATABASE_QUERY_VERSION = "database-query-v7-late-additions";
 // 8,000 was reached in November 2026 and cut the oldest rows from global lists and
-// their exports. The database grows 125 events a day and levels off near 22,000 at
-// 180 days' retention, so this holds all of it plus every background row below; the
+// their exports. The database grows about 138 events a day and levels off near 16,600
+// at 120 days' retention, so this holds all of it plus every background row below; the
 // cap only guards against a runaway response.
 const MAX_DATABASE_RESULTS = 32000;
 const MAX_BACKGROUND_RESULTS = 8000;

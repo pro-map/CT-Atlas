@@ -219,7 +219,7 @@ BACKGROUND CONTEXT RULES:
   never establishes a map gap or enters incident counts.
   archived_incident = a CT incident report that passed the map's own
   selection but is not one of priority_events (e.g. older than the map's
-  180-day window, or found later by the archive enrichment; incident_note
+  120-day window, or found later by the archive enrichment; incident_note
   says what it reports): cite it as that outlet's reporting ("X reported
   ... [C05]"). When covers_source_id names a record, it is one more report
   of that same incident: corroboration of it, never a second incident.
@@ -454,7 +454,7 @@ function matchesGroup(event, group) {
 // Event ids are NOT unique: until October 2026 the collector derived them from
 // a Latin-only normalised title plus the date, so every non-Latin headline of a
 // day shared one id (dozens of events). New events get unique ids, but the old
-// ones keep theirs until the 180-day retention drops them (spring 2027).
+// ones keep theirs until the 120-day retention drops them (by the end of January 2027).
 // Anything that joins two copies of the same event (map <-> Database list,
 // external article <-> database evidence) must use this key instead; the map
 // page builds the identical key (eventMatchKey).
@@ -906,7 +906,7 @@ function citationMetrics(analysis, validIds) {
 
 // Search queries went from about 300 to 1,132 between 5 and 15 Oct 2026, so a
 // period reaching back before the expansion rises against today for that reason
-// alone. The 180-day retention clears this by itself in April 2027.
+// alone. The 120-day retention clears this by itself in February 2027.
 const COVERAGE_EXPANDED_AT = Date.parse("2026-10-13T00:00:00Z");
 const COVERAGE_NOTE = "This period includes records from before collection expanded on 13 Oct 2026, when the map ran about a quarter of today's search queries. Its counts are not comparable with later periods.";
 

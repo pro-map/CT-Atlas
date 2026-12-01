@@ -1,4 +1,4 @@
-"""Map events that age out of the 180-day retention leave the map, not CT
+"""Map events that age out of the 120-day retention leave the map, not CT
 Atlas: prune_old hands them over, and the collector keeps them in a monthly
 archive file the background-archive sync reads."""
 import importlib.util

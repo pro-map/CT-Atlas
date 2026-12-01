@@ -786,7 +786,7 @@ EVIDENCE RULES -- every sentence shows where it comes from:
   (e.g. interstate diplomacy, state military action) -- valid context, but not
   proof of a terrorist incident;
   "archived_incident" is an incident report that passed CT Atlas's own map
-  selection but is not on the live map (older than its 180-day window, or found
+  selection but is not on the live map (older than its 120-day window, or found
   later by the archive enrichment) -- cite it as that outlet's reporting of the
   incident, like any external article; when it describes the same incident as
   a database record, it corroborates that record and is not a second incident.
@@ -2205,7 +2205,7 @@ export async function handleDeepSearch(request, env, ctx) {
   // "relative" window (e.g. "last 30 days") never drifts meaningfully stale.
   // The Database panel's place / category / group scope the CT Atlas events
   // used as primary evidence; the period still comes from the question, so
-  // external search can reach further back than the database's 180 days.
+  // external search can reach further back than the database's 120 days.
   const filters = parseDatabaseFilters({ ...body, period_days: null });
   const scope = databaseFiltersLabel(filters);
   // Raw filter values, not the display label (which folds REGION:X and X).

@@ -2,7 +2,7 @@ name: Consolidate duplicate incidents
 # cloudflare-worker/schedule-dispatcher.js recognises a started slot by this title.
 run-name: ${{ inputs.slot && format('Slot {0}', inputs.slot) || github.workflow }}
 
-# Retroactive pass over the 180-day database (tools/consolidate_incidents.py):
+# Retroactive pass over the 120-day database (tools/consolidate_incidents.py):
 # Gemini groups incident ids that are the same real-world incident, duplicate
 # records are folded. Progress lives in incident_consolidation_state.json, so
 # each run continues the backlog; once it is drained a scheduled run only

@@ -2,7 +2,7 @@
 """Retroactive incident consolidation of events.json: merge incident ids that
 describe the same real-world incident, then fold duplicate records of the
 same development. Uses collector.consolidate_incidents, the same pass the
-daily collector runs, with a larger Gemini budget so the 180-day backlog
+daily collector runs, with a larger Gemini budget so the 120-day backlog
 drains over a few runs. Progress is kept in incident_consolidation_state.json,
 so re-running continues where the last run stopped.
 
