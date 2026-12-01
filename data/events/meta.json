@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "182de7395d2b08e42f2b3297a56300da275e0a3bf65a41c870b3efd5b99a1b9f",
+  "events_sha256": "5c3685b7dbc39b3bb5914c1e3b359e57a0266b988f3c5aea081d1847c02b3b82",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,14 +41,14 @@
   ],
   "months": {
     "2026-12": {
-      "events": 6,
-      "bytes": 20441,
-      "sha256": "70693e2b029fd841ad2de1aeb800554aa8010c2f837b3527f3439d3e75d4a1c0"
+      "events": 45,
+      "bytes": 208593,
+      "sha256": "09bc273c4363860e917393388bee6967a751bbb3709c5881705a52156c885e12"
     },
     "2026-11": {
-      "events": 4107,
-      "bytes": 24850961,
-      "sha256": "8aa8e519d33ecec10d459bdc0695db11e57c0cba934547bb0035fa85d3ceb3b9"
+      "events": 4111,
+      "bytes": 24999867,
+      "sha256": "7ed417253560047e6ec041d2db4ec0b6eee20efcaeae8dc060ed6dc2b8b1558e"
     },
     "2026-10": {
       "events": 3616,
@@ -61,25 +61,15 @@
       "sha256": "1a22921e2963981b94015db72741925c4da02d614300059d36ad0326a0c81ef2"
     },
     "2026-08": {
-      "events": 340,
-      "bytes": 1549204,
-      "sha256": "55eaccc7df9591f111548bc486aafa135798b51e5b503c5a4740e965ab32b802"
-    },
-    "2026-07": {
-      "events": 253,
-      "bytes": 1067241,
-      "sha256": "36ad9da06f8b0c3122bafb7a1918ea7a2b743fc76ce135b1a1b4ff8b45b69616"
-    },
-    "2026-06": {
-      "events": 146,
-      "bytes": 570395,
-      "sha256": "8878d8d412ea428d7cc3f50836b4098d53f4ab2c54e8118478e1babe02470595"
+      "events": 310,
+      "bytes": 1421910,
+      "sha256": "9c6371a1108c817b8161d7ba17a2ad5a8d236cdea78d5bd7dd05a03d34634fc7"
     }
   },
   "metadata": {
     "project": "CT ATLAS Intelligence Map",
     "database_type": "Rolling CT situational awareness",
-    "retention_days": 180,
+    "retention_days": 120,
     "default_map_period": 7,
     "daily_lookback_days": 3,
     "language": "English display; multilingual source collection",
@@ -230,39 +220,39 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-01T05:18:50.592223+00:00",
-      "last_attempt_at": "2026-12-01T05:18:50.592223+00:00",
-      "published_at": "2026-12-01T05:53:48.593768+00:00",
+      "run_started_at": "2026-12-01T11:18:52.211940+00:00",
+      "last_attempt_at": "2026-12-01T11:18:52.211940+00:00",
+      "published_at": "2026-12-01T11:53:18.072729+00:00",
       "recent": {
-        "candidates": 3337,
-        "reviewed": 3337,
-        "cached": 2246,
-        "new_reviews": 1091,
+        "candidates": 3424,
+        "reviewed": 3424,
+        "cached": 2470,
+        "new_reviews": 954,
         "official_auto_accepted": 0,
-        "retained": 176,
-        "rejected": 3161,
+        "retained": 229,
+        "rejected": 3195,
         "pending": 0,
         "status": "complete",
-        "calls": 28,
-        "primary_calls": 28,
+        "calls": 24,
+        "primary_calls": 24,
         "overflow_calls": 0,
         "reasons": [],
-        "window_start": "2026-11-28T05:18:50.592223+00:00",
-        "window_end": "2026-12-01T05:18:50.592223+00:00"
+        "window_start": "2026-11-28T11:18:52.211940+00:00",
+        "window_end": "2026-12-01T11:18:52.211940+00:00"
       },
       "backlog": {
-        "candidates": 646,
-        "reviewed": 646,
-        "cached": 624,
-        "new_reviews": 22,
+        "candidates": 530,
+        "reviewed": 530,
+        "cached": 520,
+        "new_reviews": 10,
         "official_auto_accepted": 0,
         "retained": 0,
-        "rejected": 646,
+        "rejected": 530,
         "pending": 0,
         "status": "complete",
-        "calls": 1,
+        "calls": 2,
         "primary_calls": 1,
-        "overflow_calls": 0,
+        "overflow_calls": 1,
         "reasons": []
       },
       "maintenance": {
@@ -284,8 +274,8 @@
         "google": {
           "retry_waves": 0,
           "successful": 1220,
-          "empty_feeds": 519,
-          "throttled": 9,
+          "empty_feeds": 510,
+          "throttled": 10,
           "deduplicated_urls": 288
         },
         "gdelt": {},
@@ -297,9 +287,9 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 6255,
-        "retired": 482,
-        "cancelled_history": 480,
+        "expired": 6519,
+        "retired": 463,
+        "cancelled_history": 367,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -312,62 +302,65 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 29,
-          "used_today": 81
+          "used_this_run": 25,
+          "used_today": 25
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 0,
-          "used_today": 2
+          "used_this_run": 1,
+          "used_today": 1
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 1,
+        "historical_calls_used": 2,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 9529,
-        "unlocated": 438,
-        "completed_unlocated": 438,
+        "located": 9153,
+        "unlocated": 428,
+        "completed_unlocated": 428,
         "outcome": "success",
-        "processed_this_run": 40,
-        "review_required": 296
+        "processed_this_run": 43,
+        "review_required": 294
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-11-30T15:28:29.472447+00:00",
+          "last_attempt_at": "2026-12-01T09:28:24.612040+00:00",
           "status": "partial",
-          "reviewed": 80,
-          "pending": 494,
-          "candidates": 574,
-          "recent_pending": 71,
-          "backlog_pending": 423,
+          "reviewed": 40,
+          "pending": 500,
+          "candidates": 540,
+          "recent_pending": 150,
+          "backlog_pending": 350,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 42,
-            "searched_queries": 42,
+            "attempted_queries": 30,
+            "searched_queries": 30,
             "failed_queries": 0,
-            "pending_queries": 8,
+            "pending_queries": 20,
             "complete": false,
             "stop_code": "http_503"
           },
           "stop_code": "http_503"
         }
       ],
-      "finalized_at": "2026-12-01T05:54:45.368776+00:00",
+      "finalized_at": "2026-12-01T11:54:28.666027+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
+      "temporary_failures": {
+        "gemini-3.5-flash-lite:503": 1
+      },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 109,
+        "events_published_last_24h": 112,
         "events_published_median_14d": 143.0,
-        "new_reviews": 1091,
+        "new_reviews": 954,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -383,31 +376,39 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 01 Dec, 06:53 Paris: Recent intelligence highlights high-impact security developments, including an armed militant attack leaving 11 coal miners dead in Pakistan, a deadly militant ambush resulting in 13 soldier fatalities in Sanam, Niger, and coordinated counter-terrorism raids in Switzerland that led to six arrests and the closure of a mosque.",
+      "overview": "As of 01 Dec, 12:53 Paris: Recent counter-terrorism operations and violent attacks highlight significant security developments internationally. In Pakistan, a militant attack on coal miners killed 11 workers. In Germany, police temporarily closed the Trier Christmas market and arrested a suspect following a concrete threat. Meanwhile, Swiss authorities arrested six individuals and closed a northern mosque during counter-terrorism raids targeting suspected ISIS and Al-Qaeda activity.",
       "developments": [
         {
           "event_id": "276581a038fa3c52",
           "severity": "CRITICAL",
           "category": "Attacks",
           "headline": "Militant attack on coal miners in Pakistan kills 11",
-          "detail": "Gunmen launched a deadly attack targeting coal miners, resulting in the deaths of 11 workers.",
+          "detail": "Gunmen launched an attack targeting coal miners in Pakistan, resulting in the deaths of 11 workers.",
           "location": "Pakistan"
         },
         {
-          "event_id": "f33f829ee862225d",
+          "event_id": "d9193562e878c2c4",
           "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "At least 13 Niger soldiers killed in Sanam armed attack",
-          "detail": "At least 13 soldiers were killed in an armed attack by militants in Sanam, western Niger.",
-          "location": "Niger"
+          "category": "Counter Terrorism Action",
+          "headline": "Police close Christmas market in Trier due to concrete danger",
+          "detail": "German police closed the Trier Christmas market following indications of a possible threat situation.",
+          "location": "Germany, Trier"
         },
         {
           "event_id": "be90c6a6272aab10",
-          "severity": "HIGH",
+          "severity": "CRITICAL",
           "category": "Arrests",
           "headline": "Swiss Counter-Terrorism Operation: Six Arrests and Northern Mosque Closed",
           "detail": "Swiss authorities conducted an anti-terrorism operation leading to six arrests and the closure of a mosque in the north.",
           "location": "Switzerland, Schaffhausen"
+        },
+        {
+          "event_id": "3d07ea27ce8c6580",
+          "severity": "HIGH",
+          "category": "Maritime Piracy",
+          "headline": "Armed men hijack UAE-owned cargo ship off Somali coast",
+          "detail": "Armed individuals hijacked a UAE-owned cargo ship off the Somali coast, raising regional diplomatic tensions.",
+          "location": "Somalia"
         },
         {
           "event_id": "5f295f71df59837f",
@@ -416,14 +417,6 @@
           "headline": "Jakarta police seize pipe bombs and arrest suspects in counter-terrorism raid",
           "detail": "Polda Metro Jaya successfully seized five assembled pipe bombs and arrested four terrorism suspects during a counter-terrorism raid.",
           "location": "Indonesia, Jakarta"
-        },
-        {
-          "event_id": "d9193562e878c2c4",
-          "severity": "HIGH",
-          "category": "Counter Terrorism Action",
-          "headline": "Police close Christmas market in Trier due to concrete danger",
-          "detail": "German police closed the Trier Christmas market following indications of a possible threat situation.",
-          "location": "Germany, Trier"
         },
         {
           "event_id": "45b332b65605538d",
@@ -437,9 +430,9 @@
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-01T05:53:42.110286+00:00",
+      "generated_at": "2026-12-01T11:53:11.748906+00:00",
       "candidate_events": 80,
-      "top_hash": "90bf6b59eb844a4a43c05b32714cae26270ba2ca992f42e13d9e64fa8c982df3",
+      "top_hash": "f9f0c104983bf75a2e6619d6577339623bd27bbe42b17cc45c30bf66b6bab598",
       "top_event_count": 10,
       "reused": false
     },
@@ -717,10 +710,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 96,
-      "corroboration_hold_listed_outlet": 1,
-      "already_reviewed_articles": 1842,
-      "duplicate_input_articles": 6154
+      "corroboration_hold_same_minute_burst": 72,
+      "corroboration_hold_listed_outlet": 3,
+      "already_reviewed_articles": 1670,
+      "duplicate_input_articles": 5500
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -802,8 +795,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-01T05:53:48.593768+00:00",
-    "number_of_events": 9967,
+    "last_updated": "2026-12-01T11:53:18.072729+00:00",
+    "number_of_events": 9581,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -816,25 +809,25 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 9927,
-      "ai_processed_this_run": 40,
-      "ai_pending_at_start": 40,
-      "city": 3617,
-      "region": 3144,
-      "country_capital": 2768,
-      "unlocated": 438,
-      "mapped_total": 9529,
-      "high_confidence": 8622,
-      "medium_confidence": 973,
-      "low_confidence": 372,
+      "cached_events": 9538,
+      "ai_processed_this_run": 43,
+      "ai_pending_at_start": 43,
+      "city": 3476,
+      "region": 3019,
+      "country_capital": 2658,
+      "unlocated": 428,
+      "mapped_total": 9153,
+      "high_confidence": 8279,
+      "medium_confidence": 936,
+      "low_confidence": 366,
       "methods": {
-        "ai_region_coordinates": 3141,
-        "ai_country_capital": 2767,
-        "ai_city_geonames": 3466,
-        "unresolved_city_no_capital_fallback": 262,
-        "ai_unlocated": 137,
+        "ai_city_geonames": 3342,
+        "ai_region_coordinates": 3016,
+        "ai_country_capital": 2657,
+        "unresolved_city_no_capital_fallback": 260,
+        "ai_unlocated": 129,
         "source_name_geonames_correction": 26,
-        "ai_city_coordinates": 119,
+        "ai_city_coordinates": 102,
         "reviewed_unsupported_point_withdrawn": 18,
         "ai_unlocated_final": 20,
         "source_verified_region": 3,
