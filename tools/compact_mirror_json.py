@@ -22,9 +22,10 @@ SHARD_MANIFEST = "events-shards.json"
 SHARD_FORMAT = "ct-atlas-byte-shards-v1"
 # The routes tools/mirror-worker.mjs can stream from chunks (its DATASETS).
 CHUNKED_FILES = ("events.json", "events-lite.json", "events-map.json")
-# events.json is always chunked. These two cross the cap in late December 2026 (about
-# 22-27 Dec at 0.28-0.33 MB a day), and the run says so: a notice from 22 MiB, about
-# ten days ahead, then a warning when the mirror first streams them from chunks.
+# events.json is always chunked. events-lite.json crosses the cap in late December 2026
+# (about 22-27 Dec at 0.28-0.33 MB a day); at the 120-day retention events-map.json levels
+# off just under it and may cross it from about February-March 2027. The run says so: a
+# notice from 22 MiB, then a warning when the mirror first streams one from chunks.
 WATCHED_FILES = ("events-lite.json", "events-map.json")
 NEAR_CAP_BYTES = 22 * 1024 * 1024
 JSON_WHITESPACE = frozenset(b" \t\r\n")

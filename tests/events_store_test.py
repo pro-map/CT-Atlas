@@ -326,10 +326,16 @@ class StoreRepositoryTests(unittest.TestCase):
     def test_a_month_that_ages_out_is_deleted_in_store_mode(self):
         # The cut from 180 to 120 days deletes the store's first month files in
         # production: stage removes them, and check and build_ref read the store without them.
+        # The first prune removes about 4% of the records, under the 10% gate, so the map run
+        # stages it without ALLOW_SHRINK: ten more events keep this removal under the gate too.
         self.expand()
         self.contract()
-        self.repo.write(without(database(*SEED), "s1"))
-        self.stage(ALLOW_SHRINK="1")
+        november = [event(f"x{day}", f"2026-11-{day:02d}T08:00:00+00:00") for day in range(19, 9, -1)]
+        self.repo.write(database(*november, *SEED))
+        self.stage()
+        self.repo.commit("Ten more November events")
+        self.repo.write(without(database(*november, *SEED), "s1"))
+        self.stage()
         self.assertIn("data/events/2026-09.jsonl", self.repo.staged())
         self.assertFalse((self.repo.path / store.STORE / "2026-09.jsonl").exists())
         self.repo.commit("Age out September")

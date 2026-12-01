@@ -824,8 +824,9 @@ class PageWindowTests(unittest.TestCase):
         self.assertEqual(m.RECENT_DAYS, retention + 1)
 
     def test_the_live_smoke_test_checks_the_same_window(self):
-        # live-smoke.yml greps the deployed page after a merge; no pull request check runs
-        # it (tests/deploy-checks.test.cjs runs the UI deploy's own greps only).
+        # live-smoke.yml checks the deployed page after a merge. tests/runtime-smoke.test.cjs
+        # runs its inline Node script on index.html; no pull request check runs its bash greps
+        # (tests/deploy-checks.test.cjs runs the UI deploy's own greps only).
         smoke = (ROOT / '.github' / 'workflows' / 'live-smoke.yml').read_text(encoding='utf-8')
         self.assertEqual(set(re.findall(r'const MAP_RECENT_EVENT_DAYS = (\d+);', smoke)), {str(m.RECENT_DAYS)})
 

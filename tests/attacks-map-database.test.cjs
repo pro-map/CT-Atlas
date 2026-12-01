@@ -93,6 +93,10 @@ test('the map reads events-map.json when it is published',async()=>{
   const {data,source}=await runLoader({'events-map.json':mapFile});
   assert.equal(source,'events-map.json');
   assert.deepEqual(data,mapFile);
+  // Pages, the mirror and CDN copies can serve a file built for a longer window between a
+  // deploy and the next map run: it covers more than the page asks for, so it still serves.
+  const before=await runLoader({'events-map.json':{...mapFile,map:{recent_events_days:181}}});
+  assert.equal(before.source,'events-map.json','a file built before the cut (181 days) still serves the map');
 });
 
 test('without events-map.json the map filters events-lite.json with the same rule',async()=>{
