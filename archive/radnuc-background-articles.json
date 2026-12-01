@@ -3,8 +3,227 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-01T09:28:24.612040+00:00",
+ "updated_at": "2026-12-01T15:28:32.680415+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-4707068096dab003",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOSHJ0LU9SYTVRTHJaRUZvUDBoeW5aM3lLaFRHR25SRFBIRjhxZ2IyOGNzcUNyb2R5V2tCTHFGck15QWpqek9YYkttRWNaMW5vaGM1NWdYTkZYcXZPQ2h1T1RITS1ONTE0TFRHT1MwaXdtX3pUVV9yWXE3cnRhSC1aMEJlTF9PZjQyY1pWQW1Rdi13RGRoRTBGUEY3OHg3S3V6QTE2MWlDREdDRzNvWHFXdV9UNEhKc3JteFh2WmM0azBfNEwtelNUVzlEam1QY3h0Y0w1RDNiTERuQ0k2TVhBTGh2NFZCX0RjWEQydkhTNElKdFJjbHl4QUJMRWVEUGdmTk9TbE5KOFozOWRuZk11VHc1QnVUUWdxZ0oxR0dhTjNNWktxN1k2X3YxYmxFMU0?oc=5",
+   "title": "X-Energy Just Won the First Construction Permit of Its Kind in Nearly 60 Years",
+   "summary": "X-Energy has secured a construction permit for a new reactor design, marking the first such approval in nearly 60 years. This development represents a significant regulatory milestone for the company's reactor technology.",
+   "original_title": "X-Energy Just Won the First Construction Permit of Its Kind in Nearly 60 Years. Why Is the Stock Still 76% Below Its High?",
+   "original_language": "en",
+   "source": "The Globe and Mail",
+   "published": "2026-12-01T14:15:23+00:00",
+   "collected_at": "2026-12-01T15:28:32.680415+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report highlights a significant regulatory and licensing milestone for a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-3e5095c108910bee",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02OHdVeWMwY0R6Nl9NZnlGd3hLSVh4QzdPd19yZlFlZXQzMjFtNGJ2cnZOUHV4RHYyS3dsZ1BrbGZ5bWVHUXlkRWxrd0xXMGZMLS1rZ1drYw?oc=5",
+   "title": "The Secretariat of the Nuclear Regulation Authority assesses violations at Hamaoka Nuclear Power Station as the most serious level.",
+   "summary": "The Japanese Nuclear Regulation Authority has categorized recent regulatory violations at the Hamaoka plant as reaching the highest severity rating. The assessment reflects ongoing oversight and enforcement processes regarding facility compliance.",
+   "original_title": "规制委事务局评估滨冈核电站违规属于最严重等级",
+   "original_language": "zh",
+   "source": "共同网",
+   "published": "2026-12-01T13:37:00+00:00",
+   "collected_at": "2026-12-01T15:28:32.680415+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a formal regulatory assessment regarding a civilian nuclear power facility."
+  },
+  {
+   "id": "radnuc-background-e6508c32a1071f15",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa0U5N1pKMTN3ZnRDVUNfakhpbnFUb1FUdlBtd3hCZmI3Z1E0ZnlNVW1BMnlSd0JsN2ZJZW9xaUtzeURVS0s5TjNFdnp5Sm9kMmVRNmoxU0t6cmpZTDhjN0dGTzdYOEI1TWpld3lhUXk3SmZ0c1NvLUt1eENhUzFsZlBFQ3k2VW1rZWhhUXc1TmdhVFpsTnA3ZDlyQkFPRzIyT0JDN1ZjWHNvQnFta0hPNkEyOXB1d201TVp4QVI0RlBCQQ?oc=5",
+   "title": "Nano Nuclear to begin reactor fuel testing in Netherlands in 2027",
+   "summary": "Nano Nuclear has announced plans to commence reactor fuel testing in the Netherlands starting in 2027. The project is part of the company's ongoing fuel development efforts.",
+   "original_title": "Nano Nuclear to begin reactor fuel testing in Netherlands in 2027",
+   "original_language": "en",
+   "source": "StreetInsider",
+   "published": "2026-12-01T11:49:26+00:00",
+   "collected_at": "2026-12-01T15:28:32.680415+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report details progress in the fuel supply chain phase for a civilian nuclear project."
+  },
+  {
+   "id": "radnuc-background-560d68ab162460f6",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPblY0bEduX2l5TkZpMEtiQk5tOFVTbUhFc0o4WEJlS1JpamV2XzFray1yaVd1UUFTZnZDTTZpZkNYcFZUWGRwYVhxdWhJbHQ0UmNUWmIxSEk4QzN3SjdieVUzWENiTHhSNHhCazRpS2ZCcUxWOGVhN0J1OEFzVG02OEpCTGdTMXlBakZfUFF4bmxRS3BqU3pzSVZUcXl5YTBGcXgzY3RYaDdxTWlYLU9IbGo0TGYxQ3BlWUZmM2V2ak9LYVQtU2FDV0tZSElWQmk3a1Zad1dhQVMxeEx5b0V2TEJ0dDUzNUNabnlIMkNGVWlRc284Skx2SDJHNERvWXBsbHBoeFpFV0J4dE9EZUxBMTJwak1HcXpDbHJQT05wa1ZxeTU2SGt4SzFyUUdpS05LQ1dBTmlnakp3Rk1hUi16S2poR2FIN09BVWdjVWpzck9vZERxZUhPZ1dLaXBDVjFsYWlSS0xGWXJYRFdu?oc=5",
+   "title": "NANO Nuclear Advances KRONOS MMR™ campaign planned for fuel",
+   "summary": "NANO Nuclear is advancing its KRONOS micro-modular reactor (MMR) project, with specific campaigns scheduled for fuel testing and development. These activities support the advancement of the company's modular reactor technology.",
+   "original_title": "NANO Nuclear Advances KRONOS MMR™ campaign planned for fuel",
+   "original_language": "en",
+   "source": "GlobeNewswire",
+   "published": "2026-12-01T11:46:00+00:00",
+   "collected_at": "2026-12-01T15:28:32.680415+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a supply chain development related to civilian nuclear reactor fuel."
+  },
+  {
+   "id": "radnuc-background-755f89c96fa803f8",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pYjMxa1hISlNsYnRQU1h4cVNtMXd2RW5CYVEyS0ZEUTNNMnY1X0RIUWJUNjVKUmdvM2lyZUp5UVA2SjdlOVRtcGdZU0JzNWEyTHFmTUlZZWE?oc=5",
+   "title": "US Nuclear Regulatory Commission approves license for laser uranium enrichment plant to rebuild nuclear fuel supply.",
+   "summary": "The U.S. Nuclear Regulatory Commission has granted a license for a laser-based uranium enrichment facility. The project aims to bolster domestic nuclear fuel supply chains.",
+   "original_title": "美國核能監管委員會批准鐳射濃縮鈾工廠許可證以重建核燃料供應",
+   "original_language": "zh-Hant",
+   "source": "Techritual",
+   "published": "2026-12-01T10:51:59+00:00",
+   "collected_at": "2026-12-01T15:28:32.680415+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Regulatory approval and supply chain development for a civilian nuclear fuel cycle facility."
+  },
+  {
+   "id": "radnuc-background-3b0db1894ab23042",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnpBOXd5RXpWNGVoVlA4ak8wX19GV2xER2I1OVhvNklQVUJrX3IwSWlET2NqUWlxWlNkV3NXdUxKaUl5bGNDLVkweUhLUUxVMXVPZ2ZwamU0dlV6dElNa3ZHLTM3bFNMV1pDWkNoUmlYb19hbEQteE9qN0ItOG1CdDZqRUg2SDB1MWlFRA?oc=5",
+   "title": "NVIDIA makes three major moves; partners with SpaceX for space AI computing, tools cover model risk and nuclear fusion simulation.",
+   "summary": "NVIDIA is deploying new AI tools capable of performing nuclear fusion simulations. This development highlights the use of AI in advanced nuclear energy research.",
+   "original_title": "英伟达三连重磅！联手SpaceX布局太空AI算力，工具覆盖模型风险、核聚变仿真",
+   "original_language": "zh",
+   "source": "Sohu",
+   "published": "2026-12-01T10:11:00+00:00",
+   "collected_at": "2026-12-01T15:28:32.680415+00:00",
+   "background_topics": [
+    "science_and_technology",
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Application of AI in nuclear fusion simulation research."
+  },
+  {
+   "id": "radnuc-background-e25f35fa9d590770",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnlCdEd1blBmRkdyOTNiR2NlN1NQSERpanllUnZGd1BuWW1GQzJxcGYwZlRkX2xOTHpxWFQzanNxYUNkaWc0Z19HNjFIODBfRmlmSmp6T2VnZ3p4aEtKNkJRaUdlMGhJeExGX2paX0JlRjJYOU9hWWRKRXNyU25BbTF2cUYyUjBUZkhoRjlmd1Uzall4c2doZUk0Y1RwdHVaMDhaWF9zX3paZUFJV3RZaGtiQThBc3o0VXM5Z0ZJWQ?oc=5",
+   "title": "Micro-nuclear reactors accelerate deployment; NANO Nuclear targets construction start in late 2027.",
+   "summary": "NANO Nuclear has announced plans to begin construction of micro-nuclear reactors in the second half of 2027. This marks a development in the deployment of small modular reactor technology.",
+   "original_title": "微型核反應爐加速落地，NANO Nuclear 目標 2027 年下半年動工",
+   "original_language": "zh-Hant",
+   "source": "TechNews 科技新報",
+   "published": "2026-12-01T09:16:54+00:00",
+   "collected_at": "2026-12-01T15:28:32.680415+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Development in civilian nuclear facility construction and supply chain."
+  },
   {
    "id": "radnuc-background-f2a98246287c82a3",
    "kind": "radnuc_background",
@@ -161,6 +380,37 @@
    "ai_relevance_reason": "RadNuc background only: The article details a development in a civilian nuclear research facility project."
   },
   {
+   "id": "radnuc-background-02e4896f29a9443b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fRnZKeUdyTmdtYzV1QjdIcjM1RnQ0eEN6YzcxRkVtRVp6dXJrcF9ZVWxaaF9GRHRJd1dBME4yRnVrTDc5d2l3dU9mMTFBNENKdVE?oc=5",
+   "title": "Czech Temelin Nuclear Power Plant Unit 1 switches to Westinghouse fuel",
+   "summary": "Unit 1 of the Temelin nuclear power plant in the Czech Republic has transitioned to using nuclear fuel supplied by Westinghouse. This update reflects a change in the facility's fuel supply chain.",
+   "original_title": "捷克特梅林核电站一号机组换装西屋燃料",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-01T08:12:00+00:00",
+   "collected_at": "2026-12-01T15:28:32.680415+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant industry supply chain development."
+  },
+  {
    "id": "radnuc-background-97c6e7b78bc89fc2",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -224,6 +474,37 @@
    "ai_relevance_reason": "RadNuc background only: Covers technological and industrial development in the nuclear industry."
   },
   {
+   "id": "radnuc-background-282141096d06cd5d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOU1ZiT2pPMmZPcDBILS01enJJWFl1dnl5eTNUVWdnQmJyYk5iVDRkbzYyNjZhWi1IWWNIYTQ4V3YwVm1TOWJBejZUa3Q4dHJDcUFuTzAxQUZVRFRxVVNCcnpuekFBelFiRkVROTFCZkxROHFVbmh1OS1UOTBqUEJITUtUYmlFbk5KVVVUZlYzYU1Ddm9KRWxUbW5NYnhPMmVpaHFDZk5NYkJ4b0FDY0s3ZTNHWFN4SnBJVW5zR1pXek5LcVUxSkkxREp0elhPWm1xa3doWVhRQ0wycUM5NDJVMlp3NzExd1VTN1dETTlvVjhqbEVzYnBGWVpJc0tzdjB2U2VzRnpMSHQ2cmNqRHloOHNYTloweGd5RGY3amZrOG9WU3VYWVV2RXZIcjNRa3RCUl8wNXkwMlhmUUhNSGJwc19FbU42bWxFb0FjUDVMZWw0ZzUxck44RA?oc=5",
+   "title": "World's largest uranium producer meets with US Ambassador to discuss civilian nuclear cooperation",
+   "summary": "The world's largest uranium producer held a meeting with the US Ambassador to discuss cooperation in the civilian nuclear energy sector. This constitutes a high-level industry engagement.",
+   "original_title": "全球最大鈾商會晤美大使 共商民用核能合作",
+   "original_language": "zh-Hant",
+   "source": "商傳媒",
+   "published": "2026-12-01T07:31:05+00:00",
+   "collected_at": "2026-12-01T15:28:32.680415+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant industry meeting regarding civil nuclear cooperation."
+  },
+  {
    "id": "radnuc-background-42e49f066cbbe239",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -253,6 +534,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Relates to public outreach and safety awareness regarding the nuclear industry."
+  },
+  {
+   "id": "radnuc-background-d89c65278224703e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TYllaMm9aNWd2RzYtRlFOc2J5Z2dpUHhLM3owdEt4R2VOTmw3SEpzdWdXLW0ySGlIc0lxdUdhRjRGYnN0V1NTanJzX0EyZWcwaEdjOVZXYy1uOHdENUE?oc=5",
+   "title": "Bailong Nuclear Power Plant Road Project in Fangchenggang City, Guangxi, Completes Box Girder Hoisting for Bailong Middle Bridge",
+   "summary": "Construction crews have completed the box girder hoisting for the Bailong Middle Bridge, part of a road expansion project serving the Bailong Nuclear Power Plant in Fangchenggang, Guangxi. The infrastructure improvement is intended to support the facility's site development.",
+   "original_title": "广西防城港市白龙核电环岛西路改扩建三段项目白龙中桥箱梁吊装完成",
+   "original_language": "zh",
+   "source": "国际电力网",
+   "published": "2026-12-01T06:57:15+00:00",
+   "collected_at": "2026-12-01T15:28:32.680415+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report describes infrastructure development directly linked to the construction of a civilian nuclear power facility."
   },
   {
    "id": "radnuc-background-f2a17ac2694bd927",

@@ -5083,27 +5083,47 @@
   "b93c053f23c397eb": "2026-12-01T09:28:24.612040+00:00",
   "b6c21043e5c4ef9a": "2026-12-01T09:28:24.612040+00:00",
   "6de3b0c992883263": "2026-12-01T09:28:24.612040+00:00",
-  "c515d46c843dfe0e": "2026-12-01T09:28:24.612040+00:00"
+  "c515d46c843dfe0e": "2026-12-01T09:28:24.612040+00:00",
+  "c97d67d45aaa8ca9": "2026-12-01T15:28:32.680415+00:00",
+  "78d9d4fb395400e3": "2026-12-01T15:28:32.680415+00:00",
+  "191e3debeb10e386": "2026-12-01T15:28:32.680415+00:00",
+  "3c26b400ee9ccdcb": "2026-12-01T15:28:32.680415+00:00",
+  "80b6ce01d1eedae0": "2026-12-01T15:28:32.680415+00:00",
+  "3c4ae55203875998": "2026-12-01T15:28:32.680415+00:00",
+  "21d63416150e73ff": "2026-12-01T15:28:32.680415+00:00",
+  "3537d073d90f3e49": "2026-12-01T15:28:32.680415+00:00",
+  "e1fe7e190ca13770": "2026-12-01T15:28:32.680415+00:00",
+  "30d97ee47f9bf778": "2026-12-01T15:28:32.680415+00:00",
+  "75fdd06ba3088c3d": "2026-12-01T15:28:32.680415+00:00",
+  "44dc31a5a37fd7b6": "2026-12-01T15:28:32.680415+00:00",
+  "f51110354d68be57": "2026-12-01T15:28:32.680415+00:00",
+  "e00b43c437ccf4d3": "2026-12-01T15:28:32.680415+00:00",
+  "dee3578eac3c38f8": "2026-12-01T15:28:32.680415+00:00",
+  "6e6335f7f0fd3277": "2026-12-01T15:28:32.680415+00:00",
+  "d245b5510924282c": "2026-12-01T15:28:32.680415+00:00",
+  "fc2a1253a7216de4": "2026-12-01T15:28:32.680415+00:00",
+  "dd6a0bedf4c06ab4": "2026-12-01T15:28:32.680415+00:00",
+  "08118be7aedc3ed7": "2026-12-01T15:28:32.680415+00:00"
  },
  "pending": [
   {
-   "id": "eadcf92182a4444c",
+   "id": "5a9065da66069f8c",
    "category": "Radiological/Nuclear",
    "categories": [
     "Radiological/Nuclear"
    ],
-   "title": "Nvidia mengumumkan pembatasan baru bagi pelanggan yang membeli chip dari luar negeri.",
-   "summary": "Nvidia mengumumkan pembatasan baru bagi pelanggan yang membeli chip dari luar negeri. Vietnam.vn",
-   "original_title": "Nvidia mengumumkan pembatasan baru bagi pelanggan yang membeli chip dari luar negeri.",
-   "original_summary": "Nvidia mengumumkan pembatasan baru bagi pelanggan yang membeli chip dari luar negeri. Vietnam.vn",
-   "original_language": "id",
-   "collection_language": "id",
-   "collection_language_name": "Indonesian",
-   "collection_locale": "ID:id",
-   "published": "2026-12-01T07:39:37+00:00",
-   "source": "Vietnam.vn",
+   "title": "自由開講》公投過關後：核安、核廢與成本，誰來負責？",
+   "summary": "自由開講》公投過關後：核安、核廢與成本，誰來負責？ 自由評論網",
+   "original_title": "自由開講》公投過關後：核安、核廢與成本，誰來負責？",
+   "original_summary": "自由開講》公投過關後：核安、核廢與成本，誰來負責？ 自由評論網",
+   "original_language": "zh-Hant",
+   "collection_language": "zh-Hant",
+   "collection_language_name": "Chinese (Traditional)",
+   "collection_locale": "TW:zh-Hant",
+   "published": "2026-12-01T07:30:00+00:00",
+   "source": "自由評論網",
    "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVk2aDFCUTNTUWtaYXpnZHJxY3BzeWlRQnNjUWNjNHctcHd4aGVVbndWS2FkSEp4cDBsVEFXaUpNemJ0RzdJV0p4M2luNHZVTlYzSElKSUNBMmZOZHFRMjFHclBXOHk1bFVVR0R4MGw4WGJPWTJTSkNXc0o2LWprUU5iTzNUYi1rOWdLU0FTcTJWWUhWUEVuVXNNSQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZREstR1pqWWRyNDhQZVFuSW15X1k0VktsSU5zc1FMdVp4MnB3eEJ6X2F1c1dmcE15VHB3WWs3VWVMLUFBOHV4MGdjakZwR1pDNDd2Mk9vRFNueGRZR1o5LWFR0gFnQVVfeXFMTm03b1o2MlJBSVptOTNYQzAtNzhnQlB3X0hmOTR3RTZtSTRoRWlCTTZKaUlGZDA4Rk5CSjdVaUxwRWNnV1oxWUJqWnlWTkpPbk45WEkyZFF0MzBfaGg1OWtyT0VpbUVUNA?oc=5",
    "collector": "Google News RSS",
    "country": null,
    "country_code": null,
@@ -5115,9 +5135,9 @@
    "location_confidence": "low",
    "acquisition_channel": "archive_enrichment",
    "source_article_fingerprints": [
-    "4c27046a96f874fcfb7fbe6ae75518cd27b1476b4920297e2233eac259db3742"
+    "e3d27b3db6447cedc679e3d1a4ab423570515602bfbd89d642ae834e769968dd"
    ],
-   "background_query_language": "id"
+   "background_query_language": "zh-Hant"
   },
   {
    "id": "083bbdd9f068d28d",
@@ -5151,6 +5171,72 @@
     "ee8a327a8069926678ffc676bafa7765ef9f3a35ff5039936575ec06a15fd2bc"
    ],
    "background_query_language": "id"
+  },
+  {
+   "id": "755f933422e0bdae",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "【浙江】加快建设通江达海水运网",
+   "summary": "【浙江】加快建设通江达海水运网 中国交通新闻网",
+   "original_title": "【浙江】加快建设通江达海水运网",
+   "original_summary": "【浙江】加快建设通江达海水运网 中国交通新闻网",
+   "original_language": "zh",
+   "collection_language": "zh",
+   "collection_language_name": "Chinese (Simplified)",
+   "collection_locale": "CN:zh-Hans",
+   "published": "2026-12-01T06:55:43+00:00",
+   "source": "中国交通新闻网",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XVmJWOC1KN0VNVEVtRkVfaVhfam1EemZabU9KOUdrT1o1YlZiQm1ab2Y0UVlrZ0I5azNINGstR1VWVWdJZ2NKb2ZGaHlwSm0wNTZicUF2a2xkbVRXcXluRWtodVZtX0V5Qm9mdw?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "2757bb15361a55039213abbef877991a224e5165c5c51aa44b0f593116160b42"
+   ],
+   "background_query_language": "zh"
+  },
+  {
+   "id": "27610ff4aafe0167",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "札波羅熱核電廠第28度斷外電 俄方提12月5日局部停火搶修 烏克蘭未回應",
+   "summary": "札波羅熱核電廠第28度斷外電 俄方提12月5日局部停火搶修 烏克蘭未回應 商傳媒",
+   "original_title": "札波羅熱核電廠第28度斷外電 俄方提12月5日局部停火搶修 烏克蘭未回應",
+   "original_summary": "札波羅熱核電廠第28度斷外電 俄方提12月5日局部停火搶修 烏克蘭未回應 商傳媒",
+   "original_language": "zh-Hant",
+   "collection_language": "zh-Hant",
+   "collection_language_name": "Chinese (Traditional)",
+   "collection_locale": "TW:zh-Hant",
+   "published": "2026-12-01T06:54:27+00:00",
+   "source": "商傳媒",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNTgwNUt3b2VNTXlaSjNOU3BrSzIzOG1uMHVzU29HRmg4YVUtbGZxRFQtOVJUTHI5RDBkX2FmMXRWMy0xQllFd2hrVlNONzRwbXhLVkk3ZXFYRXpuRlZ6ZVFnVEM5aVk2NFZ2QXc5M2s5WE1Ldmh4emxaWjNnTmhCanV5LVl3aUVXRzczaFdmNERVaFF5TTdvazlwazVabk42U3RQOXdhQQ?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "8a0172ac167e45a8cfc885a560ca1b6d6a3ae08a2bf2c49081131c94b0e8bbca"
+   ],
+   "background_query_language": "zh-Hant"
   },
   {
    "id": "16ff25833bff2eda",
@@ -5318,6 +5404,39 @@
    "background_query_language": "id"
   },
   {
+   "id": "08c71c6f108fda85",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "SpaceX 240億美元超級運算中心相中Bloom Energy燃料電池！90天可供電、發電量抵逾4座核電廠",
+   "summary": "SpaceX 240億美元超級運算中心相中Bloom Energy燃料電池！90天可供電、發電量抵逾4座核電廠 鉅亨網",
+   "original_title": "SpaceX 240億美元超級運算中心相中Bloom Energy燃料電池！90天可供電、發電量抵逾4座核電廠",
+   "original_summary": "SpaceX 240億美元超級運算中心相中Bloom Energy燃料電池！90天可供電、發電量抵逾4座核電廠 鉅亨網",
+   "original_language": "zh-Hant",
+   "collection_language": "zh-Hant",
+   "collection_language_name": "Chinese (Traditional)",
+   "collection_locale": "TW:zh-Hant",
+   "published": "2026-12-01T06:33:45+00:00",
+   "source": "鉅亨網",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nY3gtcTg1VmI5U3N6Q0NiQjlTMzFNb19GNFlSb2FXMklFVl9aSmtNeGt3cGZ2aUFNZi1MOEd6QkZPZ1I4R1VwclNKZVQ2Y00?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "91e6b80f683b9db1aa4c4a793e3eadde539c20b1125bc0a79e0d2799cc42e6c8"
+   ],
+   "background_query_language": "zh-Hant"
+  },
+  {
    "id": "dd27e83ee2062f20",
    "category": "Radiological/Nuclear",
    "categories": [
@@ -5349,6 +5468,171 @@
     "02ff59cda7297d651fd8f1ae5dd1c7a538206142896661a14e21a3fa801be3c5"
    ],
    "background_query_language": "id"
+  },
+  {
+   "id": "5e5ef7fcced49d5a",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "马来西亚拟于2029年完成多用途研究堆规划",
+   "summary": "马来西亚拟于2029年完成多用途研究堆规划 维度网",
+   "original_title": "马来西亚拟于2029年完成多用途研究堆规划",
+   "original_summary": "马来西亚拟于2029年完成多用途研究堆规划 维度网",
+   "original_language": "zh",
+   "collection_language": "zh",
+   "collection_language_name": "Chinese (Simplified)",
+   "collection_locale": "CN:zh-Hans",
+   "published": "2026-12-01T06:20:00+00:00",
+   "source": "维度网",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByUGlzY2JiM2JzNEQyZ1pocXAycGlXcGF5cDRDa2tsT2ctOEM3LXp1S2c2NmoxVnotNExPcGRNckkyT012RVFHSG40V2tDWjhCTXk5QlRLeFU?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "5da22348f3c5ffccdca2ba3edaa52f05d9c2f9130cf6555d7dc45ded04bfd892"
+   ],
+   "background_query_language": "zh"
+  },
+  {
+   "id": "cd7378d83a493776",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "印尼起草核能法案推进7000兆瓦核电建设",
+   "summary": "印尼起草核能法案推进7000兆瓦核电建设 维度网",
+   "original_title": "印尼起草核能法案推进7000兆瓦核电建设",
+   "original_summary": "印尼起草核能法案推进7000兆瓦核电建设 维度网",
+   "original_language": "zh",
+   "collection_language": "zh",
+   "collection_language_name": "Chinese (Simplified)",
+   "collection_locale": "CN:zh-Hans",
+   "published": "2026-12-01T06:18:00+00:00",
+   "source": "维度网",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxdU1FbnVzVi1PeVQ3VDBBT3d1SlJHRWFFTkpuMGVxQ1VENlBSX09nbG90UGxxN25Wa3NBR3BTMVNiYVZGc29IMzRDcTZESHM0X0o4RXp0QTc?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "d63137c527d4fc2f9c13f8fbed52d6b3f96c59d7de2d155db17582da0b60f4d0"
+   ],
+   "background_query_language": "zh"
+  },
+  {
+   "id": "2a252185c6825c5a",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "印度阿达尼拟投资超2.5万亿卢比布局核电",
+   "summary": "印度阿达尼拟投资超2.5万亿卢比布局核电 维度网",
+   "original_title": "印度阿达尼拟投资超2.5万亿卢比布局核电",
+   "original_summary": "印度阿达尼拟投资超2.5万亿卢比布局核电 维度网",
+   "original_language": "zh",
+   "collection_language": "zh",
+   "collection_language_name": "Chinese (Simplified)",
+   "collection_locale": "CN:zh-Hans",
+   "published": "2026-12-01T06:18:00+00:00",
+   "source": "维度网",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfa2RBb2ZzZ0Q0V2YwQ2lLZFNRTnhBMWJJTzR2N1JyRHJFTjllZWNxakk2U051czcwZlp3VHhDWXNUWTNvMWpXX2gzYnZGR0l3YXdWbzBuNVA?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "c7f97fb4bf24522de6629bd286a957a19247be9120e9dc4b6209da7b33c85176"
+   ],
+   "background_query_language": "zh"
+  },
+  {
+   "id": "2f397268cc37c935",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "即使减少X线拍摄次数，影像也不会中断……借助AI降低心脏介入手术的辐射照射",
+   "summary": "即使减少X线拍摄次数，影像也不会中断……借助AI降低心脏介入手术的辐射照射 매일경제",
+   "original_title": "即使减少X线拍摄次数，影像也不会中断……借助AI降低心脏介入手术的辐射照射",
+   "original_summary": "即使减少X线拍摄次数，影像也不会中断……借助AI降低心脏介入手术的辐射照射 매일경제",
+   "original_language": "zh",
+   "collection_language": "zh",
+   "collection_language_name": "Chinese (Simplified)",
+   "collection_locale": "CN:zh-Hans",
+   "published": "2026-12-01T06:07:04+00:00",
+   "source": "매일경제",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wRXg1cXZGNlF1UDJGRmZnTTdyVmpmTW5WZ2xvaWV1Z3Z1bTkwY1Fxa1JCSG82ODFIblRPeDBiLUw1eFFad2tyNU1rbw?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "8510483356db381479c7632194e4e113c25bbeb1d41b2febeb52ffe1d6b1fdc8"
+   ],
+   "background_query_language": "zh"
+  },
+  {
+   "id": "d0b4dd43abd9ab1d",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "This Highland nuclear plant was told to repeat a 'botched' emergency exercise",
+   "summary": "This Highland nuclear plant was told to repeat a 'botched' emergency exercise The Ferret",
+   "original_title": "This Highland nuclear plant was told to repeat a 'botched' emergency exercise",
+   "original_summary": "This Highland nuclear plant was told to repeat a 'botched' emergency exercise The Ferret",
+   "original_language": "en",
+   "collection_language": "en",
+   "collection_language_name": "English",
+   "collection_locale": "US:en",
+   "published": "2026-12-01T06:04:21+00:00",
+   "source": "The Ferret",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakg4MW12Z3lfWUZrVDJZbURhaldKcnR6bGpoWWlNY2REY3l0QmZqLWpIano0SWZXRWs4NHZubzVZanE3ZFZmUGM1eDFoR3dqd2ZBNXM4ZHA0ZEVWQ3BDNnpQLXlpLUpBdUNhQ19QSE5zcnctYmM0OGxBRVlHRkF3Z3NyYUtWSkg2T3ZMVXpkaU55NDRTNS1R?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "5d5bd6bbef8814b25e0d281d499ff1763dede15f5487f3525d14c7e2f55dc911"
+   ],
+   "background_query_language": "en"
   },
   {
    "id": "c968c4c9cf4b062b",
@@ -6143,6 +6427,39 @@
    "background_query_language": "pt"
   },
   {
+   "id": "39f9347ced5de996",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "多空辩论更新：佳电股份获控股股东2476万元委托贷款，核电可持续性与现金流分歧待解",
+   "summary": "多空辩论更新：佳电股份获控股股东2476万元委托贷款，核电可持续性与现金流分歧待解 证券之星",
+   "original_title": "多空辩论更新：佳电股份获控股股东2476万元委托贷款，核电可持续性与现金流分歧待解",
+   "original_summary": "多空辩论更新：佳电股份获控股股东2476万元委托贷款，核电可持续性与现金流分歧待解 证券之星",
+   "original_language": "zh",
+   "collection_language": "zh",
+   "collection_language_name": "Chinese (Simplified)",
+   "collection_locale": "CN:zh-Hans",
+   "published": "2026-12-01T04:36:44+00:00",
+   "source": "证券之星",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ra3FUYlBIUmt6VjJfWGk2dGVVZEt1REtoQ21obkNUVFNlT0xydWJZZmg5NFcyTHhwMFBYT0pEYWhJSkl4UGUwY182Q0JOVjZGZEVQZlM3TGQ4dGVfcGRNX1p3?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "2041e02feb764fffa6a0887062dec3cf4c1eb2797f641614ec5255a3113103bc"
+   ],
+   "background_query_language": "zh"
+  },
+  {
    "id": "ddfab9b8dd0e41f4",
    "category": "Radiological/Nuclear",
    "categories": [
@@ -6407,6 +6724,39 @@
    "background_query_language": "it"
   },
   {
+   "id": "45f7fbfb6950027a",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "SeAH Besteel砲彈鋼材4年增7倍，布局機器人與核電尋找未來成長動能",
+   "summary": "SeAH Besteel砲彈鋼材4年增7倍，布局機器人與核電尋找未來成長動能 BigGo 財經",
+   "original_title": "SeAH Besteel砲彈鋼材4年增7倍，布局機器人與核電尋找未來成長動能",
+   "original_summary": "SeAH Besteel砲彈鋼材4年增7倍，布局機器人與核電尋找未來成長動能 BigGo 財經",
+   "original_language": "zh-Hant",
+   "collection_language": "zh-Hant",
+   "collection_language_name": "Chinese (Traditional)",
+   "collection_locale": "TW:zh-Hant",
+   "published": "2026-12-01T03:56:00+00:00",
+   "source": "BigGo 財經",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OTnI1UVpmd0VfY0prYlI4QzhCUEVwbEgwam1iZ0g2eTZyMV9rbFZhWHNWa3N1cGJQVXFIcEx6ME1Xc0VmTGNHRlBmbEVPanoybDNKRmthRDd3SG5rMENIN2ctYnAyczJoOUVzYW5YZ2JXM2hzbGN4enpR?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "7984ce38b80bd3226e49c5ba30b068733e52f85e5212c2746db7afa5d0c1a1ff"
+   ],
+   "background_query_language": "zh-Hant"
+  },
+  {
    "id": "7dd03f71461ba024",
    "category": "Radiological/Nuclear",
    "categories": [
@@ -6438,6 +6788,39 @@
     "4a2d7484fcf628942cd81103ae2f31eaa59ec7cd441f5d8a39b84e5ebee69934"
    ],
    "background_query_language": "id"
+  },
+  {
+   "id": "2344b538725448ed",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "美国纳米核能落实荷兰微型堆燃料试验计划",
+   "summary": "美国纳米核能落实荷兰微型堆燃料试验计划 维度网",
+   "original_title": "美国纳米核能落实荷兰微型堆燃料试验计划",
+   "original_summary": "美国纳米核能落实荷兰微型堆燃料试验计划 维度网",
+   "original_language": "zh",
+   "collection_language": "zh",
+   "collection_language_name": "Chinese (Simplified)",
+   "collection_locale": "CN:zh-Hans",
+   "published": "2026-12-01T03:52:00+00:00",
+   "source": "维度网",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kVmtJRUh5UUc4a3ZQbUJYNzlhdlpnejFMOTk0eVEyVnFJWmM3cUVvSUxJU01ySFNTMWtGakg1UEN0Z3g0UGZ6U2pFUmtiUDJDX2ZGRGVNQmw?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "b7ba825bb327f0135cb944ac98863fb4117be0358eb55f3289c03f624d65bf61"
+   ],
+   "background_query_language": "zh"
   },
   {
    "id": "d5cf1af229534649",
@@ -6636,6 +7019,39 @@
     "248323983a9092b23c12e4ed5d32c454f50906fd5d6852cf6b93e56032e077ef"
    ],
    "background_query_language": "es"
+  },
+  {
+   "id": "5e8e011a05da93e6",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "What Nano Nuclear Energy (NNE) Said on Its Q4 Earnings Call",
+   "summary": "What Nano Nuclear Energy (NNE) Said on Its Q4 Earnings Call TradingView",
+   "original_title": "What Nano Nuclear Energy (NNE) Said on Its Q4 Earnings Call",
+   "original_summary": "What Nano Nuclear Energy (NNE) Said on Its Q4 Earnings Call TradingView",
+   "original_language": "en",
+   "collection_language": "en",
+   "collection_language_name": "English",
+   "collection_locale": "US:en",
+   "published": "2026-12-01T01:12:00+00:00",
+   "source": "TradingView",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjZodjRuMkFoaFRfUlQwUGZ6YTJNV2JBWUNvZnRiV2xIbmR4X25VNEhFVWFldGloNFpfUURGMnRwRHo4LWdaV2pwdlRDRzlCS0UyZFptZGE4c05Ob3ZTUkQ0WmVBZUZENVlkVXQyZ1VNN2JaV3VsY3FYMlhoUlpsUFMwYVJtY1JEa3YyTXJyeUVhNDh3YXFvQVZaMDJQaE02LUpsa2dET0pzTjYzcjlNVE1uLVhaRERhbmc?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "d23db09209a203c8c1a33cecf9ac4e06fe9b23f8f557d61b2d0a56acaf96fe34"
+   ],
+   "background_query_language": "en"
   },
   {
    "id": "332340ef22321f6f",
@@ -6935,6 +7351,39 @@
    "background_query_language": "pt"
   },
   {
+   "id": "327d77597bf10c32",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "【今日點擊】SI-AI智慧奇點到來 可控制核設施與數字貨幣（下）",
+   "summary": "【今日點擊】SI-AI智慧奇點到來 可控制核設施與數字貨幣（下） www.soundofhope.org",
+   "original_title": "【今日點擊】SI-AI智慧奇點到來 可控制核設施與數字貨幣（下）",
+   "original_summary": "【今日點擊】SI-AI智慧奇點到來 可控制核設施與數字貨幣（下） www.soundofhope.org",
+   "original_language": "zh-Hant",
+   "collection_language": "zh-Hant",
+   "collection_language_name": "Chinese (Traditional)",
+   "collection_locale": "TW:zh-Hant",
+   "published": "2026-11-30T21:52:55+00:00",
+   "source": "www.soundofhope.org",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sdHNMWXVJVW5DdE9FTnhVcWNLR3JrNzJTZGprMm9lZC1lNkM4QUp4enl4b1llZThqWVVXNUlQQXFQSFFYTVZ0N20zS2RCMW1LVUpBcTlHUTg1d3c?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "272787708fb91d01a9905a82c9ac00e44c4db2c62eb3151ce02f1dea4b49bb2a"
+   ],
+   "background_query_language": "zh-Hant"
+  },
+  {
    "id": "252d15069a53a300",
    "category": "Radiological/Nuclear",
    "categories": [
@@ -7001,6 +7450,105 @@
    "background_query_language": "ar"
   },
   {
+   "id": "b05609b8316a79cd",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "Barr applauds federal licensing of Paducah nuclear enrichment facility",
+   "summary": "Barr applauds federal licensing of Paducah nuclear enrichment facility Kentucky Today",
+   "original_title": "Barr applauds federal licensing of Paducah nuclear enrichment facility",
+   "original_summary": "Barr applauds federal licensing of Paducah nuclear enrichment facility Kentucky Today",
+   "original_language": "en",
+   "collection_language": "en",
+   "collection_language_name": "English",
+   "collection_locale": "US:en",
+   "published": "2026-11-30T21:18:00+00:00",
+   "source": "Kentucky Today",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT0lkXzVtOXRaUi1GZjNWaFBJRzlmcDY1RHh5UXdtYXl5U082cmlQajJTczRGRFpYdDhPSVJJRTM2czFXNi1sc2RTN05MQk9EbUZLV3ZkLXM2cDJxWTF6c1VYcllCdzY4a0JfQWxRYVNmTDFhQTJFbDAzeUduR3NLTENfQmZ4UldlMFVEODdrNHpsSlRWTGlFcURQclVHeVNwNkVMVTRMWGxzRFJ0WXc2RXY1aXZfc1E1SlhOdXZUYjJ3WHRKWHlEZzlVSHBXb0lPWHhESVZiUXE4MVYxZ1R2VlF4cEMwZ0ZiYmdr?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "bcb4e7a62a318c7f6f6618c017360fed63f64c03f049a757d3f8e12252b5ef55"
+   ],
+   "background_query_language": "en"
+  },
+  {
+   "id": "8b3ecb8e9ee7c6a5",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "Nano Nuclear secures reactor capacity for KRONOS fuel testing in 2027",
+   "summary": "Nano Nuclear secures reactor capacity for KRONOS fuel testing in 2027 StreetInsider",
+   "original_title": "Nano Nuclear secures reactor capacity for KRONOS fuel testing in 2027",
+   "original_summary": "Nano Nuclear secures reactor capacity for KRONOS fuel testing in 2027 StreetInsider",
+   "original_language": "en",
+   "collection_language": "en",
+   "collection_language_name": "English",
+   "collection_locale": "US:en",
+   "published": "2026-11-30T21:14:37+00:00",
+   "source": "StreetInsider",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSVBySDdyc29tWEROQkVYWi1kUFJyM1Q2dWZsN0xpOW56cTk3dENzMTMxakN3MFVaYk9aLTg5c3dUSnNhRzk0aU5lUG1QTWJFd09mY3V6b0ZBN0phT1ZqZFZVNDU1bXJSZlRrWmpoNFlLUTBXSnFfYzVaOFpxWEJiSTVOOG5xcDV0N3loU3F5NnN3aGs2NWIwb09QM0hPV2dXMjl6aW9PVXpZR0h5NmFBcFh5WERvZWxlRllGeDlDYjRhaC1SSGtV?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "dd72596c93326965f4ed85a0a08f0a3d475ce37ce60d3ecdedc47b04ab125614"
+   ],
+   "background_query_language": "en"
+  },
+  {
+   "id": "926cfd4cfe6e4a68",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "NANO Nuclear Energy Reports Fiscal 2026 Results, Advances KRONOS MMR Development and Expands Fuel Cycle Platform",
+   "summary": "NANO Nuclear Energy Reports Fiscal 2026 Results, Advances KRONOS MMR Development and Expands Fuel Cycle Platform Quiver Quantitative",
+   "original_title": "NANO Nuclear Energy Reports Fiscal 2026 Results, Advances KRONOS MMR Development and Expands Fuel Cycle Platform",
+   "original_summary": "NANO Nuclear Energy Reports Fiscal 2026 Results, Advances KRONOS MMR Development and Expands Fuel Cycle Platform Quiver Quantitative",
+   "original_language": "en",
+   "collection_language": "en",
+   "collection_language_name": "English",
+   "collection_locale": "US:en",
+   "published": "2026-11-30T21:12:00+00:00",
+   "source": "Quiver Quantitative",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObU12SHpLS2pyUi11ZFFKOHZ2WHVtNTZsQzd5T1dfM0hsU1ZvNmtRNXdvaVpiQ0VXTE9sMGdXcTBMMU9aaUxoR1VQTWpnNkhBQU5BdEtlQktQYURaZnRJbldQQUtPVWpKQnFuX2xrRDNZS0wyV2VWajh3N010YjZSdUVGUzdmazBON014VkkweFcyVmZUVl9VV3VzRVBZY0J6V3pGb1pDNkVPbVlzczhvV2hDTHN4Zmd0cHhNZTkteFpHRG1TaklkLTVxcHdsVEV0ZVlZZTkyU1FvYy0zM1Y2Mw?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "b9ac8db9e6dad3fdd6295d75c7e497414630e6e6c44e9ad7682f52a3961859b2"
+   ],
+   "background_query_language": "en"
+  },
+  {
    "id": "b381c82881713688",
    "category": "Radiological/Nuclear",
    "categories": [
@@ -7032,6 +7580,39 @@
     "df9fc6f4eb5504ff9c256fa9202ad4ae9680fc5c0ebea182f5b50b38a0ad6bb6"
    ],
    "background_query_language": "tr"
+  },
+  {
+   "id": "c26bdbf3d249e063",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "ZettaJoule獲選2026 氣候運算獎學金發展新一代核能",
+   "summary": "ZettaJoule獲選2026 氣候運算獎學金發展新一代核能 巴士的報",
+   "original_title": "ZettaJoule獲選2026 氣候運算獎學金發展新一代核能",
+   "original_summary": "ZettaJoule獲選2026 氣候運算獎學金發展新一代核能 巴士的報",
+   "original_language": "zh-Hant",
+   "collection_language": "zh-Hant",
+   "collection_language_name": "Chinese (Traditional)",
+   "collection_locale": "TW:zh-Hant",
+   "published": "2026-11-30T20:22:41+00:00",
+   "source": "巴士的報",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPUDdEaGxqY2hwbWlIaWVUcmJvUUZud2JIdi1IRnQxSmN2c0U5SWRCSGd3Y3dpemJwNDBVUXNkNjM1WjByalpLWDNEbG8tWHhxZnlXOFg1M1hqR1VWcVFPOFk0LVBlbl9RbGtmeDZpeE5xaGNhbk9HckdtMHJWTTl6NEtCc3dMUml0RTBJRVJzOU1LUGJHZml5ckR1eXc2Ml9seG5venBWbXhNbWpKQjZUR2J4a3lNSy1JQXFPX0xUM0FVS3FqWV9OVkc0T2FrbW1RS0VsdUhxcVVyNlhleThob3ViRGx3Y29RN21PV3RDSzl6QWxpQlVadk5Kd1o2bm9RUXRCWExBd0ptb1NFX09rSmN5UHhWd3NMS2xaNGVRY0oyRHljZXByY1RQSTBYZmNtQVJZbzR6eXFQdw?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "4f3370ae045cc9ec0e447ac3f153f47d3d09f5f7f2a8d502ecadacfd85059760"
+   ],
+   "background_query_language": "zh-Hant"
   },
   {
    "id": "d74faa1bb783f0d4",
@@ -7628,6 +8209,39 @@
    "background_query_language": "en"
   },
   {
+   "id": "3e30b2b95bfd7459",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "小型核電的電，到底什麼時候才送得出來？",
+   "summary": "小型核電的電，到底什麼時候才送得出來？ 鉅亨號",
+   "original_title": "小型核電的電，到底什麼時候才送得出來？",
+   "original_summary": "小型核電的電，到底什麼時候才送得出來？ 鉅亨號",
+   "original_language": "zh-Hant",
+   "collection_language": "zh-Hant",
+   "collection_language_name": "Chinese (Traditional)",
+   "collection_locale": "TW:zh-Hant",
+   "published": "2026-11-30T13:23:22+00:00",
+   "source": "鉅亨號",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85QXpsZ0hTSlhFVDdJZ0Y0RzV6MnlKOG1NX1h6UG1KQ2NURTFkU2RSbGVrc2tzY2ZHT3d3TDhoUDlCa1JTdHVDZg?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "af27b354c48cdd73fa11746736fb22e03d9c44fffeb142d2b0337dc865a7a8fc"
+   ],
+   "background_query_language": "zh-Hant"
+  },
+  {
    "id": "d2bfe9c5c24b55c4",
    "category": "Radiological/Nuclear",
    "categories": [
@@ -7925,6 +8539,39 @@
    "background_query_language": "fr"
   },
   {
+   "id": "721c733da359ab3d",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "2026核電公投：廢除非核家園通過，5個QA看懂政府回應",
+   "summary": "2026核電公投：廢除非核家園通過，5個QA看懂政府回應 Reccessary",
+   "original_title": "2026核電公投：廢除非核家園通過，5個QA看懂政府回應",
+   "original_summary": "2026核電公投：廢除非核家園通過，5個QA看懂政府回應 Reccessary",
+   "original_language": "zh-Hant",
+   "collection_language": "zh-Hant",
+   "collection_language_name": "Chinese (Traditional)",
+   "collection_locale": "TW:zh-Hant",
+   "published": "2026-11-30T08:00:00+00:00",
+   "source": "Reccessary",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xa2o1R1Y0TFpibC1LLV9sc2QzaUVPdVd0VzkzeG43MFN0blNWa1RhZ2ZkT1ZsX2ZPVmhsQVE0RmxrblRiT2ltdFpmaXN3QzJ4eHhWZXdnOW52V2Zfc3M0aEtQaDY3WU1ZU2tPZWhuc0J2UjRid0FV?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "3428714d06ea597fb1227f00640b8da7ccecbbb45c818a4d40f948642b05eeb6"
+   ],
+   "background_query_language": "zh-Hant"
+  },
+  {
    "id": "fb64d54780e45634",
    "category": "Radiological/Nuclear",
    "categories": [
@@ -8022,6 +8669,39 @@
     "40cbc8639ba1f3ee83b2d7de7eae72fae42125ea72507738c83b2bdfa39f0357"
    ],
    "background_query_language": "tr"
+  },
+  {
+   "id": "4aa4f7368e1e5c5a",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "日媒怎麼看台灣重啟核電？朝日稱公投可能助賴政府，產業用電與反核支持成兩難| 溫芳瑜 | 新聞",
+   "summary": "日媒怎麼看台灣重啟核電？朝日稱公投可能助賴政府，產業用電與反核支持成兩難| 溫芳瑜 | 新聞 Storm.mg",
+   "original_title": "日媒怎麼看台灣重啟核電？朝日稱公投可能助賴政府，產業用電與反核支持成兩難| 溫芳瑜 | 新聞",
+   "original_summary": "日媒怎麼看台灣重啟核電？朝日稱公投可能助賴政府，產業用電與反核支持成兩難| 溫芳瑜 | 新聞 Storm.mg",
+   "original_language": "zh-Hant",
+   "collection_language": "zh-Hant",
+   "collection_language_name": "Chinese (Traditional)",
+   "collection_locale": "TW:zh-Hant",
+   "published": "2026-11-30T05:32:00+00:00",
+   "source": "Storm.mg",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBei1fLXllcVMxZmN2aDJPT3o4d1IxcG9zNnhYVkFid3llSG03UEEwOF9tTWF6RzlHcVd0UzdLQkVnUHpIM2xVZWN4bVVkdw?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "05ed235e1870a3955ea12b780716d56679d2dcd2dcfb598aa3fc8f1866b6066f"
+   ],
+   "background_query_language": "zh-Hant"
   },
   {
    "id": "7e2e54b5832e0cd7",
@@ -20760,833 +21440,8 @@
     "6f61df1e2be02571689fd0d6ab8abaf7d1f94e7bcbe1079970f697c2ae586eef"
    ],
    "background_query_language": "en"
-  },
-  {
-   "id": "f9fef0fcdd43291b",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "美台高科技論壇矽谷登場 輝達副總裁強調台灣不可或缺",
-   "summary": "美台高科技論壇矽谷登場 輝達副總裁強調台灣不可或缺 公視新聞",
-   "original_title": "美台高科技論壇矽谷登場 輝達副總裁強調台灣不可或缺",
-   "original_summary": "美台高科技論壇矽谷登場 輝達副總裁強調台灣不可或缺 公視新聞",
-   "original_language": "zh-Hant",
-   "collection_language": "zh-Hant",
-   "collection_language_name": "Chinese (Traditional)",
-   "collection_locale": "TW:zh-Hant",
-   "published": "2026-11-17T12:13:56+00:00",
-   "source": "公視新聞",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93RGVqSVpuNlRqZGZFWk54YzdMaXBTNU5JQUo4M3BhWDBxRVc1TnEyQ0tCcVFKT3haU3FvUlp3VkludzBjVlY3NHVkY1VWbVU?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "d113a160a354be3a10bcd7867d458b7cdbcd3a9a68ba5274fde440a102f65eef"
-   ],
-   "background_query_language": "zh-Hant"
-  },
-  {
-   "id": "ad27c1470107a0cd",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "गेमिंग, म्यूजिक, न्यूक्लियर एनर्जी तक भारत-ASEAN की साझेदारी बढ़ाने की तैयारी, PM मोदी ने रखे 9 बड़े प्रस्ताव",
-   "summary": "गेमिंग, म्यूजिक, न्यूक्लियर एनर्जी तक भारत-ASEAN की साझेदारी बढ़ाने की तैयारी, PM मोदी ने रखे 9 बड़े प्रस्ताव Oneindia Hindi",
-   "original_title": "गेमिंग, म्यूजिक, न्यूक्लियर एनर्जी तक भारत-ASEAN की साझेदारी बढ़ाने की तैयारी, PM मोदी ने रखे 9 बड़े प्रस्ताव",
-   "original_summary": "गेमिंग, म्यूजिक, न्यूक्लियर एनर्जी तक भारत-ASEAN की साझेदारी बढ़ाने की तैयारी, PM मोदी ने रखे 9 बड़े प्रस्ताव Oneindia Hindi",
-   "original_language": "hi",
-   "collection_language": "hi",
-   "collection_language_name": "Hindi",
-   "collection_locale": "IN:hi",
-   "published": "2026-11-17T12:01:24+00:00",
-   "source": "Oneindia Hindi",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN1lIb29xd0s0ak5hZ2tja2hQdWFGNllrM3lPREQtbTc0cThacVBSVTk5Wi1XczZiQ3hVNUhFZHcxejZTTEt2akFVcHNPQUsxdzNlUmhOQmlRcXYzNFhySEEzT1h3VENoWFQyelRQdEJfLUd4Mi1QdERqNkMyR3lYdHVHWkRxUktEeUZfRG1uYXQ4V1NTSUhxMmhGOVdDMFhHQmdoUW9HYjhDb0p5STFvRFJrdGY1aXNQWE0zZjhNSVRZN3dLbWJDSEt0UE9RT2hVUTRhX3FMb214M3RPdVplUUo0WjY0bUtnOEE?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "e2f4646f4fef768abc891e859e370b6edff79e378a070572e51bf8bfcee6fc23"
-   ],
-   "background_query_language": "hi"
-  },
-  {
-   "id": "844189810fc73114",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Агенты и кибератаки: Использование ИИ сравнили с ядерными технологиями",
-   "summary": "Агенты и кибератаки: Использование ИИ сравнили с ядерными технологиями prospect.com.ru",
-   "original_title": "Агенты и кибератаки: Использование ИИ сравнили с ядерными технологиями",
-   "original_summary": "Агенты и кибератаки: Использование ИИ сравнили с ядерными технологиями prospect.com.ru",
-   "original_language": "ru",
-   "collection_language": "ru",
-   "collection_language_name": "Russian",
-   "collection_locale": "RU:ru",
-   "published": "2026-11-17T11:40:30+00:00",
-   "source": "prospect.com.ru",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWUwyTTZKU2o4XzZJYTgzb3lWcWFHNWJVZW9STGJvQlQxRjJhS1paWmpIQjdCY3lsU2JvR19fRVVSU1hLcV9KbGVIMlpQNkZPU3ZWWXRVMFVPQ1puZzJZLUZyNDhmT2Yxb1M2Wm9IbjFackJHdG9DR0JpTDhONHk4VGR3d1BEanc2QWUwS0NyQkRuM0dBbEJJSzRjamlyQW5GNFh3MFIycEFwc21EVkFfbXZB?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "0da67ad564dc34a85f5b0e1b5556f0f230ac7e1f5d0db42231393418541cf331"
-   ],
-   "background_query_language": "ru"
-  },
-  {
-   "id": "8a507b17de0715c2",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "La IA consume muchísima agua: qué hay detrás de la alarmante sed de ChatGPT",
-   "summary": "La IA consume muchísima agua: qué hay detrás de la alarmante sed de ChatGPT National Geographic España",
-   "original_title": "La IA consume muchísima agua: qué hay detrás de la alarmante sed de ChatGPT",
-   "original_summary": "La IA consume muchísima agua: qué hay detrás de la alarmante sed de ChatGPT National Geographic España",
-   "original_language": "es",
-   "collection_language": "es",
-   "collection_language_name": "Spanish",
-   "collection_locale": "ES:es",
-   "published": "2026-11-17T11:33:34+00:00",
-   "source": "National Geographic España",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRzh0elRfdTUtdElZV0tvM1J6SkYzWW1YWWI5SkNrZWJGdC0yZzhaaF9ENTVhbmJocjFuRnpMaFE1c0RySmVyUDhmNC1JU3Buc0VSM2xDeldkU3pqUnlaaHlzV0t1OUpjMWp1dUJtcFhmYnp2dXdFemwtNDg3S1hxcDVsUWw2RUNOOG5lUU03TnNjYTVmSEZUdw?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "456e7de5051508b3dc4161b6cb3872c56dc4209c2fc3ed1a551d45261690c1d6"
-   ],
-   "background_query_language": "es"
-  },
-  {
-   "id": "ff3e78edd5cc33b0",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "‘ডার্টি বম্ব’ হামলার আশঙ্কা, ইরানকে নজিরবিহীন শাস্তির হুঁশিয়ারি ট্রাম্পের",
-   "summary": "‘ডার্টি বম্ব’ হামলার আশঙ্কা, ইরানকে নজিরবিহীন শাস্তির হুঁশিয়ারি ট্রাম্পের www.news24bd.tv",
-   "original_title": "‘ডার্টি বম্ব’ হামলার আশঙ্কা, ইরানকে নজিরবিহীন শাস্তির হুঁশিয়ারি ট্রাম্পের",
-   "original_summary": "‘ডার্টি বম্ব’ হামলার আশঙ্কা, ইরানকে নজিরবিহীন শাস্তির হুঁশিয়ারি ট্রাম্পের www.news24bd.tv",
-   "original_language": "bn",
-   "collection_language": "bn",
-   "collection_language_name": "Bengali",
-   "collection_locale": "BD:bn",
-   "published": "2026-11-17T11:14:27+00:00",
-   "source": "www.news24bd.tv",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaTWpBZHRUNE9helR5RExfR1ZSR2hIUkdZNUIybHRweGtuTlhFaGR0WWdGLXZZcW1COE40b0dRdUdxNUpQRUhZWFV2dEJXcm8?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "c251f6d6418e14a6051ab1bec5dcc9d2eb67c2fc6779009ea0d2fa93a49354ac"
-   ],
-   "background_query_language": "bn"
-  },
-  {
-   "id": "7f34df340be57927",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Video: AS-Israel Kian Terpojok, 2.500 Rudal Iran Siap Hantam Pangkalan Amerika",
-   "summary": "Video: AS-Israel Kian Terpojok, 2.500 Rudal Iran Siap Hantam Pangkalan Amerika Bangkapos.com",
-   "original_title": "Video: AS-Israel Kian Terpojok, 2.500 Rudal Iran Siap Hantam Pangkalan Amerika",
-   "original_summary": "Video: AS-Israel Kian Terpojok, 2.500 Rudal Iran Siap Hantam Pangkalan Amerika Bangkapos.com",
-   "original_language": "id",
-   "collection_language": "id",
-   "collection_language_name": "Indonesian",
-   "collection_locale": "ID:id",
-   "published": "2026-11-17T11:03:00+00:00",
-   "source": "Bangkapos.com",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3BBUWg2TWxHbkpjY2t2YUkyRjB0RjQ4ZE42b1lWOElLanpXeGNrVDByM3hRQ0pXYnJXeGhkQUdWMjBqOThNelJtMl9qOXdkYllkekdpMXJhUHBrdndKcnFxVTRqX2ppM3lRS1JUWjNub3ZJM0pkZ1l4MUM1cmE2QURQNUpHY1FxXy1DQzB2RVFoX2U0alZWMXdLZEFiZ0twazBvYm4ybUFENGJ0WlJRS21vOFZDSExaRWdn?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "547063d68915cb7663f1ac67594ca1f5b25e6370ccd0343f1bf3eac3605bd842"
-   ],
-   "background_query_language": "id"
-  },
-  {
-   "id": "0300e5d57d36ed3f",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Trump: İran'ın nükleer silah sahibi olmasına izin veremeyiz",
-   "summary": "Trump: İran'ın nükleer silah sahibi olmasına izin veremeyiz Foreks.com",
-   "original_title": "Trump: İran'ın nükleer silah sahibi olmasına izin veremeyiz",
-   "original_summary": "Trump: İran'ın nükleer silah sahibi olmasına izin veremeyiz Foreks.com",
-   "original_language": "tr",
-   "collection_language": "tr",
-   "collection_language_name": "Turkish",
-   "collection_locale": "TR:tr",
-   "published": "2026-11-17T10:53:03+00:00",
-   "source": "Foreks.com",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMGd4YjI4RFU4VDM0VDdyVVJEQlVzTGpKR1QwU3locDFiQmxzQnVhaG96dVVYZ0xwZmwzQTZvX3pHaXJFQ1Q3V0FLUU1ITUdNYXRWTkJsSVJITWU5eFp6Sl9mRmxmeU56XzJoYlBZY1NuVUNpMkNvX04zSXZMXzJBa2VlN1d4NVY3TWc4RktrX0hEYzBsdWt0MUh3SXN2RmdIYURHcy1fcjJmSDBnZzdnX0JXQ2NGUm9kMHh4N3VOclhTS1BaandGVFZ5X1N1TVp5bDhvNXBB?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "cab5779fd9478d4b543ebfa924a2c9e7b363680fe1ff9d9154d3adfd87e065fb"
-   ],
-   "background_query_language": "tr"
-  },
-  {
-   "id": "2736a26dc76176f2",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "华南供应链集约基地启动，三只松鼠为何连落超20座工厂？",
-   "summary": "华南供应链集约基地启动，三只松鼠为何连落超20座工厂？ 央广网",
-   "original_title": "华南供应链集约基地启动，三只松鼠为何连落超20座工厂？",
-   "original_summary": "华南供应链集约基地启动，三只松鼠为何连落超20座工厂？ 央广网",
-   "original_language": "zh",
-   "collection_language": "zh",
-   "collection_language_name": "Chinese (Simplified)",
-   "collection_locale": "CN:zh-Hans",
-   "published": "2026-11-17T10:51:57+00:00",
-   "source": "央广网",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3cFFFQ2E3UTd4a3JQV1A0NmIzYnhCMEx3QWJjdUZLN0NCY1Nmd0dVdDExV1EtX2V3bERLUkRmTEpfQVVWdHdSWXlLY19iWmFyUlFaU3BnMEVZSlVjeE12SlJrUTg2anVrUzdv?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "34d13adb744762db472cc7bce86cb1e47af80116ce7626510adb03379748da4d"
-   ],
-   "background_query_language": "zh"
-  },
-  {
-   "id": "0025b3964d7f8223",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "শেখ হাসিনাকে ফেরাতে ভারত কোনো শর্ত দেয়নি : পররাষ্ট্র প্রতিমন্ত্রী",
-   "summary": "শেখ হাসিনাকে ফেরাতে ভারত কোনো শর্ত দেয়নি : পররাষ্ট্র প্রতিমন্ত্রী কালের কণ্ঠ",
-   "original_title": "শেখ হাসিনাকে ফেরাতে ভারত কোনো শর্ত দেয়নি : পররাষ্ট্র প্রতিমন্ত্রী",
-   "original_summary": "শেখ হাসিনাকে ফেরাতে ভারত কোনো শর্ত দেয়নি : পররাষ্ট্র প্রতিমন্ত্রী কালের কণ্ঠ",
-   "original_language": "bn",
-   "collection_language": "bn",
-   "collection_language_name": "Bengali",
-   "collection_locale": "BD:bn",
-   "published": "2026-11-17T10:41:15+00:00",
-   "source": "কালের কণ্ঠ",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QTW93N3o2TGQ1MWdNQUJ0bEgyY1RITXM2YzRLNUFMQnN0YVR4ZWNSN1UxNFd4UUhlZnpCT1RsWmw4LXdodS05YXFxUlNveWtiMmw5eF9sSnZJTVo5eE9Yc3NGNzgtd3Z1NzNEMkMtYw?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "8c0bf91f2819b50f3df81d407b08c3b9d55597659c27dacb5c6b430fba640a70"
-   ],
-   "background_query_language": "bn"
-  },
-  {
-   "id": "6390a74939a88a52",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "「核融合」真的來了？揭密全球第一家拿到執照的核融合公司，5大技術亮點",
-   "summary": "「核融合」真的來了？揭密全球第一家拿到執照的核融合公司，5大技術亮點 ESG遠見",
-   "original_title": "「核融合」真的來了？揭密全球第一家拿到執照的核融合公司，5大技術亮點",
-   "original_summary": "「核融合」真的來了？揭密全球第一家拿到執照的核融合公司，5大技術亮點 ESG遠見",
-   "original_language": "zh-Hant",
-   "collection_language": "zh-Hant",
-   "collection_language_name": "Chinese (Traditional)",
-   "collection_locale": "TW:zh-Hant",
-   "published": "2026-11-17T10:39:31+00:00",
-   "source": "ESG遠見",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEZ2QtVXpVaGRnSWVpNWE0TWxWM09YdnZZSkxfU200YUJENW9hVWFHVlZmMFJILTI4QTdDcnRfcHZFU1RCdFNqNGhYTzBJZw?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "91f1fb5afa0a030d00b69f1a98f20cb957e259cdd14c2b0c80f698c28e03ff49"
-   ],
-   "background_query_language": "zh-Hant"
-  },
-  {
-   "id": "b4b28d6436d12074",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Garigliano, falso verbale su rifiuti radioattivi: indagati manager Sogin e ispettori Isin",
-   "summary": "Garigliano, falso verbale su rifiuti radioattivi: indagati manager Sogin e ispettori Isin Il Mattino",
-   "original_title": "Garigliano, falso verbale su rifiuti radioattivi: indagati manager Sogin e ispettori Isin",
-   "original_summary": "Garigliano, falso verbale su rifiuti radioattivi: indagati manager Sogin e ispettori Isin Il Mattino",
-   "original_language": "it",
-   "collection_language": "it",
-   "collection_language_name": "Italian",
-   "collection_locale": "IT:it",
-   "published": "2026-11-17T10:38:41+00:00",
-   "source": "Il Mattino",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMUdXRUthTTMydHo1ejF0N3VlYU94M283a2RqZDNXdlFJT2pibFNXSW50ZzVDbVZpd2tvRUctQmFfaGJVa2k4eG8tbDVpWUw0NUNiVXlCS3dFOW80ZERSWllRVXhvNXJHcEMwaUM2d21ZQ0x4N0ZLTXJQWmh5eHB2bUludzhLN3p0MjExcVBpQU1OcEQySVQ2UjJoTC1PN2JwZ0JNMktSVlJuWWlkYTVabVZFT01jUEJHZ3plMDQtbkRmMjBnVVBQVE1oN0lPQdIB0wFBVV95cUxORXIxbVVuallCN3A4bGt0OGRMSGVrTTFrY09mNm1FYnBsMHFpUzZfNEVSYzhnUnR6SGpCSkNmOWhwQkNrWGVtZzlEcm53c2pWVWc4aVphcW0ybTB5MWhEcWdBaWJibnlSM3d4YXJtWGM4aUNJOGVvMWwtNDg2Uk03Zlg1QzUtMWN6WHlmVldSZGdOR0lXRTdYeHBfNU9PM2xIaHNWZzhPNDdIcE5jdXhHX2llYXJHamxuRFVsaFlRMk1Bb1ZtSERBSEZWLS0xbHIzdi1n?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "f3970be1b27bf8723e3b52abe79e9c1e64a5004fcd4f27d29aaf324a0293331b"
-   ],
-   "background_query_language": "it"
-  },
-  {
-   "id": "2eeb3efddedf0463",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Prosperity One developers to hold public meeting",
-   "summary": "Prosperity One developers to hold public meeting Lewis County Herald",
-   "original_title": "Prosperity One developers to hold public meeting",
-   "original_summary": "Prosperity One developers to hold public meeting Lewis County Herald",
-   "original_language": "en",
-   "collection_language": "en",
-   "collection_language_name": "English",
-   "collection_locale": "US:en",
-   "published": "2026-11-17T10:37:33+00:00",
-   "source": "Lewis County Herald",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmw1SHhra0d3NFZULW1kMDBRZmtoV3U4YkR6dDY4ZUZ0TWNtRzZXTzhaT1lFSWJkTld3S3diMnRFcmFWQndlVVpMYXpCdWNRejdTaVl2TEE1bDVlVkI3eW1IS2NhRzdGTVRkUTIyeFBrWXNVaUZLR3YxU29VaXJUWll3SzBudw?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "1bbfcfbce51302121ec7f07698547ea3e043455aa061c75412443d9d386596a0"
-   ],
-   "background_query_language": "en"
-  },
-  {
-   "id": "8d144437a325e2c4",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "外媒：川習APEC會談估聚焦AI 台海議題可能退居次要",
-   "summary": "外媒：川習APEC會談估聚焦AI 台海議題可能退居次要 公視新聞",
-   "original_title": "外媒：川習APEC會談估聚焦AI 台海議題可能退居次要",
-   "original_summary": "外媒：川習APEC會談估聚焦AI 台海議題可能退居次要 公視新聞",
-   "original_language": "zh-Hant",
-   "collection_language": "zh-Hant",
-   "collection_language_name": "Chinese (Traditional)",
-   "collection_locale": "TW:zh-Hant",
-   "published": "2026-11-17T10:25:00+00:00",
-   "source": "公視新聞",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LY0dUZ1lOZW9lczdqWUYwMTl6dE9zSkxkeDVnWEo2ZHlGckVrU21udFkxTG84TzFOdm52bDg4OUtuU3BWRkhTc2dsOTlBMTA?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "8cdf8fbd95784528ec6f05b40b94bba40e72753c643d44812823c0b928295ceb"
-   ],
-   "background_query_language": "zh-Hant"
-  },
-  {
-   "id": "c0323be8df16b75d",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Donald Trump İran'a karşı savaşını yeniden başlatacak mı?, yazan Thierry Meyssan",
-   "summary": "Donald Trump İran'a karşı savaşını yeniden başlatacak mı?, yazan Thierry Meyssan Réseau Voltaire",
-   "original_title": "Donald Trump İran'a karşı savaşını yeniden başlatacak mı?, yazan Thierry Meyssan",
-   "original_summary": "Donald Trump İran'a karşı savaşını yeniden başlatacak mı?, yazan Thierry Meyssan Réseau Voltaire",
-   "original_language": "tr",
-   "collection_language": "tr",
-   "collection_language_name": "Turkish",
-   "collection_locale": "TR:tr",
-   "published": "2026-11-17T10:09:33+00:00",
-   "source": "Réseau Voltaire",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SSl9pc1BLa1lfVkVwU0dscC1PUDhubVRjTG9yTFBieDBaVk5SQ0xib1BCOXI0ajhIN2RKZUZOYVpBMDRIazY1LXJROWpfcnpaM3RIc0F4SEh3UQ?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "cc3a77621e009152e118451101dbae146f6f0112ba392234c9e2ff94b676c15c"
-   ],
-   "background_query_language": "tr"
-  },
-  {
-   "id": "4978d1ed1c0d7787",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "आसियान देशों के पर्यटकों को मिलेगा फ्री ई-वीजा: समुद्री सहयोग से लेकर परमाणु ऊर्जा तक, भारत ने रखे कई प्रस्ताव",
-   "summary": "आसियान देशों के पर्यटकों को मिलेगा फ्री ई-वीजा: समुद्री सहयोग से लेकर परमाणु ऊर्जा तक, भारत ने रखे कई प्रस्ताव Amar Ujala",
-   "original_title": "आसियान देशों के पर्यटकों को मिलेगा फ्री ई-वीजा: समुद्री सहयोग से लेकर परमाणु ऊर्जा तक, भारत ने रखे कई प्रस्ताव",
-   "original_summary": "आसियान देशों के पर्यटकों को मिलेगा फ्री ई-वीजा: समुद्री सहयोग से लेकर परमाणु ऊर्जा तक, भारत ने रखे कई प्रस्ताव Amar Ujala",
-   "original_language": "hi",
-   "collection_language": "hi",
-   "collection_language_name": "Hindi",
-   "collection_locale": "IN:hi",
-   "published": "2026-11-17T10:06:10+00:00",
-   "source": "Amar Ujala",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV003ODRyUUtFSE5Id0lYc20zM1NoVW9kNXdpdFpPWThxMXFWQks5cVRLMi1EaVdMRnY5TWRVRDFyVGd5eFoxNVptNmR1OTFxU0p1NWxfZEZNWXptNGtkeUszbVdxaFJvLXU1UUw1LTl1WDFrMnpFNS05WXNDQU9qZHhPOW5YZXB2X0tMUkcwS0dEeTFwRXV1cFBzMmJ1OWpZVzIxcW9wV1dVTHdjaFgwUHRDLUc4aWNBNnFzcV9WNUlXNF9VOTQxenFkNkEtZ1NURWgxeDNvb0zSAd4BQVVfeXFMUGZwOE1KbGRVNkRCVS1MTTZfYTJYQXBpbGdsZXIySTJDbGYwRy00YkVfUDVOcEFEV1lxeEprc0syU3Y3UUxERElOV2ZUOC1zamxDRXdxbHJJSTV4Vll2YTRjeDVUM0JQQWN5bUVNVTVjZVZsSTE2cFNzN2tNMGdOVng1TURfZ0R2S24zWHZUNXdETkJUMU5XVzNEeXJPTWhqRGtRc21VZ0pEYUZiVHc4aEpDbjZtOG9WZm51cW9kMFdlTUlacjdDMU1jdVRibXNFYkxCRzlxRmxBVWpwZzRB?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "9f0742e43c5918518384bee0044cf7778fc7fe85485adc857b509728d4793cdf"
-   ],
-   "background_query_language": "hi"
-  },
-  {
-   "id": "6592182c18133024",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Ketua Umum HIMNI: Penggunaan PLTN Terapung di Indonesia Perlu Pastikan Kepemilikan Kapal",
-   "summary": "Ketua Umum HIMNI: Penggunaan PLTN Terapung di Indonesia Perlu Pastikan Kepemilikan Kapal InvestorTrust",
-   "original_title": "Ketua Umum HIMNI: Penggunaan PLTN Terapung di Indonesia Perlu Pastikan Kepemilikan Kapal",
-   "original_summary": "Ketua Umum HIMNI: Penggunaan PLTN Terapung di Indonesia Perlu Pastikan Kepemilikan Kapal InvestorTrust",
-   "original_language": "id",
-   "collection_language": "id",
-   "collection_language_name": "Indonesian",
-   "collection_locale": "ID:id",
-   "published": "2026-11-17T10:04:00+00:00",
-   "source": "InvestorTrust",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObVlYcmZJM0hfZHFDemUzX3NTX2s1MVR0dUNMNzY2NTNaZDF3Z3ZDMmlJVHRuX2NEMk5MVVMzLTQ0TWRBMkRucTRWeU5mTmx0cXpzYzFOcE9zZ2lhQ2JXTUpxcWVFX0xLd1hmV3UyVV82eTRjMWY2cTZ1b1ExM2dJc256dHBaZGJJQ2FmNHRsd1VGcmRDdjR0SEREUkV5UWtIZDNIcVlEQWRDOC14bHBKNDBvZUpVRklUa053UzY3U09HN2dMdWVj?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "a4d0ca1207f1aa32dd226c5cb87ec989deb7d1e8f84c4aa688a32b4c5143bbd4"
-   ],
-   "background_query_language": "id"
-  },
-  {
-   "id": "008804d4bbcd43e1",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "आतंकवाद-विरोधी अभ्यास; रासायनिक और पर्यावरणीय घटनाओं पर प्रतिक्रिया; अग्नि निवारण, अग्निशमन और बचाव कार्य।",
-   "summary": "आतंकवाद-विरोधी अभ्यास; रासायनिक और पर्यावरणीय घटनाओं पर प्रतिक्रिया; अग्नि निवारण, अग्निशमन और बचाव कार्य। Vietnam.vn",
-   "original_title": "आतंकवाद-विरोधी अभ्यास; रासायनिक और पर्यावरणीय घटनाओं पर प्रतिक्रिया; अग्नि निवारण, अग्निशमन और बचाव कार्य।",
-   "original_summary": "आतंकवाद-विरोधी अभ्यास; रासायनिक और पर्यावरणीय घटनाओं पर प्रतिक्रिया; अग्नि निवारण, अग्निशमन और बचाव कार्य। Vietnam.vn",
-   "original_language": "hi",
-   "collection_language": "hi",
-   "collection_language_name": "Hindi",
-   "collection_locale": "IN:hi",
-   "published": "2026-11-17T10:02:52+00:00",
-   "source": "Vietnam.vn",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQjZCb09iQ19QVFBUb09MWEU5NUYzTmVRSFVvSzR3RlB2TkJxdGU2a1lkWnFrWDFtVkZHd1B4Y3JRdXBfRnBYanRncm9aZjlJUDFJanFhRnlXQ0tSdWphaFltR1E0MUVWeXlpS0x2NkpscmNCMVh2M3JzWG1Vd2JlR0lnZHNaMnRvb3FIQnRVNmM2VVFHMWFIdnRCUHk1VU84d0YycGRRSVpLTVNSc2FwSGVZYnhhbmxxeGtKTjlOeE8yMmpkVHlJ?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "9336fdc28f2f9b60b6a9d3d969436855cc72206feee2905e7966ae387ef82862"
-   ],
-   "background_query_language": "hi"
-  },
-  {
-   "id": "f9ac6bbe2eb025da",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Happening Tuesday: Rochester nuclear energy summit, free haircuts, and City Council meeting",
-   "summary": "Happening Tuesday: Rochester nuclear energy summit, free haircuts, and City Council meeting WHEC.com",
-   "original_title": "Happening Tuesday: Rochester nuclear energy summit, free haircuts, and City Council meeting",
-   "original_summary": "Happening Tuesday: Rochester nuclear energy summit, free haircuts, and City Council meeting WHEC.com",
-   "original_language": "en",
-   "collection_language": "en",
-   "collection_language_name": "English",
-   "collection_locale": "US:en",
-   "published": "2026-11-17T10:01:07+00:00",
-   "source": "WHEC.com",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzZJY2c1clRTcHUxV3JnQURta1Y1NGtpdDhDelctMkFPdXllNGU5bHpNdktSNUlscVdQVm5sdzNtTE1wU1RXY2hTTEFMT1VUZHFHVW1fZUlNdlhLRlNHRXF6QVFPaTljTUF1a204UkRvZFJZRXZmSWVMTEREa21yZG1rSlVmZS1KLThxRkJOMktjd01oOG95Yy1KcEtSMXY3bHl5ak9EdnZWZzR5Umh6dlpGb2lsdmc1S0Z3?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "a859337eedbf1b6b98d7712c198aa468160145f9948a4e6a101ffa57e2488ba1"
-   ],
-   "background_query_language": "en"
-  },
-  {
-   "id": "d4791fa5ade89c3d",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Bursa polisi COP31 güvenliğinde görev yaptı",
-   "summary": "Bursa polisi COP31 güvenliğinde görev yaptı bursa tv",
-   "original_title": "Bursa polisi COP31 güvenliğinde görev yaptı",
-   "original_summary": "Bursa polisi COP31 güvenliğinde görev yaptı bursa tv",
-   "original_language": "tr",
-   "collection_language": "tr",
-   "collection_language_name": "Turkish",
-   "collection_locale": "TR:tr",
-   "published": "2026-11-17T09:54:00+00:00",
-   "source": "bursa tv",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yR1RkSDVVNHVTYWxHQnh0ME00Zmo3ZVUzajdlMjBjM0tWSXk5Ry03b1RDV0VyTzFfLTZ4Mkk2ZGVpeGVFTjVyZi1peE94NVdBRlY0U0FCVzFrOHlyZ3haX1BmX3NycFhlZlZCZVZyZVZJTkphTUtBNy1R?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "80e92e05e671a7474e003a296e38317899da11bc77f3ad52762f1f108427aa40"
-   ],
-   "background_query_language": "tr"
-  },
-  {
-   "id": "1c79e555598243df",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "浙江海盐举办核医疗产业高质量发展会议 跨区域协同打通核药全产业链",
-   "summary": "浙江海盐举办核医疗产业高质量发展会议 跨区域协同打通核药全产业链 新华网浙江",
-   "original_title": "浙江海盐举办核医疗产业高质量发展会议 跨区域协同打通核药全产业链",
-   "original_summary": "浙江海盐举办核医疗产业高质量发展会议 跨区域协同打通核药全产业链 新华网浙江",
-   "original_language": "zh",
-   "collection_language": "zh",
-   "collection_language_name": "Chinese (Simplified)",
-   "collection_locale": "CN:zh-Hans",
-   "published": "2026-11-17T09:49:04+00:00",
-   "source": "新华网浙江",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMkVvS1Rqajh5dC1iaWNiSjlLTEh6RkpjQjJiNC0zS3A0bnlRMkhLNWdwazVMeml4MVlqa1lkeFM2YzFsb1cxUW1oWnpGVjJBMmlpS0VENjBCMmRMQ3R6amJfYXlWZTNMeWFld0hRdkdHemFyZzExam9mbUhtcm8xc0hR?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "a9dc4c558fd0ebc4ecf1901080454124e78810cd4af6f55d66d46676da9256ec"
-   ],
-   "background_query_language": "zh"
-  },
-  {
-   "id": "74bbb0098a700ffc",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Trump, Asya turuna başladı: Şi ve Putin'le nükleer silahsızlanma, İran ve Ukrayna'yı görüşecek",
-   "summary": "Trump, Asya turuna başladı: Şi ve Putin'le nükleer silahsızlanma, İran ve Ukrayna'yı görüşecek TV5 Haber",
-   "original_title": "Trump, Asya turuna başladı: Şi ve Putin'le nükleer silahsızlanma, İran ve Ukrayna'yı görüşecek",
-   "original_summary": "Trump, Asya turuna başladı: Şi ve Putin'le nükleer silahsızlanma, İran ve Ukrayna'yı görüşecek TV5 Haber",
-   "original_language": "tr",
-   "collection_language": "tr",
-   "collection_language_name": "Turkish",
-   "collection_locale": "TR:tr",
-   "published": "2026-11-17T09:44:00+00:00",
-   "source": "TV5 Haber",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVWM1OTVuSkFCcklZVWxaS0hHeDFQclJGX1p5bFJPYW5lVXZPbnZKU2hCWVZ3UUlnWnhzeXpiOTRTUUQxWG5CUmFkTi1BRXBsWU90UW1yN2xzZVkxaWw5a3lOcHNub1A1aEV5TjJhb2RPQjNvb3A3TUF1YVBTU01qMXh0bmdaeDdfcWlDcWxOX3lpQkhGcDJ5SHpzVTRVYjZTMW5LbHA2UG1kREdFcWhTTGh3?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "507299185ea71d7afccacb74bb591fc1d37e72786679228e8cf9ea0e32c30053"
-   ],
-   "background_query_language": "tr"
-  },
-  {
-   "id": "41868d11b77ded02",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "COP31’de nükleer çıkmazı",
-   "summary": "COP31’de nükleer çıkmazı Söz Sakarya",
-   "original_title": "COP31’de nükleer çıkmazı",
-   "original_summary": "COP31’de nükleer çıkmazı Söz Sakarya",
-   "original_language": "tr",
-   "collection_language": "tr",
-   "collection_language_name": "Turkish",
-   "collection_locale": "TR:tr",
-   "published": "2026-11-17T09:44:00+00:00",
-   "source": "Söz Sakarya",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XeW9PUmJDM0ZsNklFeGVwaDVrRWkzOERWcll6dVliTHRJMktBbU5kdG5ad2xQc2hLdHNlZXA5MEpYRGdTN0QtNlBDWEhDQWZnZ0E5Um5YNzJVVzl2UVVpVFRRdDdRaTNGWGhIOGRIa29TS01LcnhUcDNodUzSAYIBQVVfeXFMT3B6alp1NGdvbXhIc1prc3AzOGZPQlRXN0dTOF83M3R5TVIzNHRXZFBHRy12MjVFXy1lZkMtdy1kT0dKRmtMTXdVMU0ySV9TZGdDZzFRMS1tMkU3TDQ3X29Sa0lNc3hWSEJKb3U1WC1zNTc2RTBBdFNTZUZkd0hyTHBWQQ?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "2012eccfa09c650c4d16325c4109dd9053ccc5b4a1ee5b278feadd2d2ca4e0b3"
-   ],
-   "background_query_language": "tr"
-  },
-  {
-   "id": "061b2949b830e44d",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "创纪录！一省八城，星动纪元机器人上岗中国邮政广东邮区网络",
-   "summary": "创纪录！一省八城，星动纪元机器人上岗中国邮政广东邮区网络 Sohu",
-   "original_title": "创纪录！一省八城，星动纪元机器人上岗中国邮政广东邮区网络",
-   "original_summary": "创纪录！一省八城，星动纪元机器人上岗中国邮政广东邮区网络 Sohu",
-   "original_language": "zh",
-   "collection_language": "zh",
-   "collection_language_name": "Chinese (Simplified)",
-   "collection_locale": "CN:zh-Hans",
-   "published": "2026-11-17T09:42:55+00:00",
-   "source": "Sohu",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOUZ3Y1c4YzNzZTFXRVF2LWh3TDhKVGV4MEF3bFR6N1l4SHR3SDFNZVRsb0w4dUY3b2ZBYmNCc3B5emlQSkE1dElIb3JxdXczenVLY3NqNi1GSlVWZlJoZFhWcnZrNHRiOTRDRWVsTERyWDRpdVVWVkZ0dWxvcDRsdzg2NzFULWRV?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "0f2a41c467a283c234d2b6193ee1e778b40d6448ff03dff1bfcf24ff2fbfd4ff"
-   ],
-   "background_query_language": "zh"
-  },
-  {
-   "id": "23e948adefcf1d68",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "मोदी ने आसियान के लिए मुफ्त ई-वीजा, समुद्री सहयोग, परमाणु ऊर्जा क्षेत्र में सहयोग का प्रस्ताव रखा",
-   "summary": "मोदी ने आसियान के लिए मुफ्त ई-वीजा, समुद्री सहयोग, परमाणु ऊर्जा क्षेत्र में सहयोग का प्रस्ताव रखा ThePrint Hindi",
-   "original_title": "मोदी ने आसियान के लिए मुफ्त ई-वीजा, समुद्री सहयोग, परमाणु ऊर्जा क्षेत्र में सहयोग का प्रस्ताव रखा",
-   "original_summary": "मोदी ने आसियान के लिए मुफ्त ई-वीजा, समुद्री सहयोग, परमाणु ऊर्जा क्षेत्र में सहयोग का प्रस्ताव रखा ThePrint Hindi",
-   "original_language": "hi",
-   "collection_language": "hi",
-   "collection_language_name": "Hindi",
-   "collection_locale": "IN:hi",
-   "published": "2026-11-17T09:34:46+00:00",
-   "source": "ThePrint Hindi",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORjAyVjFBeDdhb2RWMXZKenlzZ25EZEtRazMwMk9GbUdsb3hPSWs0d0hlMlhvdFc2SThzdGVYOTJObWd1YUozYk51RUl3OXpaQXliMUU0VXpwc2NNUGxsVExsdDZGWE1qUGp6dXJ0cUV2Nl9FNHFHVmJ6TENqSkU3SkY4RHUwc3RjbFlRVW4zbkV3bmlpVXZHbnlaNE9GbDlMY1phZTVXMU1pOG9aMkV6QTVqcGU0NjRYM0E4cGxDZDhDeXN3VVBXLTRWMmsyN2Qz0gHWAUFVX3lxTE92T1FYTXBab0Y3MFdHSWdSdzhMN2pxNC01VVliZEQzUE14R2JEYm16UEZwbXVka2RxdXFxUVUyUFNJdlBPdUJHRmpoQnY1VGJIbHd1MERVZFpUTDZmT0N1RnB2Y2tNWW4wYWpRREFqQk8zMVlORlR4QWpVeXlHdldWTHYtNl84d1hyR0NDVWt1cEJrSHR3Si1tUnBIMVRpNTViRFNHNTFtZFZrUi14eEpQNlBrbkk4cWpkdTRNRTNXb09NSE5jNmljcTEweWo1blpmNWQyOFE?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "7cd80e7cd86cfcbd3b8cf68257388ba5a2ac05594f8af3f050f48d6d00898930"
-   ],
-   "background_query_language": "hi"
-  },
-  {
-   "id": "46c1600f093879f8",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Sekjen PBB Desak Adanya Aturan yang Mengikat Mengenai Senjata Otonom",
-   "summary": "Sekjen PBB Desak Adanya Aturan yang Mengikat Mengenai Senjata Otonom VOI.ID",
-   "original_title": "Sekjen PBB Desak Adanya Aturan yang Mengikat Mengenai Senjata Otonom",
-   "original_summary": "Sekjen PBB Desak Adanya Aturan yang Mengikat Mengenai Senjata Otonom VOI.ID",
-   "original_language": "id",
-   "collection_language": "id",
-   "collection_language_name": "Indonesian",
-   "collection_locale": "ID:id",
-   "published": "2026-11-17T09:30:21+00:00",
-   "source": "VOI.ID",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOE9XbXVNU19MdTF5VE9lNnUtSHhSa0NjTzRwX2xsTUt6dWh0ZWpMYXFQckFSVFRvQjR6SVYzOWxMMTJoZGVEODN0Wng3bWlCVEVwRzNuT3hOeE9WZ0R6azZQblhmZjZaMFpPOHpmMFBpOFo5cTkxSEZfWDV0UmpiOWNDcmNQcHBaeDdQcjlzVkZDMWJmWjQ5dVp30gGaAUFVX3lxTE84T1dtdU1TX0x1MXlUT2U2dS1IeFJrQ2NPNHBfbGxNS3p1aHRlakxhcVByQVJUVG9CNHpJVjM5bEwxMmhkZUQ4M3RaeDdtaUJURXBHM25PeE54T1ZnRHprNlBuWGZmNlowWk84emYwUGk4WjlxOTFIRl9YNXRSamI5Y0NyY1BwcFp4N1ByOXNWRkMxYmZaNDl1Wnc?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "97e207f26db418648ba6e997185a94f746e3decc6d2554f3bdaa11b614480a5f"
-   ],
-   "background_query_language": "id"
   }
  ],
- "cursor": 44,
- "updated_at": "2026-12-01T09:28:24.612040+00:00"
+ "cursor": 5,
+ "updated_at": "2026-12-01T15:28:32.680415+00:00"
 }
