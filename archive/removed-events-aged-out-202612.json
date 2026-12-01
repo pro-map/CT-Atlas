@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-01T11:52:56.624954+00:00",
+  "removed_at": "2026-12-01T17:55:24.331266+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -14947,6 +14947,27 @@
       "region": "Guelta Zemmur",
       "ai_relevance_score": 60,
       "ai_relevance_reason": "Reports a claimed armed attack by a non-state militant group.",
+      "related_articles": []
+    },
+    {
+      "id": "3db1ada4100efa3b",
+      "incident_id": "inc-a62f40b6dad5e0e7",
+      "url": "https://nos.nl/artikel/2625393-man-20-uit-bergen-op-zoom-aangehouden-in-onderzoek-naar-terrorisme",
+      "title": "20-year-old man from Bergen op Zoom arrested in terrorism investigation",
+      "summary": "Dutch authorities arrested a 20-year-old man from Bergen op Zoom as part of an ongoing terrorism investigation.",
+      "original_title": "Man ( 20 ) uit Bergen op Zoom aangehouden in onderzoek naar terrorisme",
+      "original_language": "nl",
+      "source": "nos.nl",
+      "published": "2026-08-03T16:45:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "The Netherlands",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete arrest in an ongoing terrorism investigation.",
       "related_articles": []
     }
   ]

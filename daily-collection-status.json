@@ -1,39 +1,39 @@
 {
   "schema_version": 2,
   "status": "partial",
-  "run_started_at": "2026-12-01T11:18:52.211940+00:00",
-  "last_attempt_at": "2026-12-01T11:18:52.211940+00:00",
-  "published_at": "2026-12-01T11:53:18.072729+00:00",
+  "run_started_at": "2026-12-01T17:18:50.593929+00:00",
+  "last_attempt_at": "2026-12-01T17:18:50.593929+00:00",
+  "published_at": "2026-12-01T17:55:46.160528+00:00",
   "recent": {
-    "candidates": 3424,
-    "reviewed": 3424,
-    "cached": 2470,
-    "new_reviews": 954,
+    "candidates": 3690,
+    "reviewed": 3690,
+    "cached": 2594,
+    "new_reviews": 1096,
     "official_auto_accepted": 0,
-    "retained": 229,
-    "rejected": 3195,
+    "retained": 246,
+    "rejected": 3444,
     "pending": 0,
     "status": "complete",
-    "calls": 24,
-    "primary_calls": 24,
-    "overflow_calls": 0,
+    "calls": 29,
+    "primary_calls": 28,
+    "overflow_calls": 1,
     "reasons": [],
-    "window_start": "2026-11-28T11:18:52.211940+00:00",
-    "window_end": "2026-12-01T11:18:52.211940+00:00"
+    "window_start": "2026-11-28T17:18:50.593929+00:00",
+    "window_end": "2026-12-01T17:18:50.593929+00:00"
   },
   "backlog": {
-    "candidates": 530,
-    "reviewed": 530,
-    "cached": 520,
-    "new_reviews": 10,
+    "candidates": 532,
+    "reviewed": 532,
+    "cached": 514,
+    "new_reviews": 18,
     "official_auto_accepted": 0,
-    "retained": 0,
-    "rejected": 530,
+    "retained": 3,
+    "rejected": 529,
     "pending": 0,
     "status": "complete",
-    "calls": 2,
+    "calls": 1,
     "primary_calls": 1,
-    "overflow_calls": 1,
+    "overflow_calls": 0,
     "reasons": []
   },
   "maintenance": {
@@ -55,7 +55,7 @@
     "google": {
       "retry_waves": 0,
       "successful": 1220,
-      "empty_feeds": 510,
+      "empty_feeds": 513,
       "throttled": 10,
       "deduplicated_urls": 288
     },
@@ -68,9 +68,9 @@
     "geolocation_review_required"
   ],
   "queue_filter": {
-    "expired": 6519,
-    "retired": 463,
-    "cancelled_history": 367,
+    "expired": 6536,
+    "retired": 476,
+    "cancelled_history": 329,
     "duplicates": 0,
     "from_queue": {
       "expired": 0,
@@ -83,54 +83,54 @@
     "primary": {
       "per_run": 100,
       "per_day": 300,
-      "used_this_run": 25,
-      "used_today": 25
+      "used_this_run": 29,
+      "used_today": 54
     },
     "overflow": {
       "model": "gemini-3.1-flash-lite",
       "per_run": 65,
       "per_day": 195,
       "used_this_run": 1,
-      "used_today": 1
+      "used_today": 2
     },
     "historical_calls_per_run": 20,
-    "historical_calls_used": 2,
+    "historical_calls_used": 1,
     "maintenance_calls_per_run": 2
   },
   "geolocation": {
     "status": "complete",
     "pending": 0,
-    "located": 9153,
-    "unlocated": 428,
-    "completed_unlocated": 428,
+    "located": 9194,
+    "unlocated": 431,
+    "completed_unlocated": 431,
     "outcome": "success",
-    "processed_this_run": 43,
-    "review_required": 294
+    "processed_this_run": 46,
+    "review_required": 297
   },
   "categories": [
     {
       "category": "Radiological/Nuclear",
-      "last_attempt_at": "2026-12-01T09:28:24.612040+00:00",
+      "last_attempt_at": "2026-12-01T15:28:32.680415+00:00",
       "status": "partial",
-      "reviewed": 40,
-      "pending": 500,
-      "candidates": 540,
-      "recent_pending": 150,
-      "backlog_pending": 350,
+      "reviewed": 20,
+      "pending": 495,
+      "candidates": 515,
+      "recent_pending": 164,
+      "backlog_pending": 331,
       "undated_pending": 0,
       "source_discovery": {
         "planned_queries": 50,
-        "attempted_queries": 30,
-        "searched_queries": 30,
+        "attempted_queries": 11,
+        "searched_queries": 11,
         "failed_queries": 0,
-        "pending_queries": 20,
+        "pending_queries": 39,
         "complete": false,
         "stop_code": "http_503"
       },
       "stop_code": "http_503"
     }
   ],
-  "finalized_at": "2026-12-01T11:54:28.666027+00:00",
+  "finalized_at": "2026-12-01T17:57:02.074216+00:00",
   "collect_outcome": "success",
   "geolocate_outcome": "success",
   "temporary_failures": {
@@ -139,9 +139,9 @@
   "health": {
     "state": "healthy",
     "reasons": [],
-    "events_published_last_24h": 112,
-    "events_published_median_14d": 143.0,
-    "new_reviews": 954,
+    "events_published_last_24h": 105,
+    "events_published_median_14d": 136.5,
+    "new_reviews": 1096,
     "recent_pending": 0,
     "review_share": 1.0,
     "thresholds": {
