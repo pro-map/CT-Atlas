@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-01T17:55:24.331266+00:00",
+  "removed_at": "2026-12-02T05:59:15.992560+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -14968,6 +14968,27 @@
       "country": "The Netherlands",
       "ai_relevance_score": 75,
       "ai_relevance_reason": "Concrete arrest in an ongoing terrorism investigation.",
+      "related_articles": []
+    },
+    {
+      "id": "e8c5900ebe31eb55",
+      "incident_id": "inc-7d00eb77b888ea3a",
+      "url": "https://dailyinqilab.com/national/article/924171",
+      "title": "Two members of a targeted killing squad arrested in Bangladesh",
+      "summary": "Law enforcement authorities arrested two members of a targeted killing squad in Bangladesh.",
+      "original_title": "কিলিং স্কোয়াডের দুই সদস্য গ্রেফতার",
+      "original_language": "bn",
+      "source": "dailyinqilab.com",
+      "published": "2026-08-03T19:30:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Bangladesh",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Concrete law enforcement arrest of armed militant/assassination cell members.",
       "related_articles": []
     }
   ]

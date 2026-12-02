@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "44f99cf8890907a40190293ccbdf4ee30235c32cdc55a5031bee8e8a189fc263",
+  "events_sha256": "cae1b93d8f8d0e48c00273c84d6742437a14695dbb1833b15d53971b3237723d",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,14 +41,14 @@
   ],
   "months": {
     "2026-12": {
-      "events": 83,
-      "bytes": 420738,
-      "sha256": "ed431c818c807ea5414a588710dff4f1dcdbdb272a9df0a84e3f1028e2fbf2ba"
+      "events": 128,
+      "bytes": 658617,
+      "sha256": "4ee44e03c54b28d5bb054a2bf37d7c575e7ffb91753cf18730e2b7745767e129"
     },
     "2026-11": {
-      "events": 4117,
-      "bytes": 25177145,
-      "sha256": "5e6c7326a2eddee184903d4522894a00dfdc9e43212433f85637977b5be001cf"
+      "events": 4125,
+      "bytes": 25297231,
+      "sha256": "106f16dddf5e3af2a5747f416f5bd2133bb235db6e356b0714baee5b1c690f27"
     },
     "2026-10": {
       "events": 3616,
@@ -61,9 +61,9 @@
       "sha256": "1a22921e2963981b94015db72741925c4da02d614300059d36ad0326a0c81ef2"
     },
     "2026-08": {
-      "events": 310,
-      "bytes": 1422372,
-      "sha256": "df8a5b24d05aa74d46cf956ffb2571488b2c90d535e57979009faf43ad06c768"
+      "events": 309,
+      "bytes": 1419834,
+      "sha256": "f1d9c907fff407f9eb9f1796507494108856006b6687d9ed03117503da1c8af8"
     }
   },
   "metadata": {
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-01T17:18:50.593929+00:00",
-      "last_attempt_at": "2026-12-01T17:18:50.593929+00:00",
-      "published_at": "2026-12-01T17:55:46.160528+00:00",
+      "run_started_at": "2026-12-02T05:19:00.697409+00:00",
+      "last_attempt_at": "2026-12-02T05:19:00.697409+00:00",
+      "published_at": "2026-12-02T05:59:44.009320+00:00",
       "recent": {
-        "candidates": 3690,
-        "reviewed": 3690,
-        "cached": 2594,
-        "new_reviews": 1096,
+        "candidates": 3683,
+        "reviewed": 3683,
+        "cached": 2488,
+        "new_reviews": 1195,
         "official_auto_accepted": 0,
-        "retained": 246,
-        "rejected": 3444,
+        "retained": 233,
+        "rejected": 3450,
         "pending": 0,
         "status": "complete",
-        "calls": 29,
-        "primary_calls": 28,
-        "overflow_calls": 1,
+        "calls": 42,
+        "primary_calls": 32,
+        "overflow_calls": 10,
         "reasons": [],
-        "window_start": "2026-11-28T17:18:50.593929+00:00",
-        "window_end": "2026-12-01T17:18:50.593929+00:00"
+        "window_start": "2026-11-29T05:19:00.697409+00:00",
+        "window_end": "2026-12-02T05:19:00.697409+00:00"
       },
       "backlog": {
-        "candidates": 532,
-        "reviewed": 532,
-        "cached": 514,
-        "new_reviews": 18,
+        "candidates": 471,
+        "reviewed": 471,
+        "cached": 450,
+        "new_reviews": 21,
         "official_auto_accepted": 0,
-        "retained": 3,
-        "rejected": 529,
+        "retained": 0,
+        "rejected": 471,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -274,8 +274,8 @@
         "google": {
           "retry_waves": 0,
           "successful": 1220,
-          "empty_feeds": 513,
-          "throttled": 10,
+          "throttled": 12,
+          "empty_feeds": 487,
           "deduplicated_urls": 288
         },
         "gdelt": {},
@@ -287,9 +287,9 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 6536,
-        "retired": 476,
-        "cancelled_history": 329,
+        "expired": 6319,
+        "retired": 465,
+        "cancelled_history": 374,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -302,15 +302,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 29,
-          "used_today": 54
+          "used_this_run": 33,
+          "used_today": 87
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 1,
-          "used_today": 2
+          "used_this_run": 10,
+          "used_today": 12
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -319,12 +319,12 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 9194,
-        "unlocated": 431,
-        "completed_unlocated": 431,
+        "located": 9238,
+        "unlocated": 439,
+        "completed_unlocated": 439,
         "outcome": "success",
-        "processed_this_run": 46,
-        "review_required": 297
+        "processed_this_run": 57,
+        "review_required": 303
       },
       "categories": [
         {
@@ -349,18 +349,19 @@
           "stop_code": "http_503"
         }
       ],
-      "finalized_at": "2026-12-01T17:57:02.074216+00:00",
+      "finalized_at": "2026-12-02T06:01:01.544146+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 1
+        "gemini-3.5-flash-lite:503": 10,
+        "gemini-3.1-flash-lite:503": 2
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 105,
-        "events_published_median_14d": 136.5,
-        "new_reviews": 1096,
+        "events_published_last_24h": 117,
+        "events_published_median_14d": 135.0,
+        "new_reviews": 1195,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -376,31 +377,31 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 01 Dec, 18:55 Paris: Counter-terrorism operations over the past 24 hours featured significant interdictions and armed engagements across multiple regions. Notably, Russian security forces eliminated a suspected operative linked to a bridge bombing in Arkhangelsk Oblast, German authorities arrested a suspect following a concrete terrorist threat at the Trier Christmas market, and Nigerian troops neutralized 14 terrorists including commanders during operations in Borno State.",
+      "overview": "As of 02 Dec, 06:59 Paris: Counter-terrorism operations over the past 24 hours feature high-impact security actions and violent attacks globally. Notable events include military forces neutralizing 14 terrorists in Borno, Nigeria, a deadly drone attack targeting a military base in Colombia, and an armed operation by the FSB eliminating a bridge-bombing operative in Arkhangelsk Oblast, Russia.",
       "developments": [
         {
-          "event_id": "6d49ad7d0637d877",
-          "severity": "CRITICAL",
-          "category": "Counter Terrorism Action",
-          "headline": "Agent of terrorists who blew up bridge in Arkhangelsk Oblast eliminated",
-          "detail": "Security forces eliminated the operative who blew up the bridge in Arkhangelsk Oblast.",
-          "location": "Russia, Arkhangelsk Oblast"
-        },
-        {
-          "event_id": "d9193562e878c2c4",
-          "severity": "CRITICAL",
-          "category": "Counter Terrorism Action",
-          "headline": "Police close Christmas market in Trier due to concrete danger",
-          "detail": "German police closed the Trier Christmas market following indications of a possible threat situation.",
-          "location": "Germany, Trier"
-        },
-        {
           "event_id": "dfe3095d1a1c00e1",
-          "severity": "HIGH",
+          "severity": "CRITICAL",
           "category": "Counter Terrorism Action",
           "headline": "Troops foil ISWAP attack, killing 14 terrorists in Borno",
           "detail": "Military forces foiled an ISWAP attack and killed 14 terrorists, including commanders, during operations in Borno State.",
           "location": "Nigeria, Borno"
+        },
+        {
+          "event_id": "b223fb16dbc4140b",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Three soldiers dead after drone attack in Colombia as President De la Espriella orders offensive",
+          "detail": "Puranoticia.cl reports the death toll has risen to three soldiers following a drone attack in Colombia, prompting the president to intensify offensive operations.",
+          "location": "Colombia"
+        },
+        {
+          "event_id": "6d49ad7d0637d877",
+          "severity": "HIGH",
+          "category": "Counter Terrorism Action",
+          "headline": "Agent of terrorists who blew up bridge in Arkhangelsk Oblast eliminated",
+          "detail": "Security forces eliminated the operative who blew up the bridge in Arkhangelsk Oblast.",
+          "location": "Russia, Arkhangelsk Oblast"
         },
         {
           "event_id": "bc741a9c37909177",
@@ -414,25 +415,25 @@
           "event_id": "2cd7cf7243e9dd4f",
           "severity": "HIGH",
           "category": "Attacks",
-          "headline": "Coalition intercepts ballistic missile fired by Houthis toward Riyadh",
+          "headline": "Coalition intercepts ballistic missile fired by Houthis toward Riyadh following military response",
           "detail": "The Arab coalition announced the interception of a ballistic missile launched by Houthis toward Riyadh, following military counter-operations in Yemen.",
           "location": "Saudi Arabia, Riyadh"
         },
         {
-          "event_id": "bdf46a4af7dad493",
-          "severity": "HIGH",
-          "category": "Arrests",
-          "headline": "Sverdlovsk Oblast residents detained for plotting to bomb a moving train",
-          "detail": "Russian security services detained residents of the Sverdlovsk region who were preparing to bomb a moving train on instructions from foreign handlers.",
-          "location": "Russia, Sverdlovsk Oblast"
+          "event_id": "5f295f71df59837f",
+          "severity": "SIGNIFICANT",
+          "category": "Counter Terrorism Action",
+          "headline": "Jakarta police seize pipe bombs and arrest suspects in counter-terrorism raid",
+          "detail": "Polda Metro Jaya successfully seized five assembled pipe bombs and arrested four terrorism suspects during a counter-terrorism raid.",
+          "location": "Indonesia, Jakarta"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-01T17:55:39.639762+00:00",
+      "generated_at": "2026-12-02T05:59:38.518505+00:00",
       "candidate_events": 80,
-      "top_hash": "7b5790e198a527b5c8719d8d12c36ecb55974ba2debb09496513a91078788bca",
+      "top_hash": "1c672aedbc45c7c5a93aa489109fc9e2a8e68730d60a5faf1eeab429cd54b50c",
       "top_event_count": 10,
       "reused": false
     },
@@ -710,10 +711,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 88,
-      "corroboration_hold_listed_outlet": 5,
-      "duplicate_input_articles": 5628,
-      "already_reviewed_articles": 1542
+      "corroboration_hold_same_minute_burst": 82,
+      "corroboration_hold_listed_outlet": 7,
+      "already_reviewed_articles": 1687,
+      "duplicate_input_articles": 5181
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -795,8 +796,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-01T17:55:46.160528+00:00",
-    "number_of_events": 9625,
+    "last_updated": "2026-12-02T05:59:44.009320+00:00",
+    "number_of_events": 9677,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -809,23 +810,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 9579,
-      "ai_processed_this_run": 46,
-      "ai_pending_at_start": 46,
-      "city": 3488,
-      "region": 3035,
-      "country_capital": 2671,
-      "unlocated": 431,
-      "mapped_total": 9194,
-      "high_confidence": 8314,
-      "medium_confidence": 942,
-      "low_confidence": 369,
+      "cached_events": 9620,
+      "ai_processed_this_run": 57,
+      "ai_pending_at_start": 57,
+      "city": 3499,
+      "region": 3051,
+      "country_capital": 2688,
+      "unlocated": 439,
+      "mapped_total": 9238,
+      "high_confidence": 8356,
+      "medium_confidence": 945,
+      "low_confidence": 376,
       "methods": {
-        "ai_region_coordinates": 3032,
-        "unresolved_city_no_capital_fallback": 263,
-        "ai_city_geonames": 3354,
-        "ai_country_capital": 2670,
-        "ai_unlocated": 129,
+        "ai_region_coordinates": 3048,
+        "ai_country_capital": 2687,
+        "unresolved_city_no_capital_fallback": 268,
+        "ai_city_geonames": 3365,
+        "ai_unlocated": 132,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 102,
         "reviewed_unsupported_point_withdrawn": 18,
