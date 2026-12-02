@@ -11,7 +11,7 @@ import { sendOwnerEmail } from "./feedback.js";
 // token with the repo scope and no expiry; a fine-grained one limited to Actions:
 // read and write on this repository is all it needs. Without them no timed run
 // starts at all. Stateless: GitHub's run list is the record of what has started,
-// read before each dispatch.
+// read before each dispatch, with no filter (see slotAlreadyStarted).
 //
 // The owner gets an email (RESEND_API_KEY and FEEDBACK_TO_EMAIL, as for feedback)
 // when a slot's last attempt fails, and when a map slot has published nothing three
@@ -111,18 +111,48 @@ function githubError(call, status) {
   return Object.assign(new Error(`${call} answered ${status}`), { status });
 }
 
+// The workflow's run list is read with no filter. During GitHub's Actions incident of
+// 2 Dec 2026 the filtered list (event=workflow_dispatch, created>=) missed new runs for
+// about an hour, while the plain list showed each one, pending ones included, within
+// seconds. Reading the filtered list, the dispatcher started the 18:17 map slot 7 times
+// and the 17:47 sanctions slot 3 times; queue: max would have run every copy. The plain
+// list is newest first and each run weighs about 12 KB, so it is read 10 runs at a time
+// and only back to the slot's start. Only per_page and page are sent: GitHub serves any of
+// actor, branch, check_suite_id, created, event, head_sha or status from its search index.
+const RUN_PAGE_SIZE = 10;
+const RUN_PAGES = 3;
+// GitHub stamps a dispatched run 35-37 s after the slot's minute (every slot since 26 Nov
+// 2026); the margin absorbs a GitHub clock up to about 95 s behind Cloudflare's. The
+// nearest earlier run of the same workflow is its previous slot, at least two hours
+// before (refresh-sanctions 15:47 and 17:47), so the margin cannot reach it: slots of
+// one workflow must stay more than a minute plus their window apart.
+const CLOCK_MARGIN_MS = 60000;
+
 async function slotAlreadyStarted(slot, headers, fetcher) {
-  const since = new Date(slot.startedAt).toISOString().replace(".000Z", "Z");
-  const query = new URLSearchParams({ event: "workflow_dispatch", per_page: "100", created: `>=${since}` });
-  const url = `https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/${slot.workflow}/runs?${query}`;
-  const response = await fetcher(url, { headers, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
-  if (!response.ok) throw githubError("run list", response.status);
-  const payload = await response.json();
-  // In the first 29 minutes a cancelled run does not count, as it never did. The later
-  // ticks of a long window are only for a dispatch that never reached GitHub: there any
-  // run of the slot counts, so a run someone cancelled is not started again.
-  return (payload.workflow_runs || []).some(run =>
-    run.display_title === slotTitle(slot) && (slot.late || run.conclusion !== "cancelled"));
+  const since = slot.startedAt - CLOCK_MARGIN_MS;
+  for (let page = 1; page <= RUN_PAGES; page++) {
+    const query = new URLSearchParams({ per_page: String(RUN_PAGE_SIZE), page: String(page) });
+    const url = `https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/${slot.workflow}/runs?${query}`;
+    const response = await fetcher(url, { headers, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
+    if (!response.ok) throw githubError("run list", response.status);
+    const runs = (await response.json())?.workflow_runs;
+    // An answer with no list says nothing about the slot: fail, never dispatch blind.
+    if (!Array.isArray(runs)) throw new Error("the run list gave no workflow_runs");
+    for (const run of runs) {
+      const created = Date.parse(run?.created_at || "");
+      if (!Number.isFinite(created)) continue;
+      // Newest first: this run and every one after it came before the slot.
+      if (created < since) return false;
+      // In the first 29 minutes a cancelled run does not count, as it never did. The later
+      // ticks of a long window are only for a dispatch that never reached GitHub: there any
+      // run of the slot counts, so a run someone cancelled is not started again.
+      if (run.event === "workflow_dispatch" && run.display_title === slotTitle(slot)
+          && (slot.late || run.conclusion !== "cancelled")) return true;
+    }
+    if (runs.length < RUN_PAGE_SIZE) return false;
+  }
+  // More runs since the slot's minute than three pages hold, and none of them the slot's.
+  return false;
 }
 
 async function dispatchSlot(slot, headers, fetcher) {
