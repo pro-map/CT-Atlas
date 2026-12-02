@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "cae1b93d8f8d0e48c00273c84d6742437a14695dbb1833b15d53971b3237723d",
+  "events_sha256": "ad175ca7605dfbceb8c4c9bf4ca31da52f140ba0948ef45dd9180d23e503d867",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,14 +41,14 @@
   ],
   "months": {
     "2026-12": {
-      "events": 128,
-      "bytes": 658617,
-      "sha256": "4ee44e03c54b28d5bb054a2bf37d7c575e7ffb91753cf18730e2b7745767e129"
+      "events": 174,
+      "bytes": 872236,
+      "sha256": "a51f0a5022445ea7ec4884ddfd377cce9eb4106964aebe6fc9a140dba49d0d4a"
     },
     "2026-11": {
-      "events": 4125,
-      "bytes": 25297231,
-      "sha256": "106f16dddf5e3af2a5747f416f5bd2133bb235db6e356b0714baee5b1c690f27"
+      "events": 4129,
+      "bytes": 25361999,
+      "sha256": "1a76610222c64637c30d217c52178f85efa0826b78d3512a5109f741d444312d"
     },
     "2026-10": {
       "events": 3616,
@@ -61,9 +61,9 @@
       "sha256": "1a22921e2963981b94015db72741925c4da02d614300059d36ad0326a0c81ef2"
     },
     "2026-08": {
-      "events": 309,
-      "bytes": 1419834,
-      "sha256": "f1d9c907fff407f9eb9f1796507494108856006b6687d9ed03117503da1c8af8"
+      "events": 302,
+      "bytes": 1390447,
+      "sha256": "9d450cbc8ca9356701b1a5d16a1709fbc8a6c027a17be2b8582556cf67c38b13"
     }
   },
   "metadata": {
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-02T05:19:00.697409+00:00",
-      "last_attempt_at": "2026-12-02T05:19:00.697409+00:00",
-      "published_at": "2026-12-02T05:59:44.009320+00:00",
+      "run_started_at": "2026-12-02T11:18:41.130674+00:00",
+      "last_attempt_at": "2026-12-02T11:18:41.130674+00:00",
+      "published_at": "2026-12-02T11:50:12.789898+00:00",
       "recent": {
-        "candidates": 3683,
-        "reviewed": 3683,
-        "cached": 2488,
-        "new_reviews": 1195,
+        "candidates": 3553,
+        "reviewed": 3553,
+        "cached": 2739,
+        "new_reviews": 814,
         "official_auto_accepted": 0,
-        "retained": 233,
-        "rejected": 3450,
+        "retained": 162,
+        "rejected": 3391,
         "pending": 0,
         "status": "complete",
-        "calls": 42,
-        "primary_calls": 32,
-        "overflow_calls": 10,
+        "calls": 22,
+        "primary_calls": 21,
+        "overflow_calls": 1,
         "reasons": [],
-        "window_start": "2026-11-29T05:19:00.697409+00:00",
-        "window_end": "2026-12-02T05:19:00.697409+00:00"
+        "window_start": "2026-11-29T11:18:41.130674+00:00",
+        "window_end": "2026-12-02T11:18:41.130674+00:00"
       },
       "backlog": {
-        "candidates": 471,
-        "reviewed": 471,
-        "cached": 450,
-        "new_reviews": 21,
+        "candidates": 559,
+        "reviewed": 559,
+        "cached": 520,
+        "new_reviews": 39,
         "official_auto_accepted": 0,
-        "retained": 0,
-        "rejected": 471,
+        "retained": 1,
+        "rejected": 558,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -273,23 +273,25 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1220,
-          "throttled": 12,
-          "empty_feeds": 487,
-          "deduplicated_urls": 288
+          "successful": 1219,
+          "empty_feeds": 488,
+          "throttled": 10,
+          "deduplicated_urls": 288,
+          "failed": 1
         },
         "gdelt": {},
-        "errors": 0,
-        "status": "complete"
+        "errors": 1,
+        "status": "partial"
       },
       "reasons": [
+        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 6319,
-        "retired": 465,
-        "cancelled_history": 374,
+        "expired": 7168,
+        "retired": 506,
+        "cancelled_history": 387,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -302,15 +304,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 33,
-          "used_today": 87
+          "used_this_run": 22,
+          "used_today": 22
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 10,
-          "used_today": 12
+          "used_this_run": 1,
+          "used_today": 1
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -319,49 +321,48 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 9238,
-        "unlocated": 439,
-        "completed_unlocated": 439,
+        "located": 9276,
+        "unlocated": 444,
+        "completed_unlocated": 444,
         "outcome": "success",
-        "processed_this_run": 57,
-        "review_required": 303
+        "processed_this_run": 51,
+        "review_required": 308
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-01T15:28:32.680415+00:00",
+          "last_attempt_at": "2026-12-02T09:28:35.314158+00:00",
           "status": "partial",
-          "reviewed": 20,
-          "pending": 495,
-          "candidates": 515,
-          "recent_pending": 164,
-          "backlog_pending": 331,
+          "reviewed": 114,
+          "pending": 494,
+          "candidates": 608,
+          "recent_pending": 214,
+          "backlog_pending": 280,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 11,
-            "searched_queries": 11,
+            "attempted_queries": 50,
+            "searched_queries": 50,
             "failed_queries": 0,
-            "pending_queries": 39,
-            "complete": false,
-            "stop_code": "http_503"
+            "pending_queries": 0,
+            "complete": true,
+            "stop_code": ""
           },
-          "stop_code": "http_503"
+          "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-02T06:01:01.544146+00:00",
+      "finalized_at": "2026-12-02T11:51:21.225957+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 10,
-        "gemini-3.1-flash-lite:503": 2
+        "gemini-3.5-flash-lite:503": 1
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 117,
-        "events_published_median_14d": 135.0,
-        "new_reviews": 1195,
+        "events_published_last_24h": 107,
+        "events_published_median_14d": 142.5,
+        "new_reviews": 814,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -377,63 +378,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 02 Dec, 06:59 Paris: Counter-terrorism operations over the past 24 hours feature high-impact security actions and violent attacks globally. Notable events include military forces neutralizing 14 terrorists in Borno, Nigeria, a deadly drone attack targeting a military base in Colombia, and an armed operation by the FSB eliminating a bridge-bombing operative in Arkhangelsk Oblast, Russia.",
+      "overview": "As of 02 Dec, 12:50 Paris: Recent counter-terrorism operations and violent incidents highlight ongoing security challenges, notably including an attack on coal miners in Pakistan that left 11 dead, an ISIS-linked bombing and assassination plot thwarted by security forces in Rural Damascus, Syria, and an explosive drone attack that killed three soldiers in Colombia.",
       "developments": [
         {
-          "event_id": "dfe3095d1a1c00e1",
+          "event_id": "276581a038fa3c52",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Militant attack on coal miners in Pakistan kills 11",
+          "detail": "Gunmen launched an attack targeting coal miners in Pakistan, resulting in the deaths of 11 workers.",
+          "location": "Pakistan"
+        },
+        {
+          "event_id": "2cd9b87b8f079634",
           "severity": "CRITICAL",
           "category": "Counter Terrorism Action",
-          "headline": "Troops foil ISWAP attack, killing 14 terrorists in Borno",
-          "detail": "Military forces foiled an ISWAP attack and killed 14 terrorists, including commanders, during operations in Borno State.",
-          "location": "Nigeria, Borno"
+          "headline": "Security crackdown in Syria: Bombing plot thwarted",
+          "detail": "Syrian security forces conducted a crackdown, thwarting a bombing plot and dismantling an assassination cell linked to ISIS.",
+          "location": "Syria, Rural Damascus"
         },
         {
           "event_id": "b223fb16dbc4140b",
           "severity": "CRITICAL",
           "category": "Attacks",
           "headline": "Three soldiers dead after drone attack in Colombia as President De la Espriella orders offensive",
-          "detail": "Puranoticia.cl reports the death toll has risen to three soldiers following a drone attack in Colombia, prompting the president to intensify offensive operations.",
+          "detail": "The death toll has risen to three soldiers following a drone attack in Colombia, prompting the president to intensify offensive operations.",
           "location": "Colombia"
         },
         {
-          "event_id": "6d49ad7d0637d877",
+          "event_id": "dfe3095d1a1c00e1",
           "severity": "HIGH",
           "category": "Counter Terrorism Action",
-          "headline": "Agent of terrorists who blew up bridge in Arkhangelsk Oblast eliminated",
-          "detail": "Security forces eliminated the operative who blew up the bridge in Arkhangelsk Oblast.",
-          "location": "Russia, Arkhangelsk Oblast"
+          "headline": "Troops foil ISWAP attack, killing 14 terrorists in Borno",
+          "detail": "Military forces foiled an ISWAP attack and killed 14 terrorists, including commanders, during operations in Borno State.",
+          "location": "Nigeria, Borno"
         },
         {
-          "event_id": "bc741a9c37909177",
+          "event_id": "d0f8edd4e53d4114",
           "severity": "HIGH",
           "category": "Arrests",
-          "headline": "Six suspects linked to ISIS and Al-Qaeda arrested in Switzerland",
-          "detail": "Swiss authorities arrested six individuals suspected of having links to ISIS and Al-Qaeda.",
-          "location": "Switzerland"
+          "headline": "Yekaterinburg couple planned railway terrorist attack",
+          "detail": "A couple in Yekaterinburg was arrested for planning a railway sabotage terrorist attack to derail a train.",
+          "location": "Russia, Yekaterinburg"
         },
         {
-          "event_id": "2cd7cf7243e9dd4f",
+          "event_id": "d9193562e878c2c4",
           "severity": "HIGH",
-          "category": "Attacks",
-          "headline": "Coalition intercepts ballistic missile fired by Houthis toward Riyadh following military response",
-          "detail": "The Arab coalition announced the interception of a ballistic missile launched by Houthis toward Riyadh, following military counter-operations in Yemen.",
-          "location": "Saudi Arabia, Riyadh"
-        },
-        {
-          "event_id": "5f295f71df59837f",
-          "severity": "SIGNIFICANT",
           "category": "Counter Terrorism Action",
-          "headline": "Jakarta police seize pipe bombs and arrest suspects in counter-terrorism raid",
-          "detail": "Polda Metro Jaya successfully seized five assembled pipe bombs and arrested four terrorism suspects during a counter-terrorism raid.",
-          "location": "Indonesia, Jakarta"
+          "headline": "Prosecutor's office investigates suicide terrorist threat at Trier Christmas market",
+          "detail": "German prosecutors are investigating a reported suicide terrorist threat targeting the Christmas market in Trier.",
+          "location": "Germany, Trier"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-02T05:59:38.518505+00:00",
+      "generated_at": "2026-12-02T11:50:03.035408+00:00",
       "candidate_events": 80,
-      "top_hash": "1c672aedbc45c7c5a93aa489109fc9e2a8e68730d60a5faf1eeab429cd54b50c",
+      "top_hash": "a035f88eef4b3501e8e84136ebec839daa45fd977d633e0b87e92ca8a4a8f8b3",
       "top_event_count": 10,
       "reused": false
     },
@@ -711,10 +712,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 82,
-      "corroboration_hold_listed_outlet": 7,
-      "already_reviewed_articles": 1687,
-      "duplicate_input_articles": 5181
+      "corroboration_hold_same_minute_burst": 95,
+      "corroboration_hold_listed_outlet": 8,
+      "already_reviewed_articles": 1817,
+      "duplicate_input_articles": 6163
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -796,8 +797,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-02T05:59:44.009320+00:00",
-    "number_of_events": 9677,
+    "last_updated": "2026-12-02T11:50:12.789898+00:00",
+    "number_of_events": 9720,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -810,22 +811,22 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 9620,
-      "ai_processed_this_run": 57,
-      "ai_pending_at_start": 57,
-      "city": 3499,
-      "region": 3051,
-      "country_capital": 2688,
-      "unlocated": 439,
-      "mapped_total": 9238,
-      "high_confidence": 8356,
-      "medium_confidence": 945,
-      "low_confidence": 376,
+      "cached_events": 9669,
+      "ai_processed_this_run": 51,
+      "ai_pending_at_start": 51,
+      "city": 3511,
+      "region": 3070,
+      "country_capital": 2695,
+      "unlocated": 444,
+      "mapped_total": 9276,
+      "high_confidence": 8391,
+      "medium_confidence": 948,
+      "low_confidence": 381,
       "methods": {
-        "ai_region_coordinates": 3048,
-        "ai_country_capital": 2687,
-        "unresolved_city_no_capital_fallback": 268,
-        "ai_city_geonames": 3365,
+        "ai_city_geonames": 3377,
+        "ai_region_coordinates": 3067,
+        "ai_country_capital": 2694,
+        "unresolved_city_no_capital_fallback": 273,
         "ai_unlocated": 132,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 102,

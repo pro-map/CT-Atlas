@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-02T05:59:15.992560+00:00",
+  "removed_at": "2026-12-02T11:49:53.027279+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -14989,6 +14989,236 @@
       "country": "Bangladesh",
       "ai_relevance_score": 70,
       "ai_relevance_reason": "Concrete law enforcement arrest of armed militant/assassination cell members.",
+      "related_articles": []
+    },
+    {
+      "id": "fc78a6ba0bf8c5de",
+      "incident_id": "inc-a1aa4323247e4f3b",
+      "url": "https://www.breitbart.com/europe/2026/08/04/report-migrants-convicted-in-spain-for-jihadism-detected-among-ceuta-invasion-swarm/",
+      "title": "Migrants Convicted for Jihadism Detected Among Ceuta Border Arrivals",
+      "summary": "Individuals with convictions for jihadism have been detected among migrants entering Ceuta.",
+      "original_title": "Migrants Convicted for Jihadism Detected Among Ceuta Invasion Swarm",
+      "original_language": "en",
+      "source": "breitbart.com",
+      "published": "2026-08-04T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Spain",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Concrete security operation identifying and intercepting individuals linked to jihadism at the border.",
+      "related_articles": [
+        {
+          "title": "Migrants Convicted for Jihadism Detected Among Ceuta Invasion Swarm",
+          "original_title": "Migrants Convicted for Jihadism Detected Among Ceuta Invasion Swarm",
+          "original_language": "en",
+          "summary": "",
+          "published": "2026-08-05T01:15:00+00:00",
+          "source": "breitbart.com",
+          "url": "https://www.breitbart.com/politics/2026/08/04/report-migrants-convicted-in-spain-for-jihadism-detected-among-ceuta-invasion-swarm/"
+        },
+        {
+          "title": "Spanish police identify and detain jihadism expellees entering Ceuta",
+          "original_title": "Policía y Guardia Civil detectan a \"una decena\" de expulsados de España por yihadismo entre los invasores de Ceuta",
+          "original_language": "es",
+          "summary": "Spanish security forces identified individuals previously expelled for jihadism among migrants crossing into Ceuta.",
+          "published": "2026-08-04T07:00:00+00:00",
+          "source": "El Español",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUWFiaFFlWEFlZlFKUFNuaHQyS1lXTTN0Snhtc0N4YkxxdHZsSUtiXy04VWkzajYxSmhXcmNIbDA0R2F2bmJ4Z2RCY2xsbFBoOVlrRXF4OEZ5aDJRTEtra3hsbmFHdzAydDJ2YXd3SDZib0F1QnZ2YmdzQzI5czdnUzRnWGY5ckYwTGx0NHB4Z1k5aXB2YmIxaTlqVGFqR1V4UnRMTmtaS2lIRHN4WE5RcVRFbHVrU3B4MHQ0VEwtOWpSY3ZTZkNXVy1nNG5XSExQakVlS1VmanJ6MFpZ0gHiAUFVX3lxTE5MdWl5aVQxTEQ5bUhZN1ZKQmEwU0dPSzBvSVBfQnZoNDI5eVBCZHZDa3BkREs3cERodlRRQXBHTy1zRDdZNWdVSk9OdkFYbmJIVVQ1Y00yVDBMcEFZMTMtRXJXM2VtUXR4YW5WaFVsd2pQRklsMWtUYkJsSy16bjdPcnd4Y3M1dUM2ZVVvWk9PRWdlT1hkakNrQ0hZenFndHFCUS1ISG9VRW8zZmNRcmVVOUdsU0phS3NWNlljVXpPMXp3WWM3TXpGdm9UNFZKR2tud3NQM1pSMmtlRGQxVThCZXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f66e6878d7145d1b",
+      "incident_id": "inc-3e0599d4b83f7388",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVV2MUNncjlabzdBcG1GZWhWXzdlOWV2WEdKWXJFV3ZMZWJuRGE1REtISl9tMmtQUGJ0U09ucThLajFNRHduRnFLbmZLY2pnSVAxMEt3RnZHemR6UEpzMS1qeWVMaHVBUXVCWkRhQ25rWnp6bUFsTjlEUlpOM20wV2xMdlJ1TFZhUDlwS3VfSXA?oc=5",
+      "title": "Dismissed police officer wanted for FETÖ links captured in Turkey",
+      "summary": "Turkish security forces captured a former police officer sought for alleged ties to the FETÖ terrorist organization.",
+      "original_title": "FETÖ'den aranan ihraç polis yakalandı",
+      "original_language": "tr",
+      "source": "TRT Haber",
+      "published": "2026-08-04T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "FETÖ",
+      "primary_event_type": "ARREST",
+      "country": "Turkey",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete counter-terrorism arrest of a fugitive wanted for FETÖ membership.",
+      "related_articles": [
+        {
+          "title": "Details of the escape and connections of terrorist Karatepe uncovered",
+          "original_title": "Terörist Karatepe'nin kaçışının ve bağlantılarının detayları ortaya çıktı - Son Dakika Haberleri",
+          "original_language": "tr",
+          "summary": "TRT Haber reports on the uncovered details regarding the escape routes and connections of a terrorist named Karatepe.",
+          "published": "2026-08-05T07:00:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHl5V056YkRDalpfNHBBbXQ4R2NyRDBoTEduUWpmRmlNZUFRUWJGSzBpVHZqSkFuRGdmWG1YQ0tZcHN6MkZpTDN4RUl6d3l0WjZ0eGZGMmRxTG9VUU1yTnRGMzRXTzMzLWNTbEVQdEtQZmR5NS1aMlVTeFFwek5va2ZYTENsblVSQVJPVnpkVEpHZ1Y5NTNybFlVbkZvMk55Q2t4LUVZd1lnTVkxS3UzVmJtUVJNZnRfQmJWWTZuZw?oc=5"
+        },
+        {
+          "title": "FETÖ terrorist Karatepe arrested from assassination squad",
+          "original_title": "FETÖ'nün suikast timindeki terörist Karatepe tutuklandı",
+          "original_language": "tr",
+          "summary": "Burkay Karatepe, a terrorist belonging to FETÖ's assassination team, has been captured and arrested.",
+          "published": "2026-08-05T07:00:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZlZnTHJsVThrN0t4aFVuZ05FMFJ3UGxEN2wzYUlYWEVkZy1vZ1d4TjlEVlkxcUlfOG5GaVJvQmFzdnpPQ2lnbEdpYWJrd1lwb3RYN3gtbXpwZ2RQTzE1cl9SZjZIUGk4RFVJaGxpRk1FaktFZkFvbTkyYjM1amNPLW1ZTXdXWllpUWRVTkFHNE1sMlBiajMxeWFUTUZibkw3WjFNY3ZKTQ?oc=5"
+        },
+        {
+          "title": "FETÖ'nün suikast timindeki terörist Burkay Karatepe tutuklandı",
+          "original_title": "FETÖ'nün suikast timindeki terörist Burkay Karatepe tutuklandı",
+          "original_language": "tr",
+          "summary": "FETÖ'nün suikast timindeki terörist Burkay Karatepe tutuklandı TRT Haber",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU1gtZnZXMkJxd2RmbVZxRW1ud1l4VU53YjlwNUlzMEVsZjdna3NNXzFhTEdCdmZ2blZMeXBwYWRGUk52cnRkQ1kzcHJEaV8yNHhzTTBoU2JUdVp0WnlvRm5KQ3Jyb1VDeEZFMkVTRG9jejlzVTBTWVUxZ1VlcEJ0bThCaWJseGRVNDNmSTBYR0taRVZNQno0RHpPcjZDQ2tNTXFlVUhYaDZ1STg0Z0tPag?oc=5"
+        },
+        {
+          "title": "FETÖ Assassin Squad Terrorist Karatepe Arrested",
+          "original_title": "FETÖ nün suikast timindeki terörist Karatepe tutuklandı",
+          "original_language": "tr",
+          "summary": "Turkish authorities have detained Burkay Karatepe, a member of the FETÖ assassination squad.",
+          "published": "2026-08-05T14:45:00+00:00",
+          "source": "konhaber.com",
+          "url": "https://www.konhaber.com/guncel/feto_nun_suikast_timindeki_terorist_karatepe_tutuklandi-2006149h"
+        },
+        {
+          "title": "Suspect arrested for aiding terrorist Karatepe",
+          "original_title": "Terörist Karatepe'nin saklanmasına yardım eden şüpheli yakalandı",
+          "original_language": "tr",
+          "summary": "Turkish security forces have apprehended a suspect accused of harboring and aiding the terrorist named Karatepe.",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZWZlSzJPeTNxOWNxaDdzS3htdTdhZjdUWDdOYkVOZDhJLVhHZUNfRklGSXlPOUNjaUZYeUVRV3dCMzBHUmhCaWk1dWVvY1ZwTUx5YTBld1dDa3B0OTRzdzNVMVlMbFBPc2RFTDkyUi1LNGlwNF9tS1BiLXNkQlZSR2lMX0Z5UTdSaDFSNU9mSS1vMkdOcDdXd0drQ0lEakJxSXdQUWNqZ1VPN3RxNVI4UmJsNA?oc=5"
+        },
+        {
+          "title": "Kırşehir'de Sosyal Medya Üzerinden Terör Propagandası Yapan Şüpheli Gözaltına Alındı",
+          "original_title": "Kırşehir'de Sosyal Medya Üzerinden Terör Propagandası Yapan Şüpheli Gözaltına Alındı",
+          "original_language": "tr",
+          "summary": "Kırşehir'de Sosyal Medya Üzerinden Terör Propagandası Yapan Şüpheli Gözaltına Alındı Mersin Haber",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "Mersin Haber",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbE5tQ3RKRzdHM25TZUFZR3JKX1BpUVpMSWo2NmZjNS1LZi1wSnAyWHdlRDBHakE4S3dhRlZUeDhsQkhtWXo4VEdVQ3RCWGtudzNkOXpVLUhfZEpfNEtNemthUGJ4ZzJCX3pBZW5BNVVyNUlBdjZWQ01SWGlyMlFxWXoyczhNN2p2UEpVNFZxeEQ5X3RMcFUxYnBzc3kwREJDaWdxN3FSTmxBRnZTbmNDMW84WU1kSGlrVDlpb05pc3FuQdIBV0FVX3lxTE9yV0IxX3UtZndMMkcwdjNTbFMtcXc3Si1oNjF2bkRSbjJudmRwQ3RPalRub3hEUHFCX3I2amJHX3dXenMtM1lWWENKZ01iN0lLMWl0dUtwTQ?oc=5"
+        },
+        {
+          "title": "Terör örgütü propagandası paylaşımı yapan şüpheli gözaltına alındı",
+          "original_title": "Terör örgütü propagandası paylaşımı yapan şüpheli gözaltına alındı",
+          "original_language": "tr",
+          "summary": "Terör örgütü propagandası paylaşımı yapan şüpheli gözaltına alındı Hürsöz Gazetesi",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "Hürsöz Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaWdzR2VFSVJTWGxXbWZlUm5uc2M3a3JyekFNcFM3Z2hwVkxPRUVrNjJ3dFlFNUtOSjhSbHlPY29fS0pVYzI0Ul9ZZ0lLZWZfYmZvQWtRUE5ZMF9PWnVjWVdFckR4ak4ycW80X0RRdWhyc0p4ek1pczU5Rk5XU3U5b3p1bUJ6NXkwOThPVGZrLXZ5cjJuYjcxblJuVWpTUQ?oc=5"
+        },
+        {
+          "title": "Suspect making terrorist organization propaganda on social media detained",
+          "original_title": "Sosyal medyada terör örgütü propagandası yapan şüpheli gözaltına alındı",
+          "original_language": "tr",
+          "summary": "Turkish authorities detained a suspect for sharing terrorist propaganda on social media networks.",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "Aydınlık",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM09mWmlGS2tfSUt5QnpMMTZKXzJaMVhSeW0wdGhMVU9ZYk9sQlMyMHlxYTAyM1EybW56VEdRYkJuaDFaUGRJWkkzUzdGZm1wcjFOVXVUNmFaWXlMV1hYQVRYQVBVU1Fia1k4TXdqQ3pURUFibnRsXzU4TnBUU3FFQk83SEJ1LU82TGhWV2R6WHpfOXAtck1kSnQzclV5TjhnWmFib1cxZGdtMVMyYnN2MjVn0gG3AUFVX3lxTE5UTEcxQzNtQjlpZEVEM3plX0JrOXFRVzBDMDVZb3lOVXJtaG5tamVjMjZRVmFFUlk3WTNWOHRVUjdEWEJLT05rX3FxdWZSS01TZW1KU2xCY2dMOXVfS2QtUGJrRnMyVWVNVFZuS0NuSWFRTUFTdUpoNXctQWxsUk41a3hnQVdzOTVUYU5YakpIVkFoaHZEUUV5SHdxSktfVHpITmdXYmJOQWZzN3NUNkg5V3FjQTdEYw?oc=5"
+        },
+        {
+          "title": "Suspect sharing terrorist organization propaganda detained",
+          "original_title": "Terör örgütü propagandası paylaşımı yapan şüpheli gözaltına alındı",
+          "original_language": "tr",
+          "summary": "A suspect accused of posting terrorist organization propaganda online has been detained by law enforcement.",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "Kars Manşet",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmM3Zkw5anltQzd4NlVqQmwxT1JqOUE1bm93REhSdFdsejdqQ0kxV3AwNW5wLUd6cFRBUE9hcVFsbUdGZmFUVjVVTW42SUtfOXJ5bVpOUm52STd5SmJ4M0RnSkFVWkRmdDRxcTUzTjBYVmMwNm83RHlVUU5JNldCakl6d1R0bFMwX2kycHotWUxPcmxJT3d1UkZ3bXdRdEhDaHRvYjRhSDhaUHRJQ3JVddIBwAFBVV95cUxPUDYzc3oxZjctczY3SjlPTllPX0tsZlJva1o4bDZ0NG1JeFY0Z3EzbkpjWGlzZmRORklQdDZLZnJjVlJhVUJXeTdBa0RQeXI1eUVRTXlYNFNDQ1MyLUcwTXY1aXJGNThuWnYtcFk0cGF1VG9tQTRuT1RiS3Q5ck1nZGJsdHV2alRxVExjRHNUejJ5ZVo2X1ZCZkFhanRGNkhmLWRQR0tqTldJM2VSWTB4czM0aGk4SjJuSzloaDBqaDE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "12f0a9173e7640db",
+      "incident_id": "inc-95ea13af8618ae3c",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YcmNmTnhVLXpYa1p3eVZwamhCdEZtZ1hZZUFBQlpVR29HZ2drWDlad3EwVnplQWprMHJ3bUtRZVo3WFp3eUhtSGJyWW4yb3PSAUtBVV95cUxOUnBPV0prUlZnZG5nUDctSy00YzNaZVdxN3JCRGV3OGNjWjZrYllGeldWdzdtZTZmc2s1QXFXazAwejNnRWJoXzFuMU0?oc=5",
+      "title": "FSB detains two Russians in Sevastopol preparing terrorist acts",
+      "summary": "Russia's FSB announced the detention of two Russian citizens in Sevastopol who were preparing terrorist attacks.",
+      "original_title": "ФСБ сообщила о задержании в Севастополе двоих россиян, готовивших теракты",
+      "original_language": "ru",
+      "source": "Интерфакс",
+      "published": "2026-08-04T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete security service arrest operation disrupting a terror plot.",
+      "related_articles": []
+    },
+    {
+      "id": "32db7b2eb5480f97",
+      "incident_id": "inc-fbe7fcb2cf573926",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yNWN5NU9PUWMyVnhzekliYk8waTZra0E2MU54NWFBUC05SGQ2OWFLdlQ2Nm90OFhQTmU1R05zY18zMWVaX2ZxdHVvaFlzdXpjWXVUb05zVF9pdw?oc=5",
+      "title": "IDF arrests Palestinian Islamic Jihad terrorist active in Lion's Den",
+      "summary": "The IDF announced the arrest of a Palestinian Islamic Jihad member previously active in the Lion's Den militant group.",
+      "original_title": "צה\"ל: נעצר מחבל מהג'יהאד האיסלאמי שהיה פעיל ב\"גוב האריות\"",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-04T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "Palestinian Islamic Jihad",
+      "primary_event_type": "ARREST",
+      "country": "Palestinian Territory",
+      "region": "West Bank",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete counter-terrorism arrest operation by the IDF targeting a militant.",
+      "related_articles": []
+    },
+    {
+      "id": "474b54a139bb6a22",
+      "incident_id": "inc-9b6bdc95b8dc7987",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYkV2djVZU2s2SnQ5dmx0NlliNndLN2NqNVJqaHppZ3RTMUNGNUJVMDcyUXQwR1JWTEU3RWZfcTJLMFYwNEdlaXpPanE4V1V4LUJzcXdFc3pnRVdmLWRPZ01pSWp2WlpPRV9FSGlncXk2N01WWnBJLU1idTRfbWhhdEluMjM0UGk5WVpXc3AtNUExREsyTmRKT3BfeDRqSTJWVlVFallJbnl4QzVfNWoxX2gyVGpGNnRlZjdPZzRMY3VYX1psTU5VTHFsM3hFbElQWUY1M3BvRUpORUR2cEdTTUFya3VJa1pF?oc=5",
+      "title": "Abeibara, Kidal and Tessalit: FAMa announce a series of successful operations against terrorist bases",
+      "summary": "The Malian Armed Forces (FAMa) announced a series of successful military operations against terrorist bases in Abeibara, Kidal, and Tessalit.",
+      "original_title": "Abéibara, Kidal et Tessalit : les FAMa annoncent une série d’opérations réussies contre des bases terroristes",
+      "original_language": "fr",
+      "source": "Maliweb",
+      "published": "2026-08-04T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "JNIM",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "region": "Abeibara, Kidal and Tessalit",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports concrete military operations and strikes by Malian forces against terrorist bases.",
+      "related_articles": []
+    },
+    {
+      "id": "331f67b3059dab25",
+      "incident_id": "inc-c66decfe6dc5da4a",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNRFBPN0d2Uy1GY3lKV3FHYUEzd01Qc0FnZDlNbmpQUzhkeFpNYzk0THdIMFd6S2ZkUmVCZDVPeGxtd01yZllMRnUxckRjRGc3WE92aGRDZXA1cHJlblJpdnFMb2JDTC14ZDlXTmdjbXpUNXhEZHZvU21oMGxWNWk1VHg4dS04cTVlZGpabFZFNllfNGdnaUh5amVyWUVTLTZvUlBuZmF2Tks3MEt1OVdRMWlHOEZRSXJEdjF2UzQ1MDBwSFJLUWJIY2xvMWFOLWh4V3BjOWxmMzd0TXNRY0VMOERsZkFRZURxZFpKVE9rZ3h1SDlMZFZsNDVfckpLWm92T2Vld2hJeGwwZUZGdTY5bDNjaUljd3Bjd3hkZzRuckVUUUN1c0txQlFYQUhEWi1ScXBMYTNKTkNDNF9aQ09qUDlsNU1ieFJLal8xUjZ6dkNia1lvZ0I3VzVTYzZacUxHaVgwQUtrN3pTVjdzYkFxenJYQdIB-AJBVV95cUxPV1duek1fbENiaE8xTXdRV0xCQXB2VzI0T3FDbF9vczVhdnBjYjRDb3VkYmxJZVpjd1dMRURabWdJX2RhUDVSZWU1MkFqZTNPcjFZbzJOeThUdUJGNk50N0N0Rm1OTnc2cHFSLWkwYWREVWF5SWdpeVBwOEFnMXhlckc1dGNCR0pQbXFVcGV3Z0VxVjZiLVV4R25VZTlrTUpEN0ZXZkJfUGtrUHVfR21GRThZZTdBMGRKSmh5TEFtX0JsSzBWeWtRa0tpbUMtb080SnBmSGd0bTFWOW8xUEp0ODhIZFJmbFNKN2JFN1B1MWV3YUxsTkhOaTRxVm43dkFybThGeXRubFdUWHBPa2w0bWR4WEFsNEN1R0ZaTU1hVUlSZ3p4NTRpa3NWQTgyNWhJdkhoMUFpZk02MnNjQlVxT0NWV045WXl5TlpsazZWczFKU1E0b29jWF81RFlxczlvdjR0ZzVaYzBfdXJVbzJCQjI2Qmk5Rnlu?oc=5",
+      "title": "Promoted as 'terrorists'.. About 20 Mauritanians arrested in Mali",
+      "summary": "Approximately 20 Mauritanian nationals have been arrested in Mali on suspicion of involvement in terrorism.",
+      "original_title": "رُوّج لهم كـ\"إرهابيين\".. اعتقال نحو 20 موريتانيا في مالي",
+      "original_language": "ar",
+      "source": "سكاي نيوز عربية",
+      "published": "2026-08-04T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Mali",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete mass arrest of suspects on terrorism suspicions.",
       "related_articles": []
     }
   ]
