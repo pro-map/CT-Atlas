@@ -207,7 +207,7 @@ test("the alert says what GitHub answered, and never carries the token or a requ
 
 test("a last attempt that starts the slot, or finds it started, sends nothing",async()=>{
   const {runScheduleDispatcher}=await dispatcherModule;
-  for(const [github,outcome] of [[()=>({status:200}),"dispatched"],[()=>({status:200,runs:[{display_title:"Slot 17 6 * * *",conclusion:null}]}),"already_started"]]){
+  for(const [github,outcome] of [[()=>({status:200}),"dispatched"],[()=>({status:200,runs:[{display_title:"Slot 17 6 * * *",created_at:"2026-11-05T05:17:36Z",event:"workflow_dispatch",conclusion:null}]}),"already_started"]]){
     const {fetcher,emails}=world({github});
     const {value}=await quietly(()=>runScheduleDispatcher({...ON,...MAIL},at("2026-11-05T05:37:00Z"),fetcher));
     assert.deepEqual(value.map(result=>result.outcome),[outcome]);

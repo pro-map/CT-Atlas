@@ -23,12 +23,24 @@ const at=iso=>Date.parse(iso);
 const posts=calls=>calls.filter(call=>call.init.method==="POST");
 const morningMap=()=>SCHEDULE_SLOTS.find(slot=>slot.workflow==="update-map.yml"&&slot.hour===6);
 
+// A run as GitHub's list gives it: by default the dispatcher's run of a slot, created
+// a few seconds after its minute.
+const slotRun=(title,created,{event="workflow_dispatch",conclusion=null}={})=>
+  ({display_title:title,created_at:created,event,conclusion});
+
+// GitHub's run list, newest first, a page at a time as per_page and page ask.
+function page(runs,url){
+  const params=new URL(url).searchParams;
+  const size=Number(params.get("per_page")),number=Number(params.get("page"));
+  return size&&number?runs.slice((number-1)*size,number*size):runs;
+}
+
 function github(runs=[],{listStatus=200,postStatus=204}={}){
   const calls=[];
   const fetcher=async(url,init={})=>{
     calls.push({url:String(url),init});
     if(init.method==="POST")return {ok:postStatus<300,status:postStatus};
-    return {ok:listStatus<300,status:listStatus,json:async()=>({workflow_runs:runs})};
+    return {ok:listStatus<300,status:listStatus,json:async()=>({workflow_runs:page(runs,String(url))})};
   };
   return {calls,fetcher};
 }
@@ -109,7 +121,7 @@ test("06:17 Paris dispatches update-map with daily mode, its slot and a User-Age
   const result=await runScheduleDispatcher(ON,at("2026-11-05T05:17:00Z"),fetcher); // CET
   assert.deepEqual(plain(result),[{slot:"update-map.yml 17 6 * * *",outcome:"dispatched"}]);
   assert.equal(calls.length,2);
-  assert.match(calls[0].url,/pro-map\/CT-Atlas\/actions\/workflows\/update-map\.yml\/runs\?event=workflow_dispatch&per_page=100&created=%3E%3D2026-11-05T05%3A17%3A00Z$/);
+  assert.match(calls[0].url,/pro-map\/CT-Atlas\/actions\/workflows\/update-map\.yml\/runs\?per_page=10&page=1&exclude_pull_requests=true$/);
   assert.equal(calls[1].init.method,"POST");
   assert.match(calls[1].url,/pro-map\/CT-Atlas\/actions\/workflows\/update-map\.yml\/dispatches$/);
   assert.deepEqual(JSON.parse(calls[1].init.body),{ref:"main",inputs:{mode:"daily",slot:"17 6 * * *"}});
@@ -127,23 +139,23 @@ test("the same slot in summer falls one hour earlier in UTC",async()=>{
 });
 
 test("a slot that already started is not dispatched again, on any later tick",async()=>{
-  const {calls,fetcher}=github([{display_title:slotTitle(morningMap()),conclusion:null}]);
-  const result=await runScheduleDispatcher(ON,at("2026-11-05T05:17:00Z"),fetcher);
+  const {calls,fetcher}=github([slotRun(slotTitle(morningMap()),"2026-11-05T05:17:36Z")]);
+  const result=await runScheduleDispatcher(ON,at("2026-11-05T05:27:00Z"),fetcher);
   assert.deepEqual(plain(result),[{slot:"update-map.yml 17 6 * * *",outcome:"already_started"}]);
   assert.equal(posts(calls).length,0);
 });
 
 test("a manual run with another title does not count as the slot; a cancelled one neither",async()=>{
-  const {calls,fetcher}=github([{display_title:"Daily CT Intelligence Map Update",conclusion:"success"},
-    {display_title:slotTitle(morningMap()),conclusion:"cancelled"}]);
-  await runScheduleDispatcher(ON,at("2026-11-05T05:17:00Z"),fetcher);
+  const {calls,fetcher}=github([slotRun("Daily CT Intelligence Map Update","2026-11-05T05:17:50Z",{conclusion:"success"}),
+    slotRun(slotTitle(morningMap()),"2026-11-05T05:17:36Z",{conclusion:"cancelled"})]);
+  await runScheduleDispatcher(ON,at("2026-11-05T05:27:00Z"),fetcher);
   assert.equal(posts(calls).length,1);
 });
 
 test("past its first 29 minutes, a map slot whose run was cancelled is left alone",async()=>{
   // 12:17 Paris, CET. The later ticks are there for a dispatch that never reached GitHub,
   // not to undo a cancellation: a run cancelled at 12:50 stays cancelled.
-  const cancelled=[{display_title:"Slot 17 12 * * *",conclusion:"cancelled"}];
+  const cancelled=[slotRun("Slot 17 12 * * *","2026-11-05T11:17:36Z",{conclusion:"cancelled"})];
   for(const [tick,outcome] of [["2026-11-05T11:37:00Z","dispatched"],["2026-11-05T11:57:00Z","already_started"],["2026-11-05T12:37:00Z","already_started"]]){
     const {calls,fetcher}=github(cancelled);
     assert.deepEqual(plain(await runScheduleDispatcher(ON,at(tick),fetcher)),[{slot:"update-map.yml 17 12 * * *",outcome}],tick);
@@ -169,29 +181,101 @@ test("GitHub failures neither throw nor POST blind, and never print the token",a
 });
 
 test("a failed tick is retried on the next ones, and stops once started",async()=>{
-  let posted=0,up=false;
+  let posted=0,up=false,now="";
   const started=new Map();
   const workflowOf=url=>String(url).match(/workflows\/([^/]+)\//)[1];
   const fetcher=async(url,init={})=>{
     if(init.method==="POST"){
       if(!up)return {ok:false,status:502};
       posted++;
-      started.set(workflowOf(url),`Slot ${JSON.parse(init.body).inputs.slot}`);
+      started.set(workflowOf(url),slotRun(`Slot ${JSON.parse(init.body).inputs.slot}`,now));
       return {ok:true,status:204};
     }
-    const title=started.get(workflowOf(url));
-    return {ok:true,status:200,json:async()=>({workflow_runs:title?[{display_title:title,conclusion:null}]:[]})};
+    const run=started.get(workflowOf(url));
+    return {ok:true,status:200,json:async()=>({workflow_runs:run?[run]:[]})};
   };
-  const first=await runScheduleDispatcher(ON,at("2026-11-05T17:17:00Z"),fetcher);
+  const tick=iso=>{now=iso.replace(":00Z",":05Z");return runScheduleDispatcher(ON,at(iso),fetcher);};
+  const first=await tick("2026-11-05T17:17:00Z");
   up=true;
-  const second=await runScheduleDispatcher(ON,at("2026-11-05T17:27:00Z"),fetcher);
-  const third=await runScheduleDispatcher(ON,at("2026-11-05T17:37:00Z"),fetcher);
+  const second=await tick("2026-11-05T17:27:00Z");
+  const third=await tick("2026-11-05T17:37:00Z");
   // 18:17 to 18:37 Paris: the map slot is the only one due, RadNuc ran at 16:27.
   const outcomes=results=>plain(results).map(result=>`${result.slot} ${result.outcome}`);
   assert.deepEqual(outcomes(first),["update-map.yml 17 18 * * * failed"]);
   assert.deepEqual(outcomes(second),["update-map.yml 17 18 * * * dispatched"]);
   assert.deepEqual(outcomes(third),["update-map.yml 17 18 * * * already_started"]);
   assert.equal(posted,1);
+});
+
+test("2 Dec 2026: a filtered run list an hour behind no longer starts a slot again on every tick",async()=>{
+  // During GitHub's Actions incident the filtered list (event=, created>=) showed no run for
+  // about an hour, while the plain list showed each one within seconds. The dispatcher read
+  // the filtered one and started the 17:47 sanctions slot 3 times and the 18:17 map slot 7 times.
+  const recorded=new Map([["update-map.yml",[slotRun("Slot 17 12 * * *","2026-12-02T11:17:36Z",{conclusion:"success"}),
+    slotRun("Slot 17 18 * * *","2026-12-01T17:17:36Z",{conclusion:"success"})]]]);
+  const workflowOf=url=>String(url).match(/workflows\/([^/]+)\//)[1];
+  const gets=[],dispatched=[];
+  let now=0;
+  const fetcher=async(url,init={})=>{
+    const workflow=workflowOf(url);
+    if(init.method==="POST"){
+      dispatched.push(workflow);
+      const run=slotRun(`Slot ${JSON.parse(init.body).inputs.slot}`,new Date(now+36000).toISOString());
+      recorded.set(workflow,[run,...(recorded.get(workflow)||[])]);
+      return {ok:true,status:204};
+    }
+    gets.push(String(url));
+    const lagging=/[?&](event|created|status)=/.test(String(url));
+    return {ok:true,status:200,json:async()=>({workflow_runs:lagging?[]:page(recorded.get(workflow)||[],String(url))})};
+  };
+  const outcomes=[];
+  for(now=at("2026-12-02T16:47:00Z");now<=at("2026-12-02T18:47:00Z");now+=600000){
+    for(const result of plain(await runScheduleDispatcher(ON,now,fetcher)))outcomes.push(`${result.slot} ${result.outcome}`);
+  }
+  assert.deepEqual(dispatched,["refresh-sanctions.yml","update-map.yml"],"one run per slot");
+  assert.deepEqual(outcomes,[
+    "refresh-sanctions.yml 47 17 * * * dispatched",
+    "refresh-sanctions.yml 47 17 * * * already_started","refresh-sanctions.yml 47 17 * * * already_started",
+    "update-map.yml 17 18 * * * dispatched",
+    ...Array(8).fill("update-map.yml 17 18 * * * already_started")
+  ]);
+  assert.ok(gets.every(url=>/\/runs\?per_page=10&page=\d+&exclude_pull_requests=true$/.test(url)),"the list is read with no filter");
+});
+
+test("only the dispatcher's run of this slot counts: not yesterday's, nor one from another event",async()=>{
+  for(const runs of [[slotRun("Slot 17 6 * * *","2026-11-04T05:17:36Z",{conclusion:"success"})],
+    [slotRun("Slot 17 6 * * *","2026-11-05T05:17:40Z",{event:"push"})],
+    [slotRun("Slot 17 18 * * *","2026-11-05T05:17:40Z")]]){
+    const {calls,fetcher}=github(runs);
+    assert.deepEqual(plain(await runScheduleDispatcher(ON,at("2026-11-05T05:27:00Z"),fetcher)),[{slot:"update-map.yml 17 6 * * *",outcome:"dispatched"}],JSON.stringify(runs));
+    assert.equal(posts(calls).length,1);
+  }
+  // GitHub stamps a run seconds after the dispatch; a minute's clock gap still counts.
+  const {calls,fetcher}=github([slotRun("Slot 17 6 * * *","2026-11-05T05:16:30Z")]);
+  assert.equal((await runScheduleDispatcher(ON,at("2026-11-05T05:27:00Z"),fetcher))[0].outcome,"already_started");
+  assert.equal(posts(calls).length,0);
+});
+
+test("the list is read a page at a time, back to the slot's minute and no further",async()=>{
+  const title="Slot 17 6 * * *";
+  const older=Array.from({length:25},(_,index)=>slotRun("Daily CT Intelligence Map Update",new Date(at("2026-11-04T20:00:00Z")-index*600000).toISOString()));
+  const newer=count=>Array.from({length:count},(_,index)=>slotRun("Daily CT Intelligence Map Update",new Date(at("2026-11-05T05:47:00Z")-index*30000).toISOString(),{event:"push"}));
+  const gets=calls=>calls.filter(call=>call.init.method!=="POST");
+  // An ordinary first tick: the newest run is older than the slot, so one page is enough.
+  let {calls,fetcher}=github(older);
+  assert.equal((await runScheduleDispatcher(ON,at("2026-11-05T05:17:00Z"),fetcher))[0].outcome,"dispatched");
+  assert.equal(gets(calls).length,1);
+  // The slot's run on the third page, behind 25 newer runs of the workflow, is found there.
+  ({calls,fetcher}=github([...newer(25),slotRun(title,"2026-11-05T05:17:36Z"),...older]));
+  assert.equal((await runScheduleDispatcher(ON,at("2026-11-05T05:37:00Z"),fetcher))[0].outcome,"already_started");
+  assert.deepEqual(gets(calls).map(call=>new URL(call.url).searchParams.get("page")),["1","2","3"]);
+  // Three pages is the limit: more runs than that since the slot's minute, and none its own.
+  ({calls,fetcher}=github([...newer(30),slotRun(title,"2026-11-05T05:17:36Z")]));
+  assert.equal((await runScheduleDispatcher(ON,at("2026-11-05T05:37:00Z"),fetcher))[0].outcome,"dispatched");
+  assert.equal(gets(calls).length,3);
+  // A run with no creation time is skipped, not taken for an old one.
+  ({calls,fetcher}=github([{display_title:"Daily CT Intelligence Map Update",event:"push",conclusion:null},slotRun(title,"2026-11-05T05:17:36Z")]));
+  assert.equal((await runScheduleDispatcher(ON,at("2026-11-05T05:27:00Z"),fetcher))[0].outcome,"already_started");
 });
 
 test("the evening RadNuc run starts at 16:27 Paris, winter and summer",async()=>{
