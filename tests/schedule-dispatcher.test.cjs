@@ -121,7 +121,7 @@ test("06:17 Paris dispatches update-map with daily mode, its slot and a User-Age
   const result=await runScheduleDispatcher(ON,at("2026-11-05T05:17:00Z"),fetcher); // CET
   assert.deepEqual(plain(result),[{slot:"update-map.yml 17 6 * * *",outcome:"dispatched"}]);
   assert.equal(calls.length,2);
-  assert.match(calls[0].url,/pro-map\/CT-Atlas\/actions\/workflows\/update-map\.yml\/runs\?per_page=10&page=1&exclude_pull_requests=true$/);
+  assert.match(calls[0].url,/pro-map\/CT-Atlas\/actions\/workflows\/update-map\.yml\/runs\?per_page=10&page=1$/);
   assert.equal(calls[1].init.method,"POST");
   assert.match(calls[1].url,/pro-map\/CT-Atlas\/actions\/workflows\/update-map\.yml\/dispatches$/);
   assert.deepEqual(JSON.parse(calls[1].init.body),{ref:"main",inputs:{mode:"daily",slot:"17 6 * * *"}});
@@ -239,7 +239,36 @@ test("2 Dec 2026: a filtered run list an hour behind no longer starts a slot aga
     "update-map.yml 17 18 * * * dispatched",
     ...Array(8).fill("update-map.yml 17 18 * * * already_started")
   ]);
-  assert.ok(gets.every(url=>/\/runs\?per_page=10&page=\d+&exclude_pull_requests=true$/.test(url)),"the list is read with no filter");
+  assert.ok(gets.every(url=>/\/runs\?per_page=10&page=\d+$/.test(url)),"the list is read with no filter");
+});
+
+test("a later page that fails, or an answer with no run list, never dispatches blind",async()=>{
+  // Page 1 holds ten runs newer than the slot, none its own, so page 2 must be read.
+  const newer=Array.from({length:10},(_,index)=>slotRun("Daily CT Intelligence Map Update",new Date(at("2026-11-05T05:30:00Z")-index*30000).toISOString(),{event:"push"}));
+  const failures={
+    "HTTP 502":()=>({ok:false,status:502,json:async()=>({})}),
+    "a body that is not JSON":()=>({ok:true,status:200,json:async()=>{throw new SyntaxError("Unexpected token <");}}),
+    "a timeout":()=>{throw Object.assign(new Error("timed out"),{name:"TimeoutError"});},
+    "no workflow_runs":()=>({ok:true,status:200,json:async()=>({message:"Server Error"})}),
+    "a null body":()=>({ok:true,status:200,json:async()=>null})
+  };
+  for(const [name,answer] of Object.entries(failures)){
+    const calls=[];
+    const fetcher=async(url,init={})=>{
+      calls.push({url:String(url),init});
+      if(init.method==="POST")return {ok:true,status:204};
+      return new URL(String(url)).searchParams.get("page")==="1"?{ok:true,status:200,json:async()=>({workflow_runs:newer})}:answer();
+    };
+    const result=await runScheduleDispatcher(ON,at("2026-11-05T05:37:00Z"),fetcher);
+    assert.deepEqual(plain(result),[{slot:"update-map.yml 17 6 * * *",outcome:"failed",http_status:name==="HTTP 502"?502:null}],name);
+    assert.equal(posts(calls).length,0,name);
+  }
+  for(const body of [null,{},{message:"Server Error"}]){
+    const {calls,fetcher}=github();
+    const answer=async(url,init={})=>init.method==="POST"?fetcher(url,init):{ok:true,status:200,json:async()=>body};
+    assert.equal((await runScheduleDispatcher(ON,at("2026-11-05T05:17:00Z"),answer))[0].outcome,"failed",JSON.stringify(body));
+    assert.equal(posts(calls).length,0,JSON.stringify(body));
+  }
 });
 
 test("only the dispatcher's run of this slot counts: not yesterday's, nor one from another event",async()=>{
