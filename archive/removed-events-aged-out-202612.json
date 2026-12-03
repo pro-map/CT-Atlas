@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-02T11:49:53.027279+00:00",
+  "removed_at": "2026-12-03T11:51:55.286748+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -15219,6 +15219,208 @@
       "country": "Mali",
       "ai_relevance_score": 75,
       "ai_relevance_reason": "Reports a concrete mass arrest of suspects on terrorism suspicions.",
+      "related_articles": []
+    },
+    {
+      "id": "9a238d9fd0cc5803",
+      "incident_id": "inc-bf9deb7419de024a",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNZGU5c01xWURYVWhITUZjLUQ0MDRscUJjYUdEYXBtdnJvVU1SU1BaT2dmVGNqMkFGSDRpVF9LQ24xNzBhUDR0RUNjNVdZM0NJdUxQeC1BWmR5dXVxWlhpYUxOS2pOVnNnMFRrbUtFaWl3eUlTSy1aX3VTcFpST3NqbndTRHVKYnpudkdjTjU2bE15Sjh0MWczbG84QmlPdUViekg5N0lUSEdsZ1FwRFE2QllfT05SMzNjVVVqU1IxNktZSG42aEpMMk0zM0llWDQtcWw4XzQ0MjBXMnJkNUticjF0Sy05UzhENFZGY3BlM09oQU55Z0V5SHpjNU5mZUZJOUN3V1Q0N0FSZlh4RE8zT0dSSWF0aEw4cDQ1TjJwdVBkNEdkWUdKN0ViUGZmbzl4LW94MmtjOEY0ZkZDY2Mxd2ItUzM?oc=5",
+      "title": "Interior Minister: Drone incident indicates new threat",
+      "summary": "The Interior Minister states that the recent drone incidents demonstrate that Germany faces a new security threat.",
+      "original_title": "內政部長：無人機事件表明德國面臨新的威脅",
+      "original_language": "zh",
+      "source": "RFI",
+      "published": "2026-08-05T07:00:00+00:00",
+      "category": "Weapons",
+      "categories": [
+        "Weapons",
+        "Attacks",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "WEAPONS",
+      "country": "Germany",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports the discovery of an explosive-fitted drone and ongoing federal counter-terrorism investigation.",
+      "related_articles": [
+        {
+          "title": "Drone incident at Leipzig Airport - planned attack on ammunition transports?",
+          "original_title": "Drohnenvorfall am Leipziger Flughafen - Anschlag auf Munitionstransporte geplant?",
+          "original_language": "de",
+          "summary": "Authorities are investigating a drone incident at Leipzig Airport over suspected plans to target ammunition transports.",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FZFZ5NzA0ZGlXYUFKNlRERjZJV0VUdEtHaGJ1MXdlYWxSNXZoSHBmcnVROXdMRGUxYzR0cjBQN2xhaEM4RnhGMjFzUUpieWZtTGJvNURLREh1VTYzbUxkZjVyODZaajNCQWZQZmVTZVZRX25iQ2c?oc=5"
+        },
+        {
+          "title": "Germany investigates suspicion that a foreign state tried to detonate an explosive drone at Leipzig airport; lawmaker calls it a Russian terror attempt",
+          "original_title": "גרמניה חוקרת חשד שמדינה זרה ניסתה לפוצץ רחפן נפץ בנמל תעופה בלייפציג. מחוקק: ניסיון רוסי לבצע טרור",
+          "original_language": "he",
+          "summary": "German authorities are investigating suspicions of a foreign-backed explosive drone attack at Leipzig Airport, with lawmakers pointing to a Russian terror attempt.",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "הארץ",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXlTTjJGaXE1Zm11RDJ5eEtfNzJNMFhHR3FPdUlxYkJ2SzJSOWE4TVlOTmp2M1dTSndrdWFCa19WNVNrUmxBSktwUHBsMW5QM3had2U5NjVkSUR0eHpyaUE5dzI3STJIczFjYk1mOThDZllnOW93WVAwSEppdmJmeUw5NWpEYm1WY2phc1h5S0g3a0U0dGE1R2hpMWN3Zkd3UVg5Z0VOSFdzSlpvV2JQRw?oc=5"
+        },
+        {
+          "title": "Federal authorities take over investigation into explosive drone at Leipzig airport",
+          "original_title": "L’enquête sur le drone explosif de l’aéroport de Leipzig, en Allemagne, passe au niveau fédéral",
+          "original_language": "fr",
+          "summary": "The investigation concerning an explosive drone incident at Leipzig Airport in Germany has been elevated to the federal level.",
+          "published": "2026-08-07T07:00:00+00:00",
+          "source": "Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMk80WGdhNDZqY2lqQW9YMERxckcxZWEwaHl4YTJubGx0eHo3WmpsbWxDeWh2V3ptZm5mSFhNRU1vaHc1NWd3ZkJwcjhEMWdhSG9HT0RGZkQxN0RXV1M1ZGpTODc3dFIwc3Nab1pZYVYtR0I0ZGF1S3lvbEY5WGFDRU1MUGNOVXE1NTlGVHVpaFVnX2stYnFGb1F3TEtiYUlDZkpDZGdPMUQwdlh3bFpvS0xmUkNpZ0YwRkNVZDZXbTdOY0VMX21hSW5zbkZHZmFUT0s5VVl0YWRqdUdQNjBtLVhCZmxLbjF5cTBLU1JqdFd6V1FnLWtlYUEybw?oc=5"
+        },
+        {
+          "title": "Drone with explosives discovered at German airport",
+          "original_title": "德機場發現載爆炸裝置無人機 展開反恐調查",
+          "original_language": "zh",
+          "summary": "Authorities launched a counter-terrorism investigation after a drone carrying explosives was found at a German airport.",
+          "published": "2026-08-05T07:00:00+00:00",
+          "source": "大紀元",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yLWNvWEZhdVlRdzF5dHRER3dLMlpIZTJKUVpwdk13eWRySncxWUxPYThHT1RUSVp4UDdweUlnenhhQnYzT2Z5S3FwOEFYZkNIZUpaNHNzMnRrQlBlYW5F0gFkQVVfeXFMTlNGMzcwV1kwdG9tMzlzZGxhQktnbllxNEFhRWl0NUdwS1RlRDc1bXNpekFYMmIwaXYzN2xoZHFoZjJkeF81Y0ZOLTBsb0xEU3ZfcUNkLVR6LW1hLWQ0YXZzOTJvNA?oc=5"
+        },
+        {
+          "title": "Explosive-laden drone near German airport",
+          "original_title": "德國東部機場驚現攜炸彈無人機 DHL貨機空中擦撞後緊急轉降",
+          "original_language": "zh",
+          "summary": "A drone carrying explosives was found in eastern Germany, leading to a collision with a cargo plane.",
+          "published": "2026-08-05T07:00:00+00:00",
+          "source": "上報Up Media",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SLTFsS2psRE1nQVJsT0lRY2QyOFp1YlJ2TWxTdGJFU2g1ZDd2NjM3OXZtSE8ydlREc1ZmME8xQmNCNUJJMTRXcUlwNWFwc2tZbnJLQmlRVUdwbTVja0lBQ09FbW5pMWM?oc=5"
+        },
+        {
+          "title": "Drone explosion in Leipzig",
+          "original_title": "莱比锡发生无人机爆炸，德政客：不排除“外国势力”",
+          "original_language": "zh",
+          "summary": "A drone explosion occurred in Leipzig; German politicians are investigating potential foreign actor involvement.",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "潮新闻客户端",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96UGJfZzNqalhCaDBRVTFNYklXMjUyeFdKbTF1a1JjR0gxenVjSmgySm9Qa3VqWV84WmU2Um1Zdkphc2JkX004emdTV3RtWmpqV0FaSFZ2QnlDeF9IaG96d1A4S1JmRnRFM0tVazVaMTRMVUE?oc=5"
+        },
+        {
+          "title": "Drone incident at Leipzig Airport",
+          "original_title": "萊比錫機場遭無人機闖入 德國反恐部門展開調查",
+          "original_language": "zh",
+          "summary": "German counter-terrorism authorities are investigating after a drone breached Leipzig Airport.",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "你的公共電視",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zcm1kUDBtMnE2aklVRWZxdXpiRG9CZEswbTBBUzRSOER2d2hNV0NaVENZTGtIOUQxaWVSMFZIRVo3b3lYaGFRUDJraUFheEU?oc=5"
+        },
+        {
+          "title": "Interior Minister comments on drone explosives discovery",
+          "original_title": "萊比錫機場發現載有爆炸裝置無人機 內政部長稱德國面臨新安全威脅",
+          "original_language": "zh",
+          "summary": "The discovery of a drone carrying explosives at Leipzig Airport is being treated as a new security threat by the government.",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "Now 新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91bkpEUmlOLWVpUFJHQWhqVXRiR3lSeHlneWR3eUNoUWQtNDdiWGhnT1hKNWQzMkhueldDSUwyVTZfUGFSNGZ5MlNMbkZSTEZvTVVYRXpzSzhIREE2X3hxTVdBbW1HRXNWaDZ2MA?oc=5"
+        },
+        {
+          "title": "Alarm over drone-delivered explosives in Germany",
+          "original_title": "德國機場現炸彈無人機引恐慌- 國際",
+          "original_language": "zh",
+          "summary": "The discovery of an explosive-laden drone at a German airport has raised widespread security concerns.",
+          "published": "2026-08-07T07:00:00+00:00",
+          "source": "大公文匯網",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rTF9XVnFfNW5XblA5dTUzaGFhekdHbHVjeHJFVS1ob3luRkpwRldlOFRFRWNLMXlaQV9hZUo2clpER081MTMwZXJnZ1p4bVVVdVNnSV9id3VmYUR3TWxvQW92U2Y4dDYxN3JwQzBaYWFIWUlt?oc=5"
+        },
+        {
+          "title": "Germany: Drone discovered at Leipzig airport was equipped with an explosive device, investigators say",
+          "original_title": "En Allemagne, le drone découvert à l’aéroport de Leipzig était équipé d’un « engin explosif », selon les enquêteurs",
+          "original_language": "fr",
+          "summary": "Investigators in Germany report that a drone discovered at Leipzig airport was fitted with an explosive device.",
+          "published": "2026-08-05T07:00:00+00:00",
+          "source": "Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOSGpSSVpKQ0d3MXhubVJnbERwb3NPTzVDMG9NNkNBVDRSM2tDSkxpWE5DQTdibFUySXdRanNSdEF0M3BvbmdNQnk4U09BS0hIRkVDYy00d2ZWR0tWblJKZlpnOXBFV3h0LUJvRDBVYUpmdEtNWWRRVzNjcEhhVVpvNkVFWmg3Yi1uVFdKdXN2Q2UyeWV0RHIzcDlRMXFCdDNhNHEtNGx1bWoyZ3ZMWEM2dnBudmROT0F3MUR6b3E2VE5MQkE2aWZtemEzM2xsM1VnUVNWU3M4VUN2LW0zcFE2VWp1bk9xUzJOaXZXU1JMUXR1OVhCa1FmdzFQQ0R0N1NacHZjLWdTSWpGdUhuamNTRlRTX3hHV0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d7239c468ff844f5",
+      "incident_id": "inc-ae6ff05e90c40961",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalhXUzUxODI3YmgtanRJQW0xTGVscFZ4U0JTVTRYaW9XcmVseEd0a2RPNUJiLVQ2TmNOWGVFODhwbTR4RDYwX2JUSkJqY3BFM0JVRDUzUWVsbmNSMEpMTDc2bkRuRDlOZVdPQkUwSTc1Y2VwbFU0Mko4NXc3ZDVUV1Bxc25pa2lCMThlSWF4REpHeGdZd1QwVGNhaUdqcXRJMF85SG1lcXM2TWd3VUE?oc=5",
+      "title": "Arrest made in Saarland linked to Al-Sarawi smuggling ring",
+      "summary": "Law enforcement arrested a member of the Al-Sarawi smuggling network in Saarland.",
+      "original_title": "Schleuserbande Al-Sarawi: Festnahme im Saarland",
+      "original_language": "de",
+      "source": "FAZ",
+      "published": "2026-08-05T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "region": "Saarland",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Concrete arrest of a smuggling ring member associated with extremist militant logistics.",
+      "related_articles": []
+    },
+    {
+      "id": "5f42e2b8b70d24fb",
+      "incident_id": "inc-b9b7fe6b5137e6c7",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWEFaNUd5RGhQcGxzdURxSHFVY1JCd3lwdGJpYmR5NjFTcWc5RjNNcjVIZWJlN2RGUEhMWWVwWk1EVUV1cy1SUXFvUmM5VVQtNW1GVmxCVkpDQVNGNGVSVDlmTHR0ZFhPUXJGeVBmQm56QkVUeUY3Y2xpMDc3Q2wtZ2NqbUpZc3ZGS0xuVjhINi1kZGljNnc5b0NGUktYUkdCTlJRdUxUQVZGNnM?oc=5",
+      "title": "Security forces launch extensive operation in Qalandiya refugee camp",
+      "summary": "Israeli security forces have launched a widespread military operation in the Qalandiya refugee camp.",
+      "original_title": "כוחות הביטחון פתחו במבצע נרחב במחנה הפליטים קלנדיה",
+      "original_language": "he",
+      "source": "הארץ",
+      "published": "2026-08-05T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports an ongoing active security operation.",
+      "related_articles": []
+    },
+    {
+      "id": "b2f2acd662ed2849",
+      "incident_id": "inc-bf9deb7419de024a",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yLWNvWEZhdVlRdzF5dHRER3dLMlpIZTJKUVpwdk13eWRySncxWUxPYThHT1RUSVp4UDdweUlnenhhQnYzT2Z5S3FwOEFYZkNIZUpaNHNzMnRrQlBlYW5F0gFkQVVfeXFMTlNGMzcwV1kwdG9tMzlzZGxhQktnbllxNEFhRWl0NUdwS1RlRDc1bXNpekFYMmIwaXYzN2xoZHFoZjJkeF81Y0ZOLTBsb0xEU3ZfcUNkLVR6LW1hLWQ0YXZzOTJvNA?oc=5",
+      "title": "Drone with explosives discovered at German airport",
+      "summary": "Authorities launched a counter-terrorism investigation after a drone carrying explosives was found at a German airport.",
+      "original_title": "德機場發現載爆炸裝置無人機 展開反恐調查",
+      "original_language": "zh",
+      "source": "大紀元",
+      "published": "2026-08-05T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "Germany",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Serious counter-terrorism incident involving explosives.",
+      "related_articles": []
+    },
+    {
+      "id": "b1ade91efbcf46f9",
+      "incident_id": "inc-0e1ee71a6dc8fac0",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVoxVUVLUWJLRmNpU1lUUlBaMVFSWWFGeU1ubTRaQWpCVjl3Rkw0MGJkWGQwU0Rja1RGd1JORGU2NUVvakNqUEJyTFhUZVZFc2RfLUhDWlA2Y3dnOUUyRVVmZGxQQmwtbUROVDY1aEFCSi03RlNYVXM5bENhZExoenBibV9la0xObktCa1NRVVVVUTRfUi1XSHR0eW5oMlF4STE0QlZYYzFYVnprUFBaU0hHMWtlY0dYcnc?oc=5",
+      "title": "NAF Airstrike Obliterates Terrorist Enclave in Borno, 12 Insurgents Killed",
+      "summary": "A Nigerian Air Force airstrike obliterated a terrorist enclave in Borno State, resulting in the deaths of 12 insurgents.",
+      "original_title": "NAF Airstrike Obliterates Terrorist Enclave in Borno, 12 Insurgents Killed",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-05T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Borno State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete military airstrike by the Nigerian Air Force targeting a terrorist enclave and neutralizing insurgents.",
       "related_articles": []
     }
   ]
