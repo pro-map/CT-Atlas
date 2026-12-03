@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "a5aab08d4d7da8f82aac68ef00e77fbc3c11e6658955ac4f91a9294c40600b12",
+  "events_sha256": "ce880d99a2b27ad69fced7f7c34d0666b019cc3581e04a551b1217139b12962f",
   "top_level_keys": [
     "project",
     "database_type",
@@ -51,14 +51,14 @@
       "sha256": "c4234c91052f620e121bb61f4d8962a89af0818caab2a42f241ce28e443beea1"
     },
     "2026-10": {
-      "events": 3617,
-      "bytes": 23667959,
-      "sha256": "16f27e6d40485584040253aa504e893e30bbca95e6f5e9e61afc52f39ec06579"
+      "events": 3616,
+      "bytes": 23665207,
+      "sha256": "2d06cf8509120d916e8f948c398e531278540c79351341d2ccc2c5bc8d6ef5b5"
     },
     "2026-09": {
       "events": 1499,
-      "bytes": 8533494,
-      "sha256": "1a22921e2963981b94015db72741925c4da02d614300059d36ad0326a0c81ef2"
+      "bytes": 8534472,
+      "sha256": "f4823783c7e2b6d58f3a8f16deef4cf5a351cbe8a100d1dc3d64764f6326385c"
     },
     "2026-08": {
       "events": 302,
@@ -798,7 +798,7 @@
       "UK Government / Counter-Terrorism"
     ],
     "last_updated": "2026-12-03T05:55:29.023643+00:00",
-    "number_of_events": 9836,
+    "number_of_events": 9835,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
