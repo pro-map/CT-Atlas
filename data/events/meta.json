@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "c86a8c27447a3a5e6edbc12939d989b46841612087b15e4cf9243420c1d89e21",
+  "events_sha256": "4d9c2ca7f014e51c3575a4b8c4eb39d5b8cbd7e4a84022e2e40f83efdec84152",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,14 +41,14 @@
   ],
   "months": {
     "2026-12": {
-      "events": 322,
-      "bytes": 1714619,
-      "sha256": "77a6fa9f6d6bfa6d5f4067a78d6b358700171628618b18b77ed7e7a7358b0ce3"
+      "events": 372,
+      "bytes": 1945588,
+      "sha256": "28849ef433386360f9d6e0f01e3e3b103fd74f9d164d035d170f24be2a694238"
     },
     "2026-11": {
-      "events": 4134,
-      "bytes": 25541878,
-      "sha256": "7a6e860663ff61dcddb6ef8a833a74b838271a2b7744b72fd54f60d5778c7e33"
+      "events": 4135,
+      "bytes": 25591071,
+      "sha256": "0dcb1773fc7ffca4930db7edbdb7ebf17ffb9f7095f30dd247eb3dc672542bdf"
     },
     "2026-10": {
       "events": 3616,
@@ -61,9 +61,9 @@
       "sha256": "f38805b9b1b238b01a4926a8a0f7594341ae3f07db66d19f1e2e5b29622b3456"
     },
     "2026-08": {
-      "events": 297,
-      "bytes": 1370027,
-      "sha256": "7e42ba3ca5ed1c490685c3565cf127f202f780d5357fe5af9b47d06b78aec6fe"
+      "events": 295,
+      "bytes": 1363652,
+      "sha256": "272b8c2b2e86ebd8c02124e6d74d5d1ad8c81df0895d7df16f0b3483c24a67b1"
     }
   },
   "metadata": {
@@ -220,40 +220,44 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-03T11:18:39.078559+00:00",
-      "last_attempt_at": "2026-12-03T11:18:39.078559+00:00",
-      "published_at": "2026-12-03T11:52:12.909284+00:00",
+      "run_started_at": "2026-12-03T17:18:49.694945+00:00",
+      "last_attempt_at": "2026-12-03T17:18:49.694945+00:00",
+      "published_at": "2026-12-03T18:12:40.832283+00:00",
       "recent": {
-        "candidates": 3470,
-        "reviewed": 3470,
-        "cached": 2705,
-        "new_reviews": 765,
+        "candidates": 3748,
+        "reviewed": 3708,
+        "cached": 2734,
+        "new_reviews": 974,
         "official_auto_accepted": 0,
-        "retained": 143,
-        "rejected": 3327,
-        "pending": 0,
-        "status": "complete",
-        "calls": 23,
-        "primary_calls": 22,
-        "overflow_calls": 1,
-        "reasons": [],
-        "window_start": "2026-11-30T11:18:39.078559+00:00",
-        "window_end": "2026-12-03T11:18:39.078559+00:00"
+        "retained": 168,
+        "rejected": 3540,
+        "pending": 40,
+        "status": "partial",
+        "calls": 81,
+        "primary_calls": 54,
+        "overflow_calls": 27,
+        "reasons": [
+          "transient_error"
+        ],
+        "window_start": "2026-11-30T17:18:49.694945+00:00",
+        "window_end": "2026-12-03T17:18:49.694945+00:00"
       },
       "backlog": {
-        "candidates": 506,
-        "reviewed": 506,
-        "cached": 488,
-        "new_reviews": 18,
+        "candidates": 533,
+        "reviewed": 514,
+        "cached": 514,
+        "new_reviews": 0,
         "official_auto_accepted": 0,
-        "retained": 1,
-        "rejected": 505,
-        "pending": 0,
-        "status": "complete",
-        "calls": 1,
-        "primary_calls": 1,
+        "retained": 0,
+        "rejected": 514,
+        "pending": 19,
+        "status": "partial",
+        "calls": 0,
+        "primary_calls": 0,
         "overflow_calls": 0,
-        "reasons": []
+        "reasons": [
+          "transient_error"
+        ]
       },
       "maintenance": {
         "candidates": 0,
@@ -273,25 +277,27 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1218,
-          "empty_feeds": 489,
-          "throttled": 15,
-          "failed": 2,
+          "successful": 1220,
+          "empty_feeds": 493,
+          "throttled": 12,
           "deduplicated_urls": 288
         },
         "gdelt": {},
-        "errors": 2,
-        "status": "partial"
+        "errors": 0,
+        "status": "complete"
       },
       "reasons": [
-        "source_errors",
+        "transient_error",
+        "recent_pending",
+        "backlog_pending",
+        "geolocation_pending",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 6900,
-        "retired": 460,
-        "cancelled_history": 377,
+        "expired": 6744,
+        "retired": 467,
+        "cancelled_history": 363,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -304,67 +310,70 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 23,
-          "used_today": 23
+          "used_this_run": 54,
+          "used_today": 77
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 1,
-          "used_today": 1
+          "used_this_run": 27,
+          "used_today": 28
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 1,
+        "historical_calls_used": 0,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
-        "status": "complete",
-        "pending": 0,
-        "located": 9413,
-        "unlocated": 455,
-        "completed_unlocated": 455,
+        "status": "partial",
+        "pending": 32,
+        "located": 9428,
+        "unlocated": 489,
+        "completed_unlocated": 457,
         "outcome": "success",
-        "processed_this_run": 39,
-        "review_required": 315
+        "processed_this_run": 20,
+        "review_required": 317
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-03T09:28:25.613543+00:00",
+          "last_attempt_at": "2026-12-03T15:28:24.510730+00:00",
           "status": "partial",
-          "reviewed": 110,
-          "pending": 493,
-          "candidates": 603,
-          "recent_pending": 278,
-          "backlog_pending": 215,
+          "reviewed": 0,
+          "pending": 494,
+          "candidates": 494,
+          "recent_pending": 274,
+          "backlog_pending": 220,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 47,
-            "searched_queries": 47,
+            "attempted_queries": 3,
+            "searched_queries": 3,
             "failed_queries": 0,
-            "pending_queries": 3,
+            "pending_queries": 47,
             "complete": false,
-            "stop_code": "queue_capacity_reached"
+            "stop_code": "http_503"
           },
-          "stop_code": "budget_reached"
+          "stop_code": "http_503"
         }
       ],
-      "finalized_at": "2026-12-03T11:53:10.768697+00:00",
+      "finalized_at": "2026-12-03T18:13:43.050896+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 1
+        "gemini-3.5-flash-lite:503": 27,
+        "gemini-3.1-flash-lite:503": 27
       },
       "health": {
-        "state": "healthy",
-        "reasons": [],
-        "events_published_last_24h": 122,
-        "events_published_median_14d": 137.5,
-        "new_reviews": 765,
-        "recent_pending": 0,
-        "review_share": 1.0,
+        "state": "degraded",
+        "reasons": [
+          "geolocation_incomplete"
+        ],
+        "events_published_last_24h": 125,
+        "events_published_median_14d": 136.5,
+        "new_reviews": 974,
+        "recent_pending": 40,
+        "review_share": 0.961,
         "thresholds": {
           "starved_events_ratio": 0.25,
           "degraded_events_ratio": 0.5,
@@ -378,63 +387,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 03 Dec, 12:52 Paris: Recent intelligence highlights high-impact security developments across multiple regions, including a deadly militant assault resulting in 22 fatalities in eastern Democratic Republic of the Congo, an IED attack killing three soldiers in Mandera, Kenya, and a cruise missile interception causing four injuries in Riyadh, Saudi Arabia.",
+      "overview": "As of 03 Dec, 19:12 Paris: Recent counter-terrorism developments highlight major kinetic operations and insurgent attacks across multiple regions. In Syria, security forces thwarted an ISIS-linked bombing and assassination plot in Rural Damascus. Meanwhile, in Yemen, Houthi shelling in the Lahj governorate resulted in the deaths of four children and injuries to six others, and in Kenya, an IED attack in Mandera killed three soldiers.",
       "developments": [
         {
-          "event_id": "92015c5889cb9b81",
+          "event_id": "2cd9b87b8f079634",
+          "severity": "CRITICAL",
+          "category": "Counter Terrorism Action",
+          "headline": "Bombing plot thwarted in Syria",
+          "detail": "Syrian security forces conducted a crackdown, thwarting a bombing plot and dismantling an assassination cell linked to ISIS.",
+          "location": "Syria, Rural Damascus"
+        },
+        {
+          "event_id": "c6c08d20fc20e3cf",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "22 people killed by rebels in eastern Democratic Republic of Congo",
-          "detail": "Rebel fighters killed 22 people in a violent attack across the eastern region of the Democratic Republic of the Congo.",
-          "location": "Democratic Republic of the Congo"
+          "headline": "Houthi explosive attack kills children in Lahij",
+          "detail": "An explosive attack attributed to the Houthis killed 4 children and wounded 6 others in Lahij governorate.",
+          "location": "Yemen, Lahij"
         },
         {
           "event_id": "34d574c3eb690359",
           "severity": "CRITICAL",
           "category": "Attacks",
           "headline": "Three KDF soldiers killed in Mandera IED attack",
-          "detail": "Three Kenya Defence Forces soldiers were killed and seven others injured following an improvised explosive device attack in Mandera.",
+          "detail": "Three Kenya Defence Forces soldiers were killed and seven others injured in an IED attack in Mandera.",
           "location": "Kenya, Mandera"
-        },
-        {
-          "event_id": "3ba7e0c8111c3ef6",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Four injured in Riyadh following cruise missile interception",
-          "detail": "Four people sustained injuries in Riyadh due to falling debris after the successful interception of a Houthi cruise missile.",
-          "location": "Saudi Arabia, Riyadh"
-        },
-        {
-          "event_id": "797683dc2cfb7e66",
-          "severity": "HIGH",
-          "category": "Attacks",
-          "headline": "ADF kills over 20 civilians in Mambasa village attacks",
-          "detail": "Over 20 civilians were killed by ADF fighters during coordinated attacks across four villages in Mambasa, Ituri.",
-          "location": "Democratic Republic of the Congo, Ituri"
         },
         {
           "event_id": "317e8e448a62fe84",
           "severity": "HIGH",
           "category": "Counter Terrorism Action",
-          "headline": "Pakistani army eliminates 16 terrorists in security operations in Balochistan",
-          "detail": "The Pakistani army eliminated 16 terrorists during targeted security operations in Balochistan.",
+          "headline": "Pakistani army eliminates 16 terrorists in Balochistan",
+          "detail": "The Pakistani army eliminated 16 terrorists during security operations in Balochistan.",
           "location": "Pakistan, Balochistan"
+        },
+        {
+          "event_id": "a5fc712e6ce5c1b2",
+          "severity": "HIGH",
+          "category": "Counter Terrorism Action",
+          "headline": "Military airstrikes neutralise 15 bandits in Zamfara",
+          "detail": "Nigerian military airstrikes targeted a terrorist commander's wedding gathering, neutralising 15 bandits in Zamfara State.",
+          "location": "Nigeria, Zamfara State"
         },
         {
           "event_id": "65289a1dae1f1fec",
           "severity": "HIGH",
           "category": "Arrests",
-          "headline": "Suspect arrested in Herford district for allegedly planning livestreamed knife attack",
-          "detail": "Law enforcement in the Herford district of North Rhine-Westphalia arrested a suspect accused of plotting a knife attack with a live internet broadcast.",
+          "headline": "Suspect arrested in Herford district for planned knife attack",
+          "detail": "Law enforcement in Herford district arrested a suspect accused of planning a knife attack with live internet broadcast.",
           "location": "Germany, North Rhine-Westphalia"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-03T11:52:04.059149+00:00",
+      "generated_at": "2026-12-03T18:12:31.088808+00:00",
       "candidate_events": 80,
-      "top_hash": "ff61c833404102082b3b345a661afcd8e9445f8e104fb33fca14663894973fba",
+      "top_hash": "276bfc9d363b4a7940bc6efdcf390dfbc8f9ea23b1298d25d253080e5ad115f6",
       "top_event_count": 10,
       "reused": false
     },
@@ -712,10 +721,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 82,
-      "corroboration_hold_listed_outlet": 9,
-      "already_reviewed_articles": 2038,
-      "duplicate_input_articles": 6303
+      "corroboration_hold_same_minute_burst": 62,
+      "corroboration_hold_listed_outlet": 11,
+      "already_reviewed_articles": 1948,
+      "duplicate_input_articles": 5662
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -797,8 +806,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-03T11:52:12.909284+00:00",
-    "number_of_events": 9868,
+    "last_updated": "2026-12-03T18:12:40.832283+00:00",
+    "number_of_events": 9917,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -811,22 +820,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 9829,
-      "ai_processed_this_run": 39,
-      "ai_pending_at_start": 39,
-      "city": 3555,
-      "region": 3128,
-      "country_capital": 2730,
-      "unlocated": 455,
-      "mapped_total": 9413,
-      "high_confidence": 8513,
-      "medium_confidence": 965,
-      "low_confidence": 390,
+      "cached_events": 9865,
+      "ai_processed_this_run": 20,
+      "ai_pending_at_start": 52,
+      "city": 3557,
+      "region": 3136,
+      "country_capital": 2735,
+      "unlocated": 489,
+      "mapped_total": 9428,
+      "high_confidence": 8527,
+      "medium_confidence": 966,
+      "low_confidence": 424,
       "methods": {
-        "ai_region_coordinates": 3125,
-        "ai_city_geonames": 3421,
-        "unresolved_city_no_capital_fallback": 280,
-        "ai_country_capital": 2729,
+        "ai_region_coordinates": 3133,
+        "ai_country_capital": 2734,
+        "unresolved_city_no_capital_fallback": 282,
+        "ai_city_geonames": 3423,
+        "awaiting_ai_geolocation": 32,
         "ai_unlocated": 136,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 102,

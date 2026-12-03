@@ -1,5 +1,2416 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T11:52:14.889078+00:00",
-  "events": []
+  "updated_at": "2026-12-03T18:12:42.781378+00:00",
+  "events": [
+    {
+      "id": "793e5ae2822f2493",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Los ataques con drones no paran: nuevo golpe contra la Fuerza Pública deja muertos y heridos",
+      "summary": "Los ataques con drones no paran: nuevo golpe contra la Fuerza Pública deja muertos y heridos Colombia.com",
+      "original_title": "Los ataques con drones no paran: nuevo golpe contra la Fuerza Pública deja muertos y heridos",
+      "original_summary": "Los ataques con drones no paran: nuevo golpe contra la Fuerza Pública deja muertos y heridos Colombia.com",
+      "original_language": "es",
+      "collection_language": "es",
+      "collection_language_name": "Spanish / Latin America",
+      "collection_locale": "MX:es-419",
+      "published": "2026-11-30T18:21:15+00:00",
+      "source": "Colombia.com",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRGF0NFZBendUOVhiYnJHb3FlU1pON2djU1lDM3NsN0U2b0hrQlQ5Qi1aeUtGQlZrRFpMeU1XOTE5VkJHdEQzdWg2bEozTXZXVTVKX3lFMk5fcHBPemhzNVQ5bGNtZzJYa08xWjdFT2lMcUxtblZBRTJwZGxJYW50dkxhNWxsVXozQ0EzMlNSUTgtOGNqbGRua2dPTDRlaVZmM1dvUkU3QmVKYlVGMWpRVlhsMFBMd0FJanRVcw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "fc49d60a63f6d1148873268bf4011c80fcef72b4ab8b0f691bdd89b62d390d13"
+      ],
+      "sources": [
+        "Colombia.com"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-30T18:21:15+00:00",
+      "last_reported": "2026-11-30T18:21:15+00:00"
+    },
+    {
+      "id": "e3d68d55650e1830",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "title": "Malatya Barosu’ndan terör propagandasına sert tepki!",
+      "summary": "Malatya Barosu’ndan terör propagandasına sert tepki! Malatya Sonsöz Haber",
+      "original_title": "Malatya Barosu’ndan terör propagandasına sert tepki!",
+      "original_summary": "Malatya Barosu’ndan terör propagandasına sert tepki! Malatya Sonsöz Haber",
+      "original_language": "tr",
+      "collection_language": "tr",
+      "collection_language_name": "Turkish",
+      "collection_locale": "TR:tr",
+      "published": "2026-12-01T06:30:00+00:00",
+      "source": "Malatya Sonsöz Haber",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQWctSGx4MVJKU19taENKT3NSQnhLUVpVR205bWdpZTQ0TjBEcFJxeHU1bDFaMHQxUHFxWEMtSDViRUNKMUJjOGZvVC0tRXBfeFA5MHo1X2pjS3AzV0w2T2RKNm9aS1RGX0FPZ29USk9tZnVNbi1zSWNYd1RubDFyUU1JR3JHMUhETklRNnk4LVJTT3J5RmJlTTFRWW9kbHPSAZ8BQVVfeXFMTUFnLUhseDFSSlNfbWhDSk9zUkJ4S1FaVUdtOW1naWU0NE4wRHBScXh1NWwxWjB0MVBxcVhDLUg1YkVDSjFCYzhmb1QtLUVwX3hQOTB6NV9qY0twM1dMNk9kSjZvWktURl9BT2dvVEpPbWZ1TW4tc0ljWHdUbmwxclFNSUdyRzFIRE5JUTZ5OC1SU09yeUZiZU0xUVlvZGxz?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "4ba6179bd16f81cdb622a5e8710956708f63eaff3b5fedd785cbeb90b3d0dfd1"
+      ],
+      "sources": [
+        "Malatya Sonsöz Haber"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T06:30:00+00:00",
+      "last_reported": "2026-12-01T06:30:00+00:00"
+    },
+    {
+      "id": "ec42defe644723a6",
+      "category": "Radiological/Nuclear",
+      "categories": [
+        "Radiological/Nuclear"
+      ],
+      "title": "জৈন্তাপুর সীমান্তে ১৯ বিজিবির অভিযানে ২০টি উচ্চক্ষমতাসম্পন্ন বিস্ফোরক উদ্ধার",
+      "summary": "জৈন্তাপুর সীমান্তে ১৯ বিজিবির অভিযানে ২০টি উচ্চক্ষমতাসম্পন্ন বিস্ফোরক উদ্ধার Rupali Bangladesh",
+      "original_title": "জৈন্তাপুর সীমান্তে ১৯ বিজিবির অভিযানে ২০টি উচ্চক্ষমতাসম্পন্ন বিস্ফোরক উদ্ধার",
+      "original_summary": "জৈন্তাপুর সীমান্তে ১৯ বিজিবির অভিযানে ২০টি উচ্চক্ষমতাসম্পন্ন বিস্ফোরক উদ্ধার Rupali Bangladesh",
+      "original_language": "bn",
+      "collection_language": "bn",
+      "collection_language_name": "Bengali",
+      "collection_locale": "BD:bn",
+      "published": "2026-12-01T06:46:00+00:00",
+      "source": "Rupali Bangladesh",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54enhWN1lsc1pnSlZDVV90OGFBRm1BMmIxOGZzWmV3VzcxclBZWnE2ZjI3a192VWRZT0pPZjQ3VU1rVGhyVTFMSklnT2FHR2RMYmNXbHhGek9NXzZSUy1zVm5aT1N4OUFhUTZRblpOdw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "5f882f8889b172bfbf6d2f0bc499e24dc023bf9bbd5031a054972e34324c5972"
+      ],
+      "threat_taxonomy_version": "threat-topics-v1-20261008",
+      "threat_categories": [
+        "Radiological/Nuclear"
+      ],
+      "cbrn_subgroups": [
+        "RADNUC"
+      ],
+      "sources": [
+        "Rupali Bangladesh"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T06:46:00+00:00",
+      "last_reported": "2026-12-01T06:46:00+00:00"
+    },
+    {
+      "id": "04124b92235ba9b8",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "\"دار المعدات\" تبرم عقداً بـ6.3 مليون دولار مع \"الصحة القابضة\"",
+      "summary": "\"دار المعدات\" تبرم عقداً بـ6.3 مليون دولار مع \"الصحة القابضة\" العربية",
+      "original_title": "\"دار المعدات\" تبرم عقداً بـ6.3 مليون دولار مع \"الصحة القابضة\"",
+      "original_summary": "\"دار المعدات\" تبرم عقداً بـ6.3 مليون دولار مع \"الصحة القابضة\" العربية",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-01T06:58:00+00:00",
+      "source": "العربية",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxONmZNQmlzWFZCb05yUGtjTWZxWThaTUZ1VlFyMGhvdlNIU2RvdVNscEs5dFZ4WUlXc1BseFFDTHZVc0NBUGhHenU3Wm5JZ1daTWNkbXRwWjhBcm5UdkRPUmVuR1Q2ZnMyM0ZYRkc0Z3lsbmFoQnduc19LZ2x0U012aEhZWjE5QUc0Mjgxb1BzRHNsd0syZVBLeWlLY2llYnhDb25lS2ZYdllFTTFjbFhOczRHV1RtWmdlNWdPcGo3cHJzYlpDYkVGM3Jmdy1veC15MU1yOVFPbWJXeFZ1THI3U202bmU0XzgxakpJYkRLVnNKYlV3TG1QbWZjT0k3RVNxWS0zczBVM1VYOVNNd3RxaXFUeGdmZXdBSkRIRDZZZXNLWlBvcm5RcGRyS3RncGJmTEVWQ3RNQ3RoaGRUb2VQY0tzNkdqR0xwc0E3aEdjZlA4YVVPTWd5ZExpTHI3Z0xVUmZIcGptN3QxUHBKYmQxTHRGdUxjekpVN2NxRXJoNTZGeDlKZlRYWEtSVXRnT2JWeGNvT2JTYW4wVlVlUW1FTFJBd2JERmF1aHFhNWI5Qm9PWVoyeG1lVGtaUTY3bzhpc2FtQWpYUU9kVGk5MVNINmFn0gHXA0FVX3lxTE1vRkdYZkZNV1ZPOXRzTFhXdmN6WjRJZmdzSUl2MHFBb0tZNkhvMU9SS0lUSXZKdlJ4SlM4bS1pUjVMcXgtUlhoY1FkdUYzd1ZOcHpWc1hZMjU0TzBsdldyakNaSzNxVmliSTFTVVk4eGFaVDc3V2FxdTRNRWNhNE12V3Z4ODB4cXpCUTBrUWdOS2lrc1hWQUl4M3dJYjJwWUtnR1drMU5NQkVGWTFQLXZMckR5bHlEUTN2dkp0VHZtU3BqaVNVYzVfbXMyR0g2R1lyR0U2M1VDdlhSdTEyZjNDbG1lQzh5STNzMG5uNktoS1lkcEVsOUJacWZOR0VYWFlxSVBDQTZhRVloSkx5ekpWQVBwVUdQZlJieFIxWDcxQy0waWlXMkdLZDhGUmU4NlphODR2REdKcVdLZXAtdEZHRG9fcTFjSTdJYVFsOTRJZS0xRHhvek1tdWVrX1d6Zk0tVE9zMmNMR0NjZTZ2TXZzZXFpMEg1UmZ1TzZGLUxyMUs0dWtwRUdGRXZFUnVUWTI0NFRTWnFMVTIxc2xvaE5Gckl3M2JIczZLbW5TWTk5NFNxem1jTjRockc0WmJhRnZWOWdocHlXaUl0Nk03a3c1QXpGdXBGSQ?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "alarabiya.net",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "b6af3956343f4673600ab1e0f8d39a1693d48fb001efff44a0996b8fb3d7a660"
+      ],
+      "sources": [
+        "العربية"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T06:58:00+00:00",
+      "last_reported": "2026-12-01T06:58:00+00:00"
+    },
+    {
+      "id": "0647e9e58aa851ce",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Media, due chiese incendiate in un attacco di coloni a Taybeh e Aboud",
+      "summary": "Media, due chiese incendiate in un attacco di coloni a Taybeh e Aboud ANSA",
+      "original_title": "Media, due chiese incendiate in un attacco di coloni a Taybeh e Aboud",
+      "original_summary": "Media, due chiese incendiate in un attacco di coloni a Taybeh e Aboud ANSA",
+      "original_language": "it",
+      "collection_language": "it",
+      "collection_language_name": "Italian",
+      "collection_locale": "IT:it",
+      "published": "2026-12-01T07:06:00+00:00",
+      "source": "ANSA",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY3pNc2lVNjB4N3VuOU1Nbk5VYmVwUmtsXzMybHpRbFBBNDhLb0FhaE1Mb2RZYjYweFBBX0ZpcVVCU2Q1cGVmMU9zbTN0UXA5MmFZXzhKS2h4anY1ODh2T3ZQNTJfTWpoTEprUm1yTjl5b3dIU1oxSm1Cc25DNHFkWVJBMU9hYkstQXcyZ2E2U2EySG9UQTVwRXZwVGRGOWlmVEpRQTl6YWNtWWd3cnRScVYteWE2MUN5LUZZYzIxamFxQXBUdm9PZVMtbjFVN3VPb2YyNFBxc1JJcVQ1eGhOU0pMNFdYQk45dC10eGpVdURMd9IB9wFBVV95cUxOWjRzVUN3akpWQXZBUjNsTUxTUUMxTWlYTzZiT29tM2xnbVgyOUYyeVYyd3FhOF8xczNMZnp0NW5heXR0aDg1MkpvcTh5WF9HR3dSYjVfY1V4bHYxTm5HTkxkSnBzRmZpUDhUU2VuWjNocWp2MXhUaTlvMmM0Wm5nZ3VrUjk2U3Rtd1gzOGVOWHV5UzVNVVFJVkR3ZUszM2ZiS2FMWXZXNW5LYVlvT3NlLWZsdWxRdUk4OFJJQmc2cHcyU1lzbGpieFlPZm1Yc1hEMU5CeHVSTE9KQnR3Z2lVZnY0WW9lakRtRm1fLTZtTUxJd0gzYk5j?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "ansa.it",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "11303c98b1023744b5f384b4e58d3c613c4f4d94e869fab44f9b5eda3e0f76c2"
+      ],
+      "sources": [
+        "ANSA"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T07:06:00+00:00",
+      "last_reported": "2026-12-01T07:06:00+00:00"
+    },
+    {
+      "id": "ea77d2e51bcc2342",
+      "category": "",
+      "categories": [],
+      "title": "مجلس الشعب يستمع لمطالب ناجين من مجازر ‏الكيماوي من معضمية الشام وزملكا",
+      "summary": "مجلس الشعب يستمع لمطالب ناجين من مجازر ‏الكيماوي من معضمية الشام وزملكا شبكة تواصل الإخبارية",
+      "original_title": "مجلس الشعب يستمع لمطالب ناجين من مجازر ‏الكيماوي من معضمية الشام وزملكا",
+      "original_summary": "مجلس الشعب يستمع لمطالب ناجين من مجازر ‏الكيماوي من معضمية الشام وزملكا شبكة تواصل الإخبارية",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-01T07:10:27+00:00",
+      "source": "شبكة تواصل الإخبارية",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03b29tMG1tZ3VSU1VMU19lYXgwNktFZ2VhTWhtNGJDZHJnMlVNcHhfc2xyMVBrdDk0UmkySXZhUVo0cXJPcUhnOWFDWGZrQjdGQWxv?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "47cbac9d9e4988ee2089bd929ae423529fe56a1e9146f1917653ad58aeb85adb"
+      ],
+      "threat_taxonomy_version": "threat-topics-v1-20261008",
+      "threat_categories": [],
+      "legacy_category": "CBRN",
+      "category_review_required": true,
+      "cbrn_subgroups": [],
+      "sources": [
+        "شبكة تواصل الإخبارية"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T07:10:27+00:00",
+      "last_reported": "2026-12-01T07:10:27+00:00"
+    },
+    {
+      "id": "b43d83fff936b895",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "الاقتصاد التركي ينمو 3% في الربع الثالث متجاوزا التوقعات",
+      "summary": "الاقتصاد التركي ينمو 3% في الربع الثالث متجاوزا التوقعات العربية",
+      "original_title": "الاقتصاد التركي ينمو 3% في الربع الثالث متجاوزا التوقعات",
+      "original_summary": "الاقتصاد التركي ينمو 3% في الربع الثالث متجاوزا التوقعات العربية",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-01T07:42:00+00:00",
+      "source": "العربية",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxNLThYMEdlMVFMZHdybFZrY2NqeHhmMWR5eE5tN2kwa2VGNHQwMXJvYXRwWTdHcnAtaUR0aGZvSm51NjRoTTFBRk5YZWVIem9POFAwQ2JGbjNLRWVxMXFNTG1pczY2Q085ZnVSSkF1N2doYkdjak0wWnBmWWE5LVNNa2d6a3FjWDRCZlhENm9tM01vWUEyRXRobkRvYzgwMXhKMEZfOEloUmU0TXBVb1hiYXhCRnotb3dDYjJEWE1IbXVXbVBRTGZWc3liUndxSW90T0xNNnJmc2EyNjNxZmZOYmVnNU1JSDYyMXZwVHRmNTNiSkFBWWN4VlJ5ZWllaDNHRi00WmIyTVVKVDZhYXd5aldjTEk5bVJYWVFBd2lpVXpHYmkwY3J0R2llMmRmc19icXBvVm1fMXR0UHNhYkZhY1dpQUViSXFPcVRFYkplTnJZNlNwRUgxSGxNMkRkbzRIcWhBMy00Q2lWclpfQzgwZ3gwQU1iMnZUNk40MTJSSHl4SEZZbk5lUjVYZHA3TE1qa05sV1RIZE0zZ1Q1OGRzNWZDNHN4ek5VTDZpZW9MMDVHbk1jUmpkN0hfc3lsa3J5eVJoV2hmU25ZX1dnakVLWWNBTy1ta3ZIUjQwSNIB4gNBVV95cUxObGNvRmRhXy15V1Z5bDdXYkFBRkhqazRnZHA1T3BpRzBVb25VeXNXSUFMWG1fbUx1SkEtVnZ5dWZtQW1mU2xXMzdkaDczUjE5eWgyR2N1RVlVRUFoRU5ZdDZ1WTFoNG9nZDVRTEpsRXUwcWRyOVhZTGw5RU5uSEJ1SWVEbUhKNUU2SkcyQUJIUUxBZlhGcks1UTZ5X3NBYjZjcHlWc0dyZ3MybDJaU0o3U3lDVUhuMU1NVGJHc3BwZWNaYzVhVV9SeTVKenRhMmNPa3NCdDBIVUFuNjdLMm5VazNxNXVSREgzY1dsOG5HVXdNbnVBVU5GclZfT1NzTU5lUkduZWwxb25qaEsxMWFnajNSUmR3STd4RU5ZYWg3MlpCelZ2ZFNaVGxnT3I3M1FtaFZnUXhVVVpGZUtuRUl6Q2lXNkhUUk5UazU1MjJlSFNBclEzbVJVZTh6Sl9hRVQzX3BPOUN1Q09PSTV0TDBxTU10UmVrS2ZUdDZXSWJ0NWVJSVFQVzlubVFVb1dHQkNWYzBWRXl4aUtKendCbjRVUzNpUjBXTG9NTDJQVVVmMlNuWC1GVXNmVVQ5ZEVDNWdab0xPSHdueHJPd0NHeTE3NF92QkVUdWNla051eUdjdEdFZw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "alarabiya.net",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "7908a2bf0069fa9c116c969b88c49d82c692060c4b258e2b1bb896c24be706ad"
+      ],
+      "sources": [
+        "العربية"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T07:42:00+00:00",
+      "last_reported": "2026-12-01T07:42:00+00:00"
+    },
+    {
+      "id": "50abcdb192d7a42d",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Armed raiders torch homes, slaughter livestock in fresh Lamu attack",
+      "summary": "Armed raiders torch homes, slaughter livestock in fresh Lamu attack Daily Nation",
+      "original_title": "Armed raiders torch homes, slaughter livestock in fresh Lamu attack",
+      "original_summary": "Armed raiders torch homes, slaughter livestock in fresh Lamu attack Daily Nation",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / East Africa",
+      "collection_locale": "KE:en",
+      "published": "2026-12-01T07:51:05+00:00",
+      "source": "Daily Nation",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUk5jTk56cFBXRWxsV0Y3aVFJcmNlMHJHT1BMS3ZibzJpbmtvNUhfWjZ3X005cVpOdGxCRll5bGx4N2VPMlZaMFJQbEx0U1J4MVY4NjloN3dVa3JqMGVpb0JzX3c3c2ZXZkxLTmJEczlkTXRudmZiNmNpR0V0ajVPb3NaODl5ZnFnQ0tDWjJQTUI2NmFzQTYxVUlXWTJkUVAtRGJFUjRaaW5tNmhzbHpXWDZUSnNpNUxw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "1924e080da1c41b28a7b2184918d012837e30e527749661a081babb6f0b06e65"
+      ],
+      "sources": [
+        "Daily Nation"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T07:51:05+00:00",
+      "last_reported": "2026-12-01T07:51:05+00:00"
+    },
+    {
+      "id": "f92546e54b2cd543",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "سياسة",
+      "summary": "سياسة العربي الجديد",
+      "original_title": "سياسة",
+      "original_summary": "سياسة العربي الجديد",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-01T08:00:00+00:00",
+      "source": "العربي الجديد",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yT1FyYmZpWUxoLVRjUktzcHp0N1BudFVCOGttRTFnSXZVUEJDT3R4WGZiUEl4NG5YQ3JkVVZueHVHTWdXd2hBVE93?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "alaraby.co.uk",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "0fd7e6b96dfe835d9c42a378857b7c8deccaab9aa907044611d4cce1a962abdd"
+      ],
+      "sources": [
+        "العربي الجديد"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T08:00:00+00:00",
+      "last_reported": "2026-12-01T08:00:00+00:00"
+    },
+    {
+      "id": "dbb3e3917ff1bcac",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "FSP",
+      "summary": "FSP Folha de S.Paulo",
+      "original_title": "FSP",
+      "original_summary": "FSP Folha de S.Paulo",
+      "original_language": "pt",
+      "collection_language": "pt",
+      "collection_language_name": "Portuguese / Brazil",
+      "collection_locale": "BR:pt-419",
+      "published": "2026-12-01T08:00:00+00:00",
+      "source": "Folha de S.Paulo",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UNl85dmRJX0VEZFQzZ0FsM2k3QmNzajhDeUJsLW44dFpwcFI4VHdtaldrRlhSX2FSLVFHVlJXQ1hlbE52MksxODZRUHVxU3hMS0hZZXRUQlhUS2N0X2x0YVpzTkdScW8?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "folha.uol.com.br",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "e564c9fed634fd8c9b9b9d4f9964187583fa6809701e3c78364bc5b2398b726e"
+      ],
+      "sources": [
+        "Folha de S.Paulo"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T08:00:00+00:00",
+      "last_reported": "2026-12-01T08:00:00+00:00"
+    },
+    {
+      "id": "9a579004ef479d9e",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "I coloni violenti assaltano e bruciano le chiese cristiane in Cisgiordania",
+      "summary": "I coloni violenti assaltano e bruciano le chiese cristiane in Cisgiordania ANSA",
+      "original_title": "I coloni violenti assaltano e bruciano le chiese cristiane in Cisgiordania",
+      "original_summary": "I coloni violenti assaltano e bruciano le chiese cristiane in Cisgiordania ANSA",
+      "original_language": "it",
+      "collection_language": "it",
+      "collection_language_name": "Italian",
+      "collection_locale": "IT:it",
+      "published": "2026-12-01T08:14:38+00:00",
+      "source": "ANSA",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSGJIb2swYjcxcDhUY3Zac2pYR2dCMGtZdVBuVG9LdTdSNWxDSWtPUVdIamRtMm5nempNeHRWMWNPdjFTcWpmTnRtZVNUMG9UMHExby1sRnAzeENHN0t6dzZyWTdaMEdTdlZkb2d2cjJ4aHVCZmdqb1pIcXVMU2o1ajEtcHlEanE1OXFYeGZDNlVLay1WTWVkalh1elBMdW5zb1BYX2s3SHJRNTBBdVB1b2pGb3ZpZUNTZ2tHNTh3WWJDcHRraXNLQkwzZ1N6LXdVTlhBa0FCZW0zTlJQVU01am0xclJ5ZFBvaERKTV9fZU91Mm1IR0RBLWd5cllud0JZbmVnOdIBhAJBVV95cUxQSGJIb2swYjcxcDhUY3Zac2pYR2dCMGtZdVBuVG9LdTdSNWxDSWtPUVdIamRtMm5nempNeHRWMWNPdjFTcWpmTnRtZVNUMG9UMHExby1sRnAzeENHN0t6dzZyWTdaMEdTdlZkb2d2cjJ4aHVCZmdqb1pIcXVMU2o1ajEtcHlEanE1OXFYeGZDNlVLay1WTWVkalh1elBMdW5zb1BYX2s3SHJRNTBBdVB1b2pGb3ZpZUNTZ2tHNTh3WWJDcHRraXNLQkwzZ1N6LXdVTlhBa0FCZW0zTlJQVU01am0xclJ5ZFBvaERKTV9fZU91Mm1IR0RBLWd5cllud0JZbmVnOQ?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "ansa.it",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "6ea7582be0bd42a4e83530cc121a6774a5061190833e42a874d8245919977bf5"
+      ],
+      "sources": [
+        "ANSA"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T08:14:38+00:00",
+      "last_reported": "2026-12-01T08:14:38+00:00"
+    },
+    {
+      "id": "a71c409f9a226df2",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "title": "媒体称一艘俄货船或在埃及沿海遇袭沉没",
+      "summary": "媒体称一艘俄货船或在埃及沿海遇袭沉没 凤凰网",
+      "original_title": "媒体称一艘俄货船或在埃及沿海遇袭沉没",
+      "original_summary": "媒体称一艘俄货船或在埃及沿海遇袭沉没 凤凰网",
+      "original_language": "zh",
+      "collection_language": "zh",
+      "collection_language_name": "Chinese (Simplified)",
+      "collection_locale": "CN:zh-Hans",
+      "published": "2026-12-01T08:23:30+00:00",
+      "source": "凤凰网",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41QzhHVzBiUzQwcWY3RWE3bFpMQ2ZaUzBlaDJKRGlyS1gzUHN2WWlkVlJMQ0xjLU8td2taX05mNEZnUzI4NWZob0FLTE0?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "ad034dbf59e15a050774f4be9de38ed786ad75e3d28680d9109b6153c30a8b90"
+      ],
+      "sources": [
+        "凤凰网"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T08:23:30+00:00",
+      "last_reported": "2026-12-01T08:23:30+00:00"
+    },
+    {
+      "id": "0e60475e13824d66",
+      "category": "Radiological/Nuclear",
+      "categories": [
+        "Radiological/Nuclear"
+      ],
+      "title": "Новые санкции против России: Канада наносит удар по ракетной программе Путина",
+      "summary": "Новые санкции против России: Канада наносит удар по ракетной программе Путина 24 Канал",
+      "original_title": "Новые санкции против России: Канада наносит удар по ракетной программе Путина",
+      "original_summary": "Новые санкции против России: Канада наносит удар по ракетной программе Путина 24 Канал",
+      "original_language": "ru",
+      "collection_language": "ru",
+      "collection_language_name": "Russian",
+      "collection_locale": "RU:ru",
+      "published": "2026-12-01T08:53:00+00:00",
+      "source": "24 Канал",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR2kyTk8xbjRwanFEdHJ4OFA4Mkp4ZFdrUkdQSnZsSHVOVkUxOE8xTlpnX0d6LXg2WFJPcno4Und3Yk5iLVpRUXhpVWFXRnhrVG1HWlFudVBndDF0SlNtOE9Pc2k1NDNBMUFqX1lHQXdOOTAwZEoxQlZaMktRdm5jNk0tWXN2eG8tdGU2WXpsckl3WHBQX2pSMGcyckExVlZmQ0HSAacBQVVfeXFMT3k3WWF2TVh4SG5qcVZqNmhXUHlEOE5qeUZ5ZkxNb0hfRXFGQVFOOW1SVDlnNl8tSXRBNkllLTBpMTNSZzNJaEV4b28tX1hXQlYxUzJLcGVNMUliMGNMVWtjcTNHNmh0THFzQkV1LUw5TWMxTmw0Y0JRX205blJ2dzVidGpRSnVPTVByZllSdUxYS0syNVhvOHJNMVJCc3l2V2Z0NWpVMk0?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "6ec63e51700965bf771c9012a8f9667f1323b300d1345b8ce587c96b3975c298"
+      ],
+      "threat_taxonomy_version": "threat-topics-v1-20261008",
+      "threat_categories": [
+        "Radiological/Nuclear"
+      ],
+      "cbrn_subgroups": [
+        "RADNUC"
+      ],
+      "sources": [
+        "24 Канал"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T08:53:00+00:00",
+      "last_reported": "2026-12-01T08:53:00+00:00"
+    },
+    {
+      "id": "b7475366b3eced28",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "النمسا ومجلس الأمن وحرب الخليج",
+      "summary": "النمسا ومجلس الأمن وحرب الخليج العربية",
+      "original_title": "النمسا ومجلس الأمن وحرب الخليج",
+      "original_summary": "النمسا ومجلس الأمن وحرب الخليج العربية",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-01T08:58:00+00:00",
+      "source": "العربية",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQUW11eDZZVTRJMkFiSjJCWlVsaHdYM29zMXJNRy05ZGk2THhPYkc3THZXTThiSGFiRE5ja00zcW45QTBIbEhZYjg3MjJqRWpPRnhVMGFVSmtncWtSdEl5RDBpd3kzemhSVmVNcVlNT3E1WVM1akdfN21TS2J5cS1uWnhJT3dEbTNaTzQ3eXFtTEl5UVJtQTV0bXkyLWFxS0p5NlBKcHJVWG14SnpGQnF5NFVPaVRzQS05aWJCLXdHY3ZvdUdWLTJRc0hPSll0YkdRSnNyOVRBOWdrZVBsSmJEWVQ1WUhxTFphTWoyX0p3MWRTNHhXbUVMdE9pZ1VCUjBMcmFJSzlaemdPOEQ4QV9zdnF6R1p6TGtLaXV6R3RJTEdmRjItSFdQcjRqTjdZUG5HdTc2cWNoaGpFYUct0gHCAkFVX3lxTE1tSzFnU0dobVRrMWtTWmN3N0ViVUZHczJtdFpLNGNNRTZkbXBJZGJiREs3MkpDMzFaWDB4NTI1dWJhM0lMektnQUF0dzZjS1FLOTExYWFMeDdEWWF6RzVHeXZ3VjhIYjlMUG9hZ0ZLZnR5LU1VbjdmQXhZMWNBdGZ3S3N3LWlHa25YeF9xaTVSaTE2OVAtYVk3bEFMU2Y3VHFHR2pHN0QtUDJCLW9fYkZxUk56TWFaelFrQ0lTdDIwV1hiZVc1QWlWVEhNdFdNTmdZRWU3d3lLaEprT3VrR2xsM0k1aGZja3J4d2ZfTVNIbGw4U01Mb1lwQzYweXltTlE3dDItak9LUmszb0Z6M1dyTTU2YnZBSXpLZVlzcm5SWXNUbDN6YVZzbklUOXN6M1VGMVNwcHNNcXM4bS1TSUZDN2c?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "alarabiya.net",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "7a700c4076375c3ff5d817e149cfa01f0364c1bbbcc67052da215d49b16a49ed"
+      ],
+      "sources": [
+        "العربية"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T08:58:00+00:00",
+      "last_reported": "2026-12-01T08:58:00+00:00"
+    },
+    {
+      "id": "a6e79eea60467e4d",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "title": "猶太屯民焚燒西岸教堂 美大使籲逮捕「以色列恐怖分子」",
+      "summary": "猶太屯民焚燒西岸教堂 美大使籲逮捕「以色列恐怖分子」 自由時報",
+      "original_title": "猶太屯民焚燒西岸教堂 美大使籲逮捕「以色列恐怖分子」",
+      "original_summary": "猶太屯民焚燒西岸教堂 美大使籲逮捕「以色列恐怖分子」 自由時報",
+      "original_language": "zh-Hant",
+      "collection_language": "zh-Hant",
+      "collection_language_name": "Chinese (Traditional)",
+      "collection_locale": "TW:zh-Hant",
+      "published": "2026-12-01T08:59:00+00:00",
+      "source": "自由時報",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBUEZaNVQ5ODlRYi1hSDA4ZFRaYnhsQmJzZGVLcGxvSWJRVzhTTU90cDVia3NLRG0taUFYeldDdFhOS3dmb0xDRXl6MXNPSU5Oc3FJclhMcG9CNXdnMVFfS21neDlzZ9IBa0FVX3lxTE1aQXF4aHgzNEhYZHlWNXdvQWJQS2pVVVRkNXIyUmtSa2FtamRpMTVGVUFERnFGRFJQMXdISG1YV1JFMEtscTVhQ0s3YVhHWVduWkhTc2xtVXAzYVd6VFA5Q1RjYXpHYnNlN1ZF?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "e1645f7b72dceee4d6db87712b71059f7166140a2d6c06fd45a12959cb03f78b"
+      ],
+      "sources": [
+        "自由時報"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T08:59:00+00:00",
+      "last_reported": "2026-12-01T08:59:00+00:00"
+    },
+    {
+      "id": "84bb854b630785e1",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Fedecom alerta que nuevos impuestos a la cerveza golpearían a más de 500.000 tiendas de barrio",
+      "summary": "Fedecom alerta que nuevos impuestos a la cerveza golpearían a más de 500.000 tiendas de barrio Infobae",
+      "original_title": "Fedecom alerta que nuevos impuestos a la cerveza golpearían a más de 500.000 tiendas de barrio",
+      "original_summary": "Fedecom alerta que nuevos impuestos a la cerveza golpearían a más de 500.000 tiendas de barrio Infobae",
+      "original_language": "es",
+      "collection_language": "es",
+      "collection_language_name": "Spanish / Latin America",
+      "collection_locale": "MX:es-419",
+      "published": "2026-12-01T09:30:00+00:00",
+      "source": "Infobae",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa3BrOWtFc2VTeWdPckFQOHc3dEFUdHVvLUh0dWtqNXprSW5oMWtDc2QtUFd5OEFKaDhRcEdCY0NTdk9CQ3pITUFxUXpxXzJtVDZrRnFDdUswVEVYdXh5N00xQzBjbDVySXBSWnVFekwzNVIzUmNrUmdyMTN0UzFEQ1YzMzhlQkdZZmFWMlhZN1dtdXl4UFM0RzJiaFNpaG9OcXAtRUdQZFdXWEFWVUQteEN5NmZmaHUtRjJ6cWN6bUxRTUxsUTBpUEhZWG1tMS1aZ0hyVdIB7wFBVV95cUxNcGZDYThtQWRBYXpZYkFkVXIzQmJGMmdEb213ZTRfaW1TSkpCcW9JYVBURUJWZXVremRxdUF2QnNfNjF6WThBaHY5WnpTVEhqa1BVQTFsU3l5aHBOTnlTQnBxWTBXVXFaZlRZRmtId3d5Mi1mSDJKYlI2MndJelI1emVjb0N5RWUxU2tpZ1Bsa3lId2lCNG85WW1LbXFLQWNIVURvUHh3MGI5ZzVZWHRZN2lHbFJmc1hWZ1c4dWJRT3dLRDVXbDktWmNZd0w2SnFTTGZsWkJ6ZnJFeFpUQlIyUUJ3T2FYYmhjMENaSlQwcw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "infobae.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "2baaecd2a36731bf283e02b1fc11e5e35e462a921c6bd76a7b813c3db09d864a"
+      ],
+      "sources": [
+        "Infobae"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T09:30:00+00:00",
+      "last_reported": "2026-12-01T09:30:00+00:00"
+    },
+    {
+      "id": "1d298f1690fd3fc4",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "\"فرست فايننشال\": ديسمبر تاريخياً شهر إيجابي للأسواق والأسوأ قد يكون تم تسعيره",
+      "summary": "\"فرست فايننشال\": ديسمبر تاريخياً شهر إيجابي للأسواق والأسوأ قد يكون تم تسعيره العربية",
+      "original_title": "\"فرست فايننشال\": ديسمبر تاريخياً شهر إيجابي للأسواق والأسوأ قد يكون تم تسعيره",
+      "original_summary": "\"فرست فايننشال\": ديسمبر تاريخياً شهر إيجابي للأسواق والأسوأ قد يكون تم تسعيره العربية",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-01T09:31:00+00:00",
+      "source": "العربية",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNVkt5YTBnSERYVDFHRnRrZnU1TEo1WDlkTkZHXzBodmNsXzhSZmNRRzJnZldYZ0c5QktfOVZkVXQxdVItN2laMkRzZlcwZllmbXhpV0VHazlYa09yWFJ0S2p6MnhRNlE5XzdheWZFbnlLUTFvbWNGdFVKandqTVFVbnF2WGtSelhNVmxNVE44YjlhODBpWjhGTWdBVDdTdlNpT3NtUlpXb3ozN0NJelBwUzZmb2thTHZmbk1VTzEydDk5bVduZTItSlNVbm92UkktNWRvS21YTkROd0hFTHRqUzNtLXAwREVLMklvNDlqWk1jMG0tTmNTVm1LR3c3d2pEV1dfZVdKOXA2MWJOTWNuREpWOGE4M1daWVdaNnEyR1RqalpJR3F2WnViTGxjTzYxMXNTY0ZiYVFzOVhWWUxGY0pJbFlnYThITjRXclVMZ0FBbUhLM1hYeUtXNjVXcmhwYnlnSDQwb3VWUzk4R1YwWVRhbU5pNDQ3TFVtRVUtLUZCNXJDLUQxWGppV1JsUHZqY2VWTWpHbUtIVFRDSXc4OUJTa1VKamtXX2xqMHp1aDZCekJiYUJRNjUyQVhLbGVYTjhPcXN4Nm9NTkVnRkhFdTI5SlNtYjNtQ1FHV2dxVkRhWE5zWW9vaS1ya3dqQWRaWjg5OElqWnh6c25UWkljcHZwTjBSRXA3ZmcxbG11cVdUSXN1ek5mVk5PQ2hncTRuQTFaV3lSaTU3SUF3dWxsazIxSmFqN2NGU1Bfek53Tk4xRTltWTl6MTRRclJjQmdDRW1DS3U1NG5zWS1SSEdUOGtkM3M2X3k1d3p2MdIB8gRBVV95cUxQRUt5Qjg3NWFVSDJ0ejJzbjMxM0dPQ3BKUnFJWnI2QXZadDM3bjk5bjFQSG1lczRodW1FVUtPN0hqX2RaOC1UdVo4Ri1FYnBkbGd2OTFERVNaejV3SUNWZFZYMzRQYWItMFpjNENkWW90cFFldVJjS25HVmstRU5vNXZDempDaUVLMDMyMFRKLW1CWG1LUUJpMGxMM3hGUzQ2RXg0NVM5RHFnMF9nQ2NPazQySTdNQlVqUUJ2aHFkZWlUd3NMWTZ0THRzSkVUZVNOTE5ZekRxdGxRV0p0LUZLOGVYSWowVFg1WjJSSVMzckpUVzRvQXAzYzJKczFRVklCX1RTYTk0NjlqY2hfV0otX2J1eEZVV0dKelVuM2ZSM2IxdUxkTmhwOGp2TkxwOUQzTnNFbW05N3BzZFd5OVFFMmdSNjg0aXo4d2hFYWViMmx3RFg5dlA4b1lrWDBxQVh4ckJnZnBXbUZUaXNDWjJZY1paanl4S3J1T2I3R3RzRy16cFRjc1MtWWNHdjU2Uk5BcHF3N0F3UWFTa0pnaHVtZHdlVDhoT1c4N3NMTThwcC14b1gya3NxRTdMdlFsYzRWTmdEaGtqQVVVUlU5R1d6YzJPNVJ5czVRTzdZY3VsV2VqSkVGYThaVjVqMV90ZXlpX1Z0Y2VWaDBYSFZiUmN2V3Q3U2pqTEVmWXg2VWlQc01TTWdtUmluWUNYRE44MHI0RWpDXzAzbWMyc0duYktscXhtV004X3NpcjZlYlNLRUw4bzVDMDNWcmxrandBSFhPalc3T1FaWDhVai1Jc2x6Vkktak5qMXh5UTFZOVRFVGJuZw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "alarabiya.net",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "1fdbae6b84dd59382b2b9af29766e7eef22863f8d471f5f0dd1758d594405c1f"
+      ],
+      "sources": [
+        "العربية"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T09:31:00+00:00",
+      "last_reported": "2026-12-01T09:31:00+00:00"
+    },
+    {
+      "id": "77e43c2084e40024",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "I dipendenti laici vaticani, 'trasparenza sulle nostre pensioni'",
+      "summary": "I dipendenti laici vaticani, 'trasparenza sulle nostre pensioni' ANSA",
+      "original_title": "I dipendenti laici vaticani, 'trasparenza sulle nostre pensioni'",
+      "original_summary": "I dipendenti laici vaticani, 'trasparenza sulle nostre pensioni' ANSA",
+      "original_language": "it",
+      "collection_language": "it",
+      "collection_language_name": "Italian",
+      "collection_locale": "IT:it",
+      "published": "2026-12-01T09:44:00+00:00",
+      "source": "ANSA",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaTBSblNvNkVITUNmWjd2Tk0tc3pRaGFKUlh6NHl6VVZXdGhXMzFDcUF6LXlROEhaUlE2b01QSGtVZV94ZlA5UHp6S0pGREI3eW0tZXlnOGJuTHRPWUxIT18yVVdoMGxmZklmbkJVMnhOcEF6YnNoR2ZoVjl5dm40c0hmZnJZeEUtZDFSd3FRVnprd3F2X1lEc1lVbWpSNTJWZHdWcWxLb1ZyWk1fY0RfcWp0S0VScGdaSEFoNzdXVDdFTm9wOGFGTjgtUlp5OWNZMHpzLS1oeHlmakluWlc0VEVNUklwd9IB6wFBVV95cUxOU2pCU3BSeFpFXzJnZnhHazY0LUhveEhXYUhJVnVsaEctUXFSNnQzNFFfTEgyeDhhSFFNZjNVOW9oX2FjQTRSZU9tV3VVQ2xMTXFSODZibjJ5X21Wbi04ZEVueGpSRmEwWGdBNF85a1BqRHhJM0FDYWVISWpnV0dRLVBtM0FFRE9hOXhzcjJKWGptcld6NDJGNGViY1FjUjBuMlZDOVpnQ1VFUjBxYXZ5MGd6QnJ0NkVKd1BpbUZhZWMwcTFEUmVCYWZLU19Xc3lzRV9tNWRPLWNTTnBWSnNIemRIazE5LWk0UUdJ?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "ansa.it",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "e3b822c3cae0a51dee5c33f12510a188dccb2ce6645d5e00f2e079f27546da86"
+      ],
+      "sources": [
+        "ANSA"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T09:44:00+00:00",
+      "last_reported": "2026-12-01T09:44:00+00:00"
+    },
+    {
+      "id": "efadd4bc1111a05e",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Xi accoglie Kim a Pechino, cerimonia alla Grande sala del popolo",
+      "summary": "Xi accoglie Kim a Pechino, cerimonia alla Grande sala del popolo ANSA",
+      "original_title": "Xi accoglie Kim a Pechino, cerimonia alla Grande sala del popolo",
+      "original_summary": "Xi accoglie Kim a Pechino, cerimonia alla Grande sala del popolo ANSA",
+      "original_language": "it",
+      "collection_language": "it",
+      "collection_language_name": "Italian",
+      "collection_locale": "IT:it",
+      "published": "2026-12-01T09:59:00+00:00",
+      "source": "ANSA",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOEk5cWlnUHdjQkNYLUJuejloUVl1U1NMSDRiQUc2UlZFUEVyQTVQaThvTWV4eXY5NEtvOTBZNDZUUlcwNUJuOEZyTEkybXEzakZZeFhKOWF0Wm1tNTVNVk94M3c3X3RBTGlJT0dPREMtWGxWTkUwMFJaM0I4SVFzOFNuaXVub1lSQ2txaWh1dDh1OEs5c3h5NC1RVW9xYi1VTDBncXNVczBwVFJ1eWoyc19SLUVTUEFoNlk4Wk5RLXpsUmdpZ1FiU1dEVEtOZDhWNEV3dnhjT0VhQV9UVVJuS29aM1liTjJRUEdnQVd4N0N4d9IB9wFBVV95cUxOS3N2SEp1bTBSZmdPYlhCVnpBYW02NUZEM2ZJdndEQ2hwZEl2b2Fsd3FtanIzeThMLVNuYXNtdy1FVGtneGFZVWEwSUdiXzdJdWJiX2lySkRjOFRPRmpxYUlmcktUN0dOYmJqUmhIWkJRM05rbFA4UlB5N1VsdkQ3akVWYXBHZU11cTFDa2VHUzBMSm1JN3RMQnVEV0szOVBXRk4wUTBpSjl6ZGVXUUtKMi1CTnFudl9iY3kwNUhETzNUYnlDek9hdXcxUVFSVDAtUUV1Sl82dXRpWE5qOUtQd3F3aUR4UG9nb1dXMWdMVXFrTkV3MEVR?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "ansa.it",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "2eac2918b0eecf9e65828132fe9e68c1de224303ad6240a6a566d6e2030aed80"
+      ],
+      "sources": [
+        "ANSA"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T09:59:00+00:00",
+      "last_reported": "2026-12-01T09:59:00+00:00"
+    },
+    {
+      "id": "99b57a72f20ca817",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Pemex recorta la exportación de crudo; el Estado dejará de recibir 2 mil mdd cada año: analistas",
+      "summary": "Pemex recorta la exportación de crudo; el Estado dejará de recibir 2 mil mdd cada año: analistas El Universal",
+      "original_title": "Pemex recorta la exportación de crudo; el Estado dejará de recibir 2 mil mdd cada año: analistas",
+      "original_summary": "Pemex recorta la exportación de crudo; el Estado dejará de recibir 2 mil mdd cada año: analistas El Universal",
+      "original_language": "es",
+      "collection_language": "es",
+      "collection_language_name": "Spanish / Latin America",
+      "collection_locale": "MX:es-419",
+      "published": "2026-12-01T10:16:26+00:00",
+      "source": "El Universal",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ2I4RmFoN1FjZlZDTGs3c2ZSbGZnSml0Zy1kTy1sdS1rLWY1OUhaNGJGZEUzbVk4ZjZhVXJUX1lNVW1zc3dFOTJrMEZXSVExRkZwTEtzRlp0c19TdnlCRVRDbUtOS3FtSmtYN2JrTWRCMVF3cEVPV2EyTHFJWG1PeDBZWEtFUFNJYUx3WDh3djJfQVR3OGZScDA1OWc5cTZUZi1NR0hJV0drV3QzUWFNRkxtUHRzeGJNRzZYV1RIQVdhU2tOVU1MbGgxYUN5SUk?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "eluniversal.com.mx",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "e9bedfaca7dbdad99c7cdbb91ad8d66e50736d0dade166afcc1f7ab427443734"
+      ],
+      "sources": [
+        "El Universal"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T10:16:26+00:00",
+      "last_reported": "2026-12-01T10:16:26+00:00"
+    },
+    {
+      "id": "864addeea09e381b",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "La prohibición: un socavador democrático, escribe Catalina Pérez Correa",
+      "summary": "La prohibición: un socavador democrático, escribe Catalina Pérez Correa El Universal",
+      "original_title": "La prohibición: un socavador democrático, escribe Catalina Pérez Correa",
+      "original_summary": "La prohibición: un socavador democrático, escribe Catalina Pérez Correa El Universal",
+      "original_language": "es",
+      "collection_language": "es",
+      "collection_language_name": "Spanish / Latin America",
+      "collection_locale": "MX:es-419",
+      "published": "2026-12-01T10:20:25+00:00",
+      "source": "El Universal",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0xIV0Q2bTg0aGprUWl1Vk4tSkhsUS1PV1RtNlBSVGZTRHNYa3Zmb3UzRTA0Y0FITHVBcWNDVVloRThXaWhGalZPc21HLS16b1pLMXNpU3FDUXBlZUZzZEVPcUF4Wk9jRC1GQlc2LVJGZ1UzWGtSVWJ1QXppUHl1MmRObnFGMEZmMno2ZS16Y3RDc2otTXVQMFVRM0ZBYWt2Z2lF?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "eluniversal.com.mx",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "a00727bca11be245f2038cf40d6051da7a0d63e81211461d6f3c4ddd3d924a75"
+      ],
+      "sources": [
+        "El Universal"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-01T10:20:25+00:00",
+      "last_reported": "2026-12-01T10:20:25+00:00"
+    },
+    {
+      "id": "9b73c01f0ad1b28c",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Cristiani perseguitati nel mondo, oltre 388 milioni di vittime: i Paesi più a rischio e le forme della violenza",
+      "summary": "Cristiani perseguitati nel mondo, oltre 388 milioni di vittime: i Paesi più a rischio e le forme della violenza Espressione24",
+      "original_title": "Cristiani perseguitati nel mondo, oltre 388 milioni di vittime: i Paesi più a rischio e le forme della violenza",
+      "original_summary": "Cristiani perseguitati nel mondo, oltre 388 milioni di vittime: i Paesi più a rischio e le forme della violenza Espressione24",
+      "original_language": "it",
+      "collection_language": "it",
+      "collection_language_name": "Italian",
+      "collection_locale": "IT:it",
+      "published": "2026-12-02T00:06:12+00:00",
+      "source": "Espressione24",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQVR4a1FMaU5mMWlCRGxXbkdpVTZsLTRIZV9GX2lLMWxsbDhaMV9BRUt2d2dwX3FtbGFyQjFERUx3Qm4wLTBIVURCb1VRVl9vazFnS1NVY2JHNnNJNTZjWl9rVTkwTzJaZlJIRWJpRWx1eTFnYVA4MnlvNkc2a2hhN1NwZTFsNTJNb3R1cjRvdDJHemQ2bHhCdFB1MkhkTkVoLWdvaWduak41OVozdXExLThWS05hQl8yZ0U2bHRkSmVjWEtQajJPMzdoYmtVNDM0eXBkVmxn?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "1e699316a5a326063c6abddec482e6f068abee5f996c88363133f44a69d7eb29"
+      ],
+      "sources": [
+        "Espressione24"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-02T00:06:12+00:00",
+      "last_reported": "2026-12-02T00:06:12+00:00"
+    },
+    {
+      "id": "7bdd567a8b75c132",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "توقيف 10 أشخاص في المغرب ضمن عملية لمكافحة الإرهاب",
+      "summary": "توقيف 10 أشخاص في المغرب ضمن عملية لمكافحة الإرهاب الشرق الأوسط",
+      "original_title": "توقيف 10 أشخاص في المغرب ضمن عملية لمكافحة الإرهاب",
+      "original_summary": "توقيف 10 أشخاص في المغرب ضمن عملية لمكافحة الإرهاب الشرق الأوسط",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-02T13:14:15+00:00",
+      "source": "الشرق الأوسط",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxNSXI0bWNUcVBmX2RUNjkyOXk2YThPTm1fcmRqY0xFMzdhZnF6dC1xUGl5RnRKTVN2UkQyLXpiMENOdHdDOXIzM2ViWW05SExHVkNCSlhJbmQ4bjBRRjZyZEhIbHNQX04zMmYwY2s4YkNMZ0dvMWZLMU1ZUFZjeEh5SkRiUnpKMzE0aGNsOFNVRzlNM1RWblpFYlhYU0s3bnd0UmZkbUhFMDVORF96YTNSbXdHcHFTQjVzLUZiQ0lzcHp5anNXWW9YSlI2djUxeGx4aHBRMnZZbXFrelMxRjhaRFp6a1JVc242WGN3WjM2b3h5emVVXzk4ZUk2ejN0UGhnNVNjYWpLcXlJUFRQeGh0MHZOdmxub2k0QjBoLW0tNFhSREF0a0haaDN1N2M0d2JxLU9PSjljQ1RZZHZSV2ZpZkNzWWNudUpXZ1RIOWJYRk5BWW4zSERZR2d3NTNCYklzZHBwcHI4cnhPbVRZQ2EwUTZLWmxDYmNnTEIxb3lZa1dOc3IzS2FxX05NcVMwTERTWU5ycVZYZXZveWRYeERvbVEzU2FVclFCSjNvTFA0OE5OMTlvRV9CaGtwNjNMUXplUUo5VmFEa0t4OXUyLUZXdFBJTWRhbUxWY1U5cS1qeVpmV1JhelRSRmZ3YmFueFI5azBSR2pac0hBRFFfQlRCd05uLUswYWFxa0NfT3VxQmx6TkVMVGwzVFJZdU81cFNHMUdrb2lUdVFveWRCdmxfRHVmdkk3Uml4SHVqMFpmYzUwamZicmpYVVFhWQ?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "69ed501cd610f2d23acb2c8ff7ffe7cc6f6d2e4d83223417ae59bb8bfb6d9129"
+      ],
+      "sources": [
+        "الشرق الأوسط"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-02T13:14:15+00:00",
+      "last_reported": "2026-12-02T13:14:15+00:00"
+    },
+    {
+      "id": "869363c1237e0fd7",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Guerra entre Chapitos y Mayos alcanza a las mujeres: zonas de conflicto presentan las mayores cifras de feminicidios en Sinaloa",
+      "summary": "Guerra entre Chapitos y Mayos alcanza a las mujeres: zonas de conflicto presentan las mayores cifras de feminicidios en Sinaloa Infobae",
+      "original_title": "Guerra entre Chapitos y Mayos alcanza a las mujeres: zonas de conflicto presentan las mayores cifras de feminicidios en Sinaloa",
+      "original_summary": "Guerra entre Chapitos y Mayos alcanza a las mujeres: zonas de conflicto presentan las mayores cifras de feminicidios en Sinaloa Infobae",
+      "original_language": "es",
+      "collection_language": "es",
+      "collection_language_name": "Spanish / Latin America",
+      "collection_locale": "MX:es-419",
+      "published": "2026-12-02T18:51:00+00:00",
+      "source": "Infobae",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU3ZzZlFmUmVKbnlFSjZ1OWFITjU2UEFYN2NqanRNOHp5X2hHVnZ3eUREeko1UnVKU21RYXdzSm1uRFhJZ2NwYjUyMHhGekVEdDdaTDRPS21yNXJ1WGx3cUNhYzd4VjF2UU00OThJNkh2b09KMy1NRDZsSXNaWTIxWnJFZldWWk1tVmtlSDFEQVFWMWVRSHlYZjBTZDZ0MC1la01fRzhZa1U0NkRtUzdBbXJaN19xVTR6NEExaHJoZXF2Y3Rzc1F1cjJRTVI2WS1idlZhX2FmTmhUMndxeEZjc001aGdXcHY1Qlpoa1MzX0M3YmJZLUN1Wi1PVWVpQdIBmAJBVV95cUxPMGV5Yk9WeVJPcUE0WTdPR29OMnBrTVplR0Rwd0t3aEcxY2VEY3F4T1RNRlFuOU9rNzhNY01mTE1aTzJoLTNrelZnVW9kc0hnbjl4RkxPbmZRVHQ3WkxZSzJYSkZTSlFqcGZXSUczRkRJMld5OG9jNnRjRTlRRXJSNVpHZ0NDTVotR2NyUHNtNjJHaU1OVnRKQ2RnenRzZkk0ZzRqLW9fUXg4YWlmVzJrLTN5cUh0ZF94T1FGSjZfS1FZbWdoZEdJWFZqMktjNXRiT2JUWWU4YzlVYmM4bWJ6ZE9BRnVfTU04YlU5cWQzaDJhUHV0RmFLYVJxYjlabGZRTG9NWllPaG5HaDk3NUI4OXhsMHd2SUhq?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "infobae.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "84708eb33db8b0ce0f04e68781b1c871c4516dae08a02d5e7eb4c5219969b559"
+      ],
+      "sources": [
+        "Infobae"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-02T18:51:00+00:00",
+      "last_reported": "2026-12-02T18:51:00+00:00"
+    },
+    {
+      "id": "e326a2f204dedf15",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Policías en Chocó denuncian abandono tras ataques con drones explosivos del ELN",
+      "summary": "Policías en Chocó denuncian abandono tras ataques con drones explosivos del ELN Noticias RCN",
+      "original_title": "Policías en Chocó denuncian abandono tras ataques con drones explosivos del ELN",
+      "original_summary": "Policías en Chocó denuncian abandono tras ataques con drones explosivos del ELN Noticias RCN",
+      "original_language": "es",
+      "collection_language": "es",
+      "collection_language_name": "Spanish / Latin America",
+      "collection_locale": "MX:es-419",
+      "published": "2026-12-03T02:26:24+00:00",
+      "source": "Noticias RCN",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWEhMd1d4RkE5b1ZPV0oxMVhMRHdqdG1MM2h6RHMtSjVrLWZWT2tSVlRjWEJDOXhHM2ZZZVpZa1RPYkFPRDNQUFk4Z2xwOHlkODV6Q21HYUdaWDB1T0FKbVhfS1pFMVhvMGNSOXdqdjlpa2hwOWxUdjJkWTVCdjR5UGlER3NjWGxHTzQzSUhUaEF1TW4xUDdwVmFmOEFVQ3lqeTNibmotNmUwRjZ2TENYaFlIS2x1aDNsTzFVVHhuZUdkUdIBwgFBVV95cUxNMy1BeHB4VTBaUUxXWllGbUJhMl9kajJPdmdnbDhvSm1aRktMTnBFNE1QUGItOEVzcEg4dlQ1TDJDSFNad19nSjdUWUI3VkxrWTlFNk9vdWh5XzVkS2JUVTVvUDNoWWJZbU5NSHZoUlNsZ2IzM0xUenBnYjNYSVJOdGRXNVVONWlDMFNpaTlXRVdtWEViOUFGbzZnY0RGU2JTM3NpSGVhemE3UkZxWHFLNmc5ZHltU2ZBWG9aRzJybjBMQQ?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "1bcc5d15bfa237613d63f1d24dd78e5235793b082e899c819acdfcc032517419"
+      ],
+      "sources": [
+        "Noticias RCN"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T02:26:24+00:00",
+      "last_reported": "2026-12-03T02:26:24+00:00"
+    },
+    {
+      "id": "65deb1f52eac1fc0",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Nepal Death Toll From August Flood Jumps To 3,915",
+      "summary": "Nepal Death Toll From August Flood Jumps To 3,915 Channels Television",
+      "original_title": "Nepal Death Toll From August Flood Jumps To 3,915",
+      "original_summary": "Nepal Death Toll From August Flood Jumps To 3,915 Channels Television",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-12-03T07:31:00+00:00",
+      "source": "Channels Television",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdThjZWJQM3o0aDFIT3dyelpMT25JZV90WEo2RDNtQ2tmUGpzZnVhaE9GYkNsNzJKQ05keWJlOV9hV1o5YTdTWEFqLXRTb0p5MmZKYk1uRFpKaG5FNmtJa2JxWV82eEltMEp2QUFFWkc2aHo5ZWlsemFGQ1BRSlI5bmdONmppcV9lTkk1WS12NE0?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "channelstv.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "00866bb0fa2d8e71899d12624268dbab465595f76e93a97de776733b6c1320e3"
+      ],
+      "sources": [
+        "Channels Television"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:31:00+00:00",
+      "last_reported": "2026-12-03T07:31:00+00:00"
+    },
+    {
+      "id": "c541a0200f83e5b8",
+      "category": "Radiological/Nuclear",
+      "categories": [
+        "Radiological/Nuclear"
+      ],
+      "title": "Первый канал прокомментировал задержание своего журналиста в США",
+      "summary": "Первый канал прокомментировал задержание своего журналиста в США Мойка78.ру",
+      "original_title": "Первый канал прокомментировал задержание своего журналиста в США",
+      "original_summary": "Первый канал прокомментировал задержание своего журналиста в США Мойка78.ру",
+      "original_language": "ru",
+      "collection_language": "ru",
+      "collection_language_name": "Russian",
+      "collection_locale": "RU:ru",
+      "published": "2026-12-03T07:31:32+00:00",
+      "source": "Мойка78.ру",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnBxVjhBUHZ3OXBNR3d5WEJhNTNycTdUM3FuZ2FHUFNGT2ZLSmxXeFJFREVLckZKYmNrcGNSTHlVUDFlNjlFbmpFb2tBcGRyMjhNcUlsQVJ6bHkyZG5vVjg4UXl4NEp2UnE4TEM2VmZTRHZpb0t1RWFYeDlLakhwRnY1N3hvak1EVVpWWnlLY1hKdEVRTGMxM194N1h0M2Y0LUJEeEhwOFlXNXZpVGxmdw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "f1216c3a9ef195e604a4de52a6cadfcdfb0ae8ec00b597971a4a95ebd38fa4eb"
+      ],
+      "threat_taxonomy_version": "threat-topics-v1-20261008",
+      "threat_categories": [
+        "Radiological/Nuclear"
+      ],
+      "cbrn_subgroups": [
+        "RADNUC"
+      ],
+      "sources": [
+        "Мойка78.ру"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:31:32+00:00",
+      "last_reported": "2026-12-03T07:31:32+00:00"
+    },
+    {
+      "id": "4ed8b8576ccb2d61",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "title": "DeepOcean inks charter for newbuild subsea vessel",
+      "summary": "DeepOcean inks charter for newbuild subsea vessel Splash247",
+      "original_title": "DeepOcean inks charter for newbuild subsea vessel",
+      "original_summary": "DeepOcean inks charter for newbuild subsea vessel Splash247",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English",
+      "collection_locale": null,
+      "published": "2026-12-03T07:36:07+00:00",
+      "source": "Splash247",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kX0ZOeVRzUElOOEtyWFNQRFZZUVpYd0JNck5RMFhSSlcybGhmMWFwWjBXNndlSkc2NmRhQkNRNno2SFkxQkFsUHdBZ1Joa2JRRE9LQVVuRlFvT2FDQ0VlMmFETk45MHNyaUJIZkVQemNoNlg2Q19SLUNXenQ?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "targeted_source_query",
+      "targeted_source": "Splash 247",
+      "targeted_source_kind": "specialist_media",
+      "source_article_fingerprints": [
+        "957c4e1a3375eaf24d19999566330fa9c4cbd3caed0dfdab5936ef8742f5e252"
+      ],
+      "sources": [
+        "Splash247"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:36:07+00:00",
+      "last_reported": "2026-12-03T07:36:07+00:00"
+    },
+    {
+      "id": "be21a31039ae98e7",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "La lucha por el norte de Sinaloa; Chapitos y Mayiza disputan botín de guerra",
+      "summary": "La lucha por el norte de Sinaloa; Chapitos y Mayiza disputan botín de guerra Milenio",
+      "original_title": "La lucha por el norte de Sinaloa; Chapitos y Mayiza disputan botín de guerra",
+      "original_summary": "La lucha por el norte de Sinaloa; Chapitos y Mayiza disputan botín de guerra Milenio",
+      "original_language": "es",
+      "collection_language": "es",
+      "collection_language_name": "Spanish / Latin America",
+      "collection_locale": "MX:es-419",
+      "published": "2026-12-03T07:38:00+00:00",
+      "source": "Milenio",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUtfcnNWVExYTkRtS09kUzlsNlJtNnFheVVod0NJYlJMS1JpV2ozX3AxLWR0cHRENHVzdHZUbGdrV0xlYTNtenQ5SUN1VTlkR3RXZHBMQkVzMmVtdmNVMjBYSERlenhGcjlMdTNkRWtjdnQ2SHVrTnI0THp5bzNENWhnSGIxUkFrXzdsTUtVVjBpUdIBkgFBVV95cUxPRFVNUXc1WldfUzJoTHZuaGV6ZXYzLWk4Nk96OHB4WlpYbTlLUV9vTTBQY3VNbXdvR3ppdk5QUkx0eGd1c0dzZkhDRk1HekNzNXRHamdjeFNlWHVFcnAxMTQxQThpTlExNVM0NFdGWTI0V1FuejFEQWd0cWFRWWg4alprU0hiZm5ZTEw4WW1HSU5QZw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "milenio.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "6fa2e1747c8a702a5344a329f328d413e4e4195c7c3065ffe5a73729c5d3a59a"
+      ],
+      "sources": [
+        "Milenio"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:38:00+00:00",
+      "last_reported": "2026-12-03T07:38:00+00:00"
+    },
+    {
+      "id": "a1f05fa1797f00ad",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "title": "غارات جوية ومعارك على الجبهات.. تفاصيل الوضع الميداني في اليمن | التلفزيون العربي",
+      "summary": "غارات جوية ومعارك على الجبهات.. تفاصيل الوضع الميداني في اليمن | التلفزيون العربي التلفزيون العربي",
+      "original_title": "غارات جوية ومعارك على الجبهات.. تفاصيل الوضع الميداني في اليمن | التلفزيون العربي",
+      "original_summary": "غارات جوية ومعارك على الجبهات.. تفاصيل الوضع الميداني في اليمن | التلفزيون العربي التلفزيون العربي",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-03T07:40:03+00:00",
+      "source": "التلفزيون العربي",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxOS0t0NUgyMTA0ZWxSdlVpYzhMWERGdk42d0VhWDdSNWRITGZ2OHUwNWVqc3E2ekRxaXZ2NVlWbjdaeEtqcnpuQjlRZG9JWloyekV1ZEtNcElYenhFUHZHOUI1VXZDTjNycnRtQmw1RFBBd0ZleExKLXgtWjlTdkw4TmN1MDNTTnAwRHRBT1BRM1cydXYxVDFMMF9vTTZORHNham5mOFNDRWNPZVRYLWJHVDNzdEl5aGlpR1gzdEhHTmJabUEzNklnTEVRejNQdkF1V1k1bU0tWGVxLVR4WTY0MEt5TWk0QXBCbEFfYWVtRTdMNWE0QndyaEhLQzdjbnRDZi0tSTZ4NXI5ZV9rbU9DbWp3Xzc2VzB0LUFhNVFXTUJVYXdFYlpFRmNEY3Y5cGsxbGVZdldKQmxwZEw2ZjN1cmZfOS1MQTJZUjNUd2J0THpnQllEdVY3ZjZmejZESG90cnIwY3huQ2lkWlJ1djR1N1BiOENaZ2xLUndkNk1oT0ZrZVJ1cm82ODNXYmFFU3BWOEt6LUtYM3FZV3RrcmZPekc4eXJONGsyRDkzUjllUnJYU0k3Nk1rNFkzVjhKWk9Jd1lMMXQyQkpIR0RCazMta2JWTmpGUnZTSlVVZHlCNVNyZXhMa3V0X2NtOVnSAewDQVVfeXFMTktLdDVIMjEwNGVsUnZVaWM4TFhERnZONndFYVg3UjVkSExmdjh1MDVlanNxNnpEcWl2djVZVm43WnhLanJ6bkI5UWRvSVpaMnpFdWRLTXBJWHp4RVB2RzlCNVV2Q04zcnJ0bUJsNURQQXdGZXhMSi14LVo5U3ZMOE5jdTAzU05wMER0QU9QUTNXMnV2MVQxTDBfb002TkRzYWpuZjhTQ0VjT2VUWC1iR1Qzc3RJeWhpaUdYM3RIR05iWm1BMzZJZ0xFUXozUHZBdVdZNW1NLVhlcS1UeFk2NDBLeU1pNEFwQmxBX2FlbUU3TDVhNEJ3cmhIS0M3Y250Q2YtLUk2eDVyOWVfa21PQ21qd183NlcwdC1BYTVRV01CVWF3RWJaRUZjRGN2OXBrMWxlWXZXSkJscGRMNmYzdXJmXzktTEEyWVIzVHdidEx6Z0JZRHVWN2Y2Zno2REhvdHJyMGN4bkNpZFpSdXY0dTdQYjhDWmdsS1J3ZDZNaE9Ga2VSdXJvNjgzV2JhRVNwVjhLei1LWDNxWVd0a3JmT3pHOHlyTjRrMkQ5M1I5ZVJyWFNJNzZNazRZM1Y4SlpPSXdZTDF0MkJKSEdEQmszLWtiVk5qRlJ2U0pVVWR5QjVTcmV4TGt1dF9jbTlZ?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "b8ad1c1d84fb74e37f8421e07cefea4d2afb7b89c377149f8a4e542a1c14fdf2"
+      ],
+      "sources": [
+        "التلفزيون العربي"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:40:03+00:00",
+      "last_reported": "2026-12-03T07:40:03+00:00"
+    },
+    {
+      "id": "ec08741ec95d7918",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Enemali Arome Bonaventure earns PhD in Business Administration, extending career in enterprise and public service",
+      "summary": "Enemali Arome Bonaventure earns PhD in Business Administration, extending career in enterprise and public service Vanguard News",
+      "original_title": "Enemali Arome Bonaventure earns PhD in Business Administration, extending career in enterprise and public service",
+      "original_summary": "Enemali Arome Bonaventure earns PhD in Business Administration, extending career in enterprise and public service Vanguard News",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-12-03T07:40:14+00:00",
+      "source": "Vanguard News",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeGxaQkN6czk2bnp1NGpFb0k2T2hoTGdqZVBJQ1c4WXNwZXVoSFdxZVJoZ1ZZV2VqbWlWTlBqYUQxbDItVlhWanRjdzEzRDZmZE82b3l3dW90SjBiX1lwLUMtd05tVUZLOWFMMGNQOXVSNHJCTkNMYVVGSFNLa3dsRXpHajczWHRIVjVfTXJacWduVy1ibElOY1k3MVhUcXVqZ1h2M3JVNHZNbUhMeDVDODl0LUY4TWt6ZFlwaGRNNEFDcV9oblJYUFQxMGUxZDB5eHZUb3RFeC1wWl9SbnpXbEgxONIB6AFBVV95cUxQeElOcWJGcnctSWxtZDhqQjd6VndtbVE2b0tDX2dmMzRnQTBnVzlyWDZQWkhMWEg1SVJoRTZkelI2RXcwOE1OREo0WWo1LTBiUzNqeE5lYWliZHJmYVcwOGgwS05fTExWMTh3cWEyWEs4UVJQOWhvaEFxc3ZWVmxkMUtiTzRQTlM1QUdxeS1rWmNqamZITmt5SHFTM0VlLXJDQnJ6NmJ2Z1FxSnA4MGRTdGlvZU9NTEFOTHlsTVhraUV6bjdtSng3MHhWZW04U0xfMjltVGJhb1JBbEpSaTVBWHBzdGxIbTVT?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "vanguardngr.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "bf65a4cf76567f9818bcd0035d9833d410c8ece74b4053d480f479ac7c1a9beb"
+      ],
+      "sources": [
+        "Vanguard News"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:40:14+00:00",
+      "last_reported": "2026-12-03T07:40:14+00:00"
+    },
+    {
+      "id": "dc24824cdb535de1",
+      "category": "",
+      "categories": [],
+      "title": "إيران تهدد باستهداف البنية التحتية للطاقة في المنطقة إذا هوجمت منشآتها - BBC News عربي",
+      "summary": "إيران تهدد باستهداف البنية التحتية للطاقة في المنطقة إذا هوجمت منشآتها - BBC News عربي اخبارك نت",
+      "original_title": "إيران تهدد باستهداف البنية التحتية للطاقة في المنطقة إذا هوجمت منشآتها - BBC News عربي",
+      "original_summary": "إيران تهدد باستهداف البنية التحتية للطاقة في المنطقة إذا هوجمت منشآتها - BBC News عربي اخبارك نت",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-03T07:42:12+00:00",
+      "source": "اخبارك نت",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxNQmhXdWpPbWl5bVFsODczTm1Db2tjRzlfeUxKTlQ1M2FsQ3FFQlhOMDYwQV8xeHFrcldYWG80TGxSUGJReGpWaXdLLU5fdW41Rkk5cERPTmFkRjN3Z0hLYzg1eU1qSVNQZ1B6bGJ0ejdwZXA4NXRKdDR3b0M4a0dSZGFwU2pBS2hiRnotVTl4ZTF2aW1ubl9Danp4eU04Ujk5aXBRZ2oycDlvSFdLZ1hCOTFYVnlUU0hkR2VMbHlqRXEzeEpKaXNUTE1Pb0ozZnRHNmVQZm00S25ET010VnMxMGxEUzJCb1dVVjRNcjNTeTFmYUF4Z2NOWnV4MVlOalo1ZVZ3OVJUZTdlN3prUnhka05ZLXVHa2k1SEw0T2dUWEh5X2wydExwYWhNZmZtSFUzSVQtVFlMYzVubFBrdlJxWjN0dXU3V0x1QVV2LVluQWg5Z3pJV2wyakkxeVRSeW42ckNSV3I0Wk9SUHhjZlgwek9ydGpRVEhQSmVnd0tWa21MWUtRZGs1SzFDLWI4R01TbkJDU2xhbm9mbE1xWmtiQV9wVVR6ZXJ4U3A0VEM1X0hMUmpGcmRxSkVGTUNvVTkyX2tRV3dLVG9qMmNvNlhfSEVxcXdNcWFLb0FYeGlCc2xENDE2X3NiMjlzVHdGbGkwTEk1T0JPZHRrcnd4SGVONXJYS2o3ZjBNOHF0MXFnTUtLcTQyWEVPbEdLTUxxNkRaU2xQMnVMOHlLV1o2ODRqcWcycHdYbDhQVG53ejMtMVFUMVpFVmpUZGMwbU9RVTF6SFpuWm9tLVVaejBhTHFCSjZtVjhtRmFNcUxxUmZlb2NwNjA?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "4d806376ef1ed4cc18bb40d3da19afa3f263f0c81c2481cad33dee45972be73e"
+      ],
+      "threat_taxonomy_version": "threat-topics-v1-20261008",
+      "threat_categories": [],
+      "legacy_category": "CBRN",
+      "category_review_required": true,
+      "cbrn_subgroups": [],
+      "sources": [
+        "اخبارك نت"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:42:12+00:00",
+      "last_reported": "2026-12-03T07:42:12+00:00"
+    },
+    {
+      "id": "83ba6ffa726547fe",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "41 عملية في 14 دولة .. مركز «سلام» يصدر مؤشر الإرهاب لشهر نوفمبر 2026",
+      "summary": "41 عملية في 14 دولة .. مركز «سلام» يصدر مؤشر الإرهاب لشهر نوفمبر 2026 مبتدا",
+      "original_title": "41 عملية في 14 دولة .. مركز «سلام» يصدر مؤشر الإرهاب لشهر نوفمبر 2026",
+      "original_summary": "41 عملية في 14 دولة .. مركز «سلام» يصدر مؤشر الإرهاب لشهر نوفمبر 2026 مبتدا",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-03T07:48:16+00:00",
+      "source": "مبتدا",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOUGVJeFFuMXVTdElrNkhBR0VtTDctV2NCaURRbkg4TDZ0cjBpODdtdG45LU44eW4zTHhwblpRNHdfcXZQSXJ3ZDIyN2ZweG1EN1RaQkU3TUJTYXctWXlySE1xNUN3RTk2VDRHendIc3hkaTdYdnY0bGtNS3NVN25IQmV5ZlFRSkJ6OUNraS1SUXZsUjlxNU1TTmdEU2dHeDhQeFdxMHpUdDlJV1d1NmxROEFQY204cDFWNGxkOE5WVGhDbGg5a25OSHBNc2xwZ2JRT2YycEwxZ1JRMHdCTFV1dDE5eXpDWEtDSHFoTUNVVFM4LXFQQ3d4RVF5S29ZOC1mWlJaZ1VOWFlMYlVrZXNwNGh2SnpVRDVuLTRQcFpyVU84ZVBFdFdGbmpOLXhXSFVTNVJhMXdMVy1kTElaTzYydDZLN1NSYWdlblk1UjhZVkpGSjIzR3dmRG9IVkdaZi1HVHBrLWkyNWdpMFBZVVVGamxDMml5SjRkUnJwMVRLZERWcV9FcTcwQ3QxTnA4MldHRU1KcndmN1JQMUFrTzJTRU15Q0JBVDk4enZFbE05NTd4OWpxa09WWlVPX3lxUlZ4S3VsSEtEOUxtZw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "246bb8ef7723e5a1f91022d76bccfce716a161f5b317c6caf5554e081557b0ce"
+      ],
+      "sources": [
+        "مبتدا"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:48:16+00:00",
+      "last_reported": "2026-12-03T07:48:16+00:00"
+    },
+    {
+      "id": "303210e2e5ff8871",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "title": "В Курске трое парней предстанут перед судом за террористические граффити",
+      "summary": "В Курске трое парней предстанут перед судом за террористические граффити KURSKCiTY",
+      "original_title": "В Курске трое парней предстанут перед судом за террористические граффити",
+      "original_summary": "В Курске трое парней предстанут перед судом за террористические граффити KURSKCiTY",
+      "original_language": "ru",
+      "collection_language": "ru",
+      "collection_language_name": "Russian",
+      "collection_locale": "RU:ru",
+      "published": "2026-12-03T07:52:08+00:00",
+      "source": "KURSKCiTY",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfUElPZU5pQ0xfVWdRbXdDN3RfT0RfbWtxRDRoWER2MmRNU3Z2MHZmeHFaaGdMZFhLY05PTkUzN0ItY2xTc0RabnJQR25uU1lQcXU4?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "f39c1eb3e0f8ae6ab0d490eb269a10138a0335b42c9a6df150015734d1c723b2"
+      ],
+      "sources": [
+        "KURSKCiTY"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:52:08+00:00",
+      "last_reported": "2026-12-03T07:52:08+00:00"
+    },
+    {
+      "id": "f63ef6496bfd6ab8",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Concuña de “El Mencho” es condenada a 15 meses de prisión en EEUU: pagó 500 mil dólares del narco a escuela para su hijo",
+      "summary": "Concuña de “El Mencho” es condenada a 15 meses de prisión en EEUU: pagó 500 mil dólares del narco a escuela para su hijo Infobae",
+      "original_title": "Concuña de “El Mencho” es condenada a 15 meses de prisión en EEUU: pagó 500 mil dólares del narco a escuela para su hijo",
+      "original_summary": "Concuña de “El Mencho” es condenada a 15 meses de prisión en EEUU: pagó 500 mil dólares del narco a escuela para su hijo Infobae",
+      "original_language": "es",
+      "collection_language": "es",
+      "collection_language_name": "Spanish / Latin America",
+      "collection_locale": "MX:es-419",
+      "published": "2026-12-03T07:53:00+00:00",
+      "source": "Infobae",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLW5ONVRoQ1VpTzhCSDJWRE5paGhDaGZUOVRaUFdzOUkxQV9lYUhYYTFTbzZpeXpEX0d1RG1SWGF3RERYOXFSYUJnbExjcVBhTDdDWl9pUnJQeVdYNzFwNFJ3NXVoQjFyaWd2V21mOEtqWEpkYzA1Z21sbl9pY09tTXVzZW43OHBERUlRQXNNZHpfWWxlbmNjM2tIQmc3WW13enl5SjNPUE9QRGo5VDdsc0M1M1Z3YTFSVkhlRG9nbHpVMXZ1dXNEWFJZSGhiQUpJRVdUSkc0dzFsdTFFbV9MaUp1dU0wcVhPeV9tV01jYXJkZ9IBjAJBVV95cUxQYXZTQ1JWNXp6WF8tWk83cjZtcUJmOWZUM3RsWTl5X1NmSDVOY29hbDUyS0tXNkxyUWlqeTRtMUVoelFpLVAtSmlBemFxQy13akRFV1lfTGRGWHRZY25SNDg3MUgyRlB2RGVQdndwT0NLOXV4eVBpRTRkUWpCYWpIbzB3TGstcXNLT1VXaVpIVjlKQ3ZPYWpBbE80QUZlZDRVRm9VOVg3cmtFR2FhZjJGVXVGb012QTJZLUtzcmdtR3Z4dl9La0tnR0V3XzBlbXI2N0QwcUhEbnAxbUctVXJiWjg5aVRWLWJ0YnJUcmtLY3g1MWJ6YlZCMmloWWg3b3JPVml5Y1hocHJyMjhk?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "infobae.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "a1fe44db49e0dd5a2dd21fd8a942ce24db23fe4a6d88b9f6645a9cdfb4717da0"
+      ],
+      "sources": [
+        "Infobae"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:53:00+00:00",
+      "last_reported": "2026-12-03T07:53:00+00:00"
+    },
+    {
+      "id": "b5f92df83612df1e",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "تقابلها أوبئة وأمراض تنتشر.. مشاريع صحية بملايين اليوروهات في دير الزور وتصريحات بالتطوير",
+      "summary": "تقابلها أوبئة وأمراض تنتشر.. مشاريع صحية بملايين اليوروهات في دير الزور وتصريحات بالتطوير المرصد السوري لحقوق الإنسان",
+      "original_title": "تقابلها أوبئة وأمراض تنتشر.. مشاريع صحية بملايين اليوروهات في دير الزور وتصريحات بالتطوير",
+      "original_summary": "تقابلها أوبئة وأمراض تنتشر.. مشاريع صحية بملايين اليوروهات في دير الزور وتصريحات بالتطوير المرصد السوري لحقوق الإنسان",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic / Syria",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-03T07:55:01+00:00",
+      "source": "المرصد السوري لحقوق الإنسان",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNazV6U3FoeUx4cWxKa1NmUE5NV3FMT1JleklYUHYycTBjTWZkeHVlQTByVVJfYXhhcnBBVHF0YWdZcHVrYnZDMWVWaVAwNEttdGJLQm1CSXU2V2xMcDVkUmZ5V2VyRTlPQjZ3WFpxWXRtV1E3ZUYwNUkxVHJSY0lkbXljR2Q1T3ZXd1NacW81Ny1vZkFINFdxSHdhUl9YaVoxMTVEb1ZqZVhLb1NWZDFkdnV0d2piTm1Bcm9NcFl3T25YYXpMelB0VnNiZGFGNlNTMGoxdVVsWGZIa0M2MWlUdXlQUXR1LTlrMEt1X1J6RkpoQXltbGV2OW0zeDZjZHowN3ZON2dHODV5RUJlMWd3VnFwejlDaFBvTVdCQlJ0UkYzb05tMUllcEhHcFJNQjNPNTFoNnVYTll3UmRMQUo5WUVWSGk?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "syriahr.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "69708d9d74cb56dc6eb7204c5b3ec6fb28c990e6d4cd6e0f4253aa8d947b373e"
+      ],
+      "sources": [
+        "المرصد السوري لحقوق الإنسان"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:55:01+00:00",
+      "last_reported": "2026-12-03T07:55:01+00:00"
+    },
+    {
+      "id": "544521474e225e83",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "ثلاثة أشهر بلا رواتب.. عناصر فوج الإطفاء في الحسكة ينتظرون الدمج وسط غياب الجهة المسؤولة عنهم",
+      "summary": "ثلاثة أشهر بلا رواتب.. عناصر فوج الإطفاء في الحسكة ينتظرون الدمج وسط غياب الجهة المسؤولة عنهم المرصد السوري لحقوق الإنسان",
+      "original_title": "ثلاثة أشهر بلا رواتب.. عناصر فوج الإطفاء في الحسكة ينتظرون الدمج وسط غياب الجهة المسؤولة عنهم",
+      "original_summary": "ثلاثة أشهر بلا رواتب.. عناصر فوج الإطفاء في الحسكة ينتظرون الدمج وسط غياب الجهة المسؤولة عنهم المرصد السوري لحقوق الإنسان",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic / Syria",
+      "collection_locale": "SA:ar",
+      "published": "2026-12-03T07:58:47+00:00",
+      "source": "المرصد السوري لحقوق الإنسان",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOaTZSalE3akp2VlNVS2NJRUVyOFAwQ3lqU3k0THFZYmtxbC1GdEUtQUNXd2piWEd6VlBuejh0N282QnZOMFkyTU1obUdpdHYwUGNMdWdLU1pDczA0VTY2OU1BazNISEs0cl9GN0dBWm4zT3pzc285VXlqdlNGbV9YZlluVjdYM1paNDlXNjdkUTA0ckJzVjlRSl9PQWNVR2hjWXBIM05HVVc0QmRYWnhlbXhoWmUxUzVFa0JUWmtjZmRXaDk5MUNFX0xmZW5VMDExdmVNRTd4ZVhZSUFUU182T09WdnVWYlNjRWEyQjlBYUZxTnF4bWQyS2RvSDRKUE1LaUVfQ2htel9VT3pqMTFwSUZ0WnRsbVNOZldDTmtDY3JZWVFfTnl1U05sXzBtVWlITU44cmFWU1JaWEM3NmFHQzBNd1R1dw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "syriahr.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "1dcf2097dd375d24695066e0603ebd3e57bf75f75f919448e5f9d69aa127b4dd"
+      ],
+      "sources": [
+        "المرصد السوري لحقوق الإنسان"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:58:47+00:00",
+      "last_reported": "2026-12-03T07:58:47+00:00"
+    },
+    {
+      "id": "e46e45086f068ff5",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "В школах Тувы усиливают профилактику терроризма среди подростков. Новости от 03.12.2026 г. | AMP",
+      "summary": "В школах Тувы усиливают профилактику терроризма среди подростков. Новости от 03.12.2026 г. | AMP Тува Медиа Групп",
+      "original_title": "В школах Тувы усиливают профилактику терроризма среди подростков. Новости от 03.12.2026 г. | AMP",
+      "original_summary": "В школах Тувы усиливают профилактику терроризма среди подростков. Новости от 03.12.2026 г. | AMP Тува Медиа Групп",
+      "original_language": "ru",
+      "collection_language": "ru",
+      "collection_language_name": "Russian",
+      "collection_locale": "RU:ru",
+      "published": "2026-12-03T07:59:24+00:00",
+      "source": "Тува Медиа Групп",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmV3SXRVWTdnS0VIY0RpQ2ZRT3RiWGh4ZllaRGNhZnFwVTliVENuZWpCNUo2R1ZHTWNLa1pSWUpFbEFCb2dCdGxsemE1LV9RZFMzQXAzbjJCS1BxVGpCb1JTdGFVRk9Kd2Z4SnpnMi1GU0ZqQmRqNUl1aTFkRHVTTGxONjd6NGU4eE1fTmVtNVNfbW5iMV8tZDg2RXRNNkk?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "68451c289563155ba484295b5931c2eafcdff6f3edacf1958f0b3df3fe1f32fa"
+      ],
+      "sources": [
+        "Тува Медиа Групп"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T07:59:24+00:00",
+      "last_reported": "2026-12-03T07:59:24+00:00"
+    },
+    {
+      "id": "222801991717be9f",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "I cristiani nel mondo arabo: abbandonati alle persecuzioni",
+      "summary": "I cristiani nel mondo arabo: abbandonati alle persecuzioni Mosaico-cem.it",
+      "original_title": "I cristiani nel mondo arabo: abbandonati alle persecuzioni",
+      "original_summary": "I cristiani nel mondo arabo: abbandonati alle persecuzioni Mosaico-cem.it",
+      "original_language": "it",
+      "collection_language": "it",
+      "collection_language_name": "Italian",
+      "collection_locale": "IT:it",
+      "published": "2026-12-03T08:00:30+00:00",
+      "source": "Mosaico-cem.it",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXMyVDIzM1dfNTNxU0JWV0E3bE1BNkl4SWhSZGpNakV5dVlVcDItVV9adEpJVzZPRU5vdF90aUN1N0c3Q2xmVVhESlJlakZmTlR4YktTejg5MmFaNkwxSUhNOE8xTlFnV01YcllRaVJpTGNWSDNzWVdUUk0wd2FXNzFXb0NMYzEzWU1UcDQxVEl0TTBmblVWcTJjOUh6cDdWMzN3LWI4amtxZHZK?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_discovery",
+      "source_article_fingerprints": [
+        "c4dd29ead25a50c42510537232e83ba4321ae0771c3fa7e55f68f7d9c5c2fd70"
+      ],
+      "sources": [
+        "Mosaico-cem.it"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T08:00:30+00:00",
+      "last_reported": "2026-12-03T08:00:30+00:00"
+    },
+    {
+      "id": "e5f4e1d139bf711c",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Electricity: 66% Of Band A Consumers Get Less Than Eight Hours Of Power – CADEF",
+      "summary": "Electricity: 66% Of Band A Consumers Get Less Than Eight Hours Of Power – CADEF Channels Television",
+      "original_title": "Electricity: 66% Of Band A Consumers Get Less Than Eight Hours Of Power – CADEF",
+      "original_summary": "Electricity: 66% Of Band A Consumers Get Less Than Eight Hours Of Power – CADEF Channels Television",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-12-03T08:00:33+00:00",
+      "source": "Channels Television",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXhlbXNRQXJrYUtSNXJ0MHowWjRXWF9taVNmQ3VyOGUtYWZHY3Z5OHhvX215S0MzaG01SWlDOHRiUGVDVjlqVmRZMVRxSnlWX1FDazJlQWVWbTVObXUzNTRkRGh1MGljYkcxRDZQXzh3WXhlUmhGakVZRFBFRkVSQmY4aXNIV1hDeWJQZ19lRDJ5NWYtN1ZPb2xSMDd6eGMyRzJSMmNzWXgzbFFGc1lNR3ZiMno?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "channelstv.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "d3282e6a68fb9b01327b286596f0ecd8361e68f3c1390414cc75a4e07a0b63aa"
+      ],
+      "sources": [
+        "Channels Television"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-12-03T08:00:33+00:00",
+      "last_reported": "2026-12-03T08:00:33+00:00"
+    },
+    {
+      "id": "380a7370d2883039",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Tentative de déstabilisation du Niger : Le Président Tiani salue l'engagement de son homologue Algérien aux côtés du Niger",
+      "summary": "Tentative de déstabilisation du Niger : Le Président Tiani salue l'engagement de son homologue Algérien aux côtés du Niger Agence Nigérienne de Presse",
+      "original_title": "Tentative de déstabilisation du Niger : Le Président Tiani salue l'engagement de son homologue Algérien aux côtés du Niger",
+      "original_summary": "Tentative de déstabilisation du Niger : Le Président Tiani salue l'engagement de son homologue Algérien aux côtés du Niger Agence Nigérienne de Presse",
+      "original_language": "fr",
+      "collection_language": "fr",
+      "collection_language_name": "French / Africa",
+      "collection_locale": "FR:fr",
+      "published": "2026-08-31T07:00:00+00:00",
+      "source": "Agence Nigérienne de Presse",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWE4dkc5QlhjVGNuTFFTT3NvN0w5akRaS1NzWGtjdzRVaEZQcGRsRHRwX3NsbEtXWHRmeC1rT0l6Y2g3N25WQWYzTnNqczR0aDBaTnM4NGpXeGlIZm5rekpORGNFaVpFWnR3MmFvT3pmNVo1cG15bWtacU9HdXIwNkNiTlpobGdXN3YwcUx5R19WUFIyVVpNTG01WXJHQU1FeGNfaHE4NHVnbk9yQlZaWnhVQlJBV3g4Zm5EZ1hPbWtDYU1hNnN3R3l0UW5sdzFK?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "anp.ne",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "7e4823a03dcc4428574488ecd09576f6f2c10615e8c3b427332383561c2a1f48"
+      ],
+      "sources": [
+        "Agence Nigérienne de Presse"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-08-31T07:00:00+00:00",
+      "last_reported": "2026-08-31T07:00:00+00:00"
+    },
+    {
+      "id": "f0025ab93b113957",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Somalia, Algeria Move to Strengthen Trade and Economic Cooperation",
+      "summary": "Somalia, Algeria Move to Strengthen Trade and Economic Cooperation Somali National News Agency",
+      "original_title": "Somalia, Algeria Move to Strengthen Trade and Economic Cooperation",
+      "original_summary": "Somalia, Algeria Move to Strengthen Trade and Economic Cooperation Somali National News Agency",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-10-12T07:00:00+00:00",
+      "source": "Somali National News Agency",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZTI3eDlObnd1OThlekxvdHlWT1c2VTJvOUYtNjBKQlN3WGdLanBRTFpBUzQxcWs5T3NPVzRONDdmWGhvMm9rNDF2Mkk1Y1dxTk02WW9nRkx5NnZmeTU5ZFdmdTVDTlRYQVR2TWIwRWQ5SGZpVklMV0dVZGNBUjJWYTROQktmZWpWNXNOTFdzbVM1WjBMNm9nRw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "sonna.so/en",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "a0c0bc4959ca1971513a15ea929bb9f7fd2278d505adb31ad17762615ecfa9a4"
+      ],
+      "sources": [
+        "Somali National News Agency"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-10-12T07:00:00+00:00",
+      "last_reported": "2026-10-12T07:00:00+00:00"
+    },
+    {
+      "id": "7e3241979623f341",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "actualités burkina",
+      "summary": "actualités burkina Burkina24.com",
+      "original_title": "actualités burkina",
+      "original_summary": "actualités burkina Burkina24.com",
+      "original_language": "fr",
+      "collection_language": "fr",
+      "collection_language_name": "French / Africa",
+      "collection_locale": "FR:fr",
+      "published": "2026-10-13T12:32:20+00:00",
+      "source": "Burkina24.com",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kMGY4QmFjRGREaXg3dXg2eDVwUk11bmUyVmNJZlJlRHJFNkNkYnk4amNXNEhEMm5XN2RfVXdSNVltSHY5ekRydC1ocDdwMVRzVUM5UW5DWTV3aUFPT2I3bHh2TQ?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "burkina24.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "ccf08e49f37846b7c7ef6a2e251aa1237dace048fab998a1cec7978b0c3bd8fb"
+      ],
+      "sources": [
+        "Burkina24.com"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-10-13T12:32:20+00:00",
+      "last_reported": "2026-10-13T12:32:20+00:00"
+    },
+    {
+      "id": "cc167f8fa7046f95",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "La RDC sort officiellement de la liste grise du GAFI",
+      "summary": "La RDC sort officiellement de la liste grise du GAFI Actualite.cd",
+      "original_title": "La RDC sort officiellement de la liste grise du GAFI",
+      "original_summary": "La RDC sort officiellement de la liste grise du GAFI Actualite.cd",
+      "original_language": "fr",
+      "collection_language": "fr",
+      "collection_language_name": "French / Africa",
+      "collection_locale": "FR:fr",
+      "published": "2026-10-30T07:00:00+00:00",
+      "source": "Actualite.cd",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2hvd0JjamlfVGMzSjZFMXZ4NVNSQjNKNEhSNk96VXczUThDazF0SDBZVTVtd09QMEN6eTRlNEp4bzFCUW5VbUhHckZVZllQcjVNemNjM1Z1Q0REa0lrMlJ3SmQ4WFMza0ZUT3JoUDNtUWNwOHoyTDB4NkNscXRjSFRZbFRkaHBjalMyajIxTXp2Y2hhWUd5Qkpn?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "actualite.cd",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "28adbcbca07a786a6138867c267954c2a1dd8da6bcf6263eb624f918cce871ba"
+      ],
+      "sources": [
+        "Actualite.cd"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-10-30T07:00:00+00:00",
+      "last_reported": "2026-10-30T07:00:00+00:00"
+    },
+    {
+      "id": "ff7983f449695f98",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Victims of Australian Forces’ Operations in Uruzgan Demand Justice",
+      "summary": "Victims of Australian Forces’ Operations in Uruzgan Demand Justice TOLOnews",
+      "original_title": "Victims of Australian Forces’ Operations in Uruzgan Demand Justice",
+      "original_summary": "Victims of Australian Forces’ Operations in Uruzgan Demand Justice TOLOnews",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Afghanistan",
+      "collection_locale": "US:en",
+      "published": "2026-11-14T19:44:15+00:00",
+      "source": "TOLOnews",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBObWprOEN5MklmVWFHOU5PRlAwZDdkYkI3UHRIdjdfN3dXR1dMTFNDWHRMalN6NnplUjhCa1JQRTRnbDRqaTV0SmdjTUEyMnJfc2dxSkZB?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "tolonews.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "3223f1596f7e9094a43856f14ae3d8e5a23fe942299a3cbeb3c5f58826bfba54"
+      ],
+      "sources": [
+        "TOLOnews"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-14T19:44:15+00:00",
+      "last_reported": "2026-11-14T19:44:15+00:00"
+    },
+    {
+      "id": "c9d5ca40b82057b3",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "غارة إسرائيلية تستهدف نجل خليل الحية",
+      "summary": "غارة إسرائيلية تستهدف نجل خليل الحية سكاي نيوز عربية",
+      "original_title": "غارة إسرائيلية تستهدف نجل خليل الحية",
+      "original_summary": "غارة إسرائيلية تستهدف نجل خليل الحية سكاي نيوز عربية",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-11-26T21:39:00+00:00",
+      "source": "سكاي نيوز عربية",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQWW5Od2REY0VSR2RnTjdaSWFuYWNOTmowR0FXNG05aWtDbFMxdUNvSmphNkx6UDVBZHVoQWFLamNDVUdaLUplRGRvaFh3bjY0akFZbU9CUkVGaU45T25Kajk3NGZPaWd6aXFYcGdidW9reEkzajVfdzBRX2owX1NxQk5GSGJ3S2hCZGktOGNialZSN1BEaEtnRVRuMEZYNTRPYXdGTHhoYU9oR1lta3V0THN2UFJxdWFoSzdYbHItenM4X1FCa21IS0ZjUXV5VXZwTTNPRnNQR2RvdF9ITzUzQks0MDZGMS1VREtOMy1ReHZBZ2VweHJ5T1NGTVRqa0tDRW40OGNSeWpJM1hnd3U3OV9QM2NPNE5lOFZxYkRheUZwQTA4OERFalo5a3JRMUZia2RnYURSem1PdGwzamJJMHFyd0ZyWHk0M3FBdjJjV0FjcDZXWUHSAdsCQVVfeXFMUGpMaUs1YVVYRExQWU80SFk3ZFg1UUZocmJXVzFnTkZzbC1lZEFHZkdNRTY5OUpNN0VJdnhwVFV6UEJMbVl5bWVzNUlPdWlWMUpJZlFkN25URFk0NE9OZXlMNERfQVlxWTdXb1VVVU5fRGszdFR3aS1iYms4UXNkRGhyX0FzaWxFUlhuVXlfWXA1bGdFWkRIWkJDVUZuTkZpLXB1aXF3TUFERDdDMlNIeHcydkNYME8zZ0ZCQWpWV3RmOVFWT2pweEVYM0YtMjJXTGpfanlfTFVlS29YeFh6WWpoVFA4YklVQmx0TkdWSnpDT2RJcERVUEQyZndTNzNQakxUemlvMUNOaTVMVGVyYnpsd0NMMGlUVVlKdWttRVJWaGYwUmhtX3pUb0VSRVdfeFNaUVhkQTV1TmJXVGVFZkI5aEtHckdSNWwxNmxjaHlmcHdSS2NlQ1lfb2M?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "skynewsarabia.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "709b51476405fd4536c2b6a6ad8726f620ff3fcee9c3b714b305f3e0eb29d8a4"
+      ],
+      "sources": [
+        "سكاي نيوز عربية"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-26T21:39:00+00:00",
+      "last_reported": "2026-11-26T21:39:00+00:00"
+    },
+    {
+      "id": "6958b1cc5d6a2d12",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "عون يرسم أولويات لبنان: حصر السلاح وإنهاء العداء مع إسرائيل",
+      "summary": "عون يرسم أولويات لبنان: حصر السلاح وإنهاء العداء مع إسرائيل سكاي نيوز عربية",
+      "original_title": "عون يرسم أولويات لبنان: حصر السلاح وإنهاء العداء مع إسرائيل",
+      "original_summary": "عون يرسم أولويات لبنان: حصر السلاح وإنهاء العداء مع إسرائيل سكاي نيوز عربية",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-11-27T12:52:00+00:00",
+      "source": "سكاي نيوز عربية",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOSndKaG5rZVBaUUdnVHlxaDJxaTliNlhXNDg3Q1ZkQ19RZzloQmdUbWxiME5kdUt0c0F6YkNJSHpKdWdBQVYwbWVNOVFJZ3AyQk5WYW1zU21fcVd6dHdTRjRrR2dDVDVFaUg0OEJiajdSa1hxOHQwQlZzNHBLU3NPSDF2LTNjcnFBRDFBY0h2ZkJrbFQ5ZWZqMkZSN2MwaUU4Y0NFZDd6SHUwRTJ6VG9fLTNuYmg3X0xSUUYzUXBtWjRBRlhsNEIyeF92QVFuNDdrZ18xQkx3aE1rN1lkeWxfSnRhd05sQlJkMlliRXNIUDRudGdqRXZtRzZzQjNfZ1UwLTFPbDRUXzVYRWlaWF92bVhkYVplcEZ1VEhqd0MzQ01RNHBHdW5OWE1qWVZLakk1SFhxZmpadjJ6Z21kMXphQ1NGXzZTVVFDdHNGeV8yWDRSajZ1bEUxeF9JTEN3Q3gwcGVZa2puY05LMUxJV3B1ZlZSeGZsSVgzVkdhUHIxaks2YnIyU0xXSUc4algzTmxaeVpfQnBkMVplYnIwTVg0c0hIb1hHV2hzc2lrM25mME5zMHJ0RWJ5Y3djVnFQenFPN2RUal8wN3haOHVkWGh0N0w2RzR4OXhUbkhKcE5JU3QwQdIB5wNBVV95cUxOd3E5cWdLLXBnZXdXcFlTZmd2SGRoa2E3SF92S2pHQktsUkE4eXlmWmUzQjJ6bVZrQUFwTTROLU9ReFJrMGp6VkRLbncyVVdwMFM3QU1BcVN3NGZXcGdTdFBHT0ZlT2FCTTN2VTBjaG9JVXR0eEtrdk9FUGxtZkczcVFVWDAta21rMlVIamJRTjZkLURDY1gtdlJXc01Zcy04cHJyLW5SNTJaN1J4dzRQX093SDQ0ZGdVM2FQSURkOWlIcl93Si1TNmpfQm9ka2NENDY3NlVYZkQxY2ZCWXNBS3FtVnhDbmJzXzQ1WVFsdm9CeFE4dDFfckVVOENmX0dqYy02WTJlR2VDdXJTRnFzakp2WTB0Y2lDUlh3UGNSMWV1MmszaFNrUEJQV2VPS0xVUl9WTU95c3J2UXJoZkxjMDRTSU1zNkVEYThjd3VvSTh3QXFxQkNnYlJhek8tZ19peVBPdHN1Nl9obWMyOTMwdUt1QzFOU0l1cGh6dWpMMG15N2l6dHphTFR4UVJxQ1RwYjZ0WmR0Y2Nyb21OUndabTBaRFZnM1ROdlFZSzRzZk1naVZ2WWltOUlSdmpKZ25xRTlaYURyRjBHc3FqYWhLaU5OQ3AyODgzMTdvYTlLR3ZveFA5UnVR?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "skynewsarabia.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "2552299c67d8391a3bf77d8c69de946691a9dcfbefcd00682e151fd049deaa17"
+      ],
+      "sources": [
+        "سكاي نيوز عربية"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-27T12:52:00+00:00",
+      "last_reported": "2026-11-27T12:52:00+00:00"
+    },
+    {
+      "id": "5ca49534dfe0a543",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "2031 Presidency: North-Central APC stakeholders stake claim, pledge 80% votes for Tinubu",
+      "summary": "2031 Presidency: North-Central APC stakeholders stake claim, pledge 80% votes for Tinubu Vanguard News",
+      "original_title": "2031 Presidency: North-Central APC stakeholders stake claim, pledge 80% votes for Tinubu",
+      "original_summary": "2031 Presidency: North-Central APC stakeholders stake claim, pledge 80% votes for Tinubu Vanguard News",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-11-28T10:58:29+00:00",
+      "source": "Vanguard News",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDQ3TnVNLTVVNjVyWjQta0trWVRGQ0h2SlNsdFJsc3VybjZTMDlDU0VZN0QtR0tUSVJsc3VfalNRdzEyTG9QQjhvSHZDR0xjbThteTlrdUZrMGlVX09ZcWRzN1pSaTFaaDlfZHhpbHA0NEZBX3lDYmUxRmN1Rld4dUZqWXMwbUJRRkJrN1RCSjdHeTJtNXlNd3hYQnRFcF9DLWJQLUQzUEhyUWxSbVppbWxLN2s2YWtHVkJ2ZmlRY9IBxAFBVV95cUxPUE9IVDBPVHV0TEtWdzVfbElIeUhmbWE5YjYyZENJdzFzeHlaX1BKX0tub19SbWJqcU93Tl9QeE1JTld0c2VyMTlncXNNellVLVlCejlXVnVrRllhQU9aWHBKRWdMYkp3V0ZVanRfbUdpRnJTUGJLUHJtaGd3OE52QldidXl2UGl1eDBSZERaNjVSUTc4ZnFtcVpFdFV6YXhZdXJST1RwYzR5dm5kRjVIZGJHSWdCdURBRHh6OEpLMmh4VVRr?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "vanguardngr.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "c5b452e2d3ffe5a1a69262a45cb801f08ecd3d96073894e35599896c441f84f5"
+      ],
+      "sources": [
+        "Vanguard News"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-28T10:58:29+00:00",
+      "last_reported": "2026-11-28T10:58:29+00:00"
+    },
+    {
+      "id": "2d77c1fd66843cc5",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Nigerians rank third in UK student visa interview refusals [see list]",
+      "summary": "Nigerians rank third in UK student visa interview refusals [see list] Vanguard News",
+      "original_title": "Nigerians rank third in UK student visa interview refusals [see list]",
+      "original_summary": "Nigerians rank third in UK student visa interview refusals [see list] Vanguard News",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-11-29T13:12:26+00:00",
+      "source": "Vanguard News",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGVuZVpXS0ZFVDRXMjJSQVJiUk1KUHRiOFJsUVhiOHlYRHlNd0laZExOQTdNT0l6SVNUdVVTTkVDTmx6REhBRnJvZHUxQ2s5a2VZN2hkLWs4UFBIOXRfeXBzdTdfZ1ZaNTJzVjhHaXQxcU1NcnRuWGtFd3k0dUQ2UDJLSWpvZXR1T2ZrRVJab3dwdUVqdVJNc0JxVVAwdi0xbVpiRVRMa9IBrAFBVV95cUxQOGk5ZzdsVjlxZGNCZHptaWNHeFhDczBUNmpXVFF1RVpPZS1nN0otNERieURCdzBULURMYUwwQ093S3Q0SU8yQTd5R1gwMGhNQkVzRmhYNGhnaHcwTFBpSDRhd0hOY3Ixa25NV3llUHhiRjl5NFN6enkzU3ZSY3l3czN6NWhHQ0wtbzNXVGJWQnJFa0VxV1FuaWFzWE1jOHJ1bW9DMC1lQUh0Mjh6?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "vanguardngr.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "839834bf1010de8297449b5243d6fe07a7d640d1c2e5b5f7c5bb8cce439cfec7"
+      ],
+      "sources": [
+        "Vanguard News"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-29T13:12:26+00:00",
+      "last_reported": "2026-11-29T13:12:26+00:00"
+    },
+    {
+      "id": "8b050af335135326",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "FCCPC summons airlines as Christmas airfares hit N337,500",
+      "summary": "FCCPC summons airlines as Christmas airfares hit N337,500 Vanguard News",
+      "original_title": "FCCPC summons airlines as Christmas airfares hit N337,500",
+      "original_summary": "FCCPC summons airlines as Christmas airfares hit N337,500 Vanguard News",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-11-29T16:14:31+00:00",
+      "source": "Vanguard News",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeXpzbW1WVFpXSEFXVFJHUHh6QjJTYkFkNmlSSGxOREp2aDJYLUR1bHhmSmd3NTVpaE1WaDQxdTRkMjRJN0dHT1h6b1ViNldGczAzUmdxdWdPcjFIMXB3Q2pzNHNhb3ZwSmRFQ25NTTdJZGh1Qng0OERpanFkQk5XV1dET2t5X0hRYUtQTzdwcklPQVRGSDcyUNIBngFBVV95cUxOYjZHRlpWOXdPUjVpbGdNeHpsV1RYcVN1ajE1TkVkemtxbFVMNHBqV0FlcEZEZkdvNWxUT0FMWHY2STBreHVhcDMyUjN0SFB6elo2YzBjN1FBZ1REcDZvMVRleFZqZlZKUXh3QkJneTY5S09oYUxSWm5ENDJ1OWhDSG1jQTRqamJtTFM5S1k3em41UklOY2gwNy1fVVJsZw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "vanguardngr.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "a8823a45377c525587cc2be078c8e76a32e4f7ef6f2f89b779a621eb2b7f428c"
+      ],
+      "sources": [
+        "Vanguard News"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-29T16:14:31+00:00",
+      "last_reported": "2026-11-29T16:14:31+00:00"
+    },
+    {
+      "id": "2055fe1f7b0ccb59",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Plateau mining controversy: Army denies illegal mining involvement, orders probe",
+      "summary": "Plateau mining controversy: Army denies illegal mining involvement, orders probe Vanguard News",
+      "original_title": "Plateau mining controversy: Army denies illegal mining involvement, orders probe",
+      "original_summary": "Plateau mining controversy: Army denies illegal mining involvement, orders probe Vanguard News",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-11-29T19:18:06+00:00",
+      "source": "Vanguard News",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDZRdGhkLVVCTDJqaTcxZm9jMTVISC1aZmVDSXNYWTdzNllSalp6ZHlHeHR1eEpYUldaRnpIWVppSFdEenpsM3A5TzZHZGhQbjd4RjcxSTVEdTVSa3I3LTFqZ0NTUVdzMDhTNmZRaFY0dHlfM1lrTmY2MkZnNzFreHRySTRIXzlzYlNpX1NVQTBPVUJ1dnJvVU1rZEx1bDI0MG90RFNRX2pQMnE5dVg1NGFNVTI0Z9IBuwFBVV95cUxPLTBlSlJ6QXRtZlFBcXJHNF9acWZia0h5ZHNXWnV4SW0tVVNPTE9oTlRqd041UkRVRF92UmwtYVVMZ052RDVVNnRpNXZBQ3pfcGxyS01vbGxsUFpBUnVmR2hfbEZjZEhSNEJVSlVxOHp4RXBybVg3T0FqNnhTU0wzSW4yNExsRm5FNkN0MzliMFRNcTR2YlNjVnVGVTZPRGdSLWZJcUxpUnUxV0dJd3BKWDl6a3Q0Y0xIaF9z?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "vanguardngr.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "4c5b2596b38976783a1f5a9c2b86ae54056ca0d66644f69e82300692e9c565ea"
+      ],
+      "sources": [
+        "Vanguard News"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-29T19:18:06+00:00",
+      "last_reported": "2026-11-29T19:18:06+00:00"
+    },
+    {
+      "id": "39368f518d57c33a",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Troops rescue five kidnap victims, destroy terrorists’ camps in Katsina, Zamfara",
+      "summary": "Troops rescue five kidnap victims, destroy terrorists’ camps in Katsina, Zamfara Vanguard News",
+      "original_title": "Troops rescue five kidnap victims, destroy terrorists’ camps in Katsina, Zamfara",
+      "original_summary": "Troops rescue five kidnap victims, destroy terrorists’ camps in Katsina, Zamfara Vanguard News",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-11-29T21:32:51+00:00",
+      "source": "Vanguard News",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb1p2akdjbGVkeV9VQkNYWjUxZGFhcE1KaC0yZlZzaU1jb0NJcXY5b0tSNTg0dTVGWm9JbVdzeHpiNm9YSG1hNnFfelNCVnRUUFBpTWM2UmVUMFRUSTVDaTZQcTVubWIwRXpWVjBxVEk1ZjdIM3prclgzUFFUM3JFeTg1OXhJbi1PN2Q2Mm9hRnUzN3paemNUUVJ1MXRfc0RKMlFsalpXM1lYb3luNDczYVQwaUXSAboBQVVfeXFMTWZ3Um9wSWJZMlNDWXA0aGhpQmx2T2Q3R0ZTaVpvVzY0TXhjRWR4STRaYWlvZGU1QTQ2alRTTjdmTGZtcDR5elc2SzhqQzk4SncyMUtlMlJ3bTBzYmo1Qzd6TEVOSlNUNWZQcTBDeW9sekMtbjZwUVFCWjRiY0VmdGQzVENWUWJ2MHZjanBra0dpT21jT2ZHaWZjdnk3cjNQSVUweVZyLURNZ2d3YS1MSFZ4c01pbXhtQ3Bn?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "vanguardngr.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "708f3b926a4595798dbb6d5c838381ed95b2e6ade19fffccbe36de54ee015203"
+      ],
+      "sources": [
+        "Vanguard News"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-29T21:32:51+00:00",
+      "last_reported": "2026-11-29T21:32:51+00:00"
+    },
+    {
+      "id": "c181909b9bdfc6b4",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "البرهان يهدد أربع دول.. تصعيد خطير يدوّل حرب السودان",
+      "summary": "البرهان يهدد أربع دول.. تصعيد خطير يدوّل حرب السودان سكاي نيوز عربية",
+      "original_title": "البرهان يهدد أربع دول.. تصعيد خطير يدوّل حرب السودان",
+      "original_summary": "البرهان يهدد أربع دول.. تصعيد خطير يدوّل حرب السودان سكاي نيوز عربية",
+      "original_language": "ar",
+      "collection_language": "ar",
+      "collection_language_name": "Arabic",
+      "collection_locale": "SA:ar",
+      "published": "2026-11-30T06:19:00+00:00",
+      "source": "سكاي نيوز عربية",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOQk1oeWVwV3k1S2NQVEo1aEhPTUQ4Zy1EZUNmOUxPWHVXOElsTjhOcWY4MGw2Mk5EdjYzSkUyT2ZhSHYwbWxCNjZBZjcwYVBZZ1NfSi1pd1BLX3g5VkQ0VklvUTl0N3dlWWNPQmdaN2tPQ2FkcDRTWXl2a0FEYy1NNW9pQWMzSjM4ZF9EZ1ExVlZ1VWs2SmVNbnZZYktOa1VDSHEtUkdzN1FiLU1PaXNqeENUam9nQzItQVNNbG1iNVdrYVE1TjJ6SzBObDRncFUwaXNKOHJqd2dTUEdtVjFiRWY5UzJWZElJdzJpTWI0b3RjeXBLMk9hcS1LRlczaHdSTUZZaU1STHZQMUZGYlRqVnVKNml1cWZvUE14Mk1id0NoZlRXXzlEeEgweFJEYjhCYjcxdmFmWUxENm1YdzBWRG91OHBORWRwT29VMW5WcHJMSmJVdGdrM3RabU1OWE4zSV9ua2E3THo0d2FyNzN0aEt0WFZZZ1dZZ0JzZkllbTRiTkYzMWdlZk51a2lYald1UHFGU0JWZmlQcDV0VWtUSXFjZTBtaTZNOE1VUGR4S2RmQdIBtwNBVV95cUxNdmNnSS0yNi0yUmpyMmNITm8tazZfUU1saTBOQXIxOFpKU0E1V0tWeVlhb0hyQ19DdTFkMThjSEpUM2tYWnJsUEhNU2VWTHNPRDZHdXFRVDFENUtDLTN4RVJ0eVFmclVtaldTUkVfUmktXzRQOUFORXZBTE9MVkpVdHRob3hld3FPbGlhdUhEVmlkVlBTWDNTaTR2eHN1d1h1SDJ6VWR5Nktfbmc2ZnN0SFJ4aWwwY2JoT3RTOE9iZDFFNi1DbWkzbktNVlMzUDZENDFZV3hWRkNWNTBXQlh4NHZZOXk2T2JDcEhzQTItbHdmSUxDQllpWDdOVGxzZzl2cENMQTlXQlR5aXZZTjhXYnYzeDhNdm9TUW5FbGFWWnhvZTRNbVNxSTZnZmpTT3BsZHBuRm96NEtVOTNVQ1AyNEdlbnJIT24tQldnRk1HTDU4UkIzNXJRd2JJUmZZVjFva1UwVF9UbHI5eFhjY19aZjFsX0N0TG5LWGo4VGY3WVFBUmVUbFdPRHNkWjUyTXNzNjBZRG9Fdmd4b2xwX09oT2FOQVVtdlZwZkdfSGdVZHRBVTJ6eVRj?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "skynewsarabia.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "71e93bfc4fa663fb7c5adf192b344668964cd57376da8d0ec6a8f2c425efba90"
+      ],
+      "sources": [
+        "سكاي نيوز عربية"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-30T06:19:00+00:00",
+      "last_reported": "2026-11-30T06:19:00+00:00"
+    },
+    {
+      "id": "b100bff79af4b48d",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Actualité | Page 11140",
+      "summary": "Actualité | Page 11140 Radio Okapi |",
+      "original_title": "Actualité | Page 11140",
+      "original_summary": "Actualité | Page 11140 Radio Okapi |",
+      "original_language": "fr",
+      "collection_language": "fr",
+      "collection_language_name": "French / Africa",
+      "collection_locale": "FR:fr",
+      "published": "2026-11-30T07:29:32+00:00",
+      "source": "Radio Okapi |",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVRib0hlYVBINS1fbGhzUlpoWGV6ZXg3cE93T05IREdSMHplVjBld25QRlZjY21uM3U5U29kRU1zcnRqclI3TE5wWnJqZUZuUUh1UDFBamczTmVCQzBzemVsMXlRWmg1N3FjaTYzbUk0Z180WktHaWkwUUVHYWdqb1hvVWJaaF9tUWcwVUhOQ3JMOGZuMHRYYnZOU0xxWFk0ZlUyZ2xfbTZhSnlVZ0Zxbk5sRHBQampvY3NKNWpVa3lDbGN3RGwzcDVR?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "radiookapi.net",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "610be8275f5c15278d8393d8d479e7ef7a7845d0d19488316e381e28dd6104f3"
+      ],
+      "sources": [
+        "Radio Okapi |"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-30T07:29:32+00:00",
+      "last_reported": "2026-11-30T07:29:32+00:00"
+    },
+    {
+      "id": "2e36419ab739f502",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "UNIBEN: ICAS didn’t contact us over certificate concerns",
+      "summary": "UNIBEN: ICAS didn’t contact us over certificate concerns TheCable",
+      "original_title": "UNIBEN: ICAS didn’t contact us over certificate concerns",
+      "original_summary": "UNIBEN: ICAS didn’t contact us over certificate concerns TheCable",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-11-30T14:16:00+00:00",
+      "source": "TheCable",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU1VmY3dFTmJ4MFNSZE01SElCXy1jUWVCMU5OU3hPYm5qMkUtQWdlUDVvNHpIN0dpUmQ3WjFYTURKNTdnNkRybEVkRnZraWFqVWIxZ3pjei1vM3oyaFpySnZJcU5yVmFNczdJSlNyNDAyWW1ZMDNwdGZKQkIzZTVTdEF0ampKdw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "thecable.ng",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "028e9265da9435b7ea664a189091a36b73046293cf9a99307fa7f12ff82d6565"
+      ],
+      "sources": [
+        "TheCable"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-30T14:16:00+00:00",
+      "last_reported": "2026-11-30T14:16:00+00:00"
+    },
+    {
+      "id": "a23a8e2d55b98ca7",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Gunmen kill Rivers community chairman",
+      "summary": "Gunmen kill Rivers community chairman TheCable",
+      "original_title": "Gunmen kill Rivers community chairman",
+      "original_summary": "Gunmen kill Rivers community chairman TheCable",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-11-30T14:58:00+00:00",
+      "source": "TheCable",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tUjlGdmkzNXZ0YWljU2NLd3I5TEZILXZINmpscUxfRUFMUFdJR0JzX1pFcmJuOFA4YmR1ZWFHWS16SFQ0WUtXNnlENVhyVHR5V2dNWEE2dllES1NJb0oyV1UtS2RZSUphTks0?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "thecable.ng",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "43ec4d3174384fbf3717ce72fc7ad01866cb31cf7455cf20df9ebcba89a28934"
+      ],
+      "sources": [
+        "TheCable"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-30T14:58:00+00:00",
+      "last_reported": "2026-11-30T14:58:00+00:00"
+    },
+    {
+      "id": "db8db45c9287fba9",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Cristiano Ronaldo’s son trains with Al-Nassr’s first team",
+      "summary": "Cristiano Ronaldo’s son trains with Al-Nassr’s first team Vanguard News",
+      "original_title": "Cristiano Ronaldo’s son trains with Al-Nassr’s first team",
+      "original_summary": "Cristiano Ronaldo’s son trains with Al-Nassr’s first team Vanguard News",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-11-30T15:03:43+00:00",
+      "source": "Vanguard News",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVR2SEhYWEhNZ1k3bWlFbzhLMnFTQkpQX2s1SVNLMFVFNkpZLUpLN01ISEk0S25ocndNS0JWdmxEeFVHT1lySm1ZbHdpU01uT0hzaXczRWs5TnV5cGhIeFhJblRTalFWRE1reE4wU0ZmaEhhTjN1X09CMzRQNUZZSGhoc201RzJLXy02Q1RlT3pDV3BFb3ZJ0gGcAUFVX3lxTE9vOTRkdDFocnhQZ3UydkJIeUY2RDl4eDFFVC1UcG1vMEF4TGppc1JNbThoNlEwbWdQWVVrQzZ6U0RwTFZrYVZocmI1cnZiY0ExVlc5ZkZvcmdwR0cwYzJBWmRjV2JHclZuS1J2SnNWZmIxRXM2RDE0QjFPNUNzSThWN0hfVGVRZFJSNFA0M1UyVndkWmU1cDJQbTFDcA?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "vanguardngr.com",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "a8707e3c8cbf16610c5ff7b833df8acc62a952354197a83761a4ba9966d30ddf"
+      ],
+      "sources": [
+        "Vanguard News"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-30T15:03:43+00:00",
+      "last_reported": "2026-11-30T15:03:43+00:00"
+    },
+    {
+      "id": "2cd30d537753f185",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Ol Pejeta CEO Justin Heath steps aside amid DCI investigation",
+      "summary": "Ol Pejeta CEO Justin Heath steps aside amid DCI investigation The Standard",
+      "original_title": "Ol Pejeta CEO Justin Heath steps aside amid DCI investigation",
+      "original_summary": "Ol Pejeta CEO Justin Heath steps aside amid DCI investigation The Standard",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-11-30T15:55:30+00:00",
+      "source": "The Standard",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZpRWxyaWpoTzNCclBCeTk5QmJNLXpSMEZrVjZDS09aSzgzYWR2aHk4OGppY2oyVVgza3p2bm5UNVhqLUt4bUtNLW1iOE5odDRDcXJrQmlURUlqWHVBcVZwZV9Lc2plYm90RlFMV1QwTkFIV21XWWphTjN5MG1Od0NrRWV5R2ZwSFZ2RUNJQmRKMjUzOG5jcGJQYWdSSGNDQVh3OF9JalY4WHNRUHNPRmJTZzBiRmFGRU1LNl9fQ2x5dw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "standardmedia.co.ke",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "af09624425b6166c0be79b3f130b34b01b286f7cd1300cd342c02452ddf49028"
+      ],
+      "sources": [
+        "The Standard"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-30T15:55:30+00:00",
+      "last_reported": "2026-11-30T15:55:30+00:00"
+    },
+    {
+      "id": "99ea32782a77ddbc",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "title": "Kanja orders police officers on leave to return ahead of festive season",
+      "summary": "Kanja orders police officers on leave to return ahead of festive season The Standard",
+      "original_title": "Kanja orders police officers on leave to return ahead of festive season",
+      "original_summary": "Kanja orders police officers on leave to return ahead of festive season The Standard",
+      "original_language": "en",
+      "collection_language": "en",
+      "collection_language_name": "English / Africa",
+      "collection_locale": "NG:en",
+      "published": "2026-11-30T16:30:11+00:00",
+      "source": "The Standard",
+      "source_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOG5TQk9maWk2Y3VESlIyUnZfUTBuTFlycWdxSC1fNENyOFJJOHlXbHlwVnpzUXNkRFd5RHRESlR0eHY2TUtHU3BIV0prRWJiWllBT0xCcXRDMnZSNWRnMElmRGdQT3lMR0Y3NU5lXzZtT18teUV3VDJLRVh3aEt2WmlmR0FmNGV6bW5DRlJXVGZQWm15ck5fOWhSME0ybjBuMVZYd1JEa3l6b1FFbXBRUVAxZlYtNk1OYnJneWUtam11djlHNk56eXZFaw?oc=5",
+      "collector": "Google News RSS",
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "region": null,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "unknown",
+      "location_confidence": "low",
+      "acquisition_channel": "multilingual_targeted_source",
+      "targeted_source": "standardmedia.co.ke",
+      "targeted_source_kind": "local_language_media",
+      "source_article_fingerprints": [
+        "e2ce69199995ceb935e8254b806895c99118c06f0484ba8abc530e2fdbcbc29b"
+      ],
+      "sources": [
+        "The Standard"
+      ],
+      "related_articles": [],
+      "article_count": 1,
+      "first_reported": "2026-11-30T16:30:11+00:00",
+      "last_reported": "2026-11-30T16:30:11+00:00"
+    }
+  ]
 }

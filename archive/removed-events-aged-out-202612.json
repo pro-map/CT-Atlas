@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-03T11:51:55.286748+00:00",
+  "removed_at": "2026-12-03T18:12:21.933606+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -15422,6 +15422,59 @@
       "ai_relevance_score": 85,
       "ai_relevance_reason": "Reports a concrete military airstrike by the Nigerian Air Force targeting a terrorist enclave and neutralizing insurgents.",
       "related_articles": []
+    },
+    {
+      "id": "2ab67375458d06d3",
+      "incident_id": "inc-f23b60eeb17a9a8a",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGZBTUhVT29PVGU0V1hfYWdFSG1oS1pkTnduc3FzMWFUZlJGQzh2V1dsWnlDazBBOE9fMV8zTldRV2tiMUdhSWlqQkxhOE84eUI3Y2pvRUlQYUxmMU1pcUtKOWhOaWRtWHRGSTFLc256bi1oc3VSOTJSWVVuZ2Z6VWoxenpJYm9ocFVVY0FOXzBnTTQ?oc=5",
+      "title": "ISWAP Claims Responsibility For Attack In Southwest Nigeria",
+      "summary": "ISWAP claimed responsibility for an armed attack carried out in southwest Nigeria.",
+      "original_title": "ISWAP Claims Responsibility For Attack In Southwest Nigeria",
+      "original_language": "en",
+      "source": "HumAngle",
+      "published": "2026-08-05T14:58:04+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "Southwest Nigeria",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a claim of responsibility by ISWAP for an attack in Nigeria.",
+      "related_articles": []
+    },
+    {
+      "id": "2049258f2995423d",
+      "incident_id": "inc-bcd3c4919eb139bb",
+      "url": "https://gazeta-shqip.com/aktualiteti/e-shpallur-ne-kerkim-per-lidhje-me-terroristet-arrestohet-ne-sarande-36-vjecarja-turke/",
+      "title": "Turkish woman wanted for terrorist links arrested in Sarandë",
+      "summary": "Albanian police in Sarandë arrested a Turkish woman internationally wanted for ties to terrorist organizations.",
+      "original_title": "E shpallur në kërkim për lidhje me terroristët ! Arrestohet në Sarandë 36 - vjeçarja turke",
+      "original_language": "sq",
+      "source": "gazeta-shqip.com",
+      "published": "2026-08-05T13:30:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Albania",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports the concrete arrest of a fugitive wanted for terrorist organization ties.",
+      "related_articles": [
+        {
+          "title": "32-Year-Old Turkish Woman Convicted of Terrorist Organization Ties Remanded in Prison",
+          "original_title": "Jam e persekutuar politike , më rrezikohet jeta / Lihet në burg 32 - vjeçarja turke , e dënuar për lidhje me organizatë terroriste",
+          "original_language": "sq",
+          "summary": "A 32-year-old Turkish woman convicted of links to a terrorist organization has been ordered to remain in prison by an Albanian court.",
+          "published": "2026-08-07T11:30:00+00:00",
+          "source": "top-channel.tv",
+          "url": "https://top-channel.tv/2026/08/07/jam-e-persekutuar-politike-me-rrezikohet-jeta-lihet-ne-burg-32-vjecarja-turke-e-denuar-per-lidhje-me-organizate-terroriste/"
+        }
+      ]
     }
   ]
 }
