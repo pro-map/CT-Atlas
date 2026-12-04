@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-03T18:12:21.933606+00:00",
+  "removed_at": "2026-12-04T11:54:16.833597+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -15473,6 +15473,186 @@
           "published": "2026-08-07T11:30:00+00:00",
           "source": "top-channel.tv",
           "url": "https://top-channel.tv/2026/08/07/jam-e-persekutuar-politike-me-rrezikohet-jeta-lihet-ne-burg-32-vjecarja-turke-e-denuar-per-lidhje-me-organizate-terroriste/"
+        }
+      ]
+    },
+    {
+      "id": "3f94a3e99a127c08",
+      "incident_id": "inc-c7f63b3452c8748e",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMVROQ0NGZVNQOGhMTWszSG9OQ1ByM05RNDVta05TUncyZDB2TVJIZXZ2RFU1VVVDUzZ2YkdET0FxNWJfY1Q5c2lpWnRZdHVyZEhpdmpGdUFPcUVtYWNDZXNuOWxDOWlfYWFzaFZ2VG9ONWRtNjg0ZVN0V1FHSHBnek05TQ?oc=5",
+      "title": "More Boko Haram members surrender in North East Nigeria",
+      "summary": "Additional family members associated with Boko Haram have surrendered to authorities in Northeastern Nigeria.",
+      "original_title": "More Boko Haram Family Members Surrender In North East",
+      "original_language": "en",
+      "source": "LEADERSHIP Newspapers",
+      "published": "2026-08-06T08:15:09+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Boko Haram",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Northeast Nigeria",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Operational development in ongoing CT efforts regarding non-state group.",
+      "related_articles": []
+    },
+    {
+      "id": "e248097b4b2e4f7d",
+      "incident_id": "inc-bfec7306a3e2f36d",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX09VbjBoS3ptZHN1OGNiTzE0SzFBa3RSMnR3QnRmTWhSSmU1MVFwMWhYYXlsd1lTcVpjb3czUHRHSjRLTDZFX2NudWk4dk1UbFBkS1pjTFFPZ2xGbGw2c2xpNnc0QzI0VER4U0pPRXRWMllsTmpqSDE0cEdaVy1ualB0c3FqdVE5RlIxd3ZnSWtJbXN1MnlJZE1Nb0FOZTktS2t2NVRUTjlQUEtsNXF6VTZxbDNscllWTkdjd2ZKTjNTTmowV2VMZ3NiMDZDYjY5QUVZ?oc=5",
+      "title": "Troops Destroy ISWAP Hideout, Recover Three AK-47 Rifles in Mallam Fatori Clearance Operation",
+      "summary": "Nigerian troops destroyed an ISWAP hideout and recovered three AK-47 rifles during a clearance operation in Mallam Fatori.",
+      "original_title": "Troops Destroy ISWAP Hideout, Recover Three AK-47 Rifles in Mallam Fatori Clearance Operation",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-06T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Describes a concrete military counter-terrorism clearance operation destroying an ISWAP hideout and seizing weapons.",
+      "related_articles": [
+        {
+          "title": "Troops recover IED materials during ISWAP clearance",
+          "original_title": "Troops Recover IED Materials, ISWAP Medical Supplies During Clearance Operation in Kareto",
+          "original_language": "en",
+          "summary": "Nigerian troops recovered IED materials and medical supplies belonging to ISWAP during a clearance operation in Kareto.",
+          "published": "2026-08-09T07:00:00+00:00",
+          "source": "zagazola.org",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUTF0aWFiZXhNWFlucW5LcWxBREdaaDI1aTVqbk1EYWg3a1Vjemc1NVQxZzJlREo4bkhqT2prdVFSTnlDYTcxNEJUdXBnQ2s4TTE1X0NGSUNsNWhTNUUxa1BNOGh4UXBTSEJZam5MYlN3UjRxYi02SkNCcHpCUFV2VjVhc2V0NG5QX25BQTBlbFFKdHI5M2YteWprb0MyOUlYODd1RDQ0TkRqcnZQYTRVREhUWXBXVFJUZTYtdnVVS25qTDhNTi1uUXdaQVB6UQ?oc=5"
+        },
+        {
+          "title": "Troops destroy ISWAP hideouts and logistics bases in Yobe",
+          "original_title": "Troops destroy ISWAP hideouts, logistics bases in Yobe",
+          "original_language": "en",
+          "summary": "Nigerian troops destroyed several ISWAP hideouts and logistics bases during operations in Yobe state.",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "Daily Trust",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX0FCQWhnMW1VcFR4TTJ4SmtCSTRnN1ZQeUlsbDYyUkdSczl1RURUcEJqbnRpdmJkblc5UllsYmozU21acDFqRkJfRXQ5RFZUeUE3U09JcWw1WEZSRmxFTTMtSzMxTmtaQnBYVlRqS0hINjQ5bWxyc0JTdFVNVzRmemR3bw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4ac9c6b4439cadb8",
+      "incident_id": "inc-2c53162af84d5ed4",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVRPdmtoVUM1a2pfY3NmMkVMZlVBT29pVTFtdTBycXlPYmk0eTVUTnh6bGYzeGloLXB1M0RnVVJUTVByZjNxTnFMeUlRd0dmMHhmazdPRzlwMVlpaXFwR0NRczRTSTdsQm5JVHltVHFDWVcwU0c3UDNkQU4xNDVfZldsVGxpZ1h2c3RDRWFOQktyU005MHNJRnYzWlduU2IzZG1JWEViY0ViSVBp?oc=5",
+      "title": "Terror suspect arrested in Höxter",
+      "summary": "Law enforcement authorities in Höxter arrested an individual suspected of terrorism offenses, linked in related reports to ISIS.",
+      "original_title": "Terrorverdächtiger in Höxter festgenommen",
+      "original_language": "de",
+      "source": "Radio Hochstift",
+      "published": "2026-08-06T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports the concrete arrest of an individual suspected of terrorism offences linked to ISIS.",
+      "related_articles": [
+        {
+          "title": "Two Iraqi terrorists linked to Islamic State arrested in western Germany",
+          "original_title": "Detenidos en el oeste de Alemania dos terroristas iraquíes vinculados a Estado Islámico",
+          "original_language": "es",
+          "summary": "German authorities arrested two Iraqi nationals in western Germany over alleged links to the Islamic State terrorist organization.",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "gaceta.es",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbWJ3ekZqd2xoSWI0M01lV1hZckdaLW5MUUwyUmN1V24wNlItOFdGREo5N3h3eDk2VnVtc3BkSElYS01wankxRnhXRmxxZmJDby1FbElGYkFvdzlaR1hZTW9LMEdxM19obmxlTVZhTzhlZkxtdlp2cGdIUWpXeTF5OFhDYUZqY1lRVFo5dXNILTdrTWR3SHNzSFlLMmNCUFN3RnhOQXdUbGJ3TkNvWGQyQWhMVnFoRXlZRUdObXFqSmRxWkMzbVHSAcsBQVVfeXFMT1Q1bWk0NFhwVVdUU3FneWV0S1JIeTVuQVFHdWhLSWFhbnZpWTM1T3B1VXpTczRBbWMtVDRaQlcxY3JKR1ppa09tNFlyV09kWVN5THdmS1NBMHg5Y3ZkSjg3dGJsNEM4aHBJTmpRTmJEZVp4cFlMLWdhcW1YdW1VQ2xxT3kwb3VMcjVKRy10N0JGRlNsZ3dMbnNZTFY1bHUyR1B6Q2FKaDBucVRudG9US0hmd1lWdkpwa0ZUbDNRNDBzRzhVLWpvcWwwQzA?oc=5"
+        },
+        {
+          "title": "German authorities detain two Iraqi nationals linked to ISIS",
+          "original_title": "Zásah proti Islamskému štátu v Nemecku . Úrady zadržali dvoch Iračanov , mali byť napojení na teroristov",
+          "original_language": "sk",
+          "summary": "German law enforcement authorities arrested two Iraqi nationals suspected of maintaining ties to the Islamic State terrorist group.",
+          "published": "2026-08-06T23:00:00+00:00",
+          "source": "hnonline.sk",
+          "url": "https://hnonline.sk/svet/96295762-zasah-proti-islamskemu-statu-v-nemecku-urady-zadrzali-dvoch-iracanov-mali-byt-napojeni-na-teroristov"
+        }
+      ]
+    },
+    {
+      "id": "3811149fd9773c9d",
+      "incident_id": "inc-3fe06dc5a81348c3",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Fa0tNU0VWUzBsT2VzdmtGaDE1V1I5a29tczNULURKWHJDdUY5QjdvTUludW9CZk43emt5QXN3UldLWGNZQlBXZG13SEhRdXPSAUtBVV95cUxNcVpDTVRsQVI4QUQ5bURaaDFoeGc4OFZhT0xnc3d1Qk1Fb2xQODF5NXhFbHRpYllZN0NTd1d4eEVuZnVUeW9ENzJtZTg?oc=5",
+      "title": "FSB announces detention of teenagers in Primorye preparing a terrorist attack on a Rosgvardia facility",
+      "summary": "Russia's Federal Security Service reported the arrest of teenagers in Primorye who were preparing a terrorist attack against a National Guard facility.",
+      "original_title": "ФСБ сообщила о задержании в Приморье подростков, готовивших теракт на объекте Росгвардии",
+      "original_language": "ru",
+      "source": "Интерфакс",
+      "published": "2026-08-06T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Russia",
+      "region": "Primorsky Krai",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports the disruption of a terror plot and detention of suspects by security services.",
+      "related_articles": []
+    },
+    {
+      "id": "e75d3310ebae5c5b",
+      "incident_id": "inc-6d7a62e1f8e9a452",
+      "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxNOE5kSFZqR1Jab1lNTEIxNm1vQmZqNXV6enRxSHVwTk4zSlJPQ2ZYeGpOOGVSa29vQi1uc0duUzJpd0ZNbVczTDFuWXRNa1NSbGhnNXkxQ2xoZVU2Tmg0M3NoMzNFV1JpdzRDOXRTa3pHUjZOWGZwTjlWSG5IUm9iUWlUMnd1aGNxZDEtNHJJbm1VT3hKaHhXYlhGcTZVT3dtZ0IyTEtQTUtFRXI3dWVPRVVPWWRTN2pNMWV6TkZoR3E4aExqYVphRFJNV3dlZ2gyQXFLdnBUZTlOLURhLXBEYjBiR0JQVzFZYmFJeVJ6VUpaUXNzZ3VuZUtGeUNJczl3MHVtWlZfaDBwb2FHT19fNWhnaFB6Z25TRXNETndydmVNSXBjTnBkTkpTUzB3OEN0Xy1NRXEzQ0U3TzFTaDQ4TGNvZXN0SDFYTHRMWFZiZ19aMWE3SWZ2alo0NEpZODVTWjFJa0VQWkZNb3pDY01sQnNDYk9XSmhMZVVjV3pncjJ2M2d6aTl1UnNxc2JUaEtabUs4dm5iTXRNTUVCUm1lQWZENGF3bE9Ta0lQaE9TUEtTOHRuc0Z2NFJpSmFIYjR1RGV2bUxCbWlZZTRHTW1XMFU0ZzBNb2x4VkRwNUhmT1dFSnpxTGZDSFl6VU5hdDRmTW9YUmQzbF9GRWxTeE9JVl8yVUJOY3p0ZjJKUk5HQlBXXzVPT2xUaW1USzROVGxuQzRxUmJkcEc1SDhXRUk3XzZyemZILVZ0LTRjQVVadzlHcGxqX2xvQklKS2x4NW00NGd6SlYzb3ptbDl3Z3ZUd2dYRUJnLXRkTHF6Rl95R3FvSnI4VkZkNERFeEs4TUx0djZ6Q0ZCWDFHVnVqWEdkN3NKbTFTbDJ4b3NEQ3FQTjFGcHhVNVdZMlJHYlc2bURDbHRUWmY2NWVTWC0wTXpvbmVLMU5fNmRJaWlj?oc=5",
+      "title": "Thousands of terror infrastructures located: How Hezbollah established its activity in civilian villages in southern Lebanon",
+      "summary": "The Israel Defense Forces published findings detailing thousands of discovered Hezbollah military and terror infrastructures embedded within civilian villages in southern Lebanon.",
+      "original_title": "אלפי תשתיות טרור אותרו: כך ביסס חיזבאללה את פעילותו בכפרים האזרחיים בדרום לבנון",
+      "original_language": "he",
+      "source": "idf.il",
+      "published": "2026-08-06T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "Hezbollah",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Lebanon",
+      "region": "Southern Lebanon",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports operational discoveries of militant infrastructure by security forces.",
+      "related_articles": []
+    },
+    {
+      "id": "e56c6f6dde3059f8",
+      "incident_id": "inc-18747bbd25c27bd9",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGQ5aGw5MF9aeEVFOFpZZC1XX3pUNlZ6Q29yTXFwd1U5ZnlaZG9mN0c2enhaNElLaWhEcS05aDJjV2xlbm5jZ3ZLVndINlEyVWhNMVQ5cjhZb0Zaek9rNDVSQ3dFaGF2aEd0Y1hJaU5kallaVllDRnY2c2podlZnV0ZFVVFwSXVCWVFiaTZIQ085LWNiVElaUFNHSmZ3UUNMa0NFNWJ3ZXQ5TlRSdjJmQ1lrZDUzendhUy1fdzByT3JmcGk1?oc=5",
+      "title": "Over 2,000 illegal guns seized from bandits and terrorists in Kenya",
+      "summary": "Kenyan official reports the seizure of over 2,000 illegal firearms from bandits and terrorists.",
+      "original_title": "Murkomen: Over 2,000 illegal guns seized from bandits and terrorists",
+      "original_language": "en",
+      "source": "standardmedia.co.ke",
+      "published": "2026-08-06T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "WEAPONS",
+      "country": "Kenya",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a significant operational weapons seizure from terrorists and bandits.",
+      "related_articles": [
+        {
+          "title": "Murkomen: 2,000 guns seized from bandits, terrorists",
+          "original_title": "Murkomen: 2,000 guns seized from bandits, terrorists",
+          "original_language": "en",
+          "summary": "Murkomen: 2,000 guns seized from bandits, terrorists the-star.co.ke",
+          "published": "2026-08-06T07:00:00+00:00",
+          "source": "the-star.co.ke",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSkl2Q0NFMHRXMllkM1hIVFUxSkxUdmU2UzE2bzhvWmJjLVNDN2ZpU3BQVWRvcFNteWhpXy1xcFpQenRlNHRXNnlKY0U4b1hUVk51eUZEZV92a2NMeGxMLWxKeTd6V3JLMWFTQ2N0b2NnelU0TzBRUG96aWc3Tk5NWE5XZjB3NjNoV0xMMXk0c25WclBrMzcw?oc=5"
         }
       ]
     }
