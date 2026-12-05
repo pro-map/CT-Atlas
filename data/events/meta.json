@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "d114037e1502e7676b0c936769a4c2511c96427f3fd187ef43c73fafd9324ef9",
+  "events_sha256": "586a6bd3d64cf5016db01c6eea45bbb21e838e100380ee26e151f0f55ff97c01",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,14 +41,14 @@
   ],
   "months": {
     "2026-12": {
-      "events": 497,
-      "bytes": 2697374,
-      "sha256": "1d6a635ab70b288c788fe5d08ce2942c4f9280feae7baaaaaa9653b4ea345a31"
+      "events": 554,
+      "bytes": 2997602,
+      "sha256": "e29714aa1972ff226d488f64bd8dab885c1cf85be5fc472f9044edfabe6fa8c7"
     },
     "2026-11": {
       "events": 4140,
-      "bytes": 25682666,
-      "sha256": "c00b036e67635ebf3e95c03393a6779ebc3a9b839f82cd1d8a6d0730aea9c4f6"
+      "bytes": 25724495,
+      "sha256": "9b839e0ac714756bc5353695d0b60764eecc93ba19e34902487d8fa65488bf94"
     },
     "2026-10": {
       "events": 3616,
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-04T17:18:47.041072+00:00",
-      "last_attempt_at": "2026-12-04T17:18:47.041072+00:00",
-      "published_at": "2026-12-04T17:58:55.230915+00:00",
+      "run_started_at": "2026-12-05T05:18:43.754402+00:00",
+      "last_attempt_at": "2026-12-05T05:18:43.754402+00:00",
+      "published_at": "2026-12-05T05:55:39.615999+00:00",
       "recent": {
-        "candidates": 3623,
-        "reviewed": 3623,
-        "cached": 2559,
-        "new_reviews": 1064,
+        "candidates": 3812,
+        "reviewed": 3812,
+        "cached": 2628,
+        "new_reviews": 1184,
         "official_auto_accepted": 0,
-        "retained": 162,
-        "rejected": 3461,
+        "retained": 196,
+        "rejected": 3616,
         "pending": 0,
         "status": "complete",
-        "calls": 48,
-        "primary_calls": 27,
-        "overflow_calls": 21,
+        "calls": 36,
+        "primary_calls": 30,
+        "overflow_calls": 6,
         "reasons": [],
-        "window_start": "2026-12-01T17:18:47.041072+00:00",
-        "window_end": "2026-12-04T17:18:47.041072+00:00"
+        "window_start": "2026-12-02T05:18:43.754402+00:00",
+        "window_end": "2026-12-05T05:18:43.754402+00:00"
       },
       "backlog": {
-        "candidates": 545,
-        "reviewed": 545,
-        "cached": 531,
-        "new_reviews": 14,
+        "candidates": 547,
+        "reviewed": 547,
+        "cached": 518,
+        "new_reviews": 29,
         "official_auto_accepted": 0,
-        "retained": 3,
-        "rejected": 542,
+        "retained": 0,
+        "rejected": 547,
         "pending": 0,
         "status": "complete",
         "calls": 2,
@@ -273,25 +273,23 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1219,
-          "empty_feeds": 458,
-          "throttled": 12,
-          "deduplicated_urls": 288,
-          "failed": 1
+          "successful": 1220,
+          "empty_feeds": 457,
+          "throttled": 5,
+          "deduplicated_urls": 288
         },
         "gdelt": {},
-        "errors": 1,
-        "status": "partial"
+        "errors": 0,
+        "status": "complete"
       },
       "reasons": [
-        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 6917,
-        "retired": 395,
-        "cancelled_history": 397,
+        "expired": 8341,
+        "retired": 446,
+        "cancelled_history": 465,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -304,15 +302,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 28,
-          "used_today": 51
+          "used_this_run": 31,
+          "used_today": 82
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 22,
-          "used_today": 33
+          "used_this_run": 7,
+          "used_today": 40
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 2,
@@ -321,12 +319,12 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 9578,
-        "unlocated": 463,
-        "completed_unlocated": 463,
+        "located": 9632,
+        "unlocated": 466,
+        "completed_unlocated": 466,
         "outcome": "success",
-        "processed_this_run": 50,
-        "review_required": 322
+        "processed_this_run": 58,
+        "review_required": 325
       },
       "categories": [
         {
@@ -351,18 +349,18 @@
           "stop_code": "network_error"
         }
       ],
-      "finalized_at": "2026-12-04T18:00:17.679438+00:00",
+      "finalized_at": "2026-12-05T05:57:02.780392+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 22
+        "gemini-3.5-flash-lite:503": 7
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 91,
-        "events_published_median_14d": 138.0,
-        "new_reviews": 1064,
+        "events_published_last_24h": 94,
+        "events_published_median_14d": 134.0,
+        "new_reviews": 1184,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -378,36 +376,31 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "status": "fallback",
-      "model": "gemini-3.5-flash-lite",
-      "window_hours": 24,
-      "generated_at": "2026-12-04T17:58:20.224228+00:00",
-      "candidate_events": 80,
-      "overview": "As of 04 Dec, 18:58 Paris: AI synthesis was unavailable for this update. Top-ranked reports of the last 24 hours, without analysis: Security crackdown in Syria: Bombing plot thwarted; Suspected Boko Haram attack kills travellers in northeast Nigeria; SBU thwarts terror plot against Kyiv prosecutor.",
+      "overview": "As of 05 Dec, 06:55 Paris: Counter-terrorism operations over the past 24 hours highlight significant kinetic and disruption activity, notably including a Houthi missile attack striking central Riyadh in Saudi Arabia, a thwarted bomb plot targeting a prosecutor in Kyiv, Ukraine, and a deadly militant assault on a mining project in Balochistan, Pakistan.",
       "developments": [
         {
-          "event_id": "2cd9b87b8f079634",
-          "severity": "SIGNIFICANT",
-          "category": "Counter Terrorism Action",
-          "headline": "Security crackdown in Syria: Bombing plot thwarted",
-          "detail": "Syrian security forces conducted a crackdown, thwarting a bombing plot and dismantling an assassination cell linked to ISIS.",
-          "location": "Rural Damascus, Syria"
-        },
-        {
-          "event_id": "741f0ff6bfa4be1d",
-          "severity": "SIGNIFICANT",
+          "event_id": "3ba7e0c8111c3ef6",
+          "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Suspected Boko Haram attack kills travellers in northeast Nigeria",
-          "detail": "A suspected Boko Haram attack killed at least nine travellers in northeast Nigeria according to police.",
-          "location": "Borno State, Nigeria"
+          "headline": "Houthi rebels strike central Riyadh with missile attack",
+          "detail": "Houthi rebels launched a missile attack striking central Riyadh, causing structural damage and injuries.",
+          "location": "Saudi Arabia, Riyadh"
         },
         {
           "event_id": "6a93752c0b0d8aab",
-          "severity": "HIGH",
-          "category": "Chemicals and Explosives",
+          "severity": "CRITICAL",
+          "category": "Counter Terrorism Action",
           "headline": "SBU thwarts terror plot against Kyiv prosecutor",
-          "detail": "The SBU thwarted a terrorist plot targeting the Kyiv City Prosecutor.",
-          "location": ""
+          "detail": "The SBU successfully thwarted a terrorist plot targeting the Kyiv City Prosecutor.",
+          "location": "Ukraine, Kyiv"
+        },
+        {
+          "event_id": "7533ee05f7003976",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Militants attack Barrick Mining’s Reko Diq project in Pakistan",
+          "detail": "Militants carried out an attack and hostage-taking at the Reko Diq mining project in Balochistan, Pakistan.",
+          "location": "Pakistan, Balochistan"
         },
         {
           "event_id": "4499fef38ed9da04",
@@ -418,16 +411,28 @@
           "location": "Poland"
         },
         {
-          "event_id": "f344cb02b5d61b20",
-          "severity": "SIGNIFICANT",
+          "event_id": "34d574c3eb690359",
+          "severity": "HIGH",
           "category": "Attacks",
-          "headline": "Ukraine and Poland dismantle Russian sabotage network",
-          "detail": "Ukraine and Poland have successfully uncovered and dismantled a Russian-linked sabotage network operating in Ukraine and the EU.",
-          "location": "Ukraine"
+          "headline": "Three KDF soldiers killed in Mandera IED attack",
+          "detail": "Three Kenya Defence Forces soldiers were killed and seven others injured in an IED attack in Mandera.",
+          "location": "Kenya, Mandera"
+        },
+        {
+          "event_id": "881dbfa7d9b8ce86",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "ISWAP Ambush Kills Navy Lieutenant, Two Others in Lake Chad",
+          "detail": "An ISWAP ambush in the Lake Chad region resulted in the deaths of a Nigerian Navy lieutenant and two ratings.",
+          "location": "Nigeria, Lake Chad"
         }
       ],
-      "warning": "Gemini trend temporary error 503",
-      "top_hash": "333b41f13a6cdae34ac65401d871ffd1d7761feb282ef636b4b44fdcecc2f643",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "window_hours": 24,
+      "generated_at": "2026-12-05T05:55:32.846875+00:00",
+      "candidate_events": 80,
+      "top_hash": "75602d9c63ae1498a10715d228a786e713681a35f903afe59067e269e8424911",
       "top_event_count": 10,
       "reused": false
     },
@@ -705,10 +710,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 84,
-      "corroboration_hold_listed_outlet": 5,
-      "already_reviewed_articles": 1785,
-      "duplicate_input_articles": 6164
+      "corroboration_hold_same_minute_burst": 120,
+      "corroboration_hold_listed_outlet": 2,
+      "already_reviewed_articles": 2212,
+      "duplicate_input_articles": 9377
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -790,8 +795,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-04T17:58:55.230915+00:00",
-    "number_of_events": 10041,
+    "last_updated": "2026-12-05T05:55:39.615999+00:00",
+    "number_of_events": 10098,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -804,22 +809,22 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 9991,
-      "ai_processed_this_run": 50,
-      "ai_pending_at_start": 50,
-      "city": 3622,
-      "region": 3184,
-      "country_capital": 2772,
-      "unlocated": 463,
-      "mapped_total": 9578,
-      "high_confidence": 8665,
-      "medium_confidence": 978,
-      "low_confidence": 398,
+      "cached_events": 10040,
+      "ai_processed_this_run": 58,
+      "ai_pending_at_start": 58,
+      "city": 3651,
+      "region": 3198,
+      "country_capital": 2783,
+      "unlocated": 466,
+      "mapped_total": 9632,
+      "high_confidence": 8716,
+      "medium_confidence": 981,
+      "low_confidence": 401,
       "methods": {
-        "ai_region_coordinates": 3181,
-        "unresolved_city_no_capital_fallback": 287,
-        "ai_country_capital": 2771,
-        "ai_city_geonames": 3488,
+        "ai_city_geonames": 3517,
+        "ai_region_coordinates": 3195,
+        "ai_country_capital": 2782,
+        "unresolved_city_no_capital_fallback": 290,
         "ai_unlocated": 137,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 102,
