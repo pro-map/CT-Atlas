@@ -3,8 +3,1002 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-04T15:28:34.139579+00:00",
+ "updated_at": "2026-12-05T09:28:30.710726+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-d65414090f7d6f9b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUZNSFJHYkp5YkJLX1I2YVZMc1g3c0R3dmEzTERRN0NaUzRJdjNmTW42aUNjWFF3amtXbDVUcmVjY19XVWVaVko3SkVmN0hNUi1VY3F0Z2swVk92cEIxbFY2N0QxemNVV1psbWVMR0pINjlHb3RZbDFCcXVtTmRCZmtDQUM0OEtsa1hN?oc=5",
+   "title": "The UN has warned about the risks of artificial intelligence in nuclear command systems.",
+   "summary": "The United Nations has issued a warning regarding the integration of AI within nuclear command and control infrastructure. The report highlights emerging concerns about autonomous decision-making in high-stakes nuclear operations.",
+   "original_title": "পারমাণবিক কমান্ড সিস্টেমে কৃত্রিম বুদ্ধিমত্তার ঝুঁকি নিয়ে জাতিসংঘ সতর্ক করেছে।",
+   "original_language": "bn",
+   "source": "Vietnam.vn",
+   "published": "2026-12-05T06:21:44+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant background update on AI application risks in nuclear contexts."
+  },
+  {
+   "id": "radnuc-background-086981905808b6ee",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1qZldnY1RaX0xPbmlPSFlRai05SnVpQ290VkVqM2Z3LWhjSjVsZ0M5ZklXa3dFM3NKck9LTnAyMGt3enpINUE?oc=5",
+   "title": "Environmental concerns in America.. removal of hazardous waste containers from Los Alamos",
+   "summary": "Authorities are managing the removal of hazardous waste containers from the Los Alamos facility. The operation addresses environmental and safety concerns related to radioactive or hazardous waste management.",
+   "original_title": "مخاوف بيئية في أمريكا.. إزالة حاويات نفايات خطرة من لوس ألاموس",
+   "original_language": "ar",
+   "source": "بوابة الوفد الإلكترونية",
+   "published": "2026-12-05T06:08:44+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This relates to the management and disposal of radioactive waste, which is a civilian facility lifecycle activity."
+  },
+  {
+   "id": "radnuc-background-53ad204edab44b4c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oR1EzVENjV24zSWpWRTI3Z2hvc1NBQ3B6emdnLTBMazJrRVpZUXhJR0l3bmlkUWJhU1JYMXhtSDE3S0o2cjh1TGJYX0x5QQ?oc=5",
+   "title": "Nuclear regulatory body issues 1200 licenses for peaceful and radiological uses within a year",
+   "summary": "The regulatory authority reported the issuance of 1200 licenses for peaceful nuclear and radiological applications over the past year. This represents an update on national regulatory and licensing throughput.",
+   "original_title": "الرقابة النووية تصدر 1200 ترخيص للاستخدامات السلمية والإشعاعية خلال عام",
+   "original_language": "ar",
+   "source": "صحيفة الوئام",
+   "published": "2026-12-05T06:02:08+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a record of civilian nuclear/radiological licensing activities."
+  },
+  {
+   "id": "radnuc-background-0aaf367960ac69a6",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR0JNbkRUUUlFT0p5S0VnYmd0eVJmaXNhMmg2R2p4M0g4X25Nbm5BeXdOaGN4b0lFUzZhWmVIeUZJVldIdWpWRm1hcmxZZ1FtNEtZaTAzVmtaMEV0R3F2TXJPd1hzRDRfSHAxTi1ycG5hc014UVhHWkRqN3o4VDktWHFYRFpOR25aVWhpcDJJc193VEVob2JPVElxYVhLZ0pSNWtGYVBnWFhEWUg1WUx2VFQ1NTNTYU9kOFRJQ3R1R0g1TjNsZ21JTDRuYWhXVGRDcldGWjRDVXpNeEU?oc=5",
+   "title": "Cybersecurity, nuclear, and robotics, in Chieti the discussion on the future of the Abruzzo industry",
+   "summary": "A conference in Chieti explored the integration of cybersecurity, nuclear technology, and robotics within the Abruzzo industrial sector. The event focused on future developments and technological advancements in these fields.",
+   "original_title": "Cybersecurity, nucleare e robotica, a Chieti il confronto sul futuro dell’industria abruzzese",
+   "original_language": "it",
+   "source": "Notizie d'Abruzzo",
+   "published": "2026-12-05T05:55:33+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a dated industry conference discussing cybersecurity and nuclear technology, which qualifies under safety_security_meetings."
+  },
+  {
+   "id": "radnuc-background-7b382210de58d434",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNlJMZVlZd3NMNm9aME51RlMxMXlNYVNyMmJVVGdlMktKeS1NN1dwSHdRZEM2dWV1QXhva3pFbC1hTFhqZ2FjcUdiY1hidzZJSFVDc3BVVUJUejZKcXg1SGhUNFpodF91bUdXUlFBTHdkaFprUWMtSHlBcGtpTVUydlhoS2ZQUlgyRThpRGNsY1ZPZnMxSFNKeGlIbw?oc=5",
+   "title": "Thousands of drums of radioactive waste at US lab pose risk",
+   "summary": "A report indicates potential safety risks associated with the storage of thousands of drums containing radioactive waste at a United States laboratory. The development highlights ongoing concerns regarding legacy waste management at the facility.",
+   "original_title": "Thousands of drums of radioactive waste at US lab pose risk",
+   "original_language": "en",
+   "source": "1News",
+   "published": "2026-12-05T05:52:15+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report pertains to the safety management and storage of radioactive waste, which is a component of the civilian nuclear industry supply chain and facility management."
+  },
+  {
+   "id": "radnuc-background-2496a44b1e4f0202",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM0tmX2VQdmVqNWNLQlYwcExPSERkdmRwd1FUUEU5aWRSdklMdkxmQ3dieGVuR1ZTNVVwYmZ1RHpKQWNHZVZ5cGczMGZKUU1XSEM3bjVTaDV4aVRtdHNMcHAyVmF1SDFBNjZWazBSQ3V5NEMyQVdyQkctcTBsWDJBbVpaV3haUThXenM1b21DVlFodkgzcVpGVTdIOW5Nc0NKRFZqU2FORE5hNG5wVlg0ZTVMcUxVQlk0b0HSAb8BQVVfeXFMT2dZSGQ0VS05cjhaV2JkZnllcHBnOWpzVy1Tb0taNHdKcURTVWpUV3JUV245bTRmcnFOeFhMZ3NSUzg5QUo4cjVhdjktWXZhYi1SdWNFS1hoaXBwQTBuZmxQemt1RkxFN1ZGclFHQ01ET3lKeUc1c3NISklaaXdoTE9BQ0xlQzVVcFVkS19vMU1qbHNhUkRMeS1oempXeDRDM2dGUUhqdWU2QmxpMFkxTldPdG94RWY2NHc1NXI0LUU?oc=5",
+   "title": "The Supreme Court supports the plan promoting the Cofrentes nuclear cemetery and rejects the single repository in Cuenca",
+   "summary": "Spain's Supreme Court has ruled in favor of a plan for a nuclear waste storage facility at the Cofrentes nuclear power plant. The court simultaneously rejected plans for a centralized storage facility previously proposed for Cuenca.",
+   "original_title": "El Supremo avala el plan que impulsa el cementerio nuclear de Cofrentes y desecha el almacén único de Cuenca",
+   "original_language": "es",
+   "source": "Levante-EMV",
+   "published": "2026-12-05T05:00:46+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a regulatory and industry supply chain development regarding nuclear waste management."
+  },
+  {
+   "id": "radnuc-background-fb3edf8e76123fb9",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDJheXRHU1c2UDdxRnhGUjlWN3NnVWwxLV9aTnRQQ3JWNDJITHB0LXZONU02b3NYN21GSTllVWJYMVBUZUdWNVFYaFlDZzVEcmJtTmY0bEgyQjZXN2ptTjVFaEN4NmtQY25IREJYa2tPOTBIaTNDcXlxdHZDYUdONjRMYVZ4UUthYjRCRXNFaWZ4QmpPRHdoamI3dEhMaU9TdmtJblpKQQ?oc=5",
+   "title": "Radiant Nuclear begins tests of the Kaleidos reactor in the USA with a focus on 150 hours",
+   "summary": "Radiant Nuclear has initiated testing for its Kaleidos reactor design in the United States. The testing phase is planned to last 150 hours.",
+   "original_title": "Radiant Nuclear inicia testes do reator Kaleidos nos EUA com foco em 150h",
+   "original_language": "pt",
+   "source": "Brasil Inovador",
+   "published": "2026-12-05T03:00:29+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Retention: Represents an industry supply chain and development update for a civilian reactor technology."
+  },
+  {
+   "id": "radnuc-background-f8a356caaa96f684",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLWZ1SFViNHZvY2N6ZVM0SDlDb091OGIyeFZrcXpMbWZRTkR3MmRDUnBtMlVRWEx4NnRtVlJoWkNwNFNXWWRodDQxaUJPQ25DSjNGSkhqVHpKdzdhVHJWd0Fab1BLU3JicHFlRUNiOXRTTmJFTm5SZ3FlQnpKTVpPbUZuZzdIdzdOWmpmWXZVZWlaVGQ2ZTlJenJsc2dWZEZDSkF1aThrOHAtaVFzeTR2TG03MkZidDdMMTNkTmNIQWtNYlA1VERzQV96YkVjM21IeHZuWWM0NGZZbDJPRDZXbmRUUkFZaXFYRGtZSExkdFBvNGhGdUlXS1N5MnhPNmRf?oc=5",
+   "title": "Global Laser Enrichment CEO discusses $1.76B project's future following licensing milestone",
+   "summary": "The CEO of Global Laser Enrichment has discussed the outlook for a $1.76 billion project after achieving a key regulatory licensing milestone. This project involves advanced uranium enrichment technology.",
+   "original_title": "Global Laser Enrichment CEO discusses $1.76B project's future following licensing milestone",
+   "original_language": "en",
+   "source": "WPSD Local 6",
+   "published": "2026-12-04T23:45:00+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate industry update concerning the licensing and development of a major uranium enrichment facility."
+  },
+  {
+   "id": "radnuc-background-b1c613c71109811f",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSTFXNjlCZEIxUGxTMlE1T1g2eUxZb3pVUlVtT0NrTXBoaFdVYmU5TU83RW1BcmFhaUl1MHRsNXYxSWQya1F5WkdkTk5WVWx0ZURvLURFQUc5OGNLZFBveXlIaFZyRWZncWJYTzQ2NHJXb1E5d2lSMGZoUWw5Wl9iZDZTU2lXZk8xZEFvU2xUc0xKSXpMVU1EcE1MRExDNXNGbGk1T0RBZkdrS1NRS3BXSFU0N3RxdldMNVdIYWVOaC1Fc013RjNOUG85WG04dXRf?oc=5",
+   "title": "Zeeco hosts nuclear disposal cold pilot days after Oklahoma's selection as potential nuclear campus",
+   "summary": "Zeeco conducted a non-radioactive 'cold' pilot demonstration for nuclear waste disposal technology. The demonstration occurred shortly after Oklahoma was identified as a potential site for a federal nuclear innovation lifecycle campus.",
+   "original_title": "Zeeco hosts nuclear disposal cold pilot days after Oklahoma's selection as potential nuclear campus",
+   "original_language": "en",
+   "source": "2 News Oklahoma KJRH Tulsa",
+   "published": "2026-12-04T23:07:11+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate industry supply chain development regarding nuclear waste disposal testing."
+  },
+  {
+   "id": "radnuc-background-da1ddaa00616f6a2",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0ZMXzlwZF94aFdpWmc0blZjNl9pOTMyNGtncEZmTUIzX2tRSkh4UHFFUkJnS1hRem4wbzZtelp6WkxZcndhRy1UWU13ZS1FTndOV1Y2eFYzc3piNFM3OXlJVUNqMy16RW0xc01wUkpuRVF1SDVkY1lYMUdpVUliSXIwWU9BVW5mc0dXcDlpdlRrbHRGbFY5ZEExSEpobENENHB1Z0NJVjJVMlNQODNqckVnYS1SWFlTMmExUUZR?oc=5",
+   "title": "Oklo and Deep Isolation test nuclear waste capsule in Oklahoma",
+   "summary": "Oklo and Deep Isolation have conducted a test of a nuclear waste storage capsule in Oklahoma. The test is a development in civilian nuclear waste management technology.",
+   "original_title": "Oklo ve Deep Isolation, Oklahoma’da nükleer atık kapsülünü test etti",
+   "original_language": "tr",
+   "source": "Investing.com Türkiye",
+   "published": "2026-12-04T21:22:38+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report describes a technical development in nuclear waste management/supply chain logistics."
+  },
+  {
+   "id": "radnuc-background-52efee002d172873",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT1BrVDNkdVkyWEtURENiZkRpcjhBNzRwLVUtSk9ONFdfSFBxTlZ5bFNsQmtrMnlnWGgxTFpHY3d6Yi1lS21Ga3NHeUhBS1BLRkFxWFFPVDB1WWlDdDNJdkFPOC1UVXY3U1JBWmgwTkRoOXVTaWFYTGMweUNPRmJwVS02NGNCTmFaUk1R?oc=5",
+   "title": "Video: Oklahoma's Nuclear Lifecycle Campus Innovation demonstration",
+   "summary": "A video demonstration highlights innovation efforts related to the potential development of a nuclear lifecycle campus in Oklahoma. The project focuses on nuclear industry infrastructure and management technologies.",
+   "original_title": "Video: Oklahoma's Nuclear Lifecycle Campus Innovation demonstration",
+   "original_language": "en",
+   "source": "Tulsa World",
+   "published": "2026-12-04T21:22:33+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This covers industry infrastructure developments related to a potential nuclear campus site."
+  },
+  {
+   "id": "radnuc-background-82c3486680ee6c14",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MN0ItbU9sbGNpM2stYThpX2V2eDNfbHUtTGxwN2QxenNBYkg1eVR4QkRBNUNVQlZTU2RnSV9iby1GQkpNSUFCVmtzN041V0pEb09ac29RTFI3T2R4ZlNwMlg2WjlLeEhXanNJOHVvSQ?oc=5",
+   "title": "Oklo Inc and Deep Isolation tested a nuclear waste canister in Oklahoma.",
+   "summary": "Oklo Inc and Deep Isolation conducted a field test of a nuclear waste canister in Oklahoma. The test is part of developments in nuclear waste management and industry infrastructure.",
+   "original_title": "Oklo Inc और Deep Isolation ने ओक्लाहोमा में परमाणु अपशिष्ट कनस्तर का परीक्षण किया",
+   "original_language": "hi",
+   "source": "Investing.com भारत",
+   "published": "2026-12-04T21:05:00+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers civilian nuclear waste management industry developments."
+  },
+  {
+   "id": "radnuc-background-66cff355afeb2271",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMXh6aGpHRDdfcFUwRFc1X19CeDRiQ2Qwa29nV2Y5RzJwMU5sMEZWNFZMVFlBelM4TEp4RzJFWWJMQjIzd1lhSkFYZEVBX2t6SzJFTnRNMU5vbnl4bUtldlpSU2VTUTR1dXVZUjk3WGNFRkREbDFiYS03S3d6Z242V2tQc20zNlJjMy1ubHp2bDloRVdjWE1MUHFjTFJrVVdJbTNObmtNR2VMM1BkbkdLWHMzR0VfNmlRQ1RJUFpvc19ZVnhJYmJ2cW52U19vNUtqc1JlU19kbWkzaUMxdWkxREtpYUhBVWZBaFFLOTBoY01jVERzSnU0WA?oc=5",
+   "title": "Oklo, Deep Isolation, Occlusion and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklahoma Cold Pilot",
+   "summary": "A coalition of private companies demonstrated a new approach for spent nuclear fuel disposal in Oklahoma using a non-radioactive pilot. The demonstration aimed to showcase innovative waste management techniques for potential future implementation.",
+   "original_title": "Oklo, Deep Isolation, Occlusion and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklahoma Cold Pilot",
+   "original_language": "en",
+   "source": "FinancialContent",
+   "published": "2026-12-04T21:00:00+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This represents a technical development in the nuclear industry supply chain concerning spent fuel disposal."
+  },
+  {
+   "id": "radnuc-background-671e4ed54a4f3ef3",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaEM4eWZTTXBtempzVnFQTFBiX29ub0lTSzJLbkQ1aTVqTnlGVGNUZFVHalJrREROeTNvcDhiU1Jwd19POFFXbThyd1ltRnZVR3hyRHVYY291QkNzNTVhN2dFOXhxbFlJY0QzNHdWOXRzWFJVaTVoRWY1TDZFYklBLTQ2djBEUzVTbVotRmJ0TF9IY3JXVENlOG1FX0FZMnRkR3FsUkRR?oc=5",
+   "title": "Oklahoma makes its case for nuclear campus with Broken Arrow oilfield test",
+   "summary": "Oklahoma officials are testing nuclear waste disposal technologies in a Broken Arrow oilfield to demonstrate the state's suitability for a federal nuclear innovation lifecycle campus. This initiative supports the state's bid for nuclear infrastructure investment.",
+   "original_title": "Oklahoma makes its case for nuclear campus with Broken Arrow oilfield test",
+   "original_language": "en",
+   "source": "KOKI FOX 23",
+   "published": "2026-12-04T20:59:19+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This details industry infrastructure testing related to a facility siting process."
+  },
+  {
+   "id": "radnuc-background-629896f1ae96cc21",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9icFJBZUpGcUwyc21kY0trOUFidE9hNWRlM2ZTQ2h0aXhaUUNUalh6cGtsT3hHRVJjVl9odnRQVHVNOTBwUUdHSjBhcnBaZF9fUnRwakl1bjVnNndQZ0tERHhZRnp2d214VEswMDZQdWtmRGtGUm9mRDZ4eGVtZw?oc=5",
+   "title": "DOE selects three nuclear campus states",
+   "summary": "The U.S. Department of Energy (DOE) has announced the selection of three states as finalists for a proposed federal nuclear innovation lifecycle campus. This selection process is a regulatory step toward establishing new nuclear research and management infrastructure.",
+   "original_title": "DOE selects three nuclear campus states",
+   "original_language": "en",
+   "source": "Nuclear Engineering International",
+   "published": "2026-12-04T19:36:15+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This records a regulatory process by a national government regarding nuclear facility siting."
+  },
+  {
+   "id": "radnuc-background-83d04dc4a21a4437",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXVkR25nU0VlUGZPejFNT0NBUm1OUjdFeFZzbWJGekx3NUxLOTRlU2Myb19uajlRNWF1M1VycGJLMUFwUEFfY3dpS2pvUDVQaXh6czZ1VFhlanM0TzhxZWthdU9xdkhFQzZfVTRidXFibU5fa0p0c29VbnlpT29DenBldkZ2UDBiRHNLMkJ4enJ4dmcwTnNKUHV5bThfemxwOV9ZSEx2blhEQzN6MHhSMDNYTnNRb1drUlFyc2hqUkc?oc=5",
+   "title": "Utah named as a finalist to host federal nuclear innovation lifecycle campus",
+   "summary": "Utah has been selected by federal authorities as a finalist to host a new nuclear innovation lifecycle campus. The designation moves the state forward in the federal regulatory selection process for nuclear infrastructure.",
+   "original_title": "Utah named as a finalist to host federal nuclear innovation lifecycle campus | KOAl - Price,UT",
+   "original_language": "en",
+   "source": "Castle Country Radio",
+   "published": "2026-12-04T19:30:21+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is part of the regulatory selection process for a new nuclear facility."
+  },
+  {
+   "id": "radnuc-background-0d7b2e1cc17b601c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yZ1gxWmYzUkNlZGp1VkdGTkVOclNQWjV1VzFaYno3eWR6WVZfUmd4RVBZU0lyQnVWZXVnNVVsVkl1RWpoMndpa0Rla1ROeEYwazlHVjNFcVZDbWhLb2xWV3NSRTJuUFpQYkE?oc=5",
+   "title": "Antares Locks in US Uranium Supply from ConverDyn",
+   "summary": "Antares has secured a uranium supply agreement with ConverDyn for operations within the United States. This development supports the nuclear fuel supply chain.",
+   "original_title": "Antares Locks in US Uranium Supply from ConverDyn",
+   "original_language": "en",
+   "source": "Investing News Network",
+   "published": "2026-12-04T19:23:00+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This represents a formal development in the nuclear industry supply chain."
+  },
+  {
+   "id": "radnuc-background-b418181b40ad3220",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUm5NRm91WldZU2xNYXIyb2NDS2ZaamUtQ2JxZ2tSOFJ3RERMNU5MYUVFWTRxYVY2dV9JZ1BtdG1rbnVFbk1sR2l4TlpZTkFJaEEwX0ZwTlY1LWR5Z1JwZHBseGxWdlJWNEtkN0tHLXlDTS1qQndZMzNwRk5hMVdBejNlTFZRR3M0eUhoNGdyTXBKSVlxVGJIaFRFaVpIWWp4eEJHWGJHbzI?oc=5",
+   "title": "Tribal leader is cautious about Woodward’s interest in a nuclear campus",
+   "summary": "A tribal leader has expressed caution regarding the potential construction of a nuclear campus in Woodward, Oklahoma. The remarks highlight local concerns regarding the proposed siting of nuclear industry facilities.",
+   "original_title": "Tribal leader is cautious about Woodward’s interest in a nuclear campus",
+   "original_language": "en",
+   "source": "Oklahoma Energy Today",
+   "published": "2026-12-04T18:59:25+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "civilian_facility_protests"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This reflects local community/stakeholder opposition regarding the siting of a nuclear facility."
+  },
+  {
+   "id": "radnuc-background-e05ca69f77740bd5",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MMzZYM3RYc3gtQjluc1RHTUpzQU8tLXIyNlJVYlNabWVDem15bDhOSkhDMFlHWWZqMFROYWNXbUdBYk5QSm4xN3daQ1VBanBTWjVxMzgwVjJKdzA?oc=5",
+   "title": "Uranium CEO discusses building first US uranium mill in years",
+   "summary": "A uranium company executive has discussed plans for constructing the first new uranium mill in the United States in several years. The project focuses on expanding domestic uranium processing capabilities.",
+   "original_title": "Uranium CEO discusses building first US uranium mill in years",
+   "original_language": "en",
+   "source": "Fox Business",
+   "published": "2026-12-04T18:23:15+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a specific industry update concerning the construction of critical nuclear fuel supply chain infrastructure."
+  },
+  {
+   "id": "radnuc-background-42d0025d895bc7dc",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMGMxN3BUUVVIX1VpaldJQV9UMURjSmtjcWlLMjZMaHUwN0tpMjRzZ3lNZmRYQUJoQ2Y2TF9McEROdjhIUnd5aVlaNUpNTUhXaGR5ZWZpSGtWNFVPZFpBV0lhZ0FxM0JsVkpLQzdTTWVLV2ZnOTc1YWFJT1V5WnhjSmVRaWNIYkJ0WE1KUTg5U05MMzFYa1hJSDRhTGQ5N18tZmk5NWxuWlFLdmtCUUJoYTRiSFRXZHBrUHc?oc=5",
+   "title": "What Does Cauldron Energy's (ASX:CXU) 2026 Drilling Mean for the Yanrey Uranium Project?",
+   "summary": "Cauldron Energy has conducted 2026 drilling operations at the Yanrey Uranium Project in Australia. The update assesses the implications of these exploration results for the project's development.",
+   "original_title": "What Does Cauldron Energy's (ASX:CXU) 2026 Drilling Mean for the Yanrey Uranium Project?",
+   "original_language": "en",
+   "source": "Kalkine",
+   "published": "2026-12-04T16:49:00+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update pertains to the exploration and development phase of the uranium supply chain."
+  },
+  {
+   "id": "radnuc-background-f4049752596931cd",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVHNTcnF3MGsxdnpwMzcxa3dKTW9SUWp4aGh0WHJmZUdQdmNvQjJaTkZtaFdhWDdQT0tyMGxlR2RSSjhEX3A4NW52VmJvR0pwaXlPNXB4RFdhWEdaX0xaTEVPSEM3NXBxUjUtMHpnNEd4MW9ObldXOWFuMFBwMTJ0Ymt3?oc=5",
+   "title": "BAAJA: Sweeping Federal Permitting Reform Includes Key Changes to Nuclear Licensing, Uranium Enrichment and DOE Transparency",
+   "summary": "Recent federal permitting reforms include significant modifications to nuclear licensing procedures and uranium enrichment regulations. The changes also impact transparency requirements for the Department of Energy.",
+   "original_title": "BAAJA: Sweeping Federal Permitting Reform Includes Key Changes to Nuclear Licensing, Uranium Enrichment and DOE Transparency",
+   "original_language": "en",
+   "source": "JD Supra",
+   "published": "2026-12-04T16:35:44+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update describes significant legislative and regulatory changes affecting the nuclear industry."
+  },
+  {
+   "id": "radnuc-background-b204737f4693e27e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEdJVjItdWl5OV91WlRTcHdVQTFfQkliSGpEeXM5N3FnVHljUUZCVjZrVWswcEYyQm1UdGNHNzFxTUNOUXhNa18yTDZ5Mm1NRDcyM0traDBwQVRrdDN0d3FGYkdIeDlTZmdrRFdUQUx2anpoYzRMb2o3enlFWUxsU0NucmlrVGJMQ2thME01ejZsTDNkSDBpbkZCaUtlQ2lrLVE?oc=5",
+   "title": "UAB, Shine Partner on Nuclear Fuel Uranium Recovery",
+   "summary": "The University of Alabama at Birmingham (UAB) and Shine Technologies have entered a partnership to develop new methods for uranium recovery from nuclear fuel. The project focuses on improving efficiency in the nuclear fuel cycle.",
+   "original_title": "UAB, Shine Partner on Nuclear Fuel Uranium Recovery",
+   "original_language": "en",
+   "source": "Wisevoter",
+   "published": "2026-12-04T16:15:00+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a documented scientific and technological advancement in the nuclear fuel cycle."
+  },
+  {
+   "id": "radnuc-background-977b8123be9ed12d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekpYb05LaFBaamRicnRvdE54NGI2UUt5bmpfWmktVEtXRGY0RFpuLU9NeUJPRzVwdlUtVUpiWU44dEhidDZ4UkEtZHJtRlBpQ2RQTUhhM2lPTW5BZ3BuY3FibWhhQkpxYmxXbzdQQ3lDNmNKVUxPWHljczdTMzQzOWpuYnhtMEpR?oc=5",
+   "title": "MSB: CBRN mobile training provided to 3,160 personnel",
+   "summary": "The Turkish Ministry of National Defence conducted mobile CBRN training for 3,160 personnel. This exercise aimed to enhance preparedness and response capabilities.",
+   "original_title": "MSB: 3 bin 160 personele KBRN mobil eğitimi verildi",
+   "original_language": "tr",
+   "source": "24 Saat Gazetesi",
+   "published": "2026-12-04T14:21:00+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report describes a CBRN training exercise for personnel."
+  },
+  {
+   "id": "radnuc-background-076f063bb0b340e2",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVVsSEdvMVRlcGFRYk5UdjZHNUo5RHVzWGlwREFSU3JDZEdQTFlqck1ndk5PbGphclY1UzBpbkxKRnUxUTNMVm5QU3MwMWNqRDdHNGdYRGx3Tlgydm9IVWRvUWxSTTliSUZIQzgwY3dobFM4cFZuR1Z2dlpsZnJ6VVR4ZmVHdnJQNUlrMDRLVW5kcGpXTTRLbE9rOElneVkwUmI3aUwxUG1fbjJzQUViT0k0aTFVNHl0QmxsZEFRcFB6TTVINXdCY1cwNlZRa0dOaHBlODBneEJJNjBDckVxOdIB5gFBVV95cUxPRkhNUEhBTXd2ckcyeFcwS2R4cHotVlk3SDF3MU4ySVR2UnVmaDlkMHN2bVp3b09xSEhWb2doU18wWFZCRWZtMk5GcDJBUlpkTmJmSmFxMVE3Smh4bl9BbWQ4N1RyOV9Da3ZuUVdiMUZ4WGRjeFZ1aTEwT2p6N0tOeFR1LXB5eTNMb3hFUXJEU1A0dENiN1AxV2xJMGlHd0xONUt5WTY2N1UtR004LWttMWI1SHdOU1NmQ09teWNhdW5VdU96dC1WMVF2WDFSTGFxd0tSNTJIQUtqLXJMNTNEUExxajlOZw?oc=5",
+   "title": "Spain now knows where it will store its nuclear waste for decades. What it still does not know is where to bury it forever",
+   "summary": "The report details Spain's current strategy for long-term storage of nuclear waste at power plant sites while the national search for a deep geological repository continues. It highlights the distinction between temporary interim storage and permanent disposal solutions.",
+   "original_title": "España ya sabe dónde guardará sus residuos nucleares durante décadas. Lo que todavía no sabe es dónde enterrarlos para siempre",
+   "original_language": "es",
+   "source": "Xataka",
+   "published": "2026-12-04T13:42:25+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is an industry lifecycle development regarding nuclear waste storage."
+  },
+  {
+   "id": "radnuc-background-d0eee2f89958e669",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU3Yza1pSTnI1b0JvbGdpdHY1RWpLeXJ4ZkFIY29oMDBRcjZrdVV6TzUwaVc1aEhYX2p1SnZiWDB6T0pqZTNLNC1UMGZoMHp2YVNvU0syQURWNjZXbTNzTHowbTlfSTdGdXcxcHAyMGpyaFZzY1RNWDdGLWE0bXJZNjFGbzR5WE1mRXUxMXRzNXllS2UtdmtCZnM3NUhIelJ6and6OUlWNTkyZ0tDdEpETVMtSUZFWGRVNUZUOTlUUDJJZ1NYUVd2MTM5LXhobGY0c1BPYzI3MHlIRXJnMnNoRzBNMFFFUXBoQWJleVByYy1qQQ?oc=5",
+   "title": "Missouri University of Science and Technology and NuScale Power Corporation collaborate to advance nuclear research and professional training",
+   "summary": "Missouri University of Science and Technology has partnered with NuScale Power Corporation to enhance research initiatives and professional training within the nuclear energy sector. The collaboration aims to foster advancements in reactor technology and workforce development.",
+   "original_title": "Missouri University of Science and Technology et NuScale Power Corporation collaborent pour faire progresser la recherche nucléaire et la formation des professionnels",
+   "original_language": "fr",
+   "source": "Zonebourse Suisse",
+   "published": "2026-12-04T13:06:01+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Accepted: This is a relevant development in nuclear industry training and research collaboration."
+  },
+  {
+   "id": "radnuc-background-18c7b403f62b8a65",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSC1rOGZjdEZTWFgtZjI5NVhjTUNIU0ZiMFl0SGVtckQ3OXJPaTljQnI1RjBud2ctc0otOWlNU3VJVGVfQmJxTjFFVlA4aEdDOHBFeUg0VElxaUs2ZlRZcDFubUNhNUNudzQ4S0FPeGo2UUJKR3RXekllbXE3a3R2M1BlQUJEVV9zYklBZFZhaXowdG12NXZz?oc=5",
+   "title": "General rehearsal for the 2026 State Radiation and Nuclear Incident Response Drill.",
+   "summary": "A general rehearsal has been held for the 2026 state-level radiation and nuclear incident response exercise. This drill focuses on preparedness for civilian radiation and nuclear events.",
+   "original_title": "2026 Eyalet Radyasyon ve Nükleer Olay Müdahale Tatbikatı için genel prova.",
+   "original_language": "tr",
+   "source": "Vietnam.vn",
+   "published": "2026-12-04T12:31:56+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a report on a civilian radiological/nuclear emergency response exercise."
+  },
+  {
+   "id": "radnuc-background-30b8f2c355294a0d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY1lzNG1OVmpxaG9idUItQkEteWxyVmxZRmpGcHJqdXJkMWctV0FyV0k0dXRHeEZCUV8tMEVNU2NBbTR1WmZENnNERlFlNTJhcmIwWWE0TS1WY3NYdWw0dDhfU0ZKY2NPa0xkNzg0SEZlSTZDWG5DVjhsZmpDZUplbjFvQS1vZHZSbjI4VElZcFVyZnlrdXRsVXVFbWdMdUl0dUY5eEJka3pRb0RDRHpnVWcyR2lBai1DVVJ6YTJKY21zZw?oc=5",
+   "title": "The EU leads research in nuclear fusion, but China dominates patents and the US investment",
+   "summary": "The European Union is currently leading research efforts into nuclear fusion technology. China and the United States hold significant competitive positions in patent holdings and investment capital respectively.",
+   "original_title": "La UE lidera investigación en fusión nuclear, pero China domina patentes y EEUU inversión",
+   "original_language": "es",
+   "source": "El Periódico de la Energía",
+   "published": "2026-12-04T12:29:13+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This covers a scientific and technological development regarding the nuclear fusion energy industry."
+  },
+  {
+   "id": "radnuc-background-31d35b9dbc841b59",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPak1yZ09NUlpQVUt2M3JFN2p0cFh3TVNvTV9OeEpQeG9mZV8wYWxiZ2xNZm9lTTAzdkI1TV9sWFEwT3l1YlhFTGFmSUlHbHJ0U1FrS1hCLVdacjhQNkpGNDFVaGxSVE82bDQ2eDNBWUdIT0F6bXlIMzllRFRTNlUtSHV0alNsbFZQRWJNbjk1SdIBjwFBVV95cUxPak1yZ09NUlpQVUt2M3JFN2p0cFh3TVNvTV9OeEpQeG9mZV8wYWxiZ2xNZm9lTTAzdkI1TV9sWFEwT3l1YlhFTGFmSUlHbHJ0U1FrS1hCLVdacjhQNkpGNDFVaGxSVE82bDQ2eDNBWUdIT0F6bXlIMzllRFRTNlUtSHV0alNsbFZQRWJNbjk1SQ?oc=5",
+   "title": "Bomb and radiation exercise held at Habur.",
+   "summary": "A combined bomb and radiation emergency exercise was conducted at the Habur border crossing. The drill was designed to enhance operational preparedness for radiological and security threats.",
+   "original_title": "Habur’da bomba ve radyasyon tatbikatı düzenlendi",
+   "original_language": "tr",
+   "source": "Mardin Life",
+   "published": "2026-12-04T11:51:03+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report focuses on a radiation emergency exercise, fitting the emergency_exercises criteria."
+  },
+  {
+   "id": "radnuc-background-20a87af538d1cbf6",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kYmJPd2J0cjNRRTJGUXdUQmpSVFNTNWtMZU5XN0JUN0l3WkF5TFdvb2lMY0dIRU1sNmhpZHRuVVRLTUthTFo3enRPdklwZUEycERIUDBYYWltSGRxRV9QOGV3YThHcGFnY0U2dzExTUZQV3RK?oc=5",
+   "title": "Breathtaking Exercise at Habur Border Gate.",
+   "summary": "A training exercise took place at the Habur border gate to test emergency response capabilities. The drill focused on simulated threat scenarios, including potential radiological incidents.",
+   "original_title": "Habur Sınır Kapısı’nda Nefes Kesen Tatbikat",
+   "original_language": "tr",
+   "source": "Gazetedetay",
+   "published": "2026-12-04T11:10:00+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report pertains to emergency response exercises at a civilian border facility, which falls under the emergency_exercises topic."
+  },
+  {
+   "id": "radnuc-background-8060b7c9b7a6b425",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2R4UjFnal9YUnN6V1VjVFFPX0E0QU1lSk54RnJUeGZUUDdtaTQwLW9Jd3dpM29jVDFXaEtadU9ITGVuUnZPYXNzNUM5RktfVm9qS1cyOEE4V2U4aTFKektlTnM0QlFuR0MtV2tNS2luVkFReXFxMW95dUpPWVg0UTNUcTNMNlJjbHVVTmJyTlJHSFowc3BxeWRpM0JQZnN3?oc=5",
+   "title": "International Scientific Conference on Radiology, Nuclear Medicine and Radiotherapy",
+   "summary": "An international conference is being held to discuss advancements in the fields of radiology, nuclear medicine, and radiotherapy. The event serves as a forum for scientific and professional exchange.",
+   "original_title": "Conferencia Científica Internacional sobre Radiología, Medicina Nuclear y Radioterapia",
+   "original_language": "es",
+   "source": "Vietnam.vn",
+   "published": "2026-12-04T10:59:20+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a dated scientific conference relevant to the radiological sector."
+  },
+  {
+   "id": "radnuc-background-c5aef992e24e7405",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQkprTnJNSVhhOFBhVXBhbDg2bFlJb0kxOXNQY3pfVnRpMG43eGVNcHphem1NTTBXc2NJMVdsZmxXU3NaUlBZU1FxeFRqWU1CMTVxTnlkNUxHTy0xS3A2SDYyUGhMN3BJd0RqdGZtZVR3TURQc1lKYWl2eVdfZ2lPbTdkdEZESzJwV2htRQ?oc=5",
+   "title": "Protest at the UAA Gronau on St. Nicholas Sunday",
+   "summary": "Protesters gathered at the uranium enrichment plant in Gronau, Germany. The demonstration focused on the facility's ongoing operations.",
+   "original_title": "Protest an der UAA Gronau am Nikolaussonntag",
+   "original_language": "de",
+   "source": "radio wmw",
+   "published": "2026-12-04T10:32:00+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "civilian_facility_protests"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a record of civilian local opposition to a civilian nuclear industry facility."
+  },
+  {
+   "id": "radnuc-background-315a8ef0d24f5d11",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPMThNNldWLTFYaS1sNnY5MEFTVVAyMUlDVHoyUTh3b2hqNHlwbGZSZHAwMWhSaHVBODZ4MW9TTFBhMW5uWkdYTXY2dkdDQU5EXzhoRURwWTQ0dlA4NmJfY1ktYnJCaGN2ZFlnUnpSakVHazJzaFM4UFpaa0dOTUJPSXFRNVIwTzVKZU5jLUR4TmxPUmVMVzRKdlU2V2RSdXl1VlBiMFdoX2VmX2VOY2dQeHNyNlJjbF9LZXB4dmVacllJTFlBUnR4b0p3UU16bWdOVDlFVUktdUpEUC00bTI5cmFMZjFYaU9aVFVvbUQzUE5jNzhjYnZVSEd2R25wb0VpZWYyWHlXQkdvYUh3QlphNUc3eHJFLURaWlZDbDd4ekt4WUxHWXRHSEV0TGlJUjZOenROTGhOY2RZSHpfOUUwVEZFbzdneE05NXdNaWlMY2dwQWNycE5QNFQ5LXdfZkFuQnMzR3pEUjh4dGM1cmsybU96bVZyOFpESmJuWEMyQ25WbmplcW5zOGJXRS04ejZDU3hWX1hxNG96SEtIVEtVaHd6Mk01aEJUQ0FvVFJBSUN5WTlGTlM1UlNvMi1NLTZBb0tSR1pFdjNzdW84N1hJV1hneEFUbXB6Mmw5UkxpNHpvazlzR2hoZGN6X1U0YVY1QnhuWGV3RkpkYXlPUnZDekN2ZlB5STRxa0JuVXdLX0MxbnBoZlhobVlLU2dEdkl2WHEzNlZKcEN4MTd4cUZDaWFGLWZMT1JCM19pam5GN29hN0tSRGZr?oc=5",
+   "title": "Russia plans to build a self-sufficient Arctic settlement powered by a small nuclear reactor",
+   "summary": "Russia is planning a self-sufficient Arctic settlement that will utilize a small modular nuclear reactor for its energy needs. This development reflects the ongoing deployment of small modular reactor technology in remote industrial applications.",
+   "original_title": "‏روسيا تخطط لبناء مستوطنة مكتفية ذاتيا في القطب الشمالي تعمل بمفاعل نووي صغير وتنتج غذاءها بنفسها | إضآءات",
+   "original_language": "ar",
+   "source": "موقع إضاءات الإخباري",
+   "published": "2026-12-04T10:07:38+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Eligible background update on civilian nuclear industry technology and implementation."
+  },
   {
    "id": "radnuc-background-61474f1a2b29ffe8",
    "kind": "radnuc_background",
@@ -129,6 +1123,38 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This represents a technological advancement and a supply chain milestone in the civilian nuclear sector."
+  },
+  {
+   "id": "radnuc-background-d1b52ce90ea034e1",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMlFDYjNLaW5TYkF3MWlrSVpINHNrelBlX183TjR6bkZYcUh3TUgxWEFGTFFrYThudjZLZlp0UHJPQjNGS201QzMyWjBfZGdXVjM3OE9yRnpuU2t5R2xWS3JkTG1IUHNpdjBNdXVsNFFvT04yRU11MzE5RW9qZzR3THBoNjBtbEdpdDFIRG55ZFBEU3BWdmhORzVTeU45a3ZGb0lTM0NNYzRsUG14bTlSajBSSUdXSG1YSGNoUEpRTVN1QQ?oc=5",
+   "title": "5,200MW NUCLEAR POWER EXPANSION | Ramokgopa Opens Public Consultation on South Africa’s Energy Future",
+   "summary": "South African authorities have initiated public consultations regarding a proposed 5,200 MW expansion of nuclear power capacity. This process is part of the country's long-term energy planning and regulatory development.",
+   "original_title": "5,200MW NUCLEAR POWER EXPANSION | Ramokgopa Opens Public Consultation on South Africa’s Energy Future",
+   "original_language": "en",
+   "source": "Central News South Africa",
+   "published": "2026-12-04T08:01:53+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear energy expansion, siting, and regulatory processes."
   },
   {
    "id": "radnuc-background-f75535172ba22de8",
@@ -534,6 +1560,37 @@
    "ai_relevance_reason": "RadNuc background only: This is a regulatory and licensing update concerning medical radiological equipment."
   },
   {
+   "id": "radnuc-background-b10338f2eb455854",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UYm1NZEMzY1M4M3U0TjRRZVQ4TG9zSmFXbDVlc09Dc1MwRFpJbE9yT2N5MmQyellFSjVEQmY0UWQ4eEVTcS05LTFSVlJoRWI1WUswalBxYS1LWlhKSWc?oc=5",
+   "title": "Nuclear Decision-Making Benchmark: Evaluating AI on Nuclear Policy",
+   "summary": "Researchers have introduced a benchmarking framework to evaluate the performance of frontier AI models regarding nuclear policy decision-making. The project aims to improve safety and reliability in AI-assisted nuclear governance.",
+   "original_title": "Nuclear Decision-Making Benchmark: Evaluating AI on Nuclear Policy",
+   "original_language": "en",
+   "source": "Scale AI",
+   "published": "2026-12-03T19:33:22+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "frontier_ai_cbrn_guardrails"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This pertains to the evaluation and safety testing of AI regarding sensitive nuclear decision-making domains."
+  },
+  {
    "id": "radnuc-background-15a0b2654e7825ba",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -626,6 +1683,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report highlights a significant industrial strategy development in the nuclear fusion sector."
+  },
+  {
+   "id": "radnuc-background-174658172d59ee06",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54SEhDZEpjby00blpFWmU3ODhJeWJ6Nk85blpheUh6UVB3ZUxjTWswdUZwSUhDWUk3TlZfNmlIT3JFb1NtalRha1NqcjdIZG14S0xSdU5EdzB3V3hQRkJwXzluczJrd1RMY0lIQ3I4UTFIQmVOTWdzVUV6bEtWdw?oc=5",
+   "title": "AI in Nuclear Decisionmaking: The Need for Benchmarking",
+   "summary": "This analysis emphasizes the necessity of developing robust safety benchmarks for AI systems integrated into nuclear decision-making processes. It advocates for rigorous testing to mitigate risks in critical nuclear infrastructure applications.",
+   "original_title": "AI in Nuclear Decisionmaking: The Need for Benchmarking",
+   "original_language": "en",
+   "source": "CSIS | Center for Strategic and International Studies",
+   "published": "2026-12-03T17:13:57+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "frontier_ai_cbrn_guardrails"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This discusses safety evaluation and guardrails for AI applications in nuclear decision-making."
   },
   {
    "id": "radnuc-background-d3fc6bb6816ad983",
@@ -3271,6 +4359,38 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This is a standard international scientific and safety consultation meeting."
+  },
+  {
+   "id": "radnuc-background-da937167d190844e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlJodjlGT0FIYzg2WHFFYkNITzFLNGhrdy1fWE5JZ2VBMFJMY1NOU2dnbFg1Vm1abWEyR0prNTRDYXpNMXlUejZpVGQ0c21PcWdpU2ZVQUdQUVd5UTh1Q20tZl9qc0dJRGJ3ZEdEUWlJbWFJdWZZVElVbmtweklDMmRWQ3NYY1lkc08zQy1B?oc=5",
+   "title": "EU fusion energy strategy: 2034 for a commercial power plant",
+   "summary": "The European Union has announced a strategic goal to implement a commercial nuclear fusion power plant by 2034. This policy reflects the region's commitment to advancing fusion energy technologies.",
+   "original_title": "AB füzyon enerjisi stratejisi: ticari santral için 2034",
+   "original_language": "tr",
+   "source": "Diriliş Postası",
+   "published": "2026-12-02T16:11:23+00:00",
+   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This outlines an official strategy and timeline for the development of commercial fusion energy."
   },
   {
    "id": "radnuc-background-319a25c87b867015",
