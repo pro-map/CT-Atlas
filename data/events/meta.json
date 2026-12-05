@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "deb5f6329430fccae0a6b0d41a849ae91651242e3020e452481b35cca3432f10",
+  "events_sha256": "ca0be173d5d06f470e6987b37fd019bf137330e744f90e8fda466803b2534db1",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,14 +41,14 @@
   ],
   "months": {
     "2026-12": {
-      "events": 589,
-      "bytes": 3221939,
-      "sha256": "34a5c186984680d0dad510dddadef82e3cbec738594f0eb7f6906572e086f103"
+      "events": 629,
+      "bytes": 3491267,
+      "sha256": "15607eb52d62b041f382a3b3e257ca9747aaa25b59f30d1d8aef845eb8ddd7c8"
     },
     "2026-11": {
       "events": 4140,
-      "bytes": 25738426,
-      "sha256": "a894dcdee916231058a4a824b355245ba11e11464f995d838a27d4cd9823a323"
+      "bytes": 25747359,
+      "sha256": "3940d0fa391dc40c2258af0219cc5d59e6d9f77022e59bce897dadb5703d54ad"
     },
     "2026-10": {
       "events": 3616,
@@ -220,39 +220,39 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-05T11:18:55.310680+00:00",
-      "last_attempt_at": "2026-12-05T11:18:55.310680+00:00",
-      "published_at": "2026-12-05T11:50:01.361506+00:00",
+      "run_started_at": "2026-12-05T17:18:47.556702+00:00",
+      "last_attempt_at": "2026-12-05T17:18:47.556702+00:00",
+      "published_at": "2026-12-05T17:49:59.758072+00:00",
       "recent": {
-        "candidates": 3635,
-        "reviewed": 3635,
-        "cached": 3034,
-        "new_reviews": 601,
+        "candidates": 3660,
+        "reviewed": 3660,
+        "cached": 2887,
+        "new_reviews": 773,
         "official_auto_accepted": 0,
-        "retained": 149,
-        "rejected": 3486,
+        "retained": 168,
+        "rejected": 3492,
         "pending": 0,
         "status": "complete",
-        "calls": 18,
-        "primary_calls": 16,
+        "calls": 24,
+        "primary_calls": 22,
         "overflow_calls": 2,
         "reasons": [],
-        "window_start": "2026-12-02T11:18:55.310680+00:00",
-        "window_end": "2026-12-05T11:18:55.310680+00:00"
+        "window_start": "2026-12-02T17:18:47.556702+00:00",
+        "window_end": "2026-12-05T17:18:47.556702+00:00"
       },
       "backlog": {
         "candidates": 529,
         "reviewed": 529,
-        "cached": 517,
-        "new_reviews": 12,
+        "cached": 504,
+        "new_reviews": 25,
         "official_auto_accepted": 0,
         "retained": 0,
         "rejected": 529,
         "pending": 0,
         "status": "complete",
-        "calls": 2,
+        "calls": 1,
         "primary_calls": 1,
-        "overflow_calls": 1,
+        "overflow_calls": 0,
         "reasons": []
       },
       "maintenance": {
@@ -273,23 +273,25 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1220,
-          "empty_feeds": 461,
-          "throttled": 3,
-          "deduplicated_urls": 288
+          "successful": 1219,
+          "empty_feeds": 477,
+          "throttled": 6,
+          "deduplicated_urls": 288,
+          "failed": 1
         },
         "gdelt": {},
-        "errors": 0,
-        "status": "complete"
+        "errors": 1,
+        "status": "partial"
       },
       "reasons": [
+        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 8353,
-        "retired": 439,
-        "cancelled_history": 448,
+        "expired": 8314,
+        "retired": 436,
+        "cancelled_history": 454,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -302,65 +304,65 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 17,
-          "used_today": 17
+          "used_this_run": 23,
+          "used_today": 40
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 3,
-          "used_today": 3
+          "used_this_run": 2,
+          "used_today": 5
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 2,
+        "historical_calls_used": 1,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 9661,
-        "unlocated": 467,
-        "completed_unlocated": 467,
+        "located": 9697,
+        "unlocated": 471,
+        "completed_unlocated": 471,
         "outcome": "success",
-        "processed_this_run": 35,
-        "review_required": 325
+        "processed_this_run": 40,
+        "review_required": 328
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-05T09:28:30.710726+00:00",
+          "last_attempt_at": "2026-12-05T15:28:28.726890+00:00",
           "status": "partial",
-          "reviewed": 136,
-          "pending": 497,
-          "candidates": 633,
-          "recent_pending": 84,
-          "backlog_pending": 413,
+          "reviewed": 138,
+          "pending": 498,
+          "candidates": 636,
+          "recent_pending": 24,
+          "backlog_pending": 474,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 36,
-            "searched_queries": 36,
+            "attempted_queries": 34,
+            "searched_queries": 34,
             "failed_queries": 0,
-            "pending_queries": 14,
+            "pending_queries": 16,
             "complete": false,
             "stop_code": "queue_capacity_reached"
           },
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-05T11:50:59.371528+00:00",
+      "finalized_at": "2026-12-05T17:50:53.614696+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 3
+        "gemini-3.5-flash-lite:503": 2
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 87,
-        "events_published_median_14d": 133.0,
-        "new_reviews": 601,
+        "events_published_last_24h": 78,
+        "events_published_median_14d": 136.5,
+        "new_reviews": 773,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -376,63 +378,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 05 Dec, 12:49 Paris: Recent counter-terrorism reporting highlights significant violent incidents and disrupted plots globally, including a deadly mine attack and hostage-taking by separatists in Pakistan's Balochistan province, a thwarted bomb plot against a prosecutor in Kyiv, Ukraine, and a missile strike by Houthi rebels targeting central Riyadh, Saudi Arabia.",
+      "overview": "As of 05 Dec, 18:49 Paris: Recent high-consequence developments feature a deadly landmine and hostage attack at a mining camp in Balochistan, Pakistan; a major Houthi missile strike causing structural damage and casualties in Riyadh, Saudi Arabia; and a large-scale terror plot targeting a high-ranking prosecutor thwarted by security services in Kyiv, Ukraine.",
       "developments": [
         {
           "event_id": "7533ee05f7003976",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Pakistan: At least 5 dead in mine attack and hostage-taking",
-          "detail": "At least five people were killed in Pakistan during an attack on a mine followed by a hostage-taking by Balochistan separatists.",
+          "headline": "Mine attack and hostage-taking in Balochistan",
+          "detail": "Five people were killed in a landmine attack and subsequent hostage-taking incident at a mining camp in Balochistan, Pakistan.",
           "location": "Pakistan, Balochistan"
+        },
+        {
+          "event_id": "3ba7e0c8111c3ef6",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Houthi missile strike hits central Riyadh",
+          "detail": "Houthi rebels launched a missile attack striking central Riyadh, causing structural damage and injuries.",
+          "location": "Saudi Arabia, Riyadh"
         },
         {
           "event_id": "6a93752c0b0d8aab",
           "severity": "CRITICAL",
           "category": "Counter Terrorism Action",
           "headline": "SBU thwarts terror plot against Kyiv prosecutor",
-          "detail": "The SBU successfully thwarted a terrorist explosive plot targeting the Kyiv City Prosecutor.",
+          "detail": "The SBU successfully thwarted a terrorist plot targeting the Kyiv City Prosecutor.",
           "location": "Ukraine, Kyiv"
         },
         {
-          "event_id": "3ba7e0c8111c3ef6",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Houthi rebels strike central Riyadh with missile attack",
-          "detail": "Houthi rebels launched a missile attack striking central Riyadh, causing structural damage and injuries.",
-          "location": "Saudi Arabia, Riyadh"
-        },
-        {
-          "event_id": "826eabe7fa89b366",
+          "event_id": "665f4a77e8a4a920",
           "severity": "HIGH",
           "category": "Attacks",
-          "headline": "Terrorist attack destroys Cano Bajo toll booth in Chachagüí",
-          "detail": "Video footage and reports confirm the total destruction of the Cano Bajo toll booth in Chachagüí, Nariño, following a terrorist explosive attack.",
-          "location": "Colombia, Chachagüí"
+          "headline": "Gunmen kill 30 in Plateau State communities",
+          "detail": "Gunmen killed 30 people and destroyed numerous houses in coordinated attacks across communities in Plateau State, Nigeria.",
+          "location": "Nigeria, Plateau State"
         },
         {
-          "event_id": "881dbfa7d9b8ce86",
-          "severity": "HIGH",
-          "category": "Attacks",
-          "headline": "ISWAP Ambush Kills Navy Lieutenant, Two Others in Lake Chad",
-          "detail": "An ISWAP ambush in the Lake Chad region resulted in the deaths of a Nigerian Navy lieutenant and two ratings.",
-          "location": "Nigeria, Lake Chad"
-        },
-        {
-          "event_id": "2f269b08133d18df",
+          "event_id": "dfb728e67d2f0ef2",
           "severity": "HIGH",
           "category": "Counter Terrorism Action",
-          "headline": "Two terrorists killed during Iranian security operation near Khash",
-          "detail": "Two terrorists were killed during an operation conducted by Iranian forces near the city of Khash in southeastern Iran.",
-          "location": "Iran, Khāsh"
+          "headline": "Large-scale agent network exposed in Ukraine",
+          "detail": "Ukrainian security services exposed a large-scale Russian agent network involved in plotting terrorist attacks and attempting to poison soldiers.",
+          "location": "Ukraine"
+        },
+        {
+          "event_id": "741f0ff6bfa4be1d",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Suspected Boko Haram attack kills travellers in Borno",
+          "detail": "A suspected Boko Haram attack killed at least nine travellers in Borno State, northeast Nigeria, according to police reports.",
+          "location": "Nigeria, Borno State"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-05T11:49:54.193540+00:00",
+      "generated_at": "2026-12-05T17:49:52.982354+00:00",
       "candidate_events": 80,
-      "top_hash": "ba503a6ba67585a3ddeddf09d66a9ce46702de07b2f63e679ca08546d6899b1b",
+      "top_hash": "86304d2c98e100da1256bf985eed8728a9f003d18f98a9179e48f09a7862c95d",
       "top_event_count": 10,
       "reused": false
     },
@@ -710,10 +712,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 100,
+      "corroboration_hold_same_minute_burst": 89,
       "corroboration_hold_listed_outlet": 2,
-      "already_reviewed_articles": 2298,
-      "duplicate_input_articles": 9314
+      "already_reviewed_articles": 2226,
+      "duplicate_input_articles": 9388
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -795,8 +797,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-05T11:50:01.361506+00:00",
-    "number_of_events": 10128,
+    "last_updated": "2026-12-05T17:49:59.758072+00:00",
+    "number_of_events": 10168,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -809,23 +811,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 10093,
-      "ai_processed_this_run": 35,
-      "ai_pending_at_start": 35,
-      "city": 3665,
-      "region": 3206,
-      "country_capital": 2790,
-      "unlocated": 467,
-      "mapped_total": 9661,
-      "high_confidence": 8742,
-      "medium_confidence": 984,
-      "low_confidence": 402,
+      "cached_events": 10128,
+      "ai_processed_this_run": 40,
+      "ai_pending_at_start": 40,
+      "city": 3678,
+      "region": 3215,
+      "country_capital": 2804,
+      "unlocated": 471,
+      "mapped_total": 9697,
+      "high_confidence": 8776,
+      "medium_confidence": 986,
+      "low_confidence": 406,
       "methods": {
-        "ai_city_geonames": 3531,
-        "ai_region_coordinates": 3203,
-        "ai_country_capital": 2789,
-        "ai_unlocated": 138,
-        "unresolved_city_no_capital_fallback": 290,
+        "ai_country_capital": 2803,
+        "ai_region_coordinates": 3212,
+        "ai_city_geonames": 3544,
+        "unresolved_city_no_capital_fallback": 293,
+        "ai_unlocated": 139,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 102,
         "reviewed_unsupported_point_withdrawn": 18,

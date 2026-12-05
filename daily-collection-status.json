@@ -1,39 +1,39 @@
 {
   "schema_version": 2,
   "status": "partial",
-  "run_started_at": "2026-12-05T11:18:55.310680+00:00",
-  "last_attempt_at": "2026-12-05T11:18:55.310680+00:00",
-  "published_at": "2026-12-05T11:50:01.361506+00:00",
+  "run_started_at": "2026-12-05T17:18:47.556702+00:00",
+  "last_attempt_at": "2026-12-05T17:18:47.556702+00:00",
+  "published_at": "2026-12-05T17:49:59.758072+00:00",
   "recent": {
-    "candidates": 3635,
-    "reviewed": 3635,
-    "cached": 3034,
-    "new_reviews": 601,
+    "candidates": 3660,
+    "reviewed": 3660,
+    "cached": 2887,
+    "new_reviews": 773,
     "official_auto_accepted": 0,
-    "retained": 149,
-    "rejected": 3486,
+    "retained": 168,
+    "rejected": 3492,
     "pending": 0,
     "status": "complete",
-    "calls": 18,
-    "primary_calls": 16,
+    "calls": 24,
+    "primary_calls": 22,
     "overflow_calls": 2,
     "reasons": [],
-    "window_start": "2026-12-02T11:18:55.310680+00:00",
-    "window_end": "2026-12-05T11:18:55.310680+00:00"
+    "window_start": "2026-12-02T17:18:47.556702+00:00",
+    "window_end": "2026-12-05T17:18:47.556702+00:00"
   },
   "backlog": {
     "candidates": 529,
     "reviewed": 529,
-    "cached": 517,
-    "new_reviews": 12,
+    "cached": 504,
+    "new_reviews": 25,
     "official_auto_accepted": 0,
     "retained": 0,
     "rejected": 529,
     "pending": 0,
     "status": "complete",
-    "calls": 2,
+    "calls": 1,
     "primary_calls": 1,
-    "overflow_calls": 1,
+    "overflow_calls": 0,
     "reasons": []
   },
   "maintenance": {
@@ -54,23 +54,25 @@
   "source": {
     "google": {
       "retry_waves": 0,
-      "successful": 1220,
-      "empty_feeds": 461,
-      "throttled": 3,
-      "deduplicated_urls": 288
+      "successful": 1219,
+      "empty_feeds": 477,
+      "throttled": 6,
+      "deduplicated_urls": 288,
+      "failed": 1
     },
     "gdelt": {},
-    "errors": 0,
-    "status": "complete"
+    "errors": 1,
+    "status": "partial"
   },
   "reasons": [
+    "source_errors",
     "category_pending",
     "geolocation_review_required"
   ],
   "queue_filter": {
-    "expired": 8353,
-    "retired": 439,
-    "cancelled_history": 448,
+    "expired": 8314,
+    "retired": 436,
+    "cancelled_history": 454,
     "duplicates": 0,
     "from_queue": {
       "expired": 0,
@@ -83,65 +85,65 @@
     "primary": {
       "per_run": 100,
       "per_day": 300,
-      "used_this_run": 17,
-      "used_today": 17
+      "used_this_run": 23,
+      "used_today": 40
     },
     "overflow": {
       "model": "gemini-3.1-flash-lite",
       "per_run": 65,
       "per_day": 195,
-      "used_this_run": 3,
-      "used_today": 3
+      "used_this_run": 2,
+      "used_today": 5
     },
     "historical_calls_per_run": 20,
-    "historical_calls_used": 2,
+    "historical_calls_used": 1,
     "maintenance_calls_per_run": 2
   },
   "geolocation": {
     "status": "complete",
     "pending": 0,
-    "located": 9661,
-    "unlocated": 467,
-    "completed_unlocated": 467,
+    "located": 9697,
+    "unlocated": 471,
+    "completed_unlocated": 471,
     "outcome": "success",
-    "processed_this_run": 35,
-    "review_required": 325
+    "processed_this_run": 40,
+    "review_required": 328
   },
   "categories": [
     {
       "category": "Radiological/Nuclear",
-      "last_attempt_at": "2026-12-05T09:28:30.710726+00:00",
+      "last_attempt_at": "2026-12-05T15:28:28.726890+00:00",
       "status": "partial",
-      "reviewed": 136,
-      "pending": 497,
-      "candidates": 633,
-      "recent_pending": 84,
-      "backlog_pending": 413,
+      "reviewed": 138,
+      "pending": 498,
+      "candidates": 636,
+      "recent_pending": 24,
+      "backlog_pending": 474,
       "undated_pending": 0,
       "source_discovery": {
         "planned_queries": 50,
-        "attempted_queries": 36,
-        "searched_queries": 36,
+        "attempted_queries": 34,
+        "searched_queries": 34,
         "failed_queries": 0,
-        "pending_queries": 14,
+        "pending_queries": 16,
         "complete": false,
         "stop_code": "queue_capacity_reached"
       },
       "stop_code": "budget_reached"
     }
   ],
-  "finalized_at": "2026-12-05T11:50:59.371528+00:00",
+  "finalized_at": "2026-12-05T17:50:53.614696+00:00",
   "collect_outcome": "success",
   "geolocate_outcome": "success",
   "temporary_failures": {
-    "gemini-3.5-flash-lite:503": 3
+    "gemini-3.5-flash-lite:503": 2
   },
   "health": {
     "state": "healthy",
     "reasons": [],
-    "events_published_last_24h": 87,
-    "events_published_median_14d": 133.0,
-    "new_reviews": 601,
+    "events_published_last_24h": 78,
+    "events_published_median_14d": 136.5,
+    "new_reviews": 773,
     "recent_pending": 0,
     "review_share": 1.0,
     "thresholds": {
