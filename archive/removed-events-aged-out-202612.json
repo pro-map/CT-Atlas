@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-04T11:54:16.833597+00:00",
+  "removed_at": "2026-12-05T11:49:37.208371+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -15655,6 +15655,145 @@
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSkl2Q0NFMHRXMllkM1hIVFUxSkxUdmU2UzE2bzhvWmJjLVNDN2ZpU3BQVWRvcFNteWhpXy1xcFpQenRlNHRXNnlKY0U4b1hUVk51eUZEZV92a2NMeGxMLWxKeTd6V3JLMWFTQ2N0b2NnelU0TzBRUG96aWc3Tk5NWE5XZjB3NjNoV0xMMXk0c25WclBrMzcw?oc=5"
         }
       ]
+    },
+    {
+      "id": "7887cd54ba74379b",
+      "incident_id": "inc-36f41cc0b0e1a16c",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaVlHd0F5YnVEb0RIaVZ4RU1TNDVXMWE2X0tXQXpRU3l3QzhzZEpoZXAyOWpXVkhmRlpqU0U4M1Ytd0ZEeGZoTzlrS0Z5NHRvTGNmZnhoaWo0MUZZNFRMOVdEMF80Q1plOExjb09uVlhnZTZPWUwzNU1aVktDQWYyek5EOThiQ0RNVnJ6RTlPUzlXNmFIcFE?oc=5",
+      "title": "Compensation information for the Christopher Street Day terror attack in Berlin",
+      "summary": "Official information regarding compensation for victims of the Christopher Street Day terror attack in Berlin.",
+      "original_title": "Compensation: Christopher Street Day terror attack, Berlin",
+      "original_language": "en",
+      "source": "GOV.UK",
+      "published": "2026-08-07T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "Germany",
+      "ai_relevance_score": 88,
+      "ai_relevance_reason": "Auto-accepted: authoritative official source with strong CT category/action evidence in the headline.",
+      "related_articles": []
+    },
+    {
+      "id": "24ba190da9ef833c",
+      "incident_id": "inc-c14296f770bbbca0",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNzN2V2NoT1d0U2hqQWNNNUt0UWx6LVlERElYMGo3SXRUS1JKSFpxU3NoY1g4ZjVDSi1pbEYzVnBXX3hRMGZRcVQ0MUVVSFBVWFo1SlpVbjBFajhRa3J2V0FtUU5tX3hfekhHSy1ybk9qUFZMOWxEdklhNUJ3eWU3U3FTS3BXMWxmQW9TZi1VbDhhVVVqaVR3TS04X3EwdzFPRTF0YmlESGNZeGFhTUtqY2FKRDctWlRFYUZydmJBekxTR1NaR2s2WFg1c2EyUGM0WGdmdg?oc=5",
+      "title": "16-year-old arrested in Grosseto for online jihadist and neo-Nazi propaganda and bomb instructions",
+      "summary": "A 16-year-old vacationing in Grosseto was arrested after being found searching for bomb-making instructions and engaging in jihadist and neo-Nazi online propaganda.",
+      "original_title": "RaiNews. . A 16 anni inneggiava alla Jihad e cercava istruzioni per costruire un ordigno. Residente nella provincia di Como, è stato arrestato a Grosseto dove si trovava in vacanza con la propria famiglia. Marco Berzmalinovich/TG2",
+      "original_language": "it",
+      "source": "facebook.com",
+      "published": "2026-08-07T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Weapons",
+        "Online / Cyber / AI",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Italy",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a concrete arrest for online radicalization, propaganda, and explosives instructions.",
+      "related_articles": [
+        {
+          "title": "Terrorism: 16-year-old from Como arrested for jihadist and neo-Nazi propaganda",
+          "original_title": "Terrorismo, 16enne di Como arrestato per propaganda jihadista e neonazista",
+          "original_language": "it",
+          "summary": "Italian police arrested a 16-year-old in Como holding jihadist and neo-Nazi propaganda, alongside digital bomb-making tutorials.",
+          "published": "2026-08-07T07:00:00+00:00",
+          "source": "RaiNews",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUUpfV2VBdDFjRzRWNzlIU1lSRzlZeUZnNXo0eWN3N3EwVlFYYVpGZGxWbE8wRFFxdWlwRU56NldhaVpsUTNwWF8xckxHbVNCN21vbENkY0pJZ2hNZmlrVGtsYVo4VGE3QkFuSkpvMWl1VmlaRzVGM0xSUFlVamtDczU0dXBmaFRLTW93MzZha0FiTnotMWo2WUx4RVlONTNQRXQwNG1XV2tLRlN0UnBDcEdSRmJaMHllbXJlUkdXT25kYXpvM2llQXJaRUNZdFlXOTF1eXBBQU9TV1VqOWU0cGQ0TWczemNTdkZUYVprd9IB9AFBVV95cUxNS08tV040alpra0h5d1ZjTVMyNE5naWtKWWhDWkNaakJ6Z2RtY1FXeHdteDVDaFNtVDVUNFYtRmpCaTM1VldGMXd3V1hXLVIwN1l5ajJLWkExaWF0aUJYenZsN2xZWjNLc2RIVEdqWGRfWF9qSkc3SzdfOER4YlVGN3c4blk2dUtreGRKNUJZeFFoaTlLeHhvcHh3QWI4ZkY0SFJoY2JJaEdyYWZMZkJrbUNYM1E4em9sbl9nRC1JajFqUjZGV3NzRU9mMXBvODh2dk5UWUNqRkxPNEZ0bDg1X3BtWUJBclNvckZZR25WY09rNlBJ?oc=5"
+        },
+        {
+          "title": "Bomb tutorials and pro-ISIS chats: 16-year-old arrested",
+          "original_title": "Tutorial bombe e chat pro Isis, arrestato 16enne",
+          "original_language": "it",
+          "summary": "Italian news agencies report the arrest of a 16-year-old possessing bomb tutorials and engaging in pro-ISIS communications.",
+          "published": "2026-08-07T07:00:00+00:00",
+          "source": "Adnkronos",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZERRMlhTSDFrODBvQmRJVTRuVDRHUUVFNklUM0JiQzByMlNTV3JvdTR4ZWVwdExaUmRvTVhMUno3MXN6c2F2cDAwMi00MVliQW40Z0tvb25sLXhETWtuNkFpZ01QdnVHbWNtcGRFTWIxZ1JLZjVzR0ZmUEd3Zjc4MEo3QmhLSmN1R3g4eUFtcVBMaXhvM0V2R3pkXzV6cVdJMjdmV1RDaks1RFp4N2dKaHpraDYwWng1MWxJ?oc=5"
+        },
+        {
+          "title": "Terrorism: 16-year-old arrested in Como area",
+          "original_title": "Terrorismo, arrestato 16enne nel Comasco: ancora un minorenne nel mirino",
+          "original_language": "it",
+          "summary": "Italian authorities have arrested a 16-year-old minor in the Como area on terrorism-related charges.",
+          "published": "2026-08-07T12:54:11+00:00",
+          "source": "news-24.it",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS2J0OUtoSkhMNGd2NFF4QTNHSnNuQWx2RUs4Q1NKS2V6aUd6a0J3d3dVWG1zWFZyTVhIcGU5b3VxNXQ1UXIyVEVCYXRTOUFxWG1iM1FsMHNLMV9icjliOTgtQUtlcmRlVElFR2IxbktXTGdRSW5UbDlxNzZkQ21XdllacE41LVRKVS0yVVBvZmRvSy1nZmQtSkRGcmdxNU93MDE5b1JuOGQzMk9Hb3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b1fe055f95bf85e5",
+      "incident_id": "inc-be9206b99de8039e",
+      "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPUE5QRVUtTF8xVnlOaXRfYWE0bUJMVTdvRHZpOVhwUjcwcDN4eFJpREJRN0ItOW5fd1ZHM295bzMwWldrMGNjNHIyc3NJMmQ0dG9ZcHVlQU5pSWRleTVoZk12Q2FIaEdQMjJSWWg3SFFXcTB1Mkc5OU5aa3J6Mzc4RFZxVTN0UWZEQUczVzNtUTZSVGloM2ZzSExyMXZ4bXh6UWs3TDJuUUlzakxoUmhFVFVPUXNLbm9yaUpQdEhCUUNuTXhZOEpGUlFmOHFrWEROcEM1M1oxR2lvaHZpTHJkNlI5dkpHMlZERV9iWXUyNVhCLWl4VlBjbVZaSGlhdUNxRkhuekN5MFMxUVVycVNob3k2eXpMc2h5eGlKWThvQzc0Nm9UQTRuOFRVWWF4QUJCRi1mRUZsbDdvN2xERlFBc1JXbTNLS09TWGVmT05IbDYwMGFqcWN5TUVsWnFEV2ZEWnE0T2xjSC1mWDdPYlFzNWJqVkh4OFd2Tm1hSmpoVnRLU2FDZ2czT093LUN4UXU0MjhGSGRGeG9xMU53eWFZVzRTc2RaS3BSY2FNSnNWY0hBdUxaOTJlMlcyZkFKa0t2UEpoOXc3QnVyS1AtWVJqMHliUjJnei1BdHJJM3dGellqMXhvaHVhRkpyLUNEZXpMd0RpMWFEUFRfUnNaVVNpakxB0gGHBEFVX3lxTE40cGVhbmxkb1pLa3dKZzFveldQTDFRRWRwdVF6VUR3ZDRYc3dyNkp1czh3UFl6MHhtQTFFc0x4TFJ2U0tSZnVGVXB5dExnazkyRXNTcFNrZThRVV9OcEhCV29VaDkwZHliQWZNazYxaHFMXzlTb3lXeTdiZU1nQ3BDSC1kQVp4b0J1Q2lmdFJFdVBuaGtvdzJ2dVoyZkt4YkpBQWtWTDBNOEZFS2ZybmQ0TDIyTXUxT1BBOEdEd2ViNzJoLXVTWXhIYnVYTE9yY0U2dUFETVVOLTBfcWs3anp2Skg4YXhraVBPbjRRMHpWdlV1NFR1Y3puZVlMd3lZZGVQc2k1UTNaUGdKQ0tSX1hLQ3RoODRVUzRvdlFmR1NBTGw4Ui1YOG9DNC1mWjRVS041S1lIYmV1c1lyV1BMOWd1X0ZIWEhvSlQxd2E5NFJKd0JuX3RJdk94RnZTanI3WHVUUWlnZnhTYUtiNmZ2LWdIU1kyd1Frb2FNSjUwWDM3WGFMZG5HV19fUXRNbVBOVnJuWU1DdVAzQ3BmTkhnekM5c2oyOHNoVUtrZlhFQlNxaGxxaHU5SVlCdmFBLXR3d2hEc3F0akd0ZDk4UzM4UWRFaVRHUDg2SXp5ekhsNFZhdzdEVTFMeklqTHBNX0x3a0daRGhGQ1NZRVJVYVJTMzNwWEExOVhSRQ?oc=5",
+      "title": "Iraq seizes large cache of weapons and explosives",
+      "summary": "Iraqi authorities announced the seizure and confiscation of thousands of weapons, equipment, and explosives.",
+      "original_title": "العراق يعلن ضبط ومصادرة آلاف قطع الأسلحة والعتاد والمتفجرات",
+      "original_language": "ar",
+      "source": "سكاي نيوز عربية",
+      "published": "2026-08-07T07:00:00+00:00",
+      "category": "Weapons",
+      "categories": [
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "WEAPONS",
+      "country": "Iraq",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Reports a significant seizure of weapons and explosives by state security forces.",
+      "related_articles": []
+    },
+    {
+      "id": "e0aefdee934f4add",
+      "incident_id": "inc-759700dd862d2172",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVVwZXdTU1pPa3gtcDlWQkg4RVN3RFgzNjZnZndfbF9rMDdSSUJFczNzYmVCUFd4bkdNVkJFQjFPbzliVUpUR2VzTVN0cDR0blFCQ2h6Q25TdlZvU1E0QnpTSVdjRllFNllRQlVlQlI4UGtWd3BJd2hsVV9LU09iYnIxanNtdTdwTmo5MFZrRXBtYjJQWmNscXdEX1hUckZsWVRNR0JEM1ktZExYSzFKZFZEbGx6bXVOUWxYOFY0VEppSmVn?oc=5",
+      "title": "Houthi attack wounds 11 civilians in southern Saudi Arabia as Riyadh warns of wider regional threat",
+      "summary": "A Houthi strike wounded 11 civilians in southern Saudi Arabia, prompting warnings from Riyadh regarding regional threats.",
+      "original_title": "Houthi attack wounds 11 civilians in southern Saudi Arabia as Riyadh warns of wider regional threat",
+      "original_language": "en",
+      "source": "Shabelle Media Network",
+      "published": "2026-08-07T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Maritime Piracy"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "ATTACK",
+      "country": "Saudi Arabia",
+      "region": "Southern Saudi Arabia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a concrete Houthi missile/drone attack injuring civilians in Saudi Arabia.",
+      "related_articles": []
+    },
+    {
+      "id": "7709de810fd19564",
+      "incident_id": "inc-fccb3bb31efc72c6",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN1lCeEhqeFhHSFF4SW1rYWpmck53SXVyR3AxVmc4SHR5TjdOMjBpbXBUNk1mQXl1bXc5dDVqX2Y4UDJZYkpKQ1MzRWNVUTh1TVNLdXZXOG9rb0xNRnF3WVJBaVVMVWVJbzdaOWFpck5tR0hGVWZ4bXhOcXc0bGdCbDRJUmp4aDczUkZ5U18wb2xWWjlvbTdqbEczZy0wQWV2dm44YnZ4alk4ZTFRUGZRc05xQWY4alBEc21vZW9vb1BBUkVrazZFQjBoNUJCR2ZRcldnMms4eHNYZw?oc=5",
+      "title": "Macina: FAMa strikes a terrorist gathering point 40 km northwest of the city",
+      "summary": "Malian security forces conducted a strike on a militant staging area near Macina.",
+      "original_title": "Macina : les FAMa frappent un point de regroupement terroriste à 40 km au nord-ouest de la ville",
+      "original_language": "fr",
+      "source": "Maliweb",
+      "published": "2026-08-07T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete military action against a militant gathering.",
+      "related_articles": []
     }
   ]
 }
