@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-05T11:49:37.208371+00:00",
+  "removed_at": "2026-12-06T11:48:15.052575+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -15793,6 +15793,197 @@
       "country": "Mali",
       "ai_relevance_score": 75,
       "ai_relevance_reason": "Concrete military action against a militant gathering.",
+      "related_articles": []
+    },
+    {
+      "id": "f48c6eae57508f4c",
+      "incident_id": "inc-871cc531d4505a99",
+      "url": "https://prahaar.in/2026/08/08/manipur-news-major-operation-by-security-agencies-in-manipur-four-terrorists-from-two-banned-organizations-arrested/",
+      "title": "Manipur Security Operation: Four Terrorists from Banned Organizations Arrested with Arms",
+      "summary": "Security forces in Manipur conducted a major operation resulting in the arrest of multiple terrorists from banned outfits and the seizure of a large cache of arms and ammunition.",
+      "original_title": "Manipur News : मणिपूरमध्ये सुरक्षा यंत्रणांची मोठी कारवाई ; दोन बंदी घातलेल्या संघटनांच्या ४ दहशतवाद्यांना अटक",
+      "original_language": "mr",
+      "source": "prahaar.in",
+      "published": "2026-08-08T08:30:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "India",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a counter-terrorism operation resulting in multiple arrests and weapons seizures.",
+      "related_articles": [
+        {
+          "title": "Manipur : 13 terrorists arrested , large quantity of arms and ammunition recovered , Imphal News in Hindi",
+          "original_title": "Manipur : 13 terrorists arrested , large quantity of arms and ammunition recovered , Imphal News in Hindi",
+          "original_language": "en",
+          "summary": "",
+          "published": "2026-08-14T11:45:00+00:00",
+          "source": "khaskhabar.com",
+          "url": "https://www.khaskhabar.com/local/manipur/imphal-news/news-manipur-13-terrorists-arrested-large-quantity-of-arms-and-ammunition-recovered-news-hindi-1-836653-KKN.html"
+        }
+      ]
+    },
+    {
+      "id": "d66ec189b36e9697",
+      "incident_id": "inc-a849c4e59af611e6",
+      "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQOUNBQ3FWemd0RVJQX2tranJJZFpOSnNKLVVEOVpoZG9FZFhVVTM4UzhJcEVkcHNvZzlsSnpUV0NJbzlKaEkxN0lYNFRBeFNSRms3NEdzZ3RTdUlyZjJGcXB3STZaZGpUQVFldnZZa1o3UVNYcTVrb0tGSDRSNmluNmpzd1I0eGlwSi1vS3ExaDV0b1Ayd09ueFJQSERBTXVNeWNFOWVtRVBlR0o1UDJMZ2R6UlJDWjlUSThoRkEyZE5TTm8tR3EtWlRTVURxMVEwSDhmak43dDMtcU10Q1padXNqbUo4SE5IVHFVdWxyVk9rdm5IMWlQaHBabnRWSWl6OWl5OExEMkhZd2Z2X1g0cGFCQkJwcTZWOVRDYW1nelJhWVdZN0licVhsMnNwUGNnaGNEX2I4QTRlc2dhcnlCMFEtRnROY1J5czNCN3dDb1dPREF3MWI5X1owMjVPTW9NdTNvRmhiUFNDM0tlSlFWcWNjMDRaVXVfUUVXUGZET1NXUE5ZVGVoZmVEZk5nSXZhWjZrdkFrcDQ1eWk2T05DbXByOXBtZWd6OVQ4dzFoc1E1RHlxR1FzY21rTjFVb3hvMmRjVzhvUDNITzRXMTRxb1g1U1MxMVRjR3lfbWlPQVpTYTRvOXR6ZXBUclZjWEI5NnZQRXRmNEJ2T0lmNElIUkd4X3pFYnV4VkNzOWJwZlFxWXBwNTYySXRldEhET1RSeFBCS2dOVzN3dmdLZkpsdklwaVVnTXY3VkVIM29ac1oyOE3SAd4EQVVfeXFMTzFISlBKYmx5WlNMTnNkeG02dGdBYmFTSm5nOFhTQkxoSUZub2xBRWtMQTNSQVdsTFlBUlN1WGtPXzM3dzlPa0ZHY2Z3SkNDY01FT1hEZndIMVZaUDFBaUZWQURNNVFZaFRQRU5zR0czV2FDY21MemdYNHRsOG13X3FyREs2N2g3R1BkZ0MyM0xfMUpHVHBYUEN2M0NSSGJSNkxPSl9oTndidFFTclBtMDZYMHJucGpCVXFvSlpVQ0hPeHVjR2t0ZHJiMUxzMGx5aDRsN25vSnhZalRUNDk5MTRLTHY4X2YzSkYtYkR4VWZSVmtpd0NwT2pkZlJxUWF5elZzdlAtTEplcGRQVXBSSG1OR0JLTk5weHF5M1NmYUNJYy1jOEJ2NC1teHR0TllPT0JqbmFqTVEwMHZpdEgwWGZJbmVRaUdUUExsMDBLRFlfR3VIT3dIYUNBblY4MjVrVlUtempSSW1DbE5Nc0J2cV9FV2ttNXJnbWJIN0tjeHpPWnJuUTFSU0t5MzVzUWYwbHpRQVRMOXJIeV9pOHVMQ014UVpmbm5Fd05ReTZoLWkzeGFISG9BMDk2QnVYWWFTZllmNlJlWjU0S3NUYTMzbzNDNnBxMS1ZZktSdHlnaUpmbmg3NS1aaDJiOTZZaS1KOTllTlhBam9XYmRKQWhodEFsQzlRM0lCaC12Um9pQlZ4R19hWlFpbDFNMXlrS3BhSzR2VEo4TnBQa1JOUnNSTVVGVmFfcGU4U19oZV9vTFFYZXhKbDBsS2FXZ1hnSnN6UGw2WXMtRjNQZVZDWm1R?oc=5",
+      "title": "Syria: ISIS plot targeting Sayyidah Zainab in rural Damascus foiled",
+      "summary": "Security forces in Syria successfully thwarted an ISIS terrorist plot targeting the Sayyidah Zainab area in rural Damascus and arrested cell members.",
+      "original_title": "سوريا: إحباط مخطط داعشي لاستهداف السيدة زينب بريف دمشق",
+      "original_language": "ar",
+      "source": "alhadath.net",
+      "published": "2026-08-08T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Syria",
+      "region": "Rural Damascus",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete counter-terrorism operation that foiled a plot and apprehended an ISIS cell.",
+      "related_articles": [
+        {
+          "title": "ISIS terrorist cell arrested in Syria",
+          "original_title": "القبض على خلية تابعة لتنظيم داعش الإرهابي في سوريا",
+          "original_language": "ar",
+          "summary": "Security forces arrested a terrorist cell affiliated with the ISIS organization in Syria.",
+          "published": "2026-08-09T07:00:00+00:00",
+          "source": "عاجل",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KRE5sVkhsSG8wcGxXRHU3ME1yeHg5UmRSYVNlLWx2dlhBZ1ZDYW1leTNsamVqZmk3azVrRGZGYm1mVDl2VW4xT0pTR1g4UjZz?oc=5"
+        },
+        {
+          "title": "Syria: ISIS cell captured in Khan Arnaba near the Israeli border",
+          "original_title": "סוריה: תפסנו חוליית דאעש בעיר ח'אן-ארנבה - הנמצאת קילומטרים ספורים מהגבול עם ישראל",
+          "original_language": "he",
+          "summary": "Israeli and regional reports detail the capture of an ISIS terrorist cell in the Syrian town of Khan Arnaba, located close to the border with Israel.",
+          "published": "2026-08-09T07:00:00+00:00",
+          "source": "כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaHNJelFzQ0ZfQjRPYmozWmhhZy1UaTVxeTZ2elFLa1ktWUl0eFExU1gxYmVMc0FlVnVqdUNvajV2ZVJZSXpPNnBQZkl6eWxtcVVVaWI1ajZMQTV1ZDdNeHBQTm9HdkRTVVhaLXBUemRIQU9OSHdsczNMWnRzVnVmUUxn?oc=5"
+        },
+        {
+          "title": "Syrian security neutralizes two ISIS elements in rural Damascus",
+          "original_title": "الأمن السوري يحيد عنصرين من \"داعش\" في ريف دمشق",
+          "original_language": "ar",
+          "summary": "Syrian security forces neutralized two ISIS members in the Damascus countryside.",
+          "published": "2026-08-08T07:00:00+00:00",
+          "source": "اندبندنت عربية",
+          "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNbkxxdE4za0hwT3BXb09IWnI4TTNTek1RczVtT2I0N21Ob3ZraDNxVnpNMThvaU9taEI2T1kyZHBsTXlJYW9IWFlCaUVJdEF3QlFiUEV6WGtodkZTWkZLQ0QtR0xsLU5kNkpyRUhHYk9MNkhUR2RJRmpFbzNYT0pNbTVvYTBzTnNZajNaaHR4UHZBM3dqYVV6Mng2UjlNUEJFeDk4ODl2ZWJsM0c5VjA5NElmdEtnSVc2a2g4LW5OR2NOWFdIalpELXE2ZlVLWUVSYWJqeGRtZExCaHMySFZrdWZzRzJ2LW5JaWFYMlRWd2N5Zjc2ZC1JOHE1cGRDLUR1VmxseVR2QXI0ZTFqSlpqS0Vud1RwcmxOcmRJOW9QQlUtWUhRZ2labGxrVkZaTGVFYkN4UEhsQUp0SmNhUGg1SlRSTTdJdHVoTzg2WHBuejVTa0JKLXYyNlRjejM4SnRQcUdlcmZ1WmVIeEE2TU1WeVFhTFgtbldyTnpMekNQVE4xZ0lLTy1YaTRSanBoS3VwdU9lUTJOaEN0dklrY0x6VU1LQnJ6akRuNGczaTI4NURxNUVpQ3JoN2pMbG9KZw?oc=5"
+        },
+        {
+          "title": "Security forces neutralize two ISIS members in Damascus countryside",
+          "original_title": "سوريا.. تحييد عنصرين من داعش أثناء محاولة زرع عبوة ناسفة بريف دمشق",
+          "original_language": "ar",
+          "summary": "Security forces neutralized two ISIS militants while they were attempting to plant an improvised explosive device in the Damascus countryside.",
+          "published": "2026-08-08T07:00:00+00:00",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxNRXBZSjJuQ0JseURvZFpxeWhPcHZ2cUs1akVveElhVkVVVmR1U0FJSUQ1U1ZVX0xVemVwOGF3ZDJMcENZakxkVVRQSkViRy0xYUowOVR5MXhhM2s1bWF4SXplLWxZSVZOOThYbkxzNGFEczVuWldVUE95Sy1UX0dlXzlyclhyUkE0MTliOHRyTWNZTkVCOHA4bkZaTTZpeHgzQy1NMW9aWXBDRkhsZFdFQS1tekxaUHJSY1d4SU9zYVJ0TVJ1Q3F2aGFMczZlYUxkUTkxUTNEanpaQ3RWRkViaWxxVGIzbTBydDRraWtlczVORGhHU1V5UDQwWVdxZ293cXB2WXlFc2ZPRVpfS1BSTnVwLURTUEhSd3ZGN2tvcDR5ZTFEMFp2SlJndmZLVFpDYjZOTnMyVk1CYllkQTZPVzh2ZzVxeGpCR2VHcmJoTzVON0o0cGpJdGRueERmOHBUSFJvSUtDM1NPaWkxTDhEY1ZoMEt0X3lnQURaeURhLXA0UmhMZ042WnlvZnZUV1JtOUhRbldOaUV4bGc3cmxKS29hWm9uR3daQUFRZXpPSk85bFF4UHBSNjZCandlbFlNZ0ZGMm5tZGF0X0EzdHU0MmE0VTVLR1NRN0RBSG1ESVNrektvOGFtWXhtd0dCbjVWUHBaQlR1aUZqYTlPMEx3bXIza25zMGMtVjNEMkNHN25qT0dHUEF1TFBXTEZfcUtldW56OTRsV1dKWDY4SDJfMzVOOG5HS1ZUaTJLSGMtdzZfcDY5TXQtRUpFN19fRXE3ZFpPSHhwZS1GdUN3ZkN1S1Bn?oc=5"
+        },
+        {
+          "title": "ISIS militants neutralized while planting explosives in Damascus",
+          "original_title": "سوريا: تحييد عنصرين من داعش أثناء محاولة تفجير عبوة ناسفة في ريف دمشق",
+          "original_language": "ar",
+          "summary": "Two ISIS militants were killed by security forces as they attempted to plant an IED in the Damascus countryside.",
+          "published": "2026-08-08T07:00:00+00:00",
+          "source": "https://alsaudi.news/",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LUm5iU0d6RnF5akhqZkRFU2xCM0hOSUM0STZoQ2Jvc2tmWVZCbGpLdnNFTWxQOWV5WlFQaG1QUE1CeHJ0eEVuTTV5bUl6NFdFZWRzaU5nWHdxdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4420eb6d318db271",
+      "incident_id": "inc-5f9528d87e3cb87a",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTmdZSTFQN1ZCcE41aE1TdmpRTUFZM1RNZlBoSHJLOHBQLUdJbnluNGxBdHM1a25nMjRXNXJZOUt3RVNzeGlVSE16ZHJMWUJQVXpQZU1WRldJcjZHOHVrMHFOTEx5T20zWGVqUUpOY3g0eG51eGx2Q2J4QzZ0WGlIZHZoWVBEcDJqQzZHYjQ3VmUyUDhDYWl0WnROdFA?oc=5",
+      "title": "Troops nab suspected terrorists' logistics supplier, defuse IED in Zamfara",
+      "summary": "Nigerian troops arrested a suspected logistics supplier for terrorists and defused an improvised explosive device (IED) in Zamfara State.",
+      "original_title": "Troops Nab Suspected Terrorists’ Logistics Supplier, Defuse IED in Zamfara",
+      "original_language": "en",
+      "source": "Daily Trust",
+      "published": "2026-08-08T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Zamfara State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports an operational arrest of a logistics supplier and explosive ordnance disposal.",
+      "related_articles": []
+    },
+    {
+      "id": "ecdb049ccdfb09ac",
+      "incident_id": "inc-d92b6b708c7f858d",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcDVLdVVraVN3OFNGR1QwWS1wMjZPRnhrZFY4VkliLUt5UFBHYnJiT2VHSFY0RlFSbmxEMnZhdm5Fa2x6SHNhU0FGVDVWSW02QjVoRmVUQ19yNE85R3pTdzhUZ3hPZ21SQ0hTNlpNdGJCc3FlRDF1TVU2d2pWLVFHSWZNLWJLR1NDZ1lV?oc=5",
+      "title": "NISA arrests nine suspected Al-Shabab members in Mogadishu",
+      "summary": "Somalia's National Intelligence and Security Agency (NISA) arrested nine suspected Al-Shabab members during operations in Mogadishu.",
+      "original_title": "NISA Arrests Nine Suspected Al-Shabab Members in Mogadishu",
+      "original_language": "en",
+      "source": "Goobjoog English",
+      "published": "2026-08-08T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "ARREST",
+      "country": "Somalia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a concrete operational arrest of multiple militant suspects by intelligence forces.",
+      "related_articles": []
+    },
+    {
+      "id": "54e4b66bd7877139",
+      "incident_id": "inc-30f2fedbd0f21c37",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcFRTWkFMemZJdTg2Z1lDMW8wTXdXV0ZiZmEzTnlZc0U5UjNaM2xnWnpFUkFYbm1YWnF0NUcyZERaUGNPeEQ3RHh5T3NkVy1uNGJ3ZUt4VUhGcXc4NjM0UEVVUHAwNjNzMTZJVDFJWENaLVVJUUUtQmZuWGU1SnowZV9LMkt3dUkxWXdyNHlnWkFIeV9lRFpiRk9lakJDeGtTVzlXTTZiSlRVRFg3ZU5neG8yM2lLci02Vi14a2stMnBkek1HbnZv?oc=5",
+      "title": "FBI links extreme group to hospital bomb threat",
+      "summary": "The FBI reports that the extremist group '764' is linked to a bomb threat against a hospital in Pasadena, California.",
+      "original_title": "加州帕薩迪納醫院炸彈威脅 聯邦調查局指極端組織764涉案",
+      "original_language": "zh",
+      "source": "Singtaousa",
+      "published": "2026-08-08T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "United States",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Terrorist/extremist group linked to a bomb threat.",
+      "related_articles": []
+    },
+    {
+      "id": "bfe790ab1c61e730",
+      "incident_id": "inc-779ca6bd1472aec1",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUHVEWUZLc0V4eE0wOUw5VUM3eFc2YWpLa1dnbUdOb1hvWGQwQzZnaXA1Rnh4MjYwY1JPVGZfSmJkQTY4ZjdvT2N5ZWo3TDVZTW9rUmg3TU95R2pNRW10ZnZaOUFyT2N3YlNNNF96Ri05V1VlWGEtUFpZZ1lPTDdMdkREa1dGVk1JSXh6ZF9iNWtfTDhhNVRMbnJQdnJZeFUwSmpMUk1tS0tPN0RENFExTWp3SFlrcWdyZW54UlVoRmZKdFU5bXREUGtqcWpLRzNGSS1lWDJTeE9oWUNnMGVFdmdwSXUwcXhpOWhYeXIxZWhpVVlZ?oc=5",
+      "title": "Operation in Periférico opens new investigations into Mara Salvatrucha",
+      "summary": "Security operation in Periférico leads to new investigative leads regarding the Mara Salvatrucha criminal group.",
+      "original_title": "Operativo en el Periférico abre nuevas pesquisas sobre la Mara Salvatrucha y la masacre de Boca del Monte",
+      "original_language": "es",
+      "source": "Prensa Libre",
+      "published": "2026-08-08T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "MS-13",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Guatemala",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Operational report of a security raid/operation.",
       "related_articles": []
     }
   ]
