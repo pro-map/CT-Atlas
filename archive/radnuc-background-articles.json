@@ -3,8 +3,628 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-05T15:28:28.726890+00:00",
+ "updated_at": "2026-12-06T09:28:32.316075+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-5a111a4d2796b872",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGNqTEtRYzV3cGJmckVVMXdYUzcza2duMTZsYnF1V0ptSmMyZzBuWkxSVnFPVWRwVW9rQmhIT2JyeVNVOUNXZVZvSlpFb3JHSU1jb0V5dTNKeTlxbFVNUGJ6Ullxd0E2R0FmUXV5Tk5HREFmZF9zNmtSV3U4V1RYQk5zZThXaUlkOU5CcHQtZkhTRDRMN0VvbTFhczdtbzBQdGE3enB0aDM?oc=5",
+   "title": "Public invited to comment on proposed 5,200MW nuclear programme",
+   "summary": "The public has been invited to provide comments regarding a proposed 5,200MW nuclear power generation programme. This consultation process is part of the formal regulatory review of the project.",
+   "original_title": "Public invited to comment on proposed 5 200MW nuclear programme",
+   "original_language": "en",
+   "source": "themercury.co.za",
+   "published": "2026-12-06T09:06:55+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate regulatory public consultation process for a civilian nuclear project."
+  },
+  {
+   "id": "radnuc-background-1e26251e56a90cde",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1J0SU0xaVdMTmRScnpJcTNDRkNYVERwZHRkNDlCT0d4eVRyU1dXUF8yakp2UVBzVWVKMl94b0ZmQkxKRkM4amZXWmhKOFFIMHF3MW1vMlI1V3NmNGI5NWlqYXMyQ0E5bk1nNzhlZDJDMnRiOEFKaUNoemIzb3c4c3d3ZTBYc1hvRWdseFR3WUlGamVPd1dXMFRpeGQ?oc=5",
+   "title": "Will Turkey produce its own Sun? The 2035 roadmap has been announced",
+   "summary": "Turkey has released a 2035 roadmap potentially involving nuclear fusion technology development. This report relates to advancements in civilian fusion energy research.",
+   "original_title": "Türkiye kendi Güneşini mi üretecek? 2035 yol haritası açıklandı",
+   "original_language": "tr",
+   "source": "Haber Sunum",
+   "published": "2026-12-06T08:25:11+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant to fusion energy development."
+  },
+  {
+   "id": "radnuc-background-731a74e4db882a0a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFR5QzYtSVNmNVF1NE1QWXRxZHBVeUJPUVI2enM0SEE4OF9GMlNuaHVQQUtMZWFCaEJGaVpLTWtaandFdkZmejY5T2RsU0pCd0RYQlVlMUhGdjBsNG1zNTU5Ykx6bTFpMk5iTHVxVndocWRXaWJIeFBIamtZMGdEc2tEeXdXdG9lMWI5VUE0ZEVfZklseENHcFhlaU5qQnVyYUxwaFdwN2FaVkk?oc=5",
+   "title": "Glasgow scientists make breakthrough at nuclear site sealed off for 50 years",
+   "summary": "Scientists in Glasgow have reported a technological breakthrough at a decommissioned nuclear site that has been inaccessible for 50 years. This development relates to ongoing site assessment or remediation efforts.",
+   "original_title": "Glasgow scientists make breakthrough at nuclear site sealed off for 50 years",
+   "original_language": "en",
+   "source": "Glasgow Times",
+   "published": "2026-12-06T06:00:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report focuses on a scientific development at a civilian nuclear site."
+  },
+  {
+   "id": "radnuc-background-add1f303a649f0bd",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeFFVQ3ZJUlg4SUl2RUNjTkVLb29CbnJSZlNTb3BnOXZCaXQ0NW1iVEdsbnNWbGtUZzJjb0JCMWdNRUdBX3BBR0h5UE40dnBGVnVqMXBEMEtxYXBvMTRtM1RJZjZEX0NZRzQtbHJlanBJcWtZSk12aW9QZWZWYWo5YUg1VzllVVM2RHBSOXM0MGtLWlYxV05ZSTVnTVNPUQ?oc=5",
+   "title": "Lang Son tests its capacity for coordinating responses to radiation and nuclear incidents.",
+   "summary": "The Lang Son province in Vietnam is conducting tests to evaluate its coordination capacity for responding to radiological and nuclear events. This initiative aims to strengthen regional emergency preparedness.",
+   "original_title": "Lang Son, radyasyon ve nükleer olaylara verilen yanıtların koordinasyonu konusundaki kapasitesini test ediyor.",
+   "original_language": "tr",
+   "source": "Vietnam.vn",
+   "published": "2026-12-06T05:48:53+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a radiological emergency exercise."
+  },
+  {
+   "id": "radnuc-background-80d2d58e7d98176f",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcTQyT3JhMEZtazlPZlgyNTJwNHhtNzRWM0x6VnFrNEo5VkgtSHpRcFZYdnNtQ1JxV1JJSTVWZjVrRS03M2NUdlNPZTVEZ0ZQZG14NWNJUVM2OUgzanQtempRell0Ynl1TUxPQ3VpOW82Q21IcExGejRpam5RX2VQaEQzWVJaRnoyMDJvUnZoUUFVQ2JqaEp5LUN3ZW04Zw?oc=5",
+   "title": "Lang Son tests its ability to coordinate response to radiation and nuclear incidents.",
+   "summary": "Lang Son conducted a training exercise to coordinate responses to potential radiation and nuclear incidents. This drill aimed to improve the province's preparedness for handling such emergencies.",
+   "original_title": "Lang Son menguji kemampuannya dalam mengoordinasikan respons terhadap insiden radiasi dan nuklir.",
+   "original_language": "id",
+   "source": "Vietnam.vn",
+   "published": "2026-12-06T05:14:44+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a radiological/nuclear emergency response exercise."
+  },
+  {
+   "id": "radnuc-background-ec5ae8ff82d3140e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYUNCTVFnZk0xT0F1TUlEMU1yc2FpbzdpQXFSd055TE1zUEhXZ29LVWduNGFHSWZMMlFxVzNWVjhEbE5SXzZTMVltUGFtb29ocG43RU16UlJyS0lPdDJnSlBhVzBVWlJhWWlyUDZfWGpybzhOZ3FKWTNrUFVtTG1JTVhTM1QyZS1WRHlHQV9DaTJWYm80NHZfYXhGYUZ6WF82d1hYYtIBqgFBVV95cUxNUlQxMnF1MnFCUjFoQUdmSnNFSlNEUG5Vc3ZfRjBBUVJobzNUTF9EZThQVVRUX3pxX0xaNVF4Y1VCVGVoTXROQmJtVjhmaWpycXlUYl9NcDlyS09Mc3lMWkxVcENPckdrc0Q4dFQzSi1EM0V4V203MDJrdFdGaTJGOTV0ZzBIMU5nX3cyMDRhLXBONTFSODRJTUVvOGZCVjBWOG1uLTJfNDJNUQ?oc=5",
+   "title": "New Mexico Issues Ultimatum to US Government regarding 2,600 Radioactive Waste Items from Los Alamos",
+   "summary": "New Mexico authorities have challenged the US government regarding the management and disposal of 2,600 units of radioactive waste originating from the Los Alamos facility. The dispute concerns the long-term handling and regulatory oversight of this nuclear waste material.",
+   "original_title": "New Mexico Ultimatum Pemerintah AS soal 2.600 Limbah Radioaktif Los Alamos »",
+   "original_language": "id",
+   "source": "dialeksis.com",
+   "published": "2026-12-06T04:30:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Discusses civilian nuclear waste management and regulatory oversight."
+  },
+  {
+   "id": "radnuc-background-ec68242acf0c3bfe",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMingZBVV95cUxOT2R0VnNIejVuRGltNjkzRE9PcW0zQ3FDSHVtWXY5SF9rbGVGMFprWVo3OW9NZmVoQ3BHTVdyZk1qS01GcU0zTGI3M25Eb19jUlExaVk2WmktRzI3aW5NanVURVFGRDItY3FSOGVuOWQwdGlZTE9VaERwOGlXUnp3UDE0UWJDN3IwNVJYSUdCNllObzFNSndPX0p2N2RrNWIySkN3NEJtNzZPTUM1LUZuZlRMQnk4aTNTS1h2VTRkNDBxSkJmci00ODVWZnFrRWRxOUl1V0cwYy1zZm0xZEFsTEpRMDU0SF9QZjdhNWtKV0FRcEdSZk9tc2t4Z0NYcDRGLWlFejZlV2gzRnZma0tqZ1Z3SHZQdHFFRFFBb0IxV3N1YlNoV2NEVTFoN253SFRwdV9Ta0xYN0FNRTJDSHNFX05EY1loUzQ1V0xWcERMNEFUYnJxQWNZRVRHdDhwLVJhWUFab1NfMnVKcjBrck95VllYdVQtYVZUU0NqbUhLVW9VeGNSejJ5V2tGSmxHZkNySVo2bDBBbXNNMFVLTkNXVFZJY0h0aHFOeGpQWXpJRW0zNnpjSURMelRrN1RuRE5rVUFkTmcyVzRVbWhIODQ4MWpsRFY2TV95NXVfTEJRcS1ZU0w1US1Ld0xsMzdBWjZ4Wk9kdkRXeGdBdC1ZSTNLbFhNNWRvYUtENDdXSEU4akU2aF83NzI4WFhvcFVLb1NhWi1fM21fM1dsc3NOclVIUk9PZ0FMMlBPWGpYaFZWQ0pNMV9yTEtsNER0eThYOWhNVGFGeHpObGpHMlRtR3NONmRLNXpDc21HeW1TSHhlRnVJdU92allsUjgyV3VBSUFYZlJYMG5RSV9NT1puMklvTUl3WEY3Z0xQZlNOUnNKQjhNLWlNOU1tX1N6Wk9Hai1hekxGdmVXcDBRYUI1MUIwb1U4bV9md1hPX1JiTGlVWElYb1ZSOHRHaFRrd18tZ2hJZmxkbkNqUXV0OUQtOU5TVi1tQTJZbVlpWGxhZ3lqOWZ6cFFpSGRVRDlhVXZZNU5QMlhvekRUbkY2WXI0QlHSAZ4GQVVfeXFMTXF6UjBBM2dad3h1aUNsR2tVNHlibE0xRFpTNk9LbzB5bzdwMWNHQ0tRNll0SjdZLV96VzNqVEhXaS1xUElNSFEwYWpsdnpBMWRkWWpUMHRZQjhkYXEwMWp5R1MwZkg4UjNEY1ZaZklJblhMWGl4Y1FsU010dEZfRUVVLVM5RHBBRVdXVHFLZURKbXFkREN6Skp5Sm9BYTJ3TGN1WGk2Y3hZOVFDWUNmSTlwQzlucDJxbkJJblN3elVwODBFaEdQMmRxV0VSVG1zWUZYYWJUblRGQ0xfMHFyZkhndTIxbUpBcGtZdHlQeWFRYXhTUFVRcGZ3MDBFc0xrY29XWmJ6MTg5VkNBMmFId2c3ZXpfalZOSl9uemhnMWRfWXJFU01GOVc5ckxteHlaeFM0d2tMVnptYTBpMklMS294U3FucmxkVzZ4alJUbmVLQmdSVk1zUHRwVmZ3eUxDY1E0TzRDdk5TNUxtTGZTWmJaeFd4Y3ZnZGFHaEJoSjl3SERFWnpzNG1Nb0U2ME84RHdnX2xKX3pQbWkxWmloX0JaMEFycXgzZGI1LXU1WTkzYV9JcWxRUlM3RFhUN2kweXY3NVZtdGpEUDRlQzhPNVdVYVBkVzdDWnQ4R01kS3BVX21WZmF2dFVQMzdpUi1RLTNLWXZjempQcVczRXdqWUhPZkhmUUV4dFZKMC00a1NtX0pQZkp6WHpJeTh2bVVtRHB6TGhtSkdOWGNHQ1A5eGFQX2E3b040c1Q2Q05INi1RaWZPU0ZIUHV5UER3dzl1M3g1NENnMW5GSndZNDZLMDVrTHhxUHBWNVhCbmdlWTRkaTlhaVhDRjVTandpSEZQYmpGRWcwd1hEMFRwT3ZiYkViS0xBTk5jcGhnUUNSSnI0UmZRNmc2dnRQdEdwMWswcHpkLXdHM0JvNnhvbGFtbDJMbDU2eHVpYzlaVnZtTmIyU0VidmlXM3h5SEtmdWxhQ1BQa3NJUEdvRzdlZHMxUEpfNEh6WjJKdDlrZzlPaUJrRTFrUm5hcXpXQ3ozVWMwOXR1azJXenl4ZFEyVHFB?oc=5",
+   "title": "Global Atomic Quiz held in Dhaka with students from seven universities",
+   "summary": "A Global Atomic Quiz event was hosted in Dhaka involving students from seven different universities. The competition focuses on promoting education and awareness regarding nuclear science.",
+   "original_title": "সাত বিশ্ববিদ্যালয়ের শিক্ষার্থীদের নিয়ে ঢাকায় গ্লোবাল অ্যাটমিক কুইজ",
+   "original_language": "bn",
+   "source": "Newszonebd",
+   "published": "2026-12-06T04:15:40+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Accepted: Educational/outreach event related to nuclear science."
+  },
+  {
+   "id": "radnuc-background-bad19651018221a8",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb25oRUNIX3c3Z0tIa241WE9qc2hLV2hDRDJjVzZfbEU3bHFyam0wMFBwdE92LVU2VkpjQTIzd2RqQ2QxUE11Zk9tQXR0U0puaEc1MEl4VUxoNUZQcm5pR1BNXzROSUhGdmJIQ2VuWkRVQ1dUR0hVRlphNjlxMHB2V0kzb1FnMkdSdXVfcE90OVBFVFc1TzRmVTcwUGNQTFpHYVlLWjJERTlUdk9HMFA3MmdFeDRQa05lRzctQUlzaHZGbUxxZW5BZTRR?oc=5",
+   "title": "The New Investment Route of the World's Wealthiest: Immortality, Artificial Intelligence and Fusion Energy",
+   "summary": "This report highlights increased private investment interest in fusion energy technologies. It reflects a broader trend of technological development in the fusion sector.",
+   "original_title": "Dünyanın En Zenginlerinin Yeni Yatırım Rotası: Ölümsüzlük, Yapay Zekâ ve Füzyon Enerjisi",
+   "original_language": "tr",
+   "source": "Seydişehir Haber",
+   "published": "2026-12-06T02:13:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant to fusion energy development."
+  },
+  {
+   "id": "radnuc-background-4535b743fe556de2",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TR0ZGci1fX0dVRXhubTNEVUwteF9pckRVWlpaNFdqSjAtMUQwNXhvTnFHcTJyaHhsUFRiNmpIM3ZtODBpSGRwbHJSOHV1dGRIdGFMM0RmM1NSNGVUMTJ4SG1zd1hONWM0RWtTYmtCdUotOWdCMXBjRmRWSQ?oc=5",
+   "title": "Experience in operating nuclear power plants from Belarus",
+   "summary": "The article reports on the exchange of experience regarding the operation of civilian nuclear power facilities. It highlights knowledge sharing between stakeholders in the nuclear power sector.",
+   "original_title": "বেলারুশ থেকে পারমাণবিক বিদ্যুৎ কেন্দ্র পরিচালনার অভিজ্ঞতা",
+   "original_language": "bn",
+   "source": "Vietnam.vn",
+   "published": "2026-12-06T02:04:19+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Accepted: Civilian nuclear power operations and knowledge exchange."
+  },
+  {
+   "id": "radnuc-background-51e0ee5ff6193cf8",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fUHNucS1jY09ldk05UnE4a3lHeV9OWDJvOURIQW1ZZXFxd012cEtQQUtfV3A3c0xsbTJFQVVlNW1PbWRPMWRsZ1E4dl9INk9JdEY1QVJjaXcxcmNGVGVod0xrbDZXQUpEMERhSVhpc0lXSTdWYnQwekVzdw?oc=5",
+   "title": "Nuclear power plant operation experience from Belarus.",
+   "summary": "Belarus is sharing its operational experience regarding nuclear power plants. This is relevant to the development and safety management of civilian nuclear power infrastructure.",
+   "original_title": "Belarus'tan nükleer enerji santrali işletme deneyimi.",
+   "original_language": "tr",
+   "source": "Vietnam.vn",
+   "published": "2026-12-06T01:52:12+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This relates to civilian nuclear industry operations."
+  },
+  {
+   "id": "radnuc-background-5256925bace82091",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5OFVYQnN0WmlmUGR5eXB6TW9KV2dEdHZmc25TVEtvZXJxNTliOHFtRUVVT3BLZzBocmdfSHVSUE1sWFhSRVNxNEQ5NVZWb2lFRFYzZ2RROEc?oc=5",
+   "title": "US Energy Permitting Reform: Trump Signs New Law Aiming to Match China's Nuclear and Refining Expansion Pace",
+   "summary": "The US government has signed new legislation to reform energy permitting processes. The initiative aims to accelerate the development of nuclear power and oil refining projects to increase energy capacity.",
+   "original_title": "美國能源審批大改革 川普簽署新法盼追上中國核電與煉油擴張步伐",
+   "original_language": "zh-Hant",
+   "source": "梅花新聞網",
+   "published": "2026-12-05T23:30:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report pertains to national-level regulatory reforms directly impacting the nuclear energy industry."
+  },
+  {
+   "id": "radnuc-background-d93b7306825b2c2b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS1djZWd6RkpNNGZULUg3M1NUWXkxNU5TbkczMVVJNl9rdHlrckJ0Qk5UQVhnN3l5bmVadXlhNkdtZ1ItTXBzZURfaDAtaVdmbUlOVXJyQ2pJdXc0Y1o2YktmSGNULUVId1JXVjcybDVTU01vWXdzQ3ZZUXdiYzdGUjRBYlFWWnYyLUdOWGRQLXgtZWhaU1dWMlln?oc=5",
+   "title": "Lang Son will conduct a provincial-level training exercise for responding to radiological and nuclear incidents in 2026.",
+   "summary": "Lang Son province has announced plans to conduct a provincial-level training exercise in 2026 focused on radiological and nuclear incident response. This training is part of the regional effort to ensure preparedness against potential radiation hazards.",
+   "original_title": "لانغ سون ستجري تدريباً على مستوى المقاطعة للاستجابة للحوادث الإشعاعية والنووية في عام 2026.",
+   "original_language": "ar",
+   "source": "Vietnam.vn",
+   "published": "2026-12-05T23:24:02+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report announces a scheduled emergency preparedness exercise for nuclear and radiological incidents, fitting the emergency_exercises topic."
+  },
+  {
+   "id": "radnuc-background-a3eec9841d2157b5",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByTmhzQzhsWTUtSmFwRVh5em5OeXZheE5zMVR2VmFldkFTZjNweHk0aXhEUnBzQVJfRFhPZWhTODVoa3duVjVyYUw3ZXZsTHlkWlFz?oc=5",
+   "title": "Latest diagnostic and therapeutic nuclear medicine technologies discussed at Jeddah conference.",
+   "summary": "A medical conference in Jeddah featured discussions on the latest technological advancements in diagnostic and therapeutic nuclear medicine. Experts gathered to evaluate current practices and improvements in the field.",
+   "original_title": "أحدث تقنيات الطب النووي التشخيصي والعلاجي بمؤتمر جدة",
+   "original_language": "ar",
+   "source": "شبكة تواصل الإخبارية",
+   "published": "2026-12-05T23:05:01+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report covers a professional conference regarding nuclear medicine safety and technology, categorized under safety_security_meetings."
+  },
+  {
+   "id": "radnuc-background-bfe1662ed2e84e77",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMi1nVzJmMnIxSjMyZU1TNERMRGZyVmx0aUMwbVNHU1lEdXdXQUhlbFRQckE2RGZvUHpqVFBwSk5nSGx0cHZtai1QYkxldnVCcTJOclpSVEhnVjVxSmNJcGV2MG5fTGE5ZUpRYVdIU1RReTViSXc3TnQ2YjdJYldtR21lTml5UQ?oc=5",
+   "title": "Executive Yuan Signals Flexibility: Nuclear Plants II and III and SMRs Included as Energy Options",
+   "summary": "Taiwan's Executive Yuan has indicated that extending the operation of existing nuclear power plants and the adoption of Small Modular Reactors (SMRs) are under consideration for the nation's energy policy. This marks a shift in the status of these assets within the country's energy strategy.",
+   "original_title": "政院鬆口 核二核三、SMR皆列能源選項",
+   "original_language": "zh-Hant",
+   "source": "中國時報- 翻爆",
+   "published": "2026-12-05T22:56:48+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update covers national energy policy decisions regarding the potential continued use and deployment of nuclear power facilities."
+  },
+  {
+   "id": "radnuc-background-549373e462241525",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
+   "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+   "summary": "Researchers have announced a progress milestone in nuclear fusion technology research. This advancement contributes to the ongoing development of fusion energy as a viable power source.",
+   "original_title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+   "original_language": "en",
+   "source": "Science Daily",
+   "published": "2026-12-05T21:30:41+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report captures a significant technological development in the civilian nuclear sector."
+  },
+  {
+   "id": "radnuc-background-5131d082095650ef",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1Z3FVMGNUTDkwNTBNbTBGSGxSMUtZc0dhZUlXT1pwakl3MkljUnE1Sy1STHNBTmtOMWJXeDVuWVU5b2p6SW85eF90bF9SYWZBbmc?oc=5",
+   "title": "Jeddah gathers global experts to review the latest diagnostic and therapeutic nuclear medicine technologies.",
+   "summary": "International experts met in Jeddah to review advancements in nuclear medicine diagnostics and therapeutic applications. The event focused on technological progress and clinical safety within the field.",
+   "original_title": "جدة تجمع خبراء العالم لاستعراض أحدث تقنيات الطب النووي التشخيصي والعلاجي",
+   "original_language": "ar",
+   "source": "عكاظ",
+   "published": "2026-12-05T21:09:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This conference update covers professional safety and technological discussions in the nuclear sector, fitting the safety_security_meetings topic."
+  },
+  {
+   "id": "radnuc-background-c9b8b5b325611f3c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYjJTa3h2Um11b2hlSUpzT3BvcThWelJ4S2xrWWdRMEV0d2pxUUlZaXBFckRHdHE0RmdYV19WeEFKaFltTjFKYzVBamh2VW1oMzNtb1lKRW95RUdsYVRzYTNTeml5SXZlOU1seXl5a2ZhWUJ0QV9kZTk4RGFIVElrOXMtZFhOTTFwaVRHZGJfbmNEVkQwRVVUazlwVy1sQlM2ZklUN0dqdXo?oc=5",
+   "title": "Belgian nuclear: 850 million euros in limbo for the budget",
+   "summary": "The Belgian government is currently managing budget allocations of 850 million euros related to its nuclear energy sector. The funding is currently under negotiation as part of national budgetary processes.",
+   "original_title": "Nucléaire belge : 850 millions d'euros en suspens pour le budget",
+   "original_language": "fr",
+   "source": "Dosya Haber",
+   "published": "2026-12-05T18:44:25+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This falls under national regulation and policy-making regarding the civilian nuclear industry's financial and operational framework."
+  },
+  {
+   "id": "radnuc-background-06255f4fb0dbd35d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ3pjcmlHcTgxaEVjakdnY1hKelRyaUl5T2NGMlRKTWpUVlhUeU1tcHZFbDdVQW14VG0wRURhQTVmYTl6Z2NsV3BrZ2NUaV9LSFZSTlhLaFJuRVJLbVhBYWYwZmU5cEJQQk5YU01FbzBmazM0cGxGZWFiZTkxU2RUXzVMZ2pnTXJHR1lmYVhGcVJtbFk4aFZhQ216WnhrekxueXNaMHBuMEZYa2wzbmNiMks5ODU5SkJxT1FKSUlVN1YyT0dGSzl3aFNYNWNLd2UyMWc?oc=5",
+   "title": "Oklo (NYSE: OKLO) Touts Up To 90% Nuclear Waste Disposal Cost Reduction As Shares Plunge 13%",
+   "summary": "Oklo has announced a technological development aimed at reducing nuclear waste disposal costs by up to 90 percent. This advancement pertains to the management of spent fuel and waste within the civilian nuclear industry.",
+   "original_title": "Oklo (NYSE: OKLO) Touts Up To 90% Nuclear Waste Disposal Cost Reduction As Shares Plunge 13%",
+   "original_language": "en",
+   "source": "Foreign Policy Journal",
+   "published": "2026-12-05T18:15:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report highlights a technological advancement in nuclear waste management."
+  },
+  {
+   "id": "radnuc-background-69da16f8e27c82ba",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5TdzNGNlNCdFRtMnk3dWtwUEdCX3ZPUTN6eExPeXFrRkRpaTlrY2NReVB6YkNueVNibktSM0pPNkp0d0Zh?oc=5",
+   "title": "Jeddah conference examines the safety of discharging patients after radioisotope treatment.",
+   "summary": "A conference in Jeddah addressed safety protocols for discharging patients who have undergone radioisotope therapy. Discussions focused on ensuring regulatory compliance and radiation safety during patient transitions.",
+   "original_title": "مؤتمر جدة يبحث سلامة خروج المرضى بعد العلاج بالنظائر المشعة",
+   "original_language": "ar",
+   "source": "https://capsulah.com/",
+   "published": "2026-12-05T17:41:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report covers professional safety discussions regarding medical radioisotopes, falling under the safety_security_meetings topic."
+  },
+  {
+   "id": "radnuc-background-a183294934d291f0",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUWR5eF9wX0pVQi1NaDA0bUpmLTF0dWx1X0pRZFhWNTNoY2lMMDF0eDR2QXJ6VDNYcWdmZzJpOWRRb2JJM0xqUjFzaVhTUUVBS2pDYWRBZEx2Q1dPNjNsUXpHc3BPbFQ5Wlk1b0lIODlES25NTXNCM3QzMzRxRjYwTVFR?oc=5",
+   "title": "Lang Son conducts a radiation and nuclear response exercise.",
+   "summary": "Lang Son is conducting a planned exercise to practice emergency response protocols for radiation and nuclear incidents. The event focuses on preparedness and inter-agency coordination.",
+   "original_title": "לאנג סון עורך תרגיל תגובה לאירועי קרינה וגרעין.",
+   "original_language": "he",
+   "source": "Vietnam.vn",
+   "published": "2026-12-05T15:33:28+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a report on a nuclear/radiological emergency preparedness exercise."
+  },
   {
    "id": "radnuc-background-e160e9aa51a535c6",
    "kind": "radnuc_background",
@@ -35,6 +655,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: The report documents a technical development in nuclear waste management."
+  },
+  {
+   "id": "radnuc-background-aed403972886857c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3ZlU3VpWkVoc244TDV0a0ZGNVp3NzNjY1hobTVCNWhQTnp1RTAxYkhfUHVDNmVnM1RicW4tcHZlN0JxZ3dVYWxNMV9UMzVXX1dtVzEwRW5oUjIyV1BCbldDMmJVc1RVM1JnbjRMRWxqdXlFTmtxUVlqRG5NNlBnNUFzR3VMRHVEdXFwZUx6VTlXeHQtRFFkRnZR?oc=5",
+   "title": "Nuclear fusion, the EU strategy looks to 2034",
+   "summary": "The European Union is developing a strategic roadmap for nuclear fusion technology with a target milestone in 2034. This initiative outlines the EU's long-term planning for fusion research and future energy production.",
+   "original_title": "Fusione nucleare, la strategia UE guarda al 2034",
+   "original_language": "it",
+   "source": "Elettronauti",
+   "published": "2026-12-05T15:00:11+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report discusses the strategic development of civilian nuclear fusion energy."
   },
   {
    "id": "radnuc-background-cff00dbd4c96555d",
@@ -130,6 +781,68 @@
    "ai_relevance_reason": "RadNuc background only: Reflects international regulatory and safety cooperation."
   },
   {
+   "id": "radnuc-background-0647634f5acc64b5",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSXlqQV9hU1I4YkFWd1NYN19rMFk3T0NaWXhfWWdFN2lRaXRqbGJBOU50WGwtN0liV01sREs0Q2VReFJaUzlhNUtKWUFtT3paeVRKQzF0YmYyTWZuQUpfblhjM3dpRV96eTUzbG1tWVBQNTE2MHZDQXZiNFVDYUV0dXdVbkU?oc=5",
+   "title": "How Canadian Scientists Used Electrochemistry to Boost Nuclear Fusion Rates by 15% in a Benchtop Reactor",
+   "summary": "Canadian scientists successfully increased nuclear fusion rates by 15 percent using electrochemical methods in a benchtop reactor. The study provides new data on fusion efficiency at the laboratory scale.",
+   "original_title": "How Canadian Scientists Used Electrochemistry to Boost Nuclear Fusion Rates by 15% in a Benchtop Reactor",
+   "original_language": "en",
+   "source": "Engineerine",
+   "published": "2026-12-05T12:08:20+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report highlights a specific technological advancement in nuclear fusion research."
+  },
+  {
+   "id": "radnuc-background-8ac7f6b06722eb7b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMk95blZYN2g0WHVKaVlrc2tTSlI0UjB3NVBsMDJQN2VqN09GUzJxb2pVc3BBakx5b1FTVm80bkxPTG1OZHI5bEhEazcwNm84MFdPMlRtRVp3c0R3a2FaSEd4YTczaFNXX2NVNXpMalR2LXBGZDhveTg3Vk5wWkg4R0xIV0tEdF94MWdYU2wtT09Ca1lBb1BqV2F4T0M?oc=5",
+   "title": "Lang Son is conducting an exercise to respond to radiation incidents that may occur during the transport of radioactive sources.",
+   "summary": "Lang Son province is holding an emergency response drill focusing on accidents involving the transport of radioactive materials. The exercise evaluates preparedness for handling potential radiological exposure during transit.",
+   "original_title": "Lang Son, radyoaktif kaynakların taşınması sırasında meydana gelebilecek radyasyon olaylarına müdahale etmek için tatbikat yapıyor.",
+   "original_language": "tr",
+   "source": "Vietnam.vn",
+   "published": "2026-12-05T12:03:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a radiological emergency exercise."
+  },
+  {
    "id": "radnuc-background-80f4f2c25c1ff421",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -223,37 +936,6 @@
    "ai_relevance_reason": "RadNuc background only: Accepted as it relates to the supply chain and construction/commissioning phase of a civilian nuclear power facility."
   },
   {
-   "id": "radnuc-background-8100a88ddcaa4c3d",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORDZCcVRnbEl4emxVaThOVWdGOGhlOUJ3MnQyMTl6RDFvaGpWeFJiNUN6Q04ybjRZenJiU1NNY0ZHZmlJdHcwaTNwNkFTWWJCMlB5R3F0cEF0RWtrSnk3N0ljT0hNUDV4MkIzV21SeU9CT1BHSXNDWXVrUkpWeUFrMy1IdHd5Z0U?oc=5",
-   "title": "Simulation exercise for radiation and nuclear incident response in Lang Son.",
-   "summary": "Lang Son province held a simulation exercise to practice emergency response protocols for radiation and nuclear incidents. The drill evaluates inter-agency cooperation in managing potential radiological scenarios.",
-   "original_title": "Latihan simulasi penanggulangan insiden radiasi dan nuklir di Lang Son.",
-   "original_language": "id",
-   "source": "Vietnam.vn",
-   "published": "2026-12-05T09:47:19+00:00",
-   "collected_at": "2026-12-05T15:28:28.726890+00:00",
-   "background_topics": [
-    "emergency_exercises"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This covers a radiation/nuclear emergency preparedness exercise."
-  },
-  {
    "id": "radnuc-background-e943fc99d264eae0",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -283,6 +965,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report addresses international discussions on nuclear facility security regarding AI integration."
+  },
+  {
+   "id": "radnuc-background-df73b5a2736e5e7a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmtvdHpKdEo3QnprWGEyRThObXBxZ2p1a1RFYzh1b2o5TWNCYjhSaXlPeGdEOHo5SDVfRUl1TVE2NVZkTXZnUUI5YXk4Z3dQS1l6TGpqQk5JSmE3VldwdmFaUzk4RmFVTDBhb0t5dzB4RUM4NFhTbmlNd0hNaEtBemJDb0tfMEJnS2FEemduT25DMl95NmNIWXlQZ2oxcDZnTjRHMUNkdlRoclBFMHBrY2VLY1Z0WWhMTUE?oc=5",
+   "title": "Malaysia, Singapore exchange nuclear safety pact as both weigh nuclear power options",
+   "summary": "Malaysia and Singapore have signed a bilateral nuclear safety agreement as both nations explore potential nuclear power projects. The pact establishes a framework for regional safety coordination and cooperation.",
+   "original_title": "Malaysia, Singapore exchange nuclear safety pact as both weigh nuclear power options",
+   "original_language": "en",
+   "source": "AsiaOne.com",
+   "published": "2026-12-05T09:39:37+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report details a regulatory and policy development regarding nuclear safety and potential industry adoption."
   },
   {
    "id": "radnuc-background-c1b34608fadcc7c1",
@@ -407,6 +1120,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This is a dated scientific advance in fusion technology."
+  },
+  {
+   "id": "radnuc-background-f0488b93c3d6527c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeG9HbWZfMEk5dW41UkxTYVBOemNneVg3Q1RnY1VOOTZicC1IeURnMk9HeHRjOHNLWWNhQmM5VUtFeDhnUVpkOHNmM2RzV21WNGhIc2V0Z19RUndIdkR0RWVkVTVvSmRKeXFiUFFiTVhRRUpkdl9qNnV1MzkzeDNXYmRYQWs0TnF1MHlrTmxNN0RzM2VTWUd1UjRBMzVpOVRZQkhwV2tDUDBlajRNSHRsYk9B?oc=5",
+   "title": "Proxima Fusion 3D-prints the first radial plate of its stellarator",
+   "summary": "Proxima Fusion has successfully used 3D printing to produce a radial plate for its stellarator fusion device. This manufacturing development supports the design and construction of future fusion hardware.",
+   "original_title": "Proxima Fusion 3D-prints the first radial plate of its stellarator",
+   "original_language": "en",
+   "source": "Foro3D",
+   "published": "2026-12-05T07:17:17+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report highlights the application of advanced manufacturing technology in the civilian nuclear fusion industry."
   },
   {
    "id": "radnuc-background-d65414090f7d6f9b",
@@ -751,6 +1495,192 @@
    "ai_relevance_reason": "RadNuc background only: The report documents a significant policy development regarding the civilian nuclear fusion power industry."
   },
   {
+   "id": "radnuc-background-d7777a6357c3e6d3",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnUycE5qR3FlcmhId3FxZUx4OGRrSmJrdTY4X1pYWGliRVRCZjMxMXFsZ3BWcXZTam10STNPemJ2Qy1jY1NDdVBsQ1h2UVI0MXU4MEpoNEktbWEwT254d1ZkQjJEU3l2b0doWkJEMGNvN0Jndk5meFpxTDktZ1JmTGZCWkdCQVp4OVk1andMSHR0cEQ2NWFsOTdVTTc0U0w0eTg0?oc=5",
+   "title": "According to CCTV: Li Qiang Chairs State Council Executive Meeting, Approving Four Nuclear Power Projects Including Liaoning Zhuanghe Phase I",
+   "summary": "The Chinese State Council has officially approved four new nuclear power projects, including the Liaoning Zhuanghe Phase I project. This approval is part of ongoing national energy infrastructure development.",
+   "original_title": "據央視：李強主持召開國務院常務會議，決定覈准遼寧莊河一期工程等四個核電項目。",
+   "original_language": "zh-Hant",
+   "source": "富途牛牛",
+   "published": "2026-12-05T03:58:46+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This reports the formal regulatory approval of new civilian nuclear power plant construction projects."
+  },
+  {
+   "id": "radnuc-background-21ed643a32f17d87",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00eEJYWUVGNER5d1FoeUJ3Y3JfTnFhNFlrQVFFRG5HNmNHZGxWeFotV1NJcVlHV2U3QVp0Y3p1Q2FWSWNDTFQ2Zzl3eWtOYmo5Ync?oc=5",
+   "title": "UK Hartlepool small modular reactor project receives initial listing qualification",
+   "summary": "The Hartlepool small modular reactor (SMR) project in the United Kingdom has been granted initial eligibility for project development. This milestone marks progress in the domestic regulatory and site planning process for SMR deployment.",
+   "original_title": "英国哈特尔浦小型堆项目获首批入列资格",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-05T03:43:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Project qualification for new nuclear facility development falls under regulation_and_licensing."
+  },
+  {
+   "id": "radnuc-background-bcdbbb93391e1350",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pOVBwbUF5MHdTbzVZaHRRV0E1UEdCeFg1RXJXLWU4VFM4eGxjdVY3NmpBWTZmenZmNnFCMFEzd0daaUlKSEFjTmFERHJzVXAxZ0E?oc=5",
+   "title": "Newcleo joins EU Maritime Alliance to advance marine reactors and floating nuclear power",
+   "summary": "Newcleo has joined the EU Maritime Alliance to collaborate on the development of nuclear reactors for maritime applications and floating nuclear power plants. This partnership aims to integrate nuclear technology into clean shipping and marine energy solutions.",
+   "original_title": "Newcleo加入欧盟海事联盟推进船用堆与浮式核电",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-05T03:39:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Technological advancement in nuclear reactors for maritime and floating power applications fits science_and_technology."
+  },
+  {
+   "id": "radnuc-background-e975fad88a708ab0",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JMnlvbmVfSG80SHpDcV9IeGFXUWladkxVaVJWX2RRa1g3akh2RVhRQ3BKTWtxZW4tQXMzQVBrRzhxa1NRVXNzS3NCanVpSndlb2c?oc=5",
+   "title": "Ion temperature exceeds 100 million degrees! ENN Fusion's 'Xuanlong-50U' experiment achieves new significant progress",
+   "summary": "The ENN Fusion 'Xuanlong-50U' fusion experiment has reached an ion temperature milestone of 100 million degrees. This is a significant development in fusion technology research.",
+   "original_title": "离子温度突破1亿度！新奥聚变“玄龙-50U”实验再获重要进展",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-05T03:31:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The update concerns a specific scientific milestone in nuclear fusion energy research."
+  },
+  {
+   "id": "radnuc-background-c7a99096db55b16b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXcEJCQV9kaF83TlMyLV9VTzdMWGY2dUJtVXlmcnFUSElHakdUMHliQk0zVTZyQjB3bThVZXJNc0d4Q21vWkphaFlTajdFWkR2NXc?oc=5",
+   "title": "Finland's Posiva provides repository consulting to 19 countries",
+   "summary": "Posiva, the Finnish nuclear waste management company, is providing consulting services to 19 countries regarding deep geological disposal repository technology. This activity supports international knowledge exchange on long-term radioactive waste management.",
+   "original_title": "芬兰波西瓦向19国提供处置库咨询",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-05T03:29:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Consulting and technical support for nuclear waste disposal repositories fall under industry_supply_chain."
+  },
+  {
+   "id": "radnuc-background-815d5b8b794026ab",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sM05ZU3lHdzZpbFBhdmZXVXRuV19SNExndUZJSlpuMTctUlhnYnV1SFpEcGVMS0NuME1PdV9sT1hOZVZNQmVkOWtLZXdYcldLeVVzNGxQa0R2N3Z3QVNhdWUxVEp4T2FoQ3hVZ1BKRndhalJGY1JvVE5qVHc?oc=5",
+   "title": "3 days left! 2026 Shenzhen Nuclear Expo is about to open",
+   "summary": "The 2026 Shenzhen Nuclear Expo is scheduled to begin in three days. The event focuses on industry developments in the nuclear sector.",
+   "original_title": "还有3天！2026深圳核博会即将开幕",
+   "original_language": "zh",
+   "source": "新浪财经",
+   "published": "2026-12-05T03:23:49+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a dated notification for a nuclear industry safety and technology conference."
+  },
+  {
    "id": "radnuc-background-ebb6bf133349a37d",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -813,6 +1743,37 @@
    "ai_relevance_reason": "RadNuc background only: Retention: Represents an industry supply chain and development update for a civilian reactor technology."
   },
   {
+   "id": "radnuc-background-5d5272170e1db36e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc0QwV0FGQlRudmowa2t5bGNBM1FwTTZZdTRZRnZWWGlqazB0M1VrMkJfU0JrbFRMNVBWbERGdks4VllpZzZDXzVfTEY2NzNjdUs1ZjU4RE1qdFQ4aEtNTU8yN2l6S2R4WWoxTVB2LXFSaGNmVGYyR1FVNXY5ZWUxZFNQQXE3aWpjTHBDRzI5RUpvQzNwVlVmNURiUWJESHJkTm9vcnN0V1ZQelJrRG5tNU1BWXA4UzdRMy1BZG1aaw?oc=5",
+   "title": "Oklo Inc and Deep Isolation test nuclear waste canisters in Oklahoma",
+   "summary": "Oklo Inc and Deep Isolation conducted tests of nuclear waste disposal canisters at a site in Oklahoma. The collaboration aims to evaluate the containment technology for nuclear waste management.",
+   "original_title": "Oklo Inc dan Deep Isolation uji kanister limbah nuklir di Oklahoma",
+   "original_language": "id",
+   "source": "Investing.com Indonesia",
+   "published": "2026-12-05T02:13:13+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Documented industry development in nuclear waste management/supply chain."
+  },
+  {
    "id": "radnuc-background-cdf1f8c9fabc16e5",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -873,6 +1834,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report concerns the regulatory licensing of a civilian nuclear fuel cycle facility."
+  },
+  {
+   "id": "radnuc-background-f3e4f7a6a0ac3833",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdXlBdTRUcVRGT0Y0b2R3YzR0MEd3c3RRUDNBa2FCU0x3YTl6WFBoUEFJc1NGY2w2VTdmTC1fQUNjQ1F4bTQ5SF9zMmhNS1I1OWRsRHlLM1dvakppU3g4bEJBUFMtMWZHTmJpQ1hycFZHMlZJOFc0QnI4aDZPWkZaOXhJU3AzbVVnQUt1SHA2UUpGaV9LVVdpOXg3YmVBWW1wdkNZ?oc=5",
+   "title": "Nuclear campus proponents work to get Oklahomans OK with waste storage plan",
+   "summary": "Proponents are engaging with local communities in Oklahoma to gain support for a proposed nuclear waste storage site. The initiative seeks to address public concerns regarding the storage of radioactive materials.",
+   "original_title": "Nuclear campus proponents work to get Oklahomans OK with waste storage plan",
+   "original_language": "en",
+   "source": "Tulsa World",
+   "published": "2026-12-05T00:17:33+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "civilian_facility_protests"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report details ongoing local community engagement and opposition related to a potential nuclear facility."
   },
   {
    "id": "radnuc-background-f7bfcb95a2ee7619",
@@ -1000,7 +1992,7 @@
    "ai_relevance_reason": "RadNuc background only: This reports on the involvement of an industry player in the nuclear supply chain."
   },
   {
-   "id": "radnuc-background-da1ddaa00616f6a2",
+   "id": "radnuc-background-c76b9b154bc205ae",
    "kind": "radnuc_background",
    "archive_only": true,
    "background_reviewed": true,
@@ -1016,19 +2008,19 @@
    "parent_incident_id": null,
    "country": null,
    "region": null,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0ZMXzlwZF94aFdpWmc0blZjNl9pOTMyNGtncEZmTUIzX2tRSkh4UHFFUkJnS1hRem4wbzZtelp6WkxZcndhRy1UWU13ZS1FTndOV1Y2eFYzc3piNFM3OXlJVUNqMy16RW0xc01wUkpuRVF1SDVkY1lYMUdpVUliSXIwWU9BVW5mc0dXcDlpdlRrbHRGbFY5ZEExSEpobENENHB1Z0NJVjJVMlNQODNqckVnYS1SWFlTMmExUUZR?oc=5",
-   "title": "Oklo and Deep Isolation test nuclear waste capsule in Oklahoma",
-   "summary": "Oklo and Deep Isolation have conducted a test of a nuclear waste storage capsule in Oklahoma. The test is a development in civilian nuclear waste management technology.",
-   "original_title": "Oklo ve Deep Isolation, Oklahoma’da nükleer atık kapsülünü test etti",
-   "original_language": "tr",
-   "source": "Investing.com Türkiye",
-   "published": "2026-12-04T21:22:38+00:00",
-   "collected_at": "2026-12-05T09:28:30.710726+00:00",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWm1CMV9oQXpRb0dWSWxaNGpnVTVqcExObnVDaDlURWxQVEpwVG04YzBBMEllNm1FVkNrOTV5NU5tUjNHMnN3Y2NtLXhNaU1zNXM1SmE4UnhtRHRLTkk4aUI2Vmd3OTY1Ykxid0JQbzRGY2xNejlURFg2WEtFLUVrNHlIY21oNkhGNWpOSlpUT1EwRE1yeUp6bkJLcHkxSlRSZndtaUQwSXpxa0RYSlJtcU01czZwYXU3YUZ0MFNRV2V6eFQ0cWJpcWFJNm9WbURPQU5nV1VtRGZHZ1F0ZTBDLVMtTUI4T3ZiSFZ5dFB5NXNyOWEzbGdfQkpfYnpsYTdwVDFPd1BiRQ?oc=5",
+   "title": "Leaders from several East Tennessee counties oppose taking in nuclear waste as part of federal deal",
+   "summary": "Local leaders in East Tennessee have formally opposed plans to accept nuclear waste as part of a federal agreement. The opposition highlights regional concerns regarding the siting and management of radioactive materials.",
+   "original_title": "Leaders from several East Tennessee counties oppose taking in nuclear waste as part of federal deal",
+   "original_language": "en",
+   "source": "WBIR",
+   "published": "2026-12-04T22:29:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
    "background_topics": [
-    "industry_supply_chain"
+    "civilian_facility_protests"
    ],
    "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This report describes a technical development in nuclear waste management/supply chain logistics."
+   "ai_relevance_reason": "RadNuc background only: The report highlights regional community opposition to the potential siting of nuclear waste facilities."
   },
   {
    "id": "radnuc-background-52efee002d172873",
@@ -1060,37 +2052,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This covers industry infrastructure developments related to a potential nuclear campus site."
-  },
-  {
-   "id": "radnuc-background-82c3486680ee6c14",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MN0ItbU9sbGNpM2stYThpX2V2eDNfbHUtTGxwN2QxenNBYkg1eVR4QkRBNUNVQlZTU2RnSV9iby1GQkpNSUFCVmtzN041V0pEb09ac29RTFI3T2R4ZlNwMlg2WjlLeEhXanNJOHVvSQ?oc=5",
-   "title": "Oklo Inc and Deep Isolation tested a nuclear waste canister in Oklahoma.",
-   "summary": "Oklo Inc and Deep Isolation conducted a field test of a nuclear waste canister in Oklahoma. The test is part of developments in nuclear waste management and industry infrastructure.",
-   "original_title": "Oklo Inc और Deep Isolation ने ओक्लाहोमा में परमाणु अपशिष्ट कनस्तर का परीक्षण किया",
-   "original_language": "hi",
-   "source": "Investing.com भारत",
-   "published": "2026-12-04T21:05:00+00:00",
-   "collected_at": "2026-12-05T09:28:30.710726+00:00",
-   "background_topics": [
-    "industry_supply_chain"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: Covers civilian nuclear waste management industry developments."
   },
   {
    "id": "radnuc-background-66cff355afeb2271",
@@ -1155,6 +2116,37 @@
    "ai_relevance_reason": "RadNuc background only: This details industry infrastructure testing related to a facility siting process."
   },
   {
+   "id": "radnuc-background-fc134b0a04d34a88",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3I5OWJzVm8wZlBCU0NRYUtVYm9pU1k5SmVEV0hyMDBDbkRNM3U2YWJlVUNUb3BkSFZ2QnhTQU1uVUw0OUJ5Rll6OGJoQ0tKS0xzWC1RczdERE5USE9TbjUwUzhleU9oSDQ3cFBLQzljRk5Ka1RyMnl4dDFpMkx0NEpldU5uRUlCVXfSAZYBQVVfeXFMTy00ZHdORDZ1SWpMUEYxTl9oV1VpVzFDSFYwNWJHQTZPQTVETFh5ajBPYk9DWFdtT3FmTkt2cGhBSldDc3pvQTJHWDMxd1FWMnpxU3lZMGtPQW5kWGEwQXg5VDhLckQwR0JMem5RTmFaNGl5VmxXUnppYUdhZi1mc01FaENZN1hmMkR5bXVEdzBtT3Riekh3?oc=5",
+   "title": "Officials running ‘scared’ of legal challenges on nuclear",
+   "summary": "Industry officials are reportedly concerned about the impact of potential legal challenges on the development and deployment of nuclear projects. The challenges underscore ongoing regulatory and procedural complexities in the sector.",
+   "original_title": "Officials running ‘scared’ of legal challenges on nuclear",
+   "original_language": "en",
+   "source": "Utility Week",
+   "published": "2026-12-04T20:50:45+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report addresses regulatory and legal challenges within the civilian nuclear industry."
+  },
+  {
    "id": "radnuc-background-60277190adc63669",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -1184,6 +2176,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This is a record of ongoing regulatory and policy discussions concerning the continued operation of a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-087ab5bb1a088ca1",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQUNRTEltd0VFTGJ4VmhWbERZQ0o2V0s1QVo5d0JtaElDc0NIenZDSERXb3U0Q3BPc3FfbTRLcnk3cEt4WUxZN1FNb29FeHRsUmE2Q0RNM1p6TkxwdTFHb19MUGktUnltdkQ3c1RnbWNuVHpmRDRKSEVhano2ZXdMX2Fxazh3TklYcmliSDBrTmN2Q0lFLU11QzZyN3B6N3VwenpwVjVUR1BnRkt0c1E?oc=5",
+   "title": "Oklo (NYSE:OKLO) Balances Nuclear Ambitions With Execution Challenges",
+   "summary": "Oklo Inc. is navigating various operational and execution challenges as it seeks to advance its nuclear power ambitions. These hurdles relate to the lifecycle development and deployment of their civilian nuclear technology.",
+   "original_title": "Oklo (NYSE:OKLO) Balances Nuclear Ambitions With Execution Challenges",
+   "original_language": "en",
+   "source": "Kalkine Media",
+   "published": "2026-12-04T20:39:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This discusses the industry supply chain and project development challenges for a civilian nuclear company."
   },
   {
    "id": "radnuc-background-629896f1ae96cc21",
@@ -1311,6 +2334,37 @@
    "ai_relevance_reason": "RadNuc background only: This documents a civilian nuclear facility licensing and a supply chain development."
   },
   {
+   "id": "radnuc-background-2f2c993f7ca0ff84",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TRllfRWctZGZpNE1MN2M2dnV0QWdlS3pfY2pMeGdudklPVVY1cFN2M19jWkYyd1F0ekY3TlRzUVNtWUc2cnhHWS03MUg0dHlWekJDU2h2RE1jbVBmX0pYV3pCREFZQTduZ05YRFRvTE84WjZE?oc=5",
+   "title": "Nuclear fusion, this is how Italy positions itself in the front row",
+   "summary": "Italy is strengthening its strategic position and participation in the field of nuclear fusion energy research. The country is focusing on domestic infrastructure and international collaborations to advance fusion technologies.",
+   "original_title": "Fusione nucleare, così l’Italia si fa trovare in prima fila",
+   "original_language": "it",
+   "source": "L'Identità",
+   "published": "2026-12-04T19:06:52+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The article relates to the development of civilian nuclear fusion technology."
+  },
+  {
    "id": "radnuc-background-b418181b40ad3220",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -1373,6 +2427,37 @@
    "ai_relevance_reason": "RadNuc background only: This is a specific industry update concerning the construction of critical nuclear fuel supply chain infrastructure."
   },
   {
+   "id": "radnuc-background-5e37a190cbb262d3",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlZnY1VRclRkOTlmOWNWUXpWcTNZUFExdEFsQXJQOTIwSC0tTG1hYjZVdmNKQVVCMkp1aEVMM3lHcEhQcUp6aC1DaFJ0aHdyQ0tycVU0UldvUXR0R1A3cjkxZjdNQXpmWWpkQlBpNHhDcXFIN3lwdl9sOHhkNy1GcGUxcDFnenpuVk9vODlVb2pGR1MyZ2lzbXZwQS12Vmx2WThTWVc0dW4tMHMxRG9IWGF6NnlhVnNRc014enlCU1Y?oc=5",
+   "title": "Centrica stock: Hartlepool project enters UK nuclear pipeline",
+   "summary": "The Hartlepool nuclear power project has been formally integrated into the UK's nuclear energy development pipeline. This development reflects ongoing progress in regional energy infrastructure planning.",
+   "original_title": "Centrica stock: Hartlepool project enters UK nuclear pipeline",
+   "original_language": "en",
+   "source": "AD HOC NEWS",
+   "published": "2026-12-04T17:34:55+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Reports on the progression of a civilian nuclear energy project."
+  },
+  {
    "id": "radnuc-background-21448d8af4da5ce8",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -1402,6 +2487,68 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report describes a civilian nuclear industry supply chain and development activity."
+  },
+  {
+   "id": "radnuc-background-5dab421e23bf82e9",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTEtHM3pSbDVtZUs3ZElqWkVnUnBJVjVMZUlxbndOd2hZOXJQVzNmcFRnR3N4M3Q3bHR2Tl9hN1duOWl6NTVWOENqd1pzSkJvZWdhT0k0dkt0WkxvTGlRS0xTcWo0QV9IWmI3MVBlMW5JYW0tWlE0T3N1QXVPRWp3WUlfWFR4Ui1NRGpMWHhnQ2Vwc3pPaUxqaGFtX1Q0RjFwZ3dKV2dOdzBtbmp2ZTRWQ0lTXzR0VXlGSmhFUF8wZmhhM1lXY2N3bTRJZVFGYU14dTFBdjlTVWJXWnBXQXV4YjFGd0htTTl2SlRIM19MZXNxXzhEalpSYXpB0gH6AUFVX3lxTE1MS0czelJsNW1lSzdkSWpaRWdScElWNUxlSXFud053aFk5clBXM2ZwVGdHc3gzdDdsdHZOX2E3V245aXo1NVY4Q2p3WnNKQm9lZ2FPSTR2S3RaTG9MaVFLTFNxajRBX0haYjcxUGUxbklhbS1aUTRPc3VBdU9FandZSV9YVHhSLU1EakxYeGdDZXBzek9pTGpoYW1fVDRGMXBnd0pXZ053MG1uanZlNFZDSVNfNHRVeUZKaEVQXzBmaGEzWVdjY3dtNEllUUZhTXh1MUF2OVNVYldacFdBdXhiMUZ3SG1NOXZKVEgzX0xlc3FfOERqWlJhekE?oc=5",
+   "title": "Nuclear fusion, Europe accelerates towards the first commercial plants: Italy plays a leading role with ENEA and the DTT reactor",
+   "summary": "Europe is moving to accelerate the development of commercial nuclear fusion power. Italy's ENEA and the DTT project are highlighted as key components of this regional industrial advancement.",
+   "original_title": "Fusione nucleare, l’Europa accelera verso i primi impianti commerciali: l’Italia protagonista con ENEA e il reattore DTT",
+   "original_language": "it",
+   "source": "MeteoWeb",
+   "published": "2026-12-04T16:51:50+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The article discusses advancements in civilian fusion energy industrialization."
+  },
+  {
+   "id": "radnuc-background-da646624e17f03e4",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT0dHT0plQkxNb1FEVUdzeWk2TFpYMkJBTmxRZ1hEX25OTjlPS0lkZnlvejdiTWFfTW5QdFU3MkJCWHpFV0dRZC1jak9sWkxOdGQ4bkhPSmhXUTlaS1BuV1FjRGtFR0NZNTlJeGh1SGdyVlA3VkRLUjlCRjEzMmFwcw?oc=5",
+   "title": "Nuclear power, draft decrees almost defined: now legal review and MEF",
+   "summary": "The Italian government has nearly finalized draft decrees concerning nuclear energy policy. The proposals are now moving through internal legal review and oversight by the Ministry of Economy and Finance.",
+   "original_title": "Nucleare, proposta dei decreti quasi definita: ora controllo legale e MEF",
+   "original_language": "it",
+   "source": "Sbircia la Notizia Magazine",
+   "published": "2026-12-04T16:51:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report covers the development of national nuclear regulatory policy."
   },
   {
    "id": "radnuc-background-42d0025d895bc7dc",
@@ -1495,6 +2642,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This update describes significant legislative and regulatory changes affecting the nuclear industry."
+  },
+  {
+   "id": "radnuc-background-ac5ce965952e179d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU0QwaFNRX3hvY2JhTlh5YmQ4YXBwc1pTS05SRTlwWWVnbG9tQ21DbjRkd3ltU1dwZGFEMDRQS1FvM2FCYlVWOW85dmlzWFVpdjBOYmZpUW1MQ1ZFNGt6anRjVFJ3OFRKZGtPYk5ReEEzcEhwcVlRWlBkbmNQdjlQVw?oc=5",
+   "title": "Nuclear fusion: EU strategy, ENEA role and DTT project",
+   "summary": "This update outlines the European Union's strategy for nuclear fusion, emphasizing the contributions of Italy's ENEA and the DTT project. It details the technical and organizational framework for these fusion energy initiatives.",
+   "original_title": "Fusione nucleare: Strategia UE, ruolo ENEA e progetto DTT",
+   "original_language": "it",
+   "source": "Ingenio",
+   "published": "2026-12-04T16:33:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report details civilian nuclear fusion industrial and research projects."
   },
   {
    "id": "radnuc-background-b204737f4693e27e",
@@ -1899,6 +3077,68 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Accepted: This is a relevant development in nuclear industry training and research collaboration."
+  },
+  {
+   "id": "radnuc-background-5ab0e88d8edd60ce",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vSDBVNFktaTEySVVVOEpZelVweFgwUU9hc1k2dHlTWjdBdkE5YmFLaXhkU3I2anNWdnBrdVZCOEYyREhKbHlpRmM0R0RfaTFFTEdMSUlMc0J0amJielBKWHVnaVZZTTkzTXVFTVU0dzZYQWs?oc=5",
+   "title": "Russia faces difficulties, Japan pulls out; can Vietnam use nuclear power by 2035?",
+   "summary": "The article evaluates the status of Vietnam's potential nuclear energy program and the challenges regarding international cooperation for development. It highlights the uncertain timeline for the country's nuclear power deployment by 2035.",
+   "original_title": "俄方犯难，日方跑路，越南2035年能用上核电吗？",
+   "original_language": "zh",
+   "source": "观察者网",
+   "published": "2026-12-04T12:42:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Acceptance: Development of civilian nuclear energy supply chain and facility construction policy."
+  },
+  {
+   "id": "radnuc-background-eac1646533d427ab",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTzc1cFEyY0NYQ0c3QXpoVlR4S3dXSUpsc1U5NGZuYmhYaUpReE4yZVhNQjd3eXQ4eGNmUVhOZFlwcWxIN1U5RmZkY1hOUDBJbWJYQTVzTlJMVmdKUUcyUnVKc19TUjN1MXAwVUZQbXFla3Z5RFVLbkw1OGo0OW1nVFdlaDNUZDdmdFVseGNGYVlaSjN5NTNuY1ZnR1NrbTA2cGZUM2F5dGpZT1JyWnlLc0NTcWF4UzhZSU40MlB1dzRLdmZGdTdVejNWRk8?oc=5",
+   "title": "Kola NPP: Video analytics system reduced safety violations by 10 times",
+   "summary": "The Kola Nuclear Power Plant has reported that the implementation of an AI-based video analytics system has reduced occupational safety violations by a factor of ten. This development illustrates the application of AI technologies to improve safety monitoring within a civilian nuclear facility.",
+   "original_title": "Кольская АЭС: система видеоаналитики снизила количество нарушений техники безопасности в 10 раз",
+   "original_language": "ru",
+   "source": "tv21.ru",
+   "published": "2026-12-04T12:40:00+00:00",
+   "collected_at": "2026-12-06T09:28:32.316075+00:00",
+   "background_topics": [
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report describes the successful implementation of AI technology for facility safety monitoring."
   },
   {
    "id": "radnuc-background-18c7b403f62b8a65",
@@ -3922,37 +5162,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Acceptable development in civilian nuclear policy and licensing/support."
-  },
-  {
-   "id": "radnuc-background-2789a5eb064feea9",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTjJnOWxoUUJ0RmtCcTJUYXlLWmVKdGpxQlgybFNMd2NLYTM5elptTXkxQzJ2M3lXdnE3bTZrRTh2ZWt1SlRaWm9memdYek1SNldtQlE4V2gwZFg2RUQ5WnlKa0FKOHZqY05kYmhiNTBRMmhHaEhWalpBcDQycXFRRXVR?oc=5",
-   "title": "Centrica-X-energy nuclear project in Hartlepool...",
-   "summary": "Centrica and X-energy are involved in a nuclear project located in Hartlepool. The initiative relates to the development of nuclear energy supply and infrastructure.",
-   "original_title": "Proyek nuklir Centrica-X-energy di Hartlepool m...",
-   "original_language": "id",
-   "source": "Pluang",
-   "published": "2026-12-03T10:07:00+00:00",
-   "collected_at": "2026-12-04T09:28:20.293090+00:00",
-   "background_topics": [
-    "industry_supply_chain"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear energy infrastructure and industry supply chain development."
   },
   {
    "id": "radnuc-background-60a83c5886ae7b64",
@@ -6193,37 +7402,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This is a legitimate industry supply-chain development regarding the construction of nuclear power facilities."
-  },
-  {
-   "id": "radnuc-background-71dcdb904b2d9c31",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQNGUycnFDOHcxM04xTDExV2ZVc2RCQ2k2blFWWXowT3RfOGVuMlJhakptTG9VRVZaM2FUMlZBQzh6bkpTZzJUNGJ3OUNBczF6V2Y2d3lBeVlpM0hFMUpubFBQVFNrSDV0ZmlEa25wREFJYjdCVkFqZVpLX0NodHFDN25DeWVZUnNfSDB1MjVXS05pY05QT3h3aDhLZU05TmJBNkVHQTdNbXNKU3o3dkJ6MHJWTnJXOUNWTmVQd1VBTERLOFltaGNPVEIzNUZ1QWx5a09tNGpldFA2MXd5VzV4YUNDaG1VTmpfNzNwcHhIa0hDV0ktMWlLSEdjTXJqaDNtWGt4TUlLSF9HdlQ0eFlPa3NMRzJScVc0NS0yVUJSTERFQmdqWWV4S2dyYzJsZWhnU1NxWmptM2xKN1hUZ0lqYUln?oc=5",
-   "title": "Proxima Fusion completes the first 3D radial plate for its stellarator coil, a milestone manufactured by three German companies on their path to a fusion power plant",
-   "summary": "Proxima Fusion has successfully manufactured the first 3D-printed radial plate for a stellarator coil, marking a technical milestone in the development of fusion energy. This advancement involves collaboration among several German engineering companies.",
-   "original_title": "Proxima Fusion completa la primera placa radial en 3D para la bobina de su estelarador, un hito fabricado por tres empresas alemanas en su camino hacia una central de fusión",
-   "original_language": "es",
-   "source": "La Razón",
-   "published": "2026-12-02T07:00:00+00:00",
-   "collected_at": "2026-12-02T09:28:35.314158+00:00",
-   "background_topics": [
-    "science_and_technology"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: Reports on technological advances in fusion power components."
   },
   {
    "id": "radnuc-background-97ac33d0a6970f27",
