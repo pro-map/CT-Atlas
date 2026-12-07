@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-06T11:48:15.052575+00:00",
+  "removed_at": "2026-12-07T05:54:11.370408+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -15984,6 +15984,48 @@
       "country": "Guatemala",
       "ai_relevance_score": 75,
       "ai_relevance_reason": "Operational report of a security raid/operation.",
+      "related_articles": []
+    },
+    {
+      "id": "7cdaacc739ce0871",
+      "incident_id": "inc-a67fb44c73a49c73",
+      "url": "https://www.saamana.com/three-terrorists-flee-into-forest-after-abandoning-black-scorpio-on-jammu-srinagar-national-highway-in-ramban-as-police-launch-search-operation/",
+      "title": "Three Terrorists Flee into the Forest Leaving Behind a Black Scorpio",
+      "summary": "Suspected terrorists abandoned their vehicle and fled into a forest during a security operation.",
+      "original_title": "काळी स्काॅर्पिओ सोडून जंगलात पळाले तीन दहशतवादी",
+      "original_language": "mr",
+      "source": "saamana.com",
+      "published": "2026-08-09T05:45:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "India",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Reports an active pursuit and security operation involving militants.",
+      "related_articles": []
+    },
+    {
+      "id": "9904130c0c93e0e5",
+      "incident_id": "inc-afbc8dcac32b689d",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOMFE1VHFQSU8xT25SX2hmTW56VEk1U2tfR0RjblpzQlY5ZFhSVUhYLTFOVnhkUWE0NE9uWFQxUDZwMWE2RFhRNHgteFZwRndIX19LOGlEaGhFcjZpb3NEUlh4VlFUb2h3b29SeFUzMll2aGliOG8wNElaU0pLc0k?oc=5",
+      "title": "Eight killed in suspected Boko Haram raid in Cameroon",
+      "summary": "Eight people were killed during a suspected Boko Haram militant raid in Cameroon.",
+      "original_title": "8 Killed In Suspected Boko Haram Raid in Cameroon",
+      "original_language": "en",
+      "source": "Goobjoog English",
+      "published": "2026-08-09T04:28:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Boko Haram",
+      "primary_event_type": "ATTACK",
+      "country": "Cameroon",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete deadly militant raid by Boko Haram.",
       "related_articles": []
     }
   ]

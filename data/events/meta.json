@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "ec6776ba160d67bf9383bfbea658dc9a4f4946ef58dbd643baf8aa63aa88801e",
+  "events_sha256": "e083b7adee7e9a448a2e99bd4e732118b80db28568806d3e8d74ad6b37dc7dd1",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,14 +41,14 @@
   ],
   "months": {
     "2026-12": {
-      "events": 750,
-      "bytes": 4269244,
-      "sha256": "4e6a16ab6dcbaa7a62f6ce45a1c3b0c5c3a85af46a3df148a1ca537dc7612169"
+      "events": 801,
+      "bytes": 4636273,
+      "sha256": "4b97b09781f2022e9852e38ae5c139f285af44418ab52ac1b545153116aa96f0"
     },
     "2026-11": {
       "events": 4141,
-      "bytes": 25789334,
-      "sha256": "f56292ee688433676d657bdf7bf27b2cfb8ba31a45c2fe53594f21648f11eae0"
+      "bytes": 25828496,
+      "sha256": "4c534dede474cdb594dfd94eebb62ddaefaec22ca822aa2352e011b645b4f674"
     },
     "2026-10": {
       "events": 3616,
@@ -61,9 +61,9 @@
       "sha256": "f38805b9b1b238b01a4926a8a0f7594341ae3f07db66d19f1e2e5b29622b3456"
     },
     "2026-08": {
-      "events": 279,
-      "bytes": 1299504,
-      "sha256": "d1dfebcb978ba73ffbee9ca185a6257ced5756e148ec80b76467816afaedc0ce"
+      "events": 277,
+      "bytes": 1294118,
+      "sha256": "1109788fb90a7a7459a1c039e34a9ca0448638ed6615352d4e22176fb32b5560"
     }
   },
   "metadata": {
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-06T17:18:47.930357+00:00",
-      "last_attempt_at": "2026-12-06T17:18:47.930357+00:00",
-      "published_at": "2026-12-06T17:50:06.257168+00:00",
+      "run_started_at": "2026-12-07T05:18:53.493371+00:00",
+      "last_attempt_at": "2026-12-07T05:18:53.493371+00:00",
+      "published_at": "2026-12-07T05:54:39.152272+00:00",
       "recent": {
-        "candidates": 3452,
-        "reviewed": 3452,
-        "cached": 2707,
-        "new_reviews": 745,
+        "candidates": 3475,
+        "reviewed": 3475,
+        "cached": 2470,
+        "new_reviews": 1005,
         "official_auto_accepted": 0,
-        "retained": 169,
-        "rejected": 3283,
+        "retained": 260,
+        "rejected": 3215,
         "pending": 0,
         "status": "complete",
-        "calls": 20,
-        "primary_calls": 19,
-        "overflow_calls": 1,
+        "calls": 29,
+        "primary_calls": 26,
+        "overflow_calls": 3,
         "reasons": [],
-        "window_start": "2026-12-03T17:18:47.930357+00:00",
-        "window_end": "2026-12-06T17:18:47.930357+00:00"
+        "window_start": "2026-12-04T05:18:53.493371+00:00",
+        "window_end": "2026-12-07T05:18:53.493371+00:00"
       },
       "backlog": {
-        "candidates": 525,
-        "reviewed": 525,
-        "cached": 514,
-        "new_reviews": 11,
+        "candidates": 557,
+        "reviewed": 557,
+        "cached": 527,
+        "new_reviews": 30,
         "official_auto_accepted": 0,
         "retained": 0,
-        "rejected": 525,
+        "rejected": 557,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -274,8 +274,8 @@
         "google": {
           "retry_waves": 0,
           "successful": 1219,
-          "empty_feeds": 472,
-          "throttled": 10,
+          "empty_feeds": 474,
+          "throttled": 9,
           "deduplicated_urls": 288,
           "failed": 1
         },
@@ -289,9 +289,9 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 8276,
-        "retired": 428,
-        "cancelled_history": 446,
+        "expired": 8258,
+        "retired": 433,
+        "cancelled_history": 451,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -304,15 +304,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 20,
-          "used_today": 36
+          "used_this_run": 27,
+          "used_today": 63
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 1,
-          "used_today": 1
+          "used_this_run": 3,
+          "used_today": 4
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -321,12 +321,12 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 9806,
-        "unlocated": 479,
-        "completed_unlocated": 479,
+        "located": 9853,
+        "unlocated": 481,
+        "completed_unlocated": 481,
         "outcome": "success",
-        "processed_this_run": 43,
-        "review_required": 333
+        "processed_this_run": 53,
+        "review_required": 335
       },
       "categories": [
         {
@@ -351,18 +351,18 @@
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-06T17:51:10.514532+00:00",
+      "finalized_at": "2026-12-07T05:55:56.849428+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 1
+        "gemini-3.5-flash-lite:503": 3
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 84,
-        "events_published_median_14d": 136.5,
-        "new_reviews": 745,
+        "events_published_last_24h": 87,
+        "events_published_median_14d": 140.0,
+        "new_reviews": 1005,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -378,63 +378,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 06 Dec, 18:49 Paris: Recent counter-terrorism developments include a deadly landmine attack and hostage-taking incident at a mining camp in Balochistan, Pakistan, a major sabotage network dismantling operation conducted jointly by Ukraine and Poland, and a targeted Israeli strike in Gaza that eliminated senior Hamas commander Nafez Sabih.",
+      "overview": "As of 07 Dec, 06:54 Paris: Recent high-impact developments include a Houthi missile attack striking central Riyadh in Saudi Arabia, causing casualties and structural damage. In Nigeria, a suspected Boko Haram attack and bomb blasts in Borno State killed multiple travelers, while separate militant raids in Plateau State escalated the death toll. Additionally, Israeli targeted strikes in Gaza eliminated senior Hamas leadership.",
       "developments": [
         {
-          "event_id": "7533ee05f7003976",
+          "event_id": "3ba7e0c8111c3ef6",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Mine attack in Pakistan kills five and takes hostages",
-          "detail": "Five people were killed in a landmine attack and subsequent hostage-taking incident at a mining camp in Pakistan's Balochistan region.",
-          "location": "Pakistan, Balochistan"
-        },
-        {
-          "event_id": "f344cb02b5d61b20",
-          "severity": "HIGH",
-          "category": "Counter Terrorism Action",
-          "headline": "Ukraine and Poland dismantle Russian sabotage network",
-          "detail": "Ukraine and Poland successfully uncovered and dismantled a Russian-linked sabotage network operating across Ukraine and the European Union.",
-          "location": "Ukraine"
-        },
-        {
-          "event_id": "b0357c1646a6120e",
-          "severity": "HIGH",
-          "category": "Counter Terrorism Action",
-          "headline": "Israel says it killed a top Hamas militant in Gaza strike",
-          "detail": "The Israeli military announced the elimination of senior Hamas commander Nafez Sabih during a targeted strike in Gaza.",
-          "location": "Palestinian Territory, Gaza"
-        },
-        {
-          "event_id": "3ba7e0c8111c3ef6",
-          "severity": "HIGH",
-          "category": "Attacks",
           "headline": "Houthi rebels strike central Riyadh with missile attack",
-          "detail": "Houthi rebels launched a missile attack that struck central Riyadh in Saudi Arabia, resulting in structural damage and injuries.",
+          "detail": "Houthi rebels launched a missile attack striking central Riyadh, causing structural damage and injuries.",
           "location": "Saudi Arabia, Riyadh"
         },
         {
-          "event_id": "ff57a9ebc80c7ad9",
-          "severity": "HIGH",
-          "category": "Arrests",
-          "headline": "Man arrested on Bondi beach before terrorist attack commemoration",
-          "detail": "A man was arrested on Bondi beach in Sydney prior to a commemorative ceremony marking the anniversary of a terrorist attack.",
-          "location": "Australia, Sydney"
+          "event_id": "741f0ff6bfa4be1d",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Suspected Boko Haram attack kills travellers in northeast Nigeria",
+          "detail": "A suspected Boko Haram attack killed at least nine travellers in northeast Nigeria according to police.",
+          "location": "Nigeria, Borno State"
         },
         {
-          "event_id": "49e9e0fdba6a9174",
+          "event_id": "b0357c1646a6120e",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Israel says it killed a top Hamas militant in Gaza strike",
+          "detail": "The Israeli military announced it killed a senior Hamas commander, Nafez Sabih, in a targeted strike in Gaza.",
+          "location": "Palestinian Territory, Gaza"
+        },
+        {
+          "event_id": "23236650f6d30ef5",
           "severity": "HIGH",
-          "category": "Radiological/Nuclear",
-          "headline": "Colombia seizes radioactive material for possible dirty bomb",
-          "detail": "Authorities in Colombia seized radioactive equipment intended for a potential dirty bomb during security operations.",
-          "location": "Colombia"
+          "category": "Attacks",
+          "headline": "Five killed and foreign hostages held in armed attack on Pakistani mine",
+          "detail": "BBC reports five dead and foreign hostages seized in an armed attack on a mine in Pakistan.",
+          "location": "Pakistan, Balochistan"
+        },
+        {
+          "event_id": "c0e6892b182e7fee",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Death toll in terrorist attacks in Nigeria rises to 62",
+          "detail": "The death toll following recent militant attacks in Plateau State, Nigeria, has risen to 62.",
+          "location": "Nigeria, Plateau State"
+        },
+        {
+          "event_id": "bc741a9c37909177",
+          "severity": "HIGH",
+          "category": "Arrests",
+          "headline": "Six suspects linked to ISIS and Al-Qaeda arrested in Switzerland",
+          "detail": "Swiss authorities arrested six individuals suspected of having links to ISIS and Al-Qaeda.",
+          "location": "Switzerland"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-06T17:49:59.736264+00:00",
+      "generated_at": "2026-12-07T05:54:32.645584+00:00",
       "candidate_events": 80,
-      "top_hash": "40972203f74a099dd97190244bcdb973cdc234eccd54a9d29ffdd1dc8f86ad55",
+      "top_hash": "6c03639c5dba72cdf3f10d4a2e6cbb19b33d49dfd15130b63c41fa2fd94a15f0",
       "top_event_count": 10,
       "reused": false
     },
@@ -712,10 +712,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 75,
+      "corroboration_hold_same_minute_burst": 68,
       "corroboration_hold_listed_outlet": 4,
-      "already_reviewed_articles": 2169,
-      "duplicate_input_articles": 9334
+      "already_reviewed_articles": 2149,
+      "duplicate_input_articles": 9322
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -797,8 +797,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-06T17:50:06.257168+00:00",
-    "number_of_events": 10285,
+    "last_updated": "2026-12-07T05:54:39.152272+00:00",
+    "number_of_events": 10334,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -811,22 +811,22 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 10242,
-      "ai_processed_this_run": 43,
-      "ai_pending_at_start": 43,
-      "city": 3722,
-      "region": 3250,
-      "country_capital": 2834,
-      "unlocated": 479,
-      "mapped_total": 9806,
-      "high_confidence": 8878,
-      "medium_confidence": 995,
-      "low_confidence": 412,
+      "cached_events": 10281,
+      "ai_processed_this_run": 53,
+      "ai_pending_at_start": 53,
+      "city": 3749,
+      "region": 3261,
+      "country_capital": 2843,
+      "unlocated": 481,
+      "mapped_total": 9853,
+      "high_confidence": 8919,
+      "medium_confidence": 1001,
+      "low_confidence": 414,
       "methods": {
-        "ai_country_capital": 2833,
-        "ai_city_geonames": 3588,
-        "ai_region_coordinates": 3247,
-        "unresolved_city_no_capital_fallback": 299,
+        "ai_city_geonames": 3615,
+        "ai_country_capital": 2842,
+        "ai_region_coordinates": 3258,
+        "unresolved_city_no_capital_fallback": 301,
         "ai_unlocated": 142,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 102,
