@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-07T05:54:11.370408+00:00",
+  "removed_at": "2026-12-07T11:55:46.891454+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -16026,6 +16026,273 @@
       "country": "Cameroon",
       "ai_relevance_score": 85,
       "ai_relevance_reason": "Reports a concrete deadly militant raid by Boko Haram.",
+      "related_articles": []
+    },
+    {
+      "id": "24b9f479d323e20e",
+      "incident_id": "inc-0bbf5b0a23e8cee5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JRmxOdUllSWtXcnRES1lJQzJrS1lZNlI2NEkyMkxXS2lqVFdicXNUcXlRV3JSR3I2cEw4N0REc1R0UHFHSlJCR19vSWtIVENXSUxUckRjVkVhWTI3QjVJVDhCVlUyeTlfRXVId2E5azFnVmJq?oc=5",
+      "title": "ISWAP conducts twin attacks in Borno State",
+      "summary": "ISWAP has carried out twin attacks in Borno State, Nigeria.",
+      "original_title": "ISWAP Conducts Twin attacks In Borno",
+      "original_language": "en",
+      "source": "HumAngle",
+      "published": "2026-08-09T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "Borno State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete militant attacks carried out by ISWAP in Nigeria.",
+      "related_articles": [
+        {
+          "title": "NAF airstrike kills nine ISWAP fighters in Borno",
+          "original_title": "NAF Airstrike Kills Nine ISWAP Fighters, Key Commander In Borno",
+          "original_language": "en",
+          "summary": "A Nigerian Air Force (NAF) airstrike resulted in the deaths of nine ISWAP fighters, including a key commander, in Borno.",
+          "published": "2026-08-09T07:00:00+00:00",
+          "source": "Channels Television",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOam96UU9yRWViMUl4ZkhkWGZ0a25uWVdQMGZRVmoySkU1elRxQjlVTTh2alZxdVNRV2lrcHkxSTJUSzdJVzdlYUFrdWZlMl82RDFKWXpPWnNvb2lUMzBURWtaYThJVkgtcWNrVDRNNmJ1bGtaSjFyZGRqVkZsOHQ2TXdxOENTYXVWUEx0cm5EcTBpR1lWUDdTTlY4WXQyLXdKN1o4?oc=5"
+        },
+        {
+          "title": "Troops kill 9 ISWAP commanders in Borno",
+          "original_title": "Troops kill 9 ISWAP commanders in Borno",
+          "original_language": "en",
+          "summary": "Security forces killed nine ISWAP commanders during an operation in Borno state.",
+          "published": "2026-08-10T07:00:00+00:00",
+          "source": "Daily Trust",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oOTdteUpSQkZWWWdBZWZ2RGVFUVV5XzhoX1laM3hWcWVhVzF0ZVZyV1o0RjR5ZGFXaG0xM0hoRmNGRXI5UzJNZWtLSThYYm16ZjdBaGJVSHBDX1dMLWphWEV5UXg1VTVJbmRuUlVZTTQ?oc=5"
+        },
+        {
+          "title": "Troops repel ISWAP attack on Borno base, kill many terrorists",
+          "original_title": "Troops repel ISWAP attack on Borno base, kill many terrorists",
+          "original_language": "en",
+          "summary": "Troops repel ISWAP attack on Borno base, kill many terrorists Daily Trust",
+          "published": "2026-08-11T07:00:00+00:00",
+          "source": "Daily Trust",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZE1tVzlKQUI0amU0QXRYc3ZwbFVlSWtSUC1mVksxa0E1Z0R3WXBISkdBR05CbmJaVEpCZlp1SmJaMHhfYU0zc3F5MXVReDlFZUptdDlCWDNHcm9SSG45Rk92cEJtUHVZcXVyQnVGTW1UNG9UQ1JYa2wzcTFPcTh4TlR6a1F3LXZVZjcxSw?oc=5"
+        },
+        {
+          "title": "Troops foil ISWAP attack on Borno military base",
+          "original_title": "Troops Foil ISWAP Attack On Borno Military Base, Neutralise Terrorists",
+          "original_language": "en",
+          "summary": "Nigerian troops successfully repelled an ISWAP attack on a military base in Borno state, neutralizing several militants.",
+          "published": "2026-08-16T04:04:09+00:00",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdlk3N3Voam1rQmtoZ0NqYTNJR05STVdhcXYyYzQyZFdfMm5pTHQxZmotRUxlbFp1dlh6RjA5VFE1dEVBTnlneWEtZjZBNWtwX1lUQ25Cbk1HbWNkRXNoemVSYjZDSmFDX043dW50MzNhZmFBekY4UXJmQzBrZ2Z6ZWEwek5BOElyWEFxTmFvbXVZMUMtR0xLQVJ3?oc=5"
+        },
+        {
+          "title": "Troops kill 26 Boko Haram/ISWAP terrorists in Borno airstrikes",
+          "original_title": "Troops Kill 26 Boko Haram/ ISWAP Terrorists In Borno Airstrikes",
+          "original_language": "en",
+          "summary": "Nigerian military airstrikes killed 26 Boko Haram and ISWAP militants in Borno state.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdVpOeHFRaXd4UUp4RlE4QTJ5QjZsNjliOVlja0xnb3ZKdmhvcUhnQW95aGJnOTFFQzBpcEY4VVRwby1iLUdCdWg4ZW1tQmFydGRxcUUtSlp5VG03OENlLXRSeEprb0swVXlNSjRicDFLVW12OWd6OE02M3VYRzhHSnp0VGlpM0hlNUZXYmpn?oc=5"
+        },
+        {
+          "title": "ISWAP terrorists killed in failed attack in Borno",
+          "original_title": "ISWAP terrorists killed in failed attack on troops in Borno",
+          "original_language": "en",
+          "summary": "ISWAP terrorists were killed during a failed attack on Nigerian troops in Borno State.",
+          "published": "2026-08-15T07:00:00+00:00",
+          "source": "Vanguard News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaG44U0NGUE1BWEw1dFVpME9nSXQzVWgwMEM5MHlBb19IVlhrZTVTdlVoMWJ0WXV4WVg3d2xlSExRYV9EQldybDNEeVdZcDJ6OTJPanpqLURtWmZFdjRXU3JqYjBGdUwzN0x1cHd5cG5tXzRVZzA1TW5DZDZFVk1uQlh1MEtPVk9Scm5BTFdNNVlYVnpQMkd1eV9UbE7SAaIBQVVfeXFMTThPTFN6dm83S0VFWE5WWWhIbV8xelZYSGhnRjNoTjJMWkVRbDJhSUNmRVMyclU3VmNtYzB6NXJidlpSNUFKeWx5VGJOeVBGZkhRZF91YS13UENGT0pLVmtENGQ0ZnQ0RHZ0dkVVVi1OeVRoQ0UtTkNmWkczQlBiczVtRHF4MEpJZ2FXczd0N0VtZldRNTlGZzEwWnY0YW5BQVFn?oc=5"
+        },
+        {
+          "title": "Troops repel ISWAP attack and neutralize IED in Borno",
+          "original_title": "Troops Repel ISWAP Attack on Mandaragirau FOB, Detonate IED During Clearance Operation in Borno",
+          "original_language": "en",
+          "summary": "Troops repelled an ISWAP attack on a Forward Operating Base (FOB) in Mandaragirau, Borno State, and detonated an IED during a follow-up clearance operation.",
+          "published": "2026-08-15T07:00:00+00:00",
+          "source": "ZAgazola",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYVZoYXFrcU9GazVHS1cyTE13V2JUNW1DZDB5QlIzVEV2TWFqbE9sSjVvdk42dnJVbGNoMG43dkZuelhXN3hpalhHUEw3dGQ4aUtOVVJzYmoyRWJMRE9TYmFsZ04tU1U5SWF0dzhqUTlpWFNQNUYteU03YXREeXN1ZElRVXlESGRONkgyT1RXZmJvNy12eFdxYmlZT0FDQWxhQy1GeHpyeDRqdFVUWXpUcW84OGN4REpsVmpycHNQVm90UlZoSzVGNDVfWnRqQVUyNkJ5dEhn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a954e7e8da9b2d48",
+      "incident_id": "inc-e42a8cba25335a09",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVms1UHZVeTNpSmtLX0JuUkFvVGRGYXdqMXhfQktzaXZjODVlTl9GOGgxNDBwRDJUUFRrV001S0xjRWVvT0l2dUhodVUzb1RVX1F2WVpGZFZEVmU3VzZobG9WeFlLMXhfd3ZtNG1lWlktdUJNRTBocEVSLTh2N2JEeVlvQVVEb3NSanViRUZwQllmYUpKeGRKT1E3NnRqN2o0QTl4OVpxUjBoRFNhUHpZcmJQeDhmUUllZjRpNE5B?oc=5",
+      "title": "French law enforcement arrests around thirty men in masculinist extremist networks",
+      "summary": "French law enforcement authorities have arrested approximately thirty men in connection with investigations into violent masculinist extremist networks.",
+      "original_title": "Terrorisme masculiniste : une trentaine d'hommes interpellés en France",
+      "original_language": "fr",
+      "source": "France 24",
+      "published": "2026-08-09T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "France",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a coordinated multi-arrest operation against an extremist network.",
+      "related_articles": [
+        {
+          "title": "Terrorism: Afghan suspected of being an 'infiltrated agent' arrested in France",
+          "original_title": "Terrorisme : interpellation en France d'un Afghan soupçonné d'être un «agent infiltré»",
+          "original_language": "fr",
+          "summary": "An Afghan national suspected of acting as an infiltrated agent for terrorist purposes has been arrested in France.",
+          "published": "2026-08-10T07:00:00+00:00",
+          "source": "lejdd.fr",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa1NJakFHc3pBMFdLOVpUZUJIQkRvVXBiTGktaDlsdTIxVHpfR21jNnRETENBZ0ZlUkFOSDM5ak8tcFhLc1pZak5lZnhnNEI5bWphYVRZb3dSZy1Pb21fM3h0OEtLU0hDTk1JTk9BYldzRVBRSVlldk9hS2tTT0tMb0pHSGM0Z1gtem41ZENoUzlnQm1CMjVfNHNzMG9NUDNfTmVIejU4V2lYVHFMZGlRSk5kYld2dzRXdHB5c0lBOA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "69536ff2761010d1",
+      "incident_id": "inc-0c6ff1399573bbb5",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTWVrOG42dWZtR3VqRHVKMFgxZVhLUVpBa0NDQ0Y1eEozZHdVTjJvRzNPa2pVNWQtMUtlanRwNF92dVM0TDlBTmtTbTIzX3RIeDRNYkVrTk9aVXpiOTZycGZoX0k5eXFZZzg3TlRqcy1SbGNmZHFWd3B4T05qRVpPNEVSTlpoMVEyamJONHdPUGZ5Y3oyNjVJWHFZVUhZbFZpNHdYOTU1bF9VMUs2bXE5VnBNRDNUemE0T3N2Q25VNjdXYmJKQzBhdkZnVWhPQQ?oc=5",
+      "title": "JNIM militants attack military camp in central Mali",
+      "summary": "Militants belonging to the JNIM attacked a military base in the central region of Mali.",
+      "original_title": "Mali: les jihadistes du Jnim attaquent un camp militaire de l'armée dans le centre du pays",
+      "original_language": "fr",
+      "source": "RFI",
+      "published": "2026-08-09T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "JNIM",
+      "primary_event_type": "ATTACK",
+      "country": "Mali",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete terrorist attack resulting in military fatalities.",
+      "related_articles": [
+        {
+          "title": "Mali: Ten soldiers killed in jihadist attack on camp in San",
+          "original_title": "Mali : Au moins dix militaires tués dans une attaque jihadiste contre un camp à San",
+          "original_language": "fr",
+          "summary": "At least ten soldiers were killed during a jihadist attack on a military camp in San, Mali.",
+          "published": "2026-08-10T07:00:00+00:00",
+          "source": "Sahel Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaGpkMWdSa2k0YndyRmhuLUVOLXBVZi1wdjVCQWtEQV9naHYwX1RBNzVGaldLM2JqWGlaTUU4ejZ0dUw3UTVscUl2cHB2VmhJcWVDRlhzVTFrdVNQQmxJQzU0bDNFRUpUTGt5NXdWRHAwLVdwYlpzNTlNQ2QzYzY4S2NPTENuUUNVdnotYnhmV0EwdkNXUFd4MDFiZE9rQ1ZBTWlzOXNkMndHZkNzVzgzOVBnRW1wenZ4UVFvMW45bXQ?oc=5"
+        },
+        {
+          "title": "Al-Qaeda attack kills 10 Mali soldiers",
+          "original_title": "10 قتلى في هجوم لـ«القاعدة» الإرهابي على جيش مالي",
+          "original_language": "ar",
+          "summary": "An attack by al-Qaeda terrorists resulted in the deaths of 10 soldiers from the Malian army.",
+          "published": "2026-08-09T07:00:00+00:00",
+          "source": "عكاظ",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4Q2JndjdZdVp6OFBZb1ZoWmY4RVRmODRqZTNzYlVoOFVzM1RnaXFfQ3RncFlWRFZ5eExFZDljVjVlVER1NzUzdzhseElySlRxR2RfVXNn0gFUQVVfeXFMTzhUU3A3Ti10S3ZMYW5qYTllb1lwRjVnemwzS2IwNWFLZXp3U3VqeGRNajZwZkRtLWk4Q3JQbEJsRFhmamhZNEZIRWJSajA4WFJ6Ri1S?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "38514950c1eb8509",
+      "incident_id": "inc-e4cdc274e02d9724",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWHFuT3ppV1hoQ25jUjRCbTlKejVReXR6cm4zRUo2em1ySEJudjVKZ0lma0RJZEpyTDJpSkZFYmxLTXhOOVc4dkV6TF9zR2FtN2RWbzY0MFRVbk5FOFJfajJTcWI3UjlYV1FGY3BkMTVaMklaMEVhTm1Ca1U5Y25LbmpOcmZ0UkVZQVZwUmV2WVNpY0d3QjlnTXRwemVQdUw4TGw4VVB5bEgxbGFESjhmOGFpNTEwOFhaZVM0cFlHcDVyT2ViZ1o5YXJlS1JGWVhmbDlTdG02WFRsZEJFb2lzaFNpVF9mYVEtZkJBVGRkS2RwT0ZKSldsZUVLY9IBgAJBVV95cUxQUEFSbWNObnN0QVlURmx6RlpXUEV0a05EUjNDUjE1alNhb295VFJpSGplV3U4bVF6RnRZZzQ1T2N5OGxDUDZ5MWNtV1FhdHhyeW5ZSWdjSG9PTU1fd0l5Q1VIcWVWZUQtdVREb2h4YVR3MVVyTmJpM1FrYXFnbEhlNUQtVE9MZWVZRS1qbUpLSGhsV3NlUEZkaEYyT0JOelZDLVIwNlVUbWN2bkVaM0hudnNjVTJLcjk3ejdVcnhkYlphdUM5UjBOMENlWF9qX2YxWUdNX3hyMnRhbGxuSGFlMEZJTWlGSkVpZzdSUHcwd1RfanZJSjVQLVVMcTJCTHVt?oc=5",
+      "title": "New jihadist massacre in Congo: Islamic State leaves at least 13 dead",
+      "summary": "The Islamic State carried out a new attack in the Congo, leaving at least 13 Christian victims dead among homes.",
+      "original_title": "Nueva masacre yihadista en el Congo: Estado Islámico deja al menos 13 cadáveres de cristianos entre casas y...",
+      "original_language": "es",
+      "source": "gaceta.es",
+      "published": "2026-08-09T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ATTACK",
+      "country": "Democratic Republic of the Congo",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a specific deadly attack by the Islamic State in DR Congo.",
+      "related_articles": []
+    },
+    {
+      "id": "d300108691af1883",
+      "incident_id": "inc-19542edcec0f7c1b",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRGJ4R0o2YWFNVTVJNHNfMFE5YnpPM295QllLVHR3cGNackFOUnRBRmFUbzZzdzZGUU1ZQ2plaEQ4eVJOSVp3dXdsRGp1ckwxTDA2VENNNWlzM1hONmlZT08tWTZPaFpZX19IcnY5Y1lYS0R1Qll4QVhBM2gtaWtac3VvOEdsNmdiNzk2ME5FUEpSYndxUkgtSjB0RTdUc2NPUHFYVWZVeFlhNXoyY1YzWDhsVzhqcXRiNVlCRENieXM0SHJOVGFkQXdkRGpKYWxrNzNUVlVDVjRYb2g4STRHYjc1R2w2UQ?oc=5",
+      "title": "Several terrorist targets neutralized in Mali",
+      "summary": "Malian security forces neutralized several terrorist targets following attacks in multiple locations including Boulkessi, Kidal, and Tessalit.",
+      "original_title": "Attaques terroristes à Boulkessi, Kidal, Tessalit, San et Macina : Plusieurs cibles terroristes neutralisées",
+      "original_language": "fr",
+      "source": "maliweb",
+      "published": "2026-08-09T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a concrete offensive counter-terrorism combat operation.",
+      "related_articles": []
+    },
+    {
+      "id": "4fd86c253b3684c5",
+      "incident_id": "inc-ef35620a3e312a10",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUWJBSnRfV2JMbGFNbTEteWZRRl9OSnVrQjhaQzI1Y2hEUDl5LWh1Y3hsaGxRUjdLUkRZZGRwVzRBaVEwQ2FJQmZYMkJOWUstekVjQUZnUmlodkFUelZKZVNoc2lLRzQxV1pmekk4a0ZnVGRLZ3V3Z2tCbnBFRmV6MDBud2ttc1RzUjlhMzJUVmlGeUtpcDYtM2MyY083emRGX1VFNS11T1VMbHlQ?oc=5",
+      "title": "Troops arrest suspected kidnapper in Kaduna",
+      "summary": "Security forces apprehended a suspected kidnapper connected to an abduction in Kaduna state.",
+      "original_title": "Troops Arrest Suspected Kidnapper Linked to Abduction in Kaduna",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-09T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Nigeria",
+      "region": "Kaduna",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Operational report of an arrest of a suspected kidnapper.",
+      "related_articles": []
+    },
+    {
+      "id": "a3ed9bef49b4aec4",
+      "incident_id": "inc-5a0034900c45d940",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU1hUQW5IclRPQmJBRlFKbmlLOTBMS292V3FBeTBMZXB6aHNHNEVlYkhjckl6WjRFWW1iWFRJdko4WkpCRlJSRGtteXdfaVhEMUhqUVBSa2VZVklvYU1oYzVXQUFwOTJ3MVp5bEdlbFlqRUZCTXFibm9iajY4cm1OY25sTkM1S1IwQ3lsZWpjeGlFRzBLMFhFZGxwb1VZLWFRX1dRbzc5VFZIajFlWDY0alFnajRlQ2IwM3dZbjl2V3N6RnJxZG5WOWM2Mkc0RjRoZGd5SzdXaGFRZDE0WktoWU5sNA?oc=5",
+      "title": "Airstrikes against ISWAP in Lake Chad region",
+      "summary": "Military airstrikes in the Lake Chad region resulted in the killing and wounding of key ISWAP commanders.",
+      "original_title": "Military Airstrikes deal major blow to ISWAP in Lake Chad, top Police wing commander wounded, other killed",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-09T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Chad",
+      "region": "Lake Chad",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete, dated combat operation against named terrorist commanders.",
+      "related_articles": []
+    },
+    {
+      "id": "bd0a857aa9af7d7b",
+      "incident_id": "inc-cf774c159e0be881",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZm1zenZjd3BuMDVvY2R5ZGdvcDVVUC1WSUFXQTE4Z2t1NmxtZGxMOUdLdWIwVXFBOHdwb2RkSTMybTlzcVlRSVhLWW1NeGQyNDVBb2N4TVV0ZC1kQ1VIQmRMcTdvZjNXWVZqVUZvczQ2OHpjeENkYkhwNkxpZHFhWHR2V3BMeTN2NUpzWE5MUEotWUZZTU5meURvLXA4RVp4RkF6WkROR2NkWnE4OHB5TWhOWXhUZnZkVGRLRUZPdVZ5ci1U?oc=5",
+      "title": "ISWAP leadership crisis deepens with execution of four Shura Council members",
+      "summary": "Internal leadership conflict within ISWAP reportedly resulted in the execution of four Shura Council members.",
+      "original_title": "ISWAP Leadership crises deepens as Four Shura Council Members reportedly executed",
+      "original_language": "en",
+      "source": "zagazola.org",
+      "published": "2026-08-09T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete internal purge and executions within a terrorist organization (ISWAP), meeting non-state actor operational security reporting.",
       "related_articles": []
     }
   ]
