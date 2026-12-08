@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-07T11:55:46.891454+00:00",
+  "removed_at": "2026-12-08T11:55:19.835385+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -16293,6 +16293,390 @@
       "country": "Nigeria",
       "ai_relevance_score": 75,
       "ai_relevance_reason": "Concrete internal purge and executions within a terrorist organization (ISWAP), meeting non-state actor operational security reporting.",
+      "related_articles": []
+    },
+    {
+      "id": "242bcdfb2339270d",
+      "incident_id": "inc-56e5f387f3ee46ee",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPR1ViUFJxRk54eEtVVm9CWEpaZVhjVHNDSXAtUlhQc29qWGRRcjNNejQ5WWRVWlQ5LWpaMlVpVzlCRzI2ZXBZTVRFTFlEYmVtTlN1YQ?oc=5",
+      "title": "Explosives lab dismantled in Hadhramaut, Yemen",
+      "summary": "Security forces conducted a special operation in Hadhramaut, Yemen, dismantling an explosives laboratory and arresting wanted individuals.",
+      "original_title": "ضبط معمل متفجرات والقبض على مطلوبين أمنياً في عملية نوعية بحضرموت",
+      "original_language": "ar",
+      "source": "المنتصف نت",
+      "published": "2026-08-10T08:51:04+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Yemen",
+      "region": "Hadhramaut",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete counter-terrorism raid and seizure of an explosives production facility.",
+      "related_articles": []
+    },
+    {
+      "id": "e163c73264c168b5",
+      "incident_id": "inc-007c92aa88aa175f",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQzBmWVB3cy1HMzhfRWIxQWRmamlnVnhiXzR4QlM3eXc1el9kWEZUb0VMN0g4V2VYQV9ZcXJBVFFXQkdFT21XUWdZdmhUMi1qWUpock1ncEY3Sk9KaVRNUjNsZm54Y3lLMklsTV91LVJnMXRsbnF0NmR2YXVITk0zMjh1eE1pQ3FYOEhsVnhhRjZMU1RXZDZ1eU9TcG5wdw?oc=5",
+      "title": "Nigerian military and ISWAP in fierce gun battle in Dikwa",
+      "summary": "Nigerian military forces engaged in a fierce gun battle with ISWAP militants in Dikwa, northeast Nigeria.",
+      "original_title": "Nigerian Military, ISWAP In Fierce Gun Battle In Dikwa, Northeast Nigeria",
+      "original_language": "en",
+      "source": "HumAngle",
+      "published": "2026-08-10T08:36:03+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a direct clash and counter-terrorism operation between the Nigerian military and ISWAP militants.",
+      "related_articles": []
+    },
+    {
+      "id": "99145e70620dacae",
+      "incident_id": "inc-b263406e645d04b4",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2Qwc2lYUGlrSGVlZkVvU2pKY3FVOEdFVWZaaUtFbEV5TU10Mm9XVTIwSVJqekFGOUpGOXBTa01SU2pYMFBLV2gwYWxiUXpYT1ozNF9HZE5hOGdPTV9WcnlfSFpSandWMXEtTFYwckFaSXFVeXNqLUNYRnNhQ09LaXVROHdNNVNFTXBEQ01weXhEMy1wSEdxTmtWWW1CNU0?oc=5",
+      "title": "Troops foil terrorist attack in Katsina",
+      "summary": "Nigerian troops successfully foiled a terrorist attack in Katsina State.",
+      "original_title": "Troops foil terrorists’ attack in Katsina",
+      "original_language": "en",
+      "source": "Premium Times Nigeria",
+      "published": "2026-08-10T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Katsina State",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Operational report of a foiled terrorist attack.",
+      "related_articles": [
+        {
+          "title": "Troops foil planned terrorist attack in Katsina",
+          "original_title": "Troops Foil Planned Terrorist Attack in Katsina",
+          "original_language": "en",
+          "summary": "Nigerian troops successfully foiled a planned terrorist attack in Katsina.",
+          "published": "2026-08-10T07:00:00+00:00",
+          "source": "ZAgazola",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQem1xNkcxZm95WGRoX1h3cl9VQnQ4elFMcV9qR0IxcXVNV2xrbnl3RVBnVFJFVTZPSF9CMHFRLTA3eThSRzRvMWwyMWljakhXY0dMeVVhREI4OXk5Y0xPLWhQQU1NWm41TG5mcGxXRmtCdUZ4eVZYeFBEU1U1bWl2ZDZpbHAyUDZoTWlKdTR3YUJBY2JVbkFB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bec58504e15204af",
+      "incident_id": "inc-4b10a6ef32f9567b",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRktISGFIV3I0bVY3SGtZcnU3M09qWkJoRDBhd2ZVYkZET1gxbms2MU90TXdhSDkwOHJVX1Bac1dTUHdYYWc0TGlKZWs1Zkdia2pkYjFDY2h0alVvU0tkcndVQkhVM29IRmp6TU5hVEtRSjlobGIxSV8tWmozSVI2TEJ0T2dLZ3QzbExxQkE1M3lHYVpsMlhLNE9GYTNXaTVmMGh30gGnAUFVX3lxTFBOMUtjUFZyM29FenFTaGpRczRtZm1BS3BoMHRQa242aXVvTWhYYU0zNGs1dW1WY1FKZi1jb2pTQlRqdVNjbUFrT3RpaFBJX2JUbXlvcWZfMjhLakFSMGFkak1aazB5SFlPcmJFXzJsZ3dPUDllbnNNcW1pd3g2dndYTUZ5bXgtWWI5b0xiZERmTFZYcHllaVZiQms4ZXF2M1E4NnNBNG1J?oc=5",
+      "title": "ISIS-linked ricin plot disrupted in India",
+      "summary": "Indian authorities arrested individuals involved in an alleged ISIS-linked plot to produce ricin for bioterrorism purposes.",
+      "original_title": "India’s ricin plot bust exposes ISIS push towards bioterrorism",
+      "original_language": "en",
+      "source": "The Tribune",
+      "published": "2026-08-10T07:00:00+00:00",
+      "category": "Biological Terrorism",
+      "categories": [
+        "Biological Terrorism",
+        "Arrests",
+        "Attacks",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "India",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "The article reports a specific, recent, and concrete security event involving the disruption of a biological weapons plot by a named terrorist group.",
+      "related_articles": [
+        {
+          "title": "NIA Court rejects bail for Ahmedabad doctor accused in ISIS ricin plot",
+          "original_title": "NIA Court Rejects Bail to Ahmedabad Doctor Accused of Prepa…",
+          "original_language": "en",
+          "summary": "A special NIA court in Gujarat has denied bail to an Ahmedabad-based doctor accused of planning a terrorist attack involving the biological agent ricin on behalf of ISIS.",
+          "published": "2026-08-10T07:00:00+00:00",
+          "source": "GujaratSamachar English",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRmVEaEV4d2dWdWxtSE01NUQ5RWNlbHhBaVlTeTJSYjdhTUdwRjY1YXNTeng5QmEzYm42T3dZZ19jak54OFRDSmZtWEd3ek9fMlUyemlnQ2Zpb3l5ZEl4U2c1dUVCSlU5LURFU25PVzFjQXU1LTZNYnFJZEthTkU3WlkwVUJhYmlrUHhaUjdwM2xKTEhMWHJBZW4tb2RfV1pDTno2R3FNQTFPcWlTejg3N3Z2eWxHbHEtYzQ0YUR3WQ?oc=5"
+        },
+        {
+          "title": "NIA Court rejects bail for Ahmedabad doctor accused in ISIS ricin plot",
+          "original_title": "ISIS Ricin terror plot: Gujarat NIA court rejects bail plea of accused Jihadi Dr Syed Ahmed Mohiuddin",
+          "original_language": "en",
+          "summary": "A special National Investigation Agency (NIA) court in Gujarat rejected the bail application of Dr. Syed Ahmed Mohiuddin, who is accused of being involved in an ISIS-linked plot to manufacture ricin.",
+          "published": "2026-08-11T07:00:00+00:00",
+          "source": "OpIndia",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcmswZno5aXVLUV9wOWhoVDRtR3dGN2Z0R196STB2UUhiOEhQWE5wR3VaX2hBeG51TWNXYV96eVJPSmtReldxdmItbHBQRkNQc3FHN0VpMlcxN09IOFliSTF2Q2xzWGd3dmFYZ285d3FQVE9IQ3ByTzFZcXNOZVlTcVhzR1NwMHdHM2Uxb0l6MzVHY0pPcTNZTEVJMThzZTczU1lrVmlDVEI1VVRxRjluTDlOOVhiSDlzSTlob2VGRQ?oc=5"
+        },
+        {
+          "title": "Large explosives seizure in Gujarat ahead of Independence Day",
+          "original_title": "1,500 kg gelatin sticks, 4,000 detonators seized in Gujarat ahead of Independence Day",
+          "original_language": "en",
+          "summary": "Authorities seized 1,500 kg of gelatin sticks and 4,000 detonators in Gujarat as a preventive security measure before Independence Day.",
+          "published": "2026-08-10T07:00:00+00:00",
+          "source": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmNoc3M3REdockpRdDlVUUpweU1qVmFwcmJiMzNLa1pDS1BEVGNiM1NUT0VkcmdSSGlHU2tiNDAxY2FRTHRmbGo3X3JFWXVSd0R1WFdTZi1oeUE3cVJuSl8wZko3SXVuc1RiUXE1c091anIxRDNrVXBVaUJZRnl2dEI3MXRKLW9Gd0s3dzZHY2NkNDdnSDBZX3RHLWRaLWl6aGxvZlZ3a0dDbEY4aVdFN3Nsc2xTNVZHbFQxNE8tTdIBxAFBVV95cUxPQUU1LTV0Tk84ZWMzc3NUMVJ4alJLQnNnR29jaHhRQlZscUFMcmM1b1drRkxjbHBFX0NRR0xFTjIwSjRaZ3VNWXpxUTJ3TmFaSVlWSkxCUGdOQnFWLVBlbFk5VVhKTVFUazlieXFieFRkQzVmRndNM2lmZ1lOWFJkTllmcnRHaGlmM0VvRldaMDZGUVpEVWhnS3NuRklVd2swT2ktQm9RaUJHMW5oVWdVWG9YLThPMzR5VmxLZFFMNHpvY2hT?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d185c21772ed3cc7",
+      "incident_id": "inc-3a2e59a637596394",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQ0lZOUZycmY0aXZyVlVJMDMyaDdjTXdLSlQ4aGxjX1ZlYUFFdGlNV3hKV2ZHYnBxM1ZtR25GcElDS3phYkt3X3lXNW9zaDBHakNNR1ZYcEtuZ3FJUk95Y0l1RTdEZTAyUE5xWi1GQWREUWxCV2JCNDNyS0pqbjY3STgybGMzX1BUZmc1akxCQ1p5Qkg0N1NOZUoxdjBFaHRuSXdQdmhBbkdCM0xNR3JVLVllN3VtemZnZ0tNV2M1cW5rY2RobDlWUHQxOXJudVk2ckJWVlkxamdXMjVGcTlWZ1piOTludGVGVVRSdFg5WVI0enU4eWthd0VVT1ZtYkhaVjhRZlBTZVBuU3F5VHNTX254c05QZw?oc=5",
+      "title": "New arrest in the bombing attack case against Italian journalist Sigfrido Ranucci",
+      "summary": "Italian authorities have arrested a suspected mastermind in connection with the explosive device attack targeting journalist Sigfrido Ranucci.",
+      "original_title": "Une nouvelle arrestation dans l’affaire de l’attentat à l’explosif contre le journaliste italien Sigfrido Ranucci",
+      "original_language": "fr",
+      "source": "Le Monde.fr",
+      "published": "2026-08-10T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Italy",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a new arrest in a targeted bombing attack investigation.",
+      "related_articles": [
+        {
+          "title": "Italy: Suspected mastermind arrested following attack on journalist",
+          "original_title": "Italien: Mutmaßlicher Auftraggeber nach Anschlag auf Journalisten festgenommen",
+          "original_language": "de",
+          "summary": "Italian authorities have arrested a suspect believed to be the mastermind behind the attack targeting a journalist.",
+          "published": "2026-08-11T07:00:00+00:00",
+          "source": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcG9oYWEzd2RMeDlPMGpUMktWOVpsSV9zX1FtR1BoNmJuTnUtMjlGT2tBTXM4VjFkVlJ6ckg4RWFiTHd5aVFzU2F0OV9MY0VPek81M3JkYVZtZkRGaWJ5aWE3Nm43bXVBcklPZXNrLTV5U0g3UVAzc0dYbzFYclBhV1lGTVBOeXlCZ21HRFcyLU1RQllvU2ZIQTVJRmM0SFBrMmEzeEdkUzRtWmxNc2tUc0RvNE9RcjFQMy1pYzg5TXlzaHJNMUZ2aC1kVFZfcTM4WFdscnBRU0ZjMndvWlphamItNFBJWkdCenlqUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0f576808d905540b",
+      "incident_id": "inc-384693169a0aa587",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHFoNjA3VVdMOGN3OUhlZ1pOTVJIYS10bF9wc24xUUZCU01PUHMxMlk1Q1ZHTmNObkhxM0QxT1I3dEhIcGo0Yk9zXzJ0MTBKeW96cWtqMGUteFlNemQ3Q2tKbmFQM20xWkdULTBaUWNNdkMtUGFxcUc3WlMwdS0wdzlVbk5DdEtEb1dDb2dHYWY2bkJqMVBxOHN3?oc=5",
+      "title": "Suspect detained with assault rifle in potentially foiled attack",
+      "summary": "Authorities arrested a suspect carrying an assault rifle, potentially preventing a planned attack at a snack bar.",
+      "original_title": "Mord durch Zufall verhindert?: Mit Sturmgewehr zum Imbiss? Mutmaßlicher Anschlag gestoppt",
+      "original_language": "de",
+      "source": "DIE ZEIT",
+      "published": "2026-08-10T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a concrete arrest and weapons seizure related to a potential planned attack.",
+      "related_articles": []
+    },
+    {
+      "id": "a6d8adeef13fe774",
+      "incident_id": "inc-3e1c5f4ed973a7e8",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTGFxXzBocGZCbGdYbl9TM2RjVzZfY0FwOGlBYU9jX1B3WGtLcW45cGVtQlhNazRJMlEyTFZ6RTdHRjFtYk8xYkhyQ1BHUXJ5YVdjTmNRZHMtNnk3c0ZmRDRVWm9nbVgtOGlvRGs4NDZnN1l4REJkWDJ1TDM2TGdqcHVtMmzSAYABQVVfeXFMTzZ2YUk4UDhENXNmZFAxUzlGSUttcUlRUXB4MlloblZDOGZNaUpUcDlwWXFNTEV3WjI1cWU5MWpaUlJNdEZDdDNjcnRsUk9OTjU5a3p3ZC1WTy01cWJNMGIwWFFkN2YwbDU0Sm54UWl6bGg0WDM5RHZYRXhicjA4cFc?oc=5",
+      "title": "Airstrike against ISIS in Iraq",
+      "summary": "An airstrike operation was conducted against the ISIS terrorist organization in Iraq.",
+      "original_title": "Irak'ta DEAŞ'a Hava Saldırısı",
+      "original_language": "tr",
+      "source": "Son Dakika",
+      "published": "2026-08-10T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Iraq",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports an active military operation/airstrike against ISIS.",
+      "related_articles": []
+    },
+    {
+      "id": "5f1b8765bba82533",
+      "incident_id": "inc-5c8487051e00beb6",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjU4TTdtYkgtMXpySTE3M3EtTl92bDRKTlBhd3RTOTFwdnpZcmg3N2JXeWxPNkU4b1NZeWJ0ckJKcHRGcEJSLU9zemNXNnVDWFZLUGZpUGFKcThHT2kxTkVZX0llUVZNTWRnaGV2Q1FQcEl3aTQxa3N4WklIR3pUd0ZRUUpFQ0NjcVNQbVBvMm1fM01FUHBmSmNNYVR5cnEtd05ibA?oc=5",
+      "title": "Sister of fugitive FETÖ member Burkay Karatepe arrested by Turkish authorities",
+      "summary": "Turkish security forces have arrested the sister of fugitive FETÖ member Burkay Karatepe during an operation.",
+      "original_title": "FETÖ'cü terörist Burkay Karatepe'nin ablası tutuklandı",
+      "original_language": "tr",
+      "source": "TRT Haber",
+      "published": "2026-08-10T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "FETÖ",
+      "primary_event_type": "ARREST",
+      "country": "Turkey",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete operational arrest linked to a wanted terrorism suspect network.",
+      "related_articles": [
+        {
+          "title": "FETÖ'cü terörist Burkay Karatepe'yi ablası ve babası dağlık alana bırakmış",
+          "original_title": "FETÖ'cü terörist Burkay Karatepe'yi ablası ve babası dağlık alana bırakmış",
+          "original_language": "tr",
+          "summary": "FETÖ'cü terörist Burkay Karatepe'yi ablası ve babası dağlık alana bırakmış TRT Haber",
+          "published": "2026-08-12T07:00:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNFpnMEs1SnBzTm5JdW5OVVdzcFJzZ0hsRDBMV1duaTRpSGRIOHJzVXd0T21RSlpHeDFjbmtiNDk1Nmk0WFhLb29ab0pWdEN4bEdjVE5uVUxraXEydG94dExiWWVINDdrTk0yRGtTb19YSVExWGd5X2FEZGdXQ1ZyRVQ2SnJkd3pfMXNkSldtZUd6RnlrS0ZoaXpxRlMydnVHMEl5WEszWG5iVFlyMmJDdkRONkJrdlpTMkxQNUJoTQ?oc=5"
+        },
+        {
+          "title": "Details of operation against fugitive FETÖ terrorist Burkay Karatepe revealed",
+          "original_title": "Firari FETÖ'cü terörist Burkay Karatepe operasyonunun detayları ortaya çıktı",
+          "original_language": "tr",
+          "summary": "Turkish authorities uncovered operational details concerning the pursuit and actions of fugitive FETÖ terrorist Burkay Karatepe.",
+          "published": "2026-08-11T07:00:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT0pTYnB5Y2JYV3hPYjB5RENKNFduVGJnYWJ3Q0FrZ3N6Uy1LcTUyN1J3MjNHVXl2UEY1cUZzS3pRWU5XYi1FRktCNVkybkRKeE1WeVd6T2dEd0JyOGJyWm1KZXdjQU90RHZySG9sRjVYVU1SeU03a3VXMGJDdFd0eFhUS3NudjU0WVlNTXYzWDFBMnNsMDc2VVhLclRWWEhZd28xWnc1Q1I3eXVZcWJ0Nm9hNE9vdHN0M25UbQ?oc=5"
+        },
+        {
+          "title": "Three FETÖ members preparing to flee abroad captured in Turkey",
+          "original_title": "Yurt dışına kaçmaya hazırlanan 3 FETÖ'cü yakalandı",
+          "original_language": "tr",
+          "summary": "Turkish security forces apprehended three individuals linked to FETÖ who were attempting to escape abroad.",
+          "published": "2026-08-10T07:00:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcVFoMms3TFhCWHBHV3pBQTRfMnY5UE9VNjN2VUJwb3lrWE5xbDJIWk1CR05BZmdsb3Q3T0NMZDdBTDBpUXlaN2cxUHdTcHJhS1JmVGotSFEzYmgwbGdsU3FBUXcwS3R2eTZTa2xKREtTUndseXRUZVE1eS1qOVktSkJnaHlWX3lLNUFPZ2pfZDhDazdjZzdDM2VfY0NiYU9Zbnc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5d108c9996ab7c41",
+      "incident_id": "inc-3f94787d27b0f316",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6MFpMdXFraFI3QTJVOWVpZ3p6VEFnRGRDbVJ3NkNFVTY2c0FlMlhwUlo5SmxfeXhnbm5uSmtZWTRmQzZteEhHaUpiZHhJSGfSAUtBVV95cUxPOUp5NDU2QzZwS1dETG13ejZ1UzdxRmpzdDFWY2l4ZUQyYUI4MDVPU21kTHR4WElsYnBNTWx4ci1XbDc4aWg4VkZVZDA?oc=5",
+      "title": "FSB reports prevention of terrorist attack against Russian military in Kherson region",
+      "summary": "The Russian Federal Security Service (FSB) announced it has thwarted a planned terrorist attack directed against Russian military personnel in the Kherson region.",
+      "original_title": "ФСБ сообщила о предотвращении в Херсонской области теракта против военных РФ",
+      "original_language": "ru",
+      "source": "Интерфакс",
+      "published": "2026-08-10T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Ukraine",
+      "region": "Kherson region",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports the disruption and prevention of a terrorist attack plot by security services.",
+      "related_articles": []
+    },
+    {
+      "id": "ca736dd875450a2e",
+      "incident_id": "inc-8702b9fbc8a568e4",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbmg1ZzhGLTNNelFYcXhuMmZ0dkRfTEZ3cHpqRzNYVUliNEpsQ0luRnRxNGhxR3NvVTNFcWl1ZnpJeW9oVkpwbUVXUDMxNGxrRTktQTJMYzlvcm1BSzVpaW1JWXZwTTFQWkN4UDhJXzFKakFXS0Q4VkFCV2lqR1B4OUg5YU5aai1ydy1WWE9GbVBhRnc5OHBndUhrNzJWUi1PanQ1MnNUSVNBbkE4UWFQTnlsanBBUzlEeEJv?oc=5",
+      "title": "Mozambique: Terrorists demand ransom after kidnapping loggers in Quissanga",
+      "summary": "Suspected terrorists in Mozambique have demanded a ransom following the kidnapping of loggers in Quissanga, according to an AIM report.",
+      "original_title": "Mozambique: Terrorists demand ransom after kidnapping loggers in Quissanga — AIM report",
+      "original_language": "en",
+      "source": "CLUB OF MOZAMBIQUE",
+      "published": "2026-08-10T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Mozambique",
+      "region": "Cabo Delgado",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a terrorist kidnapping incident and subsequent ransom demands.",
+      "related_articles": []
+    },
+    {
+      "id": "18c741ba7018a253",
+      "incident_id": "inc-c5fcc263f5c9891c",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdE1GREhFV3AwTExRR2lYRm9Yc1FmdGtPVFdfa1BMRXFCcHZBUExZLTFuaWZuMmJ4bHdraXBUOUhJcHYtQU5jMkpvdEJkVkI2bkxlbzlBcVN4MXM3b0N1d1BTdjRWZzNaOU9tTGtERmp2Ny1oa19ZaUs3MFVtLVZMajA3UE51d080Yy1CdlplbHR4WGxXbENpWHVrT21VNXgtSjJZX0dEUzBISnhOOVlnNy1TNnM?oc=5",
+      "title": "Police investigate bomb threats from 'terrorist group' on Instagram",
+      "summary": "Police in Scotland are investigating bomb threat content posted by an account claiming to be a 'terrorist group' on Instagram.",
+      "original_title": "Cops probe 'bomb plot' threats made by 'terrorist group' on Scots Instagram page",
+      "original_language": "en",
+      "source": "The Scottish Sun",
+      "published": "2026-08-10T07:00:00+00:00",
+      "category": "Chemicals and Explosives",
+      "categories": [
+        "Chemicals and Explosives",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "United Kingdom",
+      "region": "Scotland",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Reports a police investigation into online terror-related threats.",
+      "related_articles": []
+    },
+    {
+      "id": "b6e0e0400ed50193",
+      "incident_id": "inc-7b3db89f05b2144e",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV1hLZzlSMDVUS0N6SjM3Y2lIRnJ6MUNmTGZ2a0RRazk2SnlHUlpLcTZsbnhIdWVTazRDd18xdnI3MWpSNW9kSDFMdExEOFNzbWJXZng4RFVpeFQzQllGNkR4LXNBZHFibXFqX2J1YXIwdk5QckRXVlVCOHRSS2FzRnIyRUFnZFMzSXhQUDVxVXNVODBxVU5YVDN2TG82ZUtwOEHSAaIBQVVfeXFMTkplTXhONkNDOWhyZTg5YlZROHE5MGdqSnFGUlhQQmp4Uk5IanlTbkRVdTJNQzR4eWNiWFpTSEpGOU11QzltOXRqNEUzbXBjSmhfLW1VYm1TV1d4emNGUUpyQXBRQWdJYV80blhZWlJ6aDVmSjE5LUtMMENRYTM0VDNYQ2p2UWxCbFIzRkVhNVJWNUZmdXBSdUtRN1ZYZ3lBaVB3?oc=5",
+      "title": "17 CJNG suspects arrested for attack on councilwoman",
+      "summary": "17 individuals suspected of belonging to the CJNG were arrested following an attack on a local councilwoman.",
+      "original_title": "Detienen 17 presuntos del CJNG por ataque a regidora",
+      "original_language": "es",
+      "source": "Milenio",
+      "published": "2026-08-10T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "CJNG",
+      "primary_event_type": "ARREST",
+      "country": "Mexico",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Operational report of arrests of a known organized crime group for an attack.",
+      "related_articles": []
+    },
+    {
+      "id": "34b375c61e5ca5f0",
+      "incident_id": "inc-d0e3c6b996c5cc4e",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM21ITG0tb2Jpb29WcVZ2ZUhkRC1iQ3NuejlraWZsdGQ4aVRNaC04OE9qdnBRRGxUUFJ4QWtWcmJPWGl5YkFtWnlWZ1BHbWJMTVpLVzFkNEZ6MHRKem1VMUpnYWRlU0tycENDcU5sZUdxZlJhcjR1M09fUFo3TEZRd0ZzY2J4RDdXdTJqbDl2QWFNcm5oTTdJMm11WHNqTTl2cVRGbFFSOUR1RHJ0dTkxcUVzT2dpUWFyUUdhNUEtVnFuX0J4bUttSkVFZnJHRC0wMndmVTR5OTJXam1YTFNEYVh6S29wUTZfNThlUA?oc=5",
+      "title": "Troops ambush and disrupt attack by Lakurawa group",
+      "summary": "Nigerian troops successfully ambushed members of the Lakurawa group en route to attack a community in Kebbi State, recovering equipment.",
+      "original_title": "Troops Ambush Lakurawa Terrorists Heading to Attack Kebbi Community, Recover Motorcycles, Communication Equipment",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-10T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Kebbi State",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete, successful counter-terrorism ambush against militants.",
+      "related_articles": []
+    },
+    {
+      "id": "75c3f40abd6302cf",
+      "incident_id": "inc-4865304556286715",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14OXVvejFITXl0cmE2WVg1WFpGQkxfaEdpemc3NlZqeWhuOWxrZ3BMbTdpRTFBZk1IVEV1bFM1cWUwUFRlc1RLcDBHaXRudzdyaHZITFNPWlJSZVdLc1BiRGZNazhOVV9xdTZUaE03dFVxXzIyOURB?oc=5",
+      "title": "ADF rebels kill 14 farmers in DR Congo",
+      "summary": "ADF (Allied Democratic Forces) rebels killed 14 farmers in an attack in the Democratic Republic of Congo.",
+      "original_title": "ADF Rebels Kill 14 Farmers In DR Congo",
+      "original_language": "en",
+      "source": "HumAngle",
+      "published": "2026-08-10T06:36:31+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ADF",
+      "primary_event_type": "ATTACK",
+      "country": "Democratic Republic of the Congo",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete, deadly attack by ADF rebels against civilians.",
       "related_articles": []
     }
   ]
