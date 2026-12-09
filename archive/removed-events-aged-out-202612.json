@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-09T11:54:46.440381+00:00",
+  "removed_at": "2026-12-09T18:00:34.552503+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -16967,6 +16967,39 @@
       "ai_relevance_score": 70,
       "ai_relevance_reason": "Reports a concrete operational arrest of a terror suspect.",
       "related_articles": []
+    },
+    {
+      "id": "530717bb009a14c0",
+      "incident_id": "inc-f63b07ce8dd5eef1",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOYUFTZ3p2dDNDTy1XeDR6bF9OVnVnODhZOE9NOFlJVkxHSFRTeV9kMjI0Uno3VHNLb1BhRHhxeWdoa0c5NFJJZWZpb0hfLWVjTkZ6Q29iSjFyLVJudi0wX2tNeGVidjF5Zmc3c2c5RHc4aTR0OW45dzUxQjItSGdlU2QwSm8zUWdzZ1lxLW4zaEdEVjVpX0VpODlSekVIYjdHZHZtdDZQcHNLX2MxWVNpM0ZOdDdOaGp3S0haR2J5X0xYWVptOV9pcTIxNEpocjRSTTF2R0VUZnFfczQtcVZmRzdvY1JmdU1lcGpjRk9hei1xbkhFZ1BGZmh6QmFaR3JhaTAzX3BBQS1LT0tIaE9yWTkxZ1JxaXRTdjJreVVOS1RNYVFmU1NzQlNoaDVoTmV0WUdFdWxIZ0duXy0wTEFLZXVVcEFpY0tWOHVIR1NhcVBHUUlhNldPOGJKWWU2d9IB4wJBVV95cUxPX0VRMURTbjRGalNmaDZhS2JQbmVKUWJuVmtQUVZjZ19pQ3RWX3diRWZnemtBdmZXRTY5OVA5NGpwa1VxTFMzbTJCUXBNU3U2Vk00dXg2U2NROW0zaUR4akM1SDBLaVkwblFPdlMwLU9vYk9pS0twQVJDUDJYRTNKRmNDYWtzV3lvQkxYelRCQzZtX0loZ0dKOGNEWVNxOTRBVXNyZUNaYmR6S2FERnZ4dUpKQ1JKeGRmUTFHR0hTX281WnNJYzZNbFVPWXlteDlqRnhZVE92MXplNElQVlFIMTEtNF9uczR6QWtad19qRllZTDVzRE1mR29jaDZ0MF9oU2Z5aVpDSVZVUHZoLUgzQXlEZUEyM1FCeHBqUzkzQWE4cUtVRHlacVozWGVOaUtUSWdrTnhPa2dBdm1WLUxJRDdEc2U2ZkNLam9Mdm9USFZiQWJFWkx6QmJPbS1fdy13SEg0?oc=5",
+      "title": "Foiled terrorist attack at Adigeo shopping center in Verona, suspect arrested",
+      "summary": "Authorities foiled a terrorist attack at the Adigeo shopping center in Verona following international alerts, arresting and expelling a 22-year-old suspect.",
+      "original_title": "Attentato sventato al centro commerciale Adigeo di Verona, l'Albania e l'allerta terrorismo da Usa e Bruxelles: «Quel 22enne un caso raro, a Tirana un islam moderato»",
+      "original_language": "it",
+      "source": "corrieredelveneto.corriere.it",
+      "published": "2026-08-11T14:45:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Italy",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Concrete counter-terrorism disruption, arrest, and expulsion of a suspect planning a shopping center bombing.",
+      "related_articles": [
+        {
+          "title": "22-Year-Old Terrorist Arrested and Expelled at Canova Airport: Planned to Place a Bomb at Adigeo Mall in Verona",
+          "original_title": "Terrorista 22enne arrestato ed espulso all aeroporto Canova | l obiettivo era piazzare una bomba al centro commerciale Adigeo a Verona",
+          "original_language": "it",
+          "summary": "Italian authorities arrested and expelled a 22-year-old terrorist at Canova Airport who plotted to bomb the Adigeo shopping center in Verona.",
+          "published": "2026-08-11T14:45:00+00:00",
+          "source": "zazoom.it",
+          "url": "https://www.zazoom.it/2026-08-11/terrorista-22enne-arrestato-ed-espulso-allaeroporto-canova-lobiettivo-era-piazzare-una-bomba-al-centro-commerciale-adigeo-a-verona/19558953/"
+        }
+      ]
     }
   ]
 }
