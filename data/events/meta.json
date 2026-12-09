@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "4adcc3464d1ba17300c7924ea00ff3743a6fa8ac6b192c21e13e30bb7303a452",
+  "events_sha256": "81f4bf906c7b192d53eea70cc8840d19fbf05f33e92abe259158584bf9c55b65",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,14 +41,14 @@
   ],
   "months": {
     "2026-12": {
-      "events": 1030,
-      "bytes": 6125251,
-      "sha256": "bb5115dadb2ad23ad7245205541f9bfe5f394ae96fd1661c35dbca197785d88c"
+      "events": 1084,
+      "bytes": 6455878,
+      "sha256": "02c77ddb910fd4952b0be73759856c02fc784b754d883da2dd8d5e36ee94498b"
     },
     "2026-11": {
       "events": 4151,
-      "bytes": 25896129,
-      "sha256": "022810a5fc42b58538ad556dbb9e10b44185b0ac5c0d2dbfffdffd22647c3397"
+      "bytes": 25897923,
+      "sha256": "46e2b4b420754f64962e7435a6185f4c0503383e1d5625a02089c28e36696bfa"
     },
     "2026-10": {
       "events": 3617,
@@ -220,39 +220,39 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-08T17:19:16.434268+00:00",
-      "last_attempt_at": "2026-12-08T17:19:16.434268+00:00",
-      "published_at": "2026-12-08T18:02:58.352730+00:00",
+      "run_started_at": "2026-12-09T05:18:53.277031+00:00",
+      "last_attempt_at": "2026-12-09T05:18:53.277031+00:00",
+      "published_at": "2026-12-09T05:56:45.465849+00:00",
       "recent": {
-        "candidates": 3425,
-        "reviewed": 3425,
-        "cached": 2523,
-        "new_reviews": 902,
+        "candidates": 3496,
+        "reviewed": 3496,
+        "cached": 2369,
+        "new_reviews": 1127,
         "official_auto_accepted": 0,
-        "retained": 186,
-        "rejected": 3239,
+        "retained": 217,
+        "rejected": 3279,
         "pending": 0,
         "status": "complete",
-        "calls": 42,
-        "primary_calls": 30,
-        "overflow_calls": 12,
+        "calls": 35,
+        "primary_calls": 31,
+        "overflow_calls": 4,
         "reasons": [],
-        "window_start": "2026-12-05T17:19:16.434268+00:00",
-        "window_end": "2026-12-08T17:19:16.434268+00:00"
+        "window_start": "2026-12-06T05:18:53.277031+00:00",
+        "window_end": "2026-12-09T05:18:53.277031+00:00"
       },
       "backlog": {
-        "candidates": 560,
-        "reviewed": 560,
-        "cached": 515,
-        "new_reviews": 45,
+        "candidates": 557,
+        "reviewed": 557,
+        "cached": 517,
+        "new_reviews": 40,
         "official_auto_accepted": 0,
         "retained": 1,
-        "rejected": 559,
+        "rejected": 556,
         "pending": 0,
         "status": "complete",
-        "calls": 4,
-        "primary_calls": 2,
-        "overflow_calls": 2,
+        "calls": 1,
+        "primary_calls": 1,
+        "overflow_calls": 0,
         "reasons": []
       },
       "maintenance": {
@@ -273,25 +273,23 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1217,
+          "successful": 1220,
           "empty_feeds": 462,
-          "throttled": 14,
-          "deduplicated_urls": 288,
-          "failed": 3
+          "throttled": 11,
+          "deduplicated_urls": 288
         },
         "gdelt": {},
-        "errors": 3,
-        "status": "partial"
+        "errors": 0,
+        "status": "complete"
       },
       "reasons": [
-        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7977,
-        "retired": 480,
-        "cancelled_history": 436,
+        "expired": 8093,
+        "retired": 466,
+        "cancelled_history": 428,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -305,28 +303,28 @@
           "per_run": 100,
           "per_day": 300,
           "used_this_run": 32,
-          "used_today": 55
+          "used_today": 87
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 14,
-          "used_today": 22
+          "used_this_run": 4,
+          "used_today": 26
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 4,
+        "historical_calls_used": 1,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 10052,
-        "unlocated": 500,
-        "completed_unlocated": 500,
+        "located": 10104,
+        "unlocated": 502,
+        "completed_unlocated": 502,
         "outcome": "success",
-        "processed_this_run": 45,
-        "review_required": 347
+        "processed_this_run": 54,
+        "review_required": 348
       },
       "categories": [
         {
@@ -351,19 +349,18 @@
           "stop_code": "http_503"
         }
       ],
-      "finalized_at": "2026-12-08T18:04:15.997859+00:00",
+      "finalized_at": "2026-12-09T05:58:02.152447+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 14,
-        "gemini-3.1-flash-lite:503": 7
+        "gemini-3.5-flash-lite:503": 4
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 111,
-        "events_published_median_14d": 136.0,
-        "new_reviews": 902,
+        "events_published_last_24h": 100,
+        "events_published_median_14d": 141.0,
+        "new_reviews": 1127,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -379,31 +376,31 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 08 Dec, 19:02 Paris: Recent intelligence highlights critical counter-terrorism and security developments globally, notably including a major thwarted FARC car bomb attack and the neutralization of dissident leaders in Colombia, ongoing multi-front counter-insurgency operations resulting in militant casualties in Borno State, Nigeria, and foiled terrorist plots alongside significant arrests in Russia.",
+      "overview": "As of 09 Dec, 06:56 Paris: Counter-terrorism operations and violent attacks over the past 24 hours highlight significant security incidents, including a thwarted car bomb attack and the killing of FARC dissidents in Jamundí, Colombia, an IED explosion along the Damboa-Maiduguri highway in Borno State, Nigeria, that killed nine individuals, and a major security operation evacuating 300 people following a disrupted terrorist plot targeting the Jewish community in Sarcelles, France.",
       "developments": [
         {
           "event_id": "10a5ad1db49e4bc7",
           "severity": "CRITICAL",
-          "category": "Chemicals and Explosives",
+          "category": "Counter Terrorism Action",
           "headline": "President De La Espriella confirms thwarted FARC attack and two dissidents killed in Jamundi",
           "detail": "President Abelardo De La Espriella confirmed the interception of a car bomb and the death of two suspected FARC dissidents during the security operation in Jamundi.",
-          "location": "Colombia"
+          "location": "Colombia, Jamundí"
         },
         {
-          "event_id": "dfe3095d1a1c00e1",
+          "event_id": "7cf53508d7576f6b",
           "severity": "CRITICAL",
-          "category": "Counter Terrorism Action",
-          "headline": "Troops foil ISWAP attack, killing 14 terrorists in Borno",
-          "detail": "Military forces foiled an ISWAP attack and killed 14 terrorists, including commanders, during operations in Borno State.",
-          "location": "Nigeria, Borno"
+          "category": "Attacks",
+          "headline": "Nine killed, others injured in IED explosion along Damboa-Maiduguri highway",
+          "detail": "An improvised explosive device detonated along the Damboa-Maiduguri highway, killing nine individuals and injuring others.",
+          "location": "Nigeria, Borno State"
         },
         {
-          "event_id": "082860b50a874552",
+          "event_id": "bd6bea8251108b00",
           "severity": "HIGH",
-          "category": "Arrests",
-          "headline": "Six Kuban residents detained for preparing terror attack",
-          "detail": "URA.RU reports the arrest of six Kuban residents for plotting a terrorist attack.",
-          "location": "Russia, Krasnodar Krai"
+          "category": "Attacks",
+          "headline": "Sarcelles: 300 people evacuated following suspected terrorist attack plot against Jewish community",
+          "detail": "Authorities in Sarcelles evacuated 300 people as part of an operation addressing a suspected terrorist attack plot targeting the Jewish community.",
+          "location": "France, Sarcelles"
         },
         {
           "event_id": "b7f88f58a0d8ad2c",
@@ -414,17 +411,17 @@
           "location": "Colombia, Antioquia"
         },
         {
-          "event_id": "7cf53508d7576f6b",
+          "event_id": "85355dd3c9ca79a4",
           "severity": "HIGH",
           "category": "Attacks",
-          "headline": "Nine killed, others injured in IED explosion along Damboa-Maiduguri highway",
-          "detail": "An improvised explosive device detonated along the Damboa-Maiduguri highway, killing nine individuals and injuring others.",
-          "location": "Nigeria, Borno State"
+          "headline": "Terror alert in Sauerland: Eslohe student planned to kill 16 people",
+          "detail": "A terrorist plot was uncovered in Sauerland where a student from Eslohe planned a deadly attack.",
+          "location": "Germany, Eslohe"
         },
         {
           "event_id": "215d527adf2fc0cd",
           "severity": "HIGH",
-          "category": "Chemicals and Explosives",
+          "category": "Arrests",
           "headline": "Two teenagers detained for Zhytomyr bombing",
           "detail": "Two teenagers have been detained in connection with a car bombing in Zhytomyr that killed a Ukrainian officer.",
           "location": "Ukraine, Zhytomyr"
@@ -433,9 +430,9 @@
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-08T18:02:45.728812+00:00",
+      "generated_at": "2026-12-09T05:56:31.056285+00:00",
       "candidate_events": 80,
-      "top_hash": "92227f2c650d929318dcb6507f0d8d60154c784f1030675959b7d79433955991",
+      "top_hash": "8d33e34b87e8753b21908394ab4d64b1dfb1c6c539d0f5ad4ead4eb0e7934a05",
       "top_event_count": 10,
       "reused": false
     },
@@ -713,10 +710,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 87,
+      "corroboration_hold_same_minute_burst": 83,
       "corroboration_hold_listed_outlet": 2,
-      "already_reviewed_articles": 2279,
-      "duplicate_input_articles": 9496
+      "already_reviewed_articles": 2185,
+      "duplicate_input_articles": 9305
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -798,8 +795,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-08T18:02:58.352730+00:00",
-    "number_of_events": 10552,
+    "last_updated": "2026-12-09T05:56:45.465849+00:00",
+    "number_of_events": 10606,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -812,23 +809,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 10507,
-      "ai_processed_this_run": 45,
-      "ai_pending_at_start": 45,
-      "city": 3830,
-      "region": 3330,
-      "country_capital": 2892,
-      "unlocated": 500,
-      "mapped_total": 10052,
-      "high_confidence": 9111,
-      "medium_confidence": 1013,
-      "low_confidence": 428,
+      "cached_events": 10552,
+      "ai_processed_this_run": 54,
+      "ai_pending_at_start": 54,
+      "city": 3857,
+      "region": 3340,
+      "country_capital": 2907,
+      "unlocated": 502,
+      "mapped_total": 10104,
+      "high_confidence": 9157,
+      "medium_confidence": 1020,
+      "low_confidence": 429,
       "methods": {
-        "ai_city_geonames": 3696,
-        "ai_region_coordinates": 3327,
-        "ai_unlocated": 149,
-        "ai_country_capital": 2891,
-        "unresolved_city_no_capital_fallback": 313,
+        "ai_country_capital": 2906,
+        "ai_city_geonames": 3723,
+        "ai_region_coordinates": 3337,
+        "ai_unlocated": 150,
+        "unresolved_city_no_capital_fallback": 314,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 102,
         "reviewed_unsupported_point_withdrawn": 17,
