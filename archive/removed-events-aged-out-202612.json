@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-08T11:55:19.835385+00:00",
+  "removed_at": "2026-12-09T11:54:46.440381+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -16677,6 +16677,295 @@
       "country": "Democratic Republic of the Congo",
       "ai_relevance_score": 85,
       "ai_relevance_reason": "Reports a concrete, deadly attack by ADF rebels against civilians.",
+      "related_articles": []
+    },
+    {
+      "id": "959afe2d6eae1cda",
+      "incident_id": "inc-40f21b3d82fad14f",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMHNGR2R0dW5vY1I5NEducDdMc2plTUdUdjNMSk93ZGlJLVZ1TGFiUjZVMzlJY3A4b00xWDBydXhWYnJkZFVEZnl6UHlCQ1M3Z0xVbEozMjVlQXZxbkJQckhKN2VPLW9rX0szUlZEdW1taXF4UWQ3aXk0bTZaZncybGpWbFBEQlA0bk4zaHhJSTRRQl9hMjBudklOVFVTOFJtR0xCckVWaVdxVGJ1Y3NyUXJQLVQ4V3J3MTFzUzVnN2pLdXVLR24tYTZHUG1DdzNUYUc0bWZwektsa19PbDc4MGFpLUJTYWluQ19QTw?oc=5",
+      "title": "Libya: Khalifa Haftar loses military intelligence chief Fawsi al-Mansuri in attack",
+      "summary": "Fawsi al-Mansuri, military intelligence chief under Khalifa Haftar in Libya, was killed in an attack.",
+      "original_title": "Libyen: Khalifa Haftar verliert Militärgeheimdienstchef Fawsi al-Mansuri durch Anschlag",
+      "original_language": "de",
+      "source": "Spiegel",
+      "published": "2026-08-11T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Libya",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete high-profile assassination of a military intelligence head in Libya.",
+      "related_articles": [
+        {
+          "title": "Assassination of Libyan Military Intelligence leader Fawzi al-Mansouri in Benghazi",
+          "original_title": "اغتيال قائد الاستخبارات العسكرية الليبية فوزي المنصوري في بنغازي",
+          "original_language": "ar",
+          "summary": "Libyan Military Intelligence chief Fawzi al-Mansouri was assassinated in an attack in Benghazi.",
+          "published": "2026-08-11T07:00:00+00:00",
+          "source": "Mosaique FM",
+          "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxORkd1U3JOc0J5bHNrTGx6UHEteGF6YUhNbjFhRjhEWTlBSHVGbTluRV96OUdTMFdTN2xNZjhQTXlSUkRTTjhKSFo2SUFDZVZ5cnlGN2Q2YmRsMUljcUdjQUpPMHFSSi03WFh5aTFrMVV2MkZXSzFRNl9VbXh6ejJPMVd6WjZKQVI2VkhMLU5kQTVIbkh2Rm52bHI3eHZsWl9ISy1aLURfdy1HRmhxemEwLUowSklXTWQtM29MN1g2dzVmT1RSUFlWY1I4R0d6cTBVdVhzOEEzWVVzTE9TVkFIbDZ1am5ZeENhb1JMemM2b25rMG5TSTBGVnZlTXUxMTR6T0xEWU9SUTBRZ0F4WFNqbHdqWDlLY1M1a191aHFtRTRyTEFLX1BuTy1saXFNV0FnMUw4NFNXekExX21sQW1ZR24xMVA4QnBYRjZTTVI1M2ZOLVdDRy1WNUtYVnJfcFFGNWlDWmRwUFBjaTFmTkhJTWFmLU9KT2R3LXpJbGxreGNockJTaU1MOXd2RWN2ZGlpY2FGUFZKT1BPT25abVg5dTdQay1kSWRLcUNYc2lUWlB4cWh5RlYxeFpxS1lVQ0NfMXlOaUE4eUJQRTlIbEhCS1RMQ2wyYnFqcW9UZU10b0c0MmJhdjVCYnVmSGVjUmlSZGE3NlNmOXcwUS1ZdHluYmc1d2ZNV0IwaTJqN2hSTTdoNlBJa0ZQX3VKRUxnMFlNdVhlZUlZTGwtRG1kTjF4MGNxTExISDZGZ2NfUXJEQ0RVT0NBbUpVZ1JxdWluWWNoMjVteXJUdkhydzJUODFQUzVDZjRwelZQS2gtU3VRMlVEeXdPVXRJRzBrSzZuSm4xNC1vUVNIVFFDcVZEM3p0RnJTZko?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6ec5eba0c083abe5",
+      "incident_id": "inc-42763e70b6ca2d68",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnhacTE3UmlXZmtzdUpoay1PQWV2UGEyQkRuU25FdkZmdDl6aWpiZ1g0dGFJU1A0Y2RqNVQxSkluUHBzVVhIRkpqRlNrWlZIMlh4b3I4OTVkMGNSUmx2QjdtZG1YeWhSdmEyaW11ZkZIODZxdFRlZERRN0ZmV24wbVBfVTNDaFhkWEdUWVJ3Qzd3QXlWSmI0NllTQTNTTFZPd05TbmF4bkZ2dFRUREE?oc=5",
+      "title": "Expelled for Terrorism: 'Prevention Operation Prevented a Massacre'",
+      "summary": "An individual was expelled from Italy for terrorism in a preventative operation described by authorities as having thwarted a potential massacre.",
+      "original_title": "Espulso per terrorismo: «Operazione di prevenzione che ha impedito una strage»",
+      "original_language": "it",
+      "source": "TrevisoToday",
+      "published": "2026-08-11T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Italy",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a concrete preventative security and law enforcement measure against a terrorism suspect.",
+      "related_articles": []
+    },
+    {
+      "id": "f05c0f264914d0f2",
+      "incident_id": "inc-97ef3eb2589039b6",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rNVNyLXFnQjdmd2FrdDhPOUROSWV6YkdrclREc2lCTDRodldiZVFPYmZlQ0FhWjh6c3RoZ0dwaDBQV3NNYmZkd1RuQkphd2PSAUtBVV95cUxQM3A1cHVZOWtzbmRZWm1oQmo3d0huV3dSMm9kZmNNdFljMGZlR1lBZ2NtblE2eDNRMmQ1WlBiQjV2YlhhUVRKRDVPYjA?oc=5",
+      "title": "Russian Investigative Committee opens terrorism case after drone attack near Voronezh",
+      "summary": "The Russian Investigative Committee initiated a terrorism criminal case after a drone attack targeted Wildberries warehouses near Voronezh.",
+      "original_title": "СК возбудил дело о теракте после атаки БПЛА на склады Wildberries под Воронежем",
+      "original_language": "ru",
+      "source": "Интерфакс",
+      "published": "2026-08-11T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Russia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete drone attack on commercial warehouses officially investigated under terrorism statutes.",
+      "related_articles": []
+    },
+    {
+      "id": "ee0e407b67a4371c",
+      "incident_id": "inc-4b616be18c399486",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYllRZjcwQWxXU3dTZ0ZCYXZNb3RmVWMzOFZMYkdPbmJzbmRNbmJDTU5VOUJiWE5PV3hJUi0xTlV6ZXlYTWdnUHRMRHdKd211Sm1qMjcteDNPWDlWSTNDMTVIMnE2bXBES09vc1pzTTFWVjR2aW03R0RvSEF4T3NGSm9IdTJ3d0tHal80N0xuV0FZNkh1aVFndzhWRUloVWprdVppeTU1SQ?oc=5",
+      "title": "NISA Kills Seven Al-Shabaab Militants in Planned Operation in Lower Shabelle",
+      "summary": "Somalia's NISA killed seven Al-Shabaab militants in a planned counter-terrorism operation in Lower Shabelle.",
+      "original_title": "NISA Kills Seven Al-Shabaab Militants in Planned Operation in Lower Shabelle",
+      "original_language": "en",
+      "source": "Somali National News Agency",
+      "published": "2026-08-11T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "region": "Lower Shabelle",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a specific counter-terrorism operation by intelligence forces resulting in militant casualties.",
+      "related_articles": [
+        {
+          "title": "NISA Kills Nine Al-Shabaab Members in Planned Operation Near Jowhar",
+          "original_title": "NISA Kills Nine Al-Shabaab Members in Planned Operation Near Jowhar",
+          "original_language": "en",
+          "summary": "NISA Kills Nine Al-Shabaab Members in Planned Operation Near Jowhar Somali National News Agency",
+          "published": "2026-08-15T09:25:21+00:00",
+          "source": "Somali National News Agency",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc1ctNWtCODhORXhfakwzWjFFbHRBLWItbGtBdld3MHdyYjJqU0tuSmFUTVRRanJOSjZwN09oLWZ3NEt4dmpDTHFvUlpROWtfS2tBZFBVYnJiZkxlRGVBRTlMdGZlM3VWWkktazU4cnBtSXpXZTNkZGotNUIxbzY4ZG5WVlBJSFJ3ZnZ5NWZsOTJiX2VLWDlETk13MA?oc=5"
+        },
+        {
+          "title": "NISA Kills Three Senior Al-Shabaab Commanders in Hiiraan Operation",
+          "original_title": "NISA Kills Three Senior Al-Shabaab Commanders in Hiiraan Operation",
+          "original_language": "en",
+          "summary": "NISA Kills Three Senior Al-Shabaab Commanders in Hiiraan Operation Somali National News Agency",
+          "published": "2026-08-15T18:46:10+00:00",
+          "source": "Somali National News Agency",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaFVkbW9Nd2FmR3JZWEJOb2I0d2hudjZHc3BBLTRtSmYxVjJQeUEtUksxVFlqUVJKTVhHTWJyM29jM0NQVVlSUXlLdEdvZWMyaUZ3NUh1S0xTUWh0OVpHMnFycHFjb0ZSUGM2aG1qSllwcmtxSUQtOTB1czk4aF81ODdBTDhuWExZekpicjRYVGF3dFdJUDRoSGRn?oc=5"
+        },
+        {
+          "title": "NISA Kills Three Senior Al-Shabaab Commanders in Hiiraan Region",
+          "original_title": "NISA Kills Three Senior Al-Shabaab Commanders in Hiiraan Region",
+          "original_language": "en",
+          "summary": "NISA Kills Three Senior Al-Shabaab Commanders in Hiiraan Region Somali National News Agency",
+          "published": "2026-08-16T14:47:01+00:00",
+          "source": "Somali National News Agency",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaEN0U3VKNEY2TjRZRWk1YzJtTmpCUmh3cHduQjRvUDAxZDdrNU80dkVTMElVdUw3SXpZOVFvd1hDck13cmVicmhyQktJRWRjblNOeURpN0VsMHphMktDRXN0OHFEeDBDeG1nOU1mcFAzYTYwelFwUVFuYVRrZVI0Y09QQzV6alFsNFJNblpQdGM1VTRtcWc?oc=5"
+        },
+        {
+          "title": "NISA Targets Senior Al-Shabaab Leaders in Overnight Operation in Hiiraan Region",
+          "original_title": "NISA Targets Senior Al-Shabaab Leaders in Overnight Operation in Hiiraan Region",
+          "original_language": "en",
+          "summary": "Somalia's NISA targeted senior Al-Shabaab leaders during an overnight operation in the Hiiraan region.",
+          "published": "2026-08-13T07:46:36+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmJyTFNaajN3V044SERPYk8zWTBsMlo5d1lxOXRQUnNvRHVWcnhDSVlnWEtpV0tJcjcwZjhIRGc4bzU4UUxIaDkxd2dZb3FFaFJhZk5RdVhfbHRha0d6c3dqajFJVUNMT3NUaUg1ZkpqT1NUai01UlNNVDJUZ2hHSU9rX0U3RjR3TGVsRUhHOVhsV0ZfU2pBNXhNNUpQWFJaSUcxWjZMdw?oc=5"
+        },
+        {
+          "title": "NISA kills nine Al-Shabaab militants near Jowhar",
+          "original_title": "NISA Says Nine Al-Shabab Militants Killed in Operation Near Jowhar",
+          "original_language": "en",
+          "summary": "Somali National Intelligence and Security Agency (NISA) forces killed nine Al-Shabaab militants in an operation near Jowhar.",
+          "published": "2026-08-15T07:00:00+00:00",
+          "source": "Shabelle Media",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEsyeWJsdzJMMzJ1ZUJ1NG51dE9JM1MzNkgyTllkNzRlWXlnaVMtWGRsTk5qaG5oT2l1cXh1WXllQ01BU0FZcWJodWNvV1ZVazdCRkhHR0hlcEpjNFV0bmRaQ0xpOGV2RlJMbXZVdXdNdlNhR1VlWWd6M3RSeGZyT3lyMzFJMjN0X0o2a0xGTGkyZjlhSDFUcw?oc=5"
+        },
+        {
+          "title": "NISA says three Al-Shabaab commanders killed in Hiiraan operation",
+          "original_title": "NISA says three Al-Shabaab commanders killed in Hiiraan operation",
+          "original_language": "en",
+          "summary": "NISA says three Al-Shabaab commanders killed in Hiiraan operation Shabelle Media Network",
+          "published": "2026-08-16T07:00:00+00:00",
+          "source": "Shabelle Media Network",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLXg0anRyQUVTT3NTV1NxZXNQSzIwZXpobFdXOVpDYzN5VVNBdDk4d1hYYVVYdC11SDN4THczcmlhZnJadDV0NHZiX1BXdWs2aFlxLUktcmpTOG5kQ3JDS3pCclFLWWpoRnMwSk5iVEw0Zklzay11dWUtUHBjNzR0WmRrVFlTU1FMdjdRSEpWT25zV3Y0ak9Z?oc=5"
+        },
+        {
+          "title": "Two Al-Shabaab commanders killed in NISA operation",
+          "original_title": "Two Al-Shabaab Commanders Among Nine Killed in NISA Operation Near Jowhar",
+          "original_language": "en",
+          "summary": "NISA confirmed that two Al-Shabaab commanders were among the nine militants killed in an operation near Jowhar.",
+          "published": "2026-08-15T07:00:00+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUlZja2p4M2JFd1NJeFVKTDdqS2VFdDNEOVJndHd0WnZZMzJNVy15Wkp1MG9VU3A4QmZjTzNVMW81YWVRXzdQWjZaeVR3dkFILUZ0cEZfN3FtNElhUWdsanBkTmZpOTh4Si15Q3lyNHY0eW1CamwzRk5zcmUySW9objlydnphbzYxTmtwM3VMb2h6SHNqVU54bTdkVDJsRVE?oc=5"
+        },
+        {
+          "title": "Three senior Al-Shabaab members killed in Hiiraan",
+          "original_title": "NISA Says Three Senior Al-Shabaab Members Killed in Hiiraan Operation",
+          "original_language": "en",
+          "summary": "The Somali National Intelligence and Security Agency (NISA) reported that three senior Al-Shabaab members were killed during an operation in the Hiiraan region.",
+          "published": "2026-08-16T07:00:00+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMTZDeDhJY29YOUNDblVraFNKYmxlb2lWNFZJLURlSFBoY1FjVVpPMTQ5TVlNZHlqdFpkWXRseFV4dTMwRlZfUHoxR1ZuWVpsX3FYa3Y0OTcxNFk2VWRjMmlPUmlWRExXSzJrclVjNVJMUmFPYnJYa1pxLXBCMkpCdk9yb0lJbllsSmhqVXRWVXd2ajdhTkwtTGNn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c8b0f216e5c46cc0",
+      "incident_id": "inc-9a6363a962440bba",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMWxSWnM1d196c3RoNkdGSE9iWWt4NHRkMVFmN1BpTFZvVnNHak1qU3ltMEdlRjhKZzRnNnFWbi05NTZpd1IzaWtOOF81SnozUWFndUdnUGxyTm5JWVNQV2VTcVRZRDVhS2J2aG9IU1luR25rMWtRTW1JSEdxWDlRWDl3d2RzLVJoNW5vWkl3Q1Fac2Z3R3Nr?oc=5",
+      "title": "Man Tried to Join IS After Watching YouTube and TikTok",
+      "summary": "An individual attempted to join the Islamic State after consuming online radicalization material via YouTube and TikTok.",
+      "original_title": "Man tried to join IS after 'watching YouTube'",
+      "original_language": "en",
+      "source": "the-star.co.ke",
+      "published": "2026-08-11T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ARREST",
+      "country": "United Kingdom",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete arrest involving online radicalization and attempted recruitment by a terrorist group.",
+      "related_articles": [
+        {
+          "title": "Man tried to join IS after 'watching YouTube and TikTok videos'",
+          "original_title": "Man tried to join IS after 'watching YouTube and TikTok videos'",
+          "original_language": "en",
+          "summary": "Man tried to join IS after 'watching YouTube and TikTok videos' Hiiraan Online",
+          "published": "2026-08-12T18:16:51+00:00",
+          "source": "Hiiraan Online",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSE5RU253Y3d3amdfUnV1TkhTY1d2RmV1S2lNb0FZVTg1dzIyTDhwUFJCX2FTNV9xZm5iSWpZVHdZVXEwbzB0YXg2cTNKRjh2emdGbXVadlVOTHEwWEpwZ2g5TDZYWkdJMXE2Q21wamhrR19vT29EeTBxNU9PMllBQ3VFNjdDMnJkbmlSaXpZbmk0ci05X3dXNDhIUVpzZWRxMGdDX3pxNW5lUEU0U0F5SXJreGMwa2M?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f34176e037ffc6ff",
+      "incident_id": "inc-faa51df5667e9930",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YNUUyOUNDTF9CQlVFb1FfVHNnUjVIdG40Z1l3N3o3TkNfclpoeDZ2MWdVbkpKbGxwM3piY2I2NG1wVHNGYWFGY0YxVHg5ZFFQN2pGQmFKdHNudmPSAWhBVV95cUxNVXB1UXR5T05sbDhXaTNWOUZYQnJvUV9WTVFhS05hYld0VU5nVXVicGVBUjBXY1Rna3JCM1RDc2lNSVJ0RTJtc01VaGM4d1ltdERTelRxejJ3bFU4OG9VQ09xZ1haRVRtbw?oc=5",
+      "title": "Police raid in Savar, recover bombs",
+      "summary": "Bangladesh police conducted a raid on a house in Savar, recovering bombs and bomb-making components.",
+      "original_title": "Police raid house in Savar, recover bombs and bomb-making materials",
+      "original_language": "en",
+      "source": "Prothom Alo English",
+      "published": "2026-08-11T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Bangladesh",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports a raid and explosive seizure.",
+      "related_articles": []
+    },
+    {
+      "id": "d7e5f267cfa60675",
+      "incident_id": "inc-d51150a081676cc5",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QRG9zQUpxcWQxVnNPNmJDT0ZMSVZPWlp1bXNMZlZ1OGNzeVBUNG95REtYeVBuZGpqR21pSjJEVU1MRHNLN3Ztck54MWozdm0yemNn?oc=5",
+      "title": "Burkina Faso: Several terrorist leaders neutralized in Sourou",
+      "summary": "Malian/Burkinabe security forces neutralized several terrorist leaders during a counter-terrorism operation in the Sourou region.",
+      "original_title": "Burkina : Plusieurs chefs terroristes neutralisés dans le Sourou",
+      "original_language": "fr",
+      "source": "leFaso.net - L'actualité au Burkina Faso",
+      "published": "2026-08-11T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Burkina Faso",
+      "region": "Sourou",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a concrete offensive counter-terrorism combat operation.",
+      "related_articles": []
+    },
+    {
+      "id": "a5ed99c57d83e1e7",
+      "incident_id": "inc-0eda30eb7dd41264",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzMUt3dERsR2RCbmhhMEVKQ3RWVUswVk9HUS1ZejVqUUw1VnR6bTdKM2hjUU5XQjlTUDFySkdZM2tWMEVKbWRBcWN4bTF0MHdSd1BrSE9PbDgzRldhbmRiVVF3XzJuS1RJaDNNbVAtYlI0UDhMM1E?oc=5",
+      "title": "Terrorists block road, kill 2, and kidnap 7 in Niger state",
+      "summary": "Militants blocked a road in Niger State, Nigeria, killing two individuals and kidnapping seven others.",
+      "original_title": "Terrorists block Niger road, kill 2, kidnap 7",
+      "original_language": "en",
+      "source": "Daily Trust",
+      "published": "2026-08-11T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "Niger State",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete attack/abduction incident.",
+      "related_articles": []
+    },
+    {
+      "id": "66276965f4b96b4c",
+      "incident_id": "inc-7496f7c7ac89186f",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYmlvMzFXU2lqcEFHTjJOLTdUOG5CQk1oTU01Q29Ia0hucC1YV3NSbzU2MUh2WXgzbHQtbzR6N0tkOGk5NnloMW9DdnktTGIyazhZc1c2dVBiVlgwU1ZUMUtFaUJpN1k0NlR3b1gwQ1Jqa3UxZlgtM2NTSU5iY2k2QmwzNEFjUnB2bUxMcVh6YnhlMTNmRHR4Nlc5Y25JRm1GSTZORUln?oc=5",
+      "title": "Troops arrest suspected ISWAP informant at IDP camp",
+      "summary": "Nigerian troops arrested an individual suspected of being an ISWAP informant at the Damboa IDP camp.",
+      "original_title": "Troops Arrest Suspected ISWAP Informant at Damboa IDP Camp",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-11T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "ARREST",
+      "country": "Nigeria",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports a concrete operational arrest of a terror suspect.",
       "related_articles": []
     }
   ]
