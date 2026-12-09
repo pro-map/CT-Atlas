@@ -172,7 +172,8 @@ class MirrorTriggerTests(unittest.TestCase):
         order = [text.split("\n", 1)[0] for text in steps(source)]
         self.assertLess(order.index("name: Checkout the exact main revision"),
                         order.index("name: Skip a revision the mirror already serves"))
-        for name in ("Deploy identical static mirror", "Verify the data actually served by the mirror"):
+        for name in ("Record the publication the mirror serves before the deploy", "Deploy identical static mirror",
+                     "Verify the data actually served by the mirror", "Check compressed downloads of the chunked files"):
             with self.subTest(step=name):
                 self.assertIn("steps.current.outputs.skip != 'true'", step_if(step(source, name)))
 
