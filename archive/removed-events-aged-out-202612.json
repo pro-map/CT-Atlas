@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-09T18:00:34.552503+00:00",
+  "removed_at": "2026-12-10T12:05:28.750571+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -17000,6 +17000,237 @@
           "url": "https://www.zazoom.it/2026-08-11/terrorista-22enne-arrestato-ed-espulso-allaeroporto-canova-lobiettivo-era-piazzare-una-bomba-al-centro-commerciale-adigeo-a-verona/19558953/"
         }
       ]
+    },
+    {
+      "id": "c89909ef7931db2e",
+      "incident_id": "inc-40f21b3d82fad14f",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQlQxUm1pamE4cW5tb3NGZjBwTk01bXR6SVotV0UwWm1BTk5CMUtZbkkweGJrak5ROVhlMXNUQjhjcUlURWNQX3JJLUVaQlZVQmVLU0NiV2k5Y0xtaGV1a1NRUjZ4VXQ5WGJNdW9CazRHZVVwODQ2MGpTdXAyX0ZaQmVfWUJuWGFkdnMxQ0FQV2lJbTk3dEw4b2lTS1d6dEpqWVlHRHlYdmhwanpWcHZ3LTBocGhsUkJNMGF3d2Itd3V5elFTZGk3SlRKZm0zZw?oc=5",
+      "title": "Funeral held in Libya for Haftar's intelligence chief killed in bomb attack",
+      "summary": "Funeral services were held in Libya for the head of Khalifa Haftar's eastern intelligence agency, who was killed in a bombing attack.",
+      "original_title": "LIBYE : Funérailles du chef des renseignements de Haftar tué dans un attentat",
+      "original_language": "fr",
+      "source": "France 24",
+      "published": "2026-08-12T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Libya",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Follow-up/funeral coverage of a high-profile assassination of a military intelligence chief in an ongoing armed conflict.",
+      "related_articles": [
+        {
+          "title": "En Libye, Haftar fragilisé après l'assassinat du chef des renseignements de l'Est",
+          "original_title": "En Libye, Haftar fragilisé après l'assassinat du chef des renseignements de l'Est",
+          "original_language": "fr",
+          "summary": "En Libye, Haftar fragilisé après l'assassinat du chef des renseignements de l'Est France 24",
+          "published": "2026-08-12T07:00:00+00:00",
+          "source": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSnFkNnZLRDhaOXFYcW5TNFlFNVR2c3pTSjdpTVllYUdtaWpPUk9DTnpXRG9VV2dwWFMyRjdWc09mNm9oTzF4dlpNNllFa2I5X0c5QjFzSFhyaXBfSFZFTUhrU0s3bTg1c2ItQUtkUnRTVnVSdHRQOGlRV2swRXY3U3czREd6R1VVY0M5eFpYa0V4d1dNeWR4OGJnMDNwcUMwRTRYU0pLS3EtaDYyV0wtZldBd3RlaldmUm5V?oc=5"
+        },
+        {
+          "title": "Assassination of the Head of Intelligence of the Libyan National Army",
+          "original_title": "Libye : L’assassinat du chef des renseignements de l’Armée nationale libyenne",
+          "original_language": "fr",
+          "summary": "The head of intelligence of the Libyan National Army has been assassinated in Libya.",
+          "published": "2026-08-12T07:00:00+00:00",
+          "source": "Sahel Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEg5bnNUbV9RQ1o4d2lfQVhQUFBrSkRyUkkzTVJxNUVDNEswVmxQLWxQR21KR202OVJlX3lRczFJTGJ5aU1lMnVnSW1VT3doeFNhWGhwekxhNzNPMTZPU2JGaWFmSTZWR2RxY3I1UF9WTUFVcEZxanAzZ0ZuV0Z0dXRBN25iaU5RbEFTN3VKYUE2RHJQUjZtOFQzbU0wczRTRzZRZGZ0MDY4elRndWwxY0l0UE9PQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c642c79c670c9a2c",
+      "incident_id": "inc-1a69eb06e66f156b",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVUJ1THY4OHMzOWFzU1paQUZobVF4YTdWU0djTjN0RXFXY0p5VmFPV3Z2eU1feVd0Q2hEbU14RDRNbXEtcktoTk5LQy04T2xrVk5uMGJsZDY4cmlYbXdOMFZJMURZQW9ZdTZQZjlVQXR3NHg4ZXRqdWpVT1lwZzdhUXdVc0k2UGZ3TmYzc05uaEZpMFpxcTN3bjlYOWdfNXBuT2U0UFpVRERQX01zZFpHbEtRb19IeEhNTlZrbTg3SFR6TUVzTHBoU3JDaVA?oc=5",
+      "title": "Kuwait announces disruption of terrorist plan targeting vital facility",
+      "summary": "Kuwaiti authorities announced that they have successfully intercepted and thwarted a terrorist plot targeting a vital national facility.",
+      "original_title": "Kuveyt, hayati öneme sahip bir tesise yönelik \"terör planının\" engellendiğini duyurdu",
+      "original_language": "tr",
+      "source": "TRT Haber",
+      "published": "2026-08-12T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "Kuwait",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Concrete operational disruption of a terrorist plot targeting vital infrastructure.",
+      "related_articles": [
+        {
+          "title": "Kuwaiti Interior Ministry thwarts terrorist plot targeting vital facility",
+          "original_title": "الداخلية الكويتية تحبط مخططا إرهابيا كان يستهدف إحدى المنشآت الحيوية",
+          "original_language": "ar",
+          "summary": "The Ministry of Interior in Kuwait successfully thwarted a terrorist plot targeting a critical vital infrastructure facility.",
+          "published": "2026-08-12T07:00:00+00:00",
+          "source": "عاجل",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tME1lZlY4aW0xXzIxM24xM0hJd3lNR0Qxano4aFpPY3oyNXpEeW40b2YyZXlncWRJV2FsenVlMDR6ekllTEZMcVk3eUZ3LXBE?oc=5"
+        },
+        {
+          "title": "Kuwait announces disruption of a \"terrorist plan\" targeting a vital facility",
+          "original_title": "Kuveyt, hayati öneme sahip bir tesise yönelik \"terör planının\" engellendiğini duyurdu",
+          "original_language": "tr",
+          "summary": "Kuwaiti authorities announced that they have successfully intercepted and thwarted a terrorist plot targeting a vital national facility.",
+          "published": "2026-08-12T07:00:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVUJ1THY4OHMzOWFzU1paQUZobVF4YTdWU0djTjN0RXFXY0p5VmFPV3Z2eU1feVd0Q2hEbU14RDRNbXEtcktoTk5LQy04T2xrVk5uMGJsZDY4cmlYbXdOMFZJMURZQW9ZdTZQZjlVQXR3NHg4ZXRqdWpVT1lwZzdhUXdVc0k2UGZ3TmYzc05uaEZpMFpxcTN3bjlYOWdfNXBuT2U0UFpVRERQX01zZFpHbEtRb19IeEhNTlZrbTg3SFR6TUVzTHBoU3JDaVA?oc=5"
+        },
+        {
+          "title": "Kuwait Announces Thwarting of a Terrorist Plot Targeting a Vital Facility",
+          "original_title": "الكويت تعلن إحباط مخطط إرهابي استهدف إحدى المنشآت الحيوية",
+          "original_language": "ar",
+          "summary": "Kuwaiti authorities announced they have successfully foiled a terrorist plot aimed at a vital national infrastructure facility.",
+          "published": "2026-08-12T07:00:00+00:00",
+          "source": "سكاي نيوز عربية",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOM3k2cmlBQTNHQUFiSk5YMEVIMGVqQ2J6VG5QLUFUVGM5MUhoMWhNdG5LREptTVFzLVFSQzdJWEhySk5PdFFUSVdITDJ6bkt0WW84Ymo0djc4NWNmcWYzeWw0LXJhUk8wNUh4d19scWxXbDlWSGdON2ctUm5aZjMwLVpzQWFCa1VFN0ZTV0FINjZZTXFSN3ltUTBZSDNXSXRfWlk3Q3g1R2RhVm9NWDh1ZFZBX1hjc0tYQ3RpR0pmOS1lbE1QN3F5dTBhUzRMX1NpMUtjeTRKMVNYUkc4cE9Ya0ZMaGlmNUpONGtIVU9CcWN1N3NvUGNqZ0NtbXByZ1ktWHhlczJOT1RocjhYbEFuNlhjeUQyWUQ2MkZ4QldjeFUxdVFERHRhcmRzNFRwSFl5bW0wTmM4NHFHZk9DRE00VGhpbDlpdXlNekNaZVh6clhoN0w0TDA5YjFkRVZ3dF9LQWNFZVpMZmtFTWxENVBuUEJPdTAwMHVUaDFVY1gxdkpDdjdVY3p0QmtsVHNlMUJCbzVhdFNxeS1wRTI1YVJnbWdjVDVfcktvaHFQSFNBYzZ5a1RZS09Bbm1oN0JndkxTWHdJbEFFRkR0U1gyQ0k4UGpxZ2ptdHUzN3JJWnM5NF9nV2piVGZLSjFoM2pObHBKSWfSAfcDQVVfeXFMTkxxcl9rdTZkWTVoNkw0QjNTckVjWXZQNDNaMVNBcmpYQXFhZVlKMlJ6SVk4bDBLb1RDeEpKdzhDMksxMk0zMnNTVTM5WUw3SExVMndnQ1JNcmg0Q1BIU3VuNHExWGdZaHRqUkZFUUZkSnZ0VVZ3bV9qcFRPWHduZXVRZ2FiZlI0ako3RE94emJmdU96YWE1akctSHBDMVByOWpuMGZwUVdLYUNoeXV2X1pYbjhxUWc4YXg5Si1IRkQ1em9UNzd0U1htTGNMdFh4LVBqX1Zkam1RUmNNdm04UWQ4NGx6V2o1THdGc1JaOWx6ODRhUnRFc1NJblA2Y29Zc09UN2p1ZF9CQUJQS3FBdFFIRWtyNFFwNGJva25tVnhvQkluYVhaa1luMGFHT3RPMW9Jbm9zYTNtQS1SMW9KSjVYeWtlZFZNWVBsTkFrQS1MOVdJTDRhdFcyeDRqSndyWWxSU1JjbThPT0JIMmhiRjVFN2d4UWtjcjBGVDJmNk9idW1STkRwa0paWlJOUGFxa29ITFltVkxrNnpidnd1dzJHazZEYjhkNzIyb1lNN3dwRTZyaUpPdGFsa0hieXhaU2ttUVNLWXJPdTM2Ui1hbWpReUJUZjBDVTBnTjZpTjlWM080aWF3bUVBazdWcWY1RkZmRkY3ZEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "101c1171b5ead3bf",
+      "incident_id": "inc-1a69eb06e66f156b",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vX045cWdrSDJqOHhUaWdlbl9LalU1ZmZYYVR1X3J3QVFoQVRTUC1TNkd6eE9TRTBmLVhXZWpyUlhmNE5uT2lj?oc=5",
+      "title": "Kuwait thwarts terrorist plot and arrests ISIS-affiliated citizen",
+      "summary": "Kuwait authorities thwarted a terrorist plot and detained a citizen affiliated with ISIS who planned to target a vital installation.",
+      "original_title": "الكويت.. إحباط مخطط إرهابي وضبط مواطن منضم إلى «داعش» خطط لاستهداف منشأة حيوية",
+      "original_language": "ar",
+      "source": "صحيفة سبق الإلكترونية",
+      "published": "2026-08-12T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "Kuwait",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Concrete arrest and disruption of an ISIS-affiliated terrorist plot targeting a vital facility.",
+      "related_articles": []
+    },
+    {
+      "id": "c009e714b90ef740",
+      "incident_id": "inc-46c0de170fe2800c",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOakViTnp3ZGdXWVNrT2gzczdUMWU4VndRMUJpTG03X0hLNGNkVWlESmZnMVlCWjE2VmZRODVWWjh6OURHaW5WUkRqai1LYU1DdWdzeFF6SVprbXk4LTRWdzBzZXFteklqMXNXdmtVcmhxVlh5V0pIaVlCMkFCR3phMkR6T3pCVEY0WFZKRWFhV3AyZ0ZNc2F3cHNNSm5NUdIBowFBVV95cUxPMEpWZjlTTFpCREFtZG14THZFblY3anNFamI4R1ktLWlidy02RjBMRVpVY3B4aHFhaDI1NWxyNmNUdldQbVVZaDJ6UkRZNF9wTm4yZDNqR3V6aXdJRm1yZVdzd3RlWFNXQ2ZDMkxQTUJCUWZxTDZBa18xam5ZUDJnc0x0aWc0TGswVUhfREFBUmFvSGRxaEIyRHVKMWNyR213aGZF?oc=5",
+      "title": "ISIS Intensifies Spanish-Language Jihadist Propaganda and Threats Against Spain",
+      "summary": "ISIS has stepped up its Spanish-language propaganda output and direct threats against Spain.",
+      "original_title": "El Daesh intensifica la propaganda yihadista en castellano y las amenazas contra España",
+      "original_language": "es",
+      "source": "The Objective",
+      "published": "2026-08-12T07:00:00+00:00",
+      "category": "Online / Cyber / AI",
+      "categories": [
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ONLINE_CYBER_AI",
+      "country": "Spain",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Reports on terrorist propaganda campaigns and targeted threats.",
+      "related_articles": []
+    },
+    {
+      "id": "f4607fd4851c71c5",
+      "incident_id": "inc-26f25d579098e21a",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNZ2pCck5IRlphNFR2VW82OThSR1U2WkNPMjZwTl9zbnNDRnRMTUFoeTlqY2ZVdmJSMUF6Y2NBdW44WE5WTTVLYXdSbnltNHFDS0RZbVJlbUliYTBwcDRIaXVxMV9aenlBNnl4eGhDVmd6LXpiZ0phNTZFNlNDVjVtV1J6aXFNandhb1FnZ3phbU1WTmtiTVFVVi1DaTRxUUhmcTRtLW95aTUzUG1ReE90UmVVdGI1R3hBR0ZCeHg2c3pYOTZZMW53ZFh3VXNhT3VKLUNQbExsYzVHWnBuSHRjU280RkF5d3hEbHNXSHo4eHhaVnRvQXM3alI1NDFDNUJ3QUNwTWdoVTJLcDl4MjNV0gGUAkFVX3lxTE9QaXVoTG02N3FWSUo4UGd0RXE3Q0k0OXg5WmpRYUdXM25RTzk3N2c1YkxBeDgwZVhCTTA2SGIwbzJFblFqRWVKRkNEN2E2ckl1MWN2VlRwNmxzREtRMWpoeXlpWGpvRXRGZFdkS3pXQXpQY19QemZRNy1HQ2RoVkdSZlVIVjY1MFVPNWNadllLcnpKM1JqdnZhNDdvMHgzZ0dDVG93M00tRjJ2cWlEVU1PaDZhbHlFdmMzYXE2YzVZQjcxcmtDTldJZzJkanpKMmlYemVKZUttVldGTDFZS2Rrc2t3YnVwUzAwOXJpRDNhbUhnbGNFM2lkRDlCWllMbG96aFd3ZlhUdVNwa1RNemhPdk83Tw?oc=5",
+      "title": "Online Messages and Conceived Plans: Intelligence Focuses on Youth Suspected of Terrorism",
+      "summary": "Italian intelligence agencies are closely monitoring a young suspect following the discovery of online messages and planned terrorist activities.",
+      "original_title": "I messaggi in Rete, il piano ideato: l'occhio dell'intelligence sul ragazzo sospettato di terrorismo",
+      "original_language": "it",
+      "source": "RaiNews",
+      "published": "2026-08-12T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Italy",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete counter-terrorism intelligence intervention regarding online terrorist plot messaging.",
+      "related_articles": []
+    },
+    {
+      "id": "5dc26638255063fc",
+      "incident_id": "inc-baaf779f206e6451",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXhudHBSR21TMHJvZjRwT0h4NkNvN0VCbFNVOHRsZlhORzZJYm5JMDZpdlhLNVpOZWd6UjdDcVpKNzNKSkxqVE9FUkpEZHRTb2J3cE9pSnlCZ3hYel95WHN3c2wyLXFGMjk5Zm1ybkxLYWl3VEJFVUhjRmdSMGlnYnkzUkQwcEZGdmNaaUU4T0t4d1Rtb1FaazJKcHVOSlFnMTNkM1FqQXBWdU5ld0E?oc=5",
+      "title": "FSB detains a man in occupied Sevastopol for \"justifying terrorism\"",
+      "summary": "The Russian Federal Security Service (FSB) detained a resident in Sevastopol on charges of justifying and promoting terrorism.",
+      "original_title": "ФСБ задержала в оккупированном Севастополе мужчину за “оправдание терроризма”",
+      "original_language": "ru",
+      "source": "Новини про права людини",
+      "published": "2026-08-12T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Online / Cyber / AI",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Ukraine",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports an arrest and counter-terrorism law enforcement action.",
+      "related_articles": [
+        {
+          "title": "Sevastopol resident detained for internet terrorism propaganda",
+          "original_title": "Житель Севастополя задержан за пропаганду терроризма в интернете",
+          "original_language": "ru",
+          "summary": "Law enforcement in Sevastopol arrested a local resident accused of spreading terrorist propaganda online.",
+          "published": "2026-08-12T12:17:02+00:00",
+          "source": "Примечания.ру",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0JCR3BIQ2JUTlF0WGVXOGdJUGZPZVU1RjJMZUZPNlA4ZzRYR2Z4ZGFXRUlST0tMZUdEZU5nRlpJQnZ5NG1jTTBrZHNDRnZFblBlYkNCTFMwT0xqZWJvb0ktNHJ6Y2RHdThiMFZJUE5McjFYaV9GM3h0N0I4dHctZEQwMXpaUDBfbWp3ZmU3LUlfTVRkUGc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bec26a1b18eecb8d",
+      "incident_id": "inc-43022d413de911d4",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LdFhLTnBRcjVSVkRibUhJXzBhMW0wcDdSOVNGV0JfOG16X2ZsSW55RkQxYmU3OGRxZFg2akRoem9qY2hlcjRRZkUtSGZIVGtoeXA5azNIVUN1SkIwd1FNUXhKaFJJYmhV?oc=5",
+      "title": "IDF strikes Hamas cell leader in Gaza planning attacks against troops",
+      "summary": "The IDF confirmed that it targeted and struck a Hamas squad leader in the Gaza Strip who was planning terror attacks against military forces.",
+      "original_title": "צה\"ל מאשר: תקפנו ראש חוליה בחמאס ברצועת עזה שתכנן לבצע מתווי טרור נגד הצבא",
+      "original_language": "he",
+      "source": "גלובס",
+      "published": "2026-08-12T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "region": "Gaza Strip",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a military counter-terrorism strike against a Hamas leader.",
+      "related_articles": []
+    },
+    {
+      "id": "350d995a3a80d240",
+      "incident_id": "inc-21e793a7d4c62857",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mbnNwSTNocW9qLUhVNW9LM1lHRWY5S1B6SmxjS3Z6bU41VzdnZXdGdmhycHptQU1obEZXRVFMaXlRNXdIcFZYM2RzVTE3cHoxWGRz?oc=5",
+      "title": "Nuclear material hand-over in Syria",
+      "summary": "Report on the handover of unspecified nuclear materials as part of facility changes at a former Russian base in Syria.",
+      "original_title": "叙利亚两场反向交接：交出核材料，收回俄军基地民用设施",
+      "original_language": "zh",
+      "source": "搜狐网",
+      "published": "2026-08-12T07:00:00+00:00",
+      "category": "Radiological/Nuclear",
+      "categories": [
+        "Radiological/Nuclear"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "Syria",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Reports on the handling/transfer of nuclear materials; requires monitoring for illicit non-state involvement.",
+      "related_articles": []
     }
   ]
 }
