@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-10T12:05:28.750571+00:00",
+  "removed_at": "2026-12-10T18:11:01.923671+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -17231,6 +17231,69 @@
       "ai_relevance_score": 60,
       "ai_relevance_reason": "Reports on the handling/transfer of nuclear materials; requires monitoring for illicit non-state involvement.",
       "related_articles": []
+    },
+    {
+      "id": "7d0ddddbba31c2d9",
+      "incident_id": "inc-0fbb791b1f4d7da1",
+      "url": "https://yle.fi/a/74-20240700",
+      "title": "Police Suspect Four Men of Funding PKK",
+      "summary": "Finnish police are investigating four men suspected of financing the PKK terrorist organization.",
+      "original_title": "Police suspect four men of funding PKK",
+      "original_language": "en",
+      "source": "yle.fi",
+      "published": "2026-08-12T17:15:00+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing"
+      ],
+      "actor_group": "PKK",
+      "primary_event_type": "FINANCING",
+      "country": "Finland",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete police investigation and suspect identification regarding terrorist financing for the PKK.",
+      "related_articles": []
+    },
+    {
+      "id": "f136fe0b66143cf7",
+      "incident_id": "inc-0785416eb5cfc553",
+      "url": "https://www.samaa.tv/2087355096-18-indian-backed-terrorists-killed-in-balochistan-operation-ispr",
+      "title": "Multiple terrorists killed in security operations in Balochistan",
+      "summary": "Pakistani security forces killed multiple militants during counter-terrorism operations in Balochistan.",
+      "original_title": "18 Indian - backed terrorists killed in Balochistan operation : ISPR",
+      "original_language": "en",
+      "source": "samaa.tv",
+      "published": "2026-08-12T16:15:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "region": "Balochistan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete counter-terrorism operations resulting in militant casualties.",
+      "related_articles": [
+        {
+          "title": "2 terrorists killed in Balochistan security operation",
+          "original_title": "2 terrorists killed in Balochistan security operation",
+          "original_language": "en",
+          "summary": "",
+          "published": "2026-08-17T10:45:00+00:00",
+          "source": "samaa.tv",
+          "url": "https://www.samaa.tv/2087355309-two-terrorists-killed-in-balochistan-operation"
+        },
+        {
+          "title": "Six terrorists killed in Balochistan operations",
+          "original_title": "Six terrorists killed in Balochistan operations",
+          "original_language": "en",
+          "summary": "",
+          "published": "2026-08-18T00:00:00+00:00",
+          "source": "pakistantoday.com.pk",
+          "url": "https://www.pakistantoday.com.pk/2026/08/17/six-terrorists-killed-in-separate-balochistan-operations"
+        }
+      ]
     }
   ]
 }

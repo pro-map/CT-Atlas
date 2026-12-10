@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "651f6ad5e2a7170c954bbf168420b99cb896e94c2857163eda470478a04af2ba",
+  "events_sha256": "983a50776ce0d8ecc14c120a763c5357f972e9395a07657dbb44713905c69c70",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,14 +41,14 @@
   ],
   "months": {
     "2026-12": {
-      "events": 1262,
-      "bytes": 7620810,
-      "sha256": "6c18b85720c50b1a2cd2dac0a2ca98abd7fa62867ba0c7382ac72aebf4a3d3d6"
+      "events": 1313,
+      "bytes": 7907286,
+      "sha256": "4f43bbaf6a384c470d5a4f4d64002c179fe50a5dc6a84f702000c60812b4d91f"
     },
     "2026-11": {
       "events": 4151,
-      "bytes": 25897923,
-      "sha256": "46e2b4b420754f64962e7435a6185f4c0503383e1d5625a02089c28e36696bfa"
+      "bytes": 25898632,
+      "sha256": "b7b1dd7a32cacc5317ad38bc50bf0eb9882be689b031eff5ac9e12d0f734d407"
     },
     "2026-10": {
       "events": 3617,
@@ -61,9 +61,9 @@
       "sha256": "f38805b9b1b238b01a4926a8a0f7594341ae3f07db66d19f1e2e5b29622b3456"
     },
     "2026-08": {
-      "events": 237,
-      "bytes": 1147096,
-      "sha256": "d8a257cff16388faaaf68dfeddb5ecc004698082eb92e805139571718f165e46"
+      "events": 235,
+      "bytes": 1141522,
+      "sha256": "627fd4f8167f0d810527fa06a74d5bcce035f455f9f8414623fb60755b52ff27"
     }
   },
   "metadata": {
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-10T11:18:44.391621+00:00",
-      "last_attempt_at": "2026-12-10T11:18:44.391621+00:00",
-      "published_at": "2026-12-10T12:05:49.578698+00:00",
+      "run_started_at": "2026-12-10T17:18:40.239647+00:00",
+      "last_attempt_at": "2026-12-10T17:18:40.239647+00:00",
+      "published_at": "2026-12-10T18:11:44.817640+00:00",
       "recent": {
-        "candidates": 3651,
-        "reviewed": 3651,
-        "cached": 2775,
-        "new_reviews": 876,
+        "candidates": 3732,
+        "reviewed": 3732,
+        "cached": 2749,
+        "new_reviews": 983,
         "official_auto_accepted": 0,
-        "retained": 178,
-        "rejected": 3473,
+        "retained": 185,
+        "rejected": 3547,
         "pending": 0,
         "status": "complete",
-        "calls": 56,
-        "primary_calls": 40,
-        "overflow_calls": 16,
+        "calls": 93,
+        "primary_calls": 59,
+        "overflow_calls": 34,
         "reasons": [],
-        "window_start": "2026-12-07T11:18:44.391621+00:00",
-        "window_end": "2026-12-10T11:18:44.391621+00:00"
+        "window_start": "2026-12-07T17:18:40.239647+00:00",
+        "window_end": "2026-12-10T17:18:40.239647+00:00"
       },
       "backlog": {
-        "candidates": 534,
-        "reviewed": 534,
-        "cached": 521,
-        "new_reviews": 13,
+        "candidates": 554,
+        "reviewed": 554,
+        "cached": 543,
+        "new_reviews": 11,
         "official_auto_accepted": 0,
-        "retained": 1,
-        "rejected": 533,
+        "retained": 3,
+        "rejected": 551,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -274,10 +274,9 @@
         "google": {
           "retry_waves": 0,
           "successful": 1219,
-          "empty_feeds": 450,
-          "throttled": 14,
+          "empty_feeds": 453,
+          "throttled": 8,
           "deduplicated_urls": 288,
-          "request_errors": 1,
           "failed": 1
         },
         "gdelt": {},
@@ -290,8 +289,8 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 8026,
-        "retired": 452,
+        "expired": 8104,
+        "retired": 451,
         "cancelled_history": 419,
         "duplicates": 0,
         "from_queue": {
@@ -305,15 +304,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 41,
-          "used_today": 41
+          "used_this_run": 60,
+          "used_today": 101
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 16,
-          "used_today": 16
+          "used_this_run": 34,
+          "used_today": 50
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -322,23 +321,23 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 10249,
-        "unlocated": 517,
-        "completed_unlocated": 517,
+        "located": 10294,
+        "unlocated": 521,
+        "completed_unlocated": 521,
         "outcome": "success",
-        "processed_this_run": 44,
-        "review_required": 358
+        "processed_this_run": 52,
+        "review_required": 361
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-10T09:28:22.102654+00:00",
+          "last_attempt_at": "2026-12-10T15:28:34.140189+00:00",
           "status": "partial",
           "reviewed": 0,
-          "pending": 498,
-          "candidates": 498,
-          "recent_pending": 29,
-          "backlog_pending": 469,
+          "pending": 497,
+          "candidates": 497,
+          "recent_pending": 15,
+          "backlog_pending": 482,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
@@ -352,19 +351,19 @@
           "stop_code": "http_503"
         }
       ],
-      "finalized_at": "2026-12-10T12:06:57.971332+00:00",
+      "finalized_at": "2026-12-10T18:19:01.628516+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 16,
-        "gemini-3.1-flash-lite:503": 16
+        "gemini-3.5-flash-lite:503": 34,
+        "gemini-3.1-flash-lite:503": 34
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 111,
-        "events_published_median_14d": 132.0,
-        "new_reviews": 876,
+        "events_published_last_24h": 110,
+        "events_published_median_14d": 138.0,
+        "new_reviews": 983,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -380,63 +379,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 10 Dec, 13:05 Paris: Recent high-impact developments include a targeted explosive drone attack in Pasto, Colombia, that resulted in a fatality and prompted high-level counter-terrorism investigations. In Saudi Arabia, the Kingdom Tower in Riyadh was struck, causing injuries and triggering retaliatory coalition airstrikes in Sanaa, Yemen. Additionally, major security operations in Baidoa, Somalia, and Bogota, Colombia, resulted in significant militant casualties and the seizure of radioactive materials.",
+      "overview": "As of 10 Dec, 19:11 Paris: Recent high-priority counter-terrorism developments highlight violent attacks and significant operations across multiple regions. In Colombia, a deadly explosive drone attack targeted President Abelardo de la Espriella in Pasto, while security forces neutralized FARC dissident leaders and seized radioactive material in Bogotá. In Somalia, authorities reported heavy clashes resulting in the killing of numerous Al-Shabab militants in Baidoa, and in Russia, regional strikes and counter-terrorism actions targeted militant cells in Taganrog and Rostov.",
       "developments": [
         {
-          "event_id": "52ee5f34a35d0320",
+          "event_id": "05872f1bf25469f4",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Colombian President targeted in drone attack",
-          "detail": "The President of Colombia stated he was the target of a drone attack that resulted in one fatality.",
-          "location": "Colombia"
-        },
-        {
-          "event_id": "3ba7e0c8111c3ef6",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Kingdom Tower in Riyadh targeted, 13 injured",
-          "detail": "The Kingdom Tower in Riyadh was targeted, leaving 13 people injured, while 11 were killed in retaliatory raids in Yemen.",
-          "location": "Saudi Arabia, Riyadh"
+          "headline": "Explosive device strikes during presidential visit in Pasto",
+          "detail": "An explosive device landed near a house and killed a civilian during President Abelardo de la Espriella's visit to Pasto, Colombia.",
+          "location": "Colombia, Pasto"
         },
         {
           "event_id": "ab9576a14fc6eadf",
-          "severity": "HIGH",
-          "category": "Counter Terrorism Action",
+          "severity": "CRITICAL",
+          "category": "Attacks",
           "headline": "Somalia reports killing of suspected Al-Shabab terrorists in Baidoa",
-          "detail": "Somali authorities report that 100 suspected Al-Shabab terrorists were killed during clashes in Baidoa.",
+          "detail": "Somali authorities report that 100 suspected Al-Shabab terrorists were killed during intense security clashes in Baidoa.",
           "location": "Somalia, Baidoa"
         },
         {
           "event_id": "58a9341bf0cd35f1",
-          "severity": "HIGH",
+          "severity": "CRITICAL",
           "category": "Radiological/Nuclear",
           "headline": "Three densitometers with radioactive material seized in Bogota",
-          "detail": "Authorities in Bogota have seized three densitometers containing radioactive material and are investigating their origin and potential illegal use.",
+          "detail": "Authorities in Bogota seized three densitometers containing radioactive material and are investigating their origin and potential illicit use.",
           "location": "Colombia, Bogotá"
         },
         {
-          "event_id": "07a6622d490c5a0e",
+          "event_id": "b7f88f58a0d8ad2c",
           "severity": "HIGH",
           "category": "Counter Terrorism Action",
-          "headline": "Airstrike in Valdivia kills Clan del Golfo and dissident members",
-          "detail": "An Air Force bombing in Valdivia, Antioquia, resulted in the deaths of approximately 10 members of the Clan del Golfo and dissident factions.",
-          "location": "Colombia, Valdivia"
+          "headline": "FARC dissident leader alias 'Chejo' killed in Antioquia",
+          "detail": "Alias 'Chejo', leader of the 36th Front of FARC dissidents, was killed during a military operation in Antioquia, Colombia.",
+          "location": "Colombia, Antioquia"
+        },
+        {
+          "event_id": "cf528c0c8b2aae27",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Regional governor reports eight dead in missile strike on Taganrog",
+          "detail": "The regional governor reported that eight people were killed in a missile strike targeting residential areas in Taganrog, Russia.",
+          "location": "Russia, Taganrog"
         },
         {
           "event_id": "7ecf91de2f4b9a04",
           "severity": "HIGH",
           "category": "Counter Terrorism Action",
           "headline": "Terrorist cell liquidated in Rostov region",
-          "detail": "The National Antiterrorism Committee announced that a terrorist cell was liquidated in the Rostov region.",
+          "detail": "The National Antiterrorism Committee announced the successful liquidation of a militant terrorist cell operating within the Rostov region of Russia.",
           "location": "Russia, Rostov Oblast"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-10T12:05:42.756954+00:00",
+      "generated_at": "2026-12-10T18:11:36.435793+00:00",
       "candidate_events": 80,
-      "top_hash": "dac857fe59b5dbb698b54341e499fce7db2e07cd59bf33bcdc5324179b9c41ee",
+      "top_hash": "9bd5aa26974231a6b6177df0a1edb2fdf17a159a36285dac948c30802ce277ae",
       "top_event_count": 10,
       "reused": false
     },
@@ -714,10 +713,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 90,
+      "corroboration_hold_same_minute_burst": 135,
       "corroboration_hold_listed_outlet": 2,
-      "already_reviewed_articles": 2388,
-      "duplicate_input_articles": 9385
+      "already_reviewed_articles": 2369,
+      "duplicate_input_articles": 9335
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -799,8 +798,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-10T12:05:49.578698+00:00",
-    "number_of_events": 10766,
+    "last_updated": "2026-12-10T18:11:44.817640+00:00",
+    "number_of_events": 10815,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -813,23 +812,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 10722,
-      "ai_processed_this_run": 44,
-      "ai_pending_at_start": 44,
-      "city": 3925,
-      "region": 3385,
-      "country_capital": 2939,
-      "unlocated": 517,
-      "mapped_total": 10249,
-      "high_confidence": 9279,
-      "medium_confidence": 1046,
-      "low_confidence": 441,
+      "cached_events": 10763,
+      "ai_processed_this_run": 52,
+      "ai_pending_at_start": 52,
+      "city": 3947,
+      "region": 3395,
+      "country_capital": 2952,
+      "unlocated": 521,
+      "mapped_total": 10294,
+      "high_confidence": 9323,
+      "medium_confidence": 1048,
+      "low_confidence": 444,
       "methods": {
-        "ai_city_geonames": 3792,
-        "ai_country_capital": 2938,
-        "ai_region_coordinates": 3382,
-        "unresolved_city_no_capital_fallback": 323,
-        "ai_unlocated": 156,
+        "unresolved_city_no_capital_fallback": 326,
+        "ai_city_geonames": 3814,
+        "ai_country_capital": 2951,
+        "ai_region_coordinates": 3392,
+        "ai_unlocated": 157,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 102,
         "reviewed_unsupported_point_withdrawn": 17,
