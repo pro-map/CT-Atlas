@@ -21469,41 +21469,8 @@
     "0091007d88a8388a21dca73ed4fbb46158fca69e52d6dacdd7d3226d82e2ff72"
    ],
    "background_query_language": "zh-Hant"
-  },
-  {
-   "id": "7af9395f1c2235a0",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "التركيز على معالجة التوصيات والمقترحات المتعلقة بالبنية التحتية للطاقة النووية.",
-   "summary": "التركيز على معالجة التوصيات والمقترحات المتعلقة بالبنية التحتية للطاقة النووية. Vietnam.vn",
-   "original_title": "التركيز على معالجة التوصيات والمقترحات المتعلقة بالبنية التحتية للطاقة النووية.",
-   "original_summary": "التركيز على معالجة التوصيات والمقترحات المتعلقة بالبنية التحتية للطاقة النووية. Vietnam.vn",
-   "original_language": "ar",
-   "collection_language": "ar",
-   "collection_language_name": "Arabic",
-   "collection_locale": "SA:ar",
-   "published": "2026-11-26T14:16:18+00:00",
-   "source": "Vietnam.vn",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkZ6cVlWMGNZUFNtVHRPT29HWkUzd0tMN3JoUHk1N1VkVVRhX0djalpJRU9QNWpmOXhfcnBOZFFWb2p5enVxWXcwM00wZ1JLeXRsb3l2aUszVEh3VktYUmt0cmFVeTJFRGRyMGZTSWRyQ2I3c3lwTWdsTE9jNzlkZUxTOXkyWUtnN2lsU1pSVC1HWGV4MlV6ZWJJN1FKVnl0MHc?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "39526627225a2d86f046e17626236aeb51bf014776392921003d39cd728efec0"
-   ],
-   "background_query_language": "ar"
   }
  ],
  "cursor": 44,
- "updated_at": "2026-12-10T09:28:22.102654+00:00"
+ "updated_at": "2026-12-10T15:28:34.140189+00:00"
 }

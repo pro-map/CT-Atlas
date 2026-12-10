@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T09:28:22.102654+00:00",
+ "updated_at": "2026-12-10T15:28:34.140189+00:00",
  "archive_only": true,
  "category": "Radiological/Nuclear",
  "topic_ids": [
@@ -50,11 +50,11 @@
   "backlog_reviewed": 0,
   "undated_reviewed": 0,
   "source_capped_queries": 0,
-  "stale_pending_dropped": 2
+  "stale_pending_dropped": 1
  },
- "pending_reviews": 498,
- "recent_pending": 29,
- "backlog_pending": 469,
+ "pending_reviews": 497,
+ "recent_pending": 15,
+ "backlog_pending": 482,
  "undated_pending": 0,
  "source_discovery": {
   "planned_queries": 50,
@@ -67,7 +67,7 @@
  },
  "stop": "Review deferred: http_503",
  "failed": false,
- "consecutive_transient_failures": 1,
+ "consecutive_transient_failures": 2,
  "pending_max_age_days": 14,
  "shared_daily_review_allocation": 40,
  "max_requests_per_run": 20,
