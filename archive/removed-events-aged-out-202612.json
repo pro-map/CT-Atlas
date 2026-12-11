@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-10T18:11:01.923671+00:00",
+  "removed_at": "2026-12-11T11:52:41.906512+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -17294,6 +17294,136 @@
           "url": "https://www.pakistantoday.com.pk/2026/08/17/six-terrorists-killed-in-separate-balochistan-operations"
         }
       ]
+    },
+    {
+      "id": "a733c07d776ce5a4",
+      "incident_id": "inc-4c02851a8eb03716",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLUdmZktIOUdHSVo1Nk9vNG5ITjZJV0ZaSmdsNWVqcldxeGNCXzA5WUlPejVHN2QxU2lwV2k1dklia0tGMWIwUGRjLVJENS1KcU1YdW5QMWxPV2w0bFo2RlRwQzlZTTR1aEFFVDdNZXpFM01IMDBJX2p4bVpXRE84aVBlcE5vWm9tQ1REX2V5dVdraGNoUzJ3MVozd05xUXladHVMWk10QzFjY1pZaUg4bnNNX0pxOTFKTWFwYzZHY0lld3hENHBIM0tZbF8tREhCbjhqdnpZUFotZXh3Z0FaZnBn?oc=5",
+      "title": "Mali: Military General Staff Announces Liberation of 82 Malian Soldiers Held by JNIM and FLA",
+      "summary": "The Malian army general staff announced the release of 82 soldiers who had been held captive by JNIM and the FLA.",
+      "original_title": "Mali: l'état-major annonce la libération de 82 militaires maliens détenus par le Jnim et par le FLA",
+      "original_language": "fr",
+      "source": "rfi.fr",
+      "published": "2026-08-13T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "JNIM",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports the successful rescue and liberation of hostages held by terrorist groups.",
+      "related_articles": [
+        {
+          "title": "Mali : libération de 82 militaires otages du JNIM/FLA et grâce présidentielle pour l’espion français Yann Vézilier",
+          "original_title": "Mali : libération de 82 militaires otages du JNIM/FLA et grâce présidentielle pour l’espion français Yann Vézilier",
+          "original_language": "fr",
+          "summary": "Mali : libération de 82 militaires otages du JNIM/FLA et grâce présidentielle pour l’espion français Yann Vézilier www.actuniger.com",
+          "published": "2026-08-13T07:00:00+00:00",
+          "source": "www.actuniger.com",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX0RhZWZzWUd3enFTX2ZwNFJlYVVlT2xYNTRzY09GT0x4UFJPOG1Ra3ZITW0yaU1GelJNal9ESEk3ZVM4WlMwMEg4NkJWT3N4eFlQQmlfLUZDaGRUNll1TllBZHBwQmdxMEtGU1YtZ3UyZDVnV2JFR254SWE0U3FiV3k0RnI4TGxoN2I3ZEZXRXl1a0NjWFM2QTFpMndlMWVPNlhCN00tN3l5amFLRTY5OGpzYUc3czBjbVIxMW1YUzNsN0JYUFYwcXNPLTNzNnZ1RExNU3RWM1F6TGt0c0g2OFpnWUttSFlKdG84TWdB?oc=5"
+        },
+        {
+          "title": "Libération de 82 militaires maliens détenus par le FLA/JNIM : La liberté retrouvée des militaires n’a pas de prix",
+          "original_title": "Libération de 82 militaires maliens détenus par le FLA/JNIM : La liberté retrouvée des militaires n’a pas de prix",
+          "original_language": "fr",
+          "summary": "Libération de 82 militaires maliens détenus par le FLA/JNIM : La liberté retrouvée des militaires n’a pas de prix Maliweb",
+          "published": "2026-08-17T07:00:00+00:00",
+          "source": "Maliweb",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkpHaEFicmxwZHZza3FtQ2p0akpUNW0tcVNqZGJibW9ZR3VfSlNKTk1TUTFEUFNIYkdFanVCSGsxZGpwWnFBMk5iM3hsM0tqMU10S09sajNNeHcxR0FQNTNLSUl0ektLLV95MVo2Z2M3U1JpaGw0OUNabm5NbmhTd1Vmc29IbUhEeWprbDhqZTM5NVBHcVpfbWF2OTRCV3hqa0hZZEEyS1AwODJjdlFxX0g4VGd2VGtrREt6dmhHVHNOVllmdkhGcmJHcTItV1F4bHV3V0piX1VYMUF6UHIzVzVRUmNlc0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d3743e4bd57b7757",
+      "incident_id": "inc-171c4b4147886acd",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zTjFBbHRDdUE1R29OcUdrU1QtN0hyY0RzTUtVR19WcWFXSDl5Y0h3bEx3YUNwU19ZcWVCRURLeWI1bkVhUkY5WXRXekFvYUXSAUtBVV95cUxNdFBrQmdTazk5R01ycGJscEYwdTU2TTlrc2hnQ29McnFpTFJ5aElIQW1DMWxuRzZ1U21IM1FMZGlFUjlZOElHTlF4S0k?oc=5",
+      "title": "FSB reports the arrest of a Crimean resident preparing a terrorist attack on railway facilities",
+      "summary": "Russia's Federal Security Service (FSB) announced the arrest of a Crimean resident who was plotting a terrorist attack on railway infrastructure.",
+      "original_title": "ФСБ сообщила об аресте крымчанина, готовившего теракт на ж/д объектах",
+      "original_language": "ru",
+      "source": "Интерфакс",
+      "published": "2026-08-13T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Russia",
+      "region": "Crimea",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete security service operation disrupting a terrorist plot and arresting the suspect.",
+      "related_articles": []
+    },
+    {
+      "id": "0db208a6f86936a3",
+      "incident_id": "inc-35954613d6a818e4",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zY1BTVEhVR0E0ajktOGZ6UmhLNGNQY3VyOUZWdXpfOGRJZUVEZVVGZVRJWEY3OXJ0SXZWYmhBZU15d1kyaTVUVUtMVVk4Uy1QbEduVUJuVWdSUQ?oc=5",
+      "title": "Three wanted suspects arrested in Jenin over imminent attack plot",
+      "summary": "Israeli security forces arrested three wanted suspects in Jenin on suspicion of planning an imminent terrorist attack.",
+      "original_title": "נעצרו 3 מבוקשים בג'נין בחשד שתכננו לבצע פיגוע בטווח הזמן המיידי",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-13T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete counter-terrorism arrest operation disrupting an imminent attack.",
+      "related_articles": []
+    },
+    {
+      "id": "925b1f67ad77ec2b",
+      "incident_id": "inc-514079e70d1d7892",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNHJvcWZwbF93QTJrWWNCNThEMDc5Y0JoWG02NkhmbTNLclo1YUUyaFZLQi1KOFF5a3o5OG0tLS02RDViQUhJSldoRm5UNVNWZXgxajhaYTU1bVlZd2wwdDE1SzJGcThuVUtMTzgzSHhjUHJhdGd4aGdsZkJtSjZqckdpVE1nUWRoejJET29yd2F1Rndtdm9rNDZVbkYzSlY2WHRXTW9kcE10clVYTkdHdFpIYkZORXdTdDFmVzRKeEdpTGZNeWYxckxlR1NHSzZjeHVROTFHbnpybTJpRkVKVHpwVU5jbXVPNnZaX205WdIB9AFBVV95cUxQTFl4RlRzRmU1Z19ocUh2eTFKWmUyU3NEYnQ0dlVrQThNMW5PNVN2RWpzWl9SdTZKRG1feXdJVkd0X18zc3ZRVExFQjNMWUU4MkRyMVV4dmtLTmFjNF82Rzd6MUNQNl8tM1VjbVZnUWdTU0JsN2YzcEhzd0lNb09UbklFcDVQakNPSW9iTktfaUF1UlJVY3VUbFdrSG14MHd1MGRZbE4yRVhLOVVUUlFOamZsYXpYUkctbFdZVjVwZmkyU1V5RGktc2ZTRTZjOHF3bWhsa3RpdkRUOEFSTGpkVWZtbVdzbGhuNllrWVZmal9QelRP?oc=5",
+      "title": "Eight ultraleft extremists arrested for planning attack in France",
+      "summary": "Eight individuals associated with the far-left were placed under investigation for allegedly planning an attack after explosives and Molotov cocktails were discovered.",
+      "original_title": "Explosifs, cocktails Molotov… Huit jeunes proches de l’ultragauche mis en examen, soupçonnés de préparer un attentat",
+      "original_language": "fr",
+      "source": "Europe 1",
+      "published": "2026-08-13T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "France",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Reports the disruption of a terror plot and arrests of suspects with explosives.",
+      "related_articles": []
+    },
+    {
+      "id": "3e0c69e8c56ae7fe",
+      "incident_id": "inc-8c03d35bce6d48a1",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEU5S1VVeWtkQi1OTGQ5ZG94djl3ejBBc3pyOTRza0FmZnNkNGFQaURHQU9fVkxMOW9aem1NU3hQUTRFNTVIdFk1bFExdEZscnR1WkVDMUwtQkRXRWk4a3R6V2t4c0h0STh1ZnpCdzVnUzkyc0ZSUGtvMVA2MURHeDdMMDFMVGhsSlhleXhJdGxjb0pTU3p4WkxQemhJS0VCVWtpUk9FZG9vdF9kcjlpeDNELUhCVDNKTVN3T2NpUGNqY1dpWkRCTXhfc3psYXE4aHZz?oc=5",
+      "title": "Nigerian troops foil advance by terrorists riding about 200 motorcycles",
+      "summary": "Nigerian military forces successfully intercepted and repelled a large group of suspected terrorists on motorcycles.",
+      "original_title": "Nigerian troops foil advance by terrorists riding about 200 motorcycles – Official",
+      "original_language": "en",
+      "source": "Premium Times Nigeria",
+      "published": "2026-08-13T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete military operation against a large militant group.",
+      "related_articles": []
     }
   ]
 }
