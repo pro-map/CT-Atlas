@@ -3,8 +3,132 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-10T15:28:34.140189+00:00",
+ "updated_at": "2026-12-11T09:28:21.441802+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-3593f24af72c9269",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41SzNWX0g2bXUzVU1JUUlsMTE5a3RqVUVGbFVmbGhLR3NwdS1OVjBXdl81Tnc3bFJlWGJNNVJDdy1iY2V0SU9mdHFIaDE2WDhPblVNVEJBVzdrRXB2TGE0bFFCY1RVbWVYeGJ6TGNB?oc=5",
+   "title": "Research on industrial radiation detection cost forecasting based on XGBoost-LSTM hybrid AI and multi-source big data, and PSO-DRL resource allocation optimization",
+   "summary": "This study explores the application of artificial intelligence and machine learning models to optimize resource allocation and cost prediction in industrial radiation detection. It represents a technical research development for managing radiological monitoring tasks.",
+   "original_title": "基于XGBoost-LSTM混合人工智能与多源大数据的工业辐射检测成本预测及PSO-DRL资源分配优化研究",
+   "original_language": "zh",
+   "source": "生物通",
+   "published": "2026-12-11T03:13:21+00:00",
+   "collected_at": "2026-12-11T09:28:21.441802+00:00",
+   "background_topics": [
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Reports on the application of AI for industrial radiation monitoring optimization."
+  },
+  {
+   "id": "radnuc-background-c42799fcde1cd175",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IcnNSdGJVOEpIMnotV0tmaTU5Wlp4TlpzNnM4QnhrbVprbFl5WUxiTEhTaTY5ZW1VQXdNRkVmY2g4M3ZtdHpNZ0RmR1Y3enlLU1E?oc=5",
+   "title": "South Korea and Czech Republic sign joint statement on Dukovany nuclear power plant",
+   "summary": "South Korea and the Czech Republic have formalized their cooperation regarding the Dukovany nuclear project through a joint statement. This marks a development in international nuclear infrastructure supply chain cooperation.",
+   "original_title": "韩国捷克签杜科瓦尼核电联合声明",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-11T02:34:00+00:00",
+   "collected_at": "2026-12-11T09:28:21.441802+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Reflects international cooperation in the civilian nuclear energy supply chain."
+  },
+  {
+   "id": "radnuc-background-2f3124e4a750990e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iVzZ0RVV1Y1JfREhDbEdhNG5pTl96US02S1dRUnJYbGFOcVd5Sk5sZ0NOalBjazQtX1VycFotanlEWHZZSmhVNjlMTnVyYUQwN3c?oc=5",
+   "title": "Texas, USA releases roadmap for advanced nuclear energy revival",
+   "summary": "The state of Texas has published a strategic roadmap for the development and deployment of advanced nuclear energy technologies. The policy outlines steps for institutional and regulatory support for new nuclear facilities.",
+   "original_title": "美国得州发布先进核能复兴路线图",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-11T02:32:00+00:00",
+   "collected_at": "2026-12-11T09:28:21.441802+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: State-level policy development for nuclear energy expansion."
+  },
+  {
+   "id": "radnuc-background-730e18b4f998cf2f",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03Qll5aThzVjBBdmpLeUQwdk55RWNZeDdHSFJLMTJKRlVGY0p0VnlaUFRDTUhwcWlyajJscW1fQUV3bGZmYlVkM182a2ZwVVZ5X0E?oc=5",
+   "title": "Canada's CANDU Monark reactor receives positive assessment from regulator",
+   "summary": "The Canadian nuclear regulator has provided a positive initial assessment for the CANDU Monark reactor design. This represents a significant step in the regulatory licensing process for new reactor technology.",
+   "original_title": "加拿大坎杜 Monark 反应堆获加监管积极评估",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-11T02:13:00+00:00",
+   "collected_at": "2026-12-11T09:28:21.441802+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Regulatory progress for a civilian nuclear reactor design."
+  },
   {
    "id": "radnuc-background-628bfe3fe56e286e",
    "kind": "radnuc_background",
