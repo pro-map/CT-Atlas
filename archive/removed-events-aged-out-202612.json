@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-11T11:52:41.906512+00:00",
+  "removed_at": "2026-12-11T17:58:35.854543+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -17424,6 +17424,47 @@
       "ai_relevance_score": 75,
       "ai_relevance_reason": "Concrete military operation against a large militant group.",
       "related_articles": []
+    },
+    {
+      "id": "887c622ec30be3da",
+      "incident_id": "inc-7e66ef3dafb319ed",
+      "url": "https://www.m24.ru/news/13082026/930428",
+      "title": "Court places Moscow region resident in custody for donating to RDK Telegram channel",
+      "summary": "A court in Russia placed a resident of the Moscow region under arrest for transferring funds to the Telegram channel of the 'Russian Volunteer Corps' (RDK), designated as a terrorist organization.",
+      "original_title": "Суд заключил под стражу жителя Подмосковья за звезды телеграм - каналу РДК",
+      "original_language": "ru",
+      "source": "m24.ru",
+      "published": "2026-08-13T14:30:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Terrorist Financing"
+      ],
+      "actor_group": "Russian Volunteer Corps",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete judicial arrest and prosecution for terrorist financing.",
+      "related_articles": [
+        {
+          "title": "גם מייק האקבי גינה את המצור בקוסרה , אבל זה לא מספיק : הטרור המדינתי בגדה מסוכן - מכתבים למערכת",
+          "original_title": "גם מייק האקבי גינה את המצור בקוסרה , אבל זה לא מספיק : הטרור המדינתי בגדה מסוכן - מכתבים למערכת",
+          "original_language": "he",
+          "summary": "",
+          "published": "2026-08-15T18:15:00+00:00",
+          "source": "haaretz.co.il",
+          "url": "https://www.haaretz.co.il/opinions/letters/2026-08-15/ty-article-opinion/.premium/0000019f-fba3-d28e-a3df-fbf399f10000"
+        },
+        {
+          "title": "Court arrests man for RDK Telegram channel support",
+          "original_title": "Суд арестовал мужчину за звезды Telegram - каналу РДК * - РИА Новости , 13 . 08 . 2026",
+          "original_language": "ru",
+          "summary": "A Russian court ordered the pretrial detention of a man accused of financing the banned Russian Volunteer Corps (RDK) through Telegram.",
+          "published": "2026-08-13T14:30:00+00:00",
+          "source": "ria.ru",
+          "url": "https://ria.ru/20260813/podmoskove-2110724891.html"
+        }
+      ]
     }
   ]
 }
