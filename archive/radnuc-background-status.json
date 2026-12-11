@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T09:28:21.441802+00:00",
+ "updated_at": "2026-12-11T15:28:20.945031+00:00",
  "archive_only": true,
  "category": "Radiological/Nuclear",
  "topic_ids": [
@@ -40,32 +40,32 @@
  "lookback_days": 3,
  "backfill": false,
  "counts": {
-  "searched": 8,
+  "searched": 25,
   "source_errors": 0,
-  "reviewed": 8,
-  "accepted": 4,
-  "rejected": 4,
-  "requests": 3,
-  "recent_reviewed": 8,
+  "reviewed": 122,
+  "accepted": 49,
+  "rejected": 73,
+  "requests": 20,
+  "recent_reviewed": 122,
   "backlog_reviewed": 0,
   "undated_reviewed": 0,
-  "source_capped_queries": 0,
-  "stale_pending_dropped": 9
+  "source_capped_queries": 4,
+  "stale_pending_dropped": 7
  },
- "pending_reviews": 499,
- "recent_pending": 25,
- "backlog_pending": 474,
+ "pending_reviews": 498,
+ "recent_pending": 26,
+ "backlog_pending": 472,
  "undated_pending": 0,
  "source_discovery": {
   "planned_queries": 50,
-  "attempted_queries": 8,
-  "searched_queries": 8,
+  "attempted_queries": 25,
+  "searched_queries": 25,
   "failed_queries": 0,
-  "pending_queries": 42,
+  "pending_queries": 25,
   "complete": false,
-  "stop_code": "http_503"
+  "stop_code": "queue_capacity_reached"
  },
- "stop": "Review deferred: http_503",
+ "stop": "Review budget/deadline reached; candidates preserved",
  "failed": false,
  "consecutive_transient_failures": 0,
  "pending_max_age_days": 14,
@@ -75,10 +75,12 @@
  "batch_status": "partial",
  "complete": false,
  "review_complete": false,
- "stop_code": "http_503",
+ "stop_code": "budget_reached",
  "review_batch_size": 8,
- "review_attempts": 2,
- "review_validation_errors": {},
+ "review_attempts": 17,
+ "review_validation_errors": {
+  "Background review is incomplete": 10
+ },
  "map_events_written": 0,
  "destination": "background archive; D1 sync is separate"
 }
