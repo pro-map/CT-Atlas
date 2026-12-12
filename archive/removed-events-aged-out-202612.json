@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-11T17:58:35.854543+00:00",
+  "removed_at": "2026-12-12T11:49:35.424859+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -17465,6 +17465,94 @@
           "url": "https://ria.ru/20260813/podmoskove-2110724891.html"
         }
       ]
+    },
+    {
+      "id": "0a4f1955773954e8",
+      "incident_id": "inc-12a6a9b234983604",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWU5BdllWcFZPLVdzc1I1RDlBSGFEb2Z2c1hRUDhEbk5LYnJpTzF0T0Q1RWNUWnBrcTNncGQzWnBLZW1HX19fTm52UDBqVVBuazdITG5ScFo2M1V4ZDlEM0hGRTdUTXhTZjRBMWQwQ0dQaVhFQWlwUjlZYTM4WEpKeW1KdE9LN2NOQ0HSAYwBQVVfeXFMTVc1emY4bXVpTHJ4X0VoT0xDU2EzNjBvbFVGZ1VjV19tSWxZQ3BhWFdsSEhzSms2eDg2cGMtQnhlbEJXdDZySlpuUVFUNzFTMjVjWFlWZzF4aXFGdDFsLUF6WnhaR1BfTWJFQ2xubmc4dEZ2WUNUY0p3V3BqOXNGU0VUb0UyS2VEUDNsTl8?oc=5",
+      "title": "Taliban official killed amid violence in northern Afghanistan",
+      "summary": "A Taliban official was killed amid escalating violence and clashes in northern Afghanistan.",
+      "original_title": "Taliban Official Killed As Violence Flares In Northern Afghanistan",
+      "original_language": "en",
+      "source": "Radio Free Europe/Radio Liberty",
+      "published": "2026-08-14T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "Taliban",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Afghanistan",
+      "region": "Northern Afghanistan",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete security incident and violence involving Taliban governance officials in Afghanistan.",
+      "related_articles": []
+    },
+    {
+      "id": "a851925977cee4d5",
+      "incident_id": "inc-c9345f8f2d67bd2d",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRV9oUUlnMGYwY210UjJneGZTSmFVUTZsNTlBQzQ4Y0hDSXY3LTlZREloZnM5SGN0c0VyRW1nQUplZWN1UVJCZ1FITnZYQmpsYVZ1RjBvVjV5Ti1QaWozampLTVZIOGQwclhFLXpRQ0hjWnpSWm5GcTR0UjVZcXZ3bXhSV0tfcndvS1NfMkRyNkw0RkxTZmdhbnEwYnpUTmtJeHIzUk14NUtHVTV6Ykx2OWNvMGt1NWpsbF9fOGhQTdIB2gFBVV95cUxPVWQwSF9TMVh3dko1WXVmMjExeVQxY1RRcmRvRGJGd0NHMnVmbnZncVU4bVNpS3o5ZlNXY1pLTUlNWVVIMlZBMERjV1ROaEtqSU5BYkd1U2RrMHlwQncwQmN3TGVpZnNWN045RGhuamxremNhOTRfOGtPSnBDa0tZRVozM3dNY3ZtZmEzc2JjWlF0VmhtYjhCWHRjMWw2QllvbWZCdjJ2WnFobjYxNEhXUXA5NFRhLWQ1b0RkU1JoZlhXN0Vya0lDWWw2WFlOLXAxaE5fUjBaeFdSQQ?oc=5",
+      "title": "Two suspected former Islamic State combatants arrested in Dresden",
+      "summary": "German authorities arrested two individuals in Dresden suspected of being former combatants for the Islamic State.",
+      "original_title": "Detienen en Dresde a dos presuntos excombatientes del Estado Islámico",
+      "original_language": "es",
+      "source": "Infobae",
+      "published": "2026-08-14T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete arrests of suspected terrorist organization members.",
+      "related_articles": []
+    },
+    {
+      "id": "9b812b7c2738ae41",
+      "incident_id": "inc-522d114e08884f48",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05NUJSa013TDBiXzdFdS03VExnc0x6VkRFUE1aODJFM1MzQ01jSlE2TmYwVlItaWVjaWZPWGkyUGIxay1QMHZ1YTRKZzVHeTdtX2YyV2pTak90Zw?oc=5",
+      "title": "Militant who infiltrated Israel on October 7 and held numerous hostages eliminated in Gaza",
+      "summary": "Israeli forces killed a militant in Gaza who participated in the October 7 infiltration and held multiple hostages.",
+      "original_title": "חוסל בעזה מחבל שחדר לישראל ב-7/10 - והחזיק בחטופים רבים",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-14T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "region": "Gaza Strip",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports the targeted killing of an involved militant by security forces.",
+      "related_articles": []
+    },
+    {
+      "id": "484691e870c4d04f",
+      "incident_id": "inc-69784870e733de7d",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaZzdQX2FYa2M0VHdBVlJsVXFHUEctZ3RLVEt6RFhkc0J4VEtqdU5jSHdYSXpHYzR3cDk5Tjd0R0FnWVVSUFd4X0JuNTVZdzV1ajFPczlEa1dEejlqV25UVDF5M1RlOUxrQ1ZKdFJWX2hoYmNzaUZXN2FGUGdnZw?oc=5",
+      "title": "Bandits kill one and abduct seven in Sokoto community",
+      "summary": "Armed bandits killed one person and abducted seven others during an attack on a Sokoto community.",
+      "original_title": "Bandits kill one, abduct seven in Sokoto community",
+      "original_language": "en",
+      "source": "Daily Trust",
+      "published": "2026-08-14T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "Sokoto",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports a concrete violent attack and kidnapping by armed non-state actors.",
+      "related_articles": []
     }
   ]
 }
