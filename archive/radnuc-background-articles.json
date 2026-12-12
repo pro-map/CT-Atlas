@@ -3,8 +3,101 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-12T09:28:25.343895+00:00",
+ "updated_at": "2026-12-12T15:28:35.663626+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-5e83d6b7b9bf5c9e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXJkcXZaZnpvaTBhTUEzVTJLN2U4dTJQeDd6N3NFdndrSS11YWM1dDNUUkd2SkZZLVNxbjEyWU1tQndqSURaZ3kxREdNSlNTa2NZSkNZNU9EQUVDSGthRUppX1Y0LXlzeUEwM2xaMDhpV1AwSEo4NmpOckZuN2NNWXZyNHI5N3RLbmFSRUpIcUl6SGdIR3ItNUZTWVlLZ2tDNUloVGlyUXY2VFJXMGR3T2F3?oc=5",
+   "title": "Historic record in fusion energy from China: Plasma confined for 5.5 hours",
+   "summary": "Chinese researchers have achieved a new record in fusion energy by confining plasma for 5.5 hours. This scientific milestone contributes to the development of sustainable fusion power.",
+   "original_title": "Çin'den füzyon enerjisinde tarihi rekor: Plazma 5,5 saat boyunca hapsedildi",
+   "original_language": "tr",
+   "source": "Gündem Atlas",
+   "published": "2026-12-12T14:42:58+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a record of a scientific and technological advancement in the nuclear energy sector."
+  },
+  {
+   "id": "radnuc-background-d66e83638662f0f4",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnlmMDdSLUpldHp5VmcyTC05bVlVTGdFdDdERkRqTGNBUEpPTWJfcTB0amwzXzNVdng1a0JxeURKRWZjeko4dUZERWo2MWNXcnExYU9kaVNUNHBYZjVMbVFxaktWWjRGS2FUVWVvSlg2N2R0U0dtRjVNdGNicFV0ak5Udw?oc=5",
+   "title": "India and Czech Republic set 8 billion dollar trade target and sign seven agreements including nuclear power",
+   "summary": "India and the Czech Republic have signed seven cooperation agreements as part of an 8 billion dollar trade initiative. The pacts include collaboration within the nuclear power sector.",
+   "original_title": "চেক প্রজাতন্ত্রের সাথে ভারতের 8 বিলিয়ন ডলারের বাণিজ্যের লক্ষ্য, প্রতিরক্ষা থেকে পারমাণবিক শক্তি পর্যন্ত সাতটি চুক্তি স্বাক্ষর করেছে",
+   "original_language": "bn",
+   "source": "thevision24.com",
+   "published": "2026-12-12T12:00:25+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details bilateral agreements between nations that explicitly include cooperation in the civilian nuclear power industry."
+  },
+  {
+   "id": "radnuc-background-f1197ef3c576e4d3",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUmJ0OEhPOGstYWY2Q283ZTBlR05DSnplV2RnSDl3WnFwc25landsTDVjcG5jbE9ON1pYYnBRYjdiMDJQN0hMUlBHcGNKOW1sVDBiTGkxRk9fSFgybzVrU2l0dXd5OFlvR1MyZEY5SzJKX0c4XzZYaE9zbXFlRHg1eE1oc0J6WFpHcV8tT21jUzQzWmtYWXZkZzRCY2JuVnVrcUZ1enU4bEJrb1h2dVNVRkpWQk0zQlo1RUNUcHdn?oc=5",
+   "title": "Nuclear fusion: the French artificial sun shatters its own record",
+   "summary": "The French nuclear fusion facility has achieved a new performance record. This report highlights ongoing developments in fusion energy technology.",
+   "original_title": "Fusion nucléaire : le soleil artificiel français pulvérise son propre record",
+   "original_language": "fr",
+   "source": "Numerama",
+   "published": "2026-12-12T10:02:00+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a factual report on a specific technological advancement in the nuclear fusion sector."
+  },
   {
    "id": "radnuc-background-3f8a591f71774166",
    "kind": "radnuc_background",
@@ -35,6 +128,99 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report concerns civilian nuclear industry supply chain and development funding."
+  },
+  {
+   "id": "radnuc-background-d176fcb27bcf1a11",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS0phemV5TXdvcUtrT1JwX2tBVjI4NWw4MHU3elpiRFQtMzlOZ0F6ZVd5bjcxcnpQWFpjendCSFlla1QySHdzYTZ1T0hpV0Z4RWljb3ctQUZULXpwOTV1NWJoMWUybHV2eW9FVVZJNTF6MTJnODZBZkRzMW03cnVIeTB6cEkzd3h1Z3B4MnprWjZrRE40MTFBSHVpaEt4RFFXYUg2UkVaajd0akRQ?oc=5",
+   "title": "Vietnam and Bulgaria exchanged experiences on nuclear energy and flexible energy systems.",
+   "summary": "Vietnam and Bulgaria have conducted a bilateral exchange of experience regarding nuclear energy and the implementation of flexible energy systems. This meeting highlights ongoing cooperation in civil nuclear power development between the two nations.",
+   "original_title": "Vietnam ve Bulgaristan nükleer enerji ve esnek enerji sistemleri konusunda deneyim alışverişinde bulundu.",
+   "original_language": "tr",
+   "source": "Vietnam.vn",
+   "published": "2026-12-12T09:10:05+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report describes a bilateral meeting regarding civilian nuclear energy cooperation and policy, which fits the safety_security_meetings topic."
+  },
+  {
+   "id": "radnuc-background-db99140a02464e91",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQUlHMmhBVmRkQ2ptbmliX0JWckczd1VnYTF0RkVPNXlJZDVjWVgyeVU3d3pmR1hjS2VxNnRGbkJBOGNEak1HR1MzUnQxR1BWZUhBYl9NdXRsRGxfMnJ4Z0F3M0s4TlFmYkIwcXVhRTM2MkhsZHdEaHh4RTZJaUd1eXZoYTZ3RFJEc1pHUFcwcElZbjBYWnUxeVVJVnN6M2doVnV0VFpENUhib0hOeXc?oc=5",
+   "title": "Nuclear fusion: a Chinese start-up shatters the French record",
+   "summary": "A Chinese startup has set a new record in nuclear fusion performance, surpassing the previous milestone set by French researchers. This reflects progress in the global pursuit of commercial fusion energy.",
+   "original_title": "Fusion nucléaire : une start-up chinoise pulvérise le record de la France",
+   "original_language": "fr",
+   "source": "01net.com",
+   "published": "2026-12-12T09:02:55+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This reports a factual technological advancement in the field of nuclear fusion."
+  },
+  {
+   "id": "radnuc-background-889aa76ee44a6a79",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKLThVejNrVFpENnNNQm5TdUI5a01OT3U1Z1ViQVd5UFM4dFNmdnRSWnA0dlFmdE5mZW9uUGdVTUVJOUR2VnZ0N0tzYkhpbk41dHhUSms2dm5mRnBPMTlIRnBWRWLSAXBBVV95cUxOMm9Qcm1MdjFtUDRSWUo4Rmk0djFQazRnNU13MGxWQ0JORllQWFBTOUtCa0QzX1AteUZwQS1SeFhpSzZkWGxQakhzT0pIZVRxZGc3WERtcVMzZENZenctZEh4bmxfbnYxcjFtdnh6N2Vo?oc=5",
+   "title": "Ukraine begins developing nuclear fuel plant project",
+   "summary": "Ukraine has initiated a project to develop a domestic nuclear fuel fabrication plant. This facility aims to enhance the country's energy independence by producing fuel for its nuclear reactors.",
+   "original_title": "Ukraine begins developing nuclear fuel plant project",
+   "original_language": "en",
+   "source": "Українська правда",
+   "published": "2026-12-12T08:36:00+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update pertains to the development of civilian nuclear fuel supply chain infrastructure."
   },
   {
    "id": "radnuc-background-042fd9521df62552",
@@ -68,6 +254,37 @@
    "ai_relevance_reason": "RadNuc background only: Report of a technical milestone in fusion energy research."
   },
   {
+   "id": "radnuc-background-311af5c70b1d8f6d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenZyeXVBT2VaSTZkcmpBRTlnVXotaGV4MzZmV2lpX0tEMFFHZ3hnNG1kTVpLcEZhaGN5VjlaSEJnSVhzWGdqOUozN0FxY1YwSlpWeUY5TUpVdHAwekpnQmxJWmZkdXZVQTFleEsyWXpiUXVyR0oxNkJLZC04VDRvU0J2NVd2am9RREE2cg?oc=5",
+   "title": "Nuclear Regulatory Authority to hire 7 personnel",
+   "summary": "The Turkish Nuclear Regulatory Authority (NDK) has announced an intent to hire seven additional personnel. This recruitment is part of the agency's ongoing administrative development.",
+   "original_title": "Nükleer Düzenleme Kurumu 7 personel alacak",
+   "original_language": "tr",
+   "source": "Samsun Gazetesi",
+   "published": "2026-12-12T07:09:00+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The announcement describes an administrative development within a national nuclear regulatory body."
+  },
+  {
    "id": "radnuc-background-c15d0b2dc7f879f7",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -97,6 +314,68 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Reports on bilateral cooperation and technical knowledge exchange for civilian nuclear power development."
+  },
+  {
+   "id": "radnuc-background-c442f82f5eda8dfe",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTGpWTzF5WU80bGVmbE5NcDM5OWoycHdoUHVkaHhlQldMVTQ5aGgzanBVRkZPdUE1LWxNY3hBSHZOMWpPbjNZOW43ajdrRXg1Y2VVV2UzQjRMbTA4al94V245UmtYRElrcHotNHByZ1F3RFJjSzFVOVFkbXQ2R25pTVRtYmIxOTVBRG9JbVJNUlRsR1U?oc=5",
+   "title": "Ukraine signs MOU with German mining company Hades",
+   "summary": "Ukraine has signed a Memorandum of Understanding with the German mining firm Hades. The agreement relates to cooperation within the nuclear fuel supply chain sector.",
+   "original_title": "Ukraine signs MOU with German mining company Hades",
+   "original_language": "en",
+   "source": "American Nuclear Society -- ANS",
+   "published": "2026-12-12T05:55:43+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The MOU is a development within the civilian nuclear fuel supply chain."
+  },
+  {
+   "id": "radnuc-background-6b108996e70f9545",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2c1l4R0YySFhpb2VLdFZlalFQcmJsTF9RTDRobUNtbHRqdW41Q0s3enRnVzZfRjdzY1I0SHQ1eGxzY25h?oc=5",
+   "title": "Urgent.. With a salary reaching 18 thousand pounds.. New job opportunities for youth at the El Dabaa Nuclear Power Plant.",
+   "summary": "The El Dabaa nuclear power plant is recruiting new staff. This development reflects ongoing workforce expansion at the civilian facility.",
+   "original_title": "عاجل.. براتب يصل لـ 18 ألف جنيه.. فرص عمل جديدة للشباب بمحطة الضبعة للطاقة النووية",
+   "original_language": "ar",
+   "source": "جريدة الدستور",
+   "published": "2026-12-12T05:25:00+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to the supply chain/construction status of a civilian nuclear facility."
   },
   {
    "id": "radnuc-background-fae4de7859edfdc6",
@@ -316,6 +595,37 @@
    "ai_relevance_reason": "RadNuc background only: Industry investment and supply chain financial support."
   },
   {
+   "id": "radnuc-background-0fb6c6412208b90e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13U01xaXBpX29kWEVTa2VCcW5udFJlajdJOFE5bTVUVzNHRFBLcXpwLXZBNmQ3Z3VaXzVIOTdvSW5sc3BxemZwSmRIaEljZ2FkWjNpdDM2U3ZNN2Z4bkZB?oc=5",
+   "title": "Nuclear fusion world record smashed by 'artificial sun' reactor",
+   "summary": "An experimental fusion reactor has reportedly achieved a new record in energy output. This development marks progress in the advancement of fusion energy technology.",
+   "original_title": "Nuclear fusion world record smashed by 'artificial sun' reactor",
+   "original_language": "en",
+   "source": "Daily Mail",
+   "published": "2026-12-12T03:07:29+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a report on technological advancements in the civilian nuclear fusion sector."
+  },
+  {
    "id": "radnuc-background-dc35cc9a25d7e2d5",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -440,6 +750,100 @@
    "ai_relevance_reason": "RadNuc background only: This report discusses the application of nuclear-style regulatory frameworks to frontier AI development, which falls under the frontier_ai_cbrn_guardrails topic."
   },
   {
+   "id": "radnuc-background-1a7e8f49ef6c3568",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pRGZiUUVUSFRzNW1RQ0NMTTVyYTd5S0NmUlc3c2pxSzI1S24zTnlrSnlaNXdZZlhhZG15dHN3U25DWVozZkNSNmZaR3B6bXRW?oc=5",
+   "title": "Increase in radiological and nuclear work permit applications by 13.2%",
+   "summary": "A 13.2% increase in applications for radiological and nuclear work permits has been recorded. This statistic reflects ongoing administrative activity within the sector's regulatory framework.",
+   "original_title": "ارتفاع طلبات تراخيص العمل الإشعاعي والنووي 13.2%",
+   "original_language": "ar",
+   "source": "ahdath24.com",
+   "published": "2026-12-12T00:34:00+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Reports on regulatory licensing activity in the nuclear and radiological sector."
+  },
+  {
+   "id": "radnuc-background-fd8da39705ab8209",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdm1ITXdiSXVEQ1RlaTVZemVtYWdXNEhET3l4czRSYnZWY1I3VzhCS3l5Z2FBb3FERzdRTGRTNl9wQ1NISktKbzduU0x3WXNZeGdrVmV1VHJvUG41N2ZNT0JVeDd3cXB2UUFnZTRCWUg4OEU2Y2U4NDhPYXJKNFhHSzhLazh5QU1LR1ppMWdnS2RraGhYb3FhcTAydVRFRXlaVG9HbzRReXl1anpJbHdSNS00WUFscG53UGdRNndIM1FCVlo4bG1ULXJvT0J3d3lqeXQ2MjJpb0ppSnQ5TFlr?oc=5",
+   "title": "Ontario Awards Contracts to Southwestern Ontario Manufacturers to Build G7's First Small Modular Reactor",
+   "summary": "The government of Ontario has awarded contracts to local manufacturers for the construction components of a Small Modular Reactor (SMR). This project represents the first SMR deployment among G7 nations.",
+   "original_title": "Ontario Awards Contracts to Southwestern Ontario Manufacturers to Build G7's First Small Modular Reactor",
+   "original_language": "en",
+   "source": "ontario.ca",
+   "published": "2026-12-11T22:49:56+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "industry_supply_chain",
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This details the supply chain and construction phase of a civilian nuclear energy project."
+  },
+  {
+   "id": "radnuc-background-d25081c7cad62272",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdmFudXpfajNhRVJSOXoxUW12RVNZTC1XbW1TTmNZNnRacnhGUFpoRUN6VUdoQVlaZlhObVBTNktHZFpXbVFsWjR1OVhkQmg2TGplLWZrOGIwQW16bTlHamJ2NldvTU5TX0w4Y3RrQ2NjajM3bE9uZ3VseFpTc1JBOE4yOEotMHN3bFk2Zll0NUkzaXh4R3UtZG9FOEUxa1hOVW1DbWhZNDFFakhSdkZfTmR3eUlkUQ?oc=5",
+   "title": "New measurement of diamond phase change could mean increased ICF energy gain",
+   "summary": "Researchers have achieved a new measurement of diamond phase changes relevant to inertial confinement fusion (ICF). These findings may improve the efficiency of future fusion energy experiments.",
+   "original_title": "New measurement of diamond phase change could mean increased ICF energy gain",
+   "original_language": "en",
+   "source": "American Nuclear Society -- ANS",
+   "published": "2026-12-11T22:38:36+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a report on scientific research advancements relevant to the civilian nuclear fusion industry."
+  },
+  {
    "id": "radnuc-background-f46de0ffc0ce5c08",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -469,6 +873,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report pertains to a new national regulatory policy for nuclear security, falling under the regulation_and_licensing topic."
+  },
+  {
+   "id": "radnuc-background-96298a22f4eeab92",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPanRla1llU2pzVVVLdF9MQV9sUUtMZWhiVFg5bTNKNXVaT0ZuRkFRVjlmVV95MFZLY0hrNTd2Z1VDelo1TWRlZ0pzbld6V0ZTTVlvMVdsUmlhNENaN0JzU0NTb19ZVVBxdHcwOEtPYWJZZXVXSHhONXFoSUdOeUhoZnd1bUUtbkdfMEFqNTJEZWl4N0N2SDNoWUd4ZXVOQllF?oc=5",
+   "title": "Fusion reactor in China smashes duration power record",
+   "summary": "A fusion reactor in China has set a new record for sustained power duration. This achievement marks a notable progression in fusion energy research and reactor stability.",
+   "original_title": "Fusion reactor in China smashes duration power record",
+   "original_language": "en",
+   "source": "New Scientist",
+   "published": "2026-12-11T22:01:34+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a record of a significant technological advancement in the civil nuclear energy sector."
   },
   {
    "id": "radnuc-background-5ae54eab027c6106",
@@ -533,6 +968,37 @@
    "ai_relevance_reason": "RadNuc background only: Scientific advancement in fusion research."
   },
   {
+   "id": "radnuc-background-ab0df64062d6c93d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rdDY0dHluZG1mcUdVTWdnVVdfNDBCVFRPWGo1V3dpQjhwRXJJUk5XOVVNcWdSUlFDT0xtX3dMaVJiR2RET29uV2FJVms4cVZieC1oWlo4c3FzeTdFSDl5eXVkbmplYVBueVNJbkJLQW1jbVhFRUprbDFJZWF1TVk?oc=5",
+   "title": "Senator Blocks Nuclear Refuel Act in Senate, Ending Its Chance This Congress",
+   "summary": "A legislative act concerning nuclear refueling has been blocked in the U.S. Senate, effectively ending its consideration during the current session. The act relates to regulatory or supply-chain processes for nuclear fuel.",
+   "original_title": "Senator Blocks Nuclear Refuel Act in Senate, Ending Its Chance This Congress",
+   "original_language": "en",
+   "source": "Wisevoter",
+   "published": "2026-12-11T21:07:00+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details a development in national nuclear policy and legislative processes."
+  },
+  {
    "id": "radnuc-background-c4fd39359ec5455a",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -595,6 +1061,68 @@
    "ai_relevance_reason": "RadNuc background only: Bilateral agreement on nuclear energy cooperation."
   },
   {
+   "id": "radnuc-background-80a805ab58201ae6",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwZWNBMWJ3YzdPVVg2c0V2NHdPUjZCQmt1UkFtajBPRHdaSW5VQTBZTFQ1a3pLeTlJeDJnNGhlb1NGbnlTR0FvMFNnLWQtRkxPUDRjLXR3?oc=5",
+   "title": "2600 corroded nuclear barrels.. A ticking time bomb threatening American New Mexico.",
+   "summary": "Concerns have been raised regarding the state of approximately 2,600 corroded nuclear waste barrels stored in New Mexico. The report highlights environmental and safety issues related to long-term storage and management of radioactive waste.",
+   "original_title": "2600 برميل نووي متآكل.. قنبلة موقوتة تهدد نيو مكسيكو الأمريكية",
+   "original_language": "ar",
+   "source": "إرم نيوز",
+   "published": "2026-12-11T18:05:12+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report addresses the management and safety of civilian nuclear waste storage, falling under the industry_supply_chain topic."
+  },
+  {
+   "id": "radnuc-background-ed9c37836a169839",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWJQZ0g5R0JfOFhsdmM5d1dxNDJpb0p4bm4ybXV4dVY4N3N0UEUzN201LUlhRjFVM1NuS1p4bjRiS0JMTU1oOEVIWHlLTEtsMDJqVFpFbWY4cEFoRzdfSl9hWmx6ZFE0UzRRQV9IcDNXQi1SdzE2M2tkcWxmQ09YNGpDRmpxd3lGZ3FiQTFkcDNjaVdncGZ1Z3ZFazVEdw?oc=5",
+   "title": "3D-Printed Nuclear Fuel Gets a Virtual Test Track",
+   "summary": "Researchers are utilizing virtual testing environments to evaluate the performance and safety of 3D-printed nuclear fuel. This development represents a technological advancement in nuclear fuel fabrication and safety assessment.",
+   "original_title": "3D-Printed Nuclear Fuel Gets a Virtual Test Track",
+   "original_language": "en",
+   "source": "Tomorrow's World Today",
+   "published": "2026-12-11T18:02:03+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a technological advancement in nuclear fuel fabrication, fitting the science_and_technology topic."
+  },
+  {
    "id": "radnuc-background-da6d39e9fa7532cf",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -655,6 +1183,68 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Concerns civilian nuclear industry developments."
+  },
+  {
+   "id": "radnuc-background-14cfd98f6809b6fe",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQUlQZDFYWnZ4WER3SmJwZVgwOTIxa3dNcEtjV2xQNlhyTXVFSjZSajctZUtlbGtJZjV5QVZ2TXoxaHhSYzBpdEw2SzNLa0V3YU1UWTlKc29ydmY0NktUclpNUjdpX2FHU1BLX1VXanNuUFlHMGFDeW9JWTcycUZCaEV3a3VRaXF2dzE2c2o0TjVZdjJwaFVMYXRnOVQ3N1dWZDFHYVZZM1FKaHhlVXBjNkR3RnNfZ0RVWHc?oc=5",
+   "title": "Mobile Robot Deploys to Radioactive Waste Facility to Search for Hazards",
+   "summary": "A mobile robot has been deployed at a radioactive waste facility to perform hazard detection and site inspections. The use of robotics aims to enhance site safety and reduce human exposure in hazardous environments.",
+   "original_title": "Mobile Robot Deploys to Radioactive Waste Facility to Search for Hazards",
+   "original_language": "en",
+   "source": "Tomorrow's World Today",
+   "published": "2026-12-11T17:00:01+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The deployment of robotics for facility inspection and hazard detection falls under the science_and_technology topic."
+  },
+  {
+   "id": "radnuc-background-57ae0820bf9b84fc",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3JNUU1tdmh5b2NyRDZES3ZqeWQyTnBmcFdJTlNkQ1pCQjE5LXVZa3BfZWNzcU1XMGV3MFdNU3FiWUFhc1U0VGtWMFNKaDdUUWJFRXJ2VjRuYVcwZU9heEJVVXY4Vkd4RWlTUFc4VnRyTUFneHE1MjV2NjV3ZEZLbEkxaHItZVphdHFFV2FNd01pZXdSaHdKSnEwY016bVRUdzF1bEtCdDl4YXNYWWNhWTRiX2xnZUIy?oc=5",
+   "title": "Raytheon boosts radar production; General Matter adds uranium facility",
+   "summary": "General Matter has announced the addition of a new uranium facility to its operations. This development reflects expansion in the nuclear industry supply chain.",
+   "original_title": "Raytheon boosts radar production; General Matter adds uranium facility",
+   "original_language": "en",
+   "source": "Manufacturing Dive",
+   "published": "2026-12-11T16:56:27+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update pertains to industry supply chain expansion involving nuclear infrastructure."
   },
   {
    "id": "radnuc-background-ac9f9daebe0f9dc2",
@@ -845,6 +1435,37 @@
    "ai_relevance_reason": "RadNuc background only: The report focuses on academic contributions to the uranium mining supply chain."
   },
   {
+   "id": "radnuc-background-bb9b0fcc83388929",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9udzNMMlkzRzNoTE1YazZMVml0SHBXRDFHTXJQeUU2UzhDMGMtQndtSmFHdUxUZ054ek9VZ19OS0VidEF1cXBydTI3U3F3S3NtX2txZmNvWmdORFJzcWNwaVpuYU9IMUY5SVBzaGVaVEx4N1FVSlowc1UxSQ?oc=5",
+   "title": "Prepared to deal with radiation and nuclear accidents.",
+   "summary": "Vietnam is increasing its preparedness and capabilities for responding to potential radiation and nuclear accidents. This announcement relates to emergency response and safety preparedness.",
+   "original_title": "विकिरण और परमाणु दुर्घटनाओं से निपटने के लिए तैयार।",
+   "original_language": "hi",
+   "source": "Vietnam.vn",
+   "published": "2026-12-11T14:03:31+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Eligible as an emergency preparedness update related to radiological/nuclear safety."
+  },
+  {
    "id": "radnuc-background-86620f8649065e35",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -876,6 +1497,37 @@
    "ai_relevance_reason": "RadNuc background only: This report highlights a technological advancement in a sector integral to civilian nuclear fusion research."
   },
   {
+   "id": "radnuc-background-0f7711bfbd7cb339",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUlTeUdfd1NHSzlNVnF3aTBjNzdtVFVLZ3BlMC0tRzBCNUVRbHdWQWZwTk5KbV9saHY4Y0xkQ2p2X00tVk1yMWR1cTQwSmE2N1B0Q1ZJVEVwT1JRUHBGWFFfaEFOZWVGUnpJcnM4QWJsMjdkay1yQjBKWmxYLTF0bXdTYXpiS0ZhamJ3Rm5lMnRoRzU0cjBRQ090SG5nMjdVLUl6TnZKUTYwcktjcFNSMjR2cXhhOGNhLVc1TA?oc=5",
+   "title": "A nuclear project back in France: what is the fast neutron reactor?",
+   "summary": "France is revisiting nuclear projects involving fast neutron reactor technology. The report provides technical context on the nature of this reactor design.",
+   "original_title": "Un projet nucléaire de retour en France : qu’est-ce que le réacteur à neutrons rapides ?",
+   "original_language": "fr",
+   "source": "Numerama",
+   "published": "2026-12-11T13:01:00+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a technical development and discussion regarding civilian nuclear reactor technology."
+  },
+  {
    "id": "radnuc-background-5d14b66f65d1f1b2",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -905,37 +1557,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This industry report covers technology development and critical assessment of a nuclear supply chain."
-  },
-  {
-   "id": "radnuc-background-3a33eb7b8d87b1d6",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEVpQmpPbDNoTG5UR0xycmlxUGhOOGRqbmtiQWozdlpuendrZy04UThHLXpJM0RPSEN2Wk9DSjUyRldRS29QYklwTjBqQmVwc3JiT193NnR5WW1PUXI1Q29nX0lOOEpQYjI4anZSenlSYnlqT0Jsa2NKS0dmSDdxTTYwUmUxT3ZVTDRXOG9wY2pRWkdUdUtkWENCM2lVQjFyaGc?oc=5",
-   "title": "'Artificial sun' reactor fusion reactor sets new world record",
-   "summary": "A fusion reactor achieved a new world record performance milestone. This progress reflects ongoing development in fusion energy technology.",
-   "original_title": "'Artificial sun' reactor fusion reactor sets new world record",
-   "original_language": "en",
-   "source": "Daily Mail",
-   "published": "2026-12-11T12:54:22+00:00",
-   "collected_at": "2026-12-11T15:28:20.945031+00:00",
-   "background_topics": [
-    "science_and_technology"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This is a report on a technical milestone in nuclear fusion energy research."
   },
   {
    "id": "radnuc-background-d73ef8fef183b4e3",
@@ -1219,6 +1840,37 @@
    "ai_relevance_reason": "RadNuc background only: This reports on new contracts within the civilian nuclear industry supply chain."
   },
   {
+   "id": "radnuc-background-8105d05d06833a27",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOV9BZDNwZjdib0xIRWRLbktvOWN6X2gwU0xuQkpxWGEwZnp4QUJDdGFIN1U2bldxdG0xVUwtSkx6RUVzZm9hMndYNWFPSG1QLU1pU0tIWXEwcGpHa1FBME92YjBUM0t6bkJuXzF1R0E2MFZjNmpQTHQ4TjJUSWhJd3VB?oc=5",
+   "title": "Hong Yen Company conducts radiological and nuclear accident response training.",
+   "summary": "Hong Yen Company is performing emergency response drills specifically for radiological and nuclear incidents. This activity is aimed at improving safety preparedness.",
+   "original_title": "تجري شركة هونغ ين تدريبات للاستجابة للحوادث الإشعاعية والنووية.",
+   "original_language": "ar",
+   "source": "Vietnam.vn",
+   "published": "2026-12-11T11:21:07+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details a radiological/nuclear emergency response exercise, which fits the background archive criteria."
+  },
+  {
    "id": "radnuc-background-04765400bb4b46cc",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -1403,6 +2055,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Accepted as a dated scientific development related to nuclear fusion research."
+  },
+  {
+   "id": "radnuc-background-6910156a1dad3546",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NSkh1Nk8ySGRNY0VKYTFhd1Zfd2lpZGRmUXhqeFd2MWFmUFg0RFJBZ2prN0hmMFJaVWJDMHJIV2o1aXU0cXZGeFRxLXF0d3Q1dkhRR0U5NE02TUxLZl9GTjQzYWh1TlJFNEhF?oc=5",
+   "title": "Institute of Modern Physics showcases results at Shenzhen Nuclear Expo, discussing the 'diverse future of advanced nuclear energy'",
+   "summary": "The Institute of Modern Physics presented recent research and development achievements at the Shenzhen Nuclear Expo. The forum focused on discussing the future development and diversification of advanced nuclear energy technologies.",
+   "original_title": "近代物理所携成果亮相深圳核博会 共话“先进核能的多元未来”",
+   "original_language": "zh",
+   "source": "中国网",
+   "published": "2026-12-11T08:54:00+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant industry conference focused on nuclear technology advancements."
   },
   {
    "id": "radnuc-background-87e7a9f0099c4069",
@@ -1839,6 +2522,37 @@
    "ai_relevance_reason": "RadNuc background only: The report captures the regulatory discourse and policy requirements surrounding the potential restart of nuclear power plants."
   },
   {
+   "id": "radnuc-background-488f86e0995677b4",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfSC1ibklxSFFvWlRkRnFuemNRcFhoU1lSX1ZvUzQwenI0d3ZFNjlOU3g1WW81TFNUSm5WM2xGWUZObDZTTlhZNk85eDY1TzV5WmFaSUJ3Z0luWERs?oc=5",
+   "title": "Government Removes 'Nuclear-Free Taiwan' Clause, PM Cho: Communication with the Public Will Be Improved",
+   "summary": "The Taiwanese government has removed the 'Nuclear-Free Taiwan' clause from official policy. The Prime Minister stated that the government intends to improve communication with the public regarding this policy change.",
+   "original_title": "Pemerintah Hapus Klausul “Taiwan Bebas Nuklir”, PM Cho: Komunikasi dengan Masyarakat Akan Ditingkatkan",
+   "original_language": "id",
+   "source": "Rti 中央廣播電臺",
+   "published": "2026-12-11T05:47:57+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate background update regarding changes in national civilian nuclear policy and regulatory framework."
+  },
+  {
    "id": "radnuc-background-e80608acb8edb36a",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -2211,6 +2925,99 @@
    "ai_relevance_reason": "RadNuc background only: Regulatory progress for a civilian nuclear reactor design."
   },
   {
+   "id": "radnuc-background-ff44a67f62a639fa",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RWWFWRzNURDMwMGtXWTNCSDVId3o1cmlYYThNNEtkUXNES0FhMXRVUmpwbmJEWWJ6QzZfQWptU2pnX3Awb2dVb0dqT0E5UDlVMXc?oc=5",
+   "title": "Hinkley Point C nuclear project enters the equipment installation phase, with hundreds of kilometers of piping and thousands of kilometers of cable laying posing a major challenge for Unit 1",
+   "summary": "The Hinkley Point C nuclear power project has moved into a critical equipment installation phase. Construction teams are facing significant logistical challenges in the installation of extensive piping and cabling for the first reactor unit.",
+   "original_title": "欣克利角C核电项目进入设备安装攻坚阶段！数百公里管道、数千公里电缆敷设成为1号机组建设重大挑战",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-11T02:08:00+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Significant infrastructure construction and installation update for a nuclear facility."
+  },
+  {
+   "id": "radnuc-background-4209413e28126421",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMTWJfTmVPRDNRQkoyVDdKNGJJNlFQLWlzSDg3V0FTaGxFYXpvcW03VG85akxIN0Z3eWczZmpFVmVXUThuWW1MejY0UDdxRFV1R1E?oc=5",
+   "title": "France plans to build a fast reactor demonstration and fuel plant in Nogent",
+   "summary": "Plans have been announced for the construction of a fast reactor demonstration project and an associated fuel facility in Nogent, France. This initiative reflects ongoing efforts to develop advanced nuclear fuel cycles.",
+   "original_title": "法国诺让拟建快堆示范与燃料厂",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-11T01:53:00+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: New nuclear facility development project."
+  },
+  {
+   "id": "radnuc-background-b5404e1a2ded1a5b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdldlRUVIbWRsbkJRUE1IdGp1YUFpckVoR1o5aklXb1dUUVJ3alZQTXdQeG1nX0VkckZuTk1aRGw0UlNXRE1McmJlWUVaTUhKMnVaanJlcVJPQUlmdWtDbUEyQ2FPeHUyMmdyT05NZ09pQlJkMHJBU3Vsemk3RzRPRm5SQ0NVUUlzXzEzVWxsaG8wNllQOWh5VlVHMkJlUmV3aURDWV9mSHNUN1lmOGEtQWFNY2tfYXEzenQ2cNIBvAFBVV95cUxNdldlRUVIbWRsbkJRUE1IdGp1YUFpckVoR1o5aklXb1dUUVJ3alZQTXdQeG1nX0VkckZuTk1aRGw0UlNXRE1McmJlWUVaTUhKMnVaanJlcVJPQUlmdWtDbUEyQ2FPeHUyMmdyT05NZ09pQlJkMHJBU3Vsemk3RzRPRm5SQ0NVUUlzXzEzVWxsaG8wNllQOWh5VlVHMkJlUmV3aURDWV9mSHNUN1lmOGEtQWFNY2tfYXEzenQ2cA?oc=5",
+   "title": "PM Modi-Babis meeting, friendship will boost trade, nuclear energy-defense",
+   "summary": "Indian Prime Minister Modi and Czech Prime Minister Babis discussed cooperation in sectors including nuclear energy and defense. This bilateral engagement aims to foster growth in civil nuclear energy partnerships.",
+   "original_title": "PM मोदी-बाबिश की मुलाकात, दोस्ती से कारोबार को मिलेगी रफ्तार, परमाणु ऊर्जा-डिफेंस",
+   "original_language": "hi",
+   "source": "ABP News",
+   "published": "2026-12-11T01:29:53+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report highlights a high-level bilateral discussion on nuclear energy cooperation."
+  },
+  {
    "id": "radnuc-background-5159cb8e915d57c8",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -2366,6 +3173,70 @@
    "ai_relevance_reason": "RadNuc background only: Industry recruitment/facility development."
   },
   {
+   "id": "radnuc-background-54e31175d3821113",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQTNKU0VXTEN3TUVibXBFNEliV2gwdXhTYUtsSGtISHdkMjh0eFNsMzhOX3lxTm9rRDVReUJQbXBsN0U4WUtZSThIYnNLQS12MEhhTTJSX3VyQU5xWnRDQUxsdW84Uml4YmdMOW1YQ0xmWGNMN0RROFVyRzg5TlJrQTNJSGZhSTNPTFpYZHlYc1J3VUYyUkFlUG8ycC1LaG5xbzI3MkNBSzgxcnVLVGRSeWd2YWpYNVZIdVpXY3JFX2ZkN0ZvSjJJ0gHMAUFVX3lxTE9faGpXVkNKX3YySUYxbFhfcF80aUpuXzRsRk9GSllOSUtGZmVubnAtd01rUmh4SXlmUVJDY29zaXFwQWZlYTNOaEVZeWM0azUyVGcyVEhLNUpRdUIzN09ET3QzdF9JM3B6WXNSaWpreTJqdENyWkpiZU9GbHpjdktpbHFxdlBlSXBIaW9MZm5OOWlZaXAydnNLTHRFSExlY1R3bU5IZnFIQ2taUm5lejM1NWx5cHlKblNpZUw2eUVJNGlDSU96d05DZ0dNSw?oc=5",
+   "title": "India and Czech Republic strengthen agreements on defense cooperation, nuclear and cyber security",
+   "summary": "India and the Czech Republic have formalized agreements covering nuclear sector cooperation and cyber security measures. These pacts focus on enhancing regulatory and defensive frameworks between the two nations.",
+   "original_title": "भारत और चेक गणराज्य ने रक्षा सहयोग, परमाणु और साइबर सुरक्षा समझौतों को दी मजबूती",
+   "original_language": "hi",
+   "source": "Lokmat News Hindi",
+   "published": "2026-12-10T23:00:00+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "facility_cybersecurity"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The event covers government-level agreements regarding nuclear cooperation and cybersecurity for facilities."
+  },
+  {
+   "id": "radnuc-background-c056f0c95f623c5a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0Rmc2k0QmFuRTFvd1k3ejR0YTFkSlRGNXBDMGxzRGpXLWtoVURZbTlYSDdldzFWZHFSUmJKZzFOblBrYlV2WkNvNWV3ZWFuVU5qMXItZlpHWFRhMW4tLS04QXNndGxjRnNRUmZLOUtIajV0enZPMlBVc1hTWGxobzJZazRzQXJaLWxhcA?oc=5",
+   "title": "OpenAI tested GPT-6.2 Astra's performance in molecular reconstruction",
+   "summary": "OpenAI has conducted tests on the GPT-6.2 Astra model's capabilities regarding molecular reconstruction. These evaluations assess the model's performance in specialized scientific domains relevant to chemical and radiological research.",
+   "original_title": "OpenAI ने आणविक पुनर्निर्माण में GPT-6.2 Astra का प्रदर्शन परखा",
+   "original_language": "hi",
+   "source": "Unite.AI",
+   "published": "2026-12-10T20:57:06+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "frontier_ai_cbrn_guardrails",
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report concerns frontier AI evaluation in a scientific field relevant to CBRN safety."
+  },
+  {
    "id": "radnuc-background-a760aeec07c8c7c0",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -2395,37 +3266,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Addresses regulatory framework development for civilian nuclear energy."
-  },
-  {
-   "id": "radnuc-background-7489af354c761bb7",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0Y5VEN2RDV2b0ZaOEFvVmpxcnNxczdZcU1aNE1UMmt2T3ZoVFlkYmZvLXZ6Rkx6ajVTY1U3akhwaW5STVp2blVfVWlYN1J4aWk3NWdjUFNoZUlwYVBMSElEMTZycjhMdllja0x4ZkJTUDVKSE44cUVOYUpTVmRnLUFGVDRXVzQ?oc=5",
-   "title": "Nuclear Regulatory Authority Recruitment Starts",
-   "summary": "The national Nuclear Regulatory Authority has announced the commencement of a staff recruitment process. This hiring initiative supports the regulatory capacity of the institution.",
-   "original_title": "Nükleer Düzenleme Kurumu Personel Alımı Başlıyor",
-   "original_language": "tr",
-   "source": "Akdeniz Gazetesi",
-   "published": "2026-12-10T19:22:00+00:00",
-   "collected_at": "2026-12-12T09:28:25.343895+00:00",
-   "background_topics": [
-    "regulation_and_licensing"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: Regulatory personnel development."
   },
   {
    "id": "radnuc-background-bfb72985f24d7ef3",
@@ -2645,6 +3485,37 @@
    "ai_relevance_reason": "RadNuc background only: Accepted: Relates to civilian nuclear energy infrastructure and industry supply chain trends."
   },
   {
+   "id": "radnuc-background-7978d938c018e601",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTNWVWh4LXZvNE96Qk9hN055ejhRMy1xNTNibHR3M3VGOHpOcXp6NkZjc0ZONEN6aEJ1RlNJMEJWd29idENFWEpNOTBYaFdody1iNmVRNTRReUtmdnowaU0xdGNHRWZwMzFPdzQxZWM0MTF0SDA2YXg0SnFjQmlpeXJjMnctbXItMnNib25R?oc=5",
+   "title": "US Officials Warn Leading AI Laboratories Regarding Security Office Loopholes",
+   "summary": "US officials have issued warnings to leading AI laboratories concerning security vulnerabilities within their organizations. These concerns relate to the oversight and protection of frontier AI development environments, which include CBRN-related safeguards.",
+   "original_title": "Pejabat AS Peringatkan Laboratorium AI Terdepan soal Celah Keamanan Kantor",
+   "original_language": "id",
+   "source": "Unite.AI",
+   "published": "2026-12-10T14:47:06+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "frontier_ai_cbrn_guardrails"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to frontier AI security and guardrail policy oversight."
+  },
+  {
    "id": "radnuc-background-40c60f58b4fe1991",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -2705,6 +3576,100 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Accepted: Relates to civilian nuclear facility site activities and training."
+  },
+  {
+   "id": "radnuc-background-6145220986c8db0b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHpWRkZEM2dIVGoxbjB3LW54M3h6UG5xdmptVEMwSEhRUUx1NDFsdzh3SjVUOUhJem1DNkwtZjg4WFh6NmVHM0NHSXI0MjFfQ0o5c1lNcGhkcHFfWHBVa2JrU3ZmcUxSVHR3V2lCZEpuWnlaaWxnVm83QlZ1dlcxVFBZRXBiUlpacjA0VHMzRnNkbmhDSTVlbzBiSEI?oc=5",
+   "title": "A state university is preparing to open major programs in nuclear energy and high-speed rail.",
+   "summary": "A public university is establishing new academic programs specifically targeting the nuclear energy and high-speed rail sectors. This reflects institutional development to support the civilian nuclear industry.",
+   "original_title": "Bir devlet üniversitesi, nükleer enerji ve yüksek hızlı tren alanlarında ana dal programları açmaya hazırlanıyor.",
+   "original_language": "tr",
+   "source": "Vietnam.vn",
+   "published": "2026-12-10T14:00:01+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This represents academic and institutional development supporting the civilian nuclear sector."
+  },
+  {
+   "id": "radnuc-background-43548b01ed9ac7ad",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZzdsZ0lwSzMtUDh2OHA1X182Y1Nhc3BUVkIydXRFaXY1cmZwU3ZJSFZxU1IzZDV5SkY5bEZUWFc3cW02WmtxRF8xdV9qZ1ROYVpnbk1SSl9HX2hjbGtOa0JVSEJiNWtzMXNBSGt1b1ctbWpXWENBTjZoZ1lsbkhkbXRQNDZHNlFaWXdyVldoZ3p2N0dTN3dQbGlIR2RsTEg2S2JWUG53OU5xd29od0lJUUxyeVJseFhEQ2F4YVRlcS1MS3ZnaVdKc0FHNA?oc=5",
+   "title": "France to Launch 14 Nuclear Reactors, Great Ambition at the Cost of Debt",
+   "summary": "France plans to construct 14 new nuclear reactors as part of its energy strategy. The development highlights the financial and regulatory scale of the project.",
+   "original_title": "Prancis Bakal Luncurkan 14 Reaktor Nuklir, Ambisi Besar \"Modal\" Utang",
+   "original_language": "id",
+   "source": "CNBC Indonesia",
+   "published": "2026-12-10T12:10:20+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "industry_supply_chain",
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers civilian nuclear facility expansion and industry strategy."
+  },
+  {
+   "id": "radnuc-background-1fd471634069271a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSEE5WHl3cjFiS0Q3bkttZGxpcXRXY0MxN2Frbm9GcUZ2d2RNNkNDd1ZVUHVFYU1TQnpVUHNrVGgtNlVBUmhMR0I3MGViLUZhZWszV3dCYkZxNV9aN0hvb25EVnFKNkZzRi10Vm8tNHdZaWZ0bUZYdlZlTEIwNHh4dG83TDBEVElYUXg3Mm16SlVtTUNldnpoZXJBcUg?oc=5",
+   "title": "A public university is set to launch study programs in nuclear energy and high-speed rail.",
+   "summary": "A public university is planning to introduce academic study programs focused on nuclear energy. This initiative marks a development in nuclear education and training.",
+   "original_title": "אוניברסיטה ציבורית עומדת לפתוח תוכניות לימודים באנרגיה גרעינית ורכבת מהירה.",
+   "original_language": "he",
+   "source": "Vietnam.vn",
+   "published": "2026-12-10T12:07:57+00:00",
+   "collected_at": "2026-12-12T15:28:35.663626+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant to civilian nuclear education and training, which falls under science and technology background topics."
   },
   {
    "id": "radnuc-background-2f87b027abf89fbf",
