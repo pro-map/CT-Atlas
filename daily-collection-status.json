@@ -1,39 +1,39 @@
 {
   "schema_version": 2,
   "status": "partial",
-  "run_started_at": "2026-12-11T17:18:45.345701+00:00",
-  "last_attempt_at": "2026-12-11T17:18:45.345701+00:00",
-  "published_at": "2026-12-11T17:59:37.470362+00:00",
+  "run_started_at": "2026-12-12T05:19:00.605592+00:00",
+  "last_attempt_at": "2026-12-12T05:19:00.605592+00:00",
+  "published_at": "2026-12-12T05:53:51.860116+00:00",
   "recent": {
-    "candidates": 3796,
-    "reviewed": 3796,
-    "cached": 2597,
-    "new_reviews": 1199,
+    "candidates": 3619,
+    "reviewed": 3619,
+    "cached": 2512,
+    "new_reviews": 1107,
     "official_auto_accepted": 0,
-    "retained": 307,
-    "rejected": 3489,
+    "retained": 303,
+    "rejected": 3316,
     "pending": 0,
     "status": "complete",
-    "calls": 42,
-    "primary_calls": 30,
-    "overflow_calls": 12,
+    "calls": 32,
+    "primary_calls": 28,
+    "overflow_calls": 4,
     "reasons": [],
-    "window_start": "2026-12-08T17:18:45.345701+00:00",
-    "window_end": "2026-12-11T17:18:45.345701+00:00"
+    "window_start": "2026-12-09T05:19:00.605592+00:00",
+    "window_end": "2026-12-12T05:19:00.605592+00:00"
   },
   "backlog": {
-    "candidates": 547,
-    "reviewed": 547,
-    "cached": 489,
-    "new_reviews": 58,
+    "candidates": 556,
+    "reviewed": 556,
+    "cached": 503,
+    "new_reviews": 53,
     "official_auto_accepted": 0,
-    "retained": 15,
-    "rejected": 532,
+    "retained": 8,
+    "rejected": 548,
     "pending": 0,
     "status": "complete",
-    "calls": 3,
+    "calls": 2,
     "primary_calls": 2,
-    "overflow_calls": 1,
+    "overflow_calls": 0,
     "reasons": []
   },
   "maintenance": {
@@ -54,25 +54,23 @@
   "source": {
     "google": {
       "retry_waves": 0,
-      "successful": 1219,
-      "empty_feeds": 477,
-      "throttled": 11,
-      "deduplicated_urls": 288,
-      "failed": 1
+      "successful": 1220,
+      "empty_feeds": 482,
+      "throttled": 5,
+      "deduplicated_urls": 288
     },
     "gdelt": {},
-    "errors": 1,
-    "status": "partial"
+    "errors": 0,
+    "status": "complete"
   },
   "reasons": [
-    "source_errors",
     "category_pending",
     "geolocation_review_required"
   ],
   "queue_filter": {
-    "expired": 8091,
-    "retired": 472,
-    "cancelled_history": 418,
+    "expired": 8101,
+    "retired": 464,
+    "cancelled_history": 415,
     "duplicates": 0,
     "from_queue": {
       "expired": 0,
@@ -85,29 +83,29 @@
     "primary": {
       "per_run": 100,
       "per_day": 300,
-      "used_this_run": 32,
-      "used_today": 53
+      "used_this_run": 30,
+      "used_today": 83
     },
     "overflow": {
       "model": "gemini-3.1-flash-lite",
       "per_run": 65,
       "per_day": 195,
-      "used_this_run": 13,
-      "used_today": 13
+      "used_this_run": 4,
+      "used_today": 17
     },
     "historical_calls_per_run": 20,
-    "historical_calls_used": 3,
+    "historical_calls_used": 2,
     "maintenance_calls_per_run": 2
   },
   "geolocation": {
     "status": "complete",
     "pending": 0,
-    "located": 10444,
-    "unlocated": 527,
-    "completed_unlocated": 527,
+    "located": 10494,
+    "unlocated": 530,
+    "completed_unlocated": 530,
     "outcome": "success",
-    "processed_this_run": 63,
-    "review_required": 367
+    "processed_this_run": 54,
+    "review_required": 368
   },
   "categories": [
     {
@@ -132,18 +130,18 @@
       "stop_code": "budget_reached"
     }
   ],
-  "finalized_at": "2026-12-11T18:01:21.345448+00:00",
+  "finalized_at": "2026-12-12T05:55:12.762765+00:00",
   "collect_outcome": "success",
   "geolocate_outcome": "success",
   "temporary_failures": {
-    "gemini-3.5-flash-lite:503": 13
+    "gemini-3.5-flash-lite:503": 4
   },
   "health": {
     "state": "healthy",
     "reasons": [],
-    "events_published_last_24h": 116,
-    "events_published_median_14d": 136.5,
-    "new_reviews": 1199,
+    "events_published_last_24h": 111,
+    "events_published_median_14d": 135.0,
+    "new_reviews": 1107,
     "recent_pending": 0,
     "review_share": 1.0,
     "thresholds": {
