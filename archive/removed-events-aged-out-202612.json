@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-12T11:49:35.424859+00:00",
+  "removed_at": "2026-12-12T17:50:11.491592+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -17552,6 +17552,27 @@
       "region": "Sokoto",
       "ai_relevance_score": 70,
       "ai_relevance_reason": "Reports a concrete violent attack and kidnapping by armed non-state actors.",
+      "related_articles": []
+    },
+    {
+      "id": "c92c7646bb233ca9",
+      "incident_id": "inc-ebf5f20bb5ed7ba8",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkFxbUJYWE9CbzJXRkIzUnRoV2Y1d3ZiYWhQM2FwTGkxOW5QcmNqU1FINWNUNFJBNW9sTTdxQXJlaTVFTlZnbUl0UWJEWGhHbnk0VFBFM255c0x2UzhnYkliZWV2Q3JFcC1hZWplZDY4OXZKcmlQQzhnYWNzN1JYUlV1anEwUm4xOVoyQ0pvWnh0RE1qN20wdw?oc=5",
+      "title": "SEC freezes assets of 6 suspected terrorist financiers",
+      "summary": "The Nigerian Securities and Exchange Commission has ordered the freezing of assets linked to six individuals suspected of terrorist financing.",
+      "original_title": "SEC Orders Freeze Of Assets Linked To 6 Suspected Terrorist Financiers",
+      "original_language": "en",
+      "source": "LEADERSHIP Newspapers",
+      "published": "2026-08-14T12:27:47+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "FINANCING",
+      "country": "Nigeria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete counter-financing operation.",
       "related_articles": []
     }
   ]

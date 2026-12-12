@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "abce39800c3ab12c3b83eef8638cfd352ca03685cc453c5bcdc71be426e339be",
+  "events_sha256": "11f0d2487a889ea334b3268a8acec55091c00c4cbdfa9f45c0fa1e1041ebddde",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 1558,
-      "bytes": 9556379,
-      "sha256": "5741848716affa07b96e6b12a3683aeffd80fa1108b048918b416154b34a714f"
+      "events": 1593,
+      "bytes": 9797096,
+      "sha256": "61a32237c6af54654de9f5f00fc3eb10b944bafe1c15959ae9c6f109a0d4282d"
     },
     "2026-11": {
       "events": 4153,
@@ -61,9 +61,9 @@
       "sha256": "62f1824724fd7a29107c56dd9d5de68a8921dfa8883c2516fa569eccfd02c274"
     },
     "2026-08": {
-      "events": 225,
-      "bytes": 1108417,
-      "sha256": "530764247a8e4c52c6c4b026447e363d509c497bab591727cde94e0c3ae1dc8a"
+      "events": 224,
+      "bytes": 1105412,
+      "sha256": "7e61ac87cd610d9e001bbf634695652fb62836e04c41794120fad32d21ca51c7"
     }
   },
   "metadata": {
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-12T11:18:49.483243+00:00",
-      "last_attempt_at": "2026-12-12T11:18:49.483243+00:00",
-      "published_at": "2026-12-12T11:50:03.260776+00:00",
+      "run_started_at": "2026-12-12T17:19:01.711462+00:00",
+      "last_attempt_at": "2026-12-12T17:19:01.711462+00:00",
+      "published_at": "2026-12-12T17:50:38.697661+00:00",
       "recent": {
-        "candidates": 3430,
-        "reviewed": 3430,
-        "cached": 2742,
-        "new_reviews": 688,
+        "candidates": 3366,
+        "reviewed": 3366,
+        "cached": 2611,
+        "new_reviews": 755,
         "official_auto_accepted": 0,
-        "retained": 189,
-        "rejected": 3241,
+        "retained": 182,
+        "rejected": 3184,
         "pending": 0,
         "status": "complete",
-        "calls": 18,
-        "primary_calls": 18,
-        "overflow_calls": 0,
+        "calls": 22,
+        "primary_calls": 19,
+        "overflow_calls": 3,
         "reasons": [],
-        "window_start": "2026-12-09T11:18:49.483243+00:00",
-        "window_end": "2026-12-12T11:18:49.483243+00:00"
+        "window_start": "2026-12-09T17:19:01.711462+00:00",
+        "window_end": "2026-12-12T17:19:01.711462+00:00"
       },
       "backlog": {
-        "candidates": 544,
-        "reviewed": 544,
-        "cached": 526,
-        "new_reviews": 18,
+        "candidates": 564,
+        "reviewed": 564,
+        "cached": 543,
+        "new_reviews": 21,
         "official_auto_accepted": 0,
-        "retained": 1,
-        "rejected": 543,
+        "retained": 0,
+        "rejected": 564,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -273,23 +273,25 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1220,
-          "empty_feeds": 469,
-          "throttled": 11,
-          "deduplicated_urls": 288
+          "successful": 1219,
+          "empty_feeds": 476,
+          "throttled": 6,
+          "deduplicated_urls": 288,
+          "failed": 1
         },
         "gdelt": {},
-        "errors": 0,
-        "status": "complete"
+        "errors": 1,
+        "status": "partial"
       },
       "reasons": [
+        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 8103,
-        "retired": 466,
-        "cancelled_history": 416,
+        "expired": 8139,
+        "retired": 459,
+        "cancelled_history": 409,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -302,15 +304,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 19,
-          "used_today": 19
+          "used_this_run": 20,
+          "used_today": 39
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 0,
-          "used_today": 0
+          "used_this_run": 3,
+          "used_today": 3
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -319,45 +321,48 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 10522,
-        "unlocated": 532,
-        "completed_unlocated": 532,
+        "located": 10555,
+        "unlocated": 533,
+        "completed_unlocated": 533,
         "outcome": "success",
-        "processed_this_run": 36,
+        "processed_this_run": 38,
         "review_required": 369
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-12T09:28:25.343895+00:00",
+          "last_attempt_at": "2026-12-12T15:28:35.663626+00:00",
           "status": "partial",
-          "reviewed": 133,
-          "pending": 493,
-          "candidates": 626,
-          "recent_pending": 25,
-          "backlog_pending": 468,
+          "reviewed": 134,
+          "pending": 497,
+          "candidates": 631,
+          "recent_pending": 27,
+          "backlog_pending": 470,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 31,
-            "searched_queries": 31,
+            "attempted_queries": 44,
+            "searched_queries": 44,
             "failed_queries": 0,
-            "pending_queries": 19,
+            "pending_queries": 6,
             "complete": false,
             "stop_code": "queue_capacity_reached"
           },
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-12T11:51:02.065367+00:00",
+      "finalized_at": "2026-12-12T17:51:41.881483+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
+      "temporary_failures": {
+        "gemini-3.5-flash-lite:503": 3
+      },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 102,
-        "events_published_median_14d": 133.5,
-        "new_reviews": 688,
+        "events_published_last_24h": 78,
+        "events_published_median_14d": 141.0,
+        "new_reviews": 755,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -373,7 +378,7 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 12 Dec, 12:49 Paris: Recent high-impact security incidents include a fatal car bombing targeting a general in Kyiv, Ukraine, a mass-casualty shooting at an Islamic center in Milwaukee, United States, and a deadly explosive drone attack in El Tarra, Colombia. Counter-terrorism authorities have also disrupted plots and conducted key raids across multiple regions.",
+      "overview": "As of 12 Dec, 18:50 Paris: Recent intelligence highlights high-impact counter-terrorism developments globally, including a deadly car bombing targeting a general in Kyiv, Ukraine, a fatal shooting at an Islamic center in Milwaukee, United States, and a major motorcycle bomb explosion injuring 30 people in El Paujil, Colombia.",
       "developments": [
         {
           "event_id": "13966aabc220da87",
@@ -392,44 +397,44 @@
           "location": "United States, Milwaukee"
         },
         {
-          "event_id": "7247b655c266d3ee",
-          "severity": "HIGH",
+          "event_id": "60be339aac1aedde",
+          "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Ombudsman confirms three deaths from drone attack in El Tarra",
-          "detail": "The Ombudsman has confirmed that three people were killed following a drone attack in El Tarra.",
-          "location": "Colombia, El Tarra"
+          "headline": "Motorcycle bomb blast in El Paujil, Colombia injures 30 people",
+          "detail": "A motorcycle laden with explosives detonated in El Paujil, Colombia, injuring 30 people, two of them seriously.",
+          "location": "Colombia, El Paujíl"
         },
         {
           "event_id": "98683cbf252a2baa",
           "severity": "HIGH",
-          "category": "Counter Terrorism Action",
+          "category": "Arrests",
           "headline": "Man held over suspected terror plot to attack Cologne Christmas market",
           "detail": "A man has been arrested in Germany over a suspected terrorist plot targeting the Cologne Christmas market.",
           "location": "Germany, Köln"
         },
         {
-          "event_id": "d3581ab2dbe0a9a7",
+          "event_id": "470f2c340e4472a4",
           "severity": "HIGH",
           "category": "Counter Terrorism Action",
-          "headline": "PMF kills terrorist and arrests Abu Hamza al-Libi in Diyala",
-          "detail": "The Popular Mobilization Forces conducted an operation in Diyala resulting in one terrorist killed and the arrest of Abu Hamza al-Libi.",
-          "location": "Iraq, Diyala"
+          "headline": "Terrorist attack plot foiled in Punjab, suspect working under ISI directives arrested",
+          "detail": "Punjab police thwart a terrorist attack conspiracy and arrest an accused operating under cross-border militant directives.",
+          "location": "India, Punjab"
         },
         {
-          "event_id": "c64536b2c4617c8f",
+          "event_id": "bf272b4838abf362",
           "severity": "HIGH",
-          "category": "Arrests",
-          "headline": "Pakistan-backed terror module busted in Amritsar: SSOC arrests one accused; 2 hand grenades and small drone recovered",
-          "detail": "The State Special Operation Cell arrested an operative in Amritsar, uncovering a Pakistan-backed terror module and seizing hand grenades and a drone.",
-          "location": "India, Amritsar"
+          "category": "Counter Terrorism Action",
+          "headline": "German police disrupt terrorist plot against refugee centers",
+          "detail": "German police arrested three young extremists who were planning attacks against refugee centers.",
+          "location": "Germany"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-12T11:49:56.086834+00:00",
+      "generated_at": "2026-12-12T17:50:32.094151+00:00",
       "candidate_events": 80,
-      "top_hash": "16e257abdc212bfe31a2684e8e66a0c17f5d49ca0ac005a0b2202eea376c254b",
+      "top_hash": "65f63e1661ec3d9926fabcd2712fa38b2f2d864aa98adfe639db1119bd0a0bca",
       "top_event_count": 10,
       "reused": false
     },
@@ -707,10 +712,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 105,
-      "corroboration_hold_listed_outlet": 7,
-      "already_reviewed_articles": 2674,
-      "duplicate_input_articles": 9095
+      "corroboration_hold_same_minute_burst": 88,
+      "corroboration_hold_listed_outlet": 8,
+      "already_reviewed_articles": 2663,
+      "duplicate_input_articles": 8996
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -792,8 +797,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-12T11:50:03.260776+00:00",
-    "number_of_events": 11054,
+    "last_updated": "2026-12-12T17:50:38.697661+00:00",
+    "number_of_events": 11088,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -806,23 +811,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 20,
       "ai_for_every_event": true,
-      "cached_events": 11018,
-      "ai_processed_this_run": 36,
-      "ai_pending_at_start": 36,
-      "city": 4028,
-      "region": 3480,
-      "country_capital": 3014,
-      "unlocated": 532,
-      "mapped_total": 10522,
-      "high_confidence": 9530,
-      "medium_confidence": 1069,
+      "cached_events": 11050,
+      "ai_processed_this_run": 38,
+      "ai_pending_at_start": 38,
+      "city": 4037,
+      "region": 3492,
+      "country_capital": 3026,
+      "unlocated": 533,
+      "mapped_total": 10555,
+      "high_confidence": 9558,
+      "medium_confidence": 1075,
       "low_confidence": 455,
       "methods": {
-        "ai_region_coordinates": 3477,
-        "ai_country_capital": 3013,
-        "ai_city_geonames": 3895,
+        "ai_country_capital": 3025,
+        "ai_region_coordinates": 3489,
+        "ai_unlocated": 161,
+        "ai_city_geonames": 3904,
         "unresolved_city_no_capital_fallback": 334,
-        "ai_unlocated": 160,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 102,
         "reviewed_unsupported_point_withdrawn": 17,
