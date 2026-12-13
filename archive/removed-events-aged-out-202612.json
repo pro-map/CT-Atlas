@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-12T17:50:11.491592+00:00",
+  "removed_at": "2026-12-13T11:49:02.378618+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -17574,6 +17574,146 @@
       "ai_relevance_score": 75,
       "ai_relevance_reason": "Reports a concrete counter-financing operation.",
       "related_articles": []
+    },
+    {
+      "id": "0dd43ec9fefc9292",
+      "incident_id": "inc-1eca20786c3f12a6",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PdVZ1UkFYLWNPSmFwbE5FWVM3dURyOFU3OHRzQXdGX1E1WUZkVG5meXNQa3lFaWlwaEFsTFNqTDY1VHNlMkdWeUlEOVFxWHdzeHBuWVln0gFUQVVfeXFMUG1kSkdibTFHMFN4bkRDN1RiRDE3dENNU1VxSVpJOS11VlFIV0NDQWpQdVJzbGw0T3hKbUVSNWpnZ1BWSjRSeC0xS2o1QWM0WlM5Rzl0?oc=5",
+      "title": "Syria: Arrest of a Daesh leader and a former official alongside thwarted drug smuggling",
+      "summary": "Security operations in Syria resulted in the arrest of a prominent Daesh (ISIS) leader and a former official, alongside the thwarting of a drug smuggling operation.",
+      "original_title": "سورية: القبض على قيادي في «داعش» ومسؤول سابق وإحباط تهريب مخدرات",
+      "original_language": "ar",
+      "source": "عكاظ",
+      "published": "2026-08-15T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Syria",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Details a high-profile counter-terrorism operation and arrest of an ISIS leader.",
+      "related_articles": [
+        {
+          "title": "Syrian Security Forces Pursue ISIS and Assad Remnants, Arresting Prominent Leaders",
+          "original_title": "الأمن السوري يواصل ملاحقة داعش وفلول الأسد.. القبض على قياديين بارزين",
+          "original_language": "ar",
+          "summary": "Syrian security forces continue their pursuit of ISIS and regime remnants, resulting in the arrest of several prominent leaders.",
+          "published": "2026-08-18T07:00:00+00:00",
+          "source": "عكاظ",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlSHFOSDNINE5JSG1uZ3Y3Q04wZWtpTlViS3ZBemsyeHozbUc4MDVDaVpkZnVEZHBOei1wNGE3MFNNRUlsVElhQXBpOFJ3TkxCNkcydm530gFUQVVfeXFMTWQ0b1lWVTdERlZkdDk2eU1CRWUteGhpVTRGZ0ZOVEVTOUNvU211TTFiV1dVVk4yc1ZwTXRrOTIxR0RFMUJMems3RlFVaE5ib0pUMEJi?oc=5"
+        },
+        {
+          "title": "Syria arrests prominent Islamic State military leader in northern country",
+          "original_title": "Siria arresta a un destacado líder militar de Estado Islámico en el norte del país",
+          "original_language": "es",
+          "summary": "Security forces in northern Syria arrested a high-ranking military commander belonging to the Islamic State terrorist organization.",
+          "published": "2026-08-18T07:00:00+00:00",
+          "source": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQzZtS29ndUZKeTVjY0RVdWJ0M2NMZUZkZmg1YjRZcWRRUzdRcVZlM0JKRGlsYkwzYW81d2E5dmVxY3pKanpyUDJqNWhEaGhkbXVrSHRMU0NpQnBGUi04cm90aWRvbDdSRFAyODhoWVJuQzFGNklkc3luTnR0YXhQVE1NT0hrQlNHaDA3MzZxT3dqbEFpa1c4NXVGSFF6aU1IVms2SFdKVWRnX3B4bGdmbTFGSmk2TDZLVm9vVTZ1aW40azl4cHl6ZXNXWE5GRHBB0gHrAUFVX3lxTE8yNHQ3QVFfUmdlSFYzLXBxNEhDbE9TS080OVdxbEw0MUM2bTg1TW9FTDlPWHhFLTQ1S2hlT2pjbVNqaVpiZjB5NFZLTFUyQUJFcThGaFMxdTF2NWVwY0lGczVCLVN2alQwMTQ0R2hIRzRaUGRRMW1OLTBwaVhqal9NVkd0dDJNRk1MRW9zTjZRaVpnTFdlcDhXdTVVQTFqLTEzQy04cExUTWVjUjdGdE1fczZudzNwWWdxQ19RdVNjNzQ5RzNySWxvbG15bUY0SGlfUjRKVTRhd3FmR2ZJUGR4WW9yOUo0Q1JVX0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9f179bc5391c87e2",
+      "incident_id": "inc-2cacdf237f67cba1",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGdmR0TVhvcFJFWWlEOTBOMkQ1OTQ1M1phbHlDejN1am81UkU5NFFvODRmc2xZOURJQm5BQlVWaWFTdnR1YnB3M2M3THZRSlJwaTNiUVc3X2d2NUFGUjhPb2Z5blRDQWU2QlVrd2hRT3hWMTJjc25xMkhR0gF6QVVfeXFMTVRsbHhKdk9VeW41VExFLThEb0hhS1dqb3NlbG1wRk1Gem1rc3pxV1dXNU9RYU9ac1JQdWQ3XzBvSTM3TTFidHRCVmhEUDhTMTdNSWJadVRlem11WmhFc1FpX2VvT2V6MzRBWnJNcXczeFFYOVc1Y05IWEE?oc=5",
+      "title": "Civil Guard confirms 15 rapes in Ceuta and an arrest involving terrorism offenses",
+      "summary": "The Spanish Civil Guard reported on criminal investigations in Ceuta, noting the arrest of an individual with prior terrorism-related offenses.",
+      "original_title": "La Guardia Civil confirma 15 violaciones en Ceuta desde la entrada masiva y un detenido con delitos por terrorismo",
+      "original_language": "es",
+      "source": "El Mundo",
+      "published": "2026-08-15T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Spain",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Concrete law enforcement arrest involving terrorism offenses.",
+      "related_articles": []
+    },
+    {
+      "id": "9e59ef530d8d3cc3",
+      "incident_id": "inc-49d47f9d5913180c",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeGhSUHVpYnZSYzhJTkdjWkp3OTg3TlhrQkRsYVdlY2hLcFBaUDd2Tm44VFFMUzFoczF5ZThGRnZZV0ppeGljRUVPZmx4WUlsdm5SUmVLOFN3UHU2ZWdmMEpIWUFGWUJneUlLRjllNlRPWHBkd2RLWUM5Qm5SRnAzckFNMHFkQXBOMTZuZA?oc=5",
+      "title": "Troops Kill 2 Terrorists, Intercept 180 Explosives in Zamfara",
+      "summary": "Nigerian troops killed two terrorists and intercepted a large quantity of explosives in Zamfara State.",
+      "original_title": "Troops Kill 2 Terrorists, Intercept 180 Explosives in Zamfara",
+      "original_language": "en",
+      "source": "Daily Trust",
+      "published": "2026-08-15T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Zamfara State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a security operation neutralizing terrorists and seizing explosives.",
+      "related_articles": []
+    },
+    {
+      "id": "dfa68ef5bf21cf55",
+      "incident_id": "inc-848dfcb7e32b6214",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdk9QUHBwcVMxNmJGRHFvUGNRM3hrRWYwekdBbFltVUtPeGo0RTcyMmFsdk9iRDIyd2ZiTmpoeUtXZDlGWDhPUTItcE5jWE40UXc?oc=5",
+      "title": "Radioactive materials discovered at Philippine steel plant",
+      "summary": "Authorities in the Philippines raided a Davao steel plant and detected radioactive isotopes within the finished steel and plant materials.",
+      "original_title": "菲律宾达沃钢铁厂被搜查：成品钢筋及厂区多类材料检出放射性同位素",
+      "original_language": "zh",
+      "source": "深圳核博会",
+      "published": "2026-08-15T07:00:00+00:00",
+      "category": "Radiological/Nuclear",
+      "categories": [
+        "Radiological/Nuclear"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CBRN",
+      "country": "Philippines",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports of illicitly held or contaminated radioactive material in an industrial supply chain context.",
+      "related_articles": []
+    },
+    {
+      "id": "a656491d030e44ed",
+      "incident_id": "inc-230e5023e4d80790",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQjZTVHVLSmtIWHhJMnRDMjB0aU1KZUZPUzJ4U2FycVpPUnpCYmtnSkMwZlczakVkRlR5M1d0ZTE0QllmbUlXNWp0REFzTzUzZFpCYndhcHYweE5qNnhNSVBBTWw2d2lUNjZoTGNlTlZhWUpQY3RkTWdHZ3pLampDbGNCX2tkYVRtXzR6SmpRT0V3Mi1NenVKYXhkYnJaUQ?oc=5",
+      "title": "Troops kill 2 terrorists, rescue workers in Katsina and Kebbi",
+      "summary": "Security forces killed two terrorists and rescued construction workers during a counter-terrorism operation in Katsina and Kebbi states.",
+      "original_title": "Troops gun down 2 terrorists, rescue construction workers in Katsina, Kebbi",
+      "original_language": "en",
+      "source": "Daily Trust",
+      "published": "2026-08-15T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Katsina and Kebbi",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete report of CT combat operation including fatalities and a rescue.",
+      "related_articles": [
+        {
+          "title": "Troops kill terrorist, rescue victim in Sokoto and Kaduna",
+          "original_title": "Troops gun down terrorist, rescue kidnap victim in Sokoto, Kaduna",
+          "original_language": "en",
+          "summary": "Security forces killed a terrorist and rescued a kidnapped victim in operations across Sokoto and Kaduna states.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "Daily Trust",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSXlNZ2lpeFAySHRibWJHeXpyeFAyU1FteEFncWgtMjBXZTE3cjllX1FYWm1LaXZzLU1IY25LNzFBZ1Fpbjh2NVFyZUNubnV1MTNOUEZmUjlzN0FWbktGbmhBdVM0N1ZwYVo0OWxDa1NpUGNGRkNvN2RtZkNqeDk2VmJZVkNDXzZPZWpN?oc=5"
+        }
+      ]
     }
   ]
 }
