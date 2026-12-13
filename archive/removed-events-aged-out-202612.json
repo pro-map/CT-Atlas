@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-13T11:49:02.378618+00:00",
+  "removed_at": "2026-12-13T17:54:05.140820+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -17712,6 +17712,68 @@
           "published": "2026-08-21T07:00:00+00:00",
           "source": "Daily Trust",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSXlNZ2lpeFAySHRibWJHeXpyeFAyU1FteEFncWgtMjBXZTE3cjllX1FYWm1LaXZzLU1IY25LNzFBZ1Fpbjh2NVFyZUNubnV1MTNOUEZmUjlzN0FWbktGbmhBdVM0N1ZwYVo0OWxDa1NpUGNGRkNvN2RtZkNqeDk2VmJZVkNDXzZPZWpN?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e8edaf7872b8fd66",
+      "incident_id": "inc-7deedb643473fe37",
+      "url": "https://www.samaa.tv/2087355251-security-forces-kill-10-terrorists-in-khuzdar-operation",
+      "title": "Security forces kill 10 terrorists in Khuzdar operation",
+      "summary": "Pakistani security forces conducted an intelligence-based operation in Khuzdar, killing 10 terrorists.",
+      "original_title": "Security forces kill 10 terrorists in Khuzdar operation",
+      "original_language": "en",
+      "source": "samaa.tv",
+      "published": "2026-08-15T16:30:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports an intelligence-based military operation resulting in 10 fatalities among terrorists.",
+      "related_articles": [
+        {
+          "title": "10 terrorists killed in Khuzdar intelligence-based operation",
+          "original_title": "10 terrorists killed in Khuzdar intelligence - based operation",
+          "original_language": "en",
+          "summary": "Security forces in Pakistan killed 10 terrorists during an intelligence-based operation in Khuzdar.",
+          "published": "2026-08-16T03:45:00+00:00",
+          "source": "dunyanews.tv",
+          "url": "https://dunyanews.tv/en/Pakistan/968099-10-terrorists-killed-in-khuzdar-intelligencebased-operation"
+        }
+      ]
+    },
+    {
+      "id": "e62a476995fdd2e3",
+      "incident_id": "inc-ec1692483c7b5394",
+      "url": "https://dunyanews.tv/en/Pakistan/968074-5-security-personnel-injured-as-mastung-police-fc-foil-terrorist-atta",
+      "title": "Police and FC foil terrorist attack in Mastung, injuring security personnel",
+      "summary": "Five security personnel were injured when police and the Frontier Corps successfully foiled a terrorist attack in Mastung, Balochistan.",
+      "original_title": "5 security personnel injured as Mastung police , FC foil terrorist attack : minister",
+      "original_language": "en",
+      "source": "dunyanews.tv",
+      "published": "2026-08-15T13:15:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTEMPTED_ATTACK",
+      "country": "Pakistan",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete operational disruption of a terrorist attack, resulting in injuries to security personnel.",
+      "related_articles": [
+        {
+          "title": "5 security personnel injured as Mastung police , FC foil terrorist attack : minister",
+          "original_title": "5 security personnel injured as Mastung police , FC foil terrorist attack : minister",
+          "original_language": "en",
+          "summary": "",
+          "published": "2026-08-15T18:30:00+00:00",
+          "source": "thefrontierpost.com",
+          "url": "https://thefrontierpost.com/5-security-personnel-injured-as-mastung-police-fc-foil-terrorist-attack-minister/"
         }
       ]
     }
