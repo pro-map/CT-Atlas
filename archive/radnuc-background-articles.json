@@ -3,8 +3,908 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-14T09:28:24.696323+00:00",
+ "updated_at": "2026-12-14T15:28:34.744473+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-beee5a7aeb49dc3d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FQjdhVkN3cTZZM2VpcmhjMmtlcUNlMW9zQTB6V29DV2lrQjZOQS1jRHE3bmowYk5laFBmejN3Tk9Hdl9wOTRTemo5VUtVUUd1bXJ2U3RTbXBpYVluWjY5bTB1akZyMlJyaU1FbmdLdi1adw?oc=5",
+   "title": "Nuclear fusion makes spectacular progress in China. It is necessary for the progress of AI...",
+   "summary": "Chinese research in nuclear fusion has reported significant technological advancements. The report highlights these developments in the context of broader energy and technology objectives.",
+   "original_title": "La fusion nucléaire marque un progrès spectaculaire en Chine. Elle est nécessaire aux progrès de l’IA…",
+   "original_language": "fr",
+   "source": "reinformation.tv",
+   "published": "2026-12-14T15:08:10+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a record of technological progress in the field of nuclear fusion."
+  },
+  {
+   "id": "radnuc-background-0fd996277ada65f3",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4taFhpNDJ5QXN4TmZqeUYtSjBZaHpaZmxDc0s4bS1tb2hBYjFVWVUtamJYVzBscmNUNi1pUG8wbEM0SEd1UW0zM0ZsTndSSHQxbjRmQ01KeXdNQTNZR2d5TUlR0gFnQVVfeXFMUDVqZEsyMkJZZV85a2UzaVliSlBLWE9nazZYbmQ3bnRCN2Q2a3AyblBwYjRCanBveUE1Q3p2NGkyUmM5YmxNb2hpdVNFdXJvSTkwRndHdmlYMGxhNnI1N28wSnhoeEZpNA?oc=5",
+   "title": "Small Modular Reactors in Industrial Parks Deemed Technologically Immature",
+   "summary": "Concerns have been raised regarding the maturity of small modular reactor (SMR) technology for use in industrial park settings. The assessment suggests further technical development is required before widespread adoption.",
+   "original_title": "園區設小型反應爐 技術未成熟",
+   "original_language": "zh-Hant",
+   "source": "大紀元",
+   "published": "2026-12-14T14:08:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report discusses the technological status of SMRs for civilian industrial application, fitting the science and technology background topic."
+  },
+  {
+   "id": "radnuc-background-05e0ff7885fe5776",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JS0FKalBtVi0tQkZ1Yy1xRk9JcVVlcnA1cl9qaTdudWthRm1aX2pHNlhqQnBhTlFkVnpkT2NFVzg5UWFLTW5qQUlIM1kyZTJn?oc=5",
+   "title": "Rosatom's special initiative for employee health protection at Rooppur Nuclear Power Plant",
+   "summary": "Rosatom has implemented new initiatives aimed at enhancing the health and safety of personnel at the Rooppur Nuclear Power Plant. This update focuses on internal facility safety and regulatory compliance.",
+   "original_title": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে কর্মীদের স্বাস্থ্য সুরক্ষায় বিশেষ উদ্যোগ রোসাটমের",
+   "original_language": "bn",
+   "source": "Amar Barta",
+   "published": "2026-12-14T13:46:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Accepted as an update on civilian nuclear power plant safety and worker protection."
+  },
+  {
+   "id": "radnuc-background-9eb4cc7570417a21",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWFCV1poeGozVUp5TE9zQ0lzMFlucVUwQ3BmNGVScGU3RnlmVnlBQXRjS3dMMkhnQlJRTTFmTW1zalVjbWttWkl1bW0tN01zaFJrc0pVVVJRcTZpb0pPbzFIdjc2eGlSdGVLQ0FrT01zSmJMcVNoOWNWcW5valpGSEw1b2JkR1ZKbmk2bHVUVk5aSi1oQkd2dEg0ME51UFY0YnFPc2lBQXNmX3pDaEtDNUdjWmp5NGN0dHU2OXRZUEJhdEJV?oc=5",
+   "title": "39 minutes in France, 3 hours in China: the race for the 'Artificial Sun' accelerates",
+   "summary": "Technological advancements in fusion energy are reported, with significant plasma confinement durations achieved by research programs in France and China. These milestones reflect the current status of global fusion energy development.",
+   "original_title": "39 minutes en France, 3 heures en Chine : la course au « Soleil artificiel » s’accélère",
+   "original_language": "fr",
+   "source": "Numerama",
+   "published": "2026-12-14T13:10:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update pertains to scientific and technological advancements in nuclear fusion."
+  },
+  {
+   "id": "radnuc-background-289195da1291619c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNm55U2x6MnpmaHdDMDFSanpTMVMzME1VTXVvbGZwS3pPemh2VldKOHdWZ3ZxbV9adVhsSDBTYTY3Q3Zfb05oSDdjSUhvS2NUTUhEUWZWbkxtRTFndFNBYTU4RDhKSE5FN3paV0Fwdkd6WmZ6TFBRWFExX2hHUzB6cGJzQW40aGlhYzUzT0JGN1dqSllkN01vcW5aUmtqYzd1Z2FJZmxhbC1yUzVjOWRkVzhraEVuNUxWN0tYMGFyTG9vUVFxdHdhT1JaNFdUbjNwaGNjYWtGbW9oNjAtX0FaWdIB5gFBVV95cUxNamd2VkFkU1dKWmJWOVFoOXVjempUMy1fbzdBWjR6QzRyakNNZnlXdU1UT2ZmZnloY09CWC01WVZjTjlUaUFSdmFWTTBtSE1PYlRQb19nQnoyWDJCbkxaOGRpU3otX2JFU256SE9QbmtuLUg5aklOcDdxeWpncVRzc1JoX0N5TFJISnoxV0NWRndVcTAwYVBfeW5TRkFRSTFlV2xqcFc2VnAwTzBaUlZTX2I1RFpmUVBiNlFYa3NON3lrZUhTQXNaMGFyb3U0MW8tbWlkMkNpMEI3Y21XT1gzM2hGbWRaQQ?oc=5",
+   "title": "Nuclear Waste Innovator Deep Isolation Featured with Oklo on Bloomberg TV",
+   "summary": "Deep Isolation and Oklo discussed developments in nuclear waste disposal solutions. The companies highlighted their ongoing efforts in the nuclear waste management supply chain.",
+   "original_title": "Nuclear Waste Innovator Deep Isolation Featured with Oklo on Bloomberg TV",
+   "original_language": "en",
+   "source": "The Manila Times",
+   "published": "2026-12-14T13:07:39+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This covers industry developments in nuclear waste management."
+  },
+  {
+   "id": "radnuc-background-2246f7b874c7c2d0",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWUlFLUo0YWZJVmxsNXhIdzhZLTQwX280NUk5NWtHTmVDU0hWR1RkZ3diTnc3aVplWW1IeFp0MlZBbkp6MzNrYkx0c1pOWlJhc0tvV3RUZmFtSFdMcHFlMUl4N1l5VElWajlJcmVQdi16azBNUG1GS2l0eTZSQ0ZRNGtPbVd3Wm5LVHh4czI1MEVvSUozRWlsTHJRdHJGcG1YSUxoNUFaS0hEU1dfazduaTdMN2JxN2VncUgyVGtVNy1SVWdEeDh4d2VsVkg4cGlncXpxYjgyeHVtemhPY25Gamh3?oc=5",
+   "title": "Cryptocurrency crisis, now Trump Media focuses on nuclear fusion and evaluates integration with TAE Technologies",
+   "summary": "Trump Media is exploring a potential business merger with TAE Technologies, a firm focused on nuclear fusion energy. The integration is being evaluated as a corporate strategy.",
+   "original_title": "Crisi criptovalute, ora Trump Media punta sulla fusione nucleare e valuta l’integrazione con Tae Technologies",
+   "original_language": "it",
+   "source": "Milano Finanza",
+   "published": "2026-12-14T12:20:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant background update regarding nuclear fusion industry developments."
+  },
+  {
+   "id": "radnuc-background-a6aec675eeffd37c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Gek9HVUFRQXhtbEFKYWhrcDJFbmFCTHRKNmxITTFEQjJoZV9UZU9mdVpsenNnRzNVdk9HZy1iVXdETkc1eGs1TnRYaDZLRDNPd0xXVjAtaU9TdXVIX19nVmpQR2FyMjhEXzJxeHUtQmVZS0I4WXFybFNkR1VHUQ?oc=5",
+   "title": "Nuclear energy and engineering summit in Sinop",
+   "summary": "A summit focused on nuclear energy and engineering is being held in Sinop. The event serves as a forum for discussions on industry developments.",
+   "original_title": "Sinop’ta nükleer enerji ve mühendislik zirvesi",
+   "original_language": "tr",
+   "source": "Vitrin Haber",
+   "published": "2026-12-14T12:10:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant background update regarding nuclear industry safety and security meetings."
+  },
+  {
+   "id": "radnuc-background-68da649b1a815f3b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM05CeHBCLTQwMDJsYmE4aXFnMTUwd3p0MnlUWTJLc1VjWkp1TThxaHFwSVBtV251Q0tsUG1oelNuOTdobUxFcTNHY2NpdkZ4Z0h1WFFHMnpKQUgwQVp0cjkxam56b0YtcVVjRTNWRFlBRGZ2cTRzYm5fYXVfNmFvdXNtQ2RYS3BJR2g4VUdvak0wYjhuRVJtN1Q5eXRPVVZBbDBNREw1Z2Y0TUdNWUk2cC1MX1JlMW1xQldYR01pRF9XSk5aNW05aXVjUWJrM3c?oc=5",
+   "title": "Production begins at the first 'Hualong One' nuclear power project in China's Yangtze River Delta",
+   "summary": "The Hualong One nuclear power project in the Yangtze River Delta has officially commenced production. This marks a new stage in the facility's lifecycle operation.",
+   "original_title": "चीन के यांग्त्सी नदी डेल्टा में पहली 'ह्वालोंग वन' परमाणु ऊर्जा परियोजना का उत्पादन शुरू",
+   "original_language": "hi",
+   "source": "दैनिक भास्कर हिन्दी",
+   "published": "2026-12-14T12:08:39+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Development regarding the operation of a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-0076c5dd4cb88818",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1ZHUnNTcEdvZ0ZfN2R0RXFTMlRuVXBlR2RhX1lwSkU1b25TWVg5enRiZnl4VnBqQmJvS0NnMmhvNGRWYVpSR0kycno1ZE5xNkxaOXpXWFNxZFFwZ2g4bkZncmstQ2paNUhabU9ETkJ3RGFiVzRoMW8ycmRobzFubjZ2TWtsYVpUWFJWVmdfYkFIaDJIUG04eTFLOUFJRndwelpIeVg1RlRMdlpVUmZkZmhBUDZESm8zRFBCMHhRNA?oc=5",
+   "title": "Utah is in the homestretch to host nuclear campus, but legislation must come first",
+   "summary": "Utah is nearing the final stages of a process to host a nuclear campus. State officials indicate that new legislation is required to advance the site's establishment.",
+   "original_title": "Utah is in the homestretch to host nuclear campus, but legislation must come first",
+   "original_language": "en",
+   "source": "Utah News Dispatch",
+   "published": "2026-12-14T12:08:31+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report pertains to the regulatory and supply chain development for a new civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-a680086c77c2a94b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xSDIycWdmOHFjVnJxb0JhR21CSTg1YlZMay1TdU9tS2VBZjdFNDBIZ1BsQ0R3QVNROGdPNnZHYXJvaVlIbV91TTlhbTlNSDUycnlibFFkeWlJd0VCcFVjVUpMaHptZXhRVndDNWhYd1o?oc=5",
+   "title": "Engie Group extends deadline for Belgian nuclear energy agreement to June 2027",
+   "summary": "Engie Group has extended the deadline for its nuclear energy agreement in Belgium until June 2027. This extension impacts the long-term regulatory and operational framework for the company's nuclear assets in the country.",
+   "original_title": "Engie集团将比利时核能协议截止日期延长至2027年6月 提供者 Investing.com",
+   "original_language": "zh",
+   "source": "英为财情 Investing.com",
+   "published": "2026-12-14T12:06:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a dated regulatory/policy update concerning the civilian nuclear industry lifecycle."
+  },
+  {
+   "id": "radnuc-background-a7ce24e4e3a66170",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55YUhHMHJQYU1jLXVfXzRSNS1TMUVpRXg3RG05VHlGRVdoc25zOFNpU3lVQ09fQm1Jci1DNmc4VWNFeUVwdktqNUE0QjNHT2VkRlR0R0VjM2M3SnhTd0pjNElrd2x1bXc1ODY0?oc=5",
+   "title": "China Sets Artificial Sun Operation Record for 5.5 Hours",
+   "summary": "China has set a new record for maintaining a plasma operation in its artificial sun experimental fusion device. The reactor successfully maintained stability for 5.5 hours, marking a progress in fusion research.",
+   "original_title": "China Cetak Rekor Operasi Matahari Buatan Selama 5,5 Jam",
+   "original_language": "id",
+   "source": "Demokratis.co.id",
+   "published": "2026-12-14T12:05:35+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report documents a significant technological development in civilian fusion research."
+  },
+  {
+   "id": "radnuc-background-fe7b710361e996e6",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5MFdxaHY0X2RIaGF4Y1IwRkE0RnpwUnlaUWFZcGRyTDdvT09oMExWcEdXQWtUekRSRWlual9sRmkweHllNlhBYVhlMjEzNEU?oc=5",
+   "title": "Three science parks seeking small modular reactors? National Science and Technology Council: Technology is currently immature, and no companies have reported power shortages",
+   "summary": "Taiwan's National Science and Technology Council stated that small modular reactor (SMR) technology is not yet mature enough for implementation in science parks. Officials also noted they have not received reports from resident companies regarding power supply shortages.",
+   "original_title": "三座園區爭取小型核電廠？ 國科會：目前技術未成熟、尚無廠商反應缺電問題",
+   "original_language": "zh-Hant",
+   "source": "鉅亨網",
+   "published": "2026-12-14T12:05:08+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report discusses the potential siting and regulatory viability of SMRs within an industrial context."
+  },
+  {
+   "id": "radnuc-background-84db0d577bf68dab",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1valV0b1MxZUhrZ0t5MzNrMHlfQzhpdVQ4OWYzQVNXMHJYdTlCYm5VdEJWenpHdlFaaXc2Tmh4eXM3Z0tPT0J1YzdnVWZyVkJjNDI0?oc=5",
+   "title": "China's Artificial Sun Breaks 5.5-Hour Plasma Record",
+   "summary": "Chinese researchers have reached a new operational milestone by sustaining a plasma state for 5.5 hours. This achievement represents a major step forward in nuclear fusion energy technology.",
+   "original_title": "Matahari Buatan China Pecahkan Rekor Plasma 5,5 Jam",
+   "original_language": "id",
+   "source": "شبكة تواصل الإخبارية",
+   "published": "2026-12-14T12:04:10+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report documents a significant technological development in civilian fusion research."
+  },
+  {
+   "id": "radnuc-background-216985c498cc7d61",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeDZxSDdQUDBDSVRjcWFrOU02UmhqUHBnNENkczJjTVZHZUxMaWdfanNRQVBpQVBlR3FOMEFseFZYaGdGd3JrSHhaMzhYWV9yV0d5NTNiUHZJMER1MTdjdGRxZzFTWG84R2U3YmZ1V1dYZkZDaWlqXzRsNUVCTHV6QlhoaTQ5OXVsUDdxM2xpZGNZeWNFbFlsa0hQSnBaakllc2p3MlAzZGtJeGtPUkpncEVMWXBCd9IBuwFBVV95cUxQX3IxZ21VZUFwVGpjZjJwZm5OVEM1ZHZvRjRqT05scDNmbEx2Q1FGZU1WcWRXLWs0QlQzUDdXVF8wVkF0NV9zZUdDM2tvaG9WUkd1czlKdmNtb2ViVUVRd2Fxd3cwTlFTYzR1ejZ6ajJxOVpLM1F0SlVQVFZvWEVmeDVJdTlVTDV0UEU0VWJQb1c2TWFHS0Z1M2lqNTJIdTVaWW1XenYwOEJJVjlkSlgtZnloWFN3NDhxYUo4?oc=5",
+   "title": "Breaking a 23-Year Record, China's 'Artificial Sun' Lights Up for 5.5 Hours",
+   "summary": "China's experimental fusion facility has broken a long-standing record by maintaining plasma for 5.5 hours. The development serves as an advancement in the field of fusion energy technology.",
+   "original_title": "Pecahkan Rekor 23 Tahun, 'Matahari Buatan' China Menyala hingga 5,5 Jam",
+   "original_language": "id",
+   "source": "detikcom",
+   "published": "2026-12-14T12:00:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report documents a significant technological development in civilian fusion research."
+  },
+  {
+   "id": "radnuc-background-f9a5636900539905",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGJGUEFUQkg2SWo0ajJOZ21wdXhTYXdHQmlZTnRXUHk0cjE4eDVKTDloTEU4bzBrZ3NoX3hkTnJmLTVKMEw4MVZmUXNNSi1oejRWY0VQZVk5LVFoa2VzQ3h4WW9ROVdjeUY0ekdTemRsdFJLUmxKcE5faDZGcVNUUHBOa2JBN1FPTmN4ZC0xMGRtYS1ENTZVOUNta1hLUTZaR1M3LXFBWGM2TG1JSG1SMDJNRm9ZY2VGc3JJNzJ3YTg2bGFTb1l3LU44cw?oc=5",
+   "title": "Nuclear watchdog demands improvements after leak at Lancashire power station",
+   "summary": "The UK nuclear regulator has mandated operational improvements following a leak incident at a power station in Lancashire. This regulatory action is aimed at ensuring facility safety and procedural compliance.",
+   "original_title": "Nuclear watchdog demands improvements after leak at Lancashire power station",
+   "original_language": "en",
+   "source": "TheBusinessDesk.com",
+   "published": "2026-12-14T11:57:26+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a regulatory update regarding safety compliance following a facility incident."
+  },
+  {
+   "id": "radnuc-background-ff0376fbbed20deb",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOW9MbHhrbGRrZDRpdi02UHFWYm9EZFI2Y2xLbVRSWlcyLWxnY1dfR09yQ3JLd2trb19xQTg0dkVyaWt3VHdOT3I3MGpYb3NCV21sN0pFUGF2OHV1anNTV3lRSEJBMnV0d0N5WlZOWk9kSHJsdUtYMzE0X2F1Y2VIQVIyMldvTkxkbFFSWFRoUHJUU3ZybEdHc0lYNEJMU3ZCVHRySUl6RjNjM3VBUUJEUk5hOGJidDduZloyTnMyX05Fdmt6ZEVPN3hR?oc=5",
+   "title": "Trump Media at the decisive vote: 6 billion merger with TAE amid Bitcoin collapse and Congress siege",
+   "summary": "Trump Media is nearing a decision on a 6 billion dollar merger with TAE Technologies, which specializes in nuclear fusion research. The move occurs amidst broader economic and political context.",
+   "original_title": "Trump Media al voto decisivo: fusione da 6 miliardi con TAE tra crollo Bitcoin e assedio del Congresso",
+   "original_language": "it",
+   "source": "Scenari Economici",
+   "published": "2026-12-14T11:44:05+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant background update regarding nuclear fusion industry developments."
+  },
+  {
+   "id": "radnuc-background-fd4031393e6c31fe",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTE11bFE2dFBDRWU0dTV1dzlzMkNtWUhfNWJJTXFkWVFPSFpfcnpmZW9KT1ZReU9CYU1UdWRnZTJqSmZSZUJLU0Y3SFNoUWt3cGdrXzE3aGxBY19kVWtHODZUVVprT080NUg1NFhjTkJiWERPMnBKMHh1Um4zakZIakNRZE1UeUdIckRHaFVfQ002ZG9lcUdIX2VfcjFnU2FyRHZmSV84azJQU2UyRW5BczFvWkxMRkVod1hOcjlR?oc=5",
+   "title": "Rosatom to conduct health screenings for employees at the Bangladesh nuclear power plant.",
+   "summary": "Rosatom is initiating health screenings for personnel working at the nuclear power plant project in Bangladesh. This reflects routine operational health and safety oversight for an active construction/operation project.",
+   "original_title": "Rosatom, Bangladeş’teki nükleer santral çalışanlarını sağlık taramasından geçirecek",
+   "original_language": "tr",
+   "source": "www.ensondakika.com.tr",
+   "published": "2026-12-14T11:32:40+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Reports on worker health and safety management at a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-3adeef698f60ef31",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeTM4dllLcHFrajdmUTluT1JSLWpiemJnc1llOUhocVN4ZzFSbEVZUklkbHJXRTM3M0xOWWVoN0ZJVHc2Y3NsOE9GNGtfYktYTjJacjFyaU5uNF9Sc2ZfSlg5elQzRDlUaTF1UWMzS01GLVcxV3VNQkRfa3hoYkViYWRpeC1sNHVLTHQtXzh1d211MG9PNTJXalJB?oc=5",
+   "title": "In Cadarache, a nuclear fusion plasma lasts nearly 39 minutes",
+   "summary": "A nuclear fusion experiment at the Cadarache site has successfully maintained a plasma state for 39 minutes. This development marks a technical achievement in controlled fusion research.",
+   "original_title": "À Cadarache, un plasma de fusion nucléaire tient près de 39 minutes",
+   "original_language": "fr",
+   "source": "Le Singulier",
+   "published": "2026-12-14T11:28:19+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a report on technological advancements in the nuclear fusion sector."
+  },
+  {
+   "id": "radnuc-background-56aefca1d7c7a3e7",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUmZtczVsUEdVaEppNngyU0VLa3RWWlNsUDRrclJfUEQ3bXZxNm5rVVpYY3IxM1d3YlBRZjBpbE9UUnFHOThlNzlEZG9vbERFQjBWbFF4U1FTRGRfbTRCeHJUX0t0RXFCSlV6NkR3S0F5UjV6cTdIZkVEY3ViUFhfSElsb2tmWkV3M00tM1dadkpKUWQ1Zm81eA?oc=5",
+   "title": "Can the New Nuclear be an answer to the energy impasse? Under what conditions? And can the Italian industrial supply chain take off globally? We discuss this with Fincantieri, Ain, Ansaldo Energia, Enea and...",
+   "summary": "A discussion involving major Italian industrial players and research organizations evaluates the potential for new nuclear energy solutions. The dialogue addresses industrial policy, supply chain viability, and energy strategy.",
+   "original_title": "Il Nuovo Nucleare può essere una risposta all'impasse energetico? A quali condizioni? E la sua filiera industriale italiana può prendere il volo nel mondo? Ne parliamo con Fincanitieri, Ain, Ansaldo Energia, Enea e...",
+   "original_language": "it",
+   "source": "Industria Italiana",
+   "published": "2026-12-14T11:14:49+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers industry policy and supply chain considerations for civil nuclear energy."
+  },
+  {
+   "id": "radnuc-background-f1ccd8e95fadcf3c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaXYxUlIwNVhPQ0NkTlViUmxIdVhVSVg5YVlMMGtOWm9iTi00cTYxQldkdGpvMVpGYW1kdGU5OXh1RmNweGxqSXZaS1pUMDdIYlZzNVMtOTVGNmpqOGZrRjJyWUlhb0Mzd3dnRjZxMnRtVWN2a1hNTjR4NDhIWHNxU29sRUM1Z0pMUldaUjBpQW42amtLWTFOZGZlNEFHVWZyVlNfeDRhVlJ6X25NSXN1V2JybFR4c3UwOHlTaHJGVTJhSHdPanBaQ0FNWURxREMyeXVIaXd3R2h3UnAyUHlj?oc=5",
+   "title": "Diving Into BAAJA: Navigating Nuclear—NRC Reforms And DOE Transparency",
+   "summary": "The report highlights ongoing reforms within the US Nuclear Regulatory Commission (NRC) and improvements to transparency standards at the Department of Energy (DOE). These changes relate to the regulatory landscape for nuclear industry participants.",
+   "original_title": "Diving Into BAAJA: Navigating Nuclear—NRC Reforms And DOE Transparency",
+   "original_language": "en",
+   "source": "Legal 500",
+   "published": "2026-12-14T11:04:07+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers regulatory policy and process changes in the nuclear sector."
+  },
+  {
+   "id": "radnuc-background-5d5c75c9c778b634",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYU9hRG9aR3JuTTc5VUU5RGNUQ2JpSGJSLUF4aXFKTld1WGNLOGdJR2hjTm5GV3pBOEJld3pqVmdzeDNUODVmODYyaUhZMVNvOEc1dG56MkVONHh5NXdMV09NQWhCYjd2RGpFMFZUN2Voa2FrNG5SOHBsaFF5ckk1NHJSWTJLMkhaNzNEQmhqOHo?oc=5",
+   "title": "AI should not be writing nuclear power safety cases",
+   "summary": "Discussions are ongoing regarding the appropriate role of artificial intelligence in drafting critical safety documentation for nuclear power facilities. Industry experts are debating the reliance on AI for sensitive safety-case procedures.",
+   "original_title": "AI should not be writing nuclear power safety cases",
+   "original_language": "en",
+   "source": "The Telegraph",
+   "published": "2026-12-14T11:00:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Concerns the application and governance of AI in nuclear safety processes."
+  },
+  {
+   "id": "radnuc-background-911db838fb43a484",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ25tQTIzY3Q4SjJjS3FPZVNGV0FieWdLRVdLWkxFSFFkblZIZk4yOExxQjJ1UGtXRl9tU01iRW1BbGNZRGdVaVB2Zjl5OXM0b2w2M0JFSE4td2xqRWZMaVVWY19LY2huclpsNXp3cnIwbEtSa0lHQkFQY3h2UldWaGJ2WEdTMHJMeEFveTNmeWpHNlRNNUNsOGZEeGMwOXdxa1JpQTdxaGEyRGdXdVBCZUpuNXlIQQ?oc=5",
+   "title": "Year-end Review 2026: Department of Atomic Energy (DAE).",
+   "summary": "A review summarizing the annual progress and activities of India's Department of Atomic Energy. It covers administrative and regulatory milestones achieved throughout the year.",
+   "original_title": "वर्षांत समीक्षा 2026: परमाणु ऊर्जा विभाग (DAE)",
+   "original_language": "hi",
+   "source": "Drishti IAS",
+   "published": "2026-12-14T10:41:44+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Provides a summary of official regulatory and administrative developments in the nuclear sector."
+  },
+  {
+   "id": "radnuc-background-18e0db1e12d34450",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcXRUS1RWZUlFWG03X3NWaG5zSDVrRFpfLUhld1k0ZmNlcUpfWGlZemdqeEw0Ymwxc1doaUJ1bUxsRDNtUTBPbmxoMTh3TTRVNDJqLXhwa3dVSzNOdWxzTWVaNGhDcmNjbXJFUTdKTXJlMXc3c2hmYmRMcHNuWDh2Y0EtbnVvc2tZbE9mSEVBRmxBQ29naUZjRHIzZ01kRllPVlRMc0U0NmRjWGEtT0JTNkx5OA?oc=5",
+   "title": "Russia wants to build a floating nuclear power plant in Indonesia, why hasn't it started?",
+   "summary": "Discussions continue regarding the potential development of a floating nuclear power plant in Indonesia. The report highlights delays in the project timeline.",
+   "original_title": "Rusia Mau Bangun PLTN Terapung di Indonesia, Mengapa Tak Kunjung Dimulai?",
+   "original_language": "id",
+   "source": "Merdeka",
+   "published": "2026-12-14T10:36:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear energy supply chain and facility planning."
+  },
+  {
+   "id": "radnuc-background-4cd9920ac3182aca",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qOWE5VlhfakFnWnFUMENndjBQTHhrckkxNGdmaUZzRHBVVVVvYy1CWlBOdkNCVkZybGlfZHF6OVBzcXE5SWtSRWFScHVFdGlXclFxNElvZjRud2NTZDFwQlZVazlsTG01WXB4akNmbEdrSC1nSnc?oc=5",
+   "title": "China's Sanao Nuclear Unit 2 Successfully Connects to Grid for First Time, Adding Clean Baseload Power to Yangtze River Delta Computing Hub",
+   "summary": "Sanao Nuclear Power Plant Unit 2 has successfully completed its first connection to the electricity grid. This milestone adds new baseload nuclear generation capacity to support regional energy needs.",
+   "original_title": "China's Sanao Nuclear Unit 2 Successfully Connects to Grid for First Time, Adding Clean Baseload Power to Yangtze River Delta Computing Hub",
+   "original_language": "en",
+   "source": "BigGo Finance",
+   "published": "2026-12-14T10:35:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report documents a significant milestone in the construction and commissioning phase of a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-ffd071f31345d087",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LTmI1MG4wazZNSjNjWGFmTTA2amFGR2dDb2RiY3lFZnRwakZWNWdzLW9XeHJnNU90Q25hcXZmM29VLUpISDVPNWVwTUcxR0l1R0pIaV9VZ1VJaGdSSVU5NkFYMjRoX2xqNnRZdjJwWUdLN0hMRmF6aF9R?oc=5",
+   "title": "Unit 2 of China's San'ao Nuclear Power Plant successfully connected to the grid, providing clean baseload power to the Yangtze River Delta computing hub",
+   "summary": "Unit 2 of the San'ao Nuclear Power Plant in China has successfully achieved first grid connection. The project aims to provide stable, clean baseload power for regional data and computing centers.",
+   "original_title": "中國大陸三澳核電2號機組首次併網成功，長三角算力樞紐再添清潔基載電源",
+   "original_language": "zh-Hant",
+   "source": "BigGo 財經",
+   "published": "2026-12-14T10:35:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Reports on the milestone of a civilian nuclear power plant grid connection."
+  },
+  {
+   "id": "radnuc-background-4795b892ebdbc02b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVDd6NXlsRmZWM3dHTlE2Tk40T0NFRlNmUlpFLUlVa2I0SF9ILURoSTZNellZdzVLN0RBbURvMkU4ekMyaUV4bU9iNU1aODdzVi1BemNpcjA0ZnNxLUlfWncwVU5BT2NMa0hVX2RybGhqNnJqc1VGYzN0MWtiMEI5Q3B3NnVfVmh1bUJNS2VUSUNSU1lhS3JVTkdETS12ZmNNLUFOTzVJMVI?oc=5",
+   "title": "Russian Ambassador declares readiness to help Indonesia build a nuclear industry",
+   "summary": "The Russian Ambassador to Indonesia expressed willingness to support the development of a national nuclear power industry. This follows ongoing interest in collaborative nuclear projects.",
+   "original_title": "Dubes Rusia Nyatakan Siap Bantu Indonesia Bangun Industri Nuklir",
+   "original_language": "id",
+   "source": "borneonews",
+   "published": "2026-12-14T10:20:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear industry development."
+  },
+  {
+   "id": "radnuc-background-ef1a75d067258673",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XX1VoVDFnSlJXSDJDV2RIY2tYbWZQRzNxVE9pUEJvUTRxVEFXckhielpkajZGMEtXbDZqbS1jRC1jYjhZLUpOX1N6U3M2WkhoczVqMDRMUmtYbU9VMjdMTA?oc=5",
+   "title": "Macron confirms the construction of eight new nuclear reactors, triggering controversy over France's nuclear renaissance.",
+   "summary": "President Macron has confirmed plans for the construction of eight new nuclear power reactors in France. The policy initiative has sparked public and political debate regarding the country's nuclear energy strategy.",
+   "original_title": "马克龙确认新建八座核反应堆法国核能复兴引发争议- 最新消息",
+   "original_language": "zh",
+   "source": "cnBeta.COM",
+   "published": "2026-12-14T09:53:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Valid background update on national nuclear energy regulation and policy."
+  },
+  {
+   "id": "radnuc-background-43b55a447cf91e3e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdVN2QUNOYmtJenJQWkFMOEpoOFkwelZmMzFMczFIVHJ1WXMydk12TDFoR00yaEdRRkdRR2tYWUdjRlNTQndDYjFwaG1raENKWGpUTlFDZU16TFhkWkc0bm5JcE5sZi1MQjVRMmxFYm9VaElKZnk3eFljeU82QkZtWmJRb0ZEUm1mQ2RlbmxvaUhpNDREckJwbnkwUW00VTVWbmRlbVdYVXN6Y2lTakVRVHdOREFMWVFucndDUnZqcXN6RkVYMlVseGRHemt2bnM?oc=5",
+   "title": "BAPETEN approves evaluation of nuclear power plant site in Mentok, West Bangka Regency never proposed it",
+   "summary": "The Indonesian Nuclear Energy Regulatory Agency (BAPETEN) has approved a site evaluation for a nuclear power plant in Mentok. Local authorities stated they did not submit a formal proposal for the location.",
+   "original_title": "BAPETEN Setujui Evaluasi Tapak Pembangunan PLTN di Mentok, Pemkab Bangka Barat Tak Pernah Usul",
+   "original_language": "id",
+   "source": "Tribunnews.com",
+   "published": "2026-12-14T09:29:08+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers regulatory evaluation and site selection processes."
+  },
+  {
+   "id": "radnuc-background-9e4a91e801ef1fee",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2laMUFnbnJjazlGVlVtZEVkRVpZLTI5V2VRUFEwWlN1SDNRNlhCNFNHb1hfU2d3UklYekE1bUh3eTEwSjN3eXVrVzQyWEJWY25Tam9aYzZYdVh3OXZoWktXcUR5TUhPbG84WkJYaEEyb25Xa0FQemZXWmVEVnBXTEZUcUo0VTB5dG1iLVR1dzZCZDVIeFhQejUxcmFVcnZlMmhRVFFZa3pEaGFqbjNtTGViSEtFdw?oc=5",
+   "title": "Russian Ambassador to Indonesia says floating nuclear power plant construction will take five years",
+   "summary": "The Russian Ambassador to Indonesia stated that the construction of a proposed floating nuclear power plant is expected to require a five-year timeline. The project remains in the planning and discussion phase.",
+   "original_title": "Dubes Rusia untuk RI Sebut Pembangunan PLTN Terapung Butuh Waktu Lima Tahun",
+   "original_language": "id",
+   "source": "RRI.co.id",
+   "published": "2026-12-14T09:20:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear facility construction timelines."
+  },
   {
    "id": "radnuc-background-c9c06421ffd6da84",
    "kind": "radnuc_background",
@@ -221,6 +1121,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: The report concerns the timeline for prospective civilian nuclear infrastructure development."
+  },
+  {
+   "id": "radnuc-background-459bb22551831fd9",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXpmUkxmbTV3ck9zZDdPYXF3NTVWX3Fpb2xSUlZ0MFBxV1g1UGpieWtUN0NTMVRyNkxISTJPV1NXMXhPUEJiZ1UtUjFvQUt2SkF0UEIyaGJub2JyaEhhYXVwQTgyOWx0cTFVWlZ6elo0YlhwMWN2LVdaZ3pUS1FlRmkyLVhuQXhKc1dlaU9sVDFZMkFsQ1lMdG9jZXNXTmFJMXV3dGN1RUQ1Nnc?oc=5",
+   "title": "Most important stages of Indonesia's floating nuclear project",
+   "summary": "This report outlines the regulatory and planning phases required for the implementation of a floating nuclear power plant project in Indonesia. It emphasizes the need for comprehensive site and safety evaluations.",
+   "original_title": "Tahapan Terpenting Proyek Nuklir Terapung Indonesia",
+   "original_language": "id",
+   "source": "IDN Times",
+   "published": "2026-12-14T08:15:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to industry supply chain and project development."
   },
   {
    "id": "radnuc-background-d4ea2490967794fd",
@@ -440,6 +1371,68 @@
    "ai_relevance_reason": "RadNuc background only: This is a dated scientific advance in the nuclear field."
   },
   {
+   "id": "radnuc-background-d8d643fab77fc3b7",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX05fVzZaMGMwczUxWjlGMzNjdnp1M1RaOGJpWkpOd3M2dFJFdXY2dmhwSUlCY0N5NVljaDg3VGlHUUhQSmlza2U1aDlVOHBKZzNReWJVVUJwSDQ2TW1FUzJvbWxyUkFtUXlQa2dfSXpjdjhneDl4aEdnT2dmZVR2dXZlWjdmU0l2MTREcEtRUlVZU1FFd2dLSUY0Qk00UndSVlRpVGRITEc?oc=5",
+   "title": "IAEA experts assessed the safety of the Novovoronezh NPP power units.",
+   "summary": "Experts from the IAEA have conducted a safety assessment of power units at the Novovoronezh Nuclear Power Plant. This review is part of international cooperation regarding civilian nuclear safety standards.",
+   "original_title": "Эксперты МАГАТЭ оценили безопасность энергоблоков Нововоронежской АЭС",
+   "original_language": "ru",
+   "source": "Abireg.ru",
+   "published": "2026-12-14T07:20:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Valid background update on IAEA safety assessment activities."
+  },
+  {
+   "id": "radnuc-background-90ea6e49ae0b4c39",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRUhXbU40Z0xnWmtpXzdrZEQwS1ZxWDVVYTZaTVdKUlFNWTVqME5ZcWJ6VTNmckMxSjRDazVHYzJqWkFTUWdHRzU2VnZKZy1YSjJnMHU5VkdxTlVQWTE0SENlRWtLdGYxcS1Sc29SbS1GMTktUUZEZl9XMGFuVXhjek1wTXZheFJLaXhlelBpcDBhdjZFb1dJazZ4cTZOWm9CLUVjTlRPN0lMTjRzZnRoc1JMck1mc3NvcXJhVjhYU1RlRjg?oc=5",
+   "title": "Tracking Cathie Wood: Increasing holdings in X-Energy to position in the advanced nuclear sector, reducing holdings in Schrodinger",
+   "summary": "Investment activity indicates increased capital allocation into X-Energy, a company focused on advanced nuclear energy supply chain and reactor development. This reflects ongoing investor interest in the civilian advanced nuclear technology sector.",
+   "original_title": "追蹤凱西·伍德：增持X-Energy以佈局先進核能板塊，減持薛定諤公司",
+   "original_language": "zh-Hant",
+   "source": "Moomoo",
+   "published": "2026-12-14T07:13:34+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update pertains to the development of the advanced nuclear supply chain."
+  },
+  {
    "id": "radnuc-background-ffcd68e2ee34202b",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -500,6 +1493,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Technological advancement in the industrial radiological sector; fits within science_and_technology."
+  },
+  {
+   "id": "radnuc-background-a633e9daf153597e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40bFgxTVlsZnlhYThVRDVUREE0VnUzUTdwZUxyTXUxeTRiSTRGRTF4VlJ2dS1DLTNZNm5zWm9qZWxYRVZkVGZ1aWtCV2pFampKNmc?oc=5",
+   "title": "Unit 2 of CGN Zhejiang San'ao Nuclear Power Plant successfully connected to the grid for the first time.",
+   "summary": "Unit 2 of the San'ao Nuclear Power Plant in Zhejiang Province has achieved its first grid connection. This milestone marks the commissioning progress of the civilian nuclear facility.",
+   "original_title": "中广核浙江三澳核电2号机组首次并网发电",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-14T06:39:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Valid background update on civilian nuclear facility construction and operation."
   },
   {
    "id": "radnuc-background-a5ff86e28e82b04c",
@@ -1030,6 +2054,37 @@
    "ai_relevance_reason": "RadNuc background only: Covers a technological advancement in fusion energy."
   },
   {
+   "id": "radnuc-background-765e9edf17ad2565",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qUndWRi00S0FERGFGd3Jidkw1WWhmVGhHTWtpd05ZNzlDV2Y4c1RoXzJtQ1RoOUh6dElGYUdnNXM1UGRaNFNrdFdTUC04QmxrODA0Umw4N2U?oc=5",
+   "title": "Bulgaria signs supplementary design agreement for Units 7 and 8 of Kozloduy Nuclear Power Plant",
+   "summary": "Bulgaria has finalized a supplementary design agreement for the construction of units 7 and 8 at the Kozloduy Nuclear Power Plant. This development marks a step forward in the plant's expansion project.",
+   "original_title": "保加利亚科兹洛杜伊核电站7、8号机组签署补充设计协议",
+   "original_language": "zh",
+   "source": "维度网",
+   "published": "2026-12-14T03:00:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Reports on construction development for a civilian nuclear facility."
+  },
+  {
    "id": "radnuc-background-6c1fd76bdb265889",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -1059,37 +2114,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Reports on nuclear fusion industry development and goals."
-  },
-  {
-   "id": "radnuc-background-896ea48a195c99b5",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzRFJNOTM3YUljRXFiQzk3UFQ4d1VhZElFTDE3dzcxM002NHRFbDRNN29QaHhOTnFvZGplb1hLZUpqOWZKQjd0UzJiQjZQNjJIT21wSDhQN2tmSXBZMnJCMlpkMEt0U0I0?oc=5",
-   "title": "Unit 2 of the Zhejiang San'ao Nuclear Power Plant grid-connected for power generation",
-   "summary": "Unit 2 of the CGN-operated San'ao Nuclear Power Plant in Zhejiang, China, has officially achieved grid-connection. This milestone marks the start of power generation operations for the new reactor unit.",
-   "original_title": "浙三澳核電二號機組併網發電",
-   "original_language": "zh-Hant",
-   "source": "澳門日報",
-   "published": "2026-12-13T23:34:35+00:00",
-   "collected_at": "2026-12-14T09:28:24.696323+00:00",
-   "background_topics": [
-    "industry_supply_chain"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This relates to the commissioning and operational status of a civilian nuclear power facility."
   },
   {
    "id": "radnuc-background-8dc1c68097c208e3",
@@ -1186,37 +2210,6 @@
    "ai_relevance_reason": "RadNuc background only: This update concerns international regulatory processes and civilian nuclear cooperation agreements."
   },
   {
-   "id": "radnuc-background-9f12fdbc8f81ad76",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSUGxOQ3lEWXVuTFdIYnFDT2UtLWY4OHlxWGZGVW1Rcks5ZkVWY3BQeWFBYS1STDhOWThfX0hBWTRzYnJCbENxR2RpMlNydDhsRVRjN0pUTlVuclNfTC03SGZmaEtrdw?oc=5",
-   "title": "CGN Zhejiang San'ao Nuclear Power Unit 2 successfully grid-connected for the first time",
-   "summary": "CGN has announced the successful first grid-connection of Unit 2 at the San'ao Nuclear Power Plant in Zhejiang. The unit has begun the process of integrating into the electricity supply network.",
-   "original_title": "中广核浙江三澳核电2号机组首次并网发电；海辰储能发布光储一体化配储方案｜新能源早参",
-   "original_language": "zh",
-   "source": "https://www.mrjjxw.com/",
-   "published": "2026-12-13T23:00:17+00:00",
-   "collected_at": "2026-12-14T09:28:24.696323+00:00",
-   "background_topics": [
-    "industry_supply_chain"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This is a factual update on the commissioning and operational development of a civilian nuclear facility."
-  },
-  {
    "id": "radnuc-background-f5aced46c5f2282d",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -1277,6 +2270,161 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report describes the innovative application of a research reactor for industrial technology development."
+  },
+  {
+   "id": "radnuc-background-ce629de4a747464e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fMkxSWXRTYXFLU2dheC1Id2ZQRzE4THZEcjRyTThJQ3Q4QVNTWjdrRngxNWdXRzlKdlNrd0tydWszc29hSFg5Nmg5XzMwLTkwNkJsbQ?oc=5",
+   "title": "International seminar on metal recovery from waste at University of Chittagong",
+   "summary": "An international seminar was held at the University of Chittagong to discuss technologies for recovering metals from waste. This research relates to advanced material management and waste processing.",
+   "original_title": "চবিতে বর্জ্য থেকে ধাতু পুনরুদ্ধার নিয়ে আন্তর্জাতিক সেমিনার",
+   "original_language": "bn",
+   "source": "Talash BD",
+   "published": "2026-12-13T21:37:50+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant to materials science and technological development in the context of industrial waste management."
+  },
+  {
+   "id": "radnuc-background-431ac95cdf3fe605",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOVRPZl9hb3RmOTlveEFSdEloWEhzNWZMeGdWeEhVU3QyYU1NVFJKTFotZ0dwWW5lak00cE02dEljRlRISmJxYl9JNnJQYjVMRjRycU50M08tUEpjcDBKT0pwVWNSeEc5NzdNZ01rbE5FVU1HOHpTYnZuQjEyWjk3dVBFLThFRE0zNG8xSTJlZldhWi1UVVo4ZlNkRE1VMHd1MFNVbHotMXVfNFFFNV9jSEQzb3N5bFhNakEyYmhrNjRvcGNxYWRKZnNYRE9za0dxOEx5X1ZzT1FuclFBSDE1aWJJVEE5T0Nz0gHuAUFVX3lxTE12bEwtZzFRcTcycFFBSGNLNFVXdjJPd0ZBd2ZfU0ZJdXJaRGtJTjc5TTdELVIzZUs0UUZZaE1nOWwtUVJySFQzODE0NzJ3aktvRE9EYW0tTnQ1RjBuZUIxUkc1aGhoMkk3SjJhQl8wYVEwaWdMTndYdVNCX21PeUpWbTRQaFZvdkFHdjR0VlhIbE1nOGplRmNqdnpsdE1peW5SMzQzVzNKS194MTJ4bU1OOEhudmtNTERhNmRrUE9KUk1FQnJobW1kblJfdEJsd2NieXdFcjVmbWU4V2QtMTNwVENiZjRkcm04Ul9SekE?oc=5",
+   "title": "Nuclear Working Group upgraded to NSA level: MEA on India-Canada energy partnership",
+   "summary": "India and Canada have elevated their bilateral nuclear energy working group to the National Security Advisor level. This upgrade reflects enhanced cooperation on civilian nuclear energy partnerships and regulatory oversight.",
+   "original_title": "Nuclear Working Group upgraded to NSA level: MEA on India-Canada energy partnership",
+   "original_language": "en",
+   "source": "ET EnergyWorld",
+   "published": "2026-12-13T19:02:00+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear energy partnership and regulatory-level cooperation."
+  },
+  {
+   "id": "radnuc-background-c4b70dbed0e4a6a1",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd3ZQMHJqajhvc0lic0lBMXBBdzRLMGJMRHFNMUVNLUVSU0FtUUhkLVBmVzc0SzV4WGZJU0hLSEdKdk8wUGhRNWlGT2hrWlFtUEdaM0s2aEVuUFlvQWpuREdwVHVBaThOVm9yX3dfNmxEUWNodjVtZFFBRlk5aGtMZFZIM2RGTTJjd3diSGxTMFptOHNYSFp4emdzVk1GRUJ2TGVLWjRZQk1RTmJoQWtCY0FoenZVblpCSHFyYnJoSzFYZ1pOZXdKR1Bn0gHSAUFVX3lxTE5FVURVejJfTFRiaXMyUU5uQ3hJcTlFUHZTVzJWMGxrU1V4RVk1WjQyNDJETmhXWTJDTnJZSk5GMzVrcjZKMG1fTDFoRXVPYU4xWG9kV0xfTHVkV3luZ18tU0lkTVROTEJFTllQR0xETGFCLUw5ZnhibUt0THRkWS1OaG1iZjYwZ3paY1ozZVRGeXhYWGVGejB3SUNNMmw0MWJ5QzhxRnJaUEdnMjJWNTN5NHB2ZUh1cno0RUVGVjFKQ2RFSTlOZW8zZzhvaERudlktdw?oc=5",
+   "title": "South Africa’s Proposed Nuclear Expansion: Questions Over Necessity, Affordability And Public Consultation",
+   "summary": "Stakeholders are raising concerns regarding the necessity, cost, and transparency of South Africa's proposed nuclear energy expansion plans. The debate focuses on regulatory requirements and the adequacy of public consultation processes.",
+   "original_title": "South Africa’s Proposed Nuclear Expansion: Questions Over Necessity, Affordability And Public Consultation",
+   "original_language": "en",
+   "source": "Trendsnafrica",
+   "published": "2026-12-13T18:45:32+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Discusses policy and regulatory oversight of civilian nuclear energy expansion."
+  },
+  {
+   "id": "radnuc-background-d1e980a8433c5bab",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0g4SnBrcGtfQnlueTZYMTZJWmhUTEdvajZWa2hQOEUxMnBKYnBlY083UXpNQktLSElKWEh5Q0lTbGRyaWI1eVJzNV9QUUdWOE5kVUlXc1RpZW9ZaFo5NE5iblFmRmloeUFDY3lUNlIxeUpjLUdPMGZadmx1aHE3dERia0RIWldnOERRU1UwZ1JYRjNJSjJMcXJJYTJ5ZHhGaFdvRk1sQ3Z5V1Nlc25rZA?oc=5",
+   "title": "New mining act threatens Meghalaya land rights, opens door for uranium mining: Congress",
+   "summary": "Opposition parties in India have raised concerns regarding a new mining act that may facilitate uranium mining in Meghalaya. The debate focuses on land rights and local opposition to potential industry development.",
+   "original_title": "New mining act threatens Meghalaya land rights, opens door for uranium mining: Congress",
+   "original_language": "en",
+   "source": "Highland Post",
+   "published": "2026-12-13T18:42:01+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "civilian_facility_protests"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report captures local opposition to potential nuclear/uranium industry development."
+  },
+  {
+   "id": "radnuc-background-0a3e56fc9c499603",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTGg4d0lfTnh6bmtlM05ldVBkLXdBdE55dFJkUmRqa19FWHNzZVRJQ25CRTBqVFNFOVdHOXZzQjlDMEtJcTVDX2hWUFFVdlBtTl9pSXk5SldEc0lCWm9RalUwd2RRaVdJMUJZeTlzQ1VaYU5hUnBSYlJTeXdPMTgyS1RVRXlpTkR1WWR5azB4Qmx0VkRGMElBTjVib3MyMEJVMEtJbkdlQzUyeUE5b1RLcUEtb2ZvR2dUYVE2Yg?oc=5",
+   "title": "US, Uzbekistan discuss nuclear energy, critical minerals ahead of G20 summit",
+   "summary": "United States and Uzbekistani officials have held discussions regarding civil nuclear energy cooperation. These talks include frameworks for potential energy collaboration and critical mineral supply chains.",
+   "original_title": "US, Uzbekistan discuss nuclear energy, critical minerals ahead of G20 summit",
+   "original_language": "en",
+   "source": "A News",
+   "published": "2026-12-13T18:41:18+00:00",
+   "collected_at": "2026-12-14T15:28:34.744473+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Concerns civilian nuclear energy policy development."
   },
   {
    "id": "radnuc-background-f8f6c60fbd3227c9",
@@ -2115,37 +3263,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Industry supply chain development regarding civilian nuclear power plant construction."
-  },
-  {
-   "id": "radnuc-background-9fdec9945d8cb75e",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCal9GWUJ6QkdtZ2N5dk1RdExJSWtTOWRhYXhZOVR2bDZDMy01Si1tM05yMk1jTDZxU1djZUc0T0xqS0xEcHVJYVV4aWZ3UldfalMzMl9WS2VPel9JQm9OWHQxZXFXa3VFZWNtdkhB?oc=5",
-   "title": "India, Canada elevate nuclear group",
-   "summary": "India and Canada have upgraded their bilateral nuclear energy partnership. The cooperation focuses on advancing nuclear supply chain and energy initiatives.",
-   "original_title": "India, Canada elevate nuclear group",
-   "original_language": "en",
-   "source": "Telangana Today",
-   "published": "2026-12-13T03:12:18+00:00",
-   "collected_at": "2026-12-13T09:28:22.305256+00:00",
-   "background_topics": [
-    "industry_supply_chain"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This represents a development in international civilian nuclear industry cooperation and supply chain collaboration."
   },
   {
    "id": "radnuc-background-ded930f63e4c47d3",
