@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-14T12:48:19.346684+00:00",
+  "removed_at": "2026-12-14T18:06:35.620528+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -17991,6 +17991,46 @@
           "published": "2026-08-16T10:30:00+00:00",
           "source": "economictimes.indiatimes.com",
           "url": "https://economictimes.indiatimes.com/news/international/world-news/terror-attack-in-balochistan-two-women-killed-seven-terrorists-neutralized-in-security-operations/articleshow/133272851.cms"
+        }
+      ]
+    },
+    {
+      "id": "3d36994619d2700b",
+      "incident_id": "inc-7d927dd9f92b35cf",
+      "url": "https://mignews.com/news/arabisrael/cahal-soobshil-ob-unichtozhenii-boevikov-v-han-yunise-i-nusejrate.html",
+      "title": "IDF reports elimination of militants in Khan Yunis and Nuseirat",
+      "summary": "The Israel Defense Forces reported killing militants during operations in Khan Yunis and Nuseirat.",
+      "original_title": "ЦАХАЛ сообщил об уничтожении боевиков в Хан - Юнисе и Нусейрате | MigNews - Новости Израиля и Мира на русском языке",
+      "original_language": "ru",
+      "source": "mignews.com",
+      "published": "2026-08-16T16:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Israel",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports on concrete counter-terrorism military operations resulting in the elimination of militants.",
+      "related_articles": [
+        {
+          "title": "Прокуратура Израиля заблокировала депортацию 150 семей террористов | MigNews - Новости Израиля и Мира на русском языке",
+          "original_title": "Прокуратура Израиля заблокировала депортацию 150 семей террористов | MigNews - Новости Израиля и Мира на русском языке",
+          "original_language": "ru",
+          "summary": "",
+          "published": "2026-08-17T05:15:00+00:00",
+          "source": "mignews.com",
+          "url": "https://mignews.com/news/disasters/prokuratura-izrailya-zablokirovala-deportaciyu-150-semej-terroristov.html"
+        },
+        {
+          "title": "Прокуратура Израиля заблокировала депортацию 150 семей террористов | MigNews - Новости Израиля и Мира на русском языке",
+          "original_title": "Прокуратура Израиля заблокировала депортацию 150 семей террористов | MigNews - Новости Израиля и Мира на русском языке",
+          "original_language": "ru",
+          "summary": "",
+          "published": "2026-08-17T05:45:00+00:00",
+          "source": "mignews.com",
+          "url": "http://mignews.com/news/disasters/prokuratura-izrailya-zablokirovala-deportaciyu-150-semej-terroristov.html"
         }
       ]
     }
