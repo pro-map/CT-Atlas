@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-13T17:54:05.140820+00:00",
+  "removed_at": "2026-12-14T12:48:19.346684+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -17774,6 +17774,223 @@
           "published": "2026-08-15T18:30:00+00:00",
           "source": "thefrontierpost.com",
           "url": "https://thefrontierpost.com/5-security-personnel-injured-as-mastung-police-fc-foil-terrorist-attack-minister/"
+        }
+      ]
+    },
+    {
+      "id": "43eed67f12917a27",
+      "incident_id": "inc-118a04cd90419a4d",
+      "url": "https://www.dhakatimes24.com/2026/08/16/410645",
+      "title": "Three arrested in Purbail under Anti-Terrorism Act",
+      "summary": "Police arrested three individuals in Purbail under the provisions of the Anti-Terrorism Act.",
+      "original_title": "পূবাইলে সন্ত্রাসবিরোধী আইনের মামলায় তিনজন গ্রেপ্তার",
+      "original_language": "bn",
+      "source": "dhakatimes24.com",
+      "published": "2026-08-16T08:15:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Bangladesh",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete counter-terrorism arrests under domestic anti-terrorism legislation.",
+      "related_articles": []
+    },
+    {
+      "id": "ae37de8ff9a57c22",
+      "incident_id": "inc-1b13b722d6877074",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wSzZnMlFGYXB1Q0Q4dThCUWt2UjN4TU0ySzZ4UTl6Y3kydUxnQnVkY1VzTDBxQ3lxdEFubVUyUkxVWXA0WWp2WlRSUGUycUxVRjFiUHBtVDJYQQ?oc=5",
+      "title": "Air Force strikes terrorist in southern Gaza Strip",
+      "summary": "The Israeli Air Force struck a terrorist in the southern Gaza Strip.",
+      "original_title": "חיל האוויר תקף מחבל בדרום רצועת עזה",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-16T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "region": "Southern Gaza Strip",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete airstrike operation against a militant.",
+      "related_articles": []
+    },
+    {
+      "id": "6dd1148983efca4c",
+      "incident_id": "inc-392d419dfb3a3521",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVmVHS1dxd0s1end3SzE4ejRIRzhwNDRuc2g1S0R1WW0ybEtZelQydURDMXpQTGgyNkc3SHZpaXFjNVdyTEo5NVJQTFBvSE5vNkUxdWV0N0U2UDJLY2dQUVhGVUttTTVtQUk5N2laTW45QmIxTUdSb2dvU0RwdU5vbHZ6SHR4aDRvME43VHhxdzd5dlJCa043ZWFDbXRHTUV2RXozMUc4aHIzOTVlMllzLTNBRXY4cUR0RkNoQl9jNnBDM0It?oc=5",
+      "title": "Malian forces strike terrorist positions in Sandaré",
+      "summary": "Malian air forces conducted strikes against multiple terrorist positions in the Sandaré area.",
+      "original_title": "Sandaré : Les vecteurs aériens des FAMa frappent plusieurs positions terroristes",
+      "original_language": "fr",
+      "source": "Maliweb",
+      "published": "2026-08-16T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete report of an offensive CT air operation.",
+      "related_articles": []
+    },
+    {
+      "id": "e8d6a5609677f7c3",
+      "incident_id": "inc-60ea409bfa844fbd",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYV9aVHN1MlRoNzYtVkV5dGhGOFBFekNPSWZIaEM0YUtfWXZPcE9BUmZkaTFPWFptSnBPMmJMQ2x5bFI2YlpDaTZKc0FXUWNlbFljNVFqZ3Y3TjFrU3d1S3F6dnNLVlRzRmRGU2Izd3c1SUJRdm1FRUxTUlAybkFRb3RwYzJSRHhTdk9GWU9VQkJZMGpz?oc=5",
+      "title": "Increase in vessel attacks in the Strait of Hormuz",
+      "summary": "Reports indicate an increase in the frequency of vessel attacks in the Strait of Hormuz.",
+      "original_title": "Frequency of vessel attacks in Hormuz increases",
+      "original_language": "en",
+      "source": "Seatrade Maritime News",
+      "published": "2026-08-16T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "country": "Iran",
+      "region": "Strait of Hormuz",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Operational reporting of increased attacks on merchant vessels.",
+      "related_articles": []
+    },
+    {
+      "id": "606cd9e65949d1df",
+      "incident_id": "inc-a1631070a23f5778",
+      "url": "https://www.samaa.tv/2087355274-security-forces-eliminate-seven-terrorists-in-kharan-operation",
+      "title": "Security forces eliminate seven terrorists in Kharan operation",
+      "summary": "Pakistani security forces eliminated seven terrorists during an intelligence-based operation in Kharan.",
+      "original_title": "Security forces eliminate seven terrorists in Kharan operation",
+      "original_language": "en",
+      "source": "samaa.tv",
+      "published": "2026-08-16T06:15:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a specific counter-terrorism operation resulting in the killing of seven terrorists.",
+      "related_articles": [
+        {
+          "title": "Security forces eliminate seven terrorists in Kharan operation",
+          "original_title": "Security forces eliminate seven terrorists in Kharan operation",
+          "original_language": "en",
+          "summary": "",
+          "published": "2026-08-16T12:00:00+00:00",
+          "source": "thefrontierpost.com",
+          "url": "https://thefrontierpost.com/security-forces-eliminate-seven-terrorists-in-kharan-operation/"
+        },
+        {
+          "title": "Security Forces Kill Seven India-Backed Terrorists in Kharan IBO",
+          "original_title": "Security Forces Kill Seven India - Backed Terrorists in Kharan IBO",
+          "original_language": "en",
+          "summary": "Pakistani security forces neutralized seven terrorists during an intelligence-based operation in Kharan.",
+          "published": "2026-08-16T09:30:00+00:00",
+          "source": "pakobserver.net",
+          "url": "https://pakobserver.net/security-forces-kill-seven-india-backed-terrorists-in-kharan-ibo/"
+        },
+        {
+          "title": "Seven terrorists killed in intelligence-based operation in Kharan",
+          "original_title": "Seven terrorists killed in intelligence - based operation in Kharan",
+          "original_language": "en",
+          "summary": "An intelligence-based operation in Kharan resulted in the killing of seven terrorists by security forces.",
+          "published": "2026-08-16T08:45:00+00:00",
+          "source": "dunyanews.tv",
+          "url": "https://dunyanews.tv/en/Pakistan/968170-seven-terrorists-killed-in-intelligencebased-operation-in-kharan"
+        },
+        {
+          "title": "Seven Terrorists Killed in Kharan IBO Under Radd-ul-Fitna-3",
+          "original_title": "Seven Terrorists Killed in Kharan IBO Under Radd - ul - Fitna - 3",
+          "original_language": "en",
+          "summary": "Seven terrorists were killed in Kharan during an intelligence-based operation under operation Radd-ul-Fitna-3.",
+          "published": "2026-08-16T23:45:00+00:00",
+          "source": "pakistantoday.com.pk",
+          "url": "https://www.pakistantoday.com.pk/2026/08/17/seven-terrorists-killed-in-kharan-ibo-as-raddul-fitna-3-operations-intensify"
+        },
+        {
+          "title": "Seven TTP terrorists killed in Kharan op",
+          "original_title": "Seven TTP terrorists killed in Kharan op",
+          "original_language": "en",
+          "summary": "Seven TTP terrorists were killed by security forces during an operation in Kharan.",
+          "published": "2026-08-17T03:15:00+00:00",
+          "source": "tribune.com.pk",
+          "url": "https://tribune.com.pk/story/2624323/seven-ttp-terrorists-killed-in-kharan-op"
+        },
+        {
+          "title": "Security forces kill seven terrorists in Balochistan Kharan",
+          "original_title": "Security forces kill seven terrorists in Balochistan Kharan",
+          "original_language": "en",
+          "summary": "Security forces killed seven terrorists during an intelligence-based operation in the Kharan area of Balochistan.",
+          "published": "2026-08-16T08:00:00+00:00",
+          "source": "tribune.com.pk",
+          "url": "https://tribune.com.pk/story/2624165/security-forces-kill-seven-terrorists-in-balochistans-kharan"
+        },
+        {
+          "title": "Security forces kill five terrorists in Balochistan Panjgur",
+          "original_title": "Security forces kill five terrorists in Balochistan Panjgur",
+          "original_language": "en",
+          "summary": "",
+          "published": "2026-08-20T10:15:00+00:00",
+          "source": "en.dailypakistan.com.pk",
+          "url": "https://en.dailypakistan.com.pk/20-Aug-2026/security-forces-kill-five-terrorists-in-balochistans-panjgur"
+        },
+        {
+          "title": "Pakistan security forces kill seven Fitna al-Khawarij in Balochistan",
+          "original_title": "Pakistan security forces kill seven Fitna al - Khawarij in Balochistan",
+          "original_language": "en",
+          "summary": "Security forces killed seven militants belonging to Fitna al-Khawarij in Balochistan.",
+          "published": "2026-08-16T08:30:00+00:00",
+          "source": "arynews.tv",
+          "url": "https://arynews.tv/pakistan-security-forces-kill-seven-fitna-al-khawarij-in-balochistan"
+        },
+        {
+          "title": "Security forces kill over nine terrorists in Balochistan IBOs",
+          "original_title": "Security forces killed over nine terrorists in Balochistan IBOs",
+          "original_language": "en",
+          "summary": "Pakistani security forces killed over nine terrorists during intelligence-based operations (IBOs) in Balochistan.",
+          "published": "2026-08-18T08:00:00+00:00",
+          "source": "tribune.com.pk",
+          "url": "https://tribune.com.pk/story/2624526/security-forces-killed-nine-terrorists-in-balochistan-ibos"
+        },
+        {
+          "title": "More than nine terrorists killed in Balochistan",
+          "original_title": "More than nine terrorists killed in Balochistan",
+          "original_language": "en",
+          "summary": "Pakistani security forces neutralized over nine terrorists during operations in Balochistan.",
+          "published": "2026-08-19T00:15:00+00:00",
+          "source": "pakistantoday.com.pk",
+          "url": "https://www.pakistantoday.com.pk/2026/08/19/more-than-nine-terrorists-killed-in-balochistan-operations"
+        },
+        {
+          "title": "Five terrorists killed in security operation in Balochistan Panjgur",
+          "original_title": "Five terrorists killed in security operation in Balochistan Panjgur",
+          "original_language": "en",
+          "summary": "Five terrorists were killed by security forces during an intelligence-based operation in Panjgur, Balochistan.",
+          "published": "2026-08-20T07:30:00+00:00",
+          "source": "samaa.tv",
+          "url": "https://www.samaa.tv/2087355485-five-terrorists-killed-in-security-operation-in-balochistan-s-panjgur"
+        },
+        {
+          "title": "Security forces kill seven terrorists in Balochistan after civilian deaths",
+          "original_title": "Two civilians shot dead in terror attack , seven terrorists killed in Pakistan Balochistan",
+          "original_language": "en",
+          "summary": "Following a terrorist attack that killed two civilians, security forces retaliated and killed seven terrorists in Balochistan.",
+          "published": "2026-08-16T10:30:00+00:00",
+          "source": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/terror-attack-in-balochistan-two-women-killed-seven-terrorists-neutralized-in-security-operations/articleshow/133272851.cms"
         }
       ]
     }
