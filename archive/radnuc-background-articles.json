@@ -3,8 +3,1128 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-15T09:28:18.395022+00:00",
+ "updated_at": "2026-12-15T15:28:35.374256+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-dae99beb261b7b77",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNWFVjcFhOT0ZONGRzbDJsQTdkS0RJdkczSUhIam5zWk5RZEJVdEFTZHpSdmpiYWNpZHZHM2VzbFJ0Tk5kOV9zYzdFMVA1SGpfdHgzNjZkVmlfWmZVWThHWE9MaDJvWEphY21tR3JYMG14ZVVHNGNHVVNtLWoycC1xNnd3UWVYSVptNEZrR21aSkVwQjY1ci1XVVNhQk5CRFhfcHVfaGF3T0FCaXpCcVA4UjlCbURjVlc4OENPZ0RpaHBkckFzc1N0Wko1TThyZGd6VVlnZkVNZDA1NDJRbzJxWXRZd0ZBWmRzc0c2ZFBReGxxa1V0OUNUd2QtVHFkQVZCbHBNS2Y2M0Jya0Zidk9ULXVubnhBc19Kazh4OHpJRmMwVjBXMVlDSWRRT212U2JscXNldTlJc3VlbGdTSk9oSg?oc=5",
+   "title": "Egypt hosts an Arab workshop to enhance nuclear monitoring and verification capabilities with the participation of 13 countries",
+   "summary": "The National Research Institute of Astronomy and Geophysics in Egypt is hosting a workshop for 13 Arab nations to train on monitoring nuclear activities and analyzing associated data. This event focuses on strengthening regional technical capacities for nuclear verification.",
+   "original_title": "مصر تستضيف ورشة عربية لتعزيز قدرات الرصد والتحقق النووي بمشاركة 13 دولة",
+   "original_language": "ar",
+   "source": "موقع الموقع",
+   "published": "2026-12-15T15:31:37+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details a regional workshop on technical nuclear verification and monitoring capabilities."
+  },
+  {
+   "id": "radnuc-background-031ab62d230b760c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40QVQwNXdJNWJlcVpMMjdDR09BckF3R3BLbHlsRnBRdEg2WUp2Ty1XSE1JejFndmdWRHd5T1FDa2l6NWtUZnZv?oc=5",
+   "title": "With the participation of 13 Arab countries, the National Research Institute of Astronomy and Geophysics hosts an international workshop for training on monitoring and analyzing nuclear test data",
+   "summary": "Thirteen Arab nations are participating in an international workshop in Egypt dedicated to enhancing skills in detecting nuclear tests and interpreting complex datasets. The training aims to improve regional proficiency in nuclear monitoring procedures.",
+   "original_title": "بمشاركة 13 دولة عربية.. «البحوث الفلكية» تستضيف ورشة دولية للتدريب على رصد التجارب النووية وتحليل بياناتها",
+   "original_language": "ar",
+   "source": "صدى البلد",
+   "published": "2026-12-15T15:25:00+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report covers a regional safety and monitoring capacity-building workshop."
+  },
+  {
+   "id": "radnuc-background-c74984e7701851fe",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45R3RaQTBXdk5EZEhvY1dZX2h4bzhmUnRkNXM5Qy1Gc2VGOHdCODJHME45TVJJbkdmczNqemk4TWpGOW5FU2NJcnlfSUVsRDh0VTlN?oc=5",
+   "title": "The National Research Institute of Astronomy and Geophysics hosts a workshop to enhance nuclear monitoring and verification capabilities",
+   "summary": "The Egyptian National Research Institute of Astronomy and Geophysics is holding a workshop aimed at developing regional capabilities for nuclear monitoring and verification. The initiative supports technical collaboration across participating nations.",
+   "original_title": "المعهد القومي للبحوث الفلكية يستضيف ورشة عمل لتعزيز قدرات الرصد والتحقق النووي",
+   "original_language": "ar",
+   "source": "شبكة تواصل الإخبارية",
+   "published": "2026-12-15T15:22:41+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report covers a regional safety and monitoring capacity-building workshop."
+  },
+  {
+   "id": "radnuc-background-49b07caf32ad2337",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPVzBISENXLXU4bFJhMlBVM3YtNWk1RUU3ZTdkMmdiVFJlM3FrOXN1VFIxX2pUaHYtTkQ5TndNNzE5U3hUUWV4WXZic1JWbE5kQnNkSFQtcDV0bHNlZWZGZElmMUNvTXQ5blRobjRVRTRKQmpBQ1M2VXlXLWhSRHA4UkRib2tzT2E4WXlzRWsybnFkUldUYldJQUpaNmlLVkdybVE4SzNxZGxjTl9ReVF3bEV0WGFXaWhVRlVlNmRfYzRpOUtRenh2Q00yV0FudmdvQzV6aGpnU0JyT0ZlOTV4MUdqWGViX0tOZzVsdnNiRDRhREgwWncyMXZ3aW9hU2JYbl83YXlNZHhlcjBWd3RHc0pIZEJjS1ZXell2akRDZ1VSR2RNYjI4RXV3cXhtVk9LX3pjRUJwNkxPaTRsZTBYOE10czA5aUVjcnJ6OVZFZnJYUGxLUzVpMzRB?oc=5",
+   "title": "Heysham nuclear plants: boiler leak led to outage and CO2 leak resulted in regulatory action",
+   "summary": "The Heysham nuclear power plant experienced a boiler leak resulting in an operational outage. A subsequent carbon dioxide leak at the facility has prompted formal regulatory action.",
+   "original_title": "Heysham nuclear plants: boiler leak led to outage and CO2 leak resulted in regulatory action",
+   "original_language": "en",
+   "source": "Trending Now Infrastructure",
+   "published": "2026-12-15T14:59:06+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a record of regulatory action taken against a civilian nuclear facility, which fits the regulation_and_licensing category."
+  },
+  {
+   "id": "radnuc-background-49f7b648c1dce96a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSTdmY2VMU3oyaVZ6UzdOdkFPbzF2dVNsUDloTzMyWFBuNVdkR2UyeENZdWZGMG8tQjJPWGl2SFl1blJWTHNUMV8wVFUzcVRkcEhUMmRTTlY4MFVNeGNDRm9sbkwxM2dBWHZ0T01XNU9OQjlsT200WnExN1BGUGU2QXVRMVdEeFlPUEhIWTk3TEVCanZmMkxhb3hrR1d1QTBDRnpZVkF3ODczOU5qS2pZZ0hLNnNza21SemFHWFZBT19oUQ?oc=5",
+   "title": "Argentina and the United States agreed to promote multi-million dollar projects in nuclear energy, AI and space",
+   "summary": "Argentina and the United States have reached an agreement to collaborate on multi-million dollar projects spanning nuclear energy and artificial intelligence. These initiatives focus on technological development and industrial cooperation between the two nations.",
+   "original_title": "Argentina y Estados Unidos acordaron impulsar proyectos millonarios en energía nuclear, IA y el espacio",
+   "original_language": "es",
+   "source": "Minuto Neuquén",
+   "published": "2026-12-15T14:40:46+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain",
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Accepted as a development in the nuclear industry supply chain and AI applications."
+  },
+  {
+   "id": "radnuc-background-abcfffaec5ae6e95",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NRUFvUS1xb0dsVlprdGVaMnpGS3VJcHQ2Q2tjd1BDdmtJYXlYOU13RDdFV2JFci1CQjg4?oc=5",
+   "title": "Antares Nuclear company raises $935 million in less than 5 months",
+   "summary": "Antares Nuclear has successfully raised $935 million in funding within a five-month period. This capital will support the company's ongoing nuclear industry activities.",
+   "original_title": "شركة Antares Nuclear تجمع 935 مليون دولار في أقل من 5 أشهر",
+   "original_language": "ar",
+   "source": "جولة",
+   "published": "2026-12-15T14:31:07+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Accepted as a background development in the civilian nuclear industry supply chain."
+  },
+  {
+   "id": "radnuc-background-6b6ce7101e70348f",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS05zTHpTdlpEYzg3ckhtczcxeXZ5cnI2WWc0ekZhdmYxV2Q3UndtSmd3N015VHB2VGUyQkstaGk2TWRoVGRfbzZveERscWhKc0p4RXBac19iNG9KcTl4cjZzTUFubFVma3d5bVh5UjB3YlY5Sm1OTVJuQzlXMFc5R0kwWk5zZW9fRVo2TjZZM0k3b0JNb2JSZ0Z1aE93QnFqVnhjdTVIdUFUSUc0aWdkX1Ftamo1T1lKVkh1ZFA4Rld1U0R4N1dIX0UyUFY?oc=5",
+   "title": "$345M Texas Nuclear Construction Funding Targets Long Mott, Matador and 12 Projects Across the State",
+   "summary": "Texas has announced $345 million in funding to support 14 nuclear construction projects across the state, including sites in Long Mott and Matador. The initiative aims to expand the state's nuclear infrastructure and capacity.",
+   "original_title": "$345M Texas Nuclear Construction Funding Targets Long Mott, Matador and 12 Projects Across the Sta",
+   "original_language": "en",
+   "source": "Construction Review",
+   "published": "2026-12-15T14:20:17+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a record of civilian nuclear infrastructure investment and construction development."
+  },
+  {
+   "id": "radnuc-background-36e1ff25127435c9",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONHdCaU1zNWFuNVBFZjIyNnlVR1RxaGd1X1diMkRvaUpzc3BzaGVHaWppbFdsMXNFcnRSRjRZSW8xSzNaNkdOSzBxeDBoR1phazhHOHZ5Z3NMRzFmN29OcFd1enZxUW1rRGRobnB1dlpFcjBIeW91Y29pbmZtSkZLc0pFMkVNcjZIbDQzWkFjUkh0RnhiM1hTLUlqTWwyZC10ZEp6MXozdUpKMnI4VHQ4Si1Cc3BWTXdhTmctZ042cVpuWlFkLVdubkhrWDRrQQ?oc=5",
+   "title": "Urenco USA Enrichment Expansion: $8bn-Plus Investment Drives New Nuclear Fuel Plant in New Mexico",
+   "summary": "Urenco USA is investing over $8 billion to expand its enrichment operations through a new nuclear fuel plant in New Mexico. This project represents a significant development in the domestic nuclear fuel supply chain.",
+   "original_title": "Urenco USA Enrichment Expansion: $8bn-Plus Investment Drives New Nuclear Fuel Plant in New Mexico",
+   "original_language": "en",
+   "source": "Construction Review",
+   "published": "2026-12-15T14:09:55+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details civilian nuclear fuel supply chain expansion and facility investment."
+  },
+  {
+   "id": "radnuc-background-9c4e7fd3d00276f9",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsWHg5ZUVsTGtJUzdGVmdHRm41M3ROLVJiVnozcThSclRWWEtMamhUZ2trbk01MDZ2NkJBeklFdGkxclRMVGw5NS0yMA?oc=5",
+   "title": "Bangladesh, Russia hold 11th joint meeting to review Rooppur Nuclear Plant progress",
+   "summary": "Bangladesh and Russia held their 11th joint meeting to assess the development status of the Rooppur Nuclear Power Plant. The discussions focused on reviewing the progress of construction and project milestones.",
+   "original_title": "Bangladesh, Russia hold 11th joint meeting to review Rooppur Nuclear Plant progress",
+   "original_language": "en",
+   "source": "Bangladesh Sangbad Sangstha (BSS)",
+   "published": "2026-12-15T14:08:01+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Documents a bilateral meeting regarding the progress of a civilian nuclear power project."
+  },
+  {
+   "id": "radnuc-background-4b690769f5afd185",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQUd5MXhobVAzQ1ZNc19LZ3lTSm1UYzBROWhvc285ejlJYmVFS0g3OVlHWmhLV2JXM2IxUUJZY3NRbGpMb1NWMk5QWDc0SUJ6ZC1CS1BMaldlSmxRUVNrQ0FzU1R5S2hTd1J2emJCbDFqUjU1Q2pidEdXMkR5QzdnLU9ISThROUFnVlNlUTNTU2ZsbFNXRlBfS2lZX3dzelBHM0dfUjkydnMzUXlCSEpPbVlXNkh0ZTZieDcwaVFNUHF5WTRURHY1ZUNlY2ZzMlZBam5MODBZdWFveENQZnoyS0FKUmd1UFdNaVVaRG9sZV9nQQ?oc=5",
+   "title": "Micropolis Robotics Signs Memorandum of Understanding with Emirates Nuclear Energy Company",
+   "summary": "Micropolis Robotics and the Emirates Nuclear Energy Company have entered into a memorandum of understanding to explore robotics applications. This partnership aims to integrate robotic solutions within civilian nuclear energy infrastructure.",
+   "original_title": "Micropolis Robotics Signs Memorandum of Understanding with Emirates Nuclear Energy Company",
+   "original_language": "en",
+   "source": "TradingView",
+   "published": "2026-12-15T13:59:48+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Advances in robotics for nuclear facility operation/maintenance qualify as technology background."
+  },
+  {
+   "id": "radnuc-background-e7e6d7050ba87fe8",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPcEhrbHJXODBvd1ZqemlwTUd5S2JZZFhTQVhWRFFyTEYwX1draXphZGNRQ3ppTGQydW1Scm5JOTQwVE8tdTBHcnNkLUE1TEpWNFhvaGVfbFg0eENYVE81Y3NzMVlhNEdETjM0Q19YYmc2QWF5LV90T3JHb0VsdGRwdEZEVW4zM0J2cWt1dkZtNlZEVlp4Y283RC1zWlhhSTBEZEZtYS0tanRENV9pX2FyUC1nekhlTXhyRGtMU2JGVmZGSno0cS1mM0F0eDdXcGo1aUJqZDBqR0s2VDd3LVFDbXd6MGg1S3lqLXhfZzRrdWdrcmJCOHZxVmVub244OXN0dzBRSGRZYnd4VEhOQjYtQk52N0JQbGxLMXBJck9GakdDelFBczRDNV9vWQ?oc=5",
+   "title": "Nuclear fusion: A plasma reportedly exceeded 23 million degrees in a reactor, the American start-up hopes to build its power plant by 2030",
+   "summary": "An American fusion company has reported achieving plasma temperatures exceeding 23 million degrees in a reactor. The company aims to develop and construct a commercial power plant by 2030.",
+   "original_title": "Fusion nucléaire : un plasma aurait dépassé 23 millions de degrés dans un réacteur, la start-up américaine espère construire sa centrale pour 2030",
+   "original_language": "fr",
+   "source": "Science et vie",
+   "published": "2026-12-15T13:40:54+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate technological development in the civilian nuclear energy sector."
+  },
+  {
+   "id": "radnuc-background-c922b6a304ce512b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY1dGdVF6S0ZURjUtQ3JIX25TN3ZYMTUycE1GNVFzem9OTWJhVkhXMXZCOVdjc0hVQ2J0SlU1dTdOOWI0aWZLYm1qSHJ2Q1ZfdkNvVzY1U00zaGhlSEkwdXM5ZFZ4LTlsaXRGODgzRVk3UGRvRnVlRTZWLW9tUTd3Y3BNMGxnb2F4NHN2N0EtOWRIRU4tRWhNdkM1QXFFSk40XzkySU9fQjIwUEE?oc=5",
+   "title": "General Matter to build manufacturing facility in Paducah",
+   "summary": "General Matter has announced plans to construct a new manufacturing facility in Paducah. The site is intended to support the nuclear energy sector's industrial needs.",
+   "original_title": "General Matter to build manufacturing facility in Paducah",
+   "original_language": "en",
+   "source": "American Nuclear Society -- ANS",
+   "published": "2026-12-15T13:40:12+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report highlights industrial development within the civilian nuclear supply chain."
+  },
+  {
+   "id": "radnuc-background-046e50cc9b9b44d6",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNndZTkRPdkQ3VjVOS19wUXU4Sm5pWlNvV3o2eEk0aThhQmQ1a0VsNUo1WUhBTXBtZTRWdF8tQ3dZWEFQMVBjVEF3UDJwbGhGRG5IaUNzbjBuTnptZEQ5dHlQRWIzSVgtY3EzU2NEU3E0dzlELS1mRmx4ZnVCVE81U1VjT3lZeGJiTU1JTg?oc=5",
+   "title": "Micropolis Robotics and ENEC sign MoU",
+   "summary": "Micropolis Robotics and the Emirates Nuclear Energy Corporation (ENEC) have signed a Memorandum of Understanding. The partnership focuses on integrating robotic technologies into nuclear energy operations.",
+   "original_title": "Micropolis Robotics dan ENEC menandatangani MoU...",
+   "original_language": "id",
+   "source": "Pluang",
+   "published": "2026-12-15T13:37:00+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate industry collaboration regarding the application of technology/robotics in the civilian nuclear sector."
+  },
+  {
+   "id": "radnuc-background-1a0b0aad8cb689da",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOVowcVRld3pSeU5fc1RVRkJzLTF6V0RFVGN0YmFmTTdhcXdXUFdnblh4clp3c0c3RC12YWFRcmpJWW12MV83MTc5WkNjZWthQ1V6LUdYNGpVdTdVVzFlY2xoNHd6UGh4dkY3b0hPNEcwdkFQNTE0WlFTem10RGFiWmJLVm1abk04TTJJYW1CNS05TEc0OHFMRFJ0akR2MkxkVW5UUHIxWDYza1BXckE?oc=5",
+   "title": "Argonne to Model Westinghouse’s 3D Printed Nuclear Fuel for ARPA-E",
+   "summary": "Argonne National Laboratory will conduct modeling on 3D-printed nuclear fuel developed by Westinghouse. The project is funded by ARPA-E to advance the development and qualification of additive manufacturing in nuclear fuel production.",
+   "original_title": "Argonne to Model Westinghouse’s 3D Printed Nuclear Fuel for ARPA-E",
+   "original_language": "en",
+   "source": "3D Printing Industry",
+   "published": "2026-12-15T13:34:04+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Technology development concerning advanced fuel manufacturing."
+  },
+  {
+   "id": "radnuc-background-3b3924a6951f678e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUGhXSnF0Y2p2Rm5QUE82dklJVDRFdmY3YXIxMjRGTXhmbF91ODRRVjhOT0wwYWxCWkJ2RjhZQzhleUd6eVpsSzMzRFJFb2RSMm9SMUdQM3hxYlhfUmFzMVZuT1VtcUQtSDVNRkZ5SDFNelJTdXZrNTRsTGJfcGdZQ1JOSjlEbFZGMG1GNlhOdkVWbVF4TF81clBhV0hsU3QxT2dSRTJ4cTJTQzFU?oc=5",
+   "title": "SHINE raises over $300 million: Can nuclear fusion create revenue before electricity?",
+   "summary": "The company SHINE has raised over $300 million in capital. The development explores business models for fusion technology to generate revenue prior to commercial power production.",
+   "original_title": "SHINE mobilise plus de 300 millions de dollars : la fusion nucléaire peut-elle créer des revenus avant l’électricité ?",
+   "original_language": "fr",
+   "source": "https://www.leconseilpatrimoine.fr/",
+   "published": "2026-12-15T13:30:38+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate industry supply chain/financing development for the civilian nuclear sector."
+  },
+  {
+   "id": "radnuc-background-af46d00127e1fb98",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZk5lYmZlVXBsZ1E1T2RkS1gycHE1a3E2d3VHNXp1eE5mcWtPMG9tYmlWV3N1a3V3RU5BM21xSm41QzZ3akp0UlVhbFhDLTYycVBqTXY5RTctTHZRVE1LX1dZOWJXckV3cXRZaHBtRDVJZ09HQUJVY05KNER3d21kZXFOeTkxRW81LTRzUFI5d0ZHZkdvUkZ4OUlhbnVRS05Dd2tn?oc=5",
+   "title": "Centrus Energy's Tennessee Expansion Drives U.S. Manufacturing Supply Chain",
+   "summary": "Centrus Energy is expanding its operations in Tennessee to bolster the domestic U.S. nuclear manufacturing supply chain. The expansion aims to enhance production capabilities for fuel and related nuclear components.",
+   "original_title": "Centrus Energy's Tennessee Expansion Drives U.S. Manufacturing Supply Chain",
+   "original_language": "en",
+   "source": "Investing News Network",
+   "published": "2026-12-15T13:24:13+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This event concerns developments in the civilian nuclear manufacturing and supply chain infrastructure."
+  },
+  {
+   "id": "radnuc-background-0e99487e3103e925",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeUdUVFFHdk9tQ0d5Nml3WDRnTG4tbS1Hanhpd0wyYmpvWnNKUE9GZTNPMVg2WTN6bzdDRDJqam1iX0R0QUkxZG5iaG9vRy1oTnMtRXY2Y2p3YmxsXzRBLWVNUWVZbDd1SVlwNnp3TlVzcmpGd2JwbmNXbi1TTU1mMVVJZlE4dUlCek5HZmUzYS1YS2l2RnZmU0FmaTBFVUpoVzBBVF9vRW9QU2dJMEdYdG9oYVJlZzdid1NVOUtsU2hQVkNjaW4xOE5XYkxwRTR2MEg1LU1DS1RnUjBjam9WbjB2V2VnTDdXNk9nYTBYTXNGZw?oc=5",
+   "title": "Europe sets a date for its major commitment to nuclear fusion: by 2034 it aims to be prepared to build its first power plants",
+   "summary": "Europe has established a timeline for nuclear fusion development, aiming to be ready for the construction of its first fusion reactors by 2034. This initiative represents a significant strategic commitment to advancing fusion energy technology.",
+   "original_title": "Europa pone fecha a su gran apuesta por la fusión nuclear: en 2034 quiere estar preparada para construir sus primeras centrales",
+   "original_language": "es",
+   "source": "Gizmodo en Español",
+   "published": "2026-12-15T12:58:59+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear fusion technology development."
+  },
+  {
+   "id": "radnuc-background-36b3e9d293a4dbe3",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONjY1SmVNOTE5TmgyaGtjNExpRU1POURyNXFCWEk3bnRKZDgwbm5XRldab3FjY0JMdzU3TXpKY0VHb3hibWZUZWk0Nmh3cDR4Q0w2T01tVnU2RVB5WnlRNC1vNUdER19aOTI4czE4R1FtdVJYMm9IbzFSYi1NVFVJeUp3QU5KM3JBRHdhdHMta1NER0RCWnpSandZRHM1cmxpb2VBZGRLdkQ3RFJPZjIwN3NKaWxxUE93S3VFakhpS3dXaVZYOTVzamJyRjVtd3JQMlhHNUI2UTU1dw?oc=5",
+   "title": "Marsh establishes $300 million insurance capacity to support global nuclear energy investments",
+   "summary": "Marsh has created a new $300 million insurance capacity facility specifically to support global nuclear energy investments. This financial instrument is intended to facilitate the growth and stability of the nuclear power sector.",
+   "original_title": "Marsh, Küresel Nükleer Enerji Yatırımlarını Desteklemek İçin 300 Milyon Dolarlık Sigorta Kapasitesi Kurdu",
+   "original_language": "tr",
+   "source": "Sigorta Haber",
+   "published": "2026-12-15T12:54:06+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to nuclear energy industry infrastructure and investment."
+  },
+  {
+   "id": "radnuc-background-8dc52818d2b4a75d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNU5DbElsZF9uQ2J2UEIwV3JXZTJRd19Iam0wNXlVdDk0azZtZ2c0NWRCRFI3amFoYzduV045RGJiODJBQnFkSGlVOVJZUXZEZmd6YjhsNXFLSy1CeHQyLUNmOWN2YVJTU1BOb1d1Zk0xM2stN09UcktCams5cTBkcG1Ed1NPWktHM3dNeTJyZXUxTFRYS1E4QlVQaEt0ZDNZbzlvTzNJSDJ1M0k0Y3lKNg?oc=5",
+   "title": "Frightening nuclear experiment! Plasma hotter than the Sun's core produced!",
+   "summary": "Researchers have successfully generated plasma reaching temperatures exceeding those found at the Sun's core as part of a nuclear fusion experiment. This technological milestone marks progress in high-temperature plasma research for potential fusion applications.",
+   "original_title": "Korkutan nükleer deney! Güneş'in çekirdeğinden daha sıcak plazma üretildi!",
+   "original_language": "tr",
+   "source": "ABC Haber",
+   "published": "2026-12-15T12:46:00+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to nuclear fusion technology and research."
+  },
+  {
+   "id": "radnuc-background-3b700cd6c2f3f05c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdFVLVnNUc0ZqekR6c1pYd2JuYWFaS2FZckJWOVFUSE5RamlyVUcyRTRzVl84emNEU0FqcURXa2hkcndCbE9WVFNwTG9DVVNUdHhVN19ZRzdtMGdSOGdRQjU3c05XUDVoaVdlTVNGb3FZcFEyYVJOQjFXZ0dsUHV2ZjlUWEFLWXJtdXFRVnJfVlNRUQ?oc=5",
+   "title": "SHINE raises over $300 million to finish fusion-driven isotope plant",
+   "summary": "SHINE Technologies has secured over $300 million in funding to complete its fusion-based medical isotope production facility. This capital will support the final stages of site construction and operational scaling.",
+   "original_title": "SHINE raises over $300 million to finish fusion-driven isotope plant",
+   "original_language": "en",
+   "source": "MLQ.ai",
+   "published": "2026-12-15T12:39:05+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Significant capital investment in the civilian medical isotope supply chain."
+  },
+  {
+   "id": "radnuc-background-2ebec68ef7cc9123",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOWEV3VVF2QXlIbFcyRjQxaGx3RkRkU2VieVR3Y1lDcDRlaWhXTlVnR05LREJ0RURnUHpyWHdDZHJLaVdZX3FnZ25IOFdtckJlZWlj?oc=5",
+   "title": "US project to develop small nuclear reactors that can be launched into space",
+   "summary": "A United States-led project is underway to develop compact nuclear reactors designed for potential deployment in space. The initiative focuses on engineering solutions for nuclear energy applications in extraterrestrial environments.",
+   "original_title": "مشروع أميركي لتطوير مفاعلات نووية صغيرة يمكن إطلاقها في الفضاء",
+   "original_language": "ar",
+   "source": "شبكة تواصل الإخبارية",
+   "published": "2026-12-15T12:33:52+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This represents a technological advancement in specialized nuclear energy applications."
+  },
+  {
+   "id": "radnuc-background-b9c34428007a46a0",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNS29ZekJYQUZPeWpkVnJOTHFsMU5IUldxRFU1OU15bnFCWllrTS1oVkVObGRjSk4xQ2U0QjM3ZGFNSklXd0NwcmMwWnJYc0JuQm5BVjJjOWpQV05icW9Yd0xKRWpPOG92RjZLMGxFNy1tOWRCNGlteXlvUVU3VjlCeFVXbEdhSVNXbE10cGlvX1Bxbm9JaTRFOXNCN2FSbk90dXJ1UVJZc28wZHh4VUlMbGItQXI5dXZQdUdJWnZWM1NaUVl0MEFKVk11Q1FsajZ2b0IxcTI3M0tMTGRCVVp4bFBLUGRIMXNOT2piRTA5b2E?oc=5",
+   "title": "Data centers and AI revitalize nuclear power: 935 million in funding for the startup Antares",
+   "summary": "The startup Antares has secured 935 million in funding to develop nuclear energy solutions for data centers. This investment reflects the growing intersection of AI energy demands and nuclear technology.",
+   "original_title": "Data center, l’AI rilancia il nucleare: 935 milioni di finanziamenti per la startup Antares",
+   "original_language": "it",
+   "source": "Milano Finanza",
+   "published": "2026-12-15T12:32:00+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate industry investment in nuclear technology related to power supply for data centers."
+  },
+  {
+   "id": "radnuc-background-549eb768e65e9bd0",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlhMS3J2Skkza2JWd3BnRnR0ZldWYU5sNERVWElmQlpTNERGazdob013OE1td08wWnJUdG1vOUQyZUdtcmRMWFZtY0JvcHhyb2NkUWszejlGdDJNMnZMbTU5SzlOWVpBMFVfWEhYS3Nyd2Z1SURBVEljeUJqLWlHdUU0bWtPUzdIVjFXVGRhcXNGXzNzN0V4Q1NTVy1kb0tzbFBFcVF3b0d2akpXNjVhaExfOA?oc=5",
+   "title": "Uranium Mining in the Aravallis: A Grave Threat to Flora, Fauna and Human Life",
+   "summary": "Critics are voicing opposition to proposed uranium mining activities in the Aravalli range, citing environmental and human health risks. The article highlights local environmental concerns regarding the potential impact of nuclear fuel supply-chain activities.",
+   "original_title": "Uranium Mining in the Aravallis: A Grave Threat to Flora, Fauna and Human Life",
+   "original_language": "en",
+   "source": "Countercurrents",
+   "published": "2026-12-15T12:30:24+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "civilian_facility_protests"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report documents local environmental opposition to industrial nuclear supply-chain activities, which falls under the civilian facility protests category."
+  },
+  {
+   "id": "radnuc-background-325a0c8e0f590a27",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zMzl3a3Y3TFRULW05MnlXYVBTeWZhLXBLeG9qUFRKNWhoNy0tZWxmckpnQ2pTLUs0U2NFSVhOOG02TEhROXp4U3NuaHVCWWVjN3preA?oc=5",
+   "title": "Rooppur Nuclear Power Plant: 11th Joint Coordination Committee meeting between Bangladesh and Russia",
+   "summary": "Bangladesh and Russia held their 11th Joint Coordination Committee meeting to discuss the ongoing status of the Rooppur Nuclear Power Plant project. The meeting serves as a high-level administrative oversight of the plant's development and construction supply chain.",
+   "original_title": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র : বাংলাদেশ-রাশিয়া ১১তম যৌথ সমন্বয় কমিটির সভা | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
+   "original_language": "bn",
+   "source": "Bangladesh Sangbad Sangstha (BSS)",
+   "published": "2026-12-15T12:25:00+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain",
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report documents a routine intergovernmental regulatory and oversight meeting regarding the construction of a nuclear facility."
+  },
+  {
+   "id": "radnuc-background-0bce9f511e508661",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkRvSG5lT3cwZlg3VUdBcEJnYVhCR1ljQ2htVFZwODljX0VCN2FKLUV6WjYxUGhZQ1o5QU12VkxSVG1URU5MdGRVbnNvWnhrclVfSFRhb0VSdDVyY0FZVjBOeV9pZVhhU1VGVmU3dlI2bmZJT1ZvUm9EN2VWdXVKYWhMUFhwWTVpbEZMR0RrZ2o?oc=5",
+   "title": "Argentina-US agreement: cooperation in AI and nuclear energy",
+   "summary": "Argentina and the United States have signed an agreement to foster cooperation in the sectors of artificial intelligence and nuclear energy. This initiative aims to integrate technical collaboration between the two nations.",
+   "original_title": "Acuerdo Argentina-EEUU: cooperación en IA y energía nuclear",
+   "original_language": "es",
+   "source": "Mundo Empresarial AR",
+   "published": "2026-12-15T12:20:00+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "safety_security_meetings",
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This covers high-level intergovernmental cooperation in the nuclear sector, including AI applications."
+  },
+  {
+   "id": "radnuc-background-ae2a7d16a5aae863",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PY2N5cjNlbk9JV0dzU1VGbjA4UEU5TGhOZElzdTdWb1VPZ0xRZ1NiQld4QlgxSDhJX0FUQThmVm1CWm5KcERnWGZNSkpyVkF3ZjBzaGJGZVlCYWVOUGNPbjVpdG0xYVBSc0pUUkVwc0JVR3ItUVlMZ2pxaEdNdw?oc=5",
+   "title": "Argentina and the United States agreed to expand cooperation in artificial intelligence, nuclear energy and space technology",
+   "summary": "Argentina and the United States have signed an agreement to enhance cooperation across several high-technology sectors, including nuclear energy. This agreement aims to foster collaboration in the development and oversight of civilian nuclear applications.",
+   "original_title": "Argentina y Estados Unidos acordaron ampliar la cooperación en inteligencia artificial, energía nuclear y tecnología espacial",
+   "original_language": "es",
+   "source": "Revista Códigos",
+   "published": "2026-12-15T12:12:21+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This represents a high-level bilateral agreement regarding civil nuclear energy cooperation, relevant to the industry_supply_chain topic."
+  },
+  {
+   "id": "radnuc-background-f4e7306d51e3e8ac",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xQjVRSGkwMVI3UWFfVjJPWHNkbjFXTV9NWk84SzZPV3NKai1RdzlHUE54bDdhM2FudTcyOGVlM1k2MmhsanowMmZB?oc=5",
+   "title": "US-based 'Shine Fusion' raises $317 million to develop nuclear fusion technologies and energy production",
+   "summary": "The American company Shine Fusion has secured $317 million in funding to advance nuclear fusion research and energy generation technology. This development focuses on the technological evolution of fusion-based power production.",
+   "original_title": "شركة «Shine Fusion» الأمريكية تجمع 317 مليون دولار لتطوير تقنيات الاندماج النووي وإنتاج الطاقة",
+   "original_language": "ar",
+   "source": "بوابة التكنولوجيا المالية",
+   "published": "2026-12-15T12:02:55+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Fusion technology advancement is a qualified scientific/technological development for the background archive."
+  },
+  {
+   "id": "radnuc-background-308d6706fa2eb614",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPX2gtdkhKX3A2LXhzeFpOVmJJcUNFN05wOUJBU2lUVVhEMEllOHNTYVR2NGdUNnA5SlFFcFNmR3lDekRFSFV2bm5pSE43MUQ2eE1ZYjhXMXRnbEFIaTV1c1FsWUNBTEh2SzdUejE5YnpJNnJwM0VIV1RDbkxlWUpWRGQ3ZHVHeUE4QmNnVU5ZU2pwSmxyZ0d1V09HWkdSNVpPdVpWSU5mLTVwdkctcWdUVW1rNk1uS3FnN2ZITllsM21XbmFfaHMwaDBnZ05GRkM0R29Cdk9IS3ZuVGdZRGJyN3RKaHZFcVlQakM0dEtjbU5EOFZEcWFrUWhlUGVyY1JCV1BfRWdFbjJ0WEtMMnUzVFJjcEU0UQ?oc=5",
+   "title": "Memorandum of Understanding on the Technological Prosperity Pact: agreement to deepen cooperation in critical minerals, copper, lithium, and nuclear energy",
+   "summary": "A memorandum of understanding was signed to enhance cooperation in key industrial sectors, including nuclear energy and the supply chain for critical minerals. The agreement aims to strengthen international partnerships regarding resource development and energy technology.",
+   "original_title": "Memorando de Entendimiento relativo al Pacto de Prosperidad Tecnológica: acuerdan profundizar la cooperación en minerales críticos, cobre, litio y energía nuclear – Editorial RN",
+   "original_language": "es",
+   "source": "Editorial RN",
+   "published": "2026-12-15T11:59:18+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Concerns international cooperation and supply chain development related to civilian nuclear energy."
+  },
+  {
+   "id": "radnuc-background-49b95175164ffb3b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbEtPeS05WEFNOXF2RHFrRzRNV0V4Q1JDQ0NaZFIyX3J1Smc5bGQyV1VNN2VLTGU2WHJGdnFudUZpVVdGNlRMVnZDOVVYNkFMRFhlSmdRRURBbHM1NkZHd0NHZEZvcmVHaGxVaHBDWnZudGFJOFFNTTRvRUVzamtpUWhabEg2czkxWUVtYW5CMXVyUVNYVDR6N3hDY1MxOGtkdVhENnh1Y0R1OUNIY2hDY3JXNTdsX0F0aDlqeWV6Zk5DNEJjQVVva3VUVVBTQQ?oc=5",
+   "title": "Rosatom completes nuclear fuel shipment for the 2nd power unit of the Rooppur Nuclear Power Plant",
+   "summary": "Rosatom has successfully finalized the delivery of nuclear fuel intended for the second reactor unit at the Rooppur Nuclear Power Plant in Bangladesh. This shipment marks a significant logistical milestone for the plant's operational readiness.",
+   "original_title": "Rosatom, Ruppur Nükleer Güç Santrali’nin 2. güç ünitesi için nükleer yakıt sevkiyatını tamamladı",
+   "original_language": "tr",
+   "source": "www.ensondakika.com.tr",
+   "published": "2026-12-15T11:58:07+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Describes a supply chain milestone regarding fuel delivery for a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-237968652f587594",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdmZXWk55SGlJVzdFTUQtQkQ4TnJHM0lySXMxd3FIN0pLb2NnOGItMnYzQWhfenNUZXF5QXdzMTcweFR2d3dOdXlDNndZVjlRNmpGd0tQTTR0ZUFudFVaTE5GVDYwZGpLZTlOTm5xMzQtNDNNdVh6VVIyUDlWSzgxcHRQNXI1ckI3V1B4SHFBUXg1bmtCUHEwNExOZ1VqNVhjcFA0?oc=5",
+   "title": "SHINE raises $300M Series F to scale its commercial-first fusion bet",
+   "summary": "SHINE Technologies raised $300 million in a Series F funding round for its medical isotope facility. The investment enables the company to move forward with scaling its commercial fusion production operations.",
+   "original_title": "SHINE raises $300M Series F to scale its commercial-first fusion bet",
+   "original_language": "en",
+   "source": "Dealroom",
+   "published": "2026-12-15T11:20:42+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Significant capital investment in the civilian medical isotope supply chain."
+  },
+  {
+   "id": "radnuc-background-c70916fd5498b44f",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdk1zTVYxb1FVdHA1dHJQSE5ENjRObHpoeV9VWllXczdqbTJBbXNmN0hkcHV0bDlEenM5VHBnYzZLamJPZWdjUndRdjhBQTIzLUNqYzVPanJLZVJfanlSMXcxVzVMTERKYzltNGRDVEM0MkFYeVk1ZG54Z2M0Q2I3ZXdLY2VCeE8xbTBN?oc=5",
+   "title": "Japan to certify ŀma nuclear plant and two Tohoku grid plans as first cases under new power financing scheme",
+   "summary": "The Japanese government will certify the ŀma nuclear plant and two electricity grid projects under a new financing framework. This regulatory action is intended to support the development and integration of these critical infrastructure projects.",
+   "original_title": "Japan to certify Ōma nuclear plant and two Tohoku grid plans as first cases under new power financing scheme",
+   "original_language": "en",
+   "source": "Tokyo Brief",
+   "published": "2026-12-15T11:17:02+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Describes regulatory developments and financing for a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-ac3df008f6977a0c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUNKVUpvNVlrWWZCQ0RndkNSc1dCR0ctYmFpLUJ5UHlHUmRwdzBJQTVYbGhLdDhtNnNTRXdxMTRmakwzZ18zTmdZNkVmMjltNkh2M0k1NGhDamhCUF91MzA4X0pvSDJSMWU5UG4zQVA3dnlqR3Z2bEtqSExBUm1lSVZfZ3hzQkNYUnpj?oc=5",
+   "title": "Shine Fusion, a fusion startup, raises more than US$300 million",
+   "summary": "The nuclear fusion company Shine Fusion has successfully raised over $300 million in new funding. These resources are intended to accelerate the firm's fusion energy research and development efforts.",
+   "original_title": "Shine Fusion, startup de fusión, levanta más de US$300M",
+   "original_language": "es",
+   "source": "El Ecosistema Startup",
+   "published": "2026-12-15T11:09:25+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a significant funding development in civilian nuclear fusion technology."
+  },
+  {
+   "id": "radnuc-background-1d80470c88c06be1",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3bXdObGxEaGdqWHBid29ubE9BckowMlc3cFhzTkQ5R0ZlU2c5SnowYmRtSkpINndYdkQzTFZvVHA0OE96aHgyRVFiaUxPeHlFZWRjdEdpOTZOTVZlOS14T0lkRWp0c2p6dHc?oc=5",
+   "title": "\"It is time to enter the nuclear fusion supply chain\"",
+   "summary": "Industry analysis highlights a growing window of opportunity for firms to integrate into the emerging nuclear fusion supply chain. The report emphasizes the expansion of infrastructure and services needed to support future fusion energy deployment.",
+   "original_title": "\"זה הזמן להיכנס לשרשרת האספקה של היתוך גרעיני\"",
+   "original_language": "he",
+   "source": "כלכליסט",
+   "published": "2026-12-15T11:00:00+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report discusses the development and expansion of the nuclear fusion industrial supply chain."
+  },
+  {
+   "id": "radnuc-background-65eb6e38c60eb8a7",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KaUdmUjJjUUVGX0F5bEg5cVRQZklYNjdQcU8wXzA5Z3pvdkpDTzhCbzRmUFlmMDVBVTlTSlltQ0dqNmZZWm9ZNmhfeEhvSWRUcFE?oc=5",
+   "title": "Ontario, Canada awards 185.5 million CAD contract for Darlington small modular reactor",
+   "summary": "The province of Ontario has awarded a contract worth 185.5 million CAD to advance the development of the Darlington small modular reactor. This initiative supports the construction phase of the civilian nuclear facility project.",
+   "original_title": "加拿大安大略省授予1.855亿加元达灵顿小堆合同",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-15T09:44:00+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a factual update on the construction/supply chain of a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-d12b796d8094f0f5",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvSU4zaXUyWWxRU1dKNVFGYlYxdDNVVEd1bHBvVUxqYmRNUnJXWHlLN0NaRGZZakhtLTRTdkNlSXRJSnFndnZtM0dSbFQ0S2lGRHcw?oc=5",
+   "title": "Rosatom and the Prime Minister of Kazakhstan discuss accelerating the construction of the Balkhash nuclear power plant, with construction work to begin in 2027",
+   "summary": "Rosatom officials and the Prime Minister of Kazakhstan met to discuss speeding up the establishment of the Balkhash nuclear power plant. The parties confirmed plans to commence construction activities in 2027.",
+   "original_title": "روساتوم ورئيس وزراء كازاخستان يبحثان تسريع إنشاء محطة بلخاش النووية وبدء أعمال البناء خلال 2027",
+   "original_language": "ar",
+   "source": "شبكة تواصل الإخبارية",
+   "published": "2026-12-15T09:40:11+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate industry development regarding the planning and construction of a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-6c13e636b23295cd",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wemxVNllkdE9aejNVelUtX3EzQzlwaE8tNDVhRXBPSFNLZzd5V1l2MGxlQ0FONXRUT2pVd09hRS1PNHVORURzSVFwODVBS2ZxTmc?oc=5",
+   "title": "CNNC 22 successful hoisting and positioning of the CV cylinder third ring for Lufeng Nuclear Power Unit 1",
+   "summary": "The third ring of the Containment Vessel (CV) for Unit 1 of the Lufeng Nuclear Power plant has been successfully hoisted and positioned. This represents a progress milestone in the facility's construction.",
+   "original_title": "中核二二陆丰核电1号机组CV筒体三环顺利吊装就位",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-15T09:37:00+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a routine industrial update on the construction progress of a civilian nuclear unit."
+  },
   {
    "id": "radnuc-background-2e37718096d1a4d1",
    "kind": "radnuc_background",
@@ -37,6 +1157,37 @@
    "ai_relevance_reason": "RadNuc background only: This is a legitimate industry supply chain development for civilian nuclear power."
   },
   {
+   "id": "radnuc-background-11e0c278edccc989",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wby0tWmdCM3dlbHdKR3Fzai1RMWJCZmdHYy0tbU9mbnFabmpOVzlkOTE1QnhJT0J2MXY5ZEZubDd2V1NTUU5meHBsWDdCUXVwNUE?oc=5",
+   "title": "Texas Announces $345 Million in Funding for Advanced Nuclear Energy",
+   "summary": "The state of Texas has released a list of recipients for $345 million in funding allocated to support advanced nuclear energy projects. This initiative marks a significant investment in the development of new nuclear technologies within the region.",
+   "original_title": "美国得克萨斯州公布3.45亿美元先进核能资助名单",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-15T09:20:00+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details a state-level policy and funding mechanism directly related to civilian nuclear industry advancement."
+  },
+  {
    "id": "radnuc-background-6648c052d7ce7031",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -66,6 +1217,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report concerns the management and temporary storage of nuclear waste, falling under industry supply chain lifecycle management."
+  },
+  {
+   "id": "radnuc-background-df031ae06e612d47",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oMm5TVDdEVUJGN09rVnN5VWRoMjBYX2o5Z1RYS3hwaW85NkdCczh5a29JWEtEclItTDQxSGV2RzJWRHNYbjBNS2l6Zw?oc=5",
+   "title": "IAEA Reviews Fukushima Soil Management Progress",
+   "summary": "The International Atomic Energy Agency has conducted a review of the progress made regarding soil management and remediation efforts in Fukushima. This assessment aligns with ongoing oversight of post-accident radiological site management.",
+   "original_title": "IAEA Reviews Fukushima Soil Management Progress",
+   "original_language": "zh",
+   "source": "International Atomic Energy Agency",
+   "published": "2026-12-15T08:53:23+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "iaea_guidance"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report captures an IAEA-led review process, which serves as a technical update on civilian radiological site management and oversight."
   },
   {
    "id": "radnuc-background-188d2cd47436723b",
@@ -130,6 +1312,37 @@
    "ai_relevance_reason": "RadNuc background only: This concerns civilian nuclear industrial capacity and fuel supply chain infrastructure."
   },
   {
+   "id": "radnuc-background-b6a1e569a889770d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNUhWTUdIMkdkYnVSZW1QRnJTc2huUzJBYjd1dTk2U0F1MV9Sb0RHYWZIQldZTkdOTzhaRWxiMVNQd3F6Ums1T2doUzhab0NEMzIwc3J1MzROYjFjbGRfZDZKc3ZTeVZfRWxYMDRzUHlrb011emV0TUpnQUJ4OHBqQVVqdWJZbkJ2UmFJRzRaZWgwV2Jwb2o2SDNqNDNLYkFPeWhoV05rSE1tS3RfNDdLd3RfSUFPYllITEZ3aDBrQmtJN2dUSHNJWkl6b0tYeVZqNFRJR3JIX2FxeHhza3JQLQ?oc=5",
+   "title": "Nuclear Fusion: Legal Frameworks of an Emerging Technology Market",
+   "summary": "This article explores the necessary legal and regulatory frameworks for the emerging nuclear fusion technology market. It addresses how current policies apply to this new sector.",
+   "original_title": "Kernfusion: Rechtliche Rahmenbedingungen eines entstehenden Technologiemarktes",
+   "original_language": "de",
+   "source": "Taylor Wessing",
+   "published": "2026-12-15T08:28:38+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant to regulation and licensing of emerging nuclear technology."
+  },
+  {
    "id": "radnuc-background-bbc033e13d8c9d02",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -192,6 +1405,38 @@
    "ai_relevance_reason": "RadNuc background only: This report highlights a significant event concerning civilian nuclear research and technology."
   },
   {
+   "id": "radnuc-background-b44ad2eb4b3df198",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQY21VaW1XaUhOVjhHUGJldURDalF0UGIzazhoVHJUc0FEdUtmV3RUYUF0TjFsdUlFeDQ0NWx0X1NNOFk0SUZVUTlDb2htcUFzT191MnBnWXJZZjVRZUc3and4MlhlbWFyWTNOQ29TWTZ2WlI2RUZzR2JiNTJFWFQ4bDhYQnBtdDlUS3VaNDFOVml4VXJhcEpqYk9ZM1JDbDlMTjFFVXVTdXN6M1N2c0JBUGp5bGxBNHpieE9WRHJ0NFJYWHVjZDIwRW9HVmJkUFdPTFdEdUJQQ2pZc2FzREZ1NG5mZEdwZzJrRWoyT051TmcxcnhxdlNjTllkMjNZZw?oc=5",
+   "title": "United States and Argentina sign agreement to strengthen cooperation in nuclear energy, strategic minerals, and artificial intelligence",
+   "summary": "The United States and Argentina have entered into a cooperation agreement covering the civil nuclear sector, the supply of strategic minerals, and AI integration. The pact aims to bolster regulatory alignment and industry collaboration.",
+   "original_title": "Estados Unidos y Argentina firman acuerdo para fortalecer la cooperación en energía nuclear, minerales estratégicos e inteligencia artificial",
+   "original_language": "es",
+   "source": "Uruguay Al Día",
+   "published": "2026-12-15T08:13:15+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers civilian nuclear energy cooperation and supply chain developments."
+  },
+  {
    "id": "radnuc-background-620dbd88430f2d18",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -252,6 +1497,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This reports on a significant corporate development in the fusion technology sector, which falls under the science_and_technology topic."
+  },
+  {
+   "id": "radnuc-background-ed6a18d331409d6b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CcFBzSzhCRlc3bFMzMFhIXzljUkpaUlV0YUFxTFNkYkw0MW5Fc19IR245SVRHN1NuNHo3TnFNajJLX1RrS0ZaVzlTVDNPR2VkODJhc2ZrdVk?oc=5",
+   "title": "Kazakhstan and the United States sign a memorandum of understanding on small modular reactor technology cooperation",
+   "summary": "Kazakhstan and the United States have signed a memorandum of understanding to cooperate on small modular reactor (SMR) technology. This development marks a step toward potential future civilian nuclear regulatory and industrial collaboration.",
+   "original_title": "哈萨克斯坦与美国签署小型堆技术合作备忘录",
+   "original_language": "zh",
+   "source": "维度网",
+   "published": "2026-12-15T07:26:00+00:00",
+   "collected_at": "2026-12-15T15:28:35.374256+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report documents a formal bilateral agreement regarding civilian nuclear technology development, falling under regulation and licensing background."
   },
   {
    "id": "radnuc-background-560e18e41b10cc56",
@@ -1063,37 +2339,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report details a high-level bilateral agreement regarding civil nuclear energy cooperation."
-  },
-  {
-   "id": "radnuc-background-389dc37e80360ada",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNFRETXNvbG56eGdJcTdhdmZjb2FwbkVDYnJERXdLRlJqU0R6ZWNmTVMwY1gwdjhnYlFCY1JLLXQ3UWFaXzJOSE9wbzBRUWNWZWVrOVVfdEZURV92MklJcmltTXN0M0lQQTFhdlptOTJnbzFMTkNhclVPNURwZnlOTUlXQXM3cnVnODQyUDE5TUFlWnNQN0xueGQxbU9PQnNaaVo3SWJzcEw5bmEwV05tVkNPMDZwd2JrYXdweHJrdVc4LWN2cHlTODB3blBCMXlhR08xVWpNNDJybGdya1Jv0gHfAUFVX3lxTE00VERNc29sbnp4Z0lxN2F2ZmNvYXBuRUNickRFd0tGUmpTRHplY2ZNUzBjWDB2OGdiUUJjUkstdDdRYVpfMk5IT3BvMFFRY1ZlZWs5VV90RlRFX3YySUlyaW1Nc3QzSVBBMWF2Wm05MmdvMUxOQ2FyVU81RHBmeU5NSVdBczdydWc4NDJQMTlNQWVac1A3TG54ZDFtT09Cc1ppWjdJYnNwTDluYTBXTm1WQ08wNnB3Ymthd3B4cmt1VzgtY3ZweVM4MHduUEIxeWFHTzFVak00MnJsZ3JrUm8?oc=5",
-   "title": "Argentina and the United States signed an agreement for the development of artificial intelligence and nuclear energy",
-   "summary": "The governments of Argentina and the United States have signed an agreement focusing on the collaborative development of civilian nuclear energy and artificial intelligence technology. The cooperation aims to strengthen technical ties between the two nations.",
-   "original_title": "Argentina y Estados Unidos firmaron un acuerdo para el desarrollo de inteligencia artificial y energía nuclear",
-   "original_language": "es",
-   "source": "MinutoUno",
-   "published": "2026-12-15T01:09:00+00:00",
-   "collected_at": "2026-12-15T09:28:18.395022+00:00",
-   "background_topics": [
-    "safety_security_meetings"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This report documents a formal bilateral agreement on civilian nuclear energy development."
   },
   {
    "id": "radnuc-background-beee5a7aeb49dc3d",
