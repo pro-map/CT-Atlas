@@ -45,7 +45,9 @@ const ADMIN_DISPLAY_NAMES=Object.freeze({
   "group-s-9":"Nadim",
   "group-s-10":"Abdelraoouf",
   "group-s-11":"Adrien CBRN",
-  "group-s-12":"Vincent Danjean"
+  "group-s-12":"Vincent Danjean",
+  "group-s-13":"QFIU",
+  "group-s-14":"CT Doha"
 });
 
 function withAdminDisplayName(row){
