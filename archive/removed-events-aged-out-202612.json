@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-15T11:56:34.585597+00:00",
+  "removed_at": "2026-12-15T18:02:31.302190+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -18486,6 +18486,27 @@
       "country": "Mali",
       "ai_relevance_score": 75,
       "ai_relevance_reason": "UN report detailing terrorist financing via hostage ransoms for Al-Qaeda in Mali.",
+      "related_articles": []
+    },
+    {
+      "id": "7f22121fc053845c",
+      "incident_id": "inc-07f5fb702736170a",
+      "url": "https://www.dialog.ua/russia/kriptobirzha-binance-vydala-moskve-podderzhavshego-azov-aytishnika.html",
+      "title": "Binance Hands Over IT Specialist Supporting Azov to Moscow",
+      "summary": "Reports indicate that the Binance crypto exchange handed over an IT specialist who allegedly supported the Azov Brigade to Russian authorities.",
+      "original_title": "Криптобиржа Binance выдала Москве поддержавшего Азов айтишника",
+      "original_language": "ru",
+      "source": "dialog.ua",
+      "published": "2026-08-17T13:30:00+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing"
+      ],
+      "actor_group": "Azov",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete enforcement/extradition action involving support for a militant group.",
       "related_articles": []
     }
   ]
