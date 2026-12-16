@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "87cbf35a423b43665ea9265d07ed578e0cb49fa73b374e0fd81f8d1e9b5b4bd1",
+  "events_sha256": "0e9efe527cd809fbab032599e8e4ae248b0a669a643dd38b1858e65a29b1b6ba",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,19 +41,19 @@
   ],
   "months": {
     "2026-12": {
-      "events": 2025,
-      "bytes": 12671640,
-      "sha256": "4eaaa71b03b944e7f9598c17f8918ed62569779d369273db0a3fb8f82008cf81"
+      "events": 2079,
+      "bytes": 12986855,
+      "sha256": "3160c0d72508de760e8ee2b97668d8df7c24728432a2af7a9b388a2c1047b6d7"
     },
     "2026-11": {
-      "events": 4155,
-      "bytes": 25914650,
-      "sha256": "06729968d3c63e9051bdfea3e35f3ea0aa125076188fc0d4447e02664275f189"
+      "events": 4156,
+      "bytes": 25919622,
+      "sha256": "81ba245ef7a1f0c74e8be6897a94f147dd6005e1d2fd4d711ad39169acb21106"
     },
     "2026-10": {
-      "events": 3622,
-      "bytes": 23683842,
-      "sha256": "92da8deb5775466aec80174cc3f4fd2281de0c11f2c7bae09bea158953b63ee8"
+      "events": 3623,
+      "bytes": 23687834,
+      "sha256": "c8c3fcfda57d86ddb836718ca5932b869d2a8a398c2986680290c61728c65b4a"
     },
     "2026-09": {
       "events": 1501,
@@ -220,39 +220,39 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-15T17:19:03.088836+00:00",
-      "last_attempt_at": "2026-12-15T17:19:03.088836+00:00",
-      "published_at": "2026-12-15T18:03:05.819951+00:00",
+      "run_started_at": "2026-12-16T05:18:54.033344+00:00",
+      "last_attempt_at": "2026-12-16T05:18:54.033344+00:00",
+      "published_at": "2026-12-16T05:57:15.799085+00:00",
       "recent": {
-        "candidates": 3910,
-        "reviewed": 3910,
-        "cached": 2812,
-        "new_reviews": 1098,
+        "candidates": 3936,
+        "reviewed": 3936,
+        "cached": 2795,
+        "new_reviews": 1141,
         "official_auto_accepted": 0,
-        "retained": 216,
-        "rejected": 3694,
+        "retained": 195,
+        "rejected": 3741,
         "pending": 0,
         "status": "complete",
-        "calls": 56,
-        "primary_calls": 32,
-        "overflow_calls": 24,
+        "calls": 39,
+        "primary_calls": 31,
+        "overflow_calls": 8,
         "reasons": [],
-        "window_start": "2026-12-12T17:19:03.088836+00:00",
-        "window_end": "2026-12-15T17:19:03.088836+00:00"
+        "window_start": "2026-12-13T05:18:54.033344+00:00",
+        "window_end": "2026-12-16T05:18:54.033344+00:00"
       },
       "backlog": {
-        "candidates": 673,
-        "reviewed": 673,
-        "cached": 654,
-        "new_reviews": 19,
+        "candidates": 633,
+        "reviewed": 633,
+        "cached": 598,
+        "new_reviews": 35,
         "official_auto_accepted": 0,
-        "retained": 0,
-        "rejected": 673,
+        "retained": 9,
+        "rejected": 624,
         "pending": 0,
         "status": "complete",
-        "calls": 2,
+        "calls": 1,
         "primary_calls": 1,
-        "overflow_calls": 1,
+        "overflow_calls": 0,
         "reasons": []
       },
       "maintenance": {
@@ -273,14 +273,14 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1218,
-          "empty_feeds": 519,
-          "throttled": 19,
-          "failed": 2,
-          "deduplicated_urls": 288
+          "successful": 1219,
+          "empty_feeds": 520,
+          "throttled": 14,
+          "deduplicated_urls": 288,
+          "failed": 1
         },
         "gdelt": {},
-        "errors": 2,
+        "errors": 1,
         "status": "partial"
       },
       "reasons": [
@@ -289,9 +289,9 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7977,
-        "retired": 530,
-        "cancelled_history": 425,
+        "expired": 7926,
+        "retired": 522,
+        "cancelled_history": 430,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -304,29 +304,29 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 33,
-          "used_today": 59
+          "used_this_run": 32,
+          "used_today": 91
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 25,
-          "used_today": 30
+          "used_this_run": 8,
+          "used_today": 38
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 2,
+        "historical_calls_used": 1,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 10940,
-        "unlocated": 565,
-        "completed_unlocated": 565,
+        "located": 10992,
+        "unlocated": 569,
+        "completed_unlocated": 569,
         "outcome": "success",
-        "processed_this_run": 61,
-        "review_required": 389
+        "processed_this_run": 57,
+        "review_required": 393
       },
       "categories": [
         {
@@ -351,19 +351,18 @@
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-15T18:04:57.334354+00:00",
+      "finalized_at": "2026-12-16T05:58:35.326029+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 25,
-        "gemini-3.1-flash-lite:503": 4
+        "gemini-3.5-flash-lite:503": 8
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 114,
-        "events_published_median_14d": 140.5,
-        "new_reviews": 1098,
+        "events_published_last_24h": 116,
+        "events_published_median_14d": 142.0,
+        "new_reviews": 1141,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -379,8 +378,16 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 15 Dec, 19:02 Paris: Recent counter-terrorism developments include a deadly armed attack in Padilla, Colombia, which left 13 dead and 22 wounded; a major drone-launched explosive attack at a village festival in Inzá, Colombia, injuring over 60 people; and a series of tanker explosions following mine strikes in the Strait of Hormuz.",
+      "overview": "As of 16 Dec, 06:57 Paris: Recent counter-terrorism developments include the high-profile arrest of ISIS leader Suleiman Al-Akkal in Syria, a deadly armed attack resulting in 13 deaths at a youth gathering in Padilla, Colombia, and the FSB's disruption of a terrorist plot in Kabardino-Balkaria, Russia.",
       "developments": [
+        {
+          "event_id": "ee71d889155fb149",
+          "severity": "CRITICAL",
+          "category": "Arrests",
+          "headline": "ISIS leader Suleiman Al-Akkal arrested in Syria",
+          "detail": "Syrian authorities arrested Suleiman Al-Akkal, a key leader in the Islamic State linked to past high-profile atrocities.",
+          "location": "Syria"
+        },
         {
           "event_id": "c7725124c3ad46a5",
           "severity": "CRITICAL",
@@ -390,36 +397,20 @@
           "location": "Colombia, Padilla"
         },
         {
-          "event_id": "d436b35423da7065",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Drone attack on village festival in Inzá, Cauca",
-          "detail": "A drone-launched explosive attack at a village festival in Inzá, Cauca, Colombia, has left over 60 people injured. Authorities suspect dissident FARC factions are responsible.",
-          "location": "Colombia, Inzá"
-        },
-        {
-          "event_id": "faf7bff953489c4f",
-          "severity": "CRITICAL",
-          "category": "Maritime Piracy",
-          "headline": "Super tanker explodes after hitting sea mine south of the Strait of Hormuz",
-          "detail": "An Iranian report states that a super tanker exploded south of the Strait of Hormuz after striking a maritime mine.",
-          "location": "Iran, Strait of Hormuz"
-        },
-        {
-          "event_id": "745f692c2655d865",
-          "severity": "HIGH",
-          "category": "Attacks",
-          "headline": "Fourteen Christians killed in new attack on Adamawa State, Nigeria",
-          "detail": "Suspected Islamist militants killed fourteen Christians in a fresh attack on a community in Adamawa State, Nigeria.",
-          "location": "Nigeria, Adamawa State"
-        },
-        {
-          "event_id": "74e8c2a181517b01",
+          "event_id": "b038ac131dd23152",
           "severity": "HIGH",
           "category": "Counter Terrorism Action",
-          "headline": "ISI-linked terror module busted in Muktsar, 4 arrested with heroin and explosives",
-          "detail": "Security forces in Muktsar uncovered an ISI-linked terror module, arresting four individuals and seizing over a kilogram of heroin along with 1.4 kilograms of explosives.",
-          "location": "India, Muktsar"
+          "headline": "FSB disrupts terrorist plot in Kabardino-Balkaria",
+          "detail": "The FSB prevented a planned terrorist attack in Kabardino-Balkaria, resulting in the killing of two militants.",
+          "location": "Russia, Kabardino-Balkaria"
+        },
+        {
+          "event_id": "d436b35423da7065",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Drone attack on village festival in Inzá, Cauca",
+          "detail": "A drone-launched explosive attack at a village festival in Inzá, Cauca, Colombia, has left over 60 people injured, with dissident FARC factions suspected.",
+          "location": "Colombia, Inzá"
         },
         {
           "event_id": "c6b78b612ad2b9d3",
@@ -428,14 +419,22 @@
           "headline": "FSB seizes drones with explosives assembled by recruited technician in St. Petersburg",
           "detail": "The FSB uncovered and arrested a recruited technician in St. Petersburg who was assembling unmanned aerial vehicles with explosives for attacks inside Russia, seizing two explosive-laden drones.",
           "location": "Russia, Saint Petersburg"
+        },
+        {
+          "event_id": "74e8c2a181517b01",
+          "severity": "HIGH",
+          "category": "Counter Terrorism Action",
+          "headline": "ISI-linked terror module busted in Muktsar, 4 arrested with heroin and explosives",
+          "detail": "Security forces in Muktsar uncovered an ISI-linked terror module, arresting four individuals and seizing over a kilogram of heroin along with 1.4 kilograms of explosives.",
+          "location": "India, Muktsar"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-15T18:02:55.303492+00:00",
+      "generated_at": "2026-12-16T05:57:09.715321+00:00",
       "candidate_events": 80,
-      "top_hash": "6d2bcbf5b12dda8b256233def829a4e2a5fcbb43d2ddd58373714c9cb9f46814",
+      "top_hash": "256c451bdecb648480c69fc67a17fbab91da7f01a02eb17c2023f2e4a9b85460",
       "top_event_count": 10,
       "reused": false
     },
@@ -713,10 +712,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 96,
-      "corroboration_hold_listed_outlet": 8,
-      "already_reviewed_articles": 2282,
-      "duplicate_input_articles": 9234
+      "corroboration_hold_same_minute_burst": 111,
+      "corroboration_hold_listed_outlet": 6,
+      "already_reviewed_articles": 2307,
+      "duplicate_input_articles": 9164
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -798,8 +797,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-15T18:03:05.819951+00:00",
-    "number_of_events": 11505,
+    "last_updated": "2026-12-16T05:57:15.799085+00:00",
+    "number_of_events": 11561,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -812,22 +811,22 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 19,
       "ai_for_every_event": true,
-      "cached_events": 11444,
-      "ai_processed_this_run": 61,
-      "ai_pending_at_start": 61,
-      "city": 4184,
-      "region": 3613,
-      "country_capital": 3143,
-      "unlocated": 565,
-      "mapped_total": 10940,
-      "high_confidence": 9913,
-      "medium_confidence": 1111,
-      "low_confidence": 481,
+      "cached_events": 11504,
+      "ai_processed_this_run": 57,
+      "ai_pending_at_start": 57,
+      "city": 4206,
+      "region": 3632,
+      "country_capital": 3154,
+      "unlocated": 569,
+      "mapped_total": 10992,
+      "high_confidence": 9958,
+      "medium_confidence": 1117,
+      "low_confidence": 486,
       "methods": {
-        "ai_country_capital": 3142,
-        "ai_region_coordinates": 3610,
-        "ai_city_geonames": 4054,
-        "unresolved_city_no_capital_fallback": 354,
+        "ai_region_coordinates": 3629,
+        "unresolved_city_no_capital_fallback": 358,
+        "ai_city_geonames": 4076,
+        "ai_country_capital": 3153,
         "ai_unlocated": 174,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 99,
