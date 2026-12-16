@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-15T18:02:31.302190+00:00",
+  "removed_at": "2026-12-16T11:57:24.810707+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -18508,6 +18508,336 @@
       "ai_relevance_score": 75,
       "ai_relevance_reason": "Reports a concrete enforcement/extradition action involving support for a militant group.",
       "related_articles": []
+    },
+    {
+      "id": "81b202d92e6130d6",
+      "incident_id": "inc-63168bdd001f5afc",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUm90VURSS3F2czlNSzhCX3BQZTkwT1JaUnVtcVVHUndMaEdLNFZSSzZBNzdTbTFQQ2xqZjVieWZ0a3dJRUNHOVphNVpCdVpLQUpZTTk4N29rOGlzNFdyUm1CdkFLLW5sTTRVSjlIdi1paEhfOUt0bndUSkJyVHp4LUQtNTFaOElJS0s5dENBV2JjeE1yT2pJdU5TNEFSQQ?oc=5",
+      "title": "Two Young Pastoralists Kill Senior Al-Shabaab Commander in Ruunirgood",
+      "summary": "Two young pastoralists killed a senior al-Shabaab commander in the town of Ruunirgood.",
+      "original_title": "Two Young Pastoralists Kill Senior Al-Shabaab Commander in Ruunirgood",
+      "original_language": "en",
+      "source": "Somali National News Agency",
+      "published": "2026-08-18T10:52:23+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Local civilians killed a senior Al-Shabaab commander in Somalia.",
+      "related_articles": []
+    },
+    {
+      "id": "e7e9b1719ad753b4",
+      "incident_id": "inc-11c138817262e296",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNDI2UkNJdmpBOWozR2ZjTWV4MjMyZ3F0X1FRTDQta0FrZUwxaDZRZnotTER2ZThJU1JVSmRfdzFBN0IyV212RE16UU9SdUVYMmtJS1F5a1dwSDNSdi1JZENOdFlDSTk4X0FvdkpqU1EtV0lRVUVJVjR2eGhkTVNuWDR5X0MtcWNXOGVydWEwRkdDSGgxQXhSWlNac2NLREZRbk9hY1ZZU0VYM002U2Q2YWg5UDYtbnNrWjJUWktn?oc=5",
+      "title": "Houthi militia members killed and injured in clashes southeast of Taiz",
+      "summary": "Several members of the Houthi militia were killed and injured during clashes southeast of Taiz.",
+      "original_title": "مقتل وإصابة عدد من عناصر مليشيات الحوثي الارهابية جنوب شرقي تعز",
+      "original_language": "ar",
+      "source": "www.sabanew.net",
+      "published": "2026-08-18T09:12:46+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "ATTACK",
+      "country": "Yemen",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Operational armed clashes resulting in casualties involving a designated non-state actor.",
+      "related_articles": []
+    },
+    {
+      "id": "ec93a010851f0702",
+      "incident_id": "inc-8a06460dfc820b7f",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVnA2WTVRYnVUWWlvaHE4UEo1ekltNUJHUWdmUHdpR2R0OE9ncXA5eElYXzR1RVJlNkdubmt1dk9qZGRDNFVhZlZBTC16M3U2QUMzMUdqTHYyb1M4UFhnV3VRV1ZLQlhzWkk1Skk5dVRmWGZ3SzA5YkdxZ05aczlyMVpuVkM2SHJvWExXLUg4S1ZnSU5TRkNqRWVSV1I3cjh3aVNrRlFGLVgzZktmRWJqRWkwRlVYbHB3bXdQczVqbTNLcXpyQXZDc2huQQ?oc=5",
+      "title": "Israel Foils ISIS-inspired Car Bomb Plot Targeting Popular Be'er Sheba Nightclub",
+      "summary": "Israeli security forces foiled an ISIS-inspired car bomb plot targeting a popular nightclub in Be'er Sheba.",
+      "original_title": "Israel Foils ISIS-inspired Car Bomb Plot Targeting Popular Be'er Sheba Nightclub",
+      "original_language": "en",
+      "source": "i24NEWS",
+      "published": "2026-08-18T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons",
+        "Arrests",
+        "Attacks",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "Israel",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Israeli security forces successfully foiled an ISIS-inspired car bomb plot against a nightclub.",
+      "related_articles": [
+        {
+          "title": "Bedouin youth arrested for planning terror attack at HaForum club",
+          "original_title": "צעיר בדואי תכנן פיגוע במועדון \"הפורום\"",
+          "original_language": "he",
+          "summary": "Security forces intercepted and arrested a young Bedouin man who was planning a terrorist attack at the HaForum nightclub.",
+          "published": "2026-08-18T07:00:00+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DM1NHREZUSkFQVHJxdGYtLWZCWVFRUDNrTm0zWTVBck5XM1Z1ZFlfNkFyNEsxaFNJc2xVclBGekIybEF1NGMyV3NDczRPalc4NkJNR28zLVdnS1c1S0Y4LWFB?oc=5"
+        },
+        {
+          "title": "Israeli man charged in ISIS-inspired nightclub plot",
+          "original_title": "Israeli charged with plotting Islamic State-inspired car bomb attack at nightclub",
+          "original_language": "en",
+          "summary": "An Israeli man has been charged with planning a car bomb attack at a nightclub, inspired by ISIS.",
+          "published": "2026-08-18T07:00:00+00:00",
+          "source": "Ynetnews",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3a1RMbnV4SXVwQlUzRVNNcUJfQW5GTFEwUDZwT0Y2cEZ5RE81MUtNZnJpNG1IN2xTTHdFYTdkNVk3OUp1MGdFaldBQlJaWDNvVjJFbEVn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "91293aed747f7f01",
+      "incident_id": "inc-f64afe3bf063e8ee",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcVdCSFdQZjUxcFlsb0NNU0UzR2xaTnpXS2pSMFhRT2h2MFFMaE5JVFFsanFpVFFkdnlpeFZBUEF0T2hqWkFtWUpYdXh2N2pqa0hjdk1rUTZSdnJCUUtGc2IzU1hMUHh6YmFXV1NsY1B6bXZYWms3dlhfMzFnTU1TUEN2NXpMVDQ?oc=5",
+      "title": "Claim of responsibility for attack on AI company published on left-wing extremist platform",
+      "summary": "Following an attack on an AI company, a responsibility claim was published on a left-wing extremist online platform.",
+      "original_title": "Anschlag auf KI-Firma: Bekennerschreiben auf linksextremer Plattform",
+      "original_language": "de",
+      "source": "buten un binnen",
+      "published": "2026-08-18T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Germany",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete extremist attack on a company facility accompanied by a digital claim of responsibility.",
+      "related_articles": []
+    },
+    {
+      "id": "804bf744b5b69d4b",
+      "incident_id": "inc-c0b55242993b784d",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMXY2UnZkUFNvMktLUW03cjZkbjZrNTIxRW83N2ZNR1RpTS1hRm5VMDg4MXJHNHhMYTZ1RlBKb1k3T0gtWWFNQ2w5b3FXYXVMeDhyMWtvcld3clJlMzBJVThHdHMzaGdUU3E1a250dkJ1ZkxNZTMtbkd5aW9mNktvTF9abVZXWUE1NlJIelVqanJGSHgtWUVwYVczZXpmaGxibW9XQ09BUDd4ZGNJMnZibnZoLUs3cmo0cUVmQ0xRaDlwM0dSc09LblhyWm9WQVcwT2h4QjRTQy1od9IB9AFBVV95cUxOckF0dFkwX3AtdU9hOXJmNG1YMTFpcXZ5Y2cxLWtsQzNWLXBYWDQ3OWpqeXQzNHdVYUtHOUp6QkpnelVkbjNqc1QwcldSeFhnR2xiQTZ3UDhZWThQNHRoYVA2QnlMMThCclZxTDZmMVNnOWItVlVEcW8ycEVqb1dEbENvVjlHVU50RV9wMUZpYjNEZXpraUt1WHFvX19PYzgwRkctdGRvZURyMFJiWENRSW1jX09Ca3daTVMtYlRwVE9xZHlYMEJnXzJQVWZmVlF6SENIX0h4N1lnWmZxR2V4SklJaWZQOWJBWUZVWFV5RE1HSTNS?oc=5",
+      "title": "Georgia detains US-wanted organizer of Islamic State financial network",
+      "summary": "Law enforcement in Georgia detained an individual wanted by the United States for organizing and managing an Islamic State financial network.",
+      "original_title": "Georgia detiene al organizador de una red financiera del Estado Islámico buscado por EEUU",
+      "original_language": "es",
+      "source": "Infobae",
+      "published": "2026-08-18T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Terrorist Financing"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ARREST",
+      "country": "Georgia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete arrest of a high-value terrorist financing suspect wanted internationally.",
+      "related_articles": []
+    },
+    {
+      "id": "30504c610ac13114",
+      "incident_id": "inc-2df5da75b2c22ac4",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT3lHcHFNMTFHMmxMYUhLaXItbW1NaVdnTVJrbTNQVXZ2clV2R1JjbmNWUFNSQUxjenpaQUZjN2lINTMyYUJyWF9lUHBtd3BrcEhrQTJtcTBsZS01cDBxQlRDYTMyTUV3VTRyMnRwU090cWhuQlBydU83RDI5VHRIeHFBY2l2d9IBgAFBVV95cUxPNkIwR2VUNGVNaUZybUJSdW94NWJ1QWEzanJ0b2VQZWJUS25vLWNiaWpiZ2FfVGF6MlN3c1VEaHVjY2JCY0trcENTc1U2Mld4RDc5bWx3ZTQtZ0RmdVk0TlpxZkc0S0tMSzdSWGpkRkZlN0s2SW5LWVlKTHF6UWJ6Sg?oc=5",
+      "title": "53 Terror Operations Conducted in Yalova",
+      "summary": "Turkish security forces carried out 53 counter-terrorism operations in Yalova.",
+      "original_title": "Yalova'da 53 Terör Operasyonu",
+      "original_language": "tr",
+      "source": "Son Dakika",
+      "published": "2026-08-18T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Turkey",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Turkish security forces conducted multiple counter-terrorism operations in Yalova.",
+      "related_articles": []
+    },
+    {
+      "id": "348016c69a309430",
+      "incident_id": "inc-61b7b86832065ecc",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rSGZWT01Td2ZxVzJaOFR6SEl2R3l0OUlYYlF1UlRzS0s0Q2pGM2o2UjJPTTZJd0xLc2JUWjM1WTRvOXlEbHBkMTlfc21PNS1WY0xNRjh2aVFzS2c?oc=5",
+      "title": "IDF eliminates terrorist who raided Be'eri and kidnapped an Israeli on Oct. 7",
+      "summary": "The IDF announced the elimination of a terrorist who participated in the October 7 raid on Kibbutz Be'eri and kidnapped an Israeli citizen.",
+      "original_title": "צה\"ל: חוסל מחבל שפשט על בארי ב-7 באוקטובר וחטף ישראלי",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-18T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Israel",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "The IDF eliminated a terrorist involved in the October 7 attacks.",
+      "related_articles": [
+        {
+          "title": "שתי תקיפות בחצי שעה: צה\"ל חיסל מחבל מטבח ה-7 באוקטובר ופגע בצמרת",
+          "original_title": "שתי תקיפות בחצי שעה: צה\"ל חיסל מחבל מטבח ה-7 באוקטובר ופגע בצמרת",
+          "original_language": "he",
+          "summary": "שתי תקיפות בחצי שעה: צה\"ל חיסל מחבל מטבח ה-7 באוקטובר ופגע בצמרת Mako",
+          "published": "2026-08-19T07:00:00+00:00",
+          "source": "Mako",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSUZOODBxdHZ0LXpsVFNCc2h1QWJuVjNQRE1BUnZnM2gwbFZENF9LMHdyU3hKSHg2N3RGYTNlUTZDQ1BPbFVzMUtjVkRsSWx3bkFmUUtIS3dISEkzYURNTTNPUUFRa3V1OTFERFUxSExwOU1hU1I4ZVk5aXdNYks4Tg?oc=5"
+        },
+        {
+          "title": "IDF: Terrorist who held numerous hostages and participated in release 'ceremonies' eliminated",
+          "original_title": "צה\"ל: חוסל מחבל שהחזיק בחטופים רבים בשבי והשתתף ב\"טקסי\" שחרור",
+          "original_language": "he",
+          "summary": "The IDF announced the elimination of a terrorist involved in holding hostages and participating in hostage release events.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KVE1yd3dvcEpRbmRjSEFIUVNVNDhDMWpLNDRMajY4VzdFVTB0WnN6R21Bel9OMUtfZnFkQkxZX053a2Jyd1dsSHVGejllZ01aZmNzNjd4SVVCOHZM?oc=5"
+        },
+        {
+          "title": "IDF: Hamas Terrorist Armed with Knife Captured Near Gaza Yellow Line",
+          "original_title": "צה\"ל: מחבל חמאס נתפס סמוך לקו הצהוב בעזה חמוש בסכין - ונלקח לתחקור בישראל",
+          "original_language": "he",
+          "summary": "An armed Hamas terrorist was captured near the Yellow Line in Gaza by the IDF and taken for questioning in Israel.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wbFkxTlYzQTdOelhhMHNSTzZMU3NWTi1LV3B6SVJnV1ItYUtHc0xPTFY1b0R4OEJ5TnE1bHNlUnFmcDIxQXYxYmxqM3JBMkx0c0NSc1B0Y2I2dw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "50d89a005b0240b6",
+      "incident_id": "inc-ea437bfede48b60f",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzN3LWxvb1lRQ3pFSUZNQ2U3TkZCVFhGSWp3cjhjel9NdTBoX09SX1YtMU1oeFM0NUdLSHRSRkVyakd5VjloU05MN2pyb19MQXRnUk51TnVHYzNtUzVUOVZJTmdaNm9ZM2RNSVl5Zlo2WG95ODJBeUhBaDdIQldIekh1Yw?oc=5",
+      "title": "ReCAAP ISC Reports One Incident of Armed Robbery Between August 11-17",
+      "summary": "ReCAAP ISC reported one incident of armed robbery against ships between August 11 and 17.",
+      "original_title": "ReCAAP ISC: One incident of armed robbery 11-17 August",
+      "original_language": "en",
+      "source": "safety4sea",
+      "published": "2026-08-18T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "country": "Singapore",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a confirmed maritime armed robbery incident against a vessel.",
+      "related_articles": []
+    },
+    {
+      "id": "350d731f1ef3f2b9",
+      "incident_id": "inc-4aebdd745168e317",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNVFaY0xRbDgzTzB0dXZBMnF1anJLa1RxZkw2WFFBUlZXN09XalNUVmpOd0hvS0JWajZnVGt4b0lMb0J1cmdpaGdDNy11cld4aE8tcEZwc2t2M0o0NzNqYVdNSUVfa0FEOWdlNEtuYzA3OHkwNFJkUm9hdHdaUmdQNXhRRGYxMzNGZVE?oc=5",
+      "title": "Unmanned Cargo Ship Destroyed Off Yemen",
+      "summary": "An unmanned cargo ship was attacked and destroyed off the coast of Yemen.",
+      "original_title": "Unmanned cargo ship destroyed off Yemen",
+      "original_language": "en",
+      "source": "Seatrade Maritime News",
+      "published": "2026-08-18T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "PIRACY",
+      "country": "Yemen",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a militant attack on commercial shipping in the Red Sea / Gulf of Aden corridor.",
+      "related_articles": []
+    },
+    {
+      "id": "a622d856d38a4242",
+      "incident_id": "inc-2452a159aaf40448",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcno4ZVVzS3JudGRBZjhzUlVFOVByV0IxbG1ENzQ1RFpLUWxxOV9OdXRmbThlejB2QVVabGM3Z0xpckJ4TUdiSWlxVkIzUTZYR0xFZDRTN3A2V2czcjRhZHRMU0JDQ1ZFYzZ2VkxlWmF0OWxQTUowVWJRTGVnSXc3VFNUVF9ZNjhYcmFOUm5DcHd2STlrc0VFd2hsVHdVNmRyYWc?oc=5",
+      "title": "ISIS-Sahel cadre killed in clashes with JNIM",
+      "summary": "A senior leader of the Islamic State in the Greater Sahara (ISGS) was killed in Burkina Faso during infighting with JNIM forces.",
+      "original_title": "Burkina Faso : un cadre de l’État islamique au Sahel tué dans des affrontements avec le JNIM",
+      "original_language": "fr",
+      "source": "https://malijet.com/",
+      "published": "2026-08-18T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISGS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Burkina Faso",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete report of combat between militant groups resulting in a leader's death.",
+      "related_articles": []
+    },
+    {
+      "id": "36762f80b105bd18",
+      "incident_id": "inc-be65eb08396f96d3",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOUVmTTVRLVVCbmxseFJfanQwWUhUWFZzZXJOYXk5RUdfblZSS1UzWlQtdlE4Z1dsY0l0akI5Vlh2M3kwYXAxQllnMGpMWmtoTXA1bFhxSnQwa29hU2VxVzk2SUM0UTItYWMxQjJnZ0JhNjhsZTJkSVVydS1sRDVnb2M5RS1ueU1fSUdqa2ItbEQ2SUxEY2FBRXNCOF9HX2pWNGFaUmV0bEh4blE0dVE1aV81dzJmSnVEZ2JsTFk3Smc0ekk?oc=5",
+      "title": "Joint Maritime Information Center Advisory Note Update",
+      "summary": "Maritime security advisory update regarding threats to vessels in the Red Sea and Gulf of Aden corridor.",
+      "original_title": "Joint Maritime Information Center Update 086 to JMIC Advisory Note: 01 March – 18 August 2026",
+      "original_language": "en",
+      "source": "UKMTO",
+      "published": "2026-08-18T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "OTHER_CT",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Operational maritime security advisory update.",
+      "related_articles": [
+        {
+          "title": "Joint Maritime Information Center Update 087 to JMIC Advisory Note: 01 March – 20 August 2026",
+          "original_title": "Joint Maritime Information Center Update 087 to JMIC Advisory Note: 01 March – 20 August 2026",
+          "original_language": "en",
+          "summary": "Joint Maritime Information Center Update 087 to JMIC Advisory Note: 01 March – 20 August 2026 UKMTO",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORU5pVXZzZUNpa3BwZTVYV0xSVjA5Umc0NXZ1SVYzNHEtT01VNGhGTTdPWTg0MmQxYU9ORFNycjVhY2E3WktXZUVyVzEtR1JVLU5JUlZHLVVhTVdCdDVyYzJURktkOTBncVdWOG5mdk1EYXdWNzZ6V2hNVVNYMTFBYVUzbXRaSzFzRlNDLWR6ZmdlQQ?oc=5"
+        },
+        {
+          "title": "Joint Maritime Information Center Update 092 to JMIC Advisory Note: 01 March – 01 September 2026",
+          "original_title": "Joint Maritime Information Center Update 092 to JMIC Advisory Note: 01 March – 01 September 2026",
+          "original_language": "en",
+          "summary": "Joint Maritime Information Center Update 092 to JMIC Advisory Note: 01 March – 01 September 2026 UKMTO",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOakNvbjVuekczRy1iSmRjSldQSk9IbGhXSTYzWVJLcnR4THZJZk5LTFFROWxVWFpxaUQ5bnpXYkdZYnRuNElNVlVyaHl6UnNmNUszdUY2T2d6QWV3NUQ3cldlRXNZT3hncFRIOElTbTNiR0tvZVk1QWNra0ZNSlFyYXo3a2JDVDZEMjA2RU9FR0xBY2VGUXJKR1poU0VMRk5Obk54cGdBdWRSLTM0aFlHNjd6TGlNYzBScmVyNUNUQUUyaGFLa2Y4?oc=5"
+        },
+        {
+          "title": "Joint Maritime Information Center Update 095 to JMIC Advisory Note: 01 March – 10 September 2026",
+          "original_title": "Joint Maritime Information Center Update 095 to JMIC Advisory Note: 01 March – 10 September 2026",
+          "original_language": "en",
+          "summary": "Joint Maritime Information Center Update 095 to JMIC Advisory Note: 01 March – 10 September 2026 UKMTO",
+          "published": "2026-09-08T07:00:00+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSlU1SDNqVmZEUjFJVzFYMlhBanlPNXhZVGNVeDJybGxYaTdCUl9BeGVPU0lWSWJtanZiTUctQW0zVXBMNTlXUkkwX0NoVG8wQWttek9hM0JkdGlLVUg4azE4WjBjU0RkNWhWbnN2Z1F2TW9RQzl2Qkp4eUlxTXB5LWV6YWxQdF9uODRudzJ5LS0yWlVmTDJkN3VrVkwxRVNidTNVMWRTdFJnOThhRTdxR2o3Y2tHR19hWHlNZWp5R2FVT0NlN3JB?oc=5"
+        },
+        {
+          "title": "Joint Maritime Information Center Update 097 to JMIC Advisory Note: 01 March – 17 September 2026",
+          "original_title": "Joint Maritime Information Center Update 097 to JMIC Advisory Note: 01 March – 17 September 2026",
+          "original_language": "en",
+          "summary": "Joint Maritime Information Center Update 097 to JMIC Advisory Note: 01 March – 17 September 2026 UKMTO",
+          "published": "2026-09-15T07:00:00+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObzNxV1dmMTE1c0JfbWNhd1lqUmh2WFV5bXRBS2kyT2xoRmdaNDctUUl4dVcxOERSRzVyMnF4bE5KX2lZcGtsZFBLWFF2ajhSeXVnMlhySXlSSUFmdnhPQURjYjhUblc1VFY3bDlEMEJ6ck5oVi05VkRWODl0VzJxT0ZSczh4MUJneE00ZkpuUDVmdTdjMWlqeFVPZVVRcERjbmtsVmRRelVRWFVhbXpING9GbEk5MHdka3pPVzNFelRuQlNzVTJz?oc=5"
+        },
+        {
+          "title": "Joint Maritime Information Center Update 098 to JMIC Advisory Note: 01 March – 20 September 2026",
+          "original_title": "Joint Maritime Information Center Update 098 to JMIC Advisory Note: 01 March – 20 September 2026",
+          "original_language": "en",
+          "summary": "Joint Maritime Information Center Update 098 to JMIC Advisory Note: 01 March – 20 September 2026 UKMTO",
+          "published": "2026-09-18T07:00:00+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNFVPQ2xuNlFGLWprZ1RHbDhOM25uQWRjYzRfS3hURkxhZVh4TXhwWnZOcE1yLVAtYTNDNnF3REtVRlFkQ2pJd0RIejEzcVdnZTVNN3hJSXZPUTJQRnR5Q2NKYkFicVNFa2haOWhWX09YakliYnZDNnFUcE5CX2hjam1IaGtocDREY0k0VDl5c3RwcGZ3dkZ2MkIxQVVSc0V1SjM2ZVJIME5pb0EybHVuRXJkeWRHTW5vZnN3Z0dfaEF5QzNPMFVn?oc=5"
+        }
+      ]
     }
   ]
 }
