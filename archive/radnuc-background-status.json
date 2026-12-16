@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T15:28:35.374256+00:00",
+ "updated_at": "2026-12-16T09:28:37.008820+00:00",
  "archive_only": true,
  "category": "Radiological/Nuclear",
  "topic_ids": [
@@ -42,19 +42,19 @@
  "counts": {
   "searched": 50,
   "source_errors": 0,
-  "reviewed": 142,
-  "accepted": 45,
-  "rejected": 97,
+  "reviewed": 137,
+  "accepted": 43,
+  "rejected": 94,
   "requests": 20,
-  "recent_reviewed": 142,
+  "recent_reviewed": 137,
   "backlog_reviewed": 0,
   "undated_reviewed": 0,
   "source_capped_queries": 4,
-  "stale_pending_dropped": 31
+  "stale_pending_dropped": 44
  },
- "pending_reviews": 438,
- "recent_pending": 130,
- "backlog_pending": 308,
+ "pending_reviews": 454,
+ "recent_pending": 174,
+ "backlog_pending": 280,
  "undated_pending": 0,
  "source_discovery": {
   "planned_queries": 50,
@@ -79,7 +79,7 @@
  "review_batch_size": 8,
  "review_attempts": 20,
  "review_validation_errors": {
-  "Background review is incomplete": 10
+  "Background review is incomplete": 11
  },
  "map_events_written": 0,
  "destination": "background archive; D1 sync is separate"
