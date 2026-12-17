@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-17T11:56:30.255098+00:00",
+  "removed_at": "2026-12-17T18:02:13.306005+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -19167,6 +19167,27 @@
       "country": "Nigeria",
       "ai_relevance_score": 70,
       "ai_relevance_reason": "Concrete security-related operational news regarding ISWAP.",
+      "related_articles": []
+    },
+    {
+      "id": "a8bcce53805d830a",
+      "incident_id": "inc-29a2e9bd9353ed1b",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM0RRR0pDTkJPR3B1U2pzNGZPNnJUOFUyMXRDVnRRcmItdzFGb2xCQ3d2alhBcDFPNzNGSFo4c1JjSDZSZ1ZfVVlXb2NwR3h2YnhsZTJtMVNLRGFiemVNblFaWUgtRWRtZGZtUG5FQjV5YW12YU1yVVluRGNZWkdpUDcwRkNLSzc3cG5xUkVaUUZ6NG55a05jMHliQW5mZzBkS2hjLXJYbFEzSUkwTXfSAbMBQVVfeXFMTXhRTlpaR2MzWFZTV2JqalNzT3JHTEJ0dXV5VENkaUp4ZmpEaDJ0MVRKQlJ6UnYxa2N0MzRubGo2M29id2ZTQ1UtcGVhYWlxcndEVkpydnNrOWMtb0kzLWNOS1pxcVlrQXVWaUItZWVDRDh1bldZOE9oWWF1ZGpQSWpVLTdQU0FweDhNTHdQcVQxd3F3RTZQdDJMaTFXVjJqdnBkUUhrMUdpdksyVXhhTVR1TGM?oc=5",
+      "title": "German Laboratory Analyses on Pietracatella Ricin Poisoning",
+      "summary": "German laboratory analyses have provided findings regarding the ricin poisoning incident in Pietracatella.",
+      "original_title": "Analyses allemandes sur l’empoisonnement à la ricine à Pietracatella",
+      "original_language": "fr",
+      "source": "ilmattino.it",
+      "published": "2026-08-19T15:56:24+00:00",
+      "category": "Biological Terrorism",
+      "categories": [
+        "Biological Terrorism"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CBRN",
+      "country": "Italy",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete laboratory forensic update on an active biological/toxic agent investigation.",
       "related_articles": []
     }
   ]
