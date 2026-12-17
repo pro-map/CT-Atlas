@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-17T05:58:18.070600+00:00",
+  "removed_at": "2026-12-17T11:56:30.255098+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -18870,6 +18870,304 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWlc4aV9PVmxsMGVOeVlZVV9vcnFhNXhoTU1uVlkwMnFKU3FQZzJxbEZoZ0t6NGd4M3g1VTBqcVlfZkZrM09Rb3F1eHlvMzE3U0N6RWRodTd3bkI0T19tMVJERE9Pek5fSURCM1lLdVBJb0ZlVXJUajN6TnRhTnBRblpfdG9QekE0Vm5uclYyX2VnVnoySGxPMWMybU93bUtLS0E?oc=5"
         }
       ]
+    },
+    {
+      "id": "08e9631e3765fd15",
+      "incident_id": "inc-94cbf1578c962f0c",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53dkkwMmJNQVhhYk9kLWNONEc4NkYtaWZybGN6cTBUUVlmQko5c1ZKcnl3RUdvSW9LX0g4b0U4Z3NCOUJvSDloY0w5SnBqZjV0YnJXUQ?oc=5",
+      "title": "Two arrested in Tayibe for possession of stolen IDF explosives",
+      "summary": "Two brothers were arrested in Tayibe following the seizure of explosives stolen from the Israeli military.",
+      "original_title": "الطيبة: اعتقال شقيقين بعد ضبط مواد متفجرة وقوالب متفجرات مسروقة من الجيش الإسرائيلي",
+      "original_language": "ar",
+      "source": "كل العرب",
+      "published": "2026-08-19T07:53:06+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Israel",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Operational seizure of military-grade explosives with potential security risk.",
+      "related_articles": []
+    },
+    {
+      "id": "1b262880a00f292f",
+      "incident_id": "inc-4573d15c41118d2f",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcFI2Q2dFdjhvODJSLUhZdERQSTlCU0x0YzBPZmY2VGJlTGQ0N3gzZmRsS2U1STNYeVBib3F5UFpINndISWo3S0lpNlZsNWo3Mzc0TEozSVZYSENMbVRXcUJVb0w1bTNjUEpEMHdSU3hXd0NENHFXNHJWRDUzZTZtMEtLWEhYelVvRjZycmNoME53MC1yRlRVSzJfdll0SDBvcUtuOFQzX3A0cGpGUU9NTg?oc=5",
+      "title": "Local Defence Forces Neutralise Two Senior Al-Shabaab Commanders in Middle Shabelle",
+      "summary": "Local defense forces neutralized two senior Al-Shabaab commanders during an operation in the Middle Shabelle region.",
+      "original_title": "Local Defence Forces Neutralise Two Senior Al-Shabaab Commanders in Middle Shabelle",
+      "original_language": "en",
+      "source": "Somali National News Agency",
+      "published": "2026-08-19T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "region": "Middle Shabelle",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Local defense forces conducted an operation neutralizing two senior Al-Shabaab commanders.",
+      "related_articles": [
+        {
+          "title": "Two Al-Shabaab commanders killed in Middle Shabelle",
+          "original_title": "Two Al-Shabaab Commanders Killed In Middle Shabelle Operations",
+          "original_language": "en",
+          "summary": "Security forces killed two Al-Shabaab commanders during a military operation in the Middle Shabelle region of Somalia.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTWRLTm81Uzkzc3J0N1NuWWd6Tjk0c3Zsdy05OFYtUld6akRrc1lreTczOHpGUUs3SUZsQUFwdVRTOHN0cXVlMjJxT0Q1UUNKOW5MaVowLVlsRkp3S0JGVHFXLTRTdGkxWVRlNFgzZGxNeks5WmxCd3lvUEJzQ1piZlVEMGw2V3NhV2lHaGpXdDg?oc=5"
+        },
+        {
+          "title": "SNA Conducts Planned Operation in Bay Region Targeting Al-Shabaab Hideouts",
+          "original_title": "SNA Conducts Planned Operation in Bay Region Targeting Al-Shabaab Hideouts",
+          "original_language": "en",
+          "summary": "The Somali National Army executed a planned military operation in the Bay region targeting Al-Shabaab hideouts.",
+          "published": "2026-08-23T07:46:55+00:00",
+          "source": "Somali National News Agency",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUtTNENhODFUdDh3OGZQU1lsTFB5QTNXRkRfWkJpTzdlampDZEt6d0pPeU5lOHpmb1NQUWFtSmtjT1RGbW05bGs0akZZOGt6WnpvWkd0NkktTkh1STJ2bVlZZFhfM1NvOVh6cXJ1Ul9NcnBWVXZIUUUwVi1xSjVkTUZlZ2NiMmhQQnJjLWE4YUU0X2NtY3ZwRWtsWjNCVGpQS3dBNw?oc=5"
+        },
+        {
+          "title": "Al-Shabaab fighter surrenders to Somali forces",
+          "original_title": "Al-Shabaab Fighter Surrenders to Somali Forces in Bay Region Operation",
+          "original_language": "en",
+          "summary": "A long-standing Al-Shabaab member surrendered to Somali security forces during an operation in the Bay region.",
+          "published": "2026-08-23T07:46:55+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3dPWmFNVDVkcUZGQmgzaFNGcHBNTDNNaW5LaUVUQmNmNmZCaXc5YWtkUG83VkNxeGlMN0c4Z3RkdS0wa1hqT0ZEX1lMRElMcDVVNFpHQ3ZKWUh2Sk5TaVhFMWJxYjhpUDVlSmlwbEZyeERNUXNaZzlUVi1OemVlRUxLM0ZYWk9pR3FOem51MWI0XzZLaDE2STRKTQ?oc=5"
+        },
+        {
+          "title": "Al-Shabaab Fighter Surrenders to Somali Forces After 11 Years",
+          "original_title": "Al-Shabaab Fighter Surrenders to Somali Forces After 11 Years",
+          "original_language": "en",
+          "summary": "Al-Shabaab Fighter Surrenders to Somali Forces After 11 Years Goobjoog English",
+          "published": "2026-08-29T09:04:56+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmJadUl5N0RzeXRzMVdueG43N1RLQkZfdFVJSTg1djl0eDVwUVdfQ1p6SmRrUXhaaUdUX3NhOXhLaE1BQWVnYlQtZWc2UUx6UHBqanFxVzZRT0tSTTl2cGgzTlpRZG95c2VKVnVFR3dNcGJRRmQyU3hxRlJZMDJBMG5Yc2NLcDBrVnVEWmJlcw?oc=5"
+        },
+        {
+          "title": "Somali Forces Target Al-Shabaab Hideouts in Bay, Militant Surrenders",
+          "original_title": "Somali Forces Target Al-Shabaab Hideouts in Bay, Militant Surrenders",
+          "original_language": "en",
+          "summary": "Somali forces targeted Al-Shabaab hideouts in the Bay region, resulting in a militant surrender.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "Shabelle Media Network",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdXA3bEdEUUFWRExPcF8zYlNadktSVXJKODhJZjZKUVJrcHNUOVM4Tm5NV3A5QUFBMy1SUnZKbHFfWFdiRTUyZkhWSUg4bFFmVHpWTzBoUGFJcUhOTkhhY190cEVlZEF5RkJ4MVFkSFNkb01rTk5ZMzRuLWFpZlZ2cmxPRm03ajNGejNsSi1ySmE4LVo5eWUzY2pn?oc=5"
+        },
+        {
+          "title": "NISA Carries Out Planned Operation Against Al-Shabaab in Middle Shabelle",
+          "original_title": "NISA Carries Out Planned Operation Against Al-Shabaab in Middle Shabelle",
+          "original_language": "en",
+          "summary": "Somalia's National Intelligence and Security Agency (NISA) carried out a planned counter-terrorism operation against Al-Shabaab in the Middle Shabelle region.",
+          "published": "2026-08-19T07:00:00+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMFItODk3RHlDV1RNckFXMVBHQktvbm5FUmFpUE0xVnZSN21BeXQyZWtvQVBVeTRmaFdCZWdDVkc2T1gtbnVKMkFYMmJPR19FM3BfNEpmZE1vbXM5VkZyb2psaWRDdFBhWTZZZ1FZRHQ4QlZoekt2VUhCSHptU0hsNm01NFZvY1VvRzVQWHFNYUQwUUVnQWNhVGxETEJ3UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1ca32fea354f892f",
+      "incident_id": "inc-b5d93855aeabf70e",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEFBeWxoUGl6UDlld2pTWk8tc0tRM185NlV0Vk5rQkI4cWQyMG05YWx5QmEtYV9GM1pwOWpMQTJWNkV4SEZhVkhJOXc3TkZ0N2VnM3VTZGJaZFNmVlF5WmNNeklMYmRsSHozRFRxMXNNakFvLUo4MTdBNUpOTmhyZkpkSnJuZUtPNEpORkphenNsNGlKdlJwd0JTVHRWcVRZRFBjd3Z1R2I1enM?oc=5",
+      "title": "New arrest following the Nord Stream pipeline bombing",
+      "summary": "Authorities reported a new arrest in Croatia in connection with the investigation into the Nord Stream pipeline sabotage.",
+      "original_title": "Interview - Neue Festnahme nach Nordstream-Anschlag",
+      "original_language": "de",
+      "source": "Inforadio",
+      "published": "2026-08-19T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Concrete follow-up arrest in a major sabotage investigation.",
+      "related_articles": [
+        {
+          "title": "In Croatia: Second arrest following the Nord Stream attack",
+          "original_title": "In Kroatien: Zweite Festnahme nach Nord-Stream-Anschlag",
+          "original_language": "de",
+          "summary": "Croatian authorities made a second arrest related to the Nord Stream pipeline sabotage investigation.",
+          "published": "2026-08-19T07:00:00+00:00",
+          "source": "ZDFheute",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdk1hNjlkMTA2b09DcU9sSUlCcXpManI1cXhHRFJRM0x4ZmJtb3RwcUVpV3EyUkM5eUJZeXpHV3VoTWpVek1VdDdqN2oxT3R6RXNfZWgzSW8yY3d6YjJBZ1luWmdwdVV6SEFPUmZrbjlWYWNHUGtuR0RSUXlGNkswM2xJZDMwWERLb2owZDdTRGVUSEV5TEpmbU4yVkxPRXdPRVh0clJXOA?oc=5"
+        },
+        {
+          "title": "Second arrest in the case of the Nord Stream attack",
+          "original_title": "Zweite Festnahme im Fall des Nord-Stream-Anschlags",
+          "original_language": "de",
+          "summary": "German and international authorities confirmed a second arrest in the ongoing investigation into the Nord Stream pipeline attack.",
+          "published": "2026-08-19T09:29:43+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0VjZWVmZEYi1aOWZTSXhFVVpBRmpwTGEzYkhVVHRUa2hBR2dpUENZUUNHNzcxZlR1Ri0zajFaRk5fNnRZZEw3RWdnUVRtMk9oRmpiVy01eGY5ZnJvS3lTbDZod1ZzdHhyb281blJ3?oc=5"
+        },
+        {
+          "title": "Second arrest made in connection with 2022 Nord Stream pipeline attack",
+          "original_title": "Zweite Festnahme Nordstream-Anschlag im Jahr 2022",
+          "original_language": "de",
+          "summary": "German authorities report a second arrest in connection with the 2022 Nord Stream pipeline sabotage.",
+          "published": "2026-08-21T09:44:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Vd3ZKNDRQSUp3TU5qc1ctMWZVRjlGdkFpd3M4czVXMXFkY3FxX2lwUURYdWo1MlhSTTdESWI3bGRyM0NXOGlfR0FWd0szUHdkbkg0dzlqTHdaYU4xQkNBMUFSc214cjRQa19FUGpB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "84edfae5ee2f2f2c",
+      "incident_id": "inc-a46ec858e73b44c0",
+      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPNTkxY05HSmdONUlaVWlaeGhuNFVsWVVubjNZbnQ0a2d5ZHh2Nm84eWl0NjQ0SFpaSlROUzZON0l3RldnX1FIeGY4VFNnVWRqUURDcVc5MV9HQ29ISVhVd0FGWmFQSjhweVVJVWVIaXhBLWpiOGx6YmZmb1RkeEpMb0VLWkRkQjNfTFVBY3BLVUFnY0RELWVvR1A5eWFTNl9RYkFDVGxxSFVxMkFyczVCMlVNRHVjZkV0ZlVHb1kwd0xmOHNoRkZRMWFmZFU4VlJKZzZPY1U1NjMtMFFLbzRUdGdXdC1PbUJWSlhFQkY0ZmhyRVdxN3VBaEIzcEtVN0pwYWd4NURMaWFwYjcwOHZSaTRnamN4UXVjNkFoZEdFVkNZdG5TZEVVMDRGbWRVS0RhM2NJXzJodTNIc2kxYkFTVm55U0NVNVlQUlhNN0llQzhoWE96ZTBqdXVTRTdFVzJ2ZnZvNEx0N25hLV9MUU5fVEN4eklubVZibURJWmlPNDBGQkFSdnRiQWsyOEdpOHJ1QjU5dlJKdzZMR2pvR1d5RkJPNnprZ2lTT1ZZd2pUekpLUdIBtwNBVV95cUxNZjV5YVZaaTd0VTZoOHZFRTFqc2NGSkw4QTZtZXZ3LUJMd01kMHppVHZmZ3NEMl9rX0pWSFJ5VFliSDdtZlFYTFN6N0JUWjdnRy1pUnpaV190NUhpWERrdWpPcml2dUw4WDNMa0lBc3hDRlBIUmdfSVhEZWR1dEFBZXJnQjRvNUVWYkxwcm1aVmVjMnJ3MzZZZlpfS3pCLUtWcTJvZTNBblVsZGZ5Z0FrSlNUOTJoU1hGbWVUN2pFemFkZ3RYc3NjNlpwc0RoYXpOYXRPMmRscGxIdjNPVnhiRWdfTXNtNUxlMHNaMXh2QUtkMHI0SjBxaFFmMjJCSENNSlI5OFBOWlpZNmJGWXN4R0hOemYxMVVkXzZiUWdPWkNhOUw3NWFBYjhjaHpXSGtEbXZ0MnBJTUlLYWdsTTJpa2NhbWtmYmt1TzdPUFVJaWIxLVN5djNqV3lpQnlyUVQ2bkcwcG9YZWV2SGdlekplQnphTkpNLS1tZjQ2WkMyLWJYc3NBRGZxSVBKX3JSbE9uUlU1Y0JaWmlCSTNibmJFZmtZV0RCbW82MXd6M1NOdjg2RVFHX2ZZ?oc=5",
+      "title": "Deliberate bombing stops Syrian gas pipeline and affects power generation",
+      "summary": "A deliberate explosion halted operations on a Syrian gas pipeline, negatively impacting national power generation.",
+      "original_title": "تفجير متعمد يوقف خط غاز سوري ويؤثر على توليد الكهرباء",
+      "original_language": "ar",
+      "source": "سكاي نيوز عربية",
+      "published": "2026-08-19T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Syria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete sabotage attack on critical infrastructure.",
+      "related_articles": []
+    },
+    {
+      "id": "dc1f9da3d7c093fb",
+      "incident_id": "inc-e88a83b070550246",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkRwcWZ3MDBWQ2xrLVlfQkt3aHNOQlZpWTVYT2NnbnpXN2J5M0RadmticlJUWVNhNGpLYUxMZFhlOWlLQ0NvTFRQMmIxc3prYTVrZXZheFBFV0oxNE03NVVoN1UtRHRpeVpTN01NQUF6OVgwMUtKS3VtOHhFbHFIWW1UeUVOQ0ltaWI2WkpydmtMdTZWVy1QcmlFQkJReU5sLWFkYzJ1aFplZUJKOThic0FQY1dwb3hWbGpXRXFSaW9XeTY2SFJqVmRpM1dzdGpLU054bm5MdEluRmV4Yno3TkF2QVdzeTBpV05KZlpmQnltOE1haEV4ZGtJb2NZV3VVbHc?oc=5",
+      "title": "Police trace swatting hoax after emails threaten terrorist attack in Étampes",
+      "summary": "Police in Étampes investigated threatening emails warning of a terrorist attack, which were determined to be a swatting hoax.",
+      "original_title": "À Étampes, deux courriels menacent d’une attaque terroriste : la police sur la trace d’un swatting",
+      "original_language": "fr",
+      "source": "Le Parisien",
+      "published": "2026-08-19T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "France",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Police investigation into terror threats, found to be a hoax.",
+      "related_articles": []
+    },
+    {
+      "id": "55a27bc5f00ae60c",
+      "incident_id": "inc-bf0fd4947bf1d0e1",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORTVjNEg2Q3FxeUs5QjVfRDZjOUhLdWM0ZjllRnRwVENqOGw1WHBOYzI0djU2dmplN0xnejlELWRJMzZUMjBuX2VSQkdtVGlfbFZ5Z3BZajVLVnNuUk9ZTUlWcjZibnNNaFF4dF9CVWRTQjI5dnlWTXVaMEd4OUNSVE1SU3V3YkJn0gGOAUFVX3lxTE5rY0JOQnA3Rmt2X0I3dk9LeEVKWHVta0ZUVGhOUGpnOGptU3NMbjRUWEdUT1ZYUWlMS0VMMU9hV3o5Yk5Mb29iSXBFLUl5aFFsaU43ZC11Wkp6M3NFcllUTDVvekZtTy1FdFk0ZGJaeFpwbTgxYzhOaGNkMjVJQmF1X1NDVWV3cUd1TDVqaVE?oc=5",
+      "title": "Syria confirms it has nuclear material",
+      "summary": "Syrian authorities confirm possession of nuclear material; context unclear.",
+      "original_title": "Siria confirma que tiene material nuclear",
+      "original_language": "es",
+      "source": "Enlace Judío",
+      "published": "2026-08-19T07:00:00+00:00",
+      "category": "Radiological/Nuclear",
+      "categories": [
+        "Radiological/Nuclear"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CBRN",
+      "country": "Syria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Report of potential nuclear material; requires inclusion as a sensitive security update.",
+      "related_articles": []
+    },
+    {
+      "id": "bdc131f88032cd00",
+      "incident_id": "inc-660dd1552f14158a",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlJIbzNzV2Rnc013cUxJaHFOdFRfdkZGMVpBdjVzTF9YV0JMdkQ4OU9pb2haZlVGdzZ2Z3VsZWVYbV9ZQ2VvUy1pTWN3UndSVEd1Y3FQNFVJYUV3MXB0Y0daNDltT3VCX0Ntb3ZCQXNBSEpiYWN5akRtM21YR29hTll4WlNwMERSZlpHVmdNZ1RsYURQWGcwWUZGendpQXJBU2pScFhUNHBUVFlXUl9N0gG0AUFVX3lxTE12dmlKdDdFZktER09jU1J5TEZHbTNTenJVSkEzWkhKNmluTElONE9ITTlVejZTdFhiS2hiOWx1bW53UlhSMXVVLTZEdV9rWVlXM0ZPTUtZZ2dfT1k1ZnZQR3hkbnkwXzV1b3RaYlFkT0ZPOTdXd1dPV1lsSWx3d3FYSnBoYi1EaUtVSkY3d1RXM3pEREVwZDBReXQtMnJGUWFoN1VRaGFfc2Q3RHpmOVgxZE9Xcg?oc=5",
+      "title": "Plot to poison defense executive reported",
+      "summary": "A German Bundestag MP reports a foiled plot to poison a defense company executive using a Novichok-class agent.",
+      "original_title": "Bundestag MP: Plot to poison German defense company executive with Novichok",
+      "original_language": "en",
+      "source": "LIGA.net",
+      "published": "2026-08-19T07:00:00+00:00",
+      "category": "Chemicals and Explosives",
+      "categories": [
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "Germany",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete, disclosed terrorist/criminal plot involving a toxic agent.",
+      "related_articles": []
+    },
+    {
+      "id": "3c6ad7f8ee6deda8",
+      "incident_id": "inc-fa089acef1dc439f",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWRMTGtSMkNrMXg5VndnUzdfSjg3eDZHYTQwZ0d3cG5XS1Z5VEFJZHVaUWk0R1lGWkVxYW1vNVMyMl9tQWlUUGlxMVZhRkNGRjVMTVNQZ1VEYlFNa1ZUZmMySnhacU1GWENZa3ZJcnBZLTdFbXJDVTJmVWxZS2Q5Q2NRdHhKZ2czNFNOZ0xYQXVLdnNXbFB0Uk9XU0NjVkRlRGdYczdhNWxNeUU3VkVuc1hEV1l5S1EzWHBuSEFuNElYTkJf?oc=5",
+      "title": "Four pirates killed in airstrike following ship hijacking",
+      "summary": "An airstrike against suspected pirates resulted in four deaths after a vessel hijacking occurred off the coast of Somalia.",
+      "original_title": "Four suspected pirates killed in airstrike after ship hijacking off Somalia",
+      "original_language": "en",
+      "source": "Hiiraan Online",
+      "published": "2026-08-19T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "region": "Hiiraan",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete counter-piracy operational event.",
+      "related_articles": []
+    },
+    {
+      "id": "f1c5a412309f0760",
+      "incident_id": "inc-20540fca79fe481b",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbzBtNlQ5TnRpc2s5U0IyLVhrYWo2ZDFKUnZ1Z1JuU2t4WWp4VlVrSkhxT3IxTExjTVJtTUdiYXZRaXhnUHByWWtadFRIUGVFM29kUlpJQnJTMkt0el96UmxzRlRIaENQTkp0dkpGWGkwSXBWLVJjdzFMamhnUEZtX0lYR3JzVFFwQ0J0MjFhZmY0R3l0aF94NEdoMFpRdFU?oc=5",
+      "title": "Police operative and 7 others killed in attack in Adamawa community",
+      "summary": "Terrorists attacked an Adamawa community, resulting in the deaths of a police officer and seven others.",
+      "original_title": "Police operative, 7 others killed in terrorists’ attack on Adamawa community",
+      "original_language": "en",
+      "source": "Daily Trust",
+      "published": "2026-08-19T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "Adamawa State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete, lethal attack by non-state militant actors.",
+      "related_articles": []
+    },
+    {
+      "id": "d356a7202627cefb",
+      "incident_id": "inc-5cecf32d11d9e373",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2pNNlVMU1dWcHdsSWt1bXF1YjZuMExDcDRnYUlTdjd6Q2llZEl4eEhSb3d4MzViUEo1NUQ2MnhIZUpRbjZ2djNhajhhNExKYmZ6YTA0dngwTHB4QmlLSy1kdEp3ajlIY21KdEt1emZhU2dhbk9HSjRaLWFyT3NzTlZXa1VYY25aV2lVVUFza1czUS1sci1BWGpmcVFqcFZOTTAzUjNSVGV6OW1O?oc=5",
+      "title": "ISWAP Members Surrender in Marte",
+      "summary": "Four ISWAP members surrendered, leading to the exposure of a terrorist enclave in Marte, Nigeria.",
+      "original_title": "Four ISWAP Members Surrender Exposed Terrorist Enclave in Marte",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-19T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Concrete security-related operational news regarding ISWAP.",
+      "related_articles": []
     }
   ]
 }
