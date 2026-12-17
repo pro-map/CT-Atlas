@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-16T11:57:24.810707+00:00",
+  "removed_at": "2026-12-17T05:58:18.070600+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -18836,6 +18836,38 @@
           "published": "2026-09-18T07:00:00+00:00",
           "source": "UKMTO",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNFVPQ2xuNlFGLWprZ1RHbDhOM25uQWRjYzRfS3hURkxhZVh4TXhwWnZOcE1yLVAtYTNDNnF3REtVRlFkQ2pJd0RIejEzcVdnZTVNN3hJSXZPUTJQRnR5Q2NKYkFicVNFa2haOWhWX09YakliYnZDNnFUcE5CX2hjam1IaGtocDREY0k0VDl5c3RwcGZ3dkZ2MkIxQVVSc0V1SjM2ZVJIME5pb0EybHVuRXJkeWRHTW5vZnN3Z0dfaEF5QzNPMFVn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "aa7b84c5b726ab57",
+      "incident_id": "inc-94b690b9dc993080",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVpZbHZBeEpoVTF1Z1pYRWhzMzhKdE5oOVJrbVNidTFSUy1fZkZqSWZzWE9KUWdfajd0X0xDRXBxN0VnOXZ1ZF81SS1OeDAwZmpaeTJyMDF5V0RCVnpRenBzbDU3N2lpNUh0aXA3MWlHOFJmeHFUSnhSQ0xzdG4xVVRkTFBCU0pPWmdBcVFxbDZOM2VZVXVyZDNqeEVmZmpIY0lUd2c5WXdQaWc?oc=5",
+      "title": "Foreign Al-Shabaab Militant Surrenders to Local Defence Forces in Bakool Region",
+      "summary": "A foreign al-Shabaab militant has surrendered to local defense forces in the Bakool region of Somalia.",
+      "original_title": "Foreign Al-Shabaab Militant Surrenders to Local Defence Forces in Bakool Region",
+      "original_language": "en",
+      "source": "Somali National News Agency",
+      "published": "2026-08-18T23:32:49+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "ARREST",
+      "country": "Somalia",
+      "region": "Bakool Region",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Operational surrender of a militant to security forces.",
+      "related_articles": [
+        {
+          "title": "Foreign Al-Shabaab fighter surrenders in Bakool",
+          "original_title": "Foreign Al-Shabaab Fighter Surrenders In Bakool After Four Years With Group",
+          "original_language": "en",
+          "summary": "A foreign fighter who spent four years with Al-Shabaab has surrendered to authorities in the Bakool region of Somalia.",
+          "published": "2026-08-19T06:39:49+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWlc4aV9PVmxsMGVOeVlZVV9vcnFhNXhoTU1uVlkwMnFKU3FQZzJxbEZoZ0t6NGd4M3g1VTBqcVlfZkZrM09Rb3F1eHlvMzE3U0N6RWRodTd3bkI0T19tMVJERE9Pek5fSURCM1lLdVBJb0ZlVXJUajN6TnRhTnBRblpfdG9QekE0Vm5uclYyX2VnVnoySGxPMWMybU93bUtLS0E?oc=5"
         }
       ]
     }
