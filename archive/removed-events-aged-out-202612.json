@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-18T05:55:15.668993+00:00",
+  "removed_at": "2026-12-18T11:53:07.876321+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -19270,6 +19270,674 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSklDTUhoTnpQQWhTMWlWbGFEUzh1a0ZnQ1VOekJta09nZGFMa1pzUFBUMndvNjNlUXdnOWRHc0ZNWVF4cHdZU01JVWlwUmFWSndNd0x5MllDVy12U3czVG14OVlBTmY1ZjMwblR3Yjd3dDFzeHlOSG1PUGxkQldxcVpzMWdGYlJobDMtTE1hTnotUktzeHpyaw?oc=5"
         }
       ]
+    },
+    {
+      "id": "74a431a6f84b45b7",
+      "incident_id": "inc-8345074409b29b41",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcDMtYnBNMzNlWXZQcGNIcWdxbnAtbDUySDJtUVAyNkpkc1BRVXFMYTI0S3ZVTlpwa2ZMbjNpMmo3YmRWUm1vdTdNN3pXUWJaUExEQVNMcUpDdGZkb25lTG5MdFhpNXhlVml1TkN4Q0o2MG9xQlhlX0JncG83cGxTTEpQTEp4VDUzb254QzBPbGsxU3dWQ3MwRTROLXoxbVFQQmk4Q1k4SERZZ1VzT0pHY1NnYmUwQ2t6Mzl4RmY2VkYyRXowUzZsMA?oc=5",
+      "title": "Kobani: Kurdish counter-offensive against the Islamic State, jihadist flag removed",
+      "summary": "Kurdish forces launched a counter-offensive against ISIS in Kobani, successfully removing a jihadist flag.",
+      "original_title": "Kobane: controffensiva curda contro lo Stato islamico, rimossa la bandiera jihadista",
+      "original_language": "it",
+      "source": "AsiaNews",
+      "published": "2026-08-20T08:59:22+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Syria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Kurdish forces launched an operational counter-offensive against ISIS in Kobani.",
+      "related_articles": []
+    },
+    {
+      "id": "505a3761671f0088",
+      "incident_id": "inc-125ea3ee24bfc1db",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZFZTSXFCTlFmaEJVQmp0Ym9lYjZ0MU52bHBhWjFGRE5zdkVnT25Ic3JYUzZBal9GOER4QVk5aHFSVmQ4VmRBY3pzZFVrR3k3Y1dDVmw0ZHllLXpZVEExODlDWEdiM1FadllmUnhneFRfbzVSNlppaXdwaVNPSUdkeXZjRGppRW02bTJXZ0R5UWc2bzVvRDVYbU9hdjNBRXhfcEh5Ti1ZYWRTVFNITUQ0WDhtMGdBMTRaNGg0?oc=5",
+      "title": "Albany, New York Woman Charged with ISIS-Inspired Terror Plot Targeting New York State Capitol",
+      "summary": "The Department of Justice announced charges against an Albany woman for an ISIS-inspired terror plot to detonate an explosive device at the New York State Capitol.",
+      "original_title": "Albany, New York Woman Charged with ISIS-Inspired Terror Plot Targeting New York State Capitol",
+      "original_language": "en",
+      "source": "Department of Justice (.gov)",
+      "published": "2026-08-20T07:00:00+00:00",
+      "category": "Chemicals and Explosives",
+      "categories": [
+        "Chemicals and Explosives",
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "United States",
+      "ai_relevance_score": 88,
+      "ai_relevance_reason": "Auto-accepted: authoritative official source with strong CT category/action evidence in the headline.",
+      "related_articles": [
+        {
+          "title": "New York State Woman Arrested for ISIS Terror Plot",
+          "original_title": "Dans l'État de New York, une femme arrêtée pour un projet d'attentat pour le groupe État islamique",
+          "original_language": "fr",
+          "summary": "A woman has been arrested in New York State for plotting an attack on behalf of the Islamic State group.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNanN0a1JpVF9LbEhlSUlwQVUwbV9Qc3N4UWFZTlZOUnpZdnF6TUZjZWhid3B5V3F1dnNuVUNQTlBxYlNaaHdXN0NfZVZNMjBWYnFncUtwVXZGbTFRS1hBdl9Kb0dON1YzajZNeGw5SGZsdWZfa0F4MVdNSU4xcEpmckpqQ09lTm81YWNfZUNWQ2RPQlhwc1dzWENsajY3OFdvOGlhVzdNQ2U5SjZtbDM2bHhTR3Q4a0xiMk0wVVBnZGIyR0RtdzJCN1lCcW82N2NwVHVKZQ?oc=5"
+        },
+        {
+          "title": "FBI arrests woman who allegedly plotted ISIS-linked attack on New York state Capitol building",
+          "original_title": "FBI arrests woman who allegedly plotted ISIS-linked attack on New York state Capitol building",
+          "original_language": "en",
+          "summary": "The FBI arrested a female suspect who allegedly plotted a terrorist attack on the New York state Capitol building on behalf of ISIS.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "foxnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRkJCRXdHZXg1TEx3WXVLam84eFprR053V21rZENGTlRTaGpSTlozYlhUa29IemJCSGc1eHViLVlyWksyQlhsd2FBbFc1bmhSc24xV0s4SE5neVVPOXNneC1iZHFBR252NThtQlFkZlVaR2swME1wRFVTZnJMUmZ2Tngyc1BWenVwQkdyUEw2NE1kLUNTS2c2TzBTbS1LdE93T1lOcE5qY0_SAa4BQVVfeXFMTVJhcW84WUpGbGREUkhCR2JoelBhbWxxVl92NHJ5UTlJazZZd2RpUkxFVG4zQ1hqTUhTQUxBUk14WHJyZ29IX0ZyWFNONm9NOEJBdG1IazVOeVlnenhVTEpMMWxnMjFON1ZTUmg2QVMwb2NDVTlUZGNvN3BVQVg3bVFSVkxsWnAyZEhIQlFWM3dEengwZkRMOUF3SGRVS19zLVFmZjhSNVowa1FhdU5n?oc=5"
+        },
+        {
+          "title": "Woman arrested for planning an attack on the New York Capitol in the name of the Islamic State",
+          "original_title": "Detenida una mujer acusada de planear un atentado en el Capitolio de Nueva York en nombre de Estado Islámico",
+          "original_language": "es",
+          "summary": "Law enforcement arrested a woman accused of planning a terrorist bombing against the New York State Capitol on behalf of ISIS.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "El Periódico",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYllYWnpXaG5VaGpRVWVXaVZqVGlTWFJuSGw1VXJ3TnVaUklvRFZyVUY2cmI4ZGRyQXlZbmVkQnlCcE5qYlZSOVlnU2ZLMlJJWFZ6ajd3NnY2OTd6WVIyUENCalRPUVlyTWZMbjNUZTZNX25lcXNOaDJyOUotaTEwWmpRQnhSSDBqNmRORjh6aWZyNnBkVVN0dWdfeTTSAZwBQVVfeXFMTm5zWVlxQXk1TzJWNE81QzJlNGQ4WUkwd2M1MDd1R1ZRdVpRYWtlZnZJc1pWbTBJeFluSTZZdENhaVRZdURrekVvWFEwUlktNFJneVRWZXJ4SlAzdTRSeU1VTFFXdW1KLXNvVDJ5bWx3YmVhc3dINEVhQnZMZ1hRdUJ3QjhsQUF6Rm5NVEJxdGVDTGQyZ3pBVFB4Z0FF?oc=5"
+        },
+        {
+          "title": "Albany Woman Arrested for Allegedly Planning Terrorist Attack on State Capitol",
+          "original_title": "Albany woman arrested for allegedly planning terrorist attack on state capitol",
+          "original_language": "en",
+          "summary": "An Albany woman was arrested for allegedly planning a terrorist attack on the New York State Capitol and attempting to support ISIS.",
+          "published": "2026-08-21T02:08:40+00:00",
+          "source": "WHO13.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGVFTHRSMHl4U1NpS0pRdHROVmlTbzdDbzAzbHIweF8tRk83R1VKbzVlMjYzVVZ1TWt3aUxfRGNZYWR4SnNXQVNfYzJfU0UtSkczVWJzeHJ0UXhQVTZ3VDJyeVozbkxyX09kUkxuTE9yRkZBOUxFc3ZrRTBETmdocU9FcHJ1NWMxSTQtZFdIdjFFOV9IdmNiRVRuN09aamJvRks2QklRblUxa01SVlctSkdn?oc=5"
+        },
+        {
+          "title": "Woman charged in ISIS-inspired terror plot to detonate explosive device at New York State Capitol, feds say",
+          "original_title": "Woman charged in ISIS-inspired terror plot to detonate explosive device at New York State Capitol, feds say",
+          "original_language": "en",
+          "summary": "Woman charged in ISIS-inspired terror plot to detonate explosive device at New York State Capitol, feds say CNN",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11U0lYcXFzR3Q2UXN4WHVWOUItT1l4TUY5QXd1R2ZMbDdXd3dXU1c5V1BFNjhPVVJrcXJLQTR5QUlyXzlIbFFlRXZWUEc1YktFSUhaQ09TbDdrUzRpR0RQLXBDWGhoTmVxSnVWNHY3b1FjdmYyaE1R?oc=5"
+        },
+        {
+          "title": "Feds charge woman in ISIS-inspired bomb plot at NY State Capitol",
+          "original_title": "Feds charge woman in ISIS-inspired bomb plot at NY State Capitol",
+          "original_language": "en",
+          "summary": "Feds charge woman in ISIS-inspired bomb plot at NY State Capitol CNN",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX19sODdmVW9uZkRxOUpOYUhnMVdVV0VDYWRWT2JpcWRUN0tSaDFMN3lpNk1Yc09lT2xPb0E5S0NYYUxNZDFoQ1JtTF8wcjM4c3dsWVpzbU1udGJXU0tNOG02S19xbWFyeHJ5akdwUmVsQjJQelgtTGlkSkZ5ZTFsMkRpcmhTeVY5NUxRRE9JeWpVVW1iV1pOVVlmRExWVXN3RlRHRldMQW03MllRTmZTTW5HQ0wya3hDYTV3bmw4NktkY3c?oc=5"
+        },
+        {
+          "title": "Albany woman charged with plotting to attack New York Capitol in support of Islamic State",
+          "original_title": "Albany woman charged with plotting to attack New York Capitol in support of Islamic State",
+          "original_language": "en",
+          "summary": "Albany woman charged with plotting to attack New York Capitol in support of Islamic State FDD's Long War Journal",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "FDD's Long War Journal",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa3lJT1pQQkJXSE5SMGlrSE9pb3NXSHdXS3p4R0Joa2g1aDlDRUJLU2xWWmROWTdIa0NQMUFQdlIwbkZMbXZaUy1qQ3gyWGd1Y0tuSWZhdVFrNG9hYnJoaklpYm00cGlCME40aFdZSWdCR014N2J4SHNReHZCYmZPUGsyTDRBeF9zU2o1LTRia1NIbnRXWWRRVVVxZmZESWMtTHhuYWsxQjdUT0JBMk9WTUNvem5maENJM3Juc0pCSThOalk3QmwzTDlBZDZJQVNLY1RQSmtZalI?oc=5"
+        },
+        {
+          "title": "Albany New York Woman Charged with Attempting to Provide Material Support to a Designated Foreign Terrorist Organization",
+          "original_title": "Albany New York Woman Charged with Attempting to Provide Material Support or Resources to a Designated Foreign Terrorist Organization",
+          "original_language": "en",
+          "summary": "Federal authorities charged an Albany resident with attempting to provide material support and resources to a designated foreign terrorist organization (ISIS).",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "Department of Justice (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSXhKYzZBdXc4dGtnWmtWSFVVVEdnNFdaV1dRS3NMT2QxaEhHazRFNDNUX0hxTzhXNkNZSmctdFFEang5UkdoUkVVMzc4cHFWd1R1ZnZtckhldXZQX0FvTXdrNVdoME0xOVRLa0d1b0lJejlORVphTnlTcGVwY3FVQnhVNFFlWU1nNmJQOUVOc0djV3RwNGotUFdXSWpnMWxjN0NGM0EtdjBIWDg2NjZyM1JzdFhlQQ?oc=5"
+        },
+        {
+          "title": "Burqa-clad woman buys bomb parts after plotting ISIS attack on government building",
+          "original_title": "Burqa-clad woman buys bomb parts after 'plotting ISIS attack on gov building'",
+          "original_language": "en",
+          "summary": "A woman wearing a burqa purchased bomb components as part of an alleged plot to attack a government building on behalf of ISIS.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "The Sun",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRExma0tBbU9SMG9fcFBscmctSnVTWEZjb3R5azRFMlFXWU9ueTQ3NkVnQVo4WEhvSU5ic3NOWGdCLUFVWHp0QU1OLUgyeHJnTGNTd1Z6ckl4ZUp6Y3JteGdhZU9OSmtrYnl5dmlWa0NNbU9FT096LXVEQXh2aUVPTQ?oc=5"
+        },
+        {
+          "title": "Woman arrested for planning ISIS-inspired Capitol attack",
+          "original_title": "American woman shops for nail bomb materials in 'ISIS plot to blow up Capitol'",
+          "original_language": "en",
+          "summary": "An American woman was arrested while purchasing materials for a nail bomb in an ISIS-inspired plot to target the state Capitol.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "Metro.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd2NReWRXZVh6RXJXbHNoME9FZllwN3JTNm5aYkFqNzdsV0FPSlJCbnJ2cTZULUdCVVV4RmxqNVQ1NzZEdVItd21yaVFUSUFSYjF1dFMtQjRheUwweGU5SkJJMEVCV3Z3czNlY3djMTF1ckhQZEMyN3B3cU9Rb0g1ZGJRNWRIZ2hqeFJleGxCNUMzTkJScHhEWDRsMkwzb0FidGZIYVJVY9IBrAFBVV95cUxQR1laLTlEWGE1eHRfOHpZcG4xd1prVG1LSlJKdzFkZXFUUU1MNVhUNTdWbnNYdlk0QUwxX1dqVE1oeGpGcHFEbzBpYmFHRldnYXB2b2JsUlR6MWNIREJVNjJMLWpwUmRlS0lmdWlPUEJsTXhCTXo2VjAxSkxsVkdwY1lsdE9abXNjRmlNSTZESGZBX1Bma2xYNm96bnZHaXF4UEFQam5mdU9IbnZB?oc=5"
+        },
+        {
+          "title": "ISIS plot to target New York Capitol disrupted",
+          "original_title": "إحباط مخطط لـ\"داعش\" لاستهداف كابيتول نيويورك بالمتفجرات",
+          "original_language": "ar",
+          "summary": "Authorities disrupted an ISIS-inspired plot to target the New York Capitol with explosives.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "annahar.com",
+          "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOVkdJMFdMVmk5UW5kTDNZVnMyM2o4WXA3MzJfNk5ZbmxVQzlDbVNEN05BUy15Wk9BTlRUQ1UwOGZDNjM3cDRkS2FDMGJRWTNsWVd1NUFZaGZYbFRObTdscEMzcWtEa2ZFeU1WWDJwWXlYTk8wWnpfN2ptUWRBblRmZUw5YUNpckNON2JYcTBtRXdUSDlsR05jR0w2MlkwYkQtQ3VWeG1ROUM3SFZ6UTMzWEtHQndlRFNHTGZ2RUluU1NDa1hjYVdFS0ZMMHRWOEFuWk0xTlg2eU91S3VvZ1QwalRmLVE4UWtoTGh2UzdjcVJ0LTdlTU9lYXNQSldCUy1rYVE3bk9oRnpqSDJwRjlrVUp4cEo5N25aSzVlRV9OZHN3dDR3R2QtZzE5TEZaNldZMTRqVlc2Y3M2Q1hleWZEM3U4WVNxbGpLaTczb2JrOEJ5dUFIbEdYazh3TGNnLVF4QTJiYk9ITGdTOElHVWQxY25MaUp3MU1DTE1GNVNwRGFTWTJjNVh2LWlRRFE0QTNoYXdGcXZJREVkS1VsRldaYTRjTW1pTDlpT1JXUXJ4M0p6WXYxM2gwVkxFVDE2dFRsVm5LcWpIZDVSWm9PM3dja3c4UmdINjFUUGgtNA?oc=5"
+        },
+        {
+          "title": "FBI confirms ISIS plot to bomb New York Capitol",
+          "original_title": "مدير مكتب التحقيقات الفيدرالي الأميركي: مخطط داعش سعى لاستخدام متفجرات في مبنى الكابيتول بولاية نيويورك",
+          "original_language": "ar",
+          "summary": "The FBI Director confirmed an ISIS-inspired plot intended to use explosives at the New York State Capitol.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "https://www.akhbaralyawm.com/",
+          "url": "https://news.google.com/rss/articles/CBMipwZBVV95cUxNQ2pnNjVVRzN3cC11M0M2cmVkZ0VlbEpEMVdKc2FiR1BfOGNXVV9rZF8tZkoySEd0OXJUaC1jc2JZV19ELUJXNkxtUnFKdDhvX3pLNlJ3MWJRa2R1ZzFLTTlLN0VFdk01emJoQWdXclFreENtS0hoa2l4bGdJeXBoVzc0SlVCUF9oVElWSi1KdjhmUTRaUVRGOGdvUm90VUp4YXNOajFlWGFKNkNaWEVRYklFWC1xZFRtc24tcHczYnRXckgwWDhBQkhmdmFJb2xfMzctY09IbUxJY1lfUzBhSE5rb3dacFdhNXJzVHVZZmxBRlZqTk1jOVdvQTF5a25iVzNsbmh0NHpMVTY3RDFuMVBEZGk4NUNZUG03Vl9XeERfUnY4bzhVblpWMjBvenBiTG0zQ3hkeHd0aDBhTjZ6eEVoYWkzb2d0by1LY0M5U0p3WlRpOXF5WmVXUmZKdkdKOVVsTV9VTFRjSWVvdVA0dzFvRDFjNTluZHVaRXFtVlpmdnI1TnF6XzZKb2FtX0kwajdYRW51dzRBb2kwVV9FZmJJY3cwQV9GcUFwSlZKSVlWUWdXdzNLMHdJVmozZlNmaE5jUHEyWkFEVi1fSmY1NDF3d1p3bkZGaWdlMEI0UDhkc1NJTUFReUsxbU5qRklJZmdNTno2dG9RM1czLVRSSlJQYkVQem5ZUDVLTWFQbzhmQkxQNVBtM2d4ZUN0dk9LSWxjdWJUZ21jQU5sR3ZyRzBEU011WkluLXNfVEl1R1VhbmRnZDJvTVc1OEJlU2NtTnZrS09aWEMwNU9KRUd2eDU0S0wzS0hVemV6YnAtMmNmdDZlVG5DY1hsNEtOc1Y4S0poaFhSVk9EWTRYSm01RXBFY1FiVHFUTzdTZUphNy1DX0gxemNpOG52LU5kcUJPb2pmY0FkSTQ2b0pJV0VOSjUyMG04eFNjZ0o5R3hkeGFXNzhfVVNTZnVTNE9aUTFIaTFGQ1ItdVJZSjlJbU1YbnNUbmZ3Zk9xTHAtTkZkQ21ENmJlYUpXVHJUSXVpTFdkNlNEQVh2Q0lpejEtRmJzLXFoMlZqLVU?oc=5"
+        },
+        {
+          "title": "US authorities arrest woman for bomb plot",
+          "original_title": "بتوجيه من \"داعش\".. السلطات الأمريكية تعتقل امرأة خططت لتفجير \"الكونجرس\"",
+          "original_language": "ar",
+          "summary": "US authorities arrested a woman who was planning to bomb the Capitol, acting under ISIS direction.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxQUWotT3BabUVmbXNOSTB5YUFGZnZnVklnTlpUNDJTdHFFbEtGck8weUlIblkzZjBBbFUtWTI4ZzlFZV92ZmVqam15c1NrRVBaQUVWOEhmUjZ5X0l3VHlQLVcwN0JaamRxc3RzLTFyVy1TQndvbml6U1hHUW9JcW94OGZDV0FBYmlwanotTEc4VjJqVWIwZkhHaTlBVmpCODdkcmdZRlJxQWhtQ3ZRU0M0U29QR09YWmF4ZElUby11YW1yODZUSWhmakRsOEVxVV9yRGU1dzZvZVpuSXJld3JmMjJON0hKRXlNaGVJVndqMjdmd3g0UHJGblBYM2FJNW9rcGpHZ2NpRmtLS0t0SVo1Vm5maW1lbVFoSko3YjZ1TGpNNzU3Z1Q0WTd1WGE4TGFzWWMwNkNCYnhTRWN6aTBwZWIzakphN3JwQWk5RGxEdjM0VU52RHRKbENYYThsZVBxS3hpNnpkVHYxUDJ1Y1BKWlBHQ0pYWHZtbTJYVi1oQ002dDF3aVB2dkhIUjVJRG42SVdteVl4WVhOa3oxNjBzSEE1OC1Banl6aHRSdmlnUHktT1JCRGhxS2ZYdnhzT3F2a2Jib2JRdU1zQ0hvTHFxbmFRaTZFc3M4Q0YxbHhGdERoSkhWUTV1eXh0TE5rS0VlbERlWjdtS05EU0UyVHdRN2UxTGlXMFZlX2d6WEJXX0VCUFFLRmFJd0RkQXRvMDl0TU10SjhOcEpYMkpaMzZqdEVUUDJDRTBTYUpJaFNZbmg2RFZoQ1h6cVpMVi3SAdIEQVVfeXFMTzJzV2ZFellqU0EtSDBpS0VpOEdsVUNaS3JEbFlPQjFrdnFRRGZXczZVMHhfdWk5WFg5OERvRl9VNHhtakF4UGFGaWFMNWF1bXlYMlFiSkRQQ1BsbS1iWUhHY3hpdjNzX1NXU1hVQWR0c2pCQTlXaF91cmVQNmhkVHFkUGRaV2ppRUxMNU9jUTFqbm5nbnZyRnBTcGw4RGVzUW42ak1ySWhqeHVwZmFEVjI5YXF0RDA2cWhXRVhncTdBeDZSRFZMMjZQRjc0N2prQ2NYdUVoY3g4NWpRYnZ2NkItZlExWE5FX2hwQTBBWWxGMUVXMUFnUzdYSWYyajBLcmRrRUdaVklsU0xZX0E2ZmZfZC0tc2RqMjlENVJYQTBwMm1BNS0xT0l6akRKLUR4c1ZyT0Rad3lhTHp0dnlCS0hvTkFDaTR2Yk1aN2Fqa0NOcW9kbVgtajg2SExoZWowemRzM1dVRjZMUnFCNmxqSVRNelo1RnFyaGlHUG5YZGZ1OHlDN3hWQTBlek1IVnIxSTVjcGE4X2ZMTXpXWTI2Z3hiUzA1LWp6NU83aTBlT2MtajMxR1lzNkdhUWZUdkZmdkkya0EzX0xiNlhaZ2FzUU1uX2xnSl9QT2U0VUI5N28xVXlrWFhmTWhtcmNydEMtX3o1NzFRUnVGQTFIMXJJdkF1UVZTbGlXNWhWRmxGRTN1V3JDQ2R5UVJZVFFqcF8wVG9NekpjLWNYWktpczU1b1BUbG4wZXM4MWUzMU9PS202VW5sa09HR1hhS3Zzck1LMlZR?oc=5"
+        },
+        {
+          "title": "Woman charged in New York Capitol bomb plot",
+          "original_title": "Female Islamic Terrorist Wannabe Charged in NY Bomb Plot: 'Praise Be to Allah for September 11th'",
+          "original_language": "en",
+          "summary": "A woman has been charged in a plot to bomb the New York State Capitol in an ISIS-inspired attack.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "CBN.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0UtR2FWcWVZZ2dJQmxYTDBSbDZWZUExODBJaVYzUXBHMm5FdFZDaElpSjNLeXduUDBMTmwwOGY0Nk82enVlQ2F4TjBIeEozTXgyOVVkOGZ0VHZiRG5hb2JHLWRsM3pFSGRvNEJmN2FxN3liQUIzVXZfaTNJYXkzSFpYMklQNko3R25TSndWRmo0S0lDMXp6VkN4WVlteV9VcnlwNEwxT0cyVU52?oc=5"
+        },
+        {
+          "title": "Woman charged in New York terror plot",
+          "original_title": "اتهام امرأة بالتخطيط لاستهداف مبنى حكومة نيويورك.. ما علاقتها بتنظيم الدولة؟ | التلفزيون العربي",
+          "original_language": "ar",
+          "summary": "A woman has been charged with planning an attack on a New York government building with alleged ties to ISIS.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "التلفزيون العربي",
+          "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOdF9YOXlqU1JjV2o1a3M5VTM1eGJBdERqdkRKbnJXVEN1NVcyVjFadjUtY0ZWUndIWGw1MEliNmZ5LW95RzlZcFVNc2RXSEY3TVdsb2Y4Y3FiSm9pQjh1b2JuVWp2UnVVV1VVek92a21rT2RZQmUzT3NUN2xOd1hwcFl3elpwRHZFNHNqaHlreU13LTlDMnpvck9yT2hxVmZyRnN0aGVsaFVIZTNjU2pXMl9NZXdQVzdkV2ZudUtVeUNKalJZQzE2VVFGdmFCbHdtSDFBT25FMmhheU53ZDhHWHR3RG1OcjhFTlYwMW9zX2MwZmF1ZmNtaS1BNGdhSlFTQktKNXNReTFsLUZhcjJISF95ZGxyazRsTUpFV0pTQjBlcWN2cmF5QkZfMVFhd01ZTW56QV9mSzZXUDBYNzNkZ2tMc1VFemtNUW5USXBHSGlBMEMxM0kyR1NQanJPNjJkMklxYWV1czV6cGRPZEtIRWZOdzJ3cU9sTElTTjN1ZUFVdEdGalhIUksxbWp1MUZYaFUwR1ZIamR4S19pc3k2dTlVZlF4WGFYVG10Ui1lWl9ZYmhjb0pEb0szTmlkLU5NY0hnaThQcUhMWk91X24zXzlQenVsc1RaaGtEMXI2eXNGRy03YTQ0djVIQnFIZGo1eGRlWjhUSllkS0F5emFJQW9yMmJHa19OcVFZcVJVRVhCRF9oQng2UXBjOTgyUkc1VHNaRFVuYWNSaDRMUERqM2t6d0dKVlpQLVVfZ3NEOFV6N3hubnFtatIBzgRBVV95cUxQVGV2TzR1QUJHbkFBa1NxMm5aY0NDYURGbUFFZEw5YjRSTnRFTTgwTFB5YkdxcW0ya0cxczlFZ2VaeTBjdi1PdHRHQk1wbGh0aHFMZVk2Ykg2QlB4Z2hrd3otb3hYdk1lTTdlZU54R21ja1JrQ1J2dGpUVmNDblR1OGZfV09BWWQxa2xBMnVyZ2JDQl9tblVreDZCQTliUzh0LU42SERZc1pMUjVHNDBCaWY5a3lHZmplZXZDV3A2eFl3VUtfR0t2RHdPUEFDNGtHdF9qWHNBa3BzcDRaTlQ0QmswV2s1QkpyWnBIQ3FTLTRRN3hxWGlla3laYkxMZy10TXNrYmd3ZXZlRVhqdEJ5ek9uYjlkWk9nNVQ5ZXZ4b1ExeEpKWEstNEx6b0ZrTjNxWUl5SkxQeXlYN1RKb3FMb3VkNTVFcUM5dTVzX0ZidjZhZ1ZWSERpWHVvUEpPZlMwQXhFcjc1bFVMQ0pRdkswNDV5UDMwN19Bak9hN2NoaWlCV2Y5OW8xeGFOYm84ZFUzTjZjVlBodU9PTk1ucXE5ZW5ZTXhBYUxZRkZqd1pFQkFxRFlKU1pUZWdNQ1pqUEpsZVZFdFZ3VXpxLUthaDZEek9fMG9KeGkwaUZURllOUG10Wl9sM1NaZ0NEN25vdExBN29MTmNmcFpTSFI1cThYdDlwcXl5WHh4YkxKSVRXYXd0cHBKWFVFa2dJMGdEYjBQLWt2UHU4ajBkMHpHZG9ZM2dyNkU5WTQ1NF9CLUpjSi1PUUpqY04xcy1BVjVmQQ?oc=5"
+        },
+        {
+          "title": "ISIS-inspired plot against US Capitol frustrated",
+          "original_title": "إحباط هجوم على 'الكابيتول' مستوحى من أسلوب داعش",
+          "original_language": "ar",
+          "summary": "Authorities disrupted a plot inspired by ISIS aimed at attacking the US Capitol.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "ميدل ايست اونلاين",
+          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNMWFzSFZPb090ZXFhdUpLNFlpSnZqbWlRblBVSnFGVFZocGJPYjRvbkxuQXdMcS1zS1gydVJZT19pUlFER1VOcUp3cF9BZndwRlNTRnAyWGM2aTZjX0gxcFFQNWlkNEVNMTdJTzJiMks2ZXdCOTUtTS1rN0oxYWx0VlQwalhtUGtULUVXRlB2Y3Zzb2liUzlxTXJlTzVmSlNoZHpURW04ZGlZeXBld2ptQjJPOTdnR2lGdDNWblhLYUNXd3ZTdnpINGNDSVlUWUFNSmpvYnoxTjJsNTctUVRvVlRHNUdSVmJjNGc2TzZER25uVk96YzJZNFRrdVprSVhzb1doYzJHUjRrNTBjdjVvUDdITlBPeUx5MEdwSVRlS2oyWGN1R0hKNkpVWEFLZ1oxWEZqWDJKNTVaTC1vYTRHbG0wSkFtd3dOMjh3Wk1QUEdoSzJ1eVlITmx0Y0QzLTY5YkpvQ09IM3o0NHpjV3IwMWRZRVVNQzI0MG1pUnkxbw?oc=5"
+        },
+        {
+          "title": "ISIS plot to bomb New York Capitol disrupted",
+          "original_title": "إحباط مخطط لـ «داعش» الإرهابي لتفجير مبنى الكابيتول في نيويورك",
+          "original_language": "ar",
+          "summary": "Authorities disrupted an ISIS-linked terrorist plot to bomb the New York State Capitol.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "صحيفة الخليج",
+          "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxNSWd2TWcyZndJc2J0T1ZocUl0NkZLRXhRSklpVXRQcGg1QV8yWVEyenRVVWVfV1pwcEljb2NFQW9ZYzdYMzJxODRCSjAxenpmcTktUWRjTUxrZzQyT1A5Tm9IMThoOEJ1MFF6WERWd2kyLW9DaTBUQW0yZTJrOGlkdmExTENLQWppY2dwUXkyM2xYWE9nMDJ4RExGTnlTSzZ6N0FNZThPNGdsWmZobUVYRzRuMkk5V2ZoU2ZvVUJYOEZ0YzhPZEhIVTVWXzZ1YWZlMVNnZUVVVmh0ZW5odTZQRTlLZ1pHcHJoMlJIZmVQckgxOUdPUmpXWEVzNWdUa3I5X3Fsak5iZTd3NHk4SlladU5fb0FWMXY5MUtZdUUxc0JEVmdmeXdXQXo1Sm9aaGlwZEs3dGlKalZ5RTJKb3RnTjQ4LW9vaDgxdjhocnVjaTB2WG5mMjY2WmdFZlM3aVlRbkdmU1RpTG5tRXJiTWxEbnlQOThzLXpLVFRqUndEZXFGYmQzYm0tWkw2ekR4bU45YmQxX0RJakNIN2hQU0dRcV9SY0JodVNVU0s5cTJIVU5rSnA1SmMtQTZmc0hTVVBBdFlzdGZ2Z180Y1FpNXltR2p3RUFwWVo5cXVNbVhteGR6QU5aalkwTE14bHFfU0VwOGRYYXZlY2ZvUlVkTUFKTWZzTlRyME9Udk5CWFZJcjYwc2xxWm9KTnFOUW1SV0lZYnM2OXdBTzJjc1FtM19mQlVvQ1g2b1NsQ3kwa2xjZFk2RHplVmpnZjZ0cWttZ09XRzVLdDg4eXJTTlVP?oc=5"
+        },
+        {
+          "title": "Woman arrested for New York terror plot",
+          "original_title": "اعتقال امرأة بتهمة التخطيط لهجوم إرهابي على مبنى كابيتول بولاية نيويورك",
+          "original_language": "ar",
+          "summary": "A woman has been arrested for plotting a terrorist attack on the New York State Capitol building.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "صوت بيروت إنترناشونال",
+          "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxObjNyd01LT1p6akFkU2pqR0tpOHRLc3BWX0FGQi1CQVNEZlBlMEl2blVNZndaZTk2cE5ZLUhVQmVWSTFITlplVEdNdUU1UVMyUDhTaERkLW1SNFM2RHUwUGFyM0trQmhBdlNxOTQweG1GTzlvbTNnWW9qYnFsNGFDS2NkbXpxY1YyaGo4QmM3b25UbnFFVGFFTmprWUU1QkM1eHU1Z0VzZ204SnVuYVFsQWdXMVdVXzNWZHhsUDdObXhxR1JmUm5VZDZTbmlNRHVUck1CdXY5cDJocVNoQ1pHa1FKZGQxUXBILUIxLUpoUnFxYU80eG9BMWZIQUR5UWFjUzJwRkhvUkRIeTk4Wmx2dWRkX2tIRGZIYUppam1vZUI1VGpwQmp0SjVvcGFNLXhvQ2VYdVVEWFdBczJOOW1UeTBOVDVuanFLQ3E2b0F0cTBJWU1OTUl3?oc=5"
+        },
+        {
+          "title": "ISIS plot to target New York State Capitol foiled",
+          "original_title": "إحباط مخطط لـ«داعش» لاستهداف مبنى الكابيتول في نيويورك",
+          "original_language": "ar",
+          "summary": "A plot by an ISIS-linked individual to bomb the New York State Capitol was thwarted by authorities.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "جنوبية",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxONVZLQUVhQnNYM29TMGN6S3JNdl9xTWRVd3FkSktMRGR3ZmpGaE9fajdaT2RBcHZKUkxvLVEwY185SFl6dFg5QTBEUWQzbTFoX1VwY2xpQmNuUHV3U0ZiR2c4SXdoYVVWMzV3SXlWenpaTWxDSTlzUlNpUDRqRUVFZ042eEducVp1QjJFb2lza1ZyQW1tTXZRaEthSWl3czN0TnpqTkRueElqcUtyamdMLWlpMDhlVFJMM3RtVWVwcU1pZDRDcVFTaGFaZWs3d0VrUFg1djd2eXhKTHV3Ykdhc3RlWU5hcjZWV201aWJ2dmtlbUVyVDdaRDdHd2FvaUNHeG9aZk5FdGRiX1UxYUk4alY4U1l1aVpKeDZiS1RpcjAtZl81VEtEdWluQ2NwUXVDcEsxVnVGMGVmWUlBRXpj?oc=5"
+        },
+        {
+          "title": "New York: Details of thwarted terrorist plot by woman linked to ISIS",
+          "original_title": "نيويورك.. تفاصيل إحباط تفجير إرهابي خططت له امرأة تمهيدا لالتحاقها بـ\"داعش\" في سوريا",
+          "original_language": "ar",
+          "summary": "US authorities disrupted a terrorist plot by a woman planning an attack in New York to facilitate her travel to join ISIS in Syria.",
+          "published": "2026-08-20T22:15:53+00:00",
+          "source": "صحيفة أحوال الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WN1Fwczl1Rk5iX2ZOOFU2a0laNXE4REdNbUpyV05iLUlQYlB1WFpHbE5nWldySFNwZzU0cmVJem9wNmZsMTVJ?oc=5"
+        },
+        {
+          "title": "ISIS-related plot to impact US system reported in New York",
+          "original_title": "شبح داعش يظهر في نيويورك.. مخطط لـ«التأثير» على النظام الأمريكي",
+          "original_language": "ar",
+          "summary": "Media report on a plot involving an ISIS-linked suspect arrested for planning an attack in New York.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "العين الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQd1pteTNYQnBDdUUzRmpGY0tuYmdibm9GTG5vN0dDenJuUk1kSlZLSENtbzZiek0zZ3pyODNvNTdPTmY1VUpWUVhFbXZRcnJXdWVDbGtRb2hsUQ?oc=5"
+        },
+        {
+          "title": "Plot to bomb New York State Capitol thwarted; suspect arrested",
+          "original_title": "إحباط مخطط لتفجير كابيتول نيويورك.. والقبض على امرأة بتهمة التخطيط للهجوم",
+          "original_language": "ar",
+          "summary": "US authorities arrested a woman who was allegedly plotting to bomb the New York State Capitol.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TYnloY0l3UlVTcU9YRk56Rjd0YktHc254XzhYYTJjR2FTbjhqM09XR01UT3M2VllvVnFyc0dUVmNFN1pEck1oX05lMndYc1NfZm9DUUJrSGc0Ulc5UTEw?oc=5"
+        },
+        {
+          "title": "FBI foils plot targeting New York State Capitol",
+          "original_title": "\"إف بي آي\": إحباط مخطط لاستهداف مبنى الكابيتول في ولاية نيويورك",
+          "original_language": "ar",
+          "summary": "The FBI announced the disruption of a plot to target the New York State Capitol, resulting in an arrest.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "جريدة الأنباء الكويتية",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9USEpoQ3ZaR196UVg3Q1M3TXJHUXpsQjhETWZUUy04RXZ3ZFB5Vl9CTTUtTDBRUVhPU1Y5dlphOTV6RWRXbUFwTg?oc=5"
+        },
+        {
+          "title": "American woman arrested for planning to bomb New York State Capitol",
+          "original_title": "القبض على أمريكية «خطّطت لتفجير برلمان نيويورك ثم مهاجمة ترامب»",
+          "original_language": "ar",
+          "summary": "US authorities arrested an American woman for planning an attack on the New York State Capitol and attempting to target Donald Trump.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "Tunisien.tn",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPT3RzU3NMVUduTHpRMVVTUHo5RlJDU1RBQVRwY1FIb0F5UWxkVkd1X3BLa0tOcnhLNHpPUmRHcVJQOEV3WklFOEV4LXhJclVVXzZDbmhFSVE1bXFGQWJOb0VOVVRsMV8yVEJwVERicEdxSFNXTFhtdzhkMzF0VDlMSTRfSEUzaFJYUTk1SkFKWWlDUHpCRzE5R3B2LWlCbVh0V1FQR1ZjUE5XZVo1QTQwejZKckJHWjQxcGF2RDROXzN0b29kLWRwRnpxZ0VlNm03MnRJS3VmbnI3WFB1MktBcGRpLVpEcEw5N2lYR2pSYlhELWtpOUFxV0RZaUhDQVFFOWNLa2J5S0U1YUZ5NXdJYW43cGNlWXNHVksxWE52YkRHbjREVDdKdm1CVFdWU2lvWGljU0tMbjhtc0haa3ZnQk9BVHpabWlBYzQtZVlTVEpVRUpwUE5VZVdvYTVFWFd0WEVUVWVlcW9PWmNlNkZJRHVRbVM?oc=5"
+        },
+        {
+          "title": "ISIS-linked female suspect arrested in plot to bomb New York State Capitol",
+          "original_title": "ISIS-linked female suspect arrested in plot to blow up New York State Capitol",
+          "original_language": "en",
+          "summary": "US law enforcement arrested a female suspect linked to ISIS for planning a bomb attack against the New York State Capitol.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WR2ZxeUZlRmk3QU5nT1FWLWR6SnpETVJ5Y0FIeDV6NjhUSXJXa1ljbTRtYWxQRjl3SmJEdVlDY2xpTGpTMTNIYU5TZ0x1NWEwX2VuN1BUNkxVcWl0OHlnWE45WnYwR1otV2g5VmRrcE0zRlJCM1VV?oc=5"
+        },
+        {
+          "title": "Woman charged with plotting New York government building bombing",
+          "original_title": "اتهام امرأة بالتخطيط لتفجير مبنى حكومة ولاية نيويورك والارتباط بـ\"داعش\"",
+          "original_language": "ar",
+          "summary": "A woman has been charged with plotting to bomb a government building in New York and with links to ISIS.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "اندبندنت عربية",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxNYTdOSmhZRGNZRjFRY3dKQ2dxa3lwNktVRlhmYU1oZFZEOTNlWTV1ejkydkRJR21tLS1rdkVJd1ZZVEVQTDhJTHhpVnkxeXN3endPNkc0ZWpGX0p0NVB5d3M5M3BCcXVrNHZoTnIzYVYxdVN4VHUtWDZMbG1GWGFLQ0N2NEhPZ0JUanlXbGR1cXd0WG9FWlpvblBubmYtNjNtSmpSSE9uclZ3b3hmRC1jNVFSV2YwcVlNVnJ1RjJ5Vnk4ckRDUlhDdW1ZeEZTaHQyajVzQzgyczdhb0c4Rm11WUpwMEVfb2xRWDVkZ05fTk1iRGd6VTNVVWlIc1c2SExIZzNDWjltQ1hMNzNBc2dtZ05MQzNXR1Z1aEJtUGlLcnZDWU9YZ1JhRzMtckdiWFptbXBMM3NvZ1hSc09HZ3pqWGdZOWRSUE9pRndsOHRMSVRTQ29udDFlT3dBaEFFTFlfZmVxSjQtakp3TzZhT0hIQ0dQS01scnBGc0ZJUWRGOXZsM0h3VzQ3cm9lR0V4TGxlRGFXRkRpUExjQmtKQWdwcUFlbU5PN2dFbnhLZzFwUm9EcEVpTjItRGV6T1pXTmRBdDNPRy1xUy1ZNVp3eW5ZU3ZkZW9NOFRBNi0yVUUwM0ZhMWpWb0RqeVA0OXdpeXBLNEt1cFpGNFRINnYzOTBUWDlzMzE5U2Y4OVNTUUxHSExlM213VmRTdHFHeEtDNjdSU1p5WGJnOHJZb2xhV1NCNGFGNllETEd3RHRCNTAyM29COTZ5ZWM5V2kzT2MyM3JXenpXQ0VaMU95cXhuMzJFOUw3aHlUemJkQm43SUYyMkp2MlpaMlNJNzRuT3BJVDg?oc=5"
+        },
+        {
+          "title": "Woman charged in New York bomb plot",
+          "original_title": "Female Islamic Terrorist Wannabe Charged in NY Bomb Plot: 'Praise Be to Allah for September 11th'",
+          "original_language": "en",
+          "summary": "A woman has been charged in New York for her involvement in a bomb plot.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "Charisma Magazine Online",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeEZTb1MxTjFDVkpGM0tMZXBTYWdCRHhVcUI0NnVIYXg5N2hPMkFrclM3d2h5Q0R6SFBFbzVPX0p5RjdJcS1FSWZmc3FrU1lHM1U1dEpnSVp5a0JUTFpXMVZ3akNOT0dWeVB4c3lURlVjcm9ob2swNkdiNGFlY01Oc1FwaFIzYkdjWmtLVHNkTDFvLVN3MllKY05ZVEctOEQ5YkQwREtja0JfTmUyYjZfZmpxUHIzb0JuMkM2WGlUZko?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5f9b86633a319bc4",
+      "incident_id": "inc-f08b8093d5a26067",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQ1FDUmU4V2M3OG1XTmpQWmRVSnB1dlBfY0dyX0xsREhhNkpOLVpWVFlhM04tRlFMRlBaWlBzckFjNGh5c2p0eUNRcTRpTV9sVVY0ZW1GTXJYOXFwaXR6d00tOGhwdFJaZTJqU3RFNzh5VnQ1eUZ1RU5IWS1tZTM3NERLQUplQ2RYQUVFR2xkb1k4UDhLN0R4Rm1uZllSYW5VeFBaeXlReGxuVFdXUzdBQW9sYk1uT0VxTWdMRFBOc1NnV2FILXpRYmtOLTRTMkJYWk00RVBvZWdhR195SXI4d1NXUW16TXdpU2VqTFIyekctbUdPdElGdWRIY3hHaGEzQVdYSlNfZC1NWXE3b0R0MA?oc=5",
+      "title": "1970 Munich Antisemitic Attack: Far-Right Suspect Identified 56 Years Later",
+      "summary": "Fifty-six years after the 1970 antisemitic attack in Munich, investigators have identified a far-right suspect.",
+      "original_title": "Attentat antisémite de Munich en 1970 : un suspect d’extrême droite identifié, cinquante-six ans après les faits",
+      "original_language": "fr",
+      "source": "Le Monde.fr",
+      "published": "2026-08-20T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete investigative breakthrough identifying a historical terrorism/extremism suspect.",
+      "related_articles": [
+        {
+          "title": "Munich: 1970 Antisemitic Attack with Seven Deaths Potentially Solved",
+          "original_title": "München - Antisemitischer Anschlag mit sieben Toten von 1970 womöglich aufgeklärt",
+          "original_language": "de",
+          "summary": "German authorities report progress in potentially solving the 1970 antisemitic attack in Munich that left seven dead.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "Deutschlandfunk",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUU1UzZaVnZXc0RkSC1zUGlMeTZRZjNqV3FKc1NOLUFHTGI4dGV1R19wWlE2RHI2N2xkVTNuR1k1UmM5UEtPS05mSHNqSEJXd3B3czNwSmp4V1dkUGhiWDB0X2ZZU3BUMTBicy13WEt4SDFLNG9scEpEV01IVXJwWVJJcEthclZkN2RfNkU5TzdCd2dBcjJtOW9NVlhpWnFSNTY4NWVrem1TWVpnZmxxOWdVMA?oc=5"
+        },
+        {
+          "title": "Attack on Jewish Nursing Home in Munich reportedly solved after decades",
+          "original_title": "Anschlag auf jüdisches Altenheim in München nach 56 Jahren offenbar aufgeklärt",
+          "original_language": "de",
+          "summary": "German authorities have announced a breakthrough solving the historical 1970 antisemitic attack on a Jewish nursing home in Munich.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT29vYWduYUh5Y2tDUXc1cEFIb2xWWXlROUVyNldrdHowalZNYXYzTkRFbFBpWVR4RmRPUEpkLXRrNjBFTmY1MEktVFJvZHQwZXZHMThDRDU0VnlmUU1iWjA1UExlendQVnA3VGlKdXVDQVhJbWh5Y2w1NzBmQ1ZuOHB6MA?oc=5"
+        },
+        {
+          "title": "Prosecutor General announces investigative breakthrough in 56-year-old antisemitic attack",
+          "original_title": "56 Jahre nach antisemitischem Anschlag meldet Generalstaatsanwaltschaft Ermittlungserfolg",
+          "original_language": "de",
+          "summary": "The General Prosecutor's Office announced a breakthrough in investigations concerning a historical antisemitic attack from 56 years ago.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XX1lIdmpaOWY3emtiVGlTWWNqUWZCaHFuaTAzcTZiWWkzVER4cTV0VFQ2RGVySjV5RENNMkZuYjFmUjhtOGQ1VXlYbmFOc2lMMU54RUVHdnd0SU5Kc1Vz?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fa548ade7b50c2b4",
+      "incident_id": "inc-5b02a965c92fc634",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EWUg4b05EU2kzMElhRDFKbTZJWVpoN0JvYVljbi0zX3pLbDdEdm5YdllTTzV5WkpmbWZyR2Nwa2NYTEM2c1R3Z0lhNDVxSHJ5Nk9iRW51TWZ5dw?oc=5",
+      "title": "IDF: Terrorist attempted to stab soldier in Jenin and was eliminated",
+      "summary": "The IDF reported that a terrorist attempted to stab a soldier during operations in Jenin and was shot and eliminated.",
+      "original_title": "צה\"ל: מחבל ניסה לדקור לוחם בג'נין - וחוסל",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-20T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Operational counter-terrorism incident involving a foiled attack and elimination of the assailant.",
+      "related_articles": [
+        {
+          "title": "IDF: Terrorist Attempted to Stab Soldier and Was Eliminated",
+          "original_title": "צה\"ל: מחבל ניסה לדקור לוחם צה\"ל וחוסל, אין נפגעים לכוחותינו",
+          "original_language": "he",
+          "summary": "The IDF reported that a terrorist attempted to stab a soldier and was killed, with no injuries to Israeli forces.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "davar1.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qT1I0Q1ZDaERBd2RJamlRSGxzX1JKMFV4ZDdmbnd5a3FqNzdQbVV3b1VMQy0xVWpxVWpBdHlIRjlkdFVOX1dn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0a2100b588984180",
+      "incident_id": "inc-ae14c6a49d6efc0b",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2ZWcnEzSHpvUUo0b0FBWFh5cndyNS1kMVY2dmJzcEpfdU1xM05BR3p1SndrTEthZ0Z4bmFiZWJVQ05zZGRyc3NDNjJwclpHcnZFNUNoMF9hTVF1MHYxMENRNEw4a21pekZzaDN6WHpSYjFiLUJwWFFXRzJHdGhMTnlnMzF6S243SkJYYXpiYzI1T2s?oc=5",
+      "title": "Somali Pirates Hijack Oil Tanker off Yemen",
+      "summary": "Somali pirates have hijacked an oil tanker off the coast of Yemen.",
+      "original_title": "Somali pirates hijack oil tanker off Yemen in latest attack",
+      "original_language": "en",
+      "source": "AP News",
+      "published": "2026-08-20T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "country": "Yemen",
+      "region": "Gulf of Aden / Yemen Coast",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete maritime pirate attack and oil tanker hijacking.",
+      "related_articles": [
+        {
+          "title": "Fresh piracy alarm in Gulf of Aden after tanker hijacking",
+          "original_title": "Fresh piracy alarm in Gulf of Aden after tanker hijacking",
+          "original_language": "en",
+          "summary": "A fresh piracy alert has been issued in the Gulf of Aden following the hijacking of a tanker.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "safety4sea.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS21JbFEyREFYT2pxQXlwaGFvcjdFT1ppUFVuRlJYdWtOUE40LUNqQmNpckFROVhJWDFDSmxkQ2M2MVlVNUk4LWFWaEFiUFBIR0FUaDBsZUJvWEltUXRGQ0poMzNyV3daYjZzeGlYTGxOMUZsOWtHcFZlREM5Si1TM21NOEd5b2dK?oc=5"
+        },
+        {
+          "title": "Sanctioned tanker hijacked in Gulf of Aden",
+          "original_title": "Sanctioned tanker hijacked in Gulf of Aden",
+          "original_language": "en",
+          "summary": "A sanctioned tanker has been reported hijacked by armed actors in the Gulf of Aden.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "Seatrade Maritime News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDFBV3loYTgtY25qNXNWQU1pMGVyUzhBM3NwRjUtdWgyN3M3WjVkQ0FQLWRoUHBSY2dGSGtaTDB5SjVCeWhwUjBqcmZReDBxOGdjcTd2WG5tM0N1NHBpMU9aMzFlRlBfZWM1Y3VrZEwyUGUxOTZNVldMWmRqVmtpSWVGT3F3NHFDNUpZRjdR?oc=5"
+        },
+        {
+          "title": "Somali pirates hijack oil tanker off Yemen in latest attack",
+          "original_title": "Somali pirates hijack oil tanker off Yemen in latest attack",
+          "original_language": "en",
+          "summary": "Somali pirates hijack oil tanker off Yemen in latest attack Los Angeles Times",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "Los Angeles Times",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2M0RDNGdi1paTQ4MXkwU0dpdm9CbU1uQ0Rrc016V0UxU0VxUE1zbENFaWNNNUZ1NXFiUDBSVVJ4RVBGNlVYZmdTLWI4NDFyZzhmdm1keC02MENZdWR3dFROMHZfc3F5RUpwLWJOUVBocnh5Y2NGalFmSFlxWmZDWEpacFV6dVZ6NG9sSWFuRUJOcDhORlEwMDB5bENCQ3Vlc2VUQ3doSi1FMDdmRnpGVEdCbw?oc=5"
+        },
+        {
+          "title": "Somali pirates hijack oil tanker off Yemen in latest attack",
+          "original_title": "Somali pirates hijack oil tanker off Yemen in latest attack",
+          "original_language": "en",
+          "summary": "Somali pirates hijack oil tanker off Yemen in latest attack Toronto Star",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "Toronto Star",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVDdQTXo3dThoYnZkcHJZdFVrY1Eyd3JPc2wxb1Rlc0JHZHl5ekFIdGR0VVAwTGU0ZFl0RGFpT1BpX1ZuRXRHMlc4VlFMWmJfSUd5dWlOanM3UjMyV0E0RDVJZUZ5bnFHR2h1WHduS1Zhc0VDWGpJYlZHSWIzNUV6ZHpfTE1YaHFfNVBNU3NJLXRodk9ZekRIWFQ4SWYyTEZOYTl5SG9rdjlnRjFPQldBRm5nX2pqblZUY24wSmVMOXN5U1piWURacU5uOW9DRFozVzJad3ZRSlo3S2RlVTZPeDMtR1FPZw?oc=5"
+        },
+        {
+          "title": "Somali pirates hijack four ships: Why regional instability is fueling their comeback",
+          "original_title": "Somali pirates hijack four ships: Why regional instability is fueling their comeback",
+          "original_language": "en",
+          "summary": "Somali pirates hijack four ships: Why regional instability is fueling their comeback Moneycontrol.com",
+          "published": "2026-08-21T08:56:57+00:00",
+          "source": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY09lenFTa2c4bFk4a2RfZFFvRE83QzJUMHU3eHhIMGdLQjJrSjg3Zktxbng0LXJXcmtmRmhJb1liZVRhOXRCWEU3Y3p4Q2FXbnVISW5XN2FCeVE0bk1EUmt2eUNVLTRPX3RBemhQdVJSUjU3RFQxclhkcnEwTEVDMTFDTjNZSnJUMGpWaWEzOE5aR0FLbmRRa3dDMjY2TDRxSHhHTFZNenZrTzBIX0VRVnpxUERQNlQ0MTZUcG5ha21ZVGhPZ2RDX3NkVWRFTUhwblF6X21qMNIB3AFBVV95cUxQYXRBeEE2SGNYaHF4ZjZ5T0FjemlycGFtUnJxekRsanJqLUYyTkRTTmFnazJ3Sm5BTDkwMFBRMEpva0d0azAwMFRyUVpiX1B1UlI2UjNkVzBLMnJybUpqc1ozcG5iM2hlTDdZVEpLWGVNWm1JRFE1a2xZTnZDN2dtQWdMQmtMQW9kV0RsN0d2SkNaMWZldUJ4UUMybTlfWXhsNHA0MWJ5bXZQNmJ3YnItSVZpVWctV2pPdUU4RkdnRGhzWTR1WC1IQWZLbVZnQXNvaXdNWUptcHhGMFEy?oc=5"
+        },
+        {
+          "title": "Somali Pirates Hijack Eritrean-Flagged Oil Tanker M.T. Sibu 1 Off Yemen, Take It Toward Puntland",
+          "original_title": "Somali Pirates Hijack Eritrean-Flagged Oil Tanker M.T. Sibu 1 Off Yemen, Take It Toward Puntland",
+          "original_language": "en",
+          "summary": "Somali Pirates Hijack Eritrean-Flagged Oil Tanker M.T. Sibu 1 Off Yemen, Take It Toward Puntland NewsCord",
+          "published": "2026-08-24T00:09:46+00:00",
+          "source": "NewsCord",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQXZabGlUaXEydzJZZEpFakE0VGNvSlNfdTRfcW10MWJjWUhuOXh4ZVNwM2JMazlydHdaeVY0VFpqUmZBSXJfMHpEYk1oM0pKNTNicHFGYzNMc0tmdF9LYzNDb25DUF84ZnRVOTc4Q080a2haY2Y1VWpBanhiQjR1UF9URjIxaTVzZWNoSngwQUJQSVh4U0NFaEtiWm5EYXQyYTdYVTBkSmhSbmJ1ZW5lN3dWUkwxanhxakVWNW43Q3F5TWVWWjZyeE9mZnBtU2pPRWlNcUg4eUVkcGJXazh1YTZvdUtZQTRVM3c?oc=5"
+        },
+        {
+          "title": "Pirates Hijack US-Sanctioned Tanker Off Yemen's Coast",
+          "original_title": "Pirates Hijack US-Sanctioned Tanker Off Yemen's Coast",
+          "original_language": "en",
+          "summary": "Pirates have carried out a hijacking of a US-sanctioned oil tanker off the coast of Yemen.",
+          "published": "2026-08-21T09:34:50+00:00",
+          "source": "energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVVNxb0hXWF9JRTBjX2p1QVphMDhXSE5xcndTNlgyeHExSzBlUWpyQU4yT1VNN2d4QVBYdm1hX05mWXpHUnAwWThrcHF4dmdrX3I5TFRpVWlXZEtDU3FYaGRJLWlrSGlmYjJucGlWZjFQQ0VoYmxLLVUybVo2TWNiX2EtZFk?oc=5"
+        },
+        {
+          "title": "Iran-Linked Oil Tanker Attacked by Somalian Pirates",
+          "original_title": "Iran-Linked Oil Tanker Attacked By Somalian Pirates",
+          "original_language": "en",
+          "summary": "An oil tanker with links to Iran has been attacked by Somali pirates off the coast.",
+          "published": "2026-08-21T16:50:43+00:00",
+          "source": "Marine Link",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnJaYTdzbDI2QXJ2MU9wNkFlWVktSTdmTWpVSjd6djVmVzhkcUtSWmJ2NmpJS2xKNDY5c1hSWkZpNWx6Z1NncVNpMzZhN2xXMGtXRUJpODJ2MHcxV2lPMUhrWlZUbUNiRS1iNFRBQ3FZX193M2FHd1RTNUlRUURWN0tMUEY?oc=5"
+        },
+        {
+          "title": "Shadowy Tanker Broadcasts “Pirates Aboard Help” Sailing Off Yemen",
+          "original_title": "Shadowy Tanker Broadcasts “Pirates Aboard Help” Sailing Off Yemen",
+          "original_language": "en",
+          "summary": "An unidentified tanker off the coast of Yemen broadcasted a distress call indicating pirates were aboard.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "The Maritime Executive",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclNpaEY0OFBRanhWT0xMWHdyWWFhazZjSkhIWGxwMGd2eWdjZ29MRGx5a05peEQ3OEF6TGppTzJIQ3hGS2JUMHNXSjZXM2JaZ0FaTE9yMlUzZlZLdXhBSHFjV2JYMUNQU3FnMmVqY0R2LTdUbklkbGh4MFNTNjUtSVRDY2NxNmdMbGVMRjVXcUpsRnNyNVJwdDhiTHpfN0xRTjFOMg?oc=5"
+        },
+        {
+          "title": "20 Sailors Kidnapped by Somali Pirates Near Yemen on US-Sanctioned Ship",
+          "original_title": "20 sailors kidnapped by Somali pirates near Yemen on US-sanctioned ship",
+          "original_language": "en",
+          "summary": "Somali pirates kidnapped 20 sailors near Yemen after boarding a US-sanctioned ship.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVhOWnFVby01bTRwaHdmSl9sRDdRdWU5YnMzOWdVczJUeC1RMGNxWTBZQjU5U19nM3E5ZlVDRVlXeHVqRG4zNHl0bS1FdzFSWGgxWV9ESGI5VDdObmNmRE9jMnJySE9RMFZaSHM2QVpSUlhueUpYWmtDbkN5MzVCVGNRWnh1OUhJMXF5YlJkWG1HZGcwOExSSUExT2d6NE5lWGFFenRRS05hMkJaUUxjY3QzTE8xdVI2Y0Z4RtIBvAFBVV95cUxQSl82NFAyZl9vZk1PcElHcGU4R0E3RFFXS1FDM1U3UXEzemc5dWd6bjcxbUt5eWJDLVFlVl9rOVo2X0gwTjNOaDlubk5wMkp5TXBVd3g3MTZXdTlISXhkSEltdl81ZGtsSmItNVlKS3BZblQxTllvdk1SNEtFc1JELXc2QTFLNUxoVjhlTG9jaTlSU1Q5ZDNyTWs3QmRLb1BmQ29HbEo3SWpPLTlDQVVlaTROZmdtNVEtZk1Cbw?oc=5"
+        },
+        {
+          "title": "Tanker seized off Yemen",
+          "original_title": "Tanker seized off Yemen as Somali piracy resurges",
+          "original_language": "en",
+          "summary": "A tanker has been seized by pirates off the coast of Yemen, marking a resurgence of Somali piracy.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "Shabelle Media",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZEVsT0d2R3ZHWkhTWDJIMjZLM05UanVJanN1YlFfOUZtcGRiTnNQclNsVzEyUF9hdVZ1ZHE5WUpSbmV6UFBWMk13Wmk4S1B4VEpDaklNaUNfYmdueU5mZFd4bWhmTFBrYWdpRUlOYjFrNGc2blBCSHBvaUdkM2RVMkNB?oc=5"
+        },
+        {
+          "title": "Somali pirates attack oil tanker",
+          "original_title": "Somali Pirates Attack Iranian-Linked Oil Tanker",
+          "original_language": "en",
+          "summary": "Somali pirates have launched an attack on an Iranian-linked oil tanker.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "Marine Link",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNVlaZTBBYWhQQTVPcTdpZFZCYm5TWG45NURHa3NrM2ZMTUxIdElSWUc0NHNtTWY4NDlmb0ktQ3ZuNlhKckJSeDZ1dWpCaDV0RDhYbF9LRTdTMjRSZ2FVamFLLUR6anlxVTJPcHBRQm1zZDRkWTQ1dldXQmVHMXE4WXo1ZnBNR0VmdjFYT0JFaUF5U2l1WVE?oc=5"
+        },
+        {
+          "title": "Somali pirates hijack oil tanker off Yemen",
+          "original_title": "Somali Pirates Hijack Sanctioned Oil Tanker Off Yemen",
+          "original_language": "en",
+          "summary": "Somali pirates have successfully hijacked a commercial oil tanker in waters off the coast of Yemen.",
+          "published": "2026-08-23T07:00:00+00:00",
+          "source": "Shabelle Media",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHkwby1ubUNIOFBRRVVmS0tJZXRHeDNJT2cycC1INnFVUE5QbGhNVk1GbmVBc1QxRmV1VDBJeHpsQ3hQeV9qc3N2SzliWHA0RHZoVmllVl90WnlDYU9NVFJRWjFjLURSck5SQUV4TjZEMUhNb0g4SERVMS00VXVhRGdhbVYycWM?oc=5"
+        },
+        {
+          "title": "Somali pirates hijack oil tanker off Yemen in latest attack",
+          "original_title": "Somali pirates hijack oil tanker off Yemen in latest attack",
+          "original_language": "en",
+          "summary": "Somali pirates hijack oil tanker off Yemen in latest attack Hiiraan Online",
+          "published": "2026-08-23T07:00:00+00:00",
+          "source": "Hiiraan Online",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTVNZUZlRTNfZU9EZUZuYVEzSGYweWJBaExsa3lOUUp3OG9FeUx5S0VRWjIxcHZVUEROanhXb2hrSkhsdkVWU2dKZlYwOFJnR3ZER2h6akRIWDk0MkpuTVFGdDRWcmgya3VMWGo3OGhsUWt3WDFsTmR1Vzd5MWhZeE5WcktRcWJiSTZHc3RQd1BONlR0UWd3RTdZOV94aEo3dm1lZEZTUFNVVEZ6NHl4akVxNms?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d103d00cde7193ec",
+      "incident_id": "inc-074c40c8bd63873b",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ3VwS0dIb1NFdlQzbGtTSTFBR0xpNl9TeG1TeEtCVkVZOXVRenVvTE9OQ0R3WWVFaXV0MF94TndNdWVmSko5U1dMbV80bVczUEZwdW13STl5THJFM2xiRndHS1FPTmV4ZjhWTWlDR2xUYV9GeG13ME9VU1JWRnYybTg1WUtLYURmMmZja2JrTWctVk5RV2VWczFrRW9tQldoekxOVw?oc=5",
+      "title": "Somalia-Linked Pirates Snatch Second Ship in a Week",
+      "summary": "Pirates linked to Somalia have hijacked a second vessel within a week.",
+      "original_title": "Somalia-linked pirates snatch second ship in a week",
+      "original_language": "en",
+      "source": "TradeWinds News",
+      "published": "2026-08-20T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "country": "Somalia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete follow-up report on a sequence of pirate ship hijackings.",
+      "related_articles": []
+    },
+    {
+      "id": "5ac868a2603761a9",
+      "incident_id": "inc-5bbde2e6f45d3897",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0wyOV8wVWo0UFJwdkh0VGVxajFGaS1aOThwYWFuNGhqcmlPdDFVa2prYUhNYmZ6bDdNVC1oWTlneDJQNnVjcU1YVlNXR2R5bkhLWGwtaHpvM3RIY2Iwb2lKY29iVFBCSjJJdzl3V3ZyRUN2X1NBRDNRbGlZd3ZmaGxLN2hlVENwMnhidnZtYjdnQmdrdW80dUpVdFNyUWhqUThuVE96NlFZRTNsWVgtSXJoSzVabmJWbnYya21ZU2JaQQ?oc=5",
+      "title": "Operation Dougoukoloko: FAMa announce the neutralization of about twenty terrorists",
+      "summary": "The Malian Armed Forces announced the neutralization of around twenty terrorists during Operation Dougoukoloko.",
+      "original_title": "Opération Dougoukoloko : les FAMa annoncent la neutralisation d’une vingtaine de terroristes",
+      "original_language": "fr",
+      "source": "malijet.com",
+      "published": "2026-08-20T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "The Malian Armed Forces neutralized about twenty terrorists in a military operation.",
+      "related_articles": [
+        {
+          "title": "Operation Dougoukoloko: Malian Army Neutralizes Two Major Terrorist Groups",
+          "original_title": "Opération Dougoukoloko : l'armée malienne neutralise deux importants groupes terroristes dans le centre du pays",
+          "original_language": "fr",
+          "summary": "During Operation Dougoukoloko, the Malian armed forces neutralized two significant terrorist groups in the center of the country.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "malijet.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVVJpSV9JQWw1ZVd4UWEzeUhjOHg3UHdqdUc5MDVEQ0hzNEJXZDB1aFVmdkIyQVlCQ0MwYXVnMUxtU1E1d3JnZUhnMEZUU1BnWWtieUlvN0ljdE53QzNmcWpIcGRqdkw0WTUzUmI0eHpEdVJZdW1WZzZhX1Q4ZHIyQTJqdWRyQk9jcm1RTWhlVHg3XzNfNXlPSnJ5a25jMzdscHcyNUhXNEZZdXZienFKeVI1Q0l4Wk1Nd09BbnozNXc?oc=5"
+        },
+        {
+          "title": "Mali military neutralizes terrorists in Operation Dougoukoloko",
+          "original_title": "Opération Dougoukoloko : les FAMa neutralisent une vingtaine de terroristes et détruisent plusieurs équipements",
+          "original_language": "fr",
+          "summary": "Malian forces (FAMa) have neutralized approximately twenty terrorists and destroyed several pieces of equipment during Operation Dougoukoloko.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "Maliweb",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWHBNUGM0bjVMUWVDMzFLZ25wVkJHb2NndkdONUVTM0dNbGpVMlJNT2RCRWVsMVlZYTlBNzBQT3JsRExYTjhOek8teGYwWDlGSk9mVXJ0OG5jcklxbV9lSjk2eFYtMndpeUpWcXIxQzI5N2hnVGRldnZhM2I1UFNjUUR0WnlvUEtvU3A1ekxEbl9kaXA2LVZWLXhSTDNINlJ3OVhaNUtUdG5qbWpicFljQTlzWnFkajhwbmQ3VW1idmFXcXhDSW42Y29fRzRUSWpRM0lxYU9Uam9CbnR6SFNpVGZ0QXN5QnBMR0F4b0FB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "62cab80c7db5cf10",
+      "incident_id": "inc-125ea3ee24bfc1db",
+      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOTW9wazV0OHBuaHhkTkhmSGtCMkRDT09tSGlMYWNtUlZDTFdaWUpHNkpYdDYyQTBHRU15UUk3V1RYSE5DNXlheVZJZlA3UHVzQy1mWkl0Y1dsckl1UFBMRVNaTUZXdXlEN3pjekY3QUM3ZU9VVDhPMHVCWWlIN2NMRVdNa2J5Y2RYWHJkdnlkUF92dWVOOWpFYVAwMFVNNm5QLWI2OWt0Q0FueTk1MjhacktnZjVoSkVvOFJVbnR6Y3lIREx0bGJmaENGQmhxeDNPaUNyVXBxUkFQWHFmeFlMekxZOHVJQ3lJTlF2MXpqZVFmMFRjQ3NfLXpZNGhCdHQ2bzdZdzhMVUFXMTNCc1hWRXFTak4xbE1YZjY0X1FaTENubEhITzh4TDkwMTkwNTZIWVVjX09rU0pJMGVsTXp3V2pzcTVQQWJPRGZlUlowSTJlWmd1eElCSEZyUHRqc1VCVHlJd0JORzNzai1ZV1lOZTRBTjY4LUZjQWdCcnBTbGxrN2lHd1k3MEN2REd3U1FjTWR1dTNTRWxEclFYMFFOZ2ZncTlSVHctTnMtcU9Ecm1qdjg0a0pIRE1md1Uxai1WUmxfb1A2V0VGdy1GdmhhTGt0UUk2Q2xvbjVFNkpqQ29teGJSMkdz?oc=5",
+      "title": "US DOJ confirms New York Capitol plot thwarted",
+      "summary": "The US Department of Justice confirmed the disruption of an attack plot targeting the New York Capitol.",
+      "original_title": "وزارة العدل الأميركية: إحباط مخطط لهجوم على كابيتول نيويورك",
+      "original_language": "ar",
+      "source": "الشرق للأخبار",
+      "published": "2026-08-20T07:00:00+00:00",
+      "category": "Chemicals and Explosives",
+      "categories": [
+        "Chemicals and Explosives",
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "United States",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Official confirmation of the New York plot.",
+      "related_articles": [
+        {
+          "title": "New York: Details of thwarted terrorist plot by woman linked to ISIS",
+          "original_title": "نيويورك.. تفاصيل إحباط تفجير إرهابي خططت له امرأة تمهيدا لالتحاقها بـ\"داعش\" في سوريا",
+          "original_language": "ar",
+          "summary": "US authorities disrupted a terrorist plot by a woman planning an attack in New York to facilitate her travel to join ISIS in Syria.",
+          "published": "2026-08-20T22:15:53+00:00",
+          "source": "صحيفة أحوال الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WN1Fwczl1Rk5iX2ZOOFU2a0laNXE4REdNbUpyV05iLUlQYlB1WFpHbE5nWldySFNwZzU0cmVJem9wNmZsMTVJ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "215a404725937c0c",
+      "incident_id": "inc-5238683127b47451",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbW9EYjBOTkFISkxjQ2FkREdpRnI4Y3huQVJfOEZDZ05jV1BzSHItd3ZJT3pKTTVsckRDbXlNbllYVV8zWFc3LWlzWkJvYldNcXMyUTNRWl9WdS0zQXJBeWtFZjNoWVhOaFF1MWdHNUdPb01DTUtSYjRncDA2T0ZkYWg2MG02ckxERUZZbENPTGtaTklhZFVMRi05MnVDNzVuUGp3?oc=5",
+      "title": "Poland detains Ukrainian in assassination plot",
+      "summary": "Poland has detained a Ukrainian national over an alleged assassination plot purportedly backed by Russia.",
+      "original_title": "Poland detains Ukrainian over alleged Russian-backed assassination plot",
+      "original_language": "en",
+      "source": "TVP World",
+      "published": "2026-08-20T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Poland",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a concrete arrest in a plot case involving potential violence.",
+      "related_articles": [
+        {
+          "title": "Poland arrests Ukrainian for car bomb plot",
+          "original_title": "Poland Announces Arrest of Ukrainian Suspected in Failed Irpin Car Bomb Plot",
+          "original_language": "en",
+          "summary": "Polish authorities have arrested a Ukrainian national suspected of involvement in a failed car bomb plot in Irpin.",
+          "published": "2026-08-20T07:00:00+00:00",
+          "source": "Межа. Новини України.",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93NkQ0RGY0WjNtWXI3NXZ2SEdQcDFURTNkTkd5aUttaHdUZXI4a1Z4WWZlRC1tb2QzRE5yenhjeE01SGw0Tnl6dXRfYXlGN09odWhtUGZKbkN2QlNvVmFfRkMxUE44YkJEeTJ4RldwdnE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "de2f33b026989eba",
+      "incident_id": "inc-013391e31a646dc8",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2dxYWE3SnF6TWMtRF9uYXgzdUxVbUxDS1ByVFB5Rm1pcms1MmlLV2pfRXA0X2NwWmhnVjZ4c0FrbmFKaWlad0Z3S2Vma004U1l4T0JZSmY4bmROc1FGeWpVSmhIRE03M21lYXJ2SHRCMk9VZ0dMSDFSamd6ZE5PME4tM0t6dldhcDBQSXBCMzhSRzNialhZVGFLYlBaekxQeUhZRmdBQQ?oc=5",
+      "title": "Boko Haram fighter surrenders with weapon in Borno",
+      "summary": "A Boko Haram fighter surrendered to authorities in Borno State, handing over an AK-47 rifle and ammunition.",
+      "original_title": "Boko Haram Fighter Surrenders with AK-47, 26 Rounds in Borno",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-20T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "Boko Haram",
+      "primary_event_type": "ARREST",
+      "country": "Nigeria",
+      "region": "Borno",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Concrete operational event involving the surrender/capture of a militant and weapons recovery.",
+      "related_articles": []
     }
   ]
 }
