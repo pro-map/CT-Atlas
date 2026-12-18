@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "11dfc8d0e51a8d66121355c03fcbc0e7732c5628824aee31a36c92f126ed1146",
+  "events_sha256": "1ddfe8f29cc5a970696d572a7c552a1469b51645d0ddac6f25a6f9a6000224e0",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 2464,
-      "bytes": 15080254,
-      "sha256": "1ebf79019c2bfcd88e2ea60c0e2cfb7d260de9436f6924242967a9fe395eac37"
+      "events": 2518,
+      "bytes": 15371647,
+      "sha256": "7d34867504a3d7a64b2de88fb30ab8de9aa156147841e56f4c1933fac17235a4"
     },
     "2026-11": {
       "events": 4156,
@@ -220,39 +220,39 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-18T11:19:10.269001+00:00",
-      "last_attempt_at": "2026-12-18T11:19:10.269001+00:00",
-      "published_at": "2026-12-18T11:53:50.162236+00:00",
+      "run_started_at": "2026-12-18T17:18:55.936259+00:00",
+      "last_attempt_at": "2026-12-18T17:18:55.936259+00:00",
+      "published_at": "2026-12-18T17:56:50.587307+00:00",
       "recent": {
-        "candidates": 3624,
-        "reviewed": 3624,
-        "cached": 2930,
-        "new_reviews": 694,
+        "candidates": 3685,
+        "reviewed": 3685,
+        "cached": 2805,
+        "new_reviews": 880,
         "official_auto_accepted": 0,
-        "retained": 124,
-        "rejected": 3500,
+        "retained": 159,
+        "rejected": 3526,
         "pending": 0,
         "status": "complete",
-        "calls": 25,
-        "primary_calls": 18,
-        "overflow_calls": 7,
+        "calls": 38,
+        "primary_calls": 22,
+        "overflow_calls": 16,
         "reasons": [],
-        "window_start": "2026-12-15T11:19:10.269001+00:00",
-        "window_end": "2026-12-18T11:19:10.269001+00:00"
+        "window_start": "2026-12-15T17:18:55.936259+00:00",
+        "window_end": "2026-12-18T17:18:55.936259+00:00"
       },
       "backlog": {
-        "candidates": 635,
-        "reviewed": 635,
-        "cached": 623,
-        "new_reviews": 12,
+        "candidates": 649,
+        "reviewed": 649,
+        "cached": 635,
+        "new_reviews": 14,
         "official_auto_accepted": 0,
-        "retained": 2,
-        "rejected": 633,
+        "retained": 0,
+        "rejected": 649,
         "pending": 0,
         "status": "complete",
-        "calls": 1,
+        "calls": 2,
         "primary_calls": 1,
-        "overflow_calls": 0,
+        "overflow_calls": 1,
         "reasons": []
       },
       "maintenance": {
@@ -273,25 +273,23 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1218,
-          "empty_feeds": 483,
-          "throttled": 17,
-          "failed": 2,
+          "successful": 1220,
+          "empty_feeds": 494,
+          "throttled": 10,
           "deduplicated_urls": 288
         },
         "gdelt": {},
-        "errors": 2,
-        "status": "partial"
+        "errors": 0,
+        "status": "complete"
       },
       "reasons": [
-        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7826,
-        "retired": 478,
-        "cancelled_history": 434,
+        "expired": 7937,
+        "retired": 477,
+        "cancelled_history": 435,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -304,65 +302,65 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 19,
-          "used_today": 19
+          "used_this_run": 23,
+          "used_today": 42
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 7,
-          "used_today": 7
+          "used_this_run": 17,
+          "used_today": 24
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 1,
+        "historical_calls_used": 2,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 11316,
-        "unlocated": 598,
-        "completed_unlocated": 598,
+        "located": 11367,
+        "unlocated": 601,
+        "completed_unlocated": 601,
         "outcome": "success",
-        "processed_this_run": 42,
-        "review_required": 415
+        "processed_this_run": 55,
+        "review_required": 417
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-18T09:28:49.567809+00:00",
+          "last_attempt_at": "2026-12-18T15:28:44.597441+00:00",
           "status": "partial",
-          "reviewed": 131,
-          "pending": 493,
-          "candidates": 624,
-          "recent_pending": 140,
-          "backlog_pending": 353,
+          "reviewed": 123,
+          "pending": 496,
+          "candidates": 619,
+          "recent_pending": 105,
+          "backlog_pending": 391,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 37,
-            "searched_queries": 37,
+            "attempted_queries": 31,
+            "searched_queries": 31,
             "failed_queries": 0,
-            "pending_queries": 13,
+            "pending_queries": 19,
             "complete": false,
             "stop_code": "queue_capacity_reached"
           },
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-18T11:55:05.638935+00:00",
+      "finalized_at": "2026-12-18T17:58:08.910145+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 7
+        "gemini-3.5-flash-lite:503": 17
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 130,
-        "events_published_median_14d": 140.5,
-        "new_reviews": 694,
+        "events_published_last_24h": 122,
+        "events_published_median_14d": 145.0,
+        "new_reviews": 880,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -378,63 +376,56 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 18 Dec, 12:53 Paris: Recent high-consequence counter-terrorism operations include Israeli security forces uncovering a major Hamas network preparing an October 7-style attack in Judea and Samaria, Iraqi forces seizing 181 drones and explosive caches across three warehouses outside Baghdad, and German authorities disrupting extremist plots targeting synagogues in Cologne and Malmö.",
+      "status": "fallback",
+      "model": "gemini-3.5-flash-lite",
+      "window_hours": 24,
+      "generated_at": "2026-12-18T17:56:13.273457+00:00",
+      "candidate_events": 80,
+      "overview": "As of 18 Dec, 18:56 Paris: AI synthesis was unavailable for this update. Top-ranked reports of the last 24 hours, without analysis: Seizure of large drone and combat equipment cache near Baghdad; Iraqi security forces seize drone and explosive cache in Wasit; Terror attack thwarted in St. Petersburg and Leningrad region.",
       "developments": [
         {
-          "event_id": "7b10fa7a5f710ae2",
-          "severity": "CRITICAL",
-          "category": "Counter Terrorism Action",
-          "headline": "Large Hamas network preparing October 7-style attack in Judea and Samaria uncovered",
-          "detail": "Israeli security services uncovered a large Hamas terrorist network that was preparing an October 7-style attack in Judea and Samaria.",
-          "location": "Israel, Judea and Samaria"
-        },
-        {
           "event_id": "650b6adc65b9c193",
-          "severity": "CRITICAL",
-          "category": "Weapons",
+          "severity": "HIGH",
+          "category": "Counter Terrorism Action",
           "headline": "Seizure of large drone and combat equipment cache near Baghdad",
           "detail": "Three large warehouses filled with 181 drones and combat materials were seized by Iraqi forces outside Baghdad.",
-          "location": "Iraq, Baghdad"
+          "location": "Baghdad, Iraq"
         },
         {
-          "event_id": "74e311272958154d",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "North Rhine-Westphalia: Attacks on synagogues in Cologne and Malmö planned",
-          "detail": "Authorities uncover plans for extremist attacks targeting synagogues in Cologne and Malmö.",
-          "location": "Germany, North Rhine-Westphalia"
+          "event_id": "8535a2dc0419c54c",
+          "severity": "SIGNIFICANT",
+          "category": "Chemicals and Explosives",
+          "headline": "Iraqi security forces seize drone and explosive cache in Wasit",
+          "detail": "Alsumaria reports that Iraqi forces seized a warehouse containing explosive drones in Wasit province.",
+          "location": "Wasit, Iraq"
         },
         {
           "event_id": "258edebd8f7c8f56",
-          "severity": "HIGH",
-          "category": "Counter Terrorism Action",
+          "severity": "SIGNIFICANT",
+          "category": "Arrests",
           "headline": "Terror attack thwarted in St. Petersburg and Leningrad region",
           "detail": "Authorities prevented a planned terrorist attack in the St. Petersburg and Leningrad region.",
-          "location": "Russia, Saint Petersburg"
+          "location": "Saint Petersburg, Russia"
         },
         {
-          "event_id": "b1c167d0eb09738f",
-          "severity": "HIGH",
+          "event_id": "4481b8b8fae40a35",
+          "severity": "SIGNIFICANT",
           "category": "Attacks",
-          "headline": "Aden security forces foil Houthi-linked plot targeting military and strategic facilities",
-          "detail": "Security forces in Aden have successfully foiled an alleged Houthi-linked terrorist plot targeting military leaders and strategic facilities.",
-          "location": "Yemen, Aden"
+          "headline": "Explosive attack against public utilities company in Campoalegre, Huila",
+          "detail": "An explosive attack targeted the headquarters of the public utilities company in Campoalegre, Huila, causing material damage.",
+          "location": "Campoalegre, Colombia"
         },
         {
-          "event_id": "6349da7a28775fb5",
-          "severity": "HIGH",
-          "category": "Counter Terrorism Action",
-          "headline": "Israeli security forces capture terrorists planning massive attack after years of preparation",
-          "detail": "Israeli security forces apprehended terrorists who spent five years preparing a massive attack under instructions from Sinwar.",
-          "location": "Israel"
+          "event_id": "7b10fa7a5f710ae2",
+          "severity": "SIGNIFICANT",
+          "category": "Attacks",
+          "headline": "Large Hamas network preparing October 7-style attack in Judea and Samaria uncovered",
+          "detail": "Israeli security services uncovered a large Hamas terrorist network that was preparing an October 7-style attack in Judea and Samaria.",
+          "location": "Judea and Samaria, Israel"
         }
       ],
-      "status": "ok",
-      "model": "gemini-3.5-flash-lite",
-      "window_hours": 24,
-      "generated_at": "2026-12-18T11:53:43.835853+00:00",
-      "candidate_events": 80,
-      "top_hash": "425e8445a9d308c3b2c5a82325396b701280ed4e68018e26c576071c042bf658",
+      "warning": "Gemini trend temporary error 503",
+      "top_hash": "536a34036cea044a4bad21f7d141978a769e2acc2e2992e701c1b35269db097c",
       "top_event_count": 10,
       "reused": false
     },
@@ -712,10 +703,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 92,
-      "corroboration_hold_listed_outlet": 14,
-      "already_reviewed_articles": 2416,
-      "duplicate_input_articles": 9089
+      "corroboration_hold_same_minute_burst": 85,
+      "corroboration_hold_listed_outlet": 15,
+      "already_reviewed_articles": 2266,
+      "duplicate_input_articles": 9109
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -797,8 +788,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-18T11:53:50.162236+00:00",
-    "number_of_events": 11914,
+    "last_updated": "2026-12-18T17:56:50.587307+00:00",
+    "number_of_events": 11968,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -811,23 +802,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 19,
       "ai_for_every_event": true,
-      "cached_events": 11872,
-      "ai_processed_this_run": 42,
-      "ai_pending_at_start": 42,
-      "city": 4353,
-      "region": 3734,
-      "country_capital": 3229,
-      "unlocated": 598,
-      "mapped_total": 11316,
-      "high_confidence": 10255,
-      "medium_confidence": 1143,
-      "low_confidence": 516,
+      "cached_events": 11913,
+      "ai_processed_this_run": 55,
+      "ai_pending_at_start": 55,
+      "city": 4370,
+      "region": 3754,
+      "country_capital": 3243,
+      "unlocated": 601,
+      "mapped_total": 11367,
+      "high_confidence": 10301,
+      "medium_confidence": 1149,
+      "low_confidence": 518,
       "methods": {
-        "ai_city_geonames": 4224,
-        "ai_country_capital": 3228,
-        "ai_region_coordinates": 3731,
-        "ai_unlocated": 181,
-        "unresolved_city_no_capital_fallback": 380,
+        "ai_country_capital": 3242,
+        "ai_city_geonames": 4241,
+        "ai_region_coordinates": 3751,
+        "ai_unlocated": 182,
+        "unresolved_city_no_capital_fallback": 382,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 98,
         "reviewed_unsupported_point_withdrawn": 17,
