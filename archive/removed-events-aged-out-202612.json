@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-19T11:53:32.269248+00:00",
+  "removed_at": "2026-12-19T17:50:25.887227+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -20237,6 +20237,87 @@
       "ai_relevance_score": 75,
       "ai_relevance_reason": "Concrete operational incident where militants were killed while handling explosives.",
       "related_articles": []
+    },
+    {
+      "id": "78e3f9153a712a5d",
+      "incident_id": "inc-5b3293054c1f42fb",
+      "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxQeWFFZzlkQ3Y5ZjNFdlFLT2gtYW5BdnNIY1VIN1ZWa0xDVlFnVW9IZVhRZ1NqcDgtODBNaUYzTnRIUVQ3YVRNb05rUEVlb3NpVExKaWpUa0xuQ3VseXpLenZMS1h0TXp1eGRPTXF3RTB4R0o5TUFHSTlKRHlKTE4zdG9DUWFsRXF3Tnk1NWxud1NUaS1PVGEwLTlSemlicXhRc18tcHVfMmJ6V3RKUzlGckZrY2FlRE9Nc25ZdGlyaFZuNGlMNnZkWXFFSUpKZEdzTV9Ka3pnSkR4R0JTZFp2eFI0MlRuTml1TG5hQVhMNXppSnVkOFFJY3NnblZ1b2JQUElCeW9sVk5wNE9adFBya3VBcXM5SUd0NUdRdmNTT3BfNVpPRWJHbG42SG9jZy1QWGt0MTEyblNLVjhHa3dURUpqTnZkbXlaWVI5bnNiTHJnVWczWU5fajNLRENlNHh2bUdRSnktbXJwSEMydlZOM3lXeXRnUnZBTUVWTlJxMmJuTGU0ZDNSUHVndHlmRE5BQUFwYzljOW5HR0hBM3ZGN0NlWVp3ZlFMQThnTjlzRkM0N0pNUERmSW0wVW9aNXdIX1hDMU9laFRWSDNfcTZveHlXVWxtekhxTWFKV051TC1DTFYzN0NYMFlaelBRNFItbE45bjhsdUduWHhRMGl2ZEQxYTljVm50N2NGV2JWbV9UNHRQd0JtUFZKQmlqV1hVbnAwOGVlc3EyZ0s2bVN0cG1EeTdNeDAzb2trbGhwaw?oc=5",
+      "title": "Clashes between ISIS factions in Nigeria force families to flee",
+      "summary": "Internal clashes between ISIS factions in Nigeria forced local families to flee their homes.",
+      "original_title": "المعارك بين فصائل «داعش» في نيجيريا ترغم عائلاتهم على الفرار",
+      "original_language": "ar",
+      "source": "الشرق الأوسط",
+      "published": "2026-08-21T16:09:11+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports describe internal armed clashes between militant factions (ISIS factions) in Nigeria.",
+      "related_articles": []
+    },
+    {
+      "id": "2196955d7d91a5d4",
+      "incident_id": "inc-319ccac69bc84a0e",
+      "url": "https://www.samaa.tv/2087355575-49-terrorists-killed-in-joint-intelligence-based-operations-in-kp-balochistan",
+      "title": "49 terrorists killed in joint intelligence-based operations in KP and Balochistan",
+      "summary": "Pakistani security forces killed 49 militants during joint intelligence-based counter-terrorism operations across Khyber Pakhtunkhwa and Balochistan.",
+      "original_title": "49 terrorists killed in joint intelligence - based operations in KP , Balochistan",
+      "original_language": "en",
+      "source": "samaa.tv",
+      "published": "2026-08-21T13:30:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "region": "Khyber Pakhtunkhwa and Balochistan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Major counter-terrorism operations resulting in the deaths of numerous militants.",
+      "related_articles": [
+        {
+          "title": "11 terrorists killed in intelligence - based operation in KP , Balochistan",
+          "original_title": "11 terrorists killed in intelligence - based operation in KP , Balochistan",
+          "original_language": "en",
+          "summary": "",
+          "published": "2026-08-27T08:00:00+00:00",
+          "source": "dunyanews.tv",
+          "url": "https://dunyanews.tv/en/Pakistan/969894-11-terrorists-killed-in-intelligencebased-operation-in-kp-balochista"
+        },
+        {
+          "title": "11 terrorists killed in security operations in KP , Balochistan",
+          "original_title": "11 terrorists killed in security operations in KP , Balochistan",
+          "original_language": "en",
+          "summary": "",
+          "published": "2026-08-27T08:30:00+00:00",
+          "source": "arynews.tv",
+          "url": "https://arynews.tv/security-operations-against-terrorists-in-kp-balochistan"
+        },
+        {
+          "title": "11 terrorists killed in intelligence - based operation in KP , Balochistan",
+          "original_title": "11 terrorists killed in intelligence - based operation in KP , Balochistan",
+          "original_language": "en",
+          "summary": "",
+          "published": "2026-08-27T08:30:00+00:00",
+          "source": "thefrontierpost.com",
+          "url": "https://thefrontierpost.com/11-terrorists-killed-in-intelligence-based-operation-in-kp-balochistan/"
+        },
+        {
+          "title": "Security forces kill 11 terrorists in KP, Balochistan operations",
+          "original_title": "Security forces kill 11 terrorists in KP , Balochistan operations",
+          "original_language": "en",
+          "summary": "Pakistani security forces killed 11 terrorists during counter-terrorism operations in Khyber Pakhtunkhwa and Balochistan provinces.",
+          "published": "2026-08-27T05:00:00+00:00",
+          "source": "en.dailypakistan.com.pk",
+          "url": "https://en.dailypakistan.com.pk/27-Aug-2026/security-forces-kill-11-terrorists-in-kp-balochistan-operations"
+        }
+      ]
     }
   ]
 }
