@@ -1,39 +1,39 @@
 {
   "schema_version": 2,
   "status": "partial",
-  "run_started_at": "2026-12-18T17:18:55.936259+00:00",
-  "last_attempt_at": "2026-12-18T17:18:55.936259+00:00",
-  "published_at": "2026-12-18T17:56:50.587307+00:00",
+  "run_started_at": "2026-12-19T05:19:05.286669+00:00",
+  "last_attempt_at": "2026-12-19T05:19:05.286669+00:00",
+  "published_at": "2026-12-19T05:53:06.598743+00:00",
   "recent": {
-    "candidates": 3685,
-    "reviewed": 3685,
-    "cached": 2805,
-    "new_reviews": 880,
+    "candidates": 3571,
+    "reviewed": 3571,
+    "cached": 2593,
+    "new_reviews": 978,
     "official_auto_accepted": 0,
-    "retained": 159,
-    "rejected": 3526,
+    "retained": 225,
+    "rejected": 3346,
     "pending": 0,
     "status": "complete",
-    "calls": 38,
-    "primary_calls": 22,
-    "overflow_calls": 16,
+    "calls": 26,
+    "primary_calls": 25,
+    "overflow_calls": 1,
     "reasons": [],
-    "window_start": "2026-12-15T17:18:55.936259+00:00",
-    "window_end": "2026-12-18T17:18:55.936259+00:00"
+    "window_start": "2026-12-16T05:19:05.286669+00:00",
+    "window_end": "2026-12-19T05:19:05.286669+00:00"
   },
   "backlog": {
-    "candidates": 649,
-    "reviewed": 649,
-    "cached": 635,
-    "new_reviews": 14,
+    "candidates": 638,
+    "reviewed": 638,
+    "cached": 618,
+    "new_reviews": 20,
     "official_auto_accepted": 0,
     "retained": 0,
-    "rejected": 649,
+    "rejected": 638,
     "pending": 0,
     "status": "complete",
-    "calls": 2,
+    "calls": 1,
     "primary_calls": 1,
-    "overflow_calls": 1,
+    "overflow_calls": 0,
     "reasons": []
   },
   "maintenance": {
@@ -54,23 +54,25 @@
   "source": {
     "google": {
       "retry_waves": 0,
-      "successful": 1220,
-      "empty_feeds": 494,
-      "throttled": 10,
-      "deduplicated_urls": 288
+      "successful": 1219,
+      "empty_feeds": 497,
+      "deduplicated_urls": 288,
+      "throttled": 4,
+      "failed": 1
     },
     "gdelt": {},
-    "errors": 0,
-    "status": "complete"
+    "errors": 1,
+    "status": "partial"
   },
   "reasons": [
+    "source_errors",
     "category_pending",
     "geolocation_review_required"
   ],
   "queue_filter": {
-    "expired": 7937,
-    "retired": 477,
-    "cancelled_history": 435,
+    "expired": 8020,
+    "retired": 486,
+    "cancelled_history": 453,
     "duplicates": 0,
     "from_queue": {
       "expired": 0,
@@ -83,29 +85,29 @@
     "primary": {
       "per_run": 100,
       "per_day": 300,
-      "used_this_run": 23,
-      "used_today": 42
+      "used_this_run": 26,
+      "used_today": 68
     },
     "overflow": {
       "model": "gemini-3.1-flash-lite",
       "per_run": 65,
       "per_day": 195,
-      "used_this_run": 17,
-      "used_today": 24
+      "used_this_run": 1,
+      "used_today": 25
     },
     "historical_calls_per_run": 20,
-    "historical_calls_used": 2,
+    "historical_calls_used": 1,
     "maintenance_calls_per_run": 2
   },
   "geolocation": {
     "status": "complete",
     "pending": 0,
-    "located": 11367,
-    "unlocated": 601,
-    "completed_unlocated": 601,
+    "located": 11430,
+    "unlocated": 607,
+    "completed_unlocated": 607,
     "outcome": "success",
-    "processed_this_run": 55,
-    "review_required": 417
+    "processed_this_run": 71,
+    "review_required": 421
   },
   "categories": [
     {
@@ -130,18 +132,18 @@
       "stop_code": "budget_reached"
     }
   ],
-  "finalized_at": "2026-12-18T17:58:08.910145+00:00",
+  "finalized_at": "2026-12-19T05:54:39.746004+00:00",
   "collect_outcome": "success",
   "geolocate_outcome": "success",
   "temporary_failures": {
-    "gemini-3.5-flash-lite:503": 17
+    "gemini-3.5-flash-lite:503": 1
   },
   "health": {
     "state": "healthy",
     "reasons": [],
-    "events_published_last_24h": 122,
-    "events_published_median_14d": 145.0,
-    "new_reviews": 880,
+    "events_published_last_24h": 127,
+    "events_published_median_14d": 148.5,
+    "new_reviews": 978,
     "recent_pending": 0,
     "review_share": 1.0,
     "thresholds": {

@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-18T11:53:07.876321+00:00",
+  "removed_at": "2026-12-19T05:52:38.591539+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -19938,6 +19938,38 @@
       "ai_relevance_score": 65,
       "ai_relevance_reason": "Concrete operational event involving the surrender/capture of a militant and weapons recovery.",
       "related_articles": []
+    },
+    {
+      "id": "0b77243c65b0d0b9",
+      "incident_id": "inc-4c34238559a1ff71",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMjZ2TlF4S1Vib0pLbE9zQ1hyY1hMdkwza2psQ1AwRnotZzF0bmxDUWZnc3pWR1Q5emZuUkw2LXdmS0dDdXJZU0hkZ2tnN0xUakhFaGs4YW1pQnVGSmlKSTFiSmwtR05iYlI5aTVwRlk2aGZtZUptMGtlSmpXWVJzVTRyX1dvU2NfaGM5UVdWQmFEOURqRFptWXBoaXlTYzMzX0dydThKOVp6bmtaSFVIcQ?oc=5",
+      "title": "ISWAP claims responsibility for attack on police station in north-central Nigeria",
+      "summary": "The Islamic State West Africa Province (ISWAP) has claimed responsibility for an armed attack on a police station in north-central Nigeria.",
+      "original_title": "ISWAP Claims Responsibility For Attack On Police Station In North-central Nigeria",
+      "original_language": "en",
+      "source": "HumAngle",
+      "published": "2026-08-21T01:44:22+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "North-Central Nigeria",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Claimed terrorist attack on a law enforcement facility.",
+      "related_articles": [
+        {
+          "title": "Jihadists kill and kidnap civilians in central Nigeria",
+          "original_title": "Nigeria : des dizaines de civils tués et enlevés par des jihadistes dans le centre du pays",
+          "original_language": "fr",
+          "summary": "Dozens of civilians were killed and kidnapped by jihadist groups in central Nigeria.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "maliweb",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSVl6RHR4Sm9ybE9ESFppOVN1d3pZbWp4c2FTdENaLV9qY21raVVnTTY5MEdxMkctN1JXTDZGMTBwcDVnUS1CSDFxVFlacDQtSmZ0ZV9QMDNFUkhtX3dDeGlvdlZqOVAxV3F1ZDFxNmJlclZEWW1hcnJib0lkRjhZSGdLeW0zLW43VEpzanJFNmJhNGk4d2NhQ1hFYTVmQjdxZkRDNVUwUERwMjlWOTFfSXA5X2tFRGdPbjlib1JwSkFPNVZkWmowMl93cVZhaWN0YUd3LUl3?oc=5"
+        }
+      ]
     }
   ]
 }
