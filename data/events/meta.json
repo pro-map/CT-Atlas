@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "07bc28684c89375177e6874008470b0b3fcc188decb3eeeceede029a52bdbe34",
+  "events_sha256": "19c6127ad7dd29baeb17c81e9cf0fb3800e4819a24893091cc7dbdb1e3dd6e41",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,19 +41,19 @@
   ],
   "months": {
     "2026-12": {
-      "events": 2588,
-      "bytes": 15766893,
-      "sha256": "b92d04ceccb7e6c036dbd80b2c3900502a25864efea5ff4b053e5e489a279c4c"
+      "events": 2622,
+      "bytes": 15993888,
+      "sha256": "226d691ac5e6f148cc2786656d4e7c4d49bee3008ca24f31b98af8ce54ffab32"
     },
     "2026-11": {
       "events": 4156,
-      "bytes": 25919622,
-      "sha256": "81ba245ef7a1f0c74e8be6897a94f147dd6005e1d2fd4d711ad39169acb21106"
+      "bytes": 25920393,
+      "sha256": "e375d5ef5aecbd2dab0c278ef32955b15f2a4d1eb17ddde1dc506bacf198b562"
     },
     "2026-10": {
-      "events": 3624,
-      "bytes": 23691637,
-      "sha256": "7f6cda0ba2892aaa2323bf20879da9054a3c965cda4cb5b657a2cffd9d28019b"
+      "events": 3625,
+      "bytes": 23695033,
+      "sha256": "3b892b8ba0f375d6f8b6958c79f8407bab520ca381c91d6dd313cd88b53e9b2e"
     },
     "2026-09": {
       "events": 1503,
@@ -61,9 +61,9 @@
       "sha256": "6ce08bb2f17330faa10fb1b5327dde503b1961185905f480287dda6204eb4455"
     },
     "2026-08": {
-      "events": 166,
-      "bytes": 841140,
-      "sha256": "3c81ac358ec249691e615cc6c55619c22d851e389e81a8452a9749b20f9595d8"
+      "events": 155,
+      "bytes": 805691,
+      "sha256": "376a7c6bb37c803f9aec09ec39540f30f357b9100ca084a6b7c9ae87c5a0632a"
     }
   },
   "metadata": {
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-19T05:19:05.286669+00:00",
-      "last_attempt_at": "2026-12-19T05:19:05.286669+00:00",
-      "published_at": "2026-12-19T05:53:06.598743+00:00",
+      "run_started_at": "2026-12-19T11:19:07.869688+00:00",
+      "last_attempt_at": "2026-12-19T11:19:07.869688+00:00",
+      "published_at": "2026-12-19T11:54:05.977593+00:00",
       "recent": {
-        "candidates": 3571,
-        "reviewed": 3571,
-        "cached": 2593,
-        "new_reviews": 978,
+        "candidates": 3444,
+        "reviewed": 3444,
+        "cached": 2720,
+        "new_reviews": 724,
         "official_auto_accepted": 0,
-        "retained": 225,
-        "rejected": 3346,
+        "retained": 154,
+        "rejected": 3290,
         "pending": 0,
         "status": "complete",
-        "calls": 26,
-        "primary_calls": 25,
-        "overflow_calls": 1,
+        "calls": 25,
+        "primary_calls": 19,
+        "overflow_calls": 6,
         "reasons": [],
-        "window_start": "2026-12-16T05:19:05.286669+00:00",
-        "window_end": "2026-12-19T05:19:05.286669+00:00"
+        "window_start": "2026-12-16T11:19:07.869688+00:00",
+        "window_end": "2026-12-19T11:19:07.869688+00:00"
       },
       "backlog": {
-        "candidates": 638,
-        "reviewed": 638,
-        "cached": 618,
-        "new_reviews": 20,
+        "candidates": 622,
+        "reviewed": 622,
+        "cached": 592,
+        "new_reviews": 30,
         "official_auto_accepted": 0,
-        "retained": 0,
-        "rejected": 638,
+        "retained": 3,
+        "rejected": 619,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -274,9 +274,9 @@
         "google": {
           "retry_waves": 0,
           "successful": 1219,
-          "empty_feeds": 497,
+          "empty_feeds": 509,
+          "throttled": 14,
           "deduplicated_urls": 288,
-          "throttled": 4,
           "failed": 1
         },
         "gdelt": {},
@@ -289,9 +289,9 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 8020,
-        "retired": 486,
-        "cancelled_history": 453,
+        "expired": 7900,
+        "retired": 469,
+        "cancelled_history": 446,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -304,15 +304,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 26,
-          "used_today": 68
+          "used_this_run": 20,
+          "used_today": 20
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 1,
-          "used_today": 25
+          "used_this_run": 6,
+          "used_today": 6
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -321,48 +321,48 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 11430,
-        "unlocated": 607,
-        "completed_unlocated": 607,
+        "located": 11453,
+        "unlocated": 608,
+        "completed_unlocated": 608,
         "outcome": "success",
-        "processed_this_run": 71,
-        "review_required": 421
+        "processed_this_run": 35,
+        "review_required": 422
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-18T15:28:44.597441+00:00",
+          "last_attempt_at": "2026-12-19T09:28:36.667306+00:00",
           "status": "partial",
-          "reviewed": 123,
-          "pending": 496,
-          "candidates": 619,
-          "recent_pending": 105,
-          "backlog_pending": 391,
+          "reviewed": 153,
+          "pending": 493,
+          "candidates": 646,
+          "recent_pending": 13,
+          "backlog_pending": 480,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 31,
-            "searched_queries": 31,
+            "attempted_queries": 36,
+            "searched_queries": 36,
             "failed_queries": 0,
-            "pending_queries": 19,
+            "pending_queries": 14,
             "complete": false,
             "stop_code": "queue_capacity_reached"
           },
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-19T05:54:39.746004+00:00",
+      "finalized_at": "2026-12-19T11:55:07.636087+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 1
+        "gemini-3.5-flash-lite:503": 6
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 127,
-        "events_published_median_14d": 148.5,
-        "new_reviews": 978,
+        "events_published_last_24h": 105,
+        "events_published_median_14d": 143.0,
+        "new_reviews": 724,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -378,63 +378,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 19 Dec, 06:53 Paris: Recent developments highlight significant counter-terrorism actions and attacks across multiple regions, including Israel, Colombia, and Yemen. Israeli security services uncovered a large Hamas network preparing an October 7-style attack in Judea and Samaria. Meanwhile, an explosive attack in Bogota, Colombia, left one person dead and four injured, and security forces in Aden, Yemen, foiled a Houthi-linked plot targeting military and strategic facilities.",
+      "overview": "As of 19 Dec, 12:53 Paris: Recent counter-terrorism reporting highlights several high-consequence attacks and security operations globally, including a deadly church suicide bombing that left 15 dead in northeastern Nigeria, a powerful car bombing in Kyiv, Ukraine, resulting in four deaths and ongoing terrorism investigations, and a major counter-terrorism arrest and foiled attack in Meta, Colombia.",
       "developments": [
         {
-          "event_id": "7b10fa7a5f710ae2",
+          "event_id": "09396ee80cd5254c",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Large Hamas network preparing October 7-style attack in Judea and Samaria uncovered",
-          "detail": "Israeli security services uncovered a large Hamas terrorist network that was preparing an October 7-style attack in Judea and Samaria.",
-          "location": "Israel, Judea and Samaria"
+          "headline": "Suicide bombing at a church in northeastern Nigeria leaves 15 dead",
+          "detail": "A suicide bombing attack targeting a church in northeastern Nigeria has resulted in 15 deaths.",
+          "location": "Nigeria, northeastern Nigeria"
         },
         {
-          "event_id": "934afa11d86fb625",
+          "event_id": "0f641f1468421ccb",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Bogota terrorist attack leaves one dead and four injured",
-          "detail": "An attack in Bogota left one person dead and four others injured.",
-          "location": "Colombia, Bogotá"
-        },
-        {
-          "event_id": "b1c167d0eb09738f",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Aden security forces foil Houthi-linked plot targeting military and strategic facilities",
-          "detail": "Security forces in Aden successfully foiled an alleged Houthi-linked terrorist plot targeting military leaders and strategic facilities.",
-          "location": "Yemen, Aden"
+          "headline": "Severe Car Explosion in Central Kyiv Leaves Four Dead and One Injured",
+          "detail": "A powerful car explosion in central Kyiv resulted in four deaths and one injury, with authorities investigating the possibility of a terrorist attack.",
+          "location": "Ukraine, Kyiv"
         },
         {
           "event_id": "ebcc35b842502c20",
-          "severity": "HIGH",
+          "severity": "CRITICAL",
           "category": "Counter Terrorism Action",
           "headline": "Arrest of 'Sombra' and foiled attack in Meta",
           "detail": "Authorities captured an individual known as 'Sombra', effectively foiling a planned attack against security forces in Meta.",
           "location": "Colombia, Meta"
         },
         {
-          "event_id": "8535a2dc0419c54c",
+          "event_id": "934afa11d86fb625",
           "severity": "HIGH",
-          "category": "Chemicals and Explosives",
-          "headline": "Iraqi security forces seize drone and explosive cache in Wasit",
-          "detail": "Alsumaria reports that Iraqi forces seized a warehouse containing explosive drones in Wasit province.",
-          "location": "Iraq, Wasit"
+          "category": "Attacks",
+          "headline": "Bogota terrorist attack leaves one dead and four injured",
+          "detail": "An attack in Bogota leaves one person dead and four others injured.",
+          "location": "Colombia, Bogotá"
         },
         {
-          "event_id": "aa57089112bfe73f",
-          "severity": "SIGNIFICANT",
+          "event_id": "ee71d889155fb149",
+          "severity": "HIGH",
           "category": "Arrests",
-          "headline": "Mayor of Noisy-le-Sec placed in police custody for glorification of terrorism",
-          "detail": "The Communist mayor of Noisy-le-Sec, Olivier Sarrabeyrouse, was placed in police custody as part of an investigation into the glorification of terrorism.",
-          "location": "France, Noisy-le-Sec"
+          "headline": "ISIS leader Suleiman Al-Akkal arrested in Syria",
+          "detail": "Syrian authorities arrested Suleiman Al-Akkal, a key leader in the Islamic State, linked to past high-profile atrocities.",
+          "location": "Syria"
+        },
+        {
+          "event_id": "3f1b4dc83a649aeb",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Soldiers killed and wounded in ISIS attack on Kirkuk polling station",
+          "detail": "Iraqi soldiers were killed and wounded when ISIS militants attacked a polling station in Kirkuk.",
+          "location": "Iraq, Kirkuk"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-19T05:53:00.224179+00:00",
+      "generated_at": "2026-12-19T11:53:59.902093+00:00",
       "candidate_events": 80,
-      "top_hash": "ca497925466823f212e66b934cf00aeb4392f91bdb5e4798766e4cfebf548de7",
+      "top_hash": "834a290b3dec1d050bb65ce0394674615dcc84cf2ec196a4a32ed21ea62c6cb6",
       "top_event_count": 10,
       "reused": false
     },
@@ -712,10 +712,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 77,
-      "corroboration_hold_listed_outlet": 8,
-      "already_reviewed_articles": 2195,
-      "duplicate_input_articles": 9078
+      "corroboration_hold_same_minute_burst": 73,
+      "corroboration_hold_listed_outlet": 7,
+      "already_reviewed_articles": 2262,
+      "duplicate_input_articles": 9017
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -797,8 +797,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-19T05:53:06.598743+00:00",
-    "number_of_events": 12037,
+    "last_updated": "2026-12-19T11:54:05.977593+00:00",
+    "number_of_events": 12061,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -811,22 +811,22 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 19,
       "ai_for_every_event": true,
-      "cached_events": 11966,
-      "ai_processed_this_run": 71,
-      "ai_pending_at_start": 71,
-      "city": 4399,
-      "region": 3771,
-      "country_capital": 3260,
-      "unlocated": 607,
-      "mapped_total": 11430,
-      "high_confidence": 10357,
-      "medium_confidence": 1155,
-      "low_confidence": 525,
+      "cached_events": 12026,
+      "ai_processed_this_run": 35,
+      "ai_pending_at_start": 35,
+      "city": 4408,
+      "region": 3779,
+      "country_capital": 3266,
+      "unlocated": 608,
+      "mapped_total": 11453,
+      "high_confidence": 10378,
+      "medium_confidence": 1156,
+      "low_confidence": 527,
       "methods": {
-        "unresolved_city_no_capital_fallback": 386,
-        "ai_region_coordinates": 3768,
-        "ai_country_capital": 3259,
-        "ai_city_geonames": 4270,
+        "ai_city_geonames": 4279,
+        "ai_region_coordinates": 3776,
+        "ai_country_capital": 3265,
+        "unresolved_city_no_capital_fallback": 387,
         "ai_unlocated": 184,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 98,

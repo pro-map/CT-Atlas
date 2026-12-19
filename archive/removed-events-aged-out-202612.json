@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-19T05:52:38.591539+00:00",
+  "removed_at": "2026-12-19T11:53:32.269248+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -19970,6 +19970,273 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSVl6RHR4Sm9ybE9ESFppOVN1d3pZbWp4c2FTdENaLV9qY21raVVnTTY5MEdxMkctN1JXTDZGMTBwcDVnUS1CSDFxVFlacDQtSmZ0ZV9QMDNFUkhtX3dDeGlvdlZqOVAxV3F1ZDFxNmJlclZEWW1hcnJib0lkRjhZSGdLeW0zLW43VEpzanJFNmJhNGk4d2NhQ1hFYTVmQjdxZkRDNVUwUERwMjlWOTFfSXA5X2tFRGdPbjlib1JwSkFPNVZkWmowMl93cVZhaWN0YUd3LUl3?oc=5"
         }
       ]
+    },
+    {
+      "id": "5a5efaf7433d597c",
+      "incident_id": "inc-4529bf22813528f1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Fb0pVSHk3OHZyZ0FRVmp4MWoySnZUeWMwVE5LMlVTX25kSkJMTGJNcTluVTJIUW1nRjJWRzJlQXRpdDkwbGlZ?oc=5",
+      "title": "DRC rebels alleged to be involved in Ebola infection plot",
+      "summary": "Armed rebels in the Democratic Republic of the Congo have reportedly imposed a travel ban following allegations of a plot to spread Ebola infections.",
+      "original_title": "DR Congo Rebels Impose Travel Ban Amid Ebola ‘Infection Plot’ Allegations",
+      "original_language": "en",
+      "source": "ABC NEWS NEPAL",
+      "published": "2026-08-21T10:11:50+00:00",
+      "category": "Biological Terrorism",
+      "categories": [
+        "Biological Terrorism"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "Democratic Republic of the Congo",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "This reports on an alleged terrorist-nexus plot involving the deliberate spread of a biological agent, meeting the criteria for a Biological Terrorism event.",
+      "related_articles": []
+    },
+    {
+      "id": "9c3a27163ae99150",
+      "incident_id": "inc-f24835662996e074",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSVl6RHR4Sm9ybE9ESFppOVN1d3pZbWp4c2FTdENaLV9qY21raVVnTTY5MEdxMkctN1JXTDZGMTBwcDVnUS1CSDFxVFlacDQtSmZ0ZV9QMDNFUkhtX3dDeGlvdlZqOVAxV3F1ZDFxNmJlclZEWW1hcnJib0lkRjhZSGdLeW0zLW43VEpzanJFNmJhNGk4d2NhQ1hFYTVmQjdxZkRDNVUwUERwMjlWOTFfSXA5X2tFRGdPbjlib1JwSkFPNVZkWmowMl93cVZhaWN0YUd3LUl3?oc=5",
+      "title": "Dozens of Civilians Killed and Abducted by Jihadists in Central Nigeria",
+      "summary": "Dozens of civilians were killed and abducted by jihadists in central Nigeria.",
+      "original_title": "Nigeria : des dizaines de civils tués et enlevés par des jihadistes dans le centre du pays",
+      "original_language": "fr",
+      "source": "Maliweb",
+      "published": "2026-08-21T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "Central Nigeria",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete militant attack and mass abduction of civilians.",
+      "related_articles": [
+        {
+          "title": "Bandits kill JTF member and abduct mother and son in Kaduna",
+          "original_title": "Bandits kill JTF member, abduct mother, son in Kaduna",
+          "original_language": "en",
+          "summary": "Armed bandits killed a member of the Joint Task Force (JTF) and abducted a mother and her son in Kaduna State, Nigeria.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "Daily Trust",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOWRyQUlfeFAxNHZHM1JsSDdKMzBla1MtMDNoNHV6X05GcDViZEM0VE9sMWFWNUZ4OU5pTzdjSUFIYU52UXN3YkM3VmRrMlMxdEp4RWt2bFhvSTZXSXdVMEdTazRQbXlaNXBxMFc2NnVjZkRoMUh2bHl4QmFzNG1KZQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7a5808ece8507d62",
+      "incident_id": "inc-27b8f5bb1061b502",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc2MxOGY5a0FMME93UUViY1ZtSzlDYWlLaEYtdWdiNHJ3YmRnQkhvNlN5MEJFd094dVVOaFpVTHVUR1FPZkw2a2NNcE5STW82c21wbUN0V3BpYk9tUDNWMHJZVlctOHFZQTJ0akIyTnNJYnhEdTl6aVZrN1pCY01hRGJic0ZtVkNVcEc0VmRHOFVTaHBSMUZFRFg0S0dKU00zQnBmYjlJOGsxTTZ3YllNTUtNYkVjUVpGMC1pYjBxSk42Q3UxT2o5UlVReU5oS2YxR1ZubmQ4ZnE3bzg3Rmc?oc=5",
+      "title": "Father of Dizengoff Street terrorist killed during IDF operation in Jenin",
+      "summary": "The father of the perpetrator of the Dizengoff Street terrorist attack was killed during an IDF operation in Jenin.",
+      "original_title": "Father Of Dizengoff Street Terrorist Killed During IDF Operation In Jenin",
+      "original_language": "en",
+      "source": "i24NEWS",
+      "published": "2026-08-21T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "An individual was killed during a counter-terrorism operation conducted in Jenin.",
+      "related_articles": []
+    },
+    {
+      "id": "d45513ec8097b03c",
+      "incident_id": "inc-2d48f01c901fd43e",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHpYMUw1RThmVkJpUWtfTlY1Q05JRnRWczlPRUFnTkJIREwwMVJEcjkxa3VrUTJJVS1mckM4WG94VVFJM2c5Z3dsQ3dDamlFdVZoanc0WlZ1VVZmczh1ZXk3VlQ4dDM2ZV9wc0lxTVluUjFKbnpwWmhFT2ZEZmV0RHhR?oc=5",
+      "title": "Weapons cache in forest: Authorities suspect Russian secret service behind depot near Berlin",
+      "summary": "German authorities are investigating a weapons cache discovered in a forest near Berlin, suspecting involvement by Russian intelligence.",
+      "original_title": "Waffenversteck im Wald: Behörden vermuten russischen Geheimdienst hinter dem Depot bei Berlin",
+      "original_language": "de",
+      "source": "tagesschau.de",
+      "published": "2026-08-21T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "WEAPONS",
+      "country": "Germany",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "German authorities discovered a suspicious weapons cache and launched an investigation.",
+      "related_articles": []
+    },
+    {
+      "id": "50abf7998f3492b5",
+      "incident_id": "inc-b5d93855aeabf70e",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNlVXY2J2YzAwVzFuUDU5SVYwY0NmNFN2UG1LWkowQnF2SmNqV0FyVTA5T0FGYmJ6amVMSlA4ckVyaXpzRzVXTkRSb2pSQUZ5Wk82cW9pQ1lCaC1JUkJqY1RTeDVBdkd2WThkMEIxRjJ6cHpFTUIxandZb1BDN0FLT2xFaUZDZw?oc=5",
+      "title": "Nord Stream suspect placed in pre-trial detention after arrest in Croatia",
+      "summary": "A suspect linked to the Nord Stream pipeline sabotage has been placed in pre-trial detention following arrest in Croatia.",
+      "original_title": "Nord-Stream-Verdächtiger kommt nach Festnahme in Kroatien in U-Haft",
+      "original_language": "de",
+      "source": "tagesschau.de",
+      "published": "2026-08-21T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Croatia",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Concrete judicial and detention update concerning a major sabotage investigation.",
+      "related_articles": []
+    },
+    {
+      "id": "fdca8c1ec6735c0a",
+      "incident_id": "inc-d9491f9f8b1baaa6",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QQ2tOVWtHR3d5NnF2YXBmOENncXhib3pSVE1CN0tPODFYaU9TQWt6QnI1RUZNSjk5cXRGR0t6alRweG1NQURRbXdDOTNqbEXSAUtBVV95cUxQVnR6QWdjMzJURUdIeTYxZWlWNUxOU2tLRExjMVpMSEdTVHJzd2EyRjZGWU12RnNyX0NzWS1YUEtGTUpnVHBqRmV1UGc?oc=5",
+      "title": "Foreign national involved in preparing a terrorist attack in Moscow detained in Murmansk region",
+      "summary": "Russian security services detained a foreign national in the Murmansk region who was allegedly preparing a terrorist attack in Moscow.",
+      "original_title": "В Мурманской области задержан иностранец, участвовавший в подготовке теракта в Москве",
+      "original_language": "ru",
+      "source": "Интерфакс",
+      "published": "2026-08-21T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "region": "Murmansk Oblast",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Russian security services detained a suspect preparing a terrorist attack.",
+      "related_articles": [
+        {
+          "title": "FSB reports increased attempts by Kyiv to conduct drone terrorist attacks in the Moscow region",
+          "original_title": "ФСБ сообщила об активизации попыток Киева совершить теракт с использованием БПЛА в Московском регионе",
+          "original_language": "ru",
+          "summary": "The Russian FSB stated that there has been an intensification of attempts by Kyiv to carry out terrorist attacks using UAVs in the Moscow region.",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "Интерфакс",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RRlF0VzJOYTlWaXhqS28wNFhTVEM4WmU1SnFiUHQ3eHUzejE1YjhPUnZjUnhSODM1aDBrblp6dTYxSDZ3V2gzT0JrbU9sY2PSAUtBVV95cUxPa3hwcXJsZXZuTnd3R3JrYkFqWDh4cUhaeHpXWUN3eWhTNEFZZG1xOGNYaktQQ3U4MGVicVc1Ym55U2Q1UmRwODJKak0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "de7d80ba5c983733",
+      "incident_id": "inc-125ea3ee24bfc1db",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQUHJzZjdRczA4TlA2SXNnS1JfUW9XbldxOVBCelpkaDZfTVp1dXdyRWhNQ0Z3bkxKOUNCVnp2SlpfdTl1SGpXa29tYkloeVBFYUZPM2NrWkJ4ZHRGTzlUc0FwTFRRUEhEamVxWkMwWVJCSENHWHpRWmdldWZJbXZBNkV3ZUEzMDVOVnVIU2NYX3NGSkpKT2VWbU9DRGlxc1kwcmdYWmt4V2gtcTlXSTdBY2dpU3Nydk1Zc0RmTWJTVE83cWh5alFLY0xYSjk5TmROU3RNQndUbzQwNUJUeGRvdHVCME1RcTNKeXYxZk9HQWk1ZXZJYXE1c3dUVG5XRFZVVENoUUtEeWt4emk0bkJ6TG1tMzU3Y1laSTl0OV9VZ3hHWVRHZ2dFWmVHRDRPUl95UVZsSNIBugJBVV95cUxQUjNiTVRKZ3RSMXY5TVMzbm1DXzloZWJ6RXJiSGFxb2RSNlN4Q3l0LVFuaC1RWHZLZGNKOExUZzFRVmVMZkNWRnFRUmg0MkoxVWRQUHlRdXJ4RDBfTlJQMWxQakl4RFU5YUFoZjRBQmJWZzRtbzhPc0VpYlFHVmk2QVFSXzh1V3RJcC1qWkxQbk0tdzVaTjdsNUNxVHFoMHZYUXUyeUR1Q3ZCek5uSkpsV1JjQlNxSVRkei1PYzFzYmVHQUJmc21PWmlhdVZmOVQtb2hmRWM1NWdqZGU5ODYxVDEwYzBzSlB0MWRBbWp4NFI3WmVZTk9vRWJMWXdTRnNneEZ6WEpreV9ndE1jMUxzUGtuZVVZSERrQm93VGZodDZzeVFCN2F1c19PeDVOR0QzVFlvQ3BxTnV0UQ?oc=5",
+      "title": "Thwarting a Daesh Terrorist Attack in New York",
+      "summary": "Authorities successfully thwarted a planned terrorist attack linked to Daesh in New York.",
+      "original_title": "إحباط هجوم إرهابي لداعش في نيويورك",
+      "original_language": "ar",
+      "source": "سكاي نيوز عربية",
+      "published": "2026-08-21T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "United States",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Authorities thwarted a planned ISIS-linked terrorist attack in New York.",
+      "related_articles": []
+    },
+    {
+      "id": "b7485b83b0e07cdf",
+      "incident_id": "inc-a83108214ce3f70b",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZHJPdkE0X3dBVFFIUlNhSUlCYzBMb3RNSG9wWGY2VWhndHdqdl9kX0ZHMEVjVFFkMnVsblJ0Q1RmNE10M0F2V2FlTnBHYUJVOVgtSTlpbmxsUEZyeklkY3VndndzbVY3M3VsVzY5RUVPYzJuZVdKLTN0eHVsUkVTRmRJVFlKaEJJTUFqN25pQ01yeVI3RnFacjRCQ19tQllnMlRj0gGoAUFVX3lxTFBidVJaSDFGc3FhRDJDMlU5MzVZSTFTWWtDNlp1ZUVSaGZUR2pseFJETEJNQ2pEVXVZOWpiTmo5UFRZU29DTUxxaWVXeEF3SUZ4cGkyekxvSThzWlBwaTloQzhFQ2lsTWo1b0VjcXBGb2tfYkhZV1RibW9IX3NkZjZxT2k4djJsa05PTzl0LV8wT0tIRlhFQzZFRFpaMS1DS3BrcjlQNW9Jbg?oc=5",
+      "title": "Taliban Release Two Detained UN Staff Members in Afghanistan",
+      "summary": "The Taliban authorities have released two UN staff members who were previously detained in Afghanistan.",
+      "original_title": "Taliban release two detained UN staff members in Afghanistan",
+      "original_language": "en",
+      "source": "Al Jazeera",
+      "published": "2026-08-21T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "Taliban",
+      "primary_event_type": "ARREST",
+      "country": "Afghanistan",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Concrete operational update regarding detentions by the Taliban in Afghanistan.",
+      "related_articles": [
+        {
+          "title": "Taliban release two detained UN staff members in Afghanistan - Al Jazeera",
+          "original_title": "Taliban release two detained UN staff members in Afghanistan - Al Jazeera",
+          "original_language": "en",
+          "summary": "Taliban release two detained UN staff members in Afghanistan - Al Jazeera Al Jazeera",
+          "published": "2026-08-21T07:00:00+00:00",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkNSa0VZZzFwS183MkZDVVE2eXBCT053Rl9PNVV3NWZLcXBKZ2lQYnJsSENhZks2NmpZRG9fMDZjR0dPRTg3aFozRkE3QTJXcHRweXlOWmdLbW9TZXljYUdmSkZJdEV6S0hsSUUyUGRqQjNpZFdIVzBzVW1PTXE2c1hicFZpSUR4NEVQaUJJbDFRRnZCUEltMTJkM2FNM09pMVMxcWdqMU1raDFmR0pOdko3RGJTUnVqV20zbA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4dc28d2a319f6270",
+      "incident_id": "inc-bf84c0ff1d31e382",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeWJBbGdIYV8tT1FpVHA1cWVKQTk1bzVJMW15bUlzQVIyZ29GMW84SUdURG9uRGtCVHl2cTF2UzNmajVqUWp2SlNoR0VHRzNzcnhRYnRleFQxSDdkUlFXOW9fTURLaG92NmJfV0VBcHlHSUdNRGppSHU2VTBJakFwb2NhRHNFTE42bTNxRnlxajFYUlBjQWJweGpyTzdwanB0aFRUeHlYS3BLSnhxc045VkhVZUtkRjBFdllPVFBIbHVCcTdKb3c?oc=5",
+      "title": "Terrorist family members surrender in Mafa",
+      "summary": "Ten family members of terrorists and 24 children have surrendered to authorities in Mafa, Nigeria, following factional clashes between extremist groups.",
+      "original_title": "10 Terrorists’ Family Members, 24 Children Surrender in Mafa After Factional Clashes",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-21T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Nigeria",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports a concrete development involving the surrender of individuals linked to terrorist factions.",
+      "related_articles": []
+    },
+    {
+      "id": "ae72ef716090bbac",
+      "incident_id": "inc-76e4b02a414ddc04",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBGa1p1SHBfZjJ3TFRSc29YYkNCS2lHUDRDdG9TRHJPb0pWVFQxS3l3UE80LVItZW9GV2ROZnRQQVdiVE1CaHlRZ3VxOC10Y0NNMmNVUERzRHoxakJ6c0pIamZmS1lxM2RnYkNZaVQ2WFZqcE5oSFRSLVdFaWdHb2QtQ2V4bFJ6cXdEMTRocW1tNTdrV3JlcGZ0X2ZGUC1qRVlKeURrb0duQXRIWUZJ?oc=5",
+      "title": "Two suspected terrorists arrested in Adamawa",
+      "summary": "Troops arrested two suspected terrorists and recovered weapons in Adamawa state.",
+      "original_title": "Troops Arrest Two Suspected Terrorists, Recover Weapons in Adamawa",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-21T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Nigeria",
+      "region": "Adamawa",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Report of a concrete arrest operation.",
+      "related_articles": []
+    },
+    {
+      "id": "a2af7cad930b42d2",
+      "incident_id": "inc-faeba30806b72fc7",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0VCdDlZcU92YjY4TDlvd21Rd1BLaU9OWXdxajIyWURTWEtrUll5alNwejBLLVVoS2F6SG91VVJjNHAyY1pIdmxKbWR2MzJPbkJPQTJnSGdkaEZYbkdSc283WjRPa1dLb0pSU0hmN2ZvdzBNT2dtN2dpT2w0OWF6UGNKREh2MWNvbjdSNUdXcXFHUkhfTV9IZnNjRlFPSURpa0JUWg?oc=5",
+      "title": "Two Al-Shabaab members killed while planting explosives in Mahaday",
+      "summary": "Police report that two Al-Shabaab members were killed while attempting to plant explosives in Mahaday.",
+      "original_title": "Two Al-Shabaab Members Killed While Planting Explosives in Mahaday, Police Say",
+      "original_language": "en",
+      "source": "Goobjoog English",
+      "published": "2026-08-21T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete operational incident where militants were killed while handling explosives.",
+      "related_articles": []
     }
   ]
 }
