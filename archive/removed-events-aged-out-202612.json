@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-19T17:50:25.887227+00:00",
+  "removed_at": "2026-12-20T11:51:31.186130+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -20318,6 +20318,253 @@
           "url": "https://en.dailypakistan.com.pk/27-Aug-2026/security-forces-kill-11-terrorists-in-kp-balochistan-operations"
         }
       ]
+    },
+    {
+      "id": "e987ddfcf2ad171c",
+      "incident_id": "inc-e7d30df8ef1959bc",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnOThpX29BNjNHc0tnS3dSdnB5Z1ZtMVlXR05jcGdHUUxFc2RFeHRZVmsxSm1LUWVoNlNDWUFEN1Y3NVFZQ3BFWXVmaHE0c3BQVklVYjBrajNlYXVBUG1hU0FDbkJpLVF2azZNb2JaVkJ1Q0thT2NYajYwTVVod2c?oc=5",
+      "title": "Messaging records show how would-be bomber joined ISIS before plotting attack",
+      "summary": "Court and investigative records reveal communications showing an individual joining ISIS and planning a bomb attack.",
+      "original_title": "Chilling messages show how would-be bomber joined ISIS before 'plotting attack'",
+      "original_language": "en",
+      "source": "The Sun",
+      "published": "2026-08-22T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "United Kingdom",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Discloses concrete operational plotting and messaging evidence regarding an ISIS terror plot.",
+      "related_articles": []
+    },
+    {
+      "id": "120993ff1b07813b",
+      "incident_id": "inc-61c7686005c8a4cd",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CVjVNYWtabjBmX01wVnJRNTJvNWVKNlBWTWVidVBwSV9pWmVxZXhfeXJ1blpfb3Utc3c5UWUxeFY4SFlHRW4yUnhrMGIxWFZ0T3kwNktKWVNxUQ?oc=5",
+      "title": "IDF strikes terrorist in Damascus area posing immediate threat",
+      "summary": "The IDF targeted and struck a terrorist in the Damascus area who posed an immediate threat.",
+      "original_title": "צה\"ל תקף מחבל באזור דמשק: \"היווה איום מיידי\"",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-22T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Syria",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Targeted counter-terrorism strike against a specific militant threat.",
+      "related_articles": []
+    },
+    {
+      "id": "b6dce3119126feef",
+      "incident_id": "inc-6331d9844a516097",
+      "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPeWRJVFlYNGNlLW90YzF6VFM4X254bHRmRGJKYjVmdld2OFcybUt6QkZMenRTWi1qRV9fR3h2N3pNVF8zbXlHSlBNRXpkOHhLQWs1aHh0QU84X212OFYxTjBxSGpfZmtpT2ZQc0ZnNklfbEVwQjBFSVN4Y0p0VEN0YlJ3X0hLa0tTUWMtc3lHcHhQLUZoenRaS2xTb24yTFVfUHRUV05XYUtJcGNYSWM1TzN5bUdNdkU4Z1BfeVh0OGpkckd3a0o2VTRtZXYtY0NheFNPVkhCNFFZU19TVnFfLU8xb2h6U0N2QktvQnJ0M0I5dGdDSXRvS1l1dUk0SDd4R1pxa1QtcVZ4RElYcVJUSm9JQXZMbGZfNTE4aENmNGwyV09PZWZ1UEZOVTZ6azAyUlRCRFZnVDhYaEhMdllwdmwxVzBNNlc1ZkowRVZoN2FjcW5lcW5jNzkySEdoenlnZnBLX1BZM1ZWWlp0RFFVMEpZVlNuNUhGOVpYVzk0dXUxM2hkR1ZubnhCLWxScEVVMUpjNFBnd2RnUXYxSkg3ZmEyMFRTZlJ2bGJ4M2ZRMHZxWnlQTndoc3VQd0VKUTJpM2xtZHp4NF9BbDg3Wmx6T2h1OV9OdTdSNDRKWE84ZVJ2TnE3ZXZaekpkcmViN0ZhWUxoM19MMXlOM3oxREV6NFdYVTNDZHVjbDNxbXhLR0dzYWlaSU9ZQ1BKT0Z6NHQxejB1bWF3?oc=5",
+      "title": "Syrian security personnel injured in bus bombing near Damascus",
+      "summary": "Several Syrian security personnel were wounded following a bomb attack targeting a bus near Damascus.",
+      "original_title": "إصابة عناصر من الأمن السوري في تفجير حافلة قرب دمشق",
+      "original_language": "ar",
+      "source": "Mosaique FM",
+      "published": "2026-08-22T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Chemicals and Explosives",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Syria",
+      "ai_relevance_score": 95,
+      "ai_relevance_reason": "Concrete bomb attack causing casualties among security personnel.",
+      "related_articles": [
+        {
+          "title": "Security bus targeted by explosive in Damascus",
+          "original_title": "عبوة ناسفة تستهدف حافلة أمن في دمشق",
+          "original_language": "ar",
+          "summary": "A security bus was targeted by an explosive device in Damascus, Syria.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "عكاظ",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fMW9pSG5xNVFrR09XZTFLMHFSdnV2dlNuUEtjU1Z6TkdXdThpb2YxTFlnamF3Y0VsMjdrVFFscHd1VlRBVEpUSGdMMUFSMlFVb0VLSFFR0gFUQVVfeXFMT29ueTZlUVJIZHJyOGlFaUtIOWN6QV9SQWMzME5RbGFaY2NBTUhLM1ctVUlBZ1cyWjMxRHhPak4zVFpzY3RzRC1YUzFvVkNadXZfaE1F?oc=5"
+        },
+        {
+          "title": "Damascus bus bombing and cell dismantlement",
+          "original_title": "عبوة تضرب حافلة أمن قرب دمشق.. وتفكيك خلية لداعش شرقا",
+          "original_language": "ar",
+          "summary": "A security bus was hit by an explosive near Damascus, while an ISIS cell was dismantled in eastern Syria.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "سكاي نيوز عربية",
+          "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSUhZWVdzZV90OGhMTURnczNuSXpVd3Vra0R2QTZFaVpvTnVZMlYyTjVmd0wzTVUtYXg3V193TC1rb1ZPeEtaM0M3eXZxcExJSjJTSnhteEk3SXNON1l2aVJWcUZXQXBfcDdZRW1pelA2a0NxSk8zVGJPckx5MGxBV0ZVbFE0UUxKSEJ4YXJ1M1p3WWVIV0Y1YlVMV2RBNkdpb2JxU0NIUXF3T3BhM0gwNFdVUFJ3bFczMXVQbUJqOFoyOFlYWUtaOC1Sc0VUN3lEUHN2RGF6d2xlRVJzemd5U3d0RkFoYzFSeDNENHdTakZZMW1XSXVZWDVQNWxCOEVicWw1N0tUQlFBLTA5anY1UDdzbXEtWUJ3RmZkVnIxTk93VHJLTVhOcjNpZ1FjNlc3cGYtYVlISUh1T1NtQ3JKb0toa1RSc1kzX3ZDTXZ6Wk5zckl5VlFUWGthUjgtdXNTNlMyblhGQ3Nra1l6X3pjS3lMQ3daV0VWbUI3S3JKcnRTeUNQRHMweTBsSGloSVVBTkdWX1NkbkNuOUFWYmZJbWNvWTNHT1RncjlZT051eHd3MFV4M2tYVmN4UdIBwANBVV95cUxNY3dxdHFCQzJZSTNnN3E3cjdENmtpS3pfSlJMdG1hZlZhZ2NrYTZvWXl4Ym9ZcGtoWVgzbHRRVk5IMVFaWGxsbkJXSERFTjNTNFZXeTZNdDViNDdBcFBiXzRBS3hHNHZTR0Y2NmxqSTB3NXloOV9kNVlqQktFMkxOOUNWNzMyMjJkWW1zUE9EeGFIWkdDOEdVNmtuM09zQ0xCZVFlRUtNRUp0MVFQWHYtc2lOeHRXejJJVGlaU2pwUUI2UWlHcUJEMDlnN283bHJiVnNDTWJ5NFcyclVLNllMX2JtYUdKMWZ4OE1ldHlLWklyeHZQZzhtREtvN1ZCT091eEtXQkU2V01xTmY2eDRXdXVlbFZ6SThZcmY1Y0QwWEdNS1U5ekJJM3B5MTJjZG5qdzVrTkdLZG9Rdm01UzJoaE50VWUzX0JNY2Z4ZEw0YkxhLU53RWFvQnNhWE16akphQmM2YzdITU9jRkN1RGduR2tuVUl4UFdCSkJ3ZXF0bmdvMUstMVJaM3FVZjNLVTRRR09lNV9OdXptWnlGcktma203SVNiejl0bDRwQldmbl9DazNJR0NrVzdHSnY2Tmtz?oc=5"
+        },
+        {
+          "title": "Explosive blast targets security bus in rural Damascus",
+          "original_title": "انفجار عبوة ناسفة في حافلة لقوى الأمن الداخلي في ريف دمشق",
+          "original_language": "ar",
+          "summary": "An explosive device detonated, targeting a security bus in rural Damascus, Syria.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "الجزيرة نت",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZVVONnFnN1JmYXU1Umo3aHU4bGVGV2dkZTJMcll5cWlLUXVxcmRZMnlCRG8xYnJqdHAxMGFYQ0U3MHpRQjBIU0Iwejk1ZDlnTklPcF9qd2hITS1iV3hXX2dKSXNhNlNsNkNMOGRDMGRPUXpFUmRkZ1ZTSGVDRURxUldlZ2dVMjEza3hjU2hjNU13U0tTekZIWnVQRzhSZXJrNTBFYXVjelZwUlQ5VzlrQXFWMWVrUnFhQ1Ryb3R4T3l5NllsMEdEem05VnE0MXAzTGgzM1YycUJsdWNCdEVsYUtnZ0MyaUxPMTM1N1Y1YTQ0UVBkTnlmT092aVExamthbXdqaEU0WEVvd3dHLUJLYk94OEdVUklLY0hxRUd6ejhZX0ZyTDVsTkJvM0VZVU12aU9XZnlicnp5OGxBQTBFdmZR0gHHAkFVX3lxTE51UHBVWnJTci1qOENhejFLODAtV0F4YUlYdnJ3OUZjUWZ3ckN3QS13RkNReWVsVzFMZ0wzdVNoUGs2R1FtVnZyTGVYbW1LcVRoZENGS0t5T2ZrMkpjb1psd1c1bWtHMFBIREtQeW44NkxaYlBEc3RPcWpacklHYmRROEFQTzZPNF9OZGxyNzZSMmxqWlBqVTVOVWhxek9na0ZnOENYVE8zWXZHd0k0TWxRY2xEODFCSmp6LURoOUxJSVJIWnFIb1J1TEN4eWFUUlVBeWhkQkdkS0M2bjlmdkFWekNqUkVFZ2EyYk5MT0VvVTFxTGgwTFIyNHU1QVY3RzVRSk1raTQ1dkY0YXpjb09Obm9UNzQwMWhOYnZWaEdQOXVsMy1SLUpCdEwzSkZxRFRUZmxMcV84YmVNUjlFNXg2R3h0azhtYw?oc=5"
+        },
+        {
+          "title": "Security personnel injured in Damascus explosion",
+          "original_title": "إصابة عناصر من قوى الأمن الداخلي بانفجار عبوة ناسفة بريف دمشق",
+          "original_language": "ar",
+          "summary": "Several security personnel were injured following an explosive device attack in rural Damascus.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRS1jTmFaRzlsQmlleGppdG1udkNJN3JKeE9SZTg2ZFFLUG93Q3pGTGxtelh2dW5wUHFWT1NHSkVfMUN5cmJ5RGMwZFo5ZmVtb2txZ2d4OEtOSHlRMGdMcXZBamliR2dwRHhCQ2ZIcXUzUWs4U3BUVS03RzljMHh1T3FnZXpaYzNFY1Z0a2V1Wm1BYVNia1ExcnNobzFSblhWOVpTQ1pMcw?oc=5"
+        },
+        {
+          "title": "IED attack on Syrian security bus near Damascus",
+          "original_title": "إصابات بانفجار عبوة ناسفة في حافلة تابعة لقوى الأمن الداخلي قرب دمشق",
+          "original_language": "ar",
+          "summary": "Several people were injured following an IED explosion targeting an Internal Security Forces bus near Damascus, Syria.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "العين الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ebmt6STRrVUVfZzJjZ0VHT05aM1pHUFVNODMwVGRURGU2V2pPTWZ1YXBmT0x4MDBQZGVnb2FFQXNLR3FYbFp4dnJFeXhPQQ?oc=5"
+        },
+        {
+          "title": "Security personnel injured in IED blast in Rural Damascus",
+          "original_title": "إصابة عناصر من الأمن السوري إثر انفجار عبوة ناسفة في ريف دمشق",
+          "original_language": "ar",
+          "summary": "Syrian security personnel were injured when an IED exploded in the Rif Dimashq Governorate.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "کوردستان 24",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80eDBGN1ZWUDBrMmx3NlRWWlh6b2hTendzOEdXWkllOEVZMnlnVXpiU3BHd3Y3UVJYdzhoVGtad2RFeEh1VVdHNUxiYUJxbEsxQXpHRFJn?oc=5"
+        },
+        {
+          "title": "IED targets security bus in Rural Damascus",
+          "original_title": "إصابات بانفجار عبوة ناسفة استهدفت حافلة لقوى الأمن الداخلي بريف دمشق | التلفزيون العربي",
+          "original_language": "ar",
+          "summary": "An IED attack against an Internal Security Forces bus in Rural Damascus resulted in injuries.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "التلفزيون العربي",
+          "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxQZ0xJQkE4OVhyVkxST2ZCRy02MnJPNDJzZnlnNFBtT3ZheFVMRmVkbmpLVF9vVk50RzNVZk9FZHd0ak5zbHdXYmpKVWNWbmhKYkJVWnpiYXd3TU9DWl81MUU1X3pjZlFBOVp5UjJ5NWthMndVXzVGUk5za0ZrN0pxaVF4cDFJUE1FMjZxNHd1SVdleURWS0gtVE1BMzM2dlhUTjJPMEthbUU1OXZiOElxVHRUalc1RndUd0RWa0todC1Rbmdkd2pZUTVnU2h4S3ZhT3JaMVd4al9oWjFscmVWY1ptcnNsaEV5OTFQQ3EwRVIzaTRiUXFhRW42Z2kzekV4aFFwb1J2V1FuYmh3dURlN3I0Zmo2NjdjM3BmbjlkRGltNkZ3RklGb2xaZDNBbXdhV08zNDlpWWtuUDd3SUFFN204YjNpZjFGRElkTFJ0bWw2cW80bThfTEQ0OUF2TlhNVm5WZEdRb0tqQllZRlVhRF9LUWhBTXktd3VlZjVPbUVPZHZ6MTNmQ29MTV9adjZfRWppMFctTVAtdWNyakpiejBqaENKVE1mZ1gxS2JodGYyVUN3bERUN1hudDdLbXBUWjlKdTJSNUFUOFNMV3BMV2lMS1dJWTRVd0ZlU1d5QkdDdWFMUHl3OWxTZTBQT3J4emN2d3JBbVZuc2FHb2VTN2pGNjQ2T0JNRGpQWEQ4Vk9uV2FvbHFJdE5EaEE1Vzd50gGmBEFVX3lxTFBWR192M3BqZExULUY5SmNPaGtjS1pENnpnWWpueUhQckc2emtES0VkaGZ2bGQzMzNmeXhTOEp0ajBrOGVhUXhQRXlhQVVQdk9wOGZFeU9BOVFmQmtxTDRKS1JrVk1vZkY1bkF0d09SNmlrYzB3TEwwTExwR0tka2thNEtXb3AycU9QQ1p3NlgwOGRrdWZEb1NWQjZ3dm92dVcwY0ZCQzJDbmR3bXFMSkVDWjlPQkozWDR0Z3JwcEhrbGxjZlVJUUkyRjFxTzRPVVkwWm45YlphbDltT21aUHl3RHZ0a2dxZ1ZIVVpWQjY3bHRjaTNnamIyUngxazlwck1hR0RwT1R4U3dMMVJXY21Bam1qdTFDNVFwdnhqQVduRnpPc3l4THM3SWJ0N3J6MlJTQm1QZjZPazB1REFNNjAtUi1jZHZtSWNUbGxuZjBxTS16aWtPeFI4TU5kMHU3d1pTMUtQQVRMNGx6WEVZYjZEcnRPVm9JOFFTWG9leHNGakJzYS10bl9STjl6SW5fdU9TY3VwS2RrT05QX1hHMERFeHh4OUk0UkRwYnZ6Y0tJR1dScTlBc0U1N1M1VFZZMHltOHRSM3hhS3pVR1pBa1hsNjZtTl8zTW1jN09rZVlPWEVIYVB6OUJyRWtpaEdZNGZwM21DLTQwdGlWU2ZxLVFkblJTWXZ1Q1dfUURGemI5ZWtXQzJRUEhjM0kzaExCSm5mdzN5VWc?oc=5"
+        },
+        {
+          "title": "Security source confirms IED attack on bus near Damascus",
+          "original_title": "مصدر أمني لـ«سانا»: إصابات بانفجار عبوة ناسفة في حافلة تابعة لقوى الأمن الداخلي قرب دمشق",
+          "original_language": "ar",
+          "summary": "A Syrian security source confirmed injuries following an IED explosion targeting an Internal Security Forces bus near Damascus.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "بوابة الوسط",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA4czV1UVRIaVg4Q1RxaUMza1N6ck9pX0V3bk1zb1hleEtMMFZLZnFSOFMtMHloMHVadUdkT29STS1UT29F?oc=5"
+        },
+        {
+          "title": "Security personnel targeted by IED in Rural Damascus",
+          "original_title": "سورية: إصابة عناصر أمن جراء استهداف حافلة بعبوة ناسفة في ريف دمشق",
+          "original_language": "ar",
+          "summary": "Syrian security personnel were injured when their bus was targeted by an IED in Rural Damascus.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "عرب 48",
+          "url": "https://news.google.com/rss/articles/CBMi1wVBVV95cUxPYTFFejU2blFOdVVIREdXRXV0aDhZYnBzc0NPUEFsX1ZpS2ZUNVJ0aG45TkpqNHdUOG9qSXpFVEk5RWZJb0FJcmNOSXV0bHAtQzluOUtYNXJ4U3BjQnVhOUlPbWl6Wk5hWTFnZld1Rl9FMTFOZGpxTU8wTmNEMF9vZkZWc0VxT04wTHF2NGlGdlFDU1I4cWt4ekFGcHd1bTdCZVRzTzlCSTJWM183U1NuUmswa25yWmpwWHVlcmRaUnpYeTNIZ2tqZ0NTekdyLW1zU3lySDNDWjJRTmN5c2VFMkV1ZHdzWFJoVkw5MVNwMUFKZGpmdjhnUnhKM3ZkMW10TDBoWE1RQVF0ZjBxRUlrTURUeEVzbDVLdm0tcXFVUEZBeVBGbTNtajhscFNrcEVzWXBPanVQM0xQd2dZalAyRkFQcTVkc2p5VmZPS3AzZUZsNHBORlRvYTJVUVRZZzBnS29zQ3Z2QmYzNUhWci1tX3R3S1VfU0o1NjluZGFUTEpVVUhZMFZwNDdOZlhmeU91WnlpRnBBLXJaUE9VTXh3Ul9QUjVKVXZtTHlOQkZUMEJ6M1FvaktlczFCUGlQTXM0SFNtT2RsWjBNWGliazN6elA5UTg1SjI4dGo2c1U1Y2daVTJzYUhMV2hadEZ3Y0hId2xQRDJfSzhRNHJQQ1l5cXcyampMalJVSWd5X1BSTUFud082UjlmOWUtYklYZFNkN2xRdF9QeG4xMndMczZpNk9LU2dJY3JmVUlNQk9UMDgxd0VValp3eTkwZXl6YUFRcGlhekYxeHFEVDFvRlBtcDdkUUxlMmxWLXRrb1VQT3NqeS1kbE8zWjFiMnBKdjBQdGJuM1N4dGQ2LVZkME5xN3NaREJNR2g0ODJ5Mzdfd1NZSU5saS1Ya1Y1RGxWLUhTZ3BzWVV0VHBnaHZqQzRDQ0dud1dTV0Y4NnIxOERxZkVaUkx1S1U00gHcBUFVX3lxTE9CR3hWUVpFcEttVTJRckYxSjNZNmNLbmVLVUNxOHFadEdqWGxpb203MjNEZng2WTRVOUstRHhCajF4cWxLM0tjOUh4aW9RS0JDSkhYYUZTbENFTFI4Vk4xNDczeUxCNUVFaGtLM0JVaEJMN1RCMVlPVkRDRS1SM3B2NWRSSTRRMkxZYmswdGhIc24yd19xT3pCWUZLM0s0RWYtWFE2QXpPTWxYSnBCTDB1V1VUWlRVNFJ1OEFjMFRnUkdZRFFFZW80NUZKT0NFOHNFQTNYZllpd0tOTHpVY1h3ejhlWm5CdXplQ3lWaVFtaktIbV9TUldWOVFGU3VjNVZzYlpHVzUzSmhUbFVTV05KWlNHZE9WU3lQdmJiWFpQQkYtdHA3aDlfcmozUlBENXFNWjFDT2dzTEJKLXNmdEJ4Ni1RODRuaDktdWh0UWtaYlJDN0xKR20tak1LQng2X2FkcVh0WE1objNYaThqZWFWbmdRSlZoWnAwWXhieVh5eHhBZHMtNHVrdG1xWHhGZ1h4SnU5R2piNGZ0RGpiekFuQThMV2hkV0FIbUxDYV9pN3YyZmtfQi1qMkROY3RneWV0Ujh6YzJad210WGRTSHk1cUczVG1UZ1h4STV1blV5Si1KUDBEcE1fZEtUck9VV3dIbDVaem4zVGRZdGQtQkZBZlBaYlhFYnlEMjFxYUozWHM2UmcyWjA5TXI0TUpTQU1ma1hCSUQyT2I2dU5TMkx1ZEVIS09jVEctQmFSTE1naDFMbFBLcmdzNGc2ZjItOGU2UFZmaGpjRVoxR3kzc0p6b3FaZzFVVWtEU3RzN3hWOXljdFNwZmstcnhHMFR5WGgzdmJfSjVSWS1aTmxtNjFFcmM2aHhwSHFkMnZ3OFZMM2ZkUkFJOWJRQ0Zpd2dFSi1CNDdRdlNJM0owYmxncnJDam1RSE1BeFdxVVNRcnUxdVFxZEF5MldxSmsyOA?oc=5"
+        },
+        {
+          "title": "Bus of Internal Security Forces hit by IED in Rural Damascus",
+          "original_title": "انفجار عبوة ناسفة يستهدف حافلة لقوى الأمن الداخلي بريف دمشق",
+          "original_language": "ar",
+          "summary": "An IED exploded, targeting a bus carrying members of the Syrian Internal Security Forces in Rural Damascus.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "وكالة بغداد اليوم الاخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zU2RtUEJvd2pXN0lJVmtwY2tRVUx4eWRVYnhVRWppQ3JnMnktcXljdU5DQ3R2SjdRclJvSF9CbE5fREl0cTZjRVJHV180SFU?oc=5"
+        },
+        {
+          "title": "Deadly attacks reported in rural Aleppo and Damascus",
+          "original_title": "هجمات دامية تهز ريفي حلب ودمشق",
+          "original_language": "ar",
+          "summary": "Attacks were reported in rural Aleppo and Damascus, including the IED attack on a security bus near Damascus.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "ميدل ايست اونلاين",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPc1kxSENNaGlXamt1QzZHeXZuRTJmdXlFcjJWc2NKYVp6OHZhUmFLNk9wNzRBckpUZGdmR3g4N3Z3eGtpM2xRSFJrYnNYbXdycEVFNHZYbVFHWndCMXZ6bmN6TW9KQ0ZGOU82cnRub0RHd0ZPRnRibW5HRTlFMkhjMThwaFRZWElxMkM0bDl1Y3B6UnloQ1R3R05CYlVsYllMRWhhd0VfWmJETHlQSzJHSzBrdUotU3ZjbFdzUUR1Y293MFUtVmNqdDFLc0RFeG12WGpxaXdBajR0M3Rab3BPc1N4WUFJRy00aFRmaUREVS0tZEJYXzZPYm5vdW9fVlF1YkFQXzJyazZoTTQwS3AyRmtULU8?oc=5"
+        },
+        {
+          "title": "IED attack targeting security bus in Damascus",
+          "original_title": "انفجار عبوة ناسفة استهدفت حافلة تابعة لقوى الأمن الداخلي في دمشق",
+          "original_language": "ar",
+          "summary": "An IED targeting a bus of the Internal Security Forces occurred in Damascus.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxNWnFSbEREOXFMZWR5X1RXVWxWQVBENlRWQ3ZBa3hOU2J5ajB0QWlQNTZ3NjFGcXFOZTdRMlJVTFFzMmNfZmNJZlZvc0xlWmJMa2JaNnUwWkJ6U1AtSDZ0THR2VnJZSk9ZcEdkNFF3eEtlUEh2OVVuOUstWTA1OURwdjU2NkNPdzhpMGhudGpTZTRoRk1Xdl9BM0pEVzhsdHQyYjFvS3BDeVU4aXJSN1BvOUlsNFNORU53VkNmWXM4M0RVWnE4bmx5SnAzdndta3RDMkFwYXdGQ1BEbjNVN2VRRkhCTGRXQ2xWQ0dhM1pBVXpneS14MTlYVE5fSVcyVlJSeUFLNkk5OWNMa0FmZmRhV2hyUFlPcFJ4T2VYbktlaGhsZW1QeVNVUGxOWWpYd3lsMnAtZzQ1RmRJZGx4UENnSVhMSmd2bVBIMk9Cc1RCYnhfb29FaFZfeDlhSHo0enh0N2xMQTBzQVM5cVAtVU1SMktoX1JtaC0wTnVpNUVlQ1MwNUpoV1BxWVk5SzBXdUx6RkFRRHN6MWlwYnhpYURUaEhiUVVQSDRYVW5YdXlJbnNpV094RVlMWmZLcUtScmE4NHB0U01DOUlkekZqOUt1R1lLQVlVeFZlTE0wcEd0ZV83Zk0wM1NlbXp0endyQWc3OXUwNmpLcTBNYm9wVmdQdzg5S3VkejRxWENhZko0Nl9kd2xkNy1ubGo2MkpEZw?oc=5"
+        },
+        {
+          "title": "IED hits Syrian security bus in Rural Damascus",
+          "original_title": "عبوة ناسفة تستهدف حافلة للأمن السوري في ريف دمشق وتوقع إصابات",
+          "original_language": "ar",
+          "summary": "An IED attack on a Syrian security bus in Rural Damascus resulted in injuries.",
+          "published": "2026-08-22T07:00:00+00:00",
+          "source": "وردنا",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxPOUg4clpCcmNWS1ZaR2RPMXQ0TDk2QU54cXVkdHRXdk9KbE5JWTluVGo5MFNRQ2oyQ0piYVpqVURfWTNtc0J2RkhEVW5POVNMR1JTVGhoQnpHdkdQN2R6S05JTElWUnh0MGRDV3RJOE1RU2JvVkFWLWE5ck1wSndzU1RfSkhwSldKOGMydHFPQXRXd0tXaHVkYjNCTW5RNHpqUXEyaUliRnFzUDc4NGJqNXA5ckZYMTlSXzcwSGtCTkt4Nk55Um5BanRwU1JyME9QWFJLLU9EWFppMERDWGRYNlhDWkhDVlRTQ0h5UUJwUXFpSFQ5eThKRy1MRXc3d1lnOGZOVkhxX3E4bDVYUWFkWjg5LXg2R2pndGhfaGtvRkFwTlRVR0Z6Y3ZZZXZzUS05R3BPRkh0TlI2UjhsN3BvcGoyWVpGcG5RM3NOcEdPX3hlQXJQaHJNWFU0Q3pnNnRlLXpZQUdDa3RiSjZPa0xmWVZsVmxya3dGYmU3dkVfY09lcjYzWUhEX2lNY3p3X3diaENPX2hLQXU4V0pYbGU3NDJzaW1JbFVwdkRDck1TanNjWDcwVjFDSzdWM2wxMkxnMzZwME1lc2Zsb1dNNTJWTHVoZE9iR3FyTVpYSm5lSWtjSE9Nd29iQUdCV01WazdqWWc?oc=5"
+        },
+        {
+          "title": "Syria: Multiple injuries following explosion of security bus",
+          "original_title": "سوريا.. إصابة عدد من الأشخاص إثر انفجار حافلة أمنية",
+          "original_language": "ar",
+          "summary": "Multiple people were injured in an explosion targeting a security bus in Syria.",
+          "published": "2026-08-22T17:46:24+00:00",
+          "source": "شبكة دال",
+          "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNMFRhUEZHTUh0bU94THZyQTlrVzFoYmpIZlNMNFFUcDlmTXprR3BqRXdURUpvNVVaWE5zQXZnbkxQeVV0OGdFbkY1cUZEU3RQMmFtQ1M5SzUwTGhXRFRycXM5czBELXUtNkNHV3ZoR1RkRVRxQnZtUFNKek9aQ3dodnozdlprOVFsS1c0TXZ6RWl6VUJNSHNNbnhUWjB6aTdqaFpMQktVODF1VWV1RFlxN2JOMFNmVmtZSGtIN28taTlFaWhndFRFWVNld2otVWJuZXlqdUp3MUhPcnh6TnV6cUZ2Qk5oY3NvR2VUQ0tvdEI3c2pQcXZzRVJURGZUNnJFYnpTUURHOFJwUEhtX3BZRkJ2MzBmdWFNOHVod3EwM1pCdGxUZ2dWVFJFUHpfWFZQdjFGOXlpSQ?oc=5"
+        },
+        {
+          "title": "IED attack on security bus in Rural Damascus results in injuries",
+          "original_title": "استهداف أمني في ريف دمشق.. انفجار عبوة ناسفة في باص مبيت لقوى الأمن الداخلي وإصابات في صفوف العناصر",
+          "original_language": "ar",
+          "summary": "An IED exploded in a bus belonging to the Internal Security Forces in Rural Damascus, causing injuries.",
+          "published": "2026-08-23T07:00:00+00:00",
+          "source": "تحت المجهر",
+          "url": "https://news.google.com/rss/articles/CBMi_gVBVV95cUxQSThkYS05c1lTYjJVM2p0OGs1ME5YcEl5M3Y0aG9qVmJ1WnpHWEdYYkNwN053ZEdzRTNGeko4Z3JHbjhLSWFYZXU1d0Qybm1ydjFRemxYVDh6a3loM2NzckNCZGZWWGpkRVUyY2c0X1RuVEM3U2dJLXlZY0JrLVpQWUJvV1FiR2RNdG1MUlZLMENNbzBaSmRyN3BDdjUwNFFIMzgzX0l1QnVmMDNfN1FoSWE2NVlPcU1yV0VHTmlabnFiazVmek1TUlhhVlZCS1ZyTTU4NF9XTFRwMWh1TDRDc2dvTHVXVU5aUVRUV1dtR1JlZWV2WHdWdVVpejBkTGE4RHUxckZURjZrcTlxMzEyeGF5Nk9yTW5MQ3RsOFpqaklLNWd3X0lNelJCOTBUTDdxN0xqclhGbk56WEhFRk5odEpMa180V3JWbVdYRHhyLTItZ1pDNEpPWVRjZkFScGMtY2FEX004ZWRobnNUb1IyWVRaYXZlMFpqdWFaTnUxVlFrYjYzV0s1V1Jadmo4a3BnSEFDa1YxNVJ6Z0x2S3JwTnQzZG00QjExRll3aU14TzBaT1JkdEg0TFEtSUd5WmpsdUtwMVFQQWxuUkFxN1NORmtfZDBUbEE3c1JGakV0Ni1WU1B1b0hPNW9nb0RLb2tTZ09iYm9SWVRENGJSZVBZd1BidEVtajM2cmF2MXpOdE9XWXE4NWJtU2s3NW4zVDFWeDJ5bHpwVmYwUWpIbmpjamFwTXhIWkJuQkxmb1JtLXBvb2tJVnI1VUZNOHAyLUI1V1FEOVB1MUV2Ym8zY1V6d21aZGN6ZDJ5c3kyajF4eFdua3g4OXZzOG1GWGtOc2xSTV9adlo4VWQ0SXNPd1FCNnhVX2RNVGlSeWxOR0N2TlNxUnUzdXBINGZKVzVKbV9lUGhEY3JXVHk0dkNoeUVuSC1veHk5OF9kSDVJbzE2T0VkSDFQcjRPSWZ6ck1KX1k1aHFvNzRHVjQ3eTlBT0wxamtFVV84RnpfY0ZxZVVB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4a8500f72d5fa035",
+      "incident_id": "inc-2bb72020022a35cc",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPQ2RXZk1IN3JfZW1XQkZsdDdJbEkyaUNzRnVmUGthY1IxcE5TdW5jbHNyNkdDbmZKcnZ6YTBFUDg2MGJ3VmtPZFdfRFpmaXA3TFpfZUZqUmRGTlpiVGd4WnRKeXNERjdEXzlrZ2JSaVNnT1hHN0JZcmp0VHltVnI1MU5aZE5ObkpHbEhTT0F4VmczdlpxZElCTm82MmlWUlJ0ZnNmM2RPdWhtUGpGU1RwbENzWERPT3lQU3pnM3pMbVJyNzMxZjhlbDZwUmxmd2xJTmNscHhScjkxYVpOQUNpdTBhTS1ZQnVsYWdtd0t2VE9GeVd5ZUMtQXBRRVpGbzFQNC04YUJRc1RtZHVTUVNsbTJKcWVwWi1mT29aWDhpZEh5bmFtQ01OVFh3NXEzUjhyNXZ2dVU0d3c4NnhsOXROSFlkbm9sZw?oc=5",
+      "title": "Security operation in Deir ez-Zor arrests ISIS cell",
+      "summary": "A security operation in Deir ez-Zor, Syria, resulted in the arrest of an ISIS cell in possession of IEDs on the Al-Mayadin road.",
+      "original_title": "عملية أمــنــيــة بريف دير الزور.. ضبط خلية لـتــنــظــيــم\"الــدولــة\" بحوزتها عبــوات ناســفة على طريق الميادين",
+      "original_language": "ar",
+      "source": "المرصد السوري لحقوق الإنسان",
+      "published": "2026-08-22T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Syria",
+      "region": "Deir ez-Zor",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a raid and capture of a militant cell.",
+      "related_articles": []
+    },
+    {
+      "id": "0d999ba5c147bf10",
+      "incident_id": "inc-42123d3c4116da96",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDJSNTk0aW9VUElLQmdHaHhQNUplRnNkQzRBRlBkT2tLTkhhZEh2Q1h2eDdDN0ZDV0hLc0RJS1lRZDJVWkpkUmhTT3VlcFdrSGZ2ZFpmQW1BT1J3WjlmRVBrakl6My1ORHFqTkxGUl9nTGdTWlRlTUwwQlFVaV9ITm44dTNFU0hzSEdRdlFBTzRHcHRMeElCZy1IOWpLVm1Mb09LT1Q2QzJVaUxzZ01TSmdkTjhFTWMyOU5zTVo2WENvVDRvTjM2WVBMc3BQWDRLQjdiRUU5T2d5NTM2NFhqdzg1YjdGVnBJUkZrSHpn?oc=5",
+      "title": "Air strikes eliminate terrorists in Borno",
+      "summary": "Nigerian Air Force platforms conducted precision strikes in Borno State, reportedly eliminating 38 terrorists.",
+      "original_title": "Operation HADIN KAI Air Platforms Eliminate 38 Terrorists in Devastating Multiple Precision Strikes Across Borno",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-22T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Borno",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete offensive counter-terrorism operation reported.",
+      "related_articles": []
     }
   ]
 }
