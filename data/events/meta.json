@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "ee4c97f108d9b1571bc45948f5f133b98a16d3f2f21f2a9b58d0012ae9531704",
+  "events_sha256": "62c8b0b26081ec1cc6cfc33d73db77849ab338e1e83bccca233b2353814ec37d",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 2662,
-      "bytes": 16289769,
-      "sha256": "be81a38345b60cf411b683e91bf18c2047cfe0e1b686b3a641ae762d7e805f27"
+      "events": 2713,
+      "bytes": 16627287,
+      "sha256": "9c5ee8a5577894006a4444f1d62e4d3170c1c8b95d20a29214a818129eb32604"
     },
     "2026-11": {
       "events": 4156,
@@ -52,8 +52,8 @@
     },
     "2026-10": {
       "events": 3625,
-      "bytes": 23695033,
-      "sha256": "3b892b8ba0f375d6f8b6958c79f8407bab520ca381c91d6dd313cd88b53e9b2e"
+      "bytes": 23695842,
+      "sha256": "f3b88e275b52b804b7ace372032c56632fd4bd0b8574a26bb7b220fc1b83c0ee"
     },
     "2026-09": {
       "events": 1503,
@@ -220,39 +220,39 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-19T17:18:41.879957+00:00",
-      "last_attempt_at": "2026-12-19T17:18:41.879957+00:00",
-      "published_at": "2026-12-19T17:50:47.532090+00:00",
+      "run_started_at": "2026-12-20T05:18:49.515837+00:00",
+      "last_attempt_at": "2026-12-20T05:18:49.515837+00:00",
+      "published_at": "2026-12-20T05:55:26.556987+00:00",
       "recent": {
-        "candidates": 3432,
-        "reviewed": 3432,
-        "cached": 2618,
-        "new_reviews": 814,
+        "candidates": 3570,
+        "reviewed": 3570,
+        "cached": 2395,
+        "new_reviews": 1175,
         "official_auto_accepted": 0,
-        "retained": 183,
-        "rejected": 3249,
+        "retained": 211,
+        "rejected": 3359,
         "pending": 0,
         "status": "complete",
-        "calls": 23,
-        "primary_calls": 21,
-        "overflow_calls": 2,
+        "calls": 42,
+        "primary_calls": 30,
+        "overflow_calls": 12,
         "reasons": [],
-        "window_start": "2026-12-16T17:18:41.879957+00:00",
-        "window_end": "2026-12-19T17:18:41.879957+00:00"
+        "window_start": "2026-12-17T05:18:49.515837+00:00",
+        "window_end": "2026-12-20T05:18:49.515837+00:00"
       },
       "backlog": {
-        "candidates": 630,
-        "reviewed": 630,
-        "cached": 619,
-        "new_reviews": 11,
+        "candidates": 684,
+        "reviewed": 684,
+        "cached": 639,
+        "new_reviews": 45,
         "official_auto_accepted": 0,
-        "retained": 0,
-        "rejected": 630,
+        "retained": 2,
+        "rejected": 682,
         "pending": 0,
         "status": "complete",
-        "calls": 1,
-        "primary_calls": 1,
-        "overflow_calls": 0,
+        "calls": 3,
+        "primary_calls": 2,
+        "overflow_calls": 1,
         "reasons": []
       },
       "maintenance": {
@@ -273,24 +273,22 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1219,
+          "successful": 1220,
           "empty_feeds": 504,
           "throttled": 10,
-          "deduplicated_urls": 288,
-          "failed": 1
+          "deduplicated_urls": 288
         },
         "gdelt": {},
-        "errors": 1,
-        "status": "partial"
+        "errors": 0,
+        "status": "complete"
       },
       "reasons": [
-        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7984,
-        "retired": 474,
+        "expired": 7873,
+        "retired": 490,
         "cancelled_history": 456,
         "duplicates": 0,
         "from_queue": {
@@ -304,29 +302,29 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 22,
-          "used_today": 42
+          "used_this_run": 32,
+          "used_today": 74
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 2,
-          "used_today": 8
+          "used_this_run": 13,
+          "used_today": 21
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 1,
+        "historical_calls_used": 3,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 11489,
-        "unlocated": 610,
-        "completed_unlocated": 610,
+        "located": 11534,
+        "unlocated": 616,
+        "completed_unlocated": 616,
         "outcome": "success",
-        "processed_this_run": 40,
-        "review_required": 423
+        "processed_this_run": 52,
+        "review_required": 428
       },
       "categories": [
         {
@@ -351,18 +349,18 @@
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-19T17:51:41.332494+00:00",
+      "finalized_at": "2026-12-20T05:56:36.300725+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 2
+        "gemini-3.5-flash-lite:503": 13
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 95,
-        "events_published_median_14d": 149.5,
-        "new_reviews": 814,
+        "events_published_last_24h": 90,
+        "events_published_median_14d": 150.0,
+        "new_reviews": 1175,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -378,7 +376,7 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 19 Dec, 18:50 Paris: Recent high-impact CT developments feature a fatal car bombing in Kyiv, Ukraine, which killed four people and prompted terrorism investigations and arrests. Additionally, a deadly terrorist explosion in Bogotá, Colombia, left one dead and multiple injured, while Syrian authorities arrested key Islamic State leader Suleiman Al-Akkal.",
+      "overview": "As of 20 Dec, 06:55 Paris: Recent high-impact counter-terrorism developments include a fatal car bombing in Kyiv, Ukraine, that left four dead; a major security operation resulting in the arrest of Jaish-e-Mohammed associates and a large weapons seizure in Pulwama; and the remand of an Islamist suspect in Berlin, Germany, over Christmas market attack fears.",
       "developments": [
         {
           "event_id": "0f641f1468421ccb",
@@ -389,52 +387,52 @@
           "location": "Ukraine, Kyiv"
         },
         {
-          "event_id": "934afa11d86fb625",
+          "event_id": "7965bd8c0fc80012",
           "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Bogota terrorist attack leaves one dead and four injured",
-          "detail": "An explosive attack in Bogotá, Colombia left one person dead and four others injured, prompting active counter-terrorism investigations.",
-          "location": "Colombia, Bogotá"
+          "category": "Arrests",
+          "headline": "Islamist remanded in custody in Berlin over Christmas market attack fears",
+          "detail": "An Islamist suspect has been placed in detention in Berlin amid fears of an impending Christmas market attack.",
+          "location": "Germany, Berlin"
         },
         {
-          "event_id": "ee71d889155fb149",
+          "event_id": "067d2032fff2e39c",
+          "severity": "CRITICAL",
+          "category": "Arrests",
+          "headline": "Terrorist plot thwarted in Pulwama with arrest of Jaish associates and weapons seizure",
+          "detail": "Security forces in Pulwama thwarted a terrorist conspiracy with the arrest of four Jaish-e-Mohammed associates and a woman, recovering a large cache of weapons and Chinese grenades.",
+          "location": "India"
+        },
+        {
+          "event_id": "76c1839dac6a8b70",
           "severity": "HIGH",
-          "category": "Counter Terrorism Action",
-          "headline": "ISIS leader Suleiman Al-Akkal arrested in Syria",
-          "detail": "Syrian authorities arrested Suleiman Al-Akkal, a key leader in the Islamic State, linked to past high-profile atrocities.",
-          "location": "Syria"
+          "category": "Arrests",
+          "headline": "Florida Man Arrested with Kalashnikov Planning Mass Attack Against Jews",
+          "detail": "A young man was arrested in Florida after acquiring a Kalashnikov rifle and threatening to carry out a mass terrorist attack against Jewish targets.",
+          "location": "United States, Florida"
         },
         {
           "event_id": "6beeb17e11645acc",
-          "severity": "CRITICAL",
+          "severity": "HIGH",
           "category": "Attacks",
           "headline": "Polish authorities reveal initial casualty toll from Krakow terrorist attack",
-          "detail": "Polish authorities released initial casualty figures following a terrorist attack in Krakow, accompanied by footage of fleeing pedestrians.",
+          "detail": "Polish authorities released the initial casualty figures following the terrorist attack in Krakow, accompanied by footage of fleeing pedestrians.",
           "location": "Poland, Kraków"
         },
         {
-          "event_id": "3f1b4dc83a649aeb",
+          "event_id": "615c04c35cc668e9",
           "severity": "HIGH",
-          "category": "Attacks",
-          "headline": "Soldiers killed and wounded in ISIS attack on Kirkuk polling station",
-          "detail": "Iraqi soldiers were killed and wounded when ISIS militants launched an armed attack against a polling station in Kirkuk.",
-          "location": "Iraq, Kirkuk"
-        },
-        {
-          "event_id": "3793ad32426b0434",
-          "severity": "HIGH",
-          "category": "Arrests",
-          "headline": "Islamist remanded in custody in Berlin over Christmas market attack fears",
-          "detail": "An Islamist suspect has been placed in detention in Berlin amid security fears of an impending Christmas market attack.",
-          "location": "Germany, Berlin"
+          "category": "Radiological/Nuclear",
+          "headline": "Officials expose Iranian terrorist dirty bomb plot in the United States",
+          "detail": "Officials disclose details regarding an alleged Iranian terrorist plot involving a dirty bomb targeting locations in the United States.",
+          "location": "United States"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-19T17:50:41.743582+00:00",
+      "generated_at": "2026-12-20T05:55:19.830082+00:00",
       "candidate_events": 80,
-      "top_hash": "88084f42f83271b5730ff0c55423a8462d76652db46cdbb04c55829e9a2cb1ca",
+      "top_hash": "6dae25b8170f4d5584b6c9dbc7b9edca460ea160e093e71f37b33ddbf34874e2",
       "top_event_count": 10,
       "reused": false
     },
@@ -712,10 +710,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 73,
-      "corroboration_hold_listed_outlet": 10,
-      "already_reviewed_articles": 2309,
-      "duplicate_input_articles": 8987
+      "corroboration_hold_same_minute_burst": 82,
+      "corroboration_hold_listed_outlet": 8,
+      "already_reviewed_articles": 2223,
+      "duplicate_input_articles": 8924
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -797,8 +795,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-19T17:50:47.532090+00:00",
-    "number_of_events": 12099,
+    "last_updated": "2026-12-20T05:55:26.556987+00:00",
+    "number_of_events": 12150,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -811,23 +809,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 19,
       "ai_for_every_event": true,
-      "cached_events": 12059,
-      "ai_processed_this_run": 40,
-      "ai_pending_at_start": 40,
-      "city": 4420,
-      "region": 3791,
-      "country_capital": 3278,
-      "unlocated": 610,
-      "mapped_total": 11489,
-      "high_confidence": 10411,
-      "medium_confidence": 1158,
-      "low_confidence": 530,
+      "cached_events": 12098,
+      "ai_processed_this_run": 52,
+      "ai_pending_at_start": 52,
+      "city": 4436,
+      "region": 3803,
+      "country_capital": 3295,
+      "unlocated": 616,
+      "mapped_total": 11534,
+      "high_confidence": 10451,
+      "medium_confidence": 1164,
+      "low_confidence": 535,
       "methods": {
-        "ai_city_geonames": 4291,
-        "ai_country_capital": 3277,
-        "ai_region_coordinates": 3788,
-        "unresolved_city_no_capital_fallback": 388,
-        "ai_unlocated": 185,
+        "ai_city_geonames": 4307,
+        "unresolved_city_no_capital_fallback": 393,
+        "ai_region_coordinates": 3800,
+        "ai_country_capital": 3294,
+        "ai_unlocated": 186,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 98,
         "reviewed_unsupported_point_withdrawn": 17,
