@@ -3,8 +3,320 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-20T09:28:44.199910+00:00",
+ "updated_at": "2026-12-20T15:28:47.958761+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-a74c792312619a8b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAwWkh0M2E5bWNsNGJacVU5UXJBZWk4aGxEUEE1b1RiTWtzWXJfdTlVbU13UXRjT2dmQkdSVEo2Y3B1MzNi?oc=5",
+   "title": "Matrouh Education Director monitors tests for Dabaa Nuclear School students as part of the 'Million International Licenses' initiative",
+   "summary": "The director of education in Matrouh, Egypt, visited the Dabaa Nuclear School to oversee student examinations conducted under the 'Million International Licenses' initiative. This visit reflects ongoing training and capacity building for the workforce at the Dabaa nuclear power site.",
+   "original_title": "مدير \"تعليم مطروح\" يتابع اختبارات طلاب مدرسة الضبعة النووية ضمن مبادرة المليون رخصة دولية",
+   "original_language": "ar",
+   "source": "جريدة الدستور",
+   "published": "2026-12-20T13:43:59+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report pertains to the development of the nuclear workforce pipeline, which is part of the broader civilian nuclear industry supply chain."
+  },
+  {
+   "id": "radnuc-background-ff63b89d2501aac8",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQNXdZVE00N0E0X1pxYUhiQ2FuRmREdWRwYnJfdFp3S2pkMHpXcjNaSm13QnYwWE44ampHZGlORTF1d21IVG9jUDl3SEdGTW43TXdpd0dEU1lBbEhpWjA2aE94NEE5ME1FZkx0S2VfUjdJODBrVW93WGZxbTVrRWhyNU1wTEhIcnhoU3oyOHQ2alUxU1NLMnRRdzdoS1Y0WmtHTy1GanpRdGw1RExqdWFETTQ5Q0M1Y0JFelcyNEtkUl9vRTBOZW9yZDRmcjk2NFdCVl9WcFpYVWxHN2NreS00dVZELWRWeTBSdTNyWVVKRWgzcHQxMUxtb183alVmWWV0bDNONmk3TTAwTmg5cUZLNnFmZDZmV0pvcjFHNFNyTWlSeU56SUllWWx1Y0ltTEVMM05VUUFiNjBSaTFGMFJlN3NNLXlock5pdmtoMnU0SFlfZ3RwVkdNUnlYQXBmZ1FCYW1xWjlwcnNzQU8xUlNCWEF1eDd3bUR4ZkFXUWxVbEkzRndPRDJiTEZJc3l3SGZWS1JheXNvaDdIbkQxUG5Xc2hQajNVdHA2UzN1a3loTkJ6NVZNU0pxekZtNXhVcXBFRlREbC1PYUs0WXdjMXZvODN4Rk14U1VrUG1KZkNnWWdieUdvNzJiaHZuYW9ydW1zeWlUX296Zw?oc=5",
+   "title": "£190 Billion: UK postpones closure of its nuclear legacy until 2145",
+   "summary": "The United Kingdom has adjusted its timeline for the decommissioning and clean-up of legacy nuclear sites, with completion now targeted for 2145. The update includes a significant budgetary commitment of £190 billion to manage the long-term nuclear waste and facility closure process.",
+   "original_title": "190 مليار إسترليني.. بريطانيا تؤجل إغلاق إرثها النووي لـ2145",
+   "original_language": "ar",
+   "source": "قناة الغد",
+   "published": "2026-12-20T13:07:39+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a significant policy update regarding the decommissioning and waste management phases of the civilian nuclear industry lifecycle."
+  },
+  {
+   "id": "radnuc-background-04c5bac73658ded2",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGViTHhzNFUzVGkyWFV4V2hiY0g4dEVjaXFpNmwxQ3JmNExxTDVIZGhtTXhsY1VZV0FWbTRKZ21BcUdSb18ycmdDcFRDcVRPNzdVR1lSVktXdWxZUTNHeWViems2TW9YZUJ0TjhhNUxsSWtHa29wbVZfNENFUmJrSnNjWVdwR0hIQjlGcTJ1MUhvLTZIbHhZUkFrUWlMR21kNnZ2bENmc3c4cEls?oc=5",
+   "title": "Autonomous nuclear reactor powers an off-grid Nvidia AI",
+   "summary": "An autonomous nuclear reactor is being used to provide off-grid power for Nvidia AI operations. This development highlights the integration of small-scale nuclear power solutions for energy-intensive artificial intelligence infrastructure.",
+   "original_title": "Un réacteur nucléaire autonome alimente une IA Nvidia hors réseau",
+   "original_language": "fr",
+   "source": "Dosya Haber",
+   "published": "2026-12-20T12:42:58+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "science_and_technology",
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details a novel application of nuclear power technology for artificial intelligence infrastructure."
+  },
+  {
+   "id": "radnuc-background-4f50cfcdb61cec1e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTdlbEhxS1RyQUtLeFlYeUpiN3JpM0htVmtPTmRMRUNHR09CM1ZPTm9wVzQ1Wk51TUlZa2N4NkRjN1pnVTk4anMza3QzV0NLRmY2SDh2STBnN3BYUkdaMEVWTUxQaXk2bmpJWUtFVmd5Q0JlR2ZDUnU0U2hYTVZ0Ug?oc=5",
+   "title": "Singapore prepares for 2027 nuclear energy assessment, appoints advisory panel including former IAEA official",
+   "summary": "Singapore is assembling an advisory panel to support its planned 2027 nuclear energy evaluation. The panel includes experts such as a former International Atomic Energy Agency official.",
+   "original_title": "新加坡準備2027年核能評估 委任聯合國原子能機構前主管等專家組建顧問團",
+   "original_language": "zh-Hant",
+   "source": "www.5news.com.hk",
+   "published": "2026-12-20T11:52:57+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report pertains to national nuclear energy policy and regulatory preparations for a future nuclear assessment."
+  },
+  {
+   "id": "radnuc-background-a126dca1d9ad2fa0",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKWU9fUC1fX043V0hjQnRJdHVRVk5jWlVXMWRYVHhSLTI0MVBmdUNxT2xPcHZJcFJJUnZucm9mOWtfLUtodlEtQVdEbGZGMHROQ1hHOGZwNU9lSmxtVjdUaEkyQW9jMnFJM1k1eEJCTXloODFhaTQwYVdHMW1tdw?oc=5",
+   "title": "BWX Technologies expands nuclear manufacturing",
+   "summary": "BWX Technologies is expanding its nuclear manufacturing capabilities. The development reflects ongoing growth in the civilian nuclear supply chain sector.",
+   "original_title": "BWX Technologies memperluas manufaktur nuklir k...",
+   "original_language": "id",
+   "source": "Pluang",
+   "published": "2026-12-20T11:47:00+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The snippet indicates a development in civilian nuclear supply chain manufacturing capacity."
+  },
+  {
+   "id": "radnuc-background-fc95ed0ac6fcd2a4",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fT0swVWZ6TXpWVmpqemhGU25UQUwwd3V3SXN4SkJkd0NSeklFN2p3QzU4X3RadlJzNUNRSzBMcmw3d3lYX1g4XzNEY1U?oc=5",
+   "title": "Amazon plans to invest in the construction of 12 small modular reactors and seek a 20-year power purchase agreement",
+   "summary": "Amazon is exploring investments in the development of 12 small modular reactors (SMRs) to support its energy needs. The company is actively seeking long-term 20-year power purchase agreements associated with these facilities.",
+   "original_title": "亚马逊拟投资建设12座小型核反应堆 寻求20年购电协议",
+   "original_language": "zh",
+   "source": "www.itsdw.cn",
+   "published": "2026-12-20T11:26:31+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report describes a civilian nuclear industry supply chain and infrastructure investment development."
+  },
+  {
+   "id": "radnuc-background-020803419f8f6992",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ2VqQjZlYThZMi04MVRrYU9Ub05HMTMtWFQxY084UnZINThURTc0d2c3X3RZaktFblVpcm5hTU5BM0lyX0JKWWZ0MjAzVGNYV0FJeE9ydWo4a3FYMC15bGh1aDZ1Q1R0VmwyS1M3ZmZwcXg3d255Sk85M3ltZFpMRlQ5cXZ6Z3RFS0xTVXlLa0E?oc=5",
+   "title": "UK's Sellafield nuclear cleanup bill jumps £40bn in a year to £190.7bn",
+   "summary": "The estimated cost for the decommissioning and cleanup of the Sellafield nuclear site in the United Kingdom has increased by £40 billion over the past year, reaching a total of £190.7 billion. This update reflects ongoing developments in the long-term management and lifecycle costs of the facility.",
+   "original_title": "UK's Sellafield nuclear cleanup bill jumps £40bn in a year to £190.7bn",
+   "original_language": "en",
+   "source": "MLQ.ai",
+   "published": "2026-12-20T11:23:46+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a significant update regarding the decommissioning and lifecycle costs of a civilian nuclear site, fitting the industry_supply_chain topic."
+  },
+  {
+   "id": "radnuc-background-ef3b9b3abd3b5eec",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYTdLSG5oaEVlQ2ZNUGhOeUNkTDRNWWV1ek5DZlE1QThEaDBtRmEwQ0lkYVkwc2JpNzg4UWpyNHhTa3g5WWg5RGM3T1ZZYjc0S0NNTFlxajB3a1NwTGNQak5MOExNWjdqMWt2bVZubVhiQzJMSXZnYnVLbVBuYVpHSUxHUVJMaVNRMm45TEtINm1IOXFieF9aZ2tZRHpTdFJQOHBTalJ4TTRZTHVId3BaWTRyWDZtQWNTS0JUWndRTHk?oc=5",
+   "title": "Europe's most dangerous nuclear facility: Cleanup cost reaches 190.7 billion pounds",
+   "summary": "The cleanup costs for the Sellafield nuclear site have increased significantly, reaching an estimated 190.7 billion pounds. This update pertains to the long-term decommissioning and waste management lifecycle of the facility.",
+   "original_title": "Avrupa'nın en tehlikeli nükleer tesisi: Temizlik maliyeti 190,7 milyar sterline ulaştı",
+   "original_language": "tr",
+   "source": "Gazete Oksijen",
+   "published": "2026-12-20T11:22:00+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report concerns the ongoing decommissioning and management of a civilian nuclear site."
+  },
+  {
+   "id": "radnuc-background-74ff0b80c4805f49",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON2JRYm11T2xBbWZxRXhCN2lHQnFtXzVLNEVhd2VKYkdRM0o3M21NWWtLX2RCR3VlWFFwWks4VDhDMWM5eXo3Wm5UX0hkNDIxZzRhZmlxNkFvTlpPaHlLb1JGel96Tm42M2RwR3gxb1A4M3ZEV1JuTlBzbzh5RkM4UlBDV3B0aHk5SGpNb2NYRQ?oc=5",
+   "title": "Two Department of Energy nuclear microreactors reach criticality in Idaho",
+   "summary": "Two microreactors developed by the U.S. Department of Energy have officially reached criticality in Idaho. This milestone represents a development in the testing and deployment of small-scale nuclear technology.",
+   "original_title": "Dos microrreactores nucleares del Departamento de Energía alcanzan la criticidad en Idaho",
+   "original_language": "es",
+   "source": "www.moncloa.com",
+   "published": "2026-12-20T11:20:12+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "science_and_technology",
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report documents a technical milestone for a civilian nuclear project in the US."
+  },
+  {
+   "id": "radnuc-background-aa2687051884cdf0",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vZzRkVWxDS29jeE1neUlBZW5GM1FzRXZCOHgyZmdUX2d0YmZMLVNqWk5mMjMzN1FseVJhcWEtUHNfS2RJN19wbWdzcXlvcXNmMVN2NGxSSW5VaUVQS0FienVXV0M?oc=5",
+   "title": "Miniature nuclear reactor and aviation fuel from waste: New plans from the Ministry of Energy",
+   "summary": "The Ministry of Energy has announced new initiatives involving the development of miniature nuclear reactor technology. The plans also include research into sustainable aviation fuels derived from waste products.",
+   "original_title": "כור גרעיני זעיר ודלק תעופה מפסולת: התוכניות החדשות של משרד האנרגיה",
+   "original_language": "he",
+   "source": "מקור ראשון",
+   "published": "2026-12-20T09:27:17+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update pertains to civil nuclear technology research and development."
+  },
   {
    "id": "radnuc-background-a5cb41118c216725",
    "kind": "radnuc_background",
@@ -66,6 +378,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This is a dated development regarding training for the safety and security of nuclear facilities."
+  },
+  {
+   "id": "radnuc-background-a569762946c31de7",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOTXdDWVdCdkMtbjNWb1hIUm1rc1V2OHc3aUo1akpzZXFJUUFsNjhTTUNnNlJzMzF5SGZRMGV5NTBkakxqemhhT0VSbFZfaS1FMVNGeU9jVlN3bldjcWkzRUxaSFRGV0ctODZzWWFVbUU1QW1zX0xnalkwOFExZFFOQ3RzNU1FYTAtM1lERjJqODZiXzNrRFZtYTdFZEU5d0hrcko1Skh3ekNENFdTRHZ1dld4UWFzcDRQU3hzY2VCNDBId2RzenJqR1RTN2swTFVpeHRDbVlfRldGekNVT1dQRG5CVWNHcXljR3oxZE90c2t0ZVNwOVE2Rzd0REZlblVUYkpMb0FzYXo2X3N4SzNVVUJZd045NXZ3M0JkMkM5MTkzZGF6N2NfNlpxRnVCLTh1VzVCaHo5My0wMllsSTgwc01Lb01kMTJXd1RxbWNHbHZlMS16MjBYNTlzSFRNVk9nTVRfc2UtZng4M2RuR21BR1VNMkR4S01CS04yQXFvcXZJclZuVnRHcDF6T0Z2UlptSng1UkR0YlJWVmhWRGtUV0FqVThtSjItUVVERDBkXzhZZ21XY1NGSmRaVF92QmlzcUFzN181MGJpSUFteUViWUJ0aHlOa25veXY2aDN0OFI?oc=5",
+   "title": "Can 'Artificial Sun' solve the energy crisis? How can humans harness temperatures hotter than the real sun?",
+   "summary": "An educational report discusses the progress and challenges associated with fusion energy technology, often referred to as 'artificial suns.' It examines the current state of fusion research in the context of global energy needs.",
+   "original_title": "「人造太陽」解決能源危機？一億度高溫比真太陽更熱 人類如何駕馭？｜升A學堂",
+   "original_language": "zh-Hant",
+   "source": "星島頭條",
+   "published": "2026-12-20T09:00:00+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report covers technological developments in fusion energy as a background scientific update."
   },
   {
    "id": "radnuc-background-78dcadb2010e0272",
@@ -190,6 +533,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This is a dated industry development regarding significant funding for nuclear fusion technology, falling under science and technology."
+  },
+  {
+   "id": "radnuc-background-824b48cb932dba89",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xR1pnS3JGQmU0RUdYTmhDYW1MaHZ2TkNLbl9fV3RlUDNHU25sRU9zYjd4NkJMQ3RaSF9hWl9Ic3FfdlZKQlBwaA?oc=5",
+   "title": "Amazon plans to build 12 small modular reactors, seeking 20-year power purchase agreements",
+   "summary": "Amazon is reportedly planning the construction of 12 small modular nuclear reactors. The company is seeking 20-year power purchase agreements to support its energy needs.",
+   "original_title": "亚马逊拟投建12座小型核反应堆，寻求20年购电协议",
+   "original_language": "zh",
+   "source": "凤凰网",
+   "published": "2026-12-20T08:23:14+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report concerns the development of nuclear power infrastructure and industrial supply chain activities for civilian electricity generation."
   },
   {
    "id": "radnuc-background-efcd0af04746e7f7",
@@ -471,6 +845,131 @@
    "ai_relevance_reason": "RadNuc background only: The topic relates directly to industry supply chain/waste management procedures."
   },
   {
+   "id": "radnuc-background-e93e8e902f8d06d1",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZTdHZm0xcThnOTdycVNBdVVPUzkxYUlwdmwyejRXQWt6V2p4RElDVlpIMjJ3OF8wUU5qTS1IVFdtNTZBc3pHTWxFSmRQWnAyVGZsOUQ4VDNyTy1hLUU4MVdlRTcxRjZHd00tTVNZWjU4eXNYTjdsTS1MUmpTODV1YkdOYnc3Zw?oc=5",
+   "title": "Second nuclear power plant restart plan submitted for review, potential restart by 2029",
+   "summary": "A proposal for the restart of the second nuclear power plant has been submitted for regulatory review. The facility is tentatively targeted for operational restart by 2029.",
+   "original_title": "核二再運轉計畫送審 2029有望重啟",
+   "original_language": "zh-Hant",
+   "source": "中國時報- 翻爆",
+   "published": "2026-12-20T02:03:45+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a regulatory and industry development concerning the life-cycle status of a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-48ded93fb49fc6c1",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JWTd6MUhGN2h4UmZTb01WWmx0U1V5RmIyMzBRa2JpYVl3MWZ0dGswcldBTDkzQ2NUbFBVamZZNXdPcU03VnF0OGtkeURTejRHaGc?oc=5",
+   "title": "Taiwan Power Company applies to restart the second nuclear power plant",
+   "summary": "Taipower has submitted an official application for the restart of the second nuclear power plant. This process is subject to regulatory approval and oversight.",
+   "original_title": "中国台湾电力公司申请重启第二核能发电厂",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-20T01:49:00+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear facility licensing and regulatory process."
+  },
+  {
+   "id": "radnuc-background-13783b84bf638c20",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb25McDUzYTNlYmRlU1Q2NUlra1l2STR5R1lWZS1UTUxJQUh6VTJWeVlNMDlBbS1UNkxad2ZUSTJNRHRoUVhIVnFlbWE4RTdOYnpUZWR2TDJUWENNTFZBZHl5S3lmUGhpc1ZZRzBoR2ZNcU5tTV95dnc5RGFDYm5VSVdyaTZNUVVoQjJUVjdpNUg?oc=5",
+   "title": "Amazon reportedly eyeing nuclear power contracts",
+   "summary": "Amazon is reportedly exploring potential procurement of nuclear electricity for its operations. This reflects trends in corporate demand for nuclear energy within the industry supply chain.",
+   "original_title": "Amazon dikabarkan mengincar kontrak listrik nuk...",
+   "original_language": "id",
+   "source": "Pluang",
+   "published": "2026-12-20T01:16:00+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear power supply and industry development."
+  },
+  {
+   "id": "radnuc-background-784881b551fce4e9",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBrdzNYRG9XTWg4VzBKYnlZRm5JbzB5Y1FBUmROc0h4Z20tc3NBbnBiT2VGTHVnWU1xdldQVXN2MkJKdm94QTE4?oc=5",
+   "title": "A new dark horse in medical AI: A Tsinghua team brings trustworthy AI from nuclear power to clinical diagnosis",
+   "summary": "A research team from Tsinghua University is applying trustworthy AI technologies, previously developed for the nuclear power sector, to clinical diagnostics. This highlights the cross-sector utility of nuclear-specialized AI safety applications.",
+   "original_title": "医疗AI冲出新黑马，一支清华团队让可信AI从核电走向诊疗",
+   "original_language": "zh",
+   "source": "动脉网",
+   "published": "2026-12-20T00:00:00+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Concerns AI applications within the civilian nuclear industry."
+  },
+  {
    "id": "radnuc-background-cc33b4de5fc5b738",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -500,6 +999,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This is a factual scientific/technological advancement in the fusion energy sector."
+  },
+  {
+   "id": "radnuc-background-ec19283582d30627",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iTFZNdzdLZU9ObWJBSEMyZ2plRFh5dG94dV9YamdWTWg2U01xaWdUdXhRejlCRmJ1VHczTzJIMWR3WTdfa19sYy1YQQ?oc=5",
+   "title": "Amazon plans to build 12 small nuclear reactors in America to secure the energy needed for AI expansion",
+   "summary": "Amazon is planning to develop small modular reactors (SMRs) in the United States to meet the high electricity demand generated by AI infrastructure. This initiative highlights the intersection of energy supply-chain development and large-scale data centre power requirements.",
+   "original_title": "أمازون تخطط لبناء 12 مفاعلاً نووياً صغيراً في أميركا لتأمين الطاقة اللازمة لتوسّع الذكاء الاصطناعي",
+   "original_language": "ar",
+   "source": "الوقائع الإخبارية",
+   "published": "2026-12-19T19:11:07+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Concerns civilian nuclear industry supply chain/facility development."
   },
   {
    "id": "radnuc-background-eb5b874252d4f385",
@@ -624,6 +1154,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Reports on technological advances in nuclear fusion."
+  },
+  {
+   "id": "radnuc-background-2848358d976944ad",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPbXZIZFhQT18xdTZFRzVoU08yQzQ2ZkJxRUJqa2ZwYzlVN3BtR3pSbTBYbTlPOWF3Rzd6ZjVnX01fVkR5aUhyN09qMDc0eU8wRzVXN3FkQ3V3NWtacWxHVEREYUI1ZTBGWS05QkpyUnhDREZJVkwzX3liZllzaU41dld2OFNnSFJJbXZOSnIzcHZDSUhOazRwdVFOdkNnOTRMNFdpUTctY09ILVN4dGI0akUwU0xyMThYNTlJYUJ3SW5VUGExWG8zelgzQWdaUVctYnl0VFBGUWJoaVNlSlBmUW5ERTlYaVUzSkNaMFJPQmUwMl9xUDFKYlgtbkUxR2VNbVh1b2dDT0FiRUtydUpvRUR4STc1VGE2R2dXM0FZaFotZDA5VmtnRGRLUDJwODF5T045eXBKa1hubDVwZUpBcmdiTFhTTG13dEFqd3RkdXJlS2lTS2hoQw?oc=5",
+   "title": "AI data centers face power shortages; U.S. nuclear power plants plan 1GW capacity expansion by 2034",
+   "summary": "To address the increasing electricity demands of AI data centers, U.S. nuclear power facilities are planning capacity expansions totaling 1GW by 2034. This development highlights the role of nuclear energy in meeting infrastructure supply chain requirements.",
+   "original_title": "AI資料中心用電告急 美核電廠規劃2034年前擴容1GW",
+   "original_language": "zh-Hant",
+   "source": "商傳媒 - SUN MEDIA",
+   "published": "2026-12-19T16:21:36+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a significant industry development related to nuclear facility expansion to meet energy demands."
   },
   {
    "id": "radnuc-background-193a54025ed38852",
@@ -1061,6 +1622,68 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Reports on a new regulatory approval for civilian nuclear facility operation."
+  },
+  {
+   "id": "radnuc-background-d6c3c7a56c35285c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMjA1Q0I4Vm9MSGh6NUlKNVpxRFN5TU9LSFlCSkgxYUNocm0wa0pmRTByNmhEXzB2VG9tTFNmandObEZTNVA3WTg3SEljcnRGRGJCdzdMbGRCZXhlZUJkQ19tUWRraXFSdkpPbEtZdVlPSUhYVXB6MnZNZEw1R3RDbGxMZWlSMmxhZTRqZEw3OEJ1Rl9wXzRJ?oc=5",
+   "title": "The DOE proposes graduated radiation standards for its nuclear activities",
+   "summary": "The U.S. Department of Energy (DOE) is proposing updated, graduated radiation protection standards for its facilities. These changes aim to refine regulatory requirements for radiation safety across their operations.",
+   "original_title": "Il DOE propone norme graduate sulle radiazioni per le proprie attività nucleari",
+   "original_language": "it",
+   "source": "Securities.io",
+   "published": "2026-12-19T09:17:06+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Inclusion: National regulatory development regarding radiation safety standards."
+  },
+  {
+   "id": "radnuc-background-8da06b266e58660a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1A1dmN2Q2N0SUEtVGwtZ0p2MS1aY0F0UHVFakNFaDVjYzR2TlZLRTc2WTVOR0lESVp3cGlMMW42ak5jeFF4ajVkN1g2S0RUMVlpTkQ1MFVkT3FEem5BcHY3V3JWTjItbjgwYldxLVBuRjhMY0syOUUtZURWd3FwYUhtcmZCUFpWTUhUQlNyeXdTX3ZmOFlv?oc=5",
+   "title": "The DOE proposes graded radiation rules for its nuclear activities",
+   "summary": "The US Department of Energy (DOE) is proposing a graded regulatory approach for radiation management across its nuclear activities. This change aims to align regulatory requirements with the specific risk profiles of different nuclear operations.",
+   "original_title": "Le DOE propose des règles graduées en matière de rayonnements pour ses activités nucléaires",
+   "original_language": "fr",
+   "source": "Securities.io",
+   "published": "2026-12-19T09:17:06+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This describes a development in nuclear regulation and licensing policies."
   },
   {
    "id": "radnuc-background-23da44cc4056c379",
@@ -2151,6 +2774,37 @@
    "ai_relevance_reason": "RadNuc background only: Relates to nuclear fuel supply chain developments and facility technology."
   },
   {
+   "id": "radnuc-background-20350ea0af1a3cb8",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVV0VUZWMDZhRVpEaFBfUjV0c2Z4OUJtM2ZLcEtuN21xSlpZeUdpbFJzdnh3NlkxQU01V3lGemxydDI2MGlTWnlvU082eV9mZXJZWThnbVRDRGQ3RnphNVl0bEJXS211OU9RckxtMDJsZGRkOGFtdThzc2JfeGV2T05RS3NXN2FWYUpoaFVFdGI2LVJEQnJXakJmbFB0VkItcU5hbnZOR0p5NTRFVThTY3lXQlpLYWhG?oc=5",
+   "title": "Paducah nuclear site included in federal reorganization focused on cleanup, redevelopment",
+   "summary": "The Paducah nuclear site has been integrated into a federal reorganization strategy aimed at accelerating environmental cleanup and site redevelopment. This initiative reflects changes in the management and long-term planning for the facility's lifecycle.",
+   "original_title": "Paducah nuclear site included in federal reorganization focused on cleanup, redevelopment",
+   "original_language": "en",
+   "source": "KBSI Fox 23 Cape Girardeau News | Paducah News",
+   "published": "2026-12-18T22:06:55+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update pertains to the management and cleanup strategy of a nuclear site, which qualifies as an industry supply chain development."
+  },
+  {
    "id": "radnuc-background-1a15671e3b0a4f11",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -2211,6 +2865,38 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Inclusion: Nuclear/radiological emergency-response training."
+  },
+  {
+   "id": "radnuc-background-3c14607573bfbebd",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOTVBtTHdOazJkS0Z0M0FQcnJxRUpUX1VyMm1rSk0yTllNaDBrcExoQUxad2hYclI3UnhxMGZnTkJPajMzSkJqWm0tOGpSOUE4R1h3c2tJXzJKZHFoNVg4eFZKUDlRVWJ1YXRSa3ZyQzBMWFY5V24wVlBGZDFzZjRFaUdKQTB1UnhkeWR0eDNiVWxtTTRXcURjdUR0SVd4Um5sV1VDYTVrQ3lGWTdadG9RNXdvWHB1c3lMa054a21YQlJ5dlJ5aDlDdnFBYWFYWXBMTHFJU1R6YWZPbm5aWlA5Vmt1ZDNiTTBpVmY0QmhORXE1SXpSbzZNaW1RYk1zTnh6RFNoeUxHVUppNFNMbGNxWkFaLXFfc1p1WTVDZmVjUUFCYUlCVm5PM0NTTTQ3Vzl5U04wb254ckdyRS1nU2t1ZFJDMVpHUEhZd2hxRksxOHVzZFR2Tmc?oc=5",
+   "title": "Second Nuclear Power Plant's restart application submitted; 'Does not equate to restarting' and public feedback remains open",
+   "summary": "The Taiwan Power Company has submitted a restart proposal for the second nuclear power plant. Officials emphasized that this submission is part of the regulatory review process and will still allow for public participation and feedback.",
+   "original_title": "核二廠再運轉送件了！「不等於重啟」民眾還能表達意見",
+   "original_language": "zh-Hant",
+   "source": "TEEPR 亮新聞",
+   "published": "2026-12-18T21:50:15+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "civilian_facility_protests"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This involves regulatory processes regarding nuclear plant status and public engagement."
   },
   {
    "id": "radnuc-background-9c864071e8b1e0ab",
@@ -2400,6 +3086,37 @@
    "ai_relevance_reason": "RadNuc background only: Inclusion: Nuclear/radiological emergency-response training."
   },
   {
+   "id": "radnuc-background-e681a4ff592b7620",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEJkZFNTZ3A3ZmJCbThBcmpwVUkzbUZlSERWdVV3Q1M2aDdac0poMTZEdS1ub1JVM0MxS0RaN0hCclZCRkYwWkNPS3pJcnUxOVMxdTR0U1hERGdrVlV0dzFGUzR5c19ReWl1OE4yS1YtSGRYSElIcXh4TW9wems1LW5fSlFVY0xlaXRETHRQVQ?oc=5",
+   "title": "Energy Singularity: 5 hours of plasma and fusion record",
+   "summary": "Energy Singularity has achieved a new milestone by maintaining plasma for five hours. This marks a significant technological advancement in the field of nuclear fusion research.",
+   "original_title": "Energy Singularity: 5 horas de plasma y récord de fusión",
+   "original_language": "es",
+   "source": "El Ecosistema Startup",
+   "published": "2026-12-18T19:21:39+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Scientific and technological advancement in nuclear fusion research."
+  },
+  {
    "id": "radnuc-background-607ff6a3d1ec562f",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -2429,6 +3146,68 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Nuclear emergency preparedness exercises are a valid background topic."
+  },
+  {
+   "id": "radnuc-background-e39bd9e7dc1bbb5b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnFrb2htMGVDSDZDemZaanlOY1FjQzJwQndrU0V0b2k4akNPTmhhVVFhWmhIMTBZWU9CRnhWTjcwakp5bGhVV280YmZkcFF2dnVoUG55a0h2RVBGYjgyWXVaa01SeUdCbmlPeUs2SEpxRjNENF9zd0ZHU1FtLUJaUVNhbHJvczdnOElaWFRQNml1blZ0cVFDRVluYzNvTnRJQ2s0ckJRT2ZNcUY1RFRheEJUWHhxNnpEN0tPSDVJZUhYMEpGeFBNME1QQjhNQUd4Yi1WZTA0bjltVUNK0gHiAUFVX3lxTE80WUV3ZnQ5T3FpWEZWTWdUY1ptdEJQTkIyd1ZzdEUwbkp2NVJuLUUtejZMVkRBbVIwa2ZIeTJla1poQ1gySEpZWGZSVVFjbXpkRGRxX0ZvXy1GbGZKSWtFeE5yc1dhSDQxNEdVaEFWYlQ1dWVXcGpjcXBMNjNlOTVXcTlhNVlhQnBLMm92XzVfSkcwX1VYN09fTTZ2RWVremY2TVM0UjhObHlWTlYyYjZSYTg1T2RJWjYteUtnUlFjOTNvUkU0NVdJZGpMc19rY1ZYaTlHcm1DaTF4OHVURUNiZXc?oc=5",
+   "title": "China manages to maintain plasma at 10 million degrees for more than five hours: nuclear fusion has just overcome another barrier",
+   "summary": "Researchers in China have maintained a fusion plasma at 10 million degrees Celsius for over five hours. This accomplishment indicates progress in sustainable fusion power technology.",
+   "original_title": "China consigue mantener un plasma a 10 millones de grados durante más de cinco horas: la fusión nuclear acaba de superar otra barrera",
+   "original_language": "es",
+   "source": "Xataka",
+   "published": "2026-12-18T19:01:08+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Scientific and technological advancement in nuclear fusion research."
+  },
+  {
+   "id": "radnuc-background-5dc4d4a1c1435295",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JV1lWQmFtTDExU1paeFlaYVVhVUZzV0hwcnc3a2xVZTVtY3ZLd2UxRzloZHRQUWNCa05TbmhkbVpPODhxQWFaMjlDY2hhbVZZ0gFWQVVfeXFMTXdqOFBTQVllNTJ2Z2VYR2t5X0hDWTdiUU5yZVA4UzA5aGd1YXJJY2dxYzkwaTlWck9aUE16SExGcUNlU1VCa0tkY0VaVUF4RXlwV3lUWnc?oc=5",
+   "title": "Key step forward for nuclear plant restart: Taipower submits restart plan for the second nuclear plant",
+   "summary": "Taipower has officially submitted a restart plan for the second nuclear power plant, marking a procedural advancement in the utility's efforts to bring the facility back into operation.",
+   "original_title": "核電廠重啟再跨關鍵一步 台電提交核二廠再運轉計畫",
+   "original_language": "zh-Hant",
+   "source": "UDN",
+   "published": "2026-12-18T18:39:16+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This tracks a regulatory submission related to the operation of a civilian nuclear power facility."
   },
   {
    "id": "radnuc-background-fa5f1b6bd002da2a",
@@ -2522,6 +3301,68 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Legal developments concerning nuclear waste management infrastructure are relevant to the supply chain/lifecycle topic."
+  },
+  {
+   "id": "radnuc-background-e813dc6a67666968",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFUyTFd2SUh6TUpQb20tVXBYRDNkZTJOWTEtS3pxdHM3MEVGdVQyaG1nekdOM3NPZHlJTlBxb3ZNQjNlU0tLdWdTQnljVDI2d3R1YUs1MHA2ZzhvcWdKZ1BIeDZSWjVic202ekRaNEk5WnFXdkxJYmxNOGJWdXlobG1yTzVQVXRRY2F6cmZVUmViN3Bzek91dlJ4SWhDYnhvMkpmUGg4YmJBc3RFWW95ZTA0UEFPRy1YVlp6a1pn?oc=5",
+   "title": "Can Tho city to hold disaster response exercises for major industrial fires and nuclear radiation incidents in 2026.",
+   "summary": "Can Tho city is scheduled to conduct disaster preparedness drills involving industrial fire and radiation incident response scenarios in 2026. These exercises are aimed at enhancing emergency management capabilities.",
+   "original_title": "कैन थो शहर 2026 में प्रमुख औद्योगिक आग और परमाणु विकिरण की घटनाओं के लिए आपदा प्रतिक्रिया अभ्यास आयोजित करेगा।",
+   "original_language": "hi",
+   "source": "Vietnam.vn",
+   "published": "2026-12-18T17:33:59+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Fits the criteria for radiological emergency response exercises."
+  },
+  {
+   "id": "radnuc-background-5d7a272ba841f193",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNY1ZfbVE5NC1kNlNzcWstVXhjU0ZxRFdwSnQxMG1qSlZ4Y1NzRkdud1VpZ1VfeUU1ODdyb0FoU2ZLcWZjek1ITVZnNVphYzV2LW1kdDJhaHh6MUxQNGZiT2VuOWt4cjZjUXd1aEpqQjZpS3YwSVJnV0hJQ1FXVVV6WTB3TDZ6azFkTlg2blFRUWVHTThob3dpMFY4aEZkS2JCSFlQWEV3OGZyR2FCYVFhdHlsMUpUYnphWGZIWWJ2THpmcVBrYVdpVGNGVFpGcmFNZWpRZXRhQ1I4eWxSYlZ4Mm1TLWh0ZVpZYTBxanh2U3lZSE02?oc=5",
+   "title": "Republican party unity and nuclear waste storage remain questions going into next legislative session",
+   "summary": "State legislative discussions continue regarding the regulatory and policy framework for nuclear waste storage. These deliberations highlight ongoing challenges in reaching consensus on civilian facility management.",
+   "original_title": "Republican party unity and nuclear waste storage remain questions going into next legislative session",
+   "original_language": "en",
+   "source": "News Channel 5 Nashville",
+   "published": "2026-12-18T16:43:00+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This concerns legislative developments and regulatory policy regarding nuclear waste, fitting the regulation_and_licensing topic."
   },
   {
    "id": "radnuc-background-f6606f219431bd9a",
@@ -3115,37 +3956,6 @@
    "ai_relevance_reason": "RadNuc background only: This report pertains to infrastructure development near radioactive material storage, qualifying as a supply-chain safety consideration."
   },
   {
-   "id": "radnuc-background-d23a2cdf74d15a4b",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX2w5c3hCVUNsRzN6N0t0Q3hSc29iUFlZTmFnRzlheTdrZURtWERGTGpvNEliR2wzZjlFV0xQWWRlS0N0S2g0Q2ZjMHBDbXVORzUyMmdDSHlIT0xTWXRuVzV5ODhhTFB3VzhJYUk5cFNsZ1NPYmszV1RWWlRrTTBSeVdwZFZFekxydlFwcWlzaHAyME5BaVdKZ1VQSHVMVTJfSzlXSmhJVXFaczBRYjM2N3JiMFRaaW5TdGhDNkpn?oc=5",
-   "title": "Can Tho City will hold disaster response exercises for large industrial fires and nuclear radiation incidents in 2026.",
-   "summary": "The city of Can Tho is scheduling disaster response drills for 2026, which will address industrial fires and radiological incidents. These exercises are intended to test local safety and response protocols.",
-   "original_title": "העיר קאן טו תקיים תרגילי תגובה לאסונות לשריפות תעשייתיות גדולות ואירועי קרינה גרעינית בשנת 2026.",
-   "original_language": "he",
-   "source": "Vietnam.vn",
-   "published": "2026-12-18T12:31:09+00:00",
-   "collected_at": "2026-12-19T09:28:36.667306+00:00",
-   "background_topics": [
-    "emergency_exercises"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: Meets criteria for emergency response exercise planning."
-  },
-  {
    "id": "radnuc-background-dedf763437fe8d52",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -3270,7 +4080,7 @@
    "ai_relevance_reason": "RadNuc background only: The event describes a civil nuclear/radiological emergency exercise."
   },
   {
-   "id": "radnuc-background-6726de7a5f90bb1b",
+   "id": "radnuc-background-dc4fe3da8ade68d4",
    "kind": "radnuc_background",
    "archive_only": true,
    "background_reviewed": true,
@@ -3286,19 +4096,19 @@
    "parent_incident_id": null,
    "country": null,
    "region": null,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU3MtOE9jeUd3ZUJPNzVJdWc0VW5RN3dMWlhkR2FBSHFyTnRzb0w2a2laeDJqREhKcTBOcWRPWnhEMHdsMTFhT3hNaXh6R1pYR2czbUdBdmJIUXVtRmlVQl9sX2M3UEo1T2tDM2VCelFCWVNrc2lSV1lkSUd1MVBnOUdoVmJaaDRVRHpLc0F6ejN5NXV3?oc=5",
-   "title": "Can Tho organizes exercises to respond to major fires and nuclear radiation incidents.",
-   "summary": "Authorities in Can Tho, Vietnam, are conducting training exercises to enhance response capabilities for fire and nuclear radiation emergencies. These drills aim to improve inter-agency coordination for radiological safety.",
-   "original_title": "Can Tho, büyük yangınlara ve nükleer radyasyon olaylarına müdahale etmek için tatbikatlar düzenliyor.",
-   "original_language": "tr",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWGhMSHgxZkFWSlFsVEI4b0ZXSXJ0U2NyU2c0b0I0R0xmR2ZqWFVwUFNnQ1RaSUVNb2dQVmkxeFE2eEQ0Y2Q2RVdIaFpWSFQ0QkxucDhnNlhqd1RfZUNQdVBWZm9oNi1yREVibmUwX0JTaE0xTU01RkVvYjVPNExiSWpoaUpadXdOeUZVTHZCVkZDOFhT?oc=5",
+   "title": "Can Tho conducts drills to respond to large fires and nuclear radiation accidents",
+   "summary": "The city of Can Tho, Vietnam, is conducting emergency response drills focused on large industrial fires and radiation incidents. These exercises are designed to enhance local preparedness for nuclear and radiological emergency scenarios.",
+   "original_title": "يقوم كان ثو بإجراء تدريبات للاستجابة للحرائق الكبيرة وحوادث الإشعاع النووي.",
+   "original_language": "ar",
    "source": "Vietnam.vn",
-   "published": "2026-12-18T11:48:38+00:00",
-   "collected_at": "2026-12-20T09:28:44.199910+00:00",
+   "published": "2026-12-18T11:45:38+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
    "background_topics": [
     "emergency_exercises"
    ],
    "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: Nuclear/radiological emergency preparedness exercise."
+   "ai_relevance_reason": "RadNuc background only: This report details a radiological emergency response exercise."
   },
   {
    "id": "radnuc-background-312ceda3c8042a21",
@@ -3456,7 +4266,7 @@
    "ai_relevance_reason": "RadNuc background only: This report describes a scheduled multi-agency emergency preparedness exercise."
   },
   {
-   "id": "radnuc-background-56fd3063394f89b2",
+   "id": "radnuc-background-9e5b5f6a2b6c6c99",
    "kind": "radnuc_background",
    "archive_only": true,
    "background_reviewed": true,
@@ -3472,19 +4282,19 @@
    "parent_incident_id": null,
    "country": null,
    "region": null,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUFodjhMZ3RieGNhS3QtQU1oQ0dPb3dPbE9wVFNzem1fZnItQUNVRXhyNHRhaDdnQjhmYTdIbEFvU3dNa0d1azF2QmNIT19HUDJFV3dqSF95ZU1BemlBS0Z0VmRVc0JYRmg5eFRPX25ZUDgxdURZRThjZlM5VUNWQWVla1B0c3hwVXpwelA3aUNNRldLTE1jZ2RiRFhKUG4zYVB3MUFzdUc0R1h2LU9DOTdSemYtNFUxTlRCWndn?oc=5",
-   "title": "Can Tho City plans to conduct disaster response drills for major industrial fires and nuclear radiation accidents in 2026.",
-   "summary": "Can Tho City authorities are planning emergency response exercises for 2026, which will include scenarios for nuclear radiation accidents. These drills aim to improve preparedness for industrial disasters.",
-   "original_title": "تعتزم مدينة كان ثو إجراء تدريبات على الاستجابة للكوارث المتعلقة بالحرائق الصناعية الكبرى وحوادث الإشعاع النووي في عام 2026.",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblBmUUFkOGVmVGlLSVVHS2g0dHYwSlpSZjBHTWNERVNSXzA4WUFFU2dBYXVNU3VjZ0hqdWNuRWFPSzA4aktZRjE2U0ZQbWI5YnhxSTNGNVk0SHNWb3lsTE9LcE1FdjdLMFh0VGZkZTYtZmtVWllqaUVVVDJ1MXlXRnBzeEdVT3JyZmN0amdjNlpuNXc5R09LdldCOA?oc=5",
+   "title": "Hanoi conducts drills to respond to radiological and nuclear accidents based on five working groups",
+   "summary": "Hanoi is conducting multi-departmental emergency response drills to manage potential radiological and nuclear accidents. The training involves five distinct working groups to ensure coordinated site response and public safety.",
+   "original_title": "تجري هانوي تدريبات للاستجابة للحوادث الإشعاعية والنووية بناءً على خمس مجموعات عمل.",
    "original_language": "ar",
    "source": "Vietnam.vn",
-   "published": "2026-12-18T11:16:22+00:00",
-   "collected_at": "2026-12-18T15:28:44.597441+00:00",
+   "published": "2026-12-18T10:43:39+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
    "background_topics": [
     "emergency_exercises"
    ],
    "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: The event is a planned civilian emergency exercise regarding radiation safety."
+   "ai_relevance_reason": "RadNuc background only: This report describes a large-scale radiological emergency response drill."
   },
   {
    "id": "radnuc-background-1750b2a3a93d07a6",
@@ -3517,6 +4327,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: The report highlights a significant investment and technological development within the medical radioisotope supply chain."
+  },
+  {
+   "id": "radnuc-background-302a53878cdda42d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFgzLU56UGdJb1duWUdkOUlvWEZTYy1KczNyVk9xdlBpYjhUZklwWTQtLTg5U29fYWV6Ym8zUlZiNXNiTmkwS3pCVUNfMi13ME5MbHJUUFozWGFTalBzUy01M2Rwa19aT2JNOFdnbnU4d19vdjRIN25QN1Z0X0ZjMjFPbnZsaWNicFJYZW9BTERfWV9tX240MTRoRQ?oc=5",
+   "title": "Disaster response drills were conducted in Can Tho city for large fires and radiological/nuclear incidents.",
+   "summary": "Can Tho city held emergency response exercises focused on managing large fires and potential radiological or nuclear accidents. These drills aim to enhance local preparedness for industrial hazards.",
+   "original_title": "تم إجراء تدريبات الاستجابة للكوارث في مدينة كان ثو، وذلك في حالات الحرائق الكبيرة والحوادث الإشعاعية/النووية.",
+   "original_language": "ar",
+   "source": "Vietnam.vn",
+   "published": "2026-12-18T10:09:28+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The event involves radiological/nuclear emergency preparedness training."
   },
   {
    "id": "radnuc-background-6671187f26aba752",
@@ -4078,6 +4919,37 @@
    "ai_relevance_reason": "RadNuc background only: The report concerns official updates to national nuclear regulatory policies and penalties, falling under regulation_and_licensing."
   },
   {
+   "id": "radnuc-background-35f275c0f2f1ee74",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xUTE1ZHNtVmw2TTk4V3VoYVVKYUpXLWt4SmVuUkZHbXFtM19sNS1vUExRUFd4SkphdFZMMUx3S3RnZzNYYmZEdWpuUFRSUFhBLVYxMFZnVUtqZVpvZmllaHpjZnB4RFJXaWc5U2lNQ0JPRGRnSXNR?oc=5",
+   "title": "Valar Atomics Receives Approval from the U.S. Department of Energy to Operate Nuclear Reactor for NVIDIA Systems",
+   "summary": "The U.S. Department of Energy has authorized Valar Atomics to operate a nuclear reactor to provide electricity for NVIDIA systems. This approval marks a milestone in the licensing of small-scale nuclear reactors for industrial power demands.",
+   "original_title": "Valar Atomics Receives Approval from the U.S. Department of Energy to Operate Nuclear Reactor for NVIDIA Systems",
+   "original_language": "en",
+   "source": "TechRitual",
+   "published": "2026-12-18T08:00:00+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a regulatory approval for the operation of a civilian nuclear power source."
+  },
+  {
    "id": "radnuc-background-f58725310236f42e",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -4169,6 +5041,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This is a record-breaking development in nuclear fusion research, which fits the science_and_technology background topic."
+  },
+  {
+   "id": "radnuc-background-8115b1b0c9abfb70",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPV1V0T3dPQTcxNXFibGpTN01wckpfZEFQTUdoQlEtRjQ3WWttTjdTRWNlaldhcllTUXNXZmlvRGlFX3FLWnZ3ZlhLS2ZpamNpTHNZclFrNjJMN3VtQlJ6Um9MQkJST3BhU0YzUWs3VEhOSS1kRHJvRDctMVhmSU9tWmNaZXhsM1hSZzV3cm1jcW1SMkZvZFhBRUg3SlhFUnFNY0hpNHIxamc3Ri1kTjdZQ3gzcTRkNHlEUjJ0RnNsQlROcVNEWXI2QVN1QUp3OGZQZEVCeFdpOWI4TTV3TjgxNDRpMWpKb0l0aHFWM2NnZEVvRmFITnpHVjlKUHViZXMzS3pSMXZYNFZXVmFIQm9tRw?oc=5",
+   "title": "OKLO Stock Clocks Best Day In More Than A Month On Expanded Collaboration With Lightbridge: Retail Flags ‘Bull Trap’ Concerns",
+   "summary": "OKLO and Lightbridge have announced an expanded collaboration to support the development and deployment of advanced reactor technologies. This partnership focuses on enhancing fuel technology and supply chain readiness for next-generation nuclear facilities.",
+   "original_title": "OKLO Stock Clocks Best Day In More Than A Month On Expanded Collaboration With Lightbridge: Retail Flags ‘Bull Trap’ Concerns",
+   "original_language": "en",
+   "source": "TradingView",
+   "published": "2026-12-18T07:26:00+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Industry collaboration related to nuclear supply chain and facility technology."
   },
   {
    "id": "radnuc-background-9cc1b2fb3a2279b5",
@@ -4634,6 +5537,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report documents a national nuclear emergency response drill."
+  },
+  {
+   "id": "radnuc-background-2039d23e2edb4cdb",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFZpMTBqVWJRWHZPYmxpbzRnX1c1V0pzQnJ1RHg5S0ZnQVhLNTcwOFhCVHM3WFpOWWxSMDI2RXpKZzRiclpHSWNZQVAwTWkzYndmMloxZURKUVhVbFpmMjRXbnZSanptSFZZekZiT1pWdExIanROc1NpRjBDdU16bkZJc3FyRUJTU1hiODZ3N0ozYmVtUDZldWYzSXNDWFhOTkdhLUNhN2tLV2U1NUhLVHlB?oc=5",
+   "title": "Penalties to be applied under the Nuclear Regulatory Law have been increased",
+   "summary": "Legislative changes have been implemented to increase the administrative and legal penalties under the national Nuclear Regulatory Law. These updates aim to strengthen regulatory compliance and safety oversight for civilian nuclear operations.",
+   "original_title": "Nükleer Düzenleme Kanunu kapsamında uygulanacak cezalar artırıldı",
+   "original_language": "tr",
+   "source": "Ekonomim",
+   "published": "2026-12-18T05:40:00+00:00",
+   "collected_at": "2026-12-20T15:28:47.958761+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This relates to amendments in civilian nuclear regulatory policy."
   },
   {
    "id": "radnuc-background-c5568deff1571d98",
