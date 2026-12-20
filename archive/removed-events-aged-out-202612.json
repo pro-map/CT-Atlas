@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-20T11:51:31.186130+00:00",
+  "removed_at": "2026-12-20T17:50:57.511936+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -20564,6 +20564,27 @@
       "region": "Borno",
       "ai_relevance_score": 80,
       "ai_relevance_reason": "Concrete offensive counter-terrorism operation reported.",
+      "related_articles": []
+    },
+    {
+      "id": "a94ce16e27736bb9",
+      "incident_id": "inc-910e756ab3996fe8",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdFVnT2FDd25ESjJmSmVRRVZILTY5QV91NTl1c0tNNWRzOVJ3X0dtVnhkZGppUUh3VHNfeG1tTUNoUDNfUHJXVktIU2ZyMDYzeFdTUnR1MzRVdUVjazBBcXlUWk9kTlpacURiUzltS2Y5X2Qzc2dVaVlxRUFxWFV2aGRKT19sdjZzcnN5c2RSVU1OWWRWRlhrRTRRZFZ5RUlfZmdOcEV4S2UzNHRpVm4wd3hIMTVmTEVQamV3MVR2cm45TXBPa3I2Xzg5amd3dXNSVGJMc0hRWUJkOFpBZlRkQ1JyTlgxOVc1NlE?oc=5",
+      "title": "Military eliminates senior ISWAP commander in Dikwa",
+      "summary": "Nigerian military forces killed a senior ISWAP commander known as WAL-GEGE near his hideout in Dikwa.",
+      "original_title": "Anxiety Grips ISWAP Leadership as Military Eliminates Senior Commander WAL-GEGE Near Gargash Hideout in Dikwa",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-22T12:19:33+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete, targeted military operation neutralizing a senior terrorist commander.",
       "related_articles": []
     }
   ]

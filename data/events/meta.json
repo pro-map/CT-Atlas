@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "c696dacbe6b35e511006654282e66a859f78fff1dbd184d81c032e60f18424f6",
+  "events_sha256": "eeb24998dc104eecc7bbe4b3e6ec782459f93f154652b28632d5a9cb636f6158",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 2755,
-      "bytes": 16865438,
-      "sha256": "893320075557f69406054428113c95ac5400f98f9e7bf4121040be3a5b03cbe4"
+      "events": 2807,
+      "bytes": 17228217,
+      "sha256": "08b1c5a8469af6895debdb9e5becf109b976ef910f40afcbf0a7fd7581e29348"
     },
     "2026-11": {
       "events": 4156,
@@ -61,9 +61,9 @@
       "sha256": "6ce08bb2f17330faa10fb1b5327dde503b1961185905f480287dda6204eb4455"
     },
     "2026-08": {
-      "events": 148,
-      "bytes": 764100,
-      "sha256": "a28d6cb8ecb118d7b42aad9ec4e6904690c3c7ad4608d9d553f515acbd6f7ca0"
+      "events": 147,
+      "bytes": 761034,
+      "sha256": "e5e070b5e63680fe8a5511558e678c4377d8238858b7670cf65e30f04cd874b9"
     }
   },
   "metadata": {
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-20T11:19:09.862810+00:00",
-      "last_attempt_at": "2026-12-20T11:19:09.862810+00:00",
-      "published_at": "2026-12-20T11:51:53.073248+00:00",
+      "run_started_at": "2026-12-20T17:19:11.442401+00:00",
+      "last_attempt_at": "2026-12-20T17:19:11.442401+00:00",
+      "published_at": "2026-12-20T17:51:20.007045+00:00",
       "recent": {
-        "candidates": 3620,
-        "reviewed": 3620,
-        "cached": 2703,
-        "new_reviews": 917,
+        "candidates": 3698,
+        "reviewed": 3698,
+        "cached": 2875,
+        "new_reviews": 823,
         "official_auto_accepted": 0,
-        "retained": 129,
-        "rejected": 3491,
+        "retained": 184,
+        "rejected": 3514,
         "pending": 0,
         "status": "complete",
-        "calls": 24,
-        "primary_calls": 23,
+        "calls": 22,
+        "primary_calls": 21,
         "overflow_calls": 1,
         "reasons": [],
-        "window_start": "2026-12-17T11:19:09.862810+00:00",
-        "window_end": "2026-12-20T11:19:09.862810+00:00"
+        "window_start": "2026-12-17T17:19:11.442401+00:00",
+        "window_end": "2026-12-20T17:19:11.442401+00:00"
       },
       "backlog": {
-        "candidates": 718,
-        "reviewed": 718,
-        "cached": 679,
-        "new_reviews": 39,
+        "candidates": 698,
+        "reviewed": 698,
+        "cached": 673,
+        "new_reviews": 25,
         "official_auto_accepted": 0,
-        "retained": 2,
-        "rejected": 716,
+        "retained": 0,
+        "rejected": 698,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -273,25 +273,23 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1218,
-          "empty_feeds": 499,
-          "throttled": 10,
-          "failed": 2,
+          "successful": 1220,
+          "empty_feeds": 501,
+          "throttled": 6,
           "deduplicated_urls": 288
         },
         "gdelt": {},
-        "errors": 2,
-        "status": "partial"
+        "errors": 0,
+        "status": "complete"
       },
       "reasons": [
-        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7854,
-        "retired": 491,
-        "cancelled_history": 454,
+        "expired": 7841,
+        "retired": 485,
+        "cancelled_history": 452,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -304,15 +302,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 24,
-          "used_today": 24
+          "used_this_run": 22,
+          "used_today": 46
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
           "used_this_run": 1,
-          "used_today": 1
+          "used_today": 2
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -321,37 +319,37 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 11566,
-        "unlocated": 621,
-        "completed_unlocated": 621,
+        "located": 11614,
+        "unlocated": 624,
+        "completed_unlocated": 624,
         "outcome": "success",
-        "processed_this_run": 42,
-        "review_required": 431
+        "processed_this_run": 54,
+        "review_required": 432
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-20T09:28:44.199910+00:00",
+          "last_attempt_at": "2026-12-20T15:28:47.958761+00:00",
           "status": "partial",
-          "reviewed": 134,
-          "pending": 495,
-          "candidates": 629,
-          "recent_pending": 26,
-          "backlog_pending": 469,
+          "reviewed": 141,
+          "pending": 498,
+          "candidates": 639,
+          "recent_pending": 30,
+          "backlog_pending": 468,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 39,
-            "searched_queries": 39,
+            "attempted_queries": 48,
+            "searched_queries": 48,
             "failed_queries": 0,
-            "pending_queries": 11,
+            "pending_queries": 2,
             "complete": false,
             "stop_code": "queue_capacity_reached"
           },
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-20T11:53:06.119453+00:00",
+      "finalized_at": "2026-12-20T17:52:38.058202+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
@@ -360,9 +358,9 @@
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 84,
-        "events_published_median_14d": 143.0,
-        "new_reviews": 917,
+        "events_published_last_24h": 94,
+        "events_published_median_14d": 149.5,
+        "new_reviews": 823,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -378,21 +376,13 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 20 Dec, 12:51 Paris: Recent intelligence highlights critical developments including the uncovering of a large Hamas network preparing an October 7-style attack in Judea and Samaria, Israel, a severe car explosion resulting in four deaths in Kyiv, Ukraine, and a major counter-terrorism operation in Pulwama, India, where security forces thwarted a terror plot and arrested Jaish-e-Mohammed associates.",
+      "overview": "As of 20 Dec, 18:51 Paris: Recent counter-terrorism reporting highlights significant violent incidents and security operations across multiple regions, featuring a deadly car explosion in Kyiv, Ukraine, a coordinated terrorist conspiracy disrupted in Pulwama, India, with the arrest of Jaish-e-Mohammed associates, and a high-impact counter-terrorism raid in Crimea resulting in the arrest of two individuals equipped with explosives.",
       "developments": [
-        {
-          "event_id": "7b10fa7a5f710ae2",
-          "severity": "CRITICAL",
-          "category": "Counter Terrorism Action",
-          "headline": "Large Hamas network preparing October 7-style attack in Judea and Samaria uncovered",
-          "detail": "Israeli security services uncovered a large Hamas terrorist network that was preparing an October 7-style attack in Judea and Samaria.",
-          "location": "Israel, Judea and Samaria"
-        },
         {
           "event_id": "0f641f1468421ccb",
           "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Severe Car Explosion in Central Kyiv Leaves Four Dead and One Injured",
+          "category": "Chemicals and Explosives",
+          "headline": "Severe Car Explosion in Central Kyiv Leaves Four Dead and One Injury",
           "detail": "A powerful car explosion in central Kyiv resulted in four deaths and one injury, with authorities investigating the possibility of a terrorist attack.",
           "location": "Ukraine, Kyiv"
         },
@@ -405,36 +395,44 @@
           "location": "India, Pulwama"
         },
         {
+          "event_id": "1496ccdd5a0f90b9",
+          "severity": "CRITICAL",
+          "category": "Counter Terrorism Action",
+          "headline": "FSB detains two men with explosives plotting terrorist attack in Crimea",
+          "detail": "Russia's Federal Security Service (FSB) detained two men equipped with explosives who were preparing a terrorist attack in Crimea.",
+          "location": "Ukraine, Crimea"
+        },
+        {
+          "event_id": "fc955679aa971fa0",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Two killed in Tehran explosion, and Iranian media describe the incident as an assassination operation",
+          "detail": "Two people were killed in an explosion in Tehran, with Iranian media describing the incident as a targeted assassination.",
+          "location": "Iran, Tehran"
+        },
+        {
+          "event_id": "3a03a67421c9215f",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Gunmen kill 17 in dawn attack on Lake Chad fishing community",
+          "detail": "Gunmen killed 17 people in a dawn attack on a fishing community near Lake Chad.",
+          "location": "Chad, Lake Chad"
+        },
+        {
           "event_id": "76c1839dac6a8b70",
           "severity": "HIGH",
           "category": "Arrests",
           "headline": "Florida Man Arrested with Kalashnikov Planning Mass Attack Against Jews",
           "detail": "A young man was arrested in Florida after acquiring a Kalashnikov rifle and threatening to carry out a mass terrorist attack against Jewish targets.",
           "location": "United States, Florida"
-        },
-        {
-          "event_id": "8a7b94c281d3af4f",
-          "severity": "HIGH",
-          "category": "Attacks",
-          "headline": "Drones attack two vessels in Romanian territorial waters",
-          "detail": "Unidentified drones attacked two vessels operating in Romanian territorial waters.",
-          "location": "Romania"
-        },
-        {
-          "event_id": "3942a50a7dbe667e",
-          "severity": "HIGH",
-          "category": "Attacks",
-          "headline": "Suicide bomber detonates near security checkpoint in Deraa countryside",
-          "detail": "A suicide bomber blew himself up near a security checkpoint in the Deraa countryside, resulting in casualties.",
-          "location": "Syria, Daraa"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-20T11:51:46.614293+00:00",
+      "generated_at": "2026-12-20T17:51:14.811731+00:00",
       "candidate_events": 80,
-      "top_hash": "189bfb5411bba0caf5ac0a72c10f2c700c8fd7c4ec82babdcd52b7e139ae3ab0",
+      "top_hash": "963bffe9f5ae5c3f91932aea7a098afc6eb3566a3c0b0738d3ff936cb9d4b2c6",
       "top_event_count": 10,
       "reused": false
     },
@@ -712,10 +710,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 121,
-      "corroboration_hold_listed_outlet": 8,
-      "already_reviewed_articles": 2337,
-      "duplicate_input_articles": 8920
+      "corroboration_hold_same_minute_burst": 95,
+      "corroboration_hold_listed_outlet": 11,
+      "already_reviewed_articles": 2213,
+      "duplicate_input_articles": 9012
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -797,8 +795,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-20T11:51:53.073248+00:00",
-    "number_of_events": 12187,
+    "last_updated": "2026-12-20T17:51:20.007045+00:00",
+    "number_of_events": 12238,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -811,23 +809,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 19,
       "ai_for_every_event": true,
-      "cached_events": 12145,
-      "ai_processed_this_run": 42,
-      "ai_pending_at_start": 42,
-      "city": 4449,
-      "region": 3810,
-      "country_capital": 3307,
-      "unlocated": 621,
-      "mapped_total": 11566,
-      "high_confidence": 10484,
-      "medium_confidence": 1165,
+      "cached_events": 12184,
+      "ai_processed_this_run": 54,
+      "ai_pending_at_start": 54,
+      "city": 4473,
+      "region": 3820,
+      "country_capital": 3321,
+      "unlocated": 624,
+      "mapped_total": 11614,
+      "high_confidence": 10533,
+      "medium_confidence": 1167,
       "low_confidence": 538,
       "methods": {
-        "ai_city_geonames": 4320,
-        "ai_country_capital": 3306,
-        "ai_region_coordinates": 3807,
-        "unresolved_city_no_capital_fallback": 396,
-        "ai_unlocated": 188,
+        "ai_city_geonames": 4344,
+        "ai_region_coordinates": 3817,
+        "ai_country_capital": 3320,
+        "unresolved_city_no_capital_fallback": 397,
+        "ai_unlocated": 190,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 98,
         "reviewed_unsupported_point_withdrawn": 17,
