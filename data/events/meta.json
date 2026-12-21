@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "eeb24998dc104eecc7bbe4b3e6ec782459f93f154652b28632d5a9cb636f6158",
+  "events_sha256": "bc2d251d2a0f0399fd1abcac9663385c163083400170830ffda3faf2faf85bc6",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 2807,
-      "bytes": 17228217,
-      "sha256": "08b1c5a8469af6895debdb9e5becf109b976ef910f40afcbf0a7fd7581e29348"
+      "events": 2865,
+      "bytes": 17673386,
+      "sha256": "9bbad1f9c55cdd943d8007a277b56a0ae39b7cc18b52c7d0d2a9f44df3d59e68"
     },
     "2026-11": {
       "events": 4156,
@@ -61,9 +61,9 @@
       "sha256": "6ce08bb2f17330faa10fb1b5327dde503b1961185905f480287dda6204eb4455"
     },
     "2026-08": {
-      "events": 147,
-      "bytes": 761034,
-      "sha256": "e5e070b5e63680fe8a5511558e678c4377d8238858b7670cf65e30f04cd874b9"
+      "events": 146,
+      "bytes": 758210,
+      "sha256": "2106fc518e19f15f485711f28eea4ea8e51c33abf93d563d182889c4fae82b66"
     }
   },
   "metadata": {
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-20T17:19:11.442401+00:00",
-      "last_attempt_at": "2026-12-20T17:19:11.442401+00:00",
-      "published_at": "2026-12-20T17:51:20.007045+00:00",
+      "run_started_at": "2026-12-21T05:19:18.065869+00:00",
+      "last_attempt_at": "2026-12-21T05:19:18.065869+00:00",
+      "published_at": "2026-12-21T06:56:29.027528+00:00",
       "recent": {
-        "candidates": 3698,
-        "reviewed": 3698,
-        "cached": 2875,
-        "new_reviews": 823,
+        "candidates": 3722,
+        "reviewed": 3722,
+        "cached": 2433,
+        "new_reviews": 1289,
         "official_auto_accepted": 0,
-        "retained": 184,
-        "rejected": 3514,
+        "retained": 291,
+        "rejected": 3431,
         "pending": 0,
         "status": "complete",
-        "calls": 22,
-        "primary_calls": 21,
-        "overflow_calls": 1,
+        "calls": 49,
+        "primary_calls": 35,
+        "overflow_calls": 14,
         "reasons": [],
-        "window_start": "2026-12-17T17:19:11.442401+00:00",
-        "window_end": "2026-12-20T17:19:11.442401+00:00"
+        "window_start": "2026-12-18T05:19:18.065869+00:00",
+        "window_end": "2026-12-21T05:19:18.065869+00:00"
       },
       "backlog": {
-        "candidates": 698,
-        "reviewed": 698,
-        "cached": 673,
-        "new_reviews": 25,
+        "candidates": 735,
+        "reviewed": 735,
+        "cached": 695,
+        "new_reviews": 40,
         "official_auto_accepted": 0,
-        "retained": 0,
-        "rejected": 698,
+        "retained": 4,
+        "rejected": 731,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -272,24 +272,26 @@
       },
       "source": {
         "google": {
-          "retry_waves": 0,
-          "successful": 1220,
-          "empty_feeds": 501,
-          "throttled": 6,
+          "retry_waves": 1,
+          "throttled": 40,
+          "failed": 14,
+          "successful": 1206,
+          "empty_feeds": 497,
           "deduplicated_urls": 288
         },
         "gdelt": {},
-        "errors": 0,
-        "status": "complete"
+        "errors": 14,
+        "status": "partial"
       },
       "reasons": [
+        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7841,
-        "retired": 485,
-        "cancelled_history": 452,
+        "expired": 7883,
+        "retired": 484,
+        "cancelled_history": 456,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -302,15 +304,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 22,
-          "used_today": 46
+          "used_this_run": 36,
+          "used_today": 82
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 1,
-          "used_today": 2
+          "used_this_run": 14,
+          "used_today": 16
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -319,12 +321,12 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 11614,
-        "unlocated": 624,
-        "completed_unlocated": 624,
+        "located": 11663,
+        "unlocated": 632,
+        "completed_unlocated": 632,
         "outcome": "success",
-        "processed_this_run": 54,
-        "review_required": 432
+        "processed_this_run": 58,
+        "review_required": 438
       },
       "categories": [
         {
@@ -349,18 +351,20 @@
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-20T17:52:38.058202+00:00",
+      "finalized_at": "2026-12-21T06:57:53.186070+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 1
+        "gemini-3.5-flash-lite:503": 14,
+        "gemini-3.1-flash-lite:ReadTimeout": 1,
+        "gemini-3.1-flash-lite:503": 1
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 94,
-        "events_published_median_14d": 149.5,
-        "new_reviews": 823,
+        "events_published_last_24h": 102,
+        "events_published_median_14d": 154.5,
+        "new_reviews": 1289,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -376,47 +380,47 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 20 Dec, 18:51 Paris: Recent counter-terrorism reporting highlights significant violent incidents and security operations across multiple regions, featuring a deadly car explosion in Kyiv, Ukraine, a coordinated terrorist conspiracy disrupted in Pulwama, India, with the arrest of Jaish-e-Mohammed associates, and a high-impact counter-terrorism raid in Crimea resulting in the arrest of two individuals equipped with explosives.",
+      "overview": "As of 21 Dec, 07:56 Paris: Recent counter-terrorism developments include a thwarted ricin plot targeting political headquarters in France, a fatal car explosion and suspected assassination in Tehran, Iran, and a deadly dawn attack by gunmen leaving 17 dead in a fishing community near Lake Chad.",
       "developments": [
         {
-          "event_id": "0f641f1468421ccb",
-          "severity": "CRITICAL",
-          "category": "Chemicals and Explosives",
-          "headline": "Severe Car Explosion in Central Kyiv Leaves Four Dead and One Injury",
-          "detail": "A powerful car explosion in central Kyiv resulted in four deaths and one injury, with authorities investigating the possibility of a terrorist attack.",
-          "location": "Ukraine, Kyiv"
-        },
-        {
-          "event_id": "067d2032fff2e39c",
+          "event_id": "78c8613d1781d3fc",
           "severity": "CRITICAL",
           "category": "Counter Terrorism Action",
-          "headline": "Terrorist plot thwarted in Pulwama with arrest of Jaish associates and weapons seizure",
-          "detail": "Security forces in Pulwama thwarted a terrorist conspiracy with the arrest of four Jaish-e-Mohammed associates and a woman, recovering a large cache of weapons and Chinese grenades.",
-          "location": "India, Pulwama"
-        },
-        {
-          "event_id": "1496ccdd5a0f90b9",
-          "severity": "CRITICAL",
-          "category": "Counter Terrorism Action",
-          "headline": "FSB detains two men with explosives plotting terrorist attack in Crimea",
-          "detail": "Russia's Federal Security Service (FSB) detained two men equipped with explosives who were preparing a terrorist attack in Crimea.",
-          "location": "Ukraine, Crimea"
+          "headline": "French police thwart terrorist plot by two teenagers",
+          "detail": "French police have arrested and jailed two teenagers who were plotting a ricin attack against the headquarters of La France Insoumise.",
+          "location": "France"
         },
         {
           "event_id": "fc955679aa971fa0",
-          "severity": "HIGH",
+          "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Two killed in Tehran explosion, and Iranian media describe the incident as an assassination operation",
+          "headline": "Two killed in Tehran explosion described as targeted assassination",
           "detail": "Two people were killed in an explosion in Tehran, with Iranian media describing the incident as a targeted assassination.",
           "location": "Iran, Tehran"
         },
         {
           "event_id": "3a03a67421c9215f",
-          "severity": "HIGH",
+          "severity": "CRITICAL",
           "category": "Attacks",
           "headline": "Gunmen kill 17 in dawn attack on Lake Chad fishing community",
           "detail": "Gunmen killed 17 people in a dawn attack on a fishing community near Lake Chad.",
           "location": "Chad, Lake Chad"
+        },
+        {
+          "event_id": "0f641f1468421ccb",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Severe car explosion in central Kyiv leaves four dead and one injured",
+          "detail": "A powerful car explosion in central Kyiv resulted in four deaths and one injury, with authorities investigating the possibility of a terrorist attack.",
+          "location": "Ukraine, Kyiv"
+        },
+        {
+          "event_id": "0fe382c95107b8b0",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "ISIS claims attack on Mozambican army killing ten soldiers",
+          "detail": "ISIS claimed responsibility for an attack against the Mozambican army that resulted in the deaths of ten soldiers.",
+          "location": "Mozambique"
         },
         {
           "event_id": "76c1839dac6a8b70",
@@ -430,9 +434,9 @@
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-20T17:51:14.811731+00:00",
+      "generated_at": "2026-12-21T06:56:14.483877+00:00",
       "candidate_events": 80,
-      "top_hash": "963bffe9f5ae5c3f91932aea7a098afc6eb3566a3c0b0738d3ff936cb9d4b2c6",
+      "top_hash": "58a49456740de00113d4182286459893bb13bf5ac3bbbebe9fd97e974fc8afb5",
       "top_event_count": 10,
       "reused": false
     },
@@ -712,8 +716,8 @@
     "incremental_collection_stats": {
       "corroboration_hold_same_minute_burst": 95,
       "corroboration_hold_listed_outlet": 11,
-      "already_reviewed_articles": 2213,
-      "duplicate_input_articles": 9012
+      "already_reviewed_articles": 2194,
+      "duplicate_input_articles": 9248
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -795,8 +799,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-20T17:51:20.007045+00:00",
-    "number_of_events": 12238,
+    "last_updated": "2026-12-21T06:56:29.027528+00:00",
+    "number_of_events": 12295,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -809,23 +813,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 19,
       "ai_for_every_event": true,
-      "cached_events": 12184,
-      "ai_processed_this_run": 54,
-      "ai_pending_at_start": 54,
-      "city": 4473,
-      "region": 3820,
-      "country_capital": 3321,
-      "unlocated": 624,
-      "mapped_total": 11614,
-      "high_confidence": 10533,
-      "medium_confidence": 1167,
-      "low_confidence": 538,
+      "cached_events": 12237,
+      "ai_processed_this_run": 58,
+      "ai_pending_at_start": 58,
+      "city": 4489,
+      "region": 3836,
+      "country_capital": 3338,
+      "unlocated": 632,
+      "mapped_total": 11663,
+      "high_confidence": 10580,
+      "medium_confidence": 1170,
+      "low_confidence": 545,
       "methods": {
-        "ai_city_geonames": 4344,
-        "ai_region_coordinates": 3817,
-        "ai_country_capital": 3320,
-        "unresolved_city_no_capital_fallback": 397,
-        "ai_unlocated": 190,
+        "unresolved_city_no_capital_fallback": 403,
+        "ai_city_geonames": 4360,
+        "ai_region_coordinates": 3833,
+        "ai_country_capital": 3337,
+        "ai_unlocated": 192,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 98,
         "reviewed_unsupported_point_withdrawn": 17,

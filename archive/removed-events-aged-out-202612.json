@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-20T17:50:57.511936+00:00",
+  "removed_at": "2026-12-21T06:55:53.367981+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -20585,6 +20585,28 @@
       "country": "Nigeria",
       "ai_relevance_score": 85,
       "ai_relevance_reason": "Reports a concrete, targeted military operation neutralizing a senior terrorist commander.",
+      "related_articles": []
+    },
+    {
+      "id": "fd122d4907fdb714",
+      "incident_id": "inc-7a5adb5df67db190",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rb3VPaGhBMWJZTnB4TW11WW1qWnJFNWx0dXVWZGNwOUpDQ2RsTjR6cTVhVndNZk5mQkQ0WkVyNXNFb0lleUtPNzBYNGptU044?oc=5",
+      "title": "Popular Mobilization Forces repel terrorist attack in Tuz Khurmatu",
+      "summary": "Iraq's Popular Mobilization Forces successfully repelled a terrorist attack in Tuz Khurmatu.",
+      "original_title": "الحشد الشعبي يتصدى لتعرض إرهابي في طوز خورماتو",
+      "original_language": "ar",
+      "source": "وكالة الانباء العراقية (واع)",
+      "published": "2026-08-23T00:47:53+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Iraq",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete counter-terrorism defensive action repelling a militant attack.",
       "related_articles": []
     }
   ]
