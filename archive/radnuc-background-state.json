@@ -6019,6 +6019,270 @@
  },
  "pending": [
   {
+   "id": "efad1917f2bf6475",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "রূপপুর বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগে মামলা",
+   "summary": "রূপপুর বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগে মামলা Jugantor",
+   "original_title": "রূপপুর বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগে মামলা",
+   "original_summary": "রূপপুর বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগে মামলা Jugantor",
+   "original_language": "bn",
+   "collection_language": "bn",
+   "collection_language_name": "Bengali",
+   "collection_locale": "BD:bn",
+   "published": "2026-12-21T13:10:28+00:00",
+   "source": "Jugantor",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55enNPTWt2SGg5N0pTQ1JCVmJPQWZZMGQ0NVV3bG51a0VsaXJKbC1sa0p2YllSN2NyalAtaGlWUW92ejZtaE5ELVJ4Qi15QzFFakFhNUwyV08?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "611c10bb4337ab35d8e31fc5372c1c5c43325b1d981a7a9f829a2390bbee6a59"
+   ],
+   "background_query_language": "bn"
+  },
+  {
+   "id": "cfa85b9b7f7c9ef2",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "newcleo dan Exodys akan menguji kecocokan bahan nuklir daur ulang untuk pembuatan bahan bakar MOX.",
+   "summary": "newcleo dan Exodys akan menguji kecocokan bahan nuklir daur ulang untuk pembuatan bahan bakar MOX. Pluang",
+   "original_title": "newcleo dan Exodys akan menguji kecocokan bahan nuklir daur ulang untuk pembuatan bahan bakar MOX.",
+   "original_summary": "newcleo dan Exodys akan menguji kecocokan bahan nuklir daur ulang untuk pembuatan bahan bakar MOX. Pluang",
+   "original_language": "id",
+   "collection_language": "id",
+   "collection_language_name": "Indonesian",
+   "collection_locale": "ID:id",
+   "published": "2026-12-21T13:00:00+00:00",
+   "source": "Pluang",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdEswYTZrMk9mczdaQlFSUVZtYmhtMVJzZXlQbndLN29pRmtvRFhTQ0VnRUJoX3RMVFFWTUxBUDU0cXV5dFdRajc4SVdYTGhQejRfOWhxcFRDYll6Ny0zYkVteVlDLUsyOElQV0w1U1hzYXktTjFnWkRpRkhQd3NqNTZQcXhsRHlwMnlQOE1LYkE2OVQybE42N3RnZDlOZEE?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "ef734dd9b6a05437015801a188fc0ab4eeb8f021fdf5b3af03989773a329d295"
+   ],
+   "background_query_language": "id"
+  },
+  {
+   "id": "6d873222d0fd5285",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "রূপপুর বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগ, সাইবার আইনে মামলা",
+   "summary": "রূপপুর বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগ, সাইবার আইনে মামলা NewsNow24",
+   "original_title": "রূপপুর বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগ, সাইবার আইনে মামলা",
+   "original_summary": "রূপপুর বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগ, সাইবার আইনে মামলা NewsNow24",
+   "original_language": "bn",
+   "collection_language": "bn",
+   "collection_language_name": "Bengali",
+   "collection_locale": "BD:bn",
+   "published": "2026-12-21T10:39:00+00:00",
+   "source": "NewsNow24",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80WlpxNmh0eVVEZDZhbVRzcWs1enhSLUtPTXktTkFxY0NrUXlESlhqX1hxTUUwUkoxNWlDZ1dUNUJ5SVg5MXVHSm1GY1FjTFdCWjBj?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "661e5c2155cb81df9ddedaa7049951dfe762e8e26a420d0c77fccc93f8da0dd7"
+   ],
+   "background_query_language": "bn"
+  },
+  {
+   "id": "551709324ffedce3",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "China Pacu Industri Teknologi Nuklir, Bidik Terobosan Besar pada 2030",
+   "summary": "China Pacu Industri Teknologi Nuklir, Bidik Terobosan Besar pada 2030 TIMES Network AI",
+   "original_title": "China Pacu Industri Teknologi Nuklir, Bidik Terobosan Besar pada 2030",
+   "original_summary": "China Pacu Industri Teknologi Nuklir, Bidik Terobosan Besar pada 2030 TIMES Network AI",
+   "original_language": "id",
+   "collection_language": "id",
+   "collection_language_name": "Indonesian",
+   "collection_locale": "ID:id",
+   "published": "2026-12-21T10:30:02+00:00",
+   "source": "TIMES Network AI",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdnZFaERxdUpFOFhmZDFWRWpSbU9VWlNWalh1emxObHZfR054NlR6RF9XNk52OHZmcFliRnFzcnZ4UGtwdUxwd2VYT01GUS12OHhJY3NNQXhsM3R1alJsRXVqZFVWdmRnck1NV1dqb0lNRmZZeVkydHpSc2hKWGJmSUVNN0RkdnRqSmZhcVBPTXQzZw?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "afa38491e157a54298b75de3391acad5bedbed9ba12465993fdcc88fac12425f"
+   ],
+   "background_query_language": "id"
+  },
+  {
+   "id": "4f367086bebb3c5e",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "পাবনার রূপপুর প্রকল্প ঘিরে অপপ্রচার, সাইবার আইনে মামলা",
+   "summary": "পাবনার রূপপুর প্রকল্প ঘিরে অপপ্রচার, সাইবার আইনে মামলা SAMAKAL",
+   "original_title": "পাবনার রূপপুর প্রকল্প ঘিরে অপপ্রচার, সাইবার আইনে মামলা",
+   "original_summary": "পাবনার রূপপুর প্রকল্প ঘিরে অপপ্রচার, সাইবার আইনে মামলা SAMAKAL",
+   "original_language": "bn",
+   "collection_language": "bn",
+   "collection_language_name": "Bengali",
+   "collection_locale": "BD:bn",
+   "published": "2026-12-21T10:27:33+00:00",
+   "source": "SAMAKAL",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxOa3lOSDMxZU1FRHYtcVAxOTlpS0Jsamp5N3ZMNDdHU3VUUkl5V294WDU4TXZzNGdUYzB5enhra1ZQbVd4V2JFZ25DRl9oZVE5SVRiQk1zOTY3VGN6Q2JVTTQyQnQyQVZZVExTMnVHbDhOaUZzX0kzd2wwZGJ1LV9pTDlxWThGSXJvRnFPWUZneDBKY2Q5RmJKcUtNUVEzLXRHVkZBaGZmVXAydjlidFRWSHpxMkRNV3hwZmluQkxiNVdJQUZtYk1fbWpGWHVGZzBTRk5scGVQb1NOZjQ3NV9jQ3JWdTJiWWVDQWVyWDhHNVdwN3JHb0RrdUsyLUhpWWRGZUhoT2hlbHdCclFXUTI5RHA3NThHMjEzWmtpTDlReURUeUZ2aWtsSTJTU0t6U1gybm5CNDNIakM4QmlkanNrU182QVFicDRiZDBNRGlNRk1lQXRpeDM2bnAtd29lNlN0a0pRVmZVZm5vOVphdHlidGV3T0oxTXd1VGtRTG11S0ZzN3pER3l2S1lIa2VoelhtaEZidGx1RDJieXhEZnM2bFVWdmRPRnIxdXFtMjlJeno0Y3MtcEZuWUxCWVpwSmt1R2l2YUdGeUt2V1NWOHYyUkFISEZjdk5mOFdJdkdyc1dHWFdQbFAzSzRFYVZVNkU5S3htS0FiTjRTVXhrRmJ0UVNoUzNQM0Vab1hCcHJJVGRaemdIWHdmcGNQZGc0RlY3dnpUQ1RuUUttTGoxa2xGMVRnbGNpQTh0S2Jpa0xmYzVtNUhGWk1ZLUN3c01oWldsNHhWUTVEdFU5ek1uZVNPMDVZS3NDb1QwUUJTU2pLNUN0U3pSY0dYWTRjbk5IcmFNNDVNaWJRMzBSeGNkVEtJ?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "c60036369c79f6b1b264524a4f466b37885b14b22b287dfa82c19ab79a34b91d"
+   ],
+   "background_query_language": "bn"
+  },
+  {
+   "id": "456263786699d3d4",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগে ঈশ্বরদীতে মামলা",
+   "summary": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগে ঈশ্বরদীতে মামলা তালাশ বিডি",
+   "original_title": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগে ঈশ্বরদীতে মামলা",
+   "original_summary": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র নিয়ে অপপ্রচারের অভিযোগে ঈশ্বরদীতে মামলা তালাশ বিডি",
+   "original_language": "bn",
+   "collection_language": "bn",
+   "collection_language_name": "Bengali",
+   "collection_locale": "BD:bn",
+   "published": "2026-12-21T10:13:47+00:00",
+   "source": "তালাশ বিডি",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80YXl2aTNtNTVfeURqQ3otcE5rUmQxcm9KUlRlbWNKb09LSUtfOU9VdXdJbXFwcjVpX3ZhM00ybDVDX1d6MFBpeVNOdEpVc2kwTERrUw?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "de29627a4b3c4be8154492482297c7257a8daf70a82e770f38d8c0e79dd250e7"
+   ],
+   "background_query_language": "bn"
+  },
+  {
+   "id": "7a15ed7b9abd9fea",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "ঢামেক হাসপাতালে চিকিৎসাধীন অবস্থায় কারাবন্দি মো: জাহিদুলের মৃত্যু",
+   "summary": "ঢামেক হাসপাতালে চিকিৎসাধীন অবস্থায় কারাবন্দি মো: জাহিদুলের মৃত্যু তালাশ বিডি",
+   "original_title": "ঢামেক হাসপাতালে চিকিৎসাধীন অবস্থায় কারাবন্দি মো: জাহিদুলের মৃত্যু",
+   "original_summary": "ঢামেক হাসপাতালে চিকিৎসাধীন অবস্থায় কারাবন্দি মো: জাহিদুলের মৃত্যু তালাশ বিডি",
+   "original_language": "bn",
+   "collection_language": "bn",
+   "collection_language_name": "Bengali",
+   "collection_locale": "BD:bn",
+   "published": "2026-12-21T10:13:41+00:00",
+   "source": "তালাশ বিডি",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxQ0kwUVFveEJ1b1dwZUdoS3JPSkZGNGRhem5ELVFsS3JfWHFiNUFOUlk1SkRaVFgwUDZjOURVcWpuak43dHQ5RHE2WW1ZcnlvRGR1Rg?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "a9f15d3ec16154702a3c1ab03ce49abccde82d5f774f1f90f895eb28adbd8fea"
+   ],
+   "background_query_language": "bn"
+  },
+  {
+   "id": "9033aedc3db08ba3",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র নিয়ে ফেসবুকে অপপ্রচারের অভিযোগে মামলা",
+   "summary": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র নিয়ে ফেসবুকে অপপ্রচারের অভিযোগে মামলা itvbd",
+   "original_title": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র নিয়ে ফেসবুকে অপপ্রচারের অভিযোগে মামলা",
+   "original_summary": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র নিয়ে ফেসবুকে অপপ্রচারের অভিযোগে মামলা itvbd",
+   "original_language": "bn",
+   "collection_language": "bn",
+   "collection_language_name": "Bengali",
+   "collection_locale": "BD:bn",
+   "published": "2026-12-21T10:06:25+00:00",
+   "source": "itvbd",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxPLXd5RjRpWFRwN1FFM0l3RUJqaWNJYldTVkJOeU9QRFZjanVRUEI2Tnlsc1VHV1dkRHRZc1drNjZwbGZ4bE9YV0VHcE40QURMVTRwcTdrR2lXRjdMWnB3bzY4dUlCOFZWTWc4cG13bnkwa3lHeHluR1VjZWRjV1pOVmx5ZDFrdGhQeWhfVHUzeHYxVE4weVg4b1BQeFpQLVBXU1hMbzdiZHUxUFlZS0dadFUzemZINE9rd202OFFESU5QTWY3OENTMU8xWFdtR2hZU0VfQVpKenppVGd6aElEVEpfQmh5NTM1SHZTbVVsQ3NSUThieHlfMXNYQmxtbkk5VDFlb1F5enJQaUxSRWZxVGluemNNUk5HaE9RZjU0MjJvUUR0UlRwUk5TR2U4M2E2Xy1INnQ0ZXZfV0UxdzlMajFIdG1pRXpsLTBlQmJON0FGalRZTlh4M2IyQ0JOX3dpYUVCX0ZrVVZTZEhOSFkza21aTExVbnBpWHNENnQ1aGJMc18tcy0yb1FBMnJ1Yks4WUZTMEdTaDFOdkRHaWp6OW9nOVN1Qk9wQzF4anljQ0FTdkdpS0thUnJXV2pzdjZSMVRJWnFhaS1WYTc0LU4xNjNxcE1zTWc5bi11eDZTNFh3OGNWTk1acHpLTWlyNGFHYzdrR1Q2RHZTcFBzcERYUnJWZWowYUpkMmpoencwTDdJSWxhbndteTRxRzIycTJPb1JsZGdHVXZya0M1UHVnN2swZGVmb1p4MjdHMExjd9IBxARBVV95cUxPZDNSSkdraWN4VU1zT05jNGZUc2xOS2NlZXhkTURSTXhjdDczZWxtN1BDd0kxTDB6eXBBZldjTnJ0RnU5YV9iUF8zbmVWcGl0eTN0RkJ6TERDUWNoSGpabkZlZFVJYzVPMFNfeDJWY3lSVEhyc1ozRWI3Z3owbTJHWU42U3FIVEZ4SE5hdFNBd3Vza3hYdjdqX3VrUjg0OTBJbWtKcFE4RHpMai10aXd5UWVpMEFkUHlWTVVMQlNLVnRIS19MZ05kQWtTaDVWeE9MWjlRRWM2cUNsdDQ0SFowRFpTN29xWnBUakJsd1ZYOXhuMTRCVl9SQVZMdzhzOUh5a1Q5bGRxQzdhMThrNWo2ZE5oRHJvQnVSYzNCX05GTXQ4ODFmOTAycDNuSTVwRHp6SFc1cHNIejdKam41OS1EdXFYVTI4ZUZLWGtUQXFjTC1GOHVTOHR0SnNIQTlYdDNrNmVQcHhVdEtpNllvekVvNGJDRXhlRGc3dlFmOWRBU09VZFF3YnM2QlNNX0JveThxa3ZCYV80QjdxU2lkTmNiYmI3ZTNsSmppMldlbXk5eXV5ZGRCR0dPSFFmYzliSVM1VWlKRzNKOWs0Sll2cFhaMlBZZ1dRdnE1b2tYbnJtRl95STY5dnV4a01Mb215bklTRFhzMWZCeGxQWENYREtXRkhZUDZNRDZzdUZ4MVliV0R4Szk3N2pJS1FSS04xSUZXTFlmUGxmSDFpdVlSQm1iTDhvdWlmbnp6LUpYM2JQNFZVY192?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "6973f2d36ad48d6eb1a31b6f859290db248cba80a296d7b07d8ef315b517f057"
+   ],
+   "background_query_language": "bn"
+  },
+  {
    "id": "acc10d720d999c1e",
    "category": "Radiological/Nuclear",
    "categories": [
@@ -6050,6 +6314,72 @@
     "60165144e2ca1e32ca85db21873f0caf6ca706e8cc96d2f885215b706166c455"
    ],
    "background_query_language": "hi"
+  },
+  {
+   "id": "13f006307f807fd6",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "ईरान के सांसद रेजाई बोले, 'हमारे पास परमाणु बम बनाने की पूरी तकनीकी क्षमता'",
+   "summary": "ईरान के सांसद रेजाई बोले, 'हमारे पास परमाणु बम बनाने की पूरी तकनीकी क्षमता' दैनिक भास्कर हिन्दी",
+   "original_title": "ईरान के सांसद रेजाई बोले, 'हमारे पास परमाणु बम बनाने की पूरी तकनीकी क्षमता'",
+   "original_summary": "ईरान के सांसद रेजाई बोले, 'हमारे पास परमाणु बम बनाने की पूरी तकनीकी क्षमता' दैनिक भास्कर हिन्दी",
+   "original_language": "hi",
+   "collection_language": "hi",
+   "collection_language_name": "Hindi",
+   "collection_locale": "IN:hi",
+   "published": "2026-12-21T07:44:58+00:00",
+   "source": "दैनिक भास्कर हिन्दी",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTlF0WDBsRE9oczhXb0hIZXZqMU1mZlNoTzVnbGl5bERVd1Nma0NPdjVGWFBLRjdWT2xJRGg1MHh0RzBsWm9rdWY3dThDSjN1TmRJeFV5ZTJYZThDNkJGUkVvTUxuRHlQMU5FMEdteE9BNUN3R1pEd2NPS3AydjhkbmlYLUwwbmU2WFpNTHF0RXAxbnozQXliWUxta2pRQUZ3ajJiMXBNWkNVd0hPQW5LclY3ZkowcHVybGc?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "dcb531c8f351a0bb784f74593c1afae898a4f5c69eb4094bebce4cad0600789e"
+   ],
+   "background_query_language": "hi"
+  },
+  {
+   "id": "060119c64fa27fd3",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "রূপপুর প্রকল্প নিয়ে ফেসবুকে অপপ্রচার, সাইবার আইনে মামলা",
+   "summary": "রূপপুর প্রকল্প নিয়ে ফেসবুকে অপপ্রচার, সাইবার আইনে মামলা Sonalinews.com",
+   "original_title": "রূপপুর প্রকল্প নিয়ে ফেসবুকে অপপ্রচার, সাইবার আইনে মামলা",
+   "original_summary": "রূপপুর প্রকল্প নিয়ে ফেসবুকে অপপ্রচার, সাইবার আইনে মামলা Sonalinews.com",
+   "original_language": "bn",
+   "collection_language": "bn",
+   "collection_language_name": "Bengali",
+   "collection_locale": "BD:bn",
+   "published": "2026-12-21T07:41:00+00:00",
+   "source": "Sonalinews.com",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ka1lrRFVLTHZMNkJVWTR5c05fQlluSWpzOENDTTloUk9ERWJNMmRMWUNQQlVWZFZHeVZCRDJMREJMQnFjXzJtcGF1NGtSSHI0RmFLY2dmQk14Zw?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "6162785e4340052fb91ab49e86944e386be87967a2d6266ea38fc4658d26eb32"
+   ],
+   "background_query_language": "bn"
   },
   {
    "id": "f631f11b6df5a281",
@@ -6118,6 +6448,39 @@
    "background_query_language": "hi"
   },
   {
+   "id": "727fbd51b881950c",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "বাংলাদেশে পরমাণু শক্তির সম্ভাবনা ও ভবিষ্যৎ চ্যালেঞ্জ",
+   "summary": "বাংলাদেশে পরমাণু শক্তির সম্ভাবনা ও ভবিষ্যৎ চ্যালেঞ্জ Delta Times",
+   "original_title": "বাংলাদেশে পরমাণু শক্তির সম্ভাবনা ও ভবিষ্যৎ চ্যালেঞ্জ",
+   "original_summary": "বাংলাদেশে পরমাণু শক্তির সম্ভাবনা ও ভবিষ্যৎ চ্যালেঞ্জ Delta Times",
+   "original_language": "bn",
+   "collection_language": "bn",
+   "collection_language_name": "Bengali",
+   "collection_locale": "BD:bn",
+   "published": "2026-12-21T04:30:28+00:00",
+   "source": "Delta Times",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XRHhTNVFqV1EtM0F3T2pSck9aRnNrU09CUmQtZU9IWWJ0WmtfclljekE5eDJsZFdnbFY0R3B0NW1hS1hIMl9tNEN0TEg?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "a4ae31ac26f2260a9c514951a7370589963cd284ae8f70c320318849ed8fe392"
+   ],
+   "background_query_language": "bn"
+  },
+  {
    "id": "32a1dd91a341086a",
    "category": "Radiological/Nuclear",
    "categories": [
@@ -6147,6 +6510,39 @@
    "acquisition_channel": "archive_enrichment",
    "source_article_fingerprints": [
     "9967813130c1fc9decdb756236cc79f82942981543ee01bc0c87ae41305e6555"
+   ],
+   "background_query_language": "hi"
+  },
+  {
+   "id": "cd307255da24d236",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "दुनिया के इकलौते तैरते परमाणु ऊर्जा संयंत्र में एक नई सफलता मिली है।",
+   "summary": "दुनिया के इकलौते तैरते परमाणु ऊर्जा संयंत्र में एक नई सफलता मिली है। Vietnam.vn",
+   "original_title": "दुनिया के इकलौते तैरते परमाणु ऊर्जा संयंत्र में एक नई सफलता मिली है।",
+   "original_summary": "दुनिया के इकलौते तैरते परमाणु ऊर्जा संयंत्र में एक नई सफलता मिली है। Vietnam.vn",
+   "original_language": "hi",
+   "collection_language": "hi",
+   "collection_language_name": "Hindi",
+   "collection_locale": "IN:hi",
+   "published": "2026-12-20T23:35:44+00:00",
+   "source": "Vietnam.vn",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUHYyYzVpQW12bmVDR3RtYnd6bnVZeS0yejVLRnZKRUJISzFrN1ZvdlpkYWJuTTRzQy1QV21TWTZhWlZhUDd2dTV0LWNIQlliNXBmcFpjM0JmV1BScHN4TlExY1cyU0o5YWdveGw1MzlsRGhvNEFsLWV1NWg5OC0xLURQX0syRjljR29ZTkF6VkJnaEF3N18w?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "3f7c5b09cf68197cb4083920e00d42c4b1debf34ea2bd35c0732ff4a231f53d8"
    ],
    "background_query_language": "hi"
   },
@@ -6281,6 +6677,204 @@
     "211751a5955663937adb23fcb580374d2a584dd33d43d7eb885cf980d8cc4a7f"
    ],
    "background_query_language": "hi"
+  },
+  {
+   "id": "4a9c9a182ae82b5e",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "Tinjauan Global Target Kapasitas Nuklir 2026–2050: Indonesia Berada di Mana?",
+   "summary": "Tinjauan Global Target Kapasitas Nuklir 2026–2050: Indonesia Berada di Mana? Mudanews.com",
+   "original_title": "Tinjauan Global Target Kapasitas Nuklir 2026–2050: Indonesia Berada di Mana?",
+   "original_summary": "Tinjauan Global Target Kapasitas Nuklir 2026–2050: Indonesia Berada di Mana? Mudanews.com",
+   "original_language": "id",
+   "collection_language": "id",
+   "collection_language_name": "Indonesian",
+   "collection_locale": "ID:id",
+   "published": "2026-12-20T11:46:57+00:00",
+   "source": "Mudanews.com",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX2l0NUdieDQ2T19VV0MxNkItczc5Qk5jbWxqelUxVTJpYVdlMzk0cHlyOFk1T0pudkUtT2t4V0FxeXRNZ1ZpODNacFZDdjJ3VDJ2c0tOMUl0VU5yYThLT3Y5VENmbU9yVnJzaHBGWWF3WGEtX0g4UU1HMTVzWUxYOE4zOTJiZWNzQVZJTFN4b3dkWE5BUDhPSk9feUJ4X3paUE9fWTBxdTJVZTA0U21SQmJRNA?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "a2b7bfc6893927a4765609f0b0445b2c6898813bfe5caf9bbab99c85332dd1c0"
+   ],
+   "background_query_language": "id"
+  },
+  {
+   "id": "81f8c31c3c0ddd4b",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "Provinsi Quang Tri memberikan penghargaan kepada 30 sekretaris cabang Partai berprestasi di seluruh komite Partai provinsi.",
+   "summary": "Provinsi Quang Tri memberikan penghargaan kepada 30 sekretaris cabang Partai berprestasi di seluruh komite Partai provinsi. Vietnam.vn",
+   "original_title": "Provinsi Quang Tri memberikan penghargaan kepada 30 sekretaris cabang Partai berprestasi di seluruh komite Partai provinsi.",
+   "original_summary": "Provinsi Quang Tri memberikan penghargaan kepada 30 sekretaris cabang Partai berprestasi di seluruh komite Partai provinsi. Vietnam.vn",
+   "original_language": "id",
+   "collection_language": "id",
+   "collection_language_name": "Indonesian",
+   "collection_locale": "ID:id",
+   "published": "2026-12-20T07:17:51+00:00",
+   "source": "Vietnam.vn",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd1dQZUdBWlpYZVdyMDNJX0JJRTNXbDJsby0zWHZyM1Bjd0hKZ1YxdUJTUUp1cV9UV0syemkyWnBWd044NkVLMjloOW1IZFoxM0tER0NCRHRBQm1SeTFfODRUek1PM0tjSFlZbmlWWTBxMFJoSjk1TnR0NHl5bVZ4ZEdndEFZOElSeWdadVdSLXlsV1Zkb1F1ajR2UktEZw?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "d75b61dc3501c144deda3df1ccb5cdb0a40f03407a7c955602399578802b5dc4"
+   ],
+   "background_query_language": "id"
+  },
+  {
+   "id": "4ff9d793fec64b57",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "Saigontourist menyatakan bahwa mereka tidak memiliki hubungan apa pun dengan perusahaan perjalanan yang lisensinya dicabut.",
+   "summary": "Saigontourist menyatakan bahwa mereka tidak memiliki hubungan apa pun dengan perusahaan perjalanan yang lisensinya dicabut. Vietnam.vn",
+   "original_title": "Saigontourist menyatakan bahwa mereka tidak memiliki hubungan apa pun dengan perusahaan perjalanan yang lisensinya dicabut.",
+   "original_summary": "Saigontourist menyatakan bahwa mereka tidak memiliki hubungan apa pun dengan perusahaan perjalanan yang lisensinya dicabut. Vietnam.vn",
+   "original_language": "id",
+   "collection_language": "id",
+   "collection_language_name": "Indonesian",
+   "collection_locale": "ID:id",
+   "published": "2026-12-20T06:54:17+00:00",
+   "source": "Vietnam.vn",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS2I4OGRsYmRxSENRd1RYMEVTZ3hIWUtlamZCYjV0bjJ5X0dRQzFfcjF2X0ZqbUJJYlZ3dHN0ZEZITUY0M1k2ZlV0UUNKQ1dvQTNtLUY5c2NnbVVtS3lvSzNlOW03T2JrNVdLQkpETWp5VFFrYXJKVlBTbkZ5cmZfZXdrUUl2a1BFQU5ndjY4eFNSaTZxY1F4THMwWk4?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "1ff5eaa51f041a8384b9c4bc0a17082ca0e53383daab51e368bc34bfc253ffcc"
+   ],
+   "background_query_language": "id"
+  },
+  {
+   "id": "4877084f77f0f06c",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "Berita & Ringkasan AI Saham OKLO - Hari Ini",
+   "summary": "Berita & Ringkasan AI Saham OKLO - Hari Ini Ajaib",
+   "original_title": "Berita & Ringkasan AI Saham OKLO - Hari Ini",
+   "original_summary": "Berita & Ringkasan AI Saham OKLO - Hari Ini Ajaib",
+   "original_language": "id",
+   "collection_language": "id",
+   "collection_language_name": "Indonesian",
+   "collection_locale": "ID:id",
+   "published": "2026-12-20T03:58:39+00:00",
+   "source": "Ajaib",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zM1FDRzl3WmZVdTR5SFFKcXdManZ1WVNiTnpCRm91MDhSVzZFYWctOV82NUw0bmQ2X2duQl8tNUhBQ2lxa3JOa0pVZVZDUmIzcEdqbWI3V241MG0zTGRCNmNudzZnSm8?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "97dea05bc8d6123d32d4a25d42a677a184bf6cb29588853d8a288422dade79c1"
+   ],
+   "background_query_language": "id"
+  },
+  {
+   "id": "9e2162a6076407bf",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "Kapal selam nuklir terbaru Rusia telah muncul di dekat perbatasan Norwegia.",
+   "summary": "Kapal selam nuklir terbaru Rusia telah muncul di dekat perbatasan Norwegia. Vietnam.vn",
+   "original_title": "Kapal selam nuklir terbaru Rusia telah muncul di dekat perbatasan Norwegia.",
+   "original_summary": "Kapal selam nuklir terbaru Rusia telah muncul di dekat perbatasan Norwegia. Vietnam.vn",
+   "original_language": "id",
+   "collection_language": "id",
+   "collection_language_name": "Indonesian",
+   "collection_locale": "ID:id",
+   "published": "2026-12-20T02:24:40+00:00",
+   "source": "Vietnam.vn",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWmhqYmhKeUViWTRUNjRaVUhNNkpqVEZ2YnhhRjBUTWd0VGhwT3oyUENTeG44cTgzSUpQSlhQVzlrOVotZnRiSjJ3N3FtVHR2REFaSDJSVGxuV2pJdkJ1MmxORVlUSElhQjJ2SWVSY1NrOURwUE51TUdyaVpKWmV2LTJLcURBWkpKQnFULWVfOWdQNDRZ?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "b563bb5430a336b455d88c2cfda5e43db205f2203c1517460292b8d64da9a30b"
+   ],
+   "background_query_language": "id"
+  },
+  {
+   "id": "b6dadd1d63d94415",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "Pengelolaan limbah radioaktif yang aman berjalan seiring dengan keselamatan pembangkit listrik tenaga nuklir.",
+   "summary": "Pengelolaan limbah radioaktif yang aman berjalan seiring dengan keselamatan pembangkit listrik tenaga nuklir. Vietnam.vn",
+   "original_title": "Pengelolaan limbah radioaktif yang aman berjalan seiring dengan keselamatan pembangkit listrik tenaga nuklir.",
+   "original_summary": "Pengelolaan limbah radioaktif yang aman berjalan seiring dengan keselamatan pembangkit listrik tenaga nuklir. Vietnam.vn",
+   "original_language": "id",
+   "collection_language": "id",
+   "collection_language_name": "Indonesian",
+   "collection_locale": "ID:id",
+   "published": "2026-12-20T02:17:54+00:00",
+   "source": "Vietnam.vn",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaVU0VWcybUV2T1pRVllhUkN2bl82M1pnMGxTV2JSbUlJWE5GbFM4LUVqSlA5ZzUxbHFBNEZkcE9MdjllY25GR1dYLU9SMGotOWE4UDNqcUFocjFKRmVDMDdacWxVcndKdUx1NU9jbXpiS3BXd1JZQnBFMUVnRlRyRjVhaVQ0aUVsNDRWVlpaVE55M2ZtelZ6eFJ6S1ZWYzYySzNFVkxRMA?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "2c978ffc8413cc32b65fd915031405e00b79678fef404cf7b3a3d657825e5b9f"
+   ],
+   "background_query_language": "id"
   },
   {
    "id": "ca0e99958fa2db42",
@@ -6580,6 +7174,39 @@
    "background_query_language": "en"
   },
   {
+   "id": "5aa369e7308a76f9",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "जापान ने रक्षा खर्च बढ़ाया और सुरक्षा सहयोग का विस्तार किया।",
+   "summary": "जापान ने रक्षा खर्च बढ़ाया और सुरक्षा सहयोग का विस्तार किया। Vietnam.vn",
+   "original_title": "जापान ने रक्षा खर्च बढ़ाया और सुरक्षा सहयोग का विस्तार किया।",
+   "original_summary": "जापान ने रक्षा खर्च बढ़ाया और सुरक्षा सहयोग का विस्तार किया। Vietnam.vn",
+   "original_language": "hi",
+   "collection_language": "hi",
+   "collection_language_name": "Hindi",
+   "collection_locale": "IN:hi",
+   "published": "2026-12-19T11:13:40+00:00",
+   "source": "Vietnam.vn",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWHRPZXlrYkFvRVQ4T2pFSlY0TU5UU2UzSE9TU1l0eEViOC04NGpST0RSbWhOdEFPRGVuV08wS2otZ3Y2VlYtaXJYdDNybGJUWEROQVNUREU3bmEzQWZtM25UbXBmMzJxRndBMEdLaVM1dzdUUm1IRUF0YkNWQVZXbUJGM0o?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "b1b345006ebaec3642a373360d4f65b78fc8eda8b9a05a54307b3d5471af3893"
+   ],
+   "background_query_language": "hi"
+  },
+  {
    "id": "9e5b3580cd31aab4",
    "category": "Radiological/Nuclear",
    "categories": [
@@ -6776,6 +7403,39 @@
     "8b110bf159cbbe65ae4ca22e41f9d415a74f6b33b87f35ec96f83415d9f05608"
    ],
    "background_query_language": "pt"
+  },
+  {
+   "id": "0ede05f8459a5720",
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "title": "DOE ने अपनी परमाणु गतिविधियों के लिए विकिरण संबंधी श्रेणीबद्ध नियमों का प्रस्ताव रखा",
+   "summary": "DOE ने अपनी परमाणु गतिविधियों के लिए विकिरण संबंधी श्रेणीबद्ध नियमों का प्रस्ताव रखा Securities.io",
+   "original_title": "DOE ने अपनी परमाणु गतिविधियों के लिए विकिरण संबंधी श्रेणीबद्ध नियमों का प्रस्ताव रखा",
+   "original_summary": "DOE ने अपनी परमाणु गतिविधियों के लिए विकिरण संबंधी श्रेणीबद्ध नियमों का प्रस्ताव रखा Securities.io",
+   "original_language": "hi",
+   "collection_language": "hi",
+   "collection_language_name": "Hindi",
+   "collection_locale": "IN:hi",
+   "published": "2026-12-19T09:17:06+00:00",
+   "source": "Securities.io",
+   "source_count": 1,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVFNPNWV2akVVbjRGMlZ5enV5ZHJPbnZ6ODFDUTVvcGhXZHdJV2ttaXJNQ1Rfb0N1SWxKMGVMMGZVaEdGZS1MUTRzYUtaeFpKTkVkcFlSNG5VRlFiZmo2c2VHQVpURGNUUmpBbkRFUjkxQnl2WXIySDlyZElCQjhnNGFDUVdSb1hWcmRPMmV3empVSW4zWGFZ?oc=5",
+   "collector": "Google News RSS",
+   "country": null,
+   "country_code": null,
+   "city": null,
+   "region": null,
+   "latitude": null,
+   "longitude": null,
+   "location_precision": "unknown",
+   "location_confidence": "low",
+   "acquisition_channel": "archive_enrichment",
+   "source_article_fingerprints": [
+    "c3814110547856fd9e824b8439c9bd2f8b1a50ae0e0f7a4c4c4174cfc8b956d8"
+   ],
+   "background_query_language": "hi"
   },
   {
    "id": "b402ba7aef837570",
@@ -21857,470 +22517,8 @@
     "8d6c4dea415e4bcf5a1ff24d59877cdddc0742df1d17b3d5d76e0f44a257afb9"
    ],
    "background_query_language": "id"
-  },
-  {
-   "id": "8e93df2aa3d9436c",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Sinclair'e göre yapay zeka yaşlanma karşıtı hapı hızlandırdı | Bilim Haberleri",
-   "summary": "Sinclair'e göre yapay zeka yaşlanma karşıtı hapı hızlandırdı | Bilim Haberleri Yeni Şafak",
-   "original_title": "Sinclair'e göre yapay zeka yaşlanma karşıtı hapı hızlandırdı | Bilim Haberleri",
-   "original_summary": "Sinclair'e göre yapay zeka yaşlanma karşıtı hapı hızlandırdı | Bilim Haberleri Yeni Şafak",
-   "original_language": "tr",
-   "collection_language": "tr",
-   "collection_language_name": "Turkish",
-   "collection_locale": "TR:tr",
-   "published": "2026-12-07T13:09:15+00:00",
-   "source": "Yeni Şafak",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSDJBcEg0MHZQNVA0SUNITm5XQjdCZkRBY0RMbjZxNjdRME5kaW53QlFCZUhQUjgxSWQzRy1ZaUhFclVLcm5fT19GdXJCY2xiVmdiYng2czdEZE1NN2pyT3FZWGhHbjNEWkZUY2o5M0stNXpud25oeEM2NHFydmFBaUdtZnNheEhRMkdiT2V2MnI3QmZwX3dsUU1rQ196WmJpUk52UG5n?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "3ab0c4210dca303a5ba37e6da054b02a6bb28093c7d77389cf2c67c4f2fa00e0"
-   ],
-   "background_query_language": "tr"
-  },
-  {
-   "id": "1af032d2e25031bc",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "אין פשרות על בטיחות בפיתוח טכנולוגיה גרעינית.",
-   "summary": "אין פשרות על בטיחות בפיתוח טכנולוגיה גרעינית. Vietnam.vn",
-   "original_title": "אין פשרות על בטיחות בפיתוח טכנולוגיה גרעינית.",
-   "original_summary": "אין פשרות על בטיחות בפיתוח טכנולוגיה גרעינית. Vietnam.vn",
-   "original_language": "he",
-   "collection_language": "he",
-   "collection_language_name": "Hebrew",
-   "collection_locale": "IL:he",
-   "published": "2026-12-07T13:00:11+00:00",
-   "source": "Vietnam.vn",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPczIyLWw5MTJuajFwVnJYZjlTTm5nTko1aFVsdmlZWnd1bEhJT1hnRnBTQUNBUWxVZEZBODNyMEJMUDlHZGxjcEF6a0owcVlXTEV0UWdJX3d0Wl9zY3FLRFNLbEJmTGVJM2Q5NEtwbmdyaDlUb3E5Q3BpbTlyUnNHTld5Z3NUemNNNFAzeg?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "fcd0595a3ed939495a07805eb50f10649ccb99c316c489b9351329394c6efd78"
-   ],
-   "background_query_language": "he"
-  },
-  {
-   "id": "de50f7c622b91a58",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Pentagon Yasakladı, Nükleer Füze Üssü Sipariş Verdi: ABD’de DJI Tartışması!",
-   "summary": "Pentagon Yasakladı, Nükleer Füze Üssü Sipariş Verdi: ABD’de DJI Tartışması! TeknoBurada",
-   "original_title": "Pentagon Yasakladı, Nükleer Füze Üssü Sipariş Verdi: ABD’de DJI Tartışması!",
-   "original_summary": "Pentagon Yasakladı, Nükleer Füze Üssü Sipariş Verdi: ABD’de DJI Tartışması! TeknoBurada",
-   "original_language": "tr",
-   "collection_language": "tr",
-   "collection_language_name": "Turkish",
-   "collection_locale": "TR:tr",
-   "published": "2026-12-07T12:55:16+00:00",
-   "source": "TeknoBurada",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZDJudnhFQ2JDMzNJZ1d1b2VZRUhDMDFfbldnQ1VJRVl0MWlvTXdBOWN2b1JmLUpHY1ZTNzhtdDg0UXlvZWNmOXQ4eEFmMHVudTdvYkxIVzd3bl82dk5pSmJkMjdiYVcxaTlUMjRzWlZYX090RzZieTJvN01KMHRVcTh0OTYzUDQxZDNWTFNWYnVWNGNNcmJjOUl4RlJNQTRkbVZ3T3hLWdIBpwFBVV95cUxNZDJudnhFQ2JDMzNJZ1d1b2VZRUhDMDFfbldnQ1VJRVl0MWlvTXdBOWN2b1JmLUpHY1ZTNzhtdDg0UXlvZWNmOXQ4eEFmMHVudTdvYkxIVzd3bl82dk5pSmJkMjdiYVcxaTlUMjRzWlZYX090RzZieTJvN01KMHRVcTh0OTYzUDQxZDNWTFNWYnVWNGNNcmJjOUl4RlJNQTRkbVZ3T3hLWQ?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "e9d31ac590d7d16579fedf8c7237d4fe60ef8ff52399fb8be6ca447763abf403"
-   ],
-   "background_query_language": "tr"
-  },
-  {
-   "id": "0f44296844cd0f86",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Le Maroc parmi les pays africains les plus avancés en imagerie nucléaire",
-   "summary": "Le Maroc parmi les pays africains les plus avancés en imagerie nucléaire InfoMagazine Maroc",
-   "original_title": "Le Maroc parmi les pays africains les plus avancés en imagerie nucléaire",
-   "original_summary": "Le Maroc parmi les pays africains les plus avancés en imagerie nucléaire InfoMagazine Maroc",
-   "original_language": "fr",
-   "collection_language": "fr",
-   "collection_language_name": "French",
-   "collection_locale": "FR:fr",
-   "published": "2026-12-07T12:06:10+00:00",
-   "source": "InfoMagazine Maroc",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUxqX2hTeUlhRmlfR1U2cFN6WUxxLXRVX19CUFBMVDZjNDdmZllMeHFqTkVpTHItcGxQYWZmTDI0Q2RFTzdCNWVVZFo4ZTA2UHBOUWp3Z05KakhkaUNvVnZjaVNvX1JNTlpwSHdOaGxlcnFxYWJOeVZhUVZpNXNVbVFNRGFpRGhJQXd3Ynk4cDh6NG9tTGhZUXJaRjVCS0prLU8xYnNEMVZpV0VoV09pZDZXeFVFdENzT3c?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "c6f85ed866f792594504b6d8518466f6fd7ccefab6c749c623a55dad20a9ee0e"
-   ],
-   "background_query_language": "fr"
-  },
-  {
-   "id": "a2f350f77b32e605",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "استطلاع حكومي يكشف ضعف معرفة سكان أونتاريو بالطاقة النووية ومخاوفهم من تكلفتها",
-   "summary": "استطلاع حكومي يكشف ضعف معرفة سكان أونتاريو بالطاقة النووية ومخاوفهم من تكلفتها arabcanadanews.ca",
-   "original_title": "استطلاع حكومي يكشف ضعف معرفة سكان أونتاريو بالطاقة النووية ومخاوفهم من تكلفتها",
-   "original_summary": "استطلاع حكومي يكشف ضعف معرفة سكان أونتاريو بالطاقة النووية ومخاوفهم من تكلفتها arabcanadanews.ca",
-   "original_language": "ar",
-   "collection_language": "ar",
-   "collection_language_name": "Arabic",
-   "collection_locale": "SA:ar",
-   "published": "2026-12-07T11:43:40+00:00",
-   "source": "arabcanadanews.ca",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZTRCeU9WdDVKWnJaMDFCZVFYVnlmZEcwZWVYQThDb3JjTlNYVTI1X05yQ1JqOEp3R3RWbjhBLWVZcEhUWnlfa1M5WXBsbkRGUmRnNGZTR0V1SUlra25qSHlqSG44bklURGJOcy1pVF9lU3UxY21EQXVNTVRUTHV1V1hEZUN2RDYtYTJEX3A0ZFFxLUZaRmxwczlPekgxSklmbE9iX01HTjZNLXpxUVpLYXlzd3U?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "4c1534e12d5304fd81168eebd6299ae69361eab70d8539a37a3a36f1b6813bc9"
-   ],
-   "background_query_language": "ar"
-  },
-  {
-   "id": "b19316481b0f062c",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "NORINCO, Airshow China 2026'da insansı robot 'Dasheng' ve 'Robot Kurtları'nı sergiledi",
-   "summary": "NORINCO, Airshow China 2026'da insansı robot 'Dasheng' ve 'Robot Kurtları'nı sergiledi ssbulten.com.tr",
-   "original_title": "NORINCO, Airshow China 2026'da insansı robot 'Dasheng' ve 'Robot Kurtları'nı sergiledi",
-   "original_summary": "NORINCO, Airshow China 2026'da insansı robot 'Dasheng' ve 'Robot Kurtları'nı sergiledi ssbulten.com.tr",
-   "original_language": "tr",
-   "collection_language": "tr",
-   "collection_language_name": "Turkish",
-   "collection_locale": "TR:tr",
-   "published": "2026-12-07T11:39:42+00:00",
-   "source": "ssbulten.com.tr",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWVmV2JjYUxZZm1tRUw2TVRMaVRGbUM5VUdpQWhaOVd6LW5YYzVVMDg5RDIyX2ZCUk5pUFFXVFZFd1ZXSVhXMW44Z1hqakRMMmNpd05JejRsMHJzUTdWUzlVWC0xVHdXb3FiMm42TVNISVlWQVo2WTRVX0JtcngybGl4ajZsM2xwdEVkMFhmU2txMGNzV2wyQnl6Z0k2X3Vyd0R4Y1RuRGQwNkFjbGxHT1JDSzBvNVU4d21fMHFYcERyQWZkV3VKUg?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "2dbc8a7ff8f4d281b2504255503c6dd2ed9606c46afd7c8d03f3cd6f60698fd7"
-   ],
-   "background_query_language": "tr"
-  },
-  {
-   "id": "6c0ec6661a5675bc",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Zelenskyy Backs Extending Britain’s Nuclear Umbrella to Ukraine as a Deterrent Against Russia",
-   "summary": "Zelenskyy Backs Extending Britain’s Nuclear Umbrella to Ukraine as a Deterrent Against Russia UNITED24 Media",
-   "original_title": "Zelenskyy Backs Extending Britain’s Nuclear Umbrella to Ukraine as a Deterrent Against Russia",
-   "original_summary": "Zelenskyy Backs Extending Britain’s Nuclear Umbrella to Ukraine as a Deterrent Against Russia UNITED24 Media",
-   "original_language": "en",
-   "collection_language": "en",
-   "collection_language_name": "English",
-   "collection_locale": "US:en",
-   "published": "2026-12-07T11:34:25+00:00",
-   "source": "UNITED24 Media",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN1RwNDFqRk5ra2Uzby1rZ0hCbFBIQmVvMHJsWlNZX1ItUU05MGtjSjdXcXdJRXprc2QybXJVXzFLQ2dmY3VDN2x0Y1duc1dsRTl1anZuZWZUYzk5a0FEdkNmZTFuMmdWeGU0YWJUQlFlOWlQUkRfTGpDN3Voak55X0JsRDUwdlB0Y2IyZGdTM1Z5bklhajhxcWpJNmlFSnllbEQxeHVUVUhXYzY0YnlmY0NEX0U3VElKOHVzLWQxdV9qcWpTQ0hxY0NHT3czaklJN3g4bl9n?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "245ebf7d3fd65550450793c757758ceb3d73f4af6b60f989ab2cef5c95ca7a76"
-   ],
-   "background_query_language": "en"
-  },
-  {
-   "id": "0c15b31e7c96c8e3",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "রাষ্ট্রপতি জেলেনস্কি চান, ইউক্রেন ব্রিটিশ 'পারমাণবিক ছাতার' অধীনে সুরক্ষিত থাকুক।",
-   "summary": "রাষ্ট্রপতি জেলেনস্কি চান, ইউক্রেন ব্রিটিশ 'পারমাণবিক ছাতার' অধীনে সুরক্ষিত থাকুক। Vietnam.vn",
-   "original_title": "রাষ্ট্রপতি জেলেনস্কি চান, ইউক্রেন ব্রিটিশ 'পারমাণবিক ছাতার' অধীনে সুরক্ষিত থাকুক।",
-   "original_summary": "রাষ্ট্রপতি জেলেনস্কি চান, ইউক্রেন ব্রিটিশ 'পারমাণবিক ছাতার' অধীনে সুরক্ষিত থাকুক। Vietnam.vn",
-   "original_language": "bn",
-   "collection_language": "bn",
-   "collection_language_name": "Bengali",
-   "collection_locale": "BD:bn",
-   "published": "2026-12-07T11:31:41+00:00",
-   "source": "Vietnam.vn",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb3N3NEktRndtVkM5VThCaVpBUXZ6VGFGUjlNU2JUa0xYQTlqYlc2VkZVclcxTE41R2dVMnI3bURmYzhpXzA2S0pRMGJRMVZlYmVRaENOWUUxZjd0WHVLUl9Ua01HeWhfWjBLa2ttNXZucUZ6VzN5dkVzTEZfTzF5NkszNHZTaUROMjNORVNQYVVrU2NjaXhhLWFB?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "3e8fc4c340077224bb8bd1c8ea4157e7411bcadc6690a8285a693f4a8c9e840c"
-   ],
-   "background_query_language": "bn"
-  },
-  {
-   "id": "6919f61a32a95666",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "President Zelensky wants Ukraine to be protected under the British 'nuclear umbrella'.",
-   "summary": "President Zelensky wants Ukraine to be protected under the British 'nuclear umbrella'. Vietnam.vn",
-   "original_title": "President Zelensky wants Ukraine to be protected under the British 'nuclear umbrella'.",
-   "original_summary": "President Zelensky wants Ukraine to be protected under the British 'nuclear umbrella'. Vietnam.vn",
-   "original_language": "en",
-   "collection_language": "en",
-   "collection_language_name": "English",
-   "collection_locale": "US:en",
-   "published": "2026-12-07T11:31:37+00:00",
-   "source": "Vietnam.vn",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQalVzU2pQbktyc0lOYnY0YVQ0a2JKQmNnc0R2aWpmcTBEZ0xLVHBJdkE2WXg3dlIxVVRodTBsNGhYWjBXdkVyMm42NjBTSTBDQTNIRWFzM3BKTXJsRm1HU3lBbFNDeHdmdVV2akhvWG1kb2pSY0pjU19odk9mU1Z4ZkNGUDJwNGc5SzlkdUZvY2piVTB5YWNJNnFB?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "802765a121dc18a4eec8ef1a1d0345aa46d61a837e6bae8c2b6153553d45a769"
-   ],
-   "background_query_language": "en"
-  },
-  {
-   "id": "e51b37b416e7182c",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "סמוטריץ' ובן גביר: איראן יכולה להיות גרעינית - בגלל התנהלות איזנקוט",
-   "summary": "סמוטריץ' ובן גביר: איראן יכולה להיות גרעינית - בגלל התנהלות איזנקוט מקור ראשון",
-   "original_title": "סמוטריץ' ובן גביר: איראן יכולה להיות גרעינית - בגלל התנהלות איזנקוט",
-   "original_summary": "סמוטריץ' ובן גביר: איראן יכולה להיות גרעינית - בגלל התנהלות איזנקוט מקור ראשון",
-   "original_language": "he",
-   "collection_language": "he",
-   "collection_language_name": "Hebrew",
-   "collection_locale": "IL:he",
-   "published": "2026-12-07T11:27:30+00:00",
-   "source": "מקור ראשון",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yVmNLVkZ2eG1KVlBoXzZqUmduamMyRHNKLUFrNlBmZUxEZXZuVDZ2VDNTT0JQZk1kaWg1VXZSSFFUd1hfTnFOVFNKbl9YS1VTMmVUbVRkZkZmVUh2NjFMelY1ZlNEa2hNNWc?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "aa7b1f300088ce6889fccba7cc00eebb98bf9a69f9e7e66fbff121eafa62443b"
-   ],
-   "background_query_language": "he"
-  },
-  {
-   "id": "378e802d77b7cdc1",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Zelenski defiende que Ucrania quede bajo el 'paraguas nuclear' del Reino Unido y le advierte de que \"Rusia os odia\"",
-   "summary": "Zelenski defiende que Ucrania quede bajo el 'paraguas nuclear' del Reino Unido y le advierte de que \"Rusia os odia\" El Mundo",
-   "original_title": "Zelenski defiende que Ucrania quede bajo el 'paraguas nuclear' del Reino Unido y le advierte de que \"Rusia os odia\"",
-   "original_summary": "Zelenski defiende que Ucrania quede bajo el 'paraguas nuclear' del Reino Unido y le advierte de que \"Rusia os odia\" El Mundo",
-   "original_language": "es",
-   "collection_language": "es",
-   "collection_language_name": "Spanish",
-   "collection_locale": "ES:es",
-   "published": "2026-12-07T11:16:43+00:00",
-   "source": "El Mundo",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeHU0MmRGY2F2eUlmQWVMOGJEMkpfVTVOVTlPZk1MeWwtbEhHMjVQeko2M1JENHY0TnFITlZINmVHdGZMTDlFaEpKa093ZTNwaER1bzBlTjR1S3hXRTVIRDJ4Ti1vZWo2TTZrT2xJcVhhRnp2V1NxemtzSmI2cldzbWZxVdIBgwFBVV95cUxPeHU0MmRGY2F2eUlmQWVMOGJEMkpfVTVOVTlPZk1MeWwtbEhHMjVQeko2M1JENHY0TnFITlZINmVHdGZMTDlFaEpKa093ZTNwaER1bzBlTjR1S3hXRTVIRDJ4Ti1vZWo2TTZrT2xJcVhhRnp2V1NxemtzSmI2cldzbWZxVQ?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "fe699d47aacbad5f4d630055d6f46d8da9eda56755ce7e58db2eeffdf6238041"
-   ],
-   "background_query_language": "es"
-  },
-  {
-   "id": "9488050a7ec966fb",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "Un milliardaire du secteur technologique investit massivement dans la construction d'une « forteresse » pour attendre la fin du monde.",
-   "summary": "Un milliardaire du secteur technologique investit massivement dans la construction d'une « forteresse » pour attendre la fin du monde. Vietnam.vn",
-   "original_title": "Un milliardaire du secteur technologique investit massivement dans la construction d'une « forteresse » pour attendre la fin du monde.",
-   "original_summary": "Un milliardaire du secteur technologique investit massivement dans la construction d'une « forteresse » pour attendre la fin du monde. Vietnam.vn",
-   "original_language": "fr",
-   "collection_language": "fr",
-   "collection_language_name": "French",
-   "collection_locale": "FR:fr",
-   "published": "2026-12-07T10:54:31+00:00",
-   "source": "Vietnam.vn",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZXZRdEdTTnhaMFd1alZ6WFhYYUI1MlpOalhUQmRid0tyT21qTmtHMjZ6eWxDakZGb3hPVV9iTzVIS0FSdXNFQ1VzbUJibE9sQ3pCaEpnenl4bWlJOUx6SjZTQ3l4aWNhWEVZRVQwWjJzR0JqYzJEV1A4VVUyajdkVE5DbWw0dXM?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "3932b25fd7e2ff37dcc9ff7870bfaf400c3566b05dd52ea24a72fb313a67c082"
-   ],
-   "background_query_language": "fr"
-  },
-  {
-   "id": "557b2f949bbfd34f",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "إيران تستدعي سفير أذربيجان احتجاجا على تصريحات علييف بشأن برنامجها النووي",
-   "summary": "إيران تستدعي سفير أذربيجان احتجاجا على تصريحات علييف بشأن برنامجها النووي بلدنا اليوم",
-   "original_title": "إيران تستدعي سفير أذربيجان احتجاجا على تصريحات علييف بشأن برنامجها النووي",
-   "original_summary": "إيران تستدعي سفير أذربيجان احتجاجا على تصريحات علييف بشأن برنامجها النووي بلدنا اليوم",
-   "original_language": "ar",
-   "collection_language": "ar",
-   "collection_language_name": "Arabic",
-   "collection_locale": "SA:ar",
-   "published": "2026-12-07T10:09:49+00:00",
-   "source": "بلدنا اليوم",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01STNUMUVyZG9nVnppbm9tYkxsWW5sOVhXdUxYWXYwY1pPTHBlaFBYZXBNN0tLUUZOM2xzaDM1c04zLS1oMjJJdzBXWkNoUQ?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "574f6b70e19c022fdf9859fcd1831dbaef0b01df313eb9b1660f9c5a9250d92c"
-   ],
-   "background_query_language": "ar"
-  },
-  {
-   "id": "77c3e0bf19ccc8a8",
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "title": "চেক প্রধানমন্ত্রী আন্দ্রেজ বাবিস: ‘ভিয়েতনাম সফরের আমার স্বপ্ন সত্যি হয়েছে’",
-   "summary": "চেক প্রধানমন্ত্রী আন্দ্রেজ বাবিস: ‘ভিয়েতনাম সফরের আমার স্বপ্ন সত্যি হয়েছে’ Vietnam.vn",
-   "original_title": "চেক প্রধানমন্ত্রী আন্দ্রেজ বাবিস: ‘ভিয়েতনাম সফরের আমার স্বপ্ন সত্যি হয়েছে’",
-   "original_summary": "চেক প্রধানমন্ত্রী আন্দ্রেজ বাবিস: ‘ভিয়েতনাম সফরের আমার স্বপ্ন সত্যি হয়েছে’ Vietnam.vn",
-   "original_language": "bn",
-   "collection_language": "bn",
-   "collection_language_name": "Bengali",
-   "collection_locale": "BD:bn",
-   "published": "2026-12-07T10:03:43+00:00",
-   "source": "Vietnam.vn",
-   "source_count": 1,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTTRBeUhfREpMNGViOHNNUnl5X3RJejk0QUU4QTZOVlRVeEZ4eW1ZUVE3UC1wMy1UUFRDZkNTRlFVRVFqTE9WTFFHMkJiYVpkQ1p4azhjY1hRTjNZSWVZUWY2dFA3c3dMMDVBRDBWdVZ6Z2NYLUxmOGxzMGd2bl90T3VNbWRudFJmdld4LU9SZkU3TVloZTlHd0o1aXZfNXQ1STJUejQtdFIxSm8?oc=5",
-   "collector": "Google News RSS",
-   "country": null,
-   "country_code": null,
-   "city": null,
-   "region": null,
-   "latitude": null,
-   "longitude": null,
-   "location_precision": "unknown",
-   "location_confidence": "low",
-   "acquisition_channel": "archive_enrichment",
-   "source_article_fingerprints": [
-    "4938b346a85f6d86562d125548cdffe611796d1ec339ca77c8e44ecfc6355d8b"
-   ],
-   "background_query_language": "bn"
   }
  ],
- "cursor": 39,
- "updated_at": "2026-12-21T09:28:50.237086+00:00"
+ "cursor": 43,
+ "updated_at": "2026-12-21T15:28:44.163318+00:00"
 }
