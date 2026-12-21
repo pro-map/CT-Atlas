@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-21T06:55:53.367981+00:00",
+  "removed_at": "2026-12-21T11:52:00.139574+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -20607,6 +20607,298 @@
       "country": "Iraq",
       "ai_relevance_score": 80,
       "ai_relevance_reason": "Concrete counter-terrorism defensive action repelling a militant attack.",
+      "related_articles": []
+    },
+    {
+      "id": "2c923151384eedc3",
+      "incident_id": "inc-24315182d3fe3f3b",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HVUJNamNIcmljNm1mSFN2VTRzZ1N0TDVNTVBlalFEMVZQT0xHNnFlS1FtYnBjUVlld2hMVDcyY0pGM21RLXgyMmFoZldGdC1OVkpxQjM5SzRyZjB3N1J4YkVJalZ2dUk?oc=5",
+      "title": "Terrorist attack near Al-Auja in Jordan Valley leaves one injured; suspect captured",
+      "summary": "A terrorist attack near Al-Auja in the West Bank left a man moderately injured, and security forces apprehended the suspect.",
+      "original_title": "פיגוע סמוך לכפר עוג'ה שבבקעה: צעיר נפצע באורח בינוני, המחבל נתפס",
+      "original_language": "he",
+      "source": "כאן 11",
+      "published": "2026-08-23T07:22:27+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Israel",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete operational terrorist stabbing attack with injury and subsequent arrest of the perpetrator.",
+      "related_articles": [
+        {
+          "title": "איזה מזל שהכל כ\"כ לא פוליטי. שלא הריינג'ר שאתם מימנתם גרר חמור עד מותו",
+          "original_title": "איזה מזל שהכל כ\"כ לא פוליטי. שלא הריינג'ר שאתם מימנתם גרר חמור עד מותו",
+          "original_language": "he",
+          "summary": "איזה מזל שהכל כ\"כ לא פוליטי. שלא הריינג'ר שאתם מימנתם גרר חמור עד מותו הארץ",
+          "published": "2026-08-25T03:00:00+00:00",
+          "source": "הארץ",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcjFRNThEc0JpVVZvMGNPTm0xVHMyU0w1dzFibXhHRkxfQXZVd3BXd0ZPY3N6UWw0cHZLYmxaaUFiOVJRd3NPNi1mdndRQksyRGg5YjdKV1N1UkpNUk5PVnRzWTBYLTdXeUM2V01KV0JzSE5KdWlXOVRSbzM0Z2NjaV9rOFd3SEtTMHNfRmgyNkZ5dDJIc2I4X3R1VDg5NmdNWWVLMlpTRzJsVVVIZWY2a1dn?oc=5"
+        },
+        {
+          "title": "המדינה לבג\"ץ: צה\"ל מסרב לאפשר את השבת תושבי המחנות באזור ג'נין לבתיהם",
+          "original_title": "המדינה לבג\"ץ: צה\"ל מסרב לאפשר את השבת תושבי המחנות באזור ג'נין לבתיהם",
+          "original_language": "he",
+          "summary": "המדינה לבג\"ץ: צה\"ל מסרב לאפשר את השבת תושבי המחנות באזור ג'נין לבתיהם הארץ",
+          "published": "2026-08-26T11:37:00+00:00",
+          "source": "הארץ",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZUFzMTFPd0lfSnpvQXpMUDZFeF9rQUZBSnVJNmJtNkdKVVVMWjZfSlRPeFQ2OTQxSFRXdi1Rd2NIQnl5Vkg4WDZrN0x0YXdhLVNRWEZLckZGd3FJRTM2eno2dmsxUWdIU1lTWG11MF92MExkT2lkSTNmM3lodnkybXNSSDVBSS0tOFZIcHplWGdDcnRaWnhHWXY1bTBaQUVydHZ4cklOTlMzY0k?oc=5"
+        },
+        {
+          "title": "סמוטריץ' מקצין מסרים לפני הבחירות: \"נדרוס אנשים והליכים ונייהד את הנגב והגליל\"",
+          "original_title": "סמוטריץ' מקצין מסרים לפני הבחירות: \"נדרוס אנשים והליכים ונייהד את הנגב והגליל\"",
+          "original_language": "he",
+          "summary": "סמוטריץ' מקצין מסרים לפני הבחירות: \"נדרוס אנשים והליכים ונייהד את הנגב והגליל\" ynet",
+          "published": "2026-08-27T12:59:11+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16c0xGMmFBRk82eWp4ZkJPRjg5Z3ZSYlRKTVJwNFhTWWZnaEd5aWxJRXlXUTJlS3lCR2kwdkxBV2J0T3M4RWc2ZE8xLTdjaVB2NzJTb1RzNjJXb3dOM1R5OERWY3JJT3BWT2pPMw?oc=5"
+        },
+        {
+          "title": "סוכות, בן גביר, סמוטריץ' – האלטר אגו של נתניהו",
+          "original_title": "סוכות, בן גביר, סמוטריץ' – האלטר אגו של נתניהו",
+          "original_language": "he",
+          "summary": "סוכות, בן גביר, סמוטריץ' – האלטר אגו של נתניהו הארץ",
+          "published": "2026-08-28T03:00:00+00:00",
+          "source": "הארץ",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWl9USm80ZEhyQ29HZmExRjhtUFJzQWFCN0NxcVV4bEllQnFVbVViRWFLZVVINXNOM3NuenRrZ1oyMlp2SkFJMFdaanpnUllCeGRBVG1LdU5NNmtGSnNCSUlaLVlHQTA2VWp6cXFGTmNwNjBnWGpmb2hVbEprYlNaS2prVnNtTHlHZm1KM25fYkVzclhhWmFhRDM1WTdIM3FFTk9TQ2drM19KS1M2NlpZ?oc=5"
+        },
+        {
+          "title": "יעד התקיפה בג'נין: מחבל שהוגדר כראש התארגנות טרור",
+          "original_title": "יעד התקיפה בג'נין: מחבל שהוגדר כראש התארגנות טרור",
+          "original_language": "he",
+          "summary": "יעד התקיפה בג'נין: מחבל שהוגדר כראש התארגנות טרור ynet",
+          "published": "2026-08-28T13:28:21+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrTzVXSVc1WjFBUWdXMFJZY1Y4Vzl2bTdhUmhQUkpBVnFURGJRd29oc2s0U09EZFhEQ3FqV1JRXzdremhKMVlPbTR5Z1RmYWx4aElFY2NiRTdLQQ?oc=5"
+        },
+        {
+          "title": "צה\"ל: הרגנו שלושה פלסטינים ליד ג'נין שתכננו לבצע פיגועים",
+          "original_title": "צה\"ל: הרגנו שלושה פלסטינים ליד ג'נין שתכננו לבצע פיגועים",
+          "original_language": "he",
+          "summary": "צה\"ל: הרגנו שלושה פלסטינים ליד ג'נין שתכננו לבצע פיגועים הארץ",
+          "published": "2026-08-28T14:27:00+00:00",
+          "source": "הארץ",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHRiTmlaNFJnYTJHOG12T0F0NHE3M2pHd2kwN2pIQmluUHB4RTFWUDVWRXplcXpQcVhUMkRhckJyN1BjVUdtdXBoRHkzVVJ0VGdwSHI1b1lqOGxtUmEwdGlxM2dTeHZOU0xtZDhIaU9fM2Q1UEM1S0lRazRJR3BpbTdPT1pKRkxvaVNKRWpxUkRza2NGdGNBZVd2WExWYnhSTlVRdXZ0bmpIRHM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e5295b17e821213e",
+      "incident_id": "inc-fe351c628bb1212d",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeW1WRlNlTW1kYlBKMzU1YmU4U3hzaC0yS2RYN2doMDhaTF9ZNzV3TmdfUDl2QmpOVFh0SF9xck10NWdNZl9rNmNMbnVnVEV6TzRrTUItdk44dGcxdDlmRTFBQW9Kdm9VWWstQVVlODF4cVZTZmNiLVFLSEpDSUpPZ0w3Nm9aRV9rZ3RjdlFJa2dEZEllOWdGQzNRTmROZGFpSXpuMmE1YlAxMThidGdkU202T0NTN1V5RUFkTjVGdjRpbmU2?oc=5",
+      "title": "Multiple coordination attacks in southern Thailand cause three injuries",
+      "summary": "A series of coordinated insurgent attacks across southern Thailand resulted in three injuries.",
+      "original_title": "Thaïlande: des dizaines d'attaques font trois blessés dans le sud",
+      "original_language": "fr",
+      "source": "France 24",
+      "published": "2026-08-23T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Thailand",
+      "region": "Southern Thailand",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a series of concrete insurgent attacks causing injuries.",
+      "related_articles": []
+    },
+    {
+      "id": "94c4658095926c77",
+      "incident_id": "inc-24315182d3fe3f3b",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oUjNaWEpicW9RSW52RWxxemRyNnlpSHVFeGF6RXBIX2trS2xUSnRuS0puUmVmSTRSQmNkSDFwelE0TW03ZHpuaHhJSTdDVU9rYWwtQUV4Q3JQRDFtQ201M2hzeWZXQU5XWUhwQjBTNA?oc=5",
+      "title": "Stabbing attack in the Jordan Valley injures Israeli; terrorist caught",
+      "summary": "A 24-year-old Israeli was moderately injured in a stabbing attack near Jericho in the Jordan Valley, and the suspect was apprehended.",
+      "original_title": "פיגוע דקירה בבקעה: ישראלי בן 24 נפצע באורח בינוני, המחבל נתפס",
+      "original_language": "he",
+      "source": "i24NEWS",
+      "published": "2026-08-23T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Israel",
+      "region": "Jordan Valley",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Follow-up reporting on the Jordan Valley stabbing attack and subsequent arrest.",
+      "related_articles": [
+        {
+          "title": "Stabbing attack in the Jordan Valley: 24-year-old Israeli moderately injured, terrorist caught",
+          "original_title": "פיגוע דקירה בבקעה: ישראלי בן 24 נפצע באורח בינוני, המחבל נתפס",
+          "original_language": "he",
+          "summary": "A 24-year-old Israeli was moderately injured in a stabbing attack near Jericho in the Jordan Valley, and the terrorist was apprehended following searches.",
+          "published": "2026-08-23T07:00:00+00:00",
+          "source": "i24NEWS",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oUjNaWEpicW9RSW52RWxxemRyNnlpSHVFeGF6RXBIX2trS2xUSnRuS0puUmVmSTRSQmNkSDFwelE0TW03ZHpuaHhJSTdDVU9rYWwtQUV4Q3JQRDFtQ201M2hzeWZXQU5XWUhwQjBTNA?oc=5"
+        },
+        {
+          "title": "Stabbing attack in the Jordan Valley: Young man moderately injured, terrorist fled",
+          "original_title": "פיגוע דקירה בבקעת הירדן: צעיר נפצע בינוני, המחבל נמלט",
+          "original_language": "he",
+          "summary": "A young man was moderately injured in a stabbing attack in the Jordan Valley while the perpetrator initially fled the scene.",
+          "published": "2026-08-23T07:00:00+00:00",
+          "source": "Calcalist",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FVERSUnYwd24ybW55MjNtOHpkM21HTnFReWhZX2VONUZQSzl2Q280U3VVSXptMndtVkQ0dUMyV1FpSnI0VzZ1Q2s0cmxWU3F4cFdnTElHd3FGZmlTbmU2U0UxQXRac25X?oc=5"
+        },
+        {
+          "title": "Stabbing terror attack attempt in the settlement of Moreshet; terrorist caught",
+          "original_title": "ניסיון פיגוע דקירה ביישוב מורשת; המחבל נתפס",
+          "original_language": "he",
+          "summary": "A stabbing attack was attempted at the Israeli settlement of Moreshet, and the perpetrator was apprehended.",
+          "published": "2026-08-24T06:54:26+00:00",
+          "source": "סרוגים",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQc3JNVnVQMmxyOWlNMUwzYmgyVEd1TVdqOXk5OHpKTDdBXzhmV05TMFZSWFd4aWNxTmlLZWtLMDFsYWdDMjZYRW1MVEtCbmJQQkxPVGpCNlNBNDRCbWJQQkVha2ptTWpTcUMxNE53X2E5Yll0YWE1LVJMZDJnOC1keEpSR1QyOTVDdWE4Y1p3cmZOVWZQbmc3ZXhxMmNoNXVUZU1jRjRkYXZ4QXRiZVVwZUtlWi00clh0VUxyMlhjcm5rV25lYVJxQm1FWHVtTjdIdmpxeVE3dlZZVFpNWXZodktzSmZvWUVvajR2OEl0SjNremdqQnFOc3V5bGJYdTkzb3dROGlKc3lPNnl3VDY3VGZoVVU1SmR4RkR5R1FxNDU0bndhd05zaW9HakR3Z3czWUlPMkF4SUZQZ1pVUm8xQXdGNzdhZmxUbk1EeDVoNFVaQQ?oc=5"
+        },
+        {
+          "title": "Man stabbed in Jordan Valley, terrorist captured after manhunt",
+          "original_title": "אלחנן נדקר בדרך לחגיגת יום נישואיו, המחבל נלכד: \"הבת הגדולה ראתה כל מה שקרה\"",
+          "original_language": "he",
+          "summary": "A man was stabbed while traveling, and the terrorist was captured following a manhunt.",
+          "published": "2026-08-23T07:00:00+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OXzBVUkY2VERzYjR0TE1wb25ZdHQ3VWJzRElmejQ4c2YxcVNiMEk5NlJoY1hjaDBvNl9mSHkzTGR6QnFhcDI4TVQzdEtwZ0VodXJEeTlMSWNvZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d40fb99ed5c1fbb2",
+      "incident_id": "inc-0e219681b253dbdb",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PM2pMT3R5RjZPQWJOM0VXY19kMWNpbENpaXJzMExrQlFCU01lMWZsSVlOc0g3VTEtS0FhU3RsNnZ2VVA3cEdFT0R3cVdxOFRBdjRzbTRqQjFSQQ?oc=5",
+      "title": "Terrorist attempting weapon snatch in Binyamin neutralized",
+      "summary": "Security forces neutralized a terrorist who attempted to snatch a soldier's weapon in the Binyamin region.",
+      "original_title": "נוטרל מחבל שניסה לחטוף נשק מלוחם בבנימין, אין נפגעים",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-23T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Israel",
+      "region": "Binyamin",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Operational counter-terrorism event involving the neutralization of a militant attempting a weapon grab.",
+      "related_articles": []
+    },
+    {
+      "id": "6ad889fe1a6b288b",
+      "incident_id": "inc-a60a9880795fcca3",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ua29pMTBqZkNYVUQzVkhYQVdLQjhRdFBId1RyTEVpbTlBaVJxX3puaEFOeXQ5ZVNRMW5SSy1MbkJXNVBzRlBTeUx1Vm9SazR5dVpqMnBEcXVSN3A2?oc=5",
+      "title": "IDF: 4 suspects arrested in Binyamin, including individuals associated with ISIS and Hamas",
+      "summary": "The Israel Defense Forces arrested four wanted suspects in the Binyamin region, including individuals affiliated with ISIS and Hamas.",
+      "original_title": "צה\"ל: 4 מבוקשים נעצרו בבנימין, ובהם מזוהים עם דאעש וחמאס",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-23T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "ARREST",
+      "country": "Israel",
+      "region": "Binyamin",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete security forces arrests of terrorism suspects.",
+      "related_articles": []
+    },
+    {
+      "id": "bbfff0df1936bb2e",
+      "incident_id": "inc-f51d47646accac89",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12bmkxNzVyVzl4Q29xUVN4T2FhLUhBOE55bEcyRnRieWVyRUo1VHdkMU1VUHdnOXp6SzhYcG83cFF6X1E4ZnBDcmN0QllhM0U?oc=5",
+      "title": "Taliban seize munitions and explosives in Parwan province",
+      "summary": "The Taliban government announced the seizure of various munitions and explosive materials in Parwan province.",
+      "original_title": "طالبان تعلن ضبط ذخائر ومتفجرات في ولاية بروان",
+      "original_language": "ar",
+      "source": "Afghanistan International",
+      "published": "2026-08-23T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "Taliban",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Afghanistan",
+      "region": "Parwan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Qualifies under Afghan governing-authority exception for CT operations.",
+      "related_articles": []
+    },
+    {
+      "id": "add7b71fb64d2d6e",
+      "incident_id": "inc-c995369c0611c575",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOb2FUR2lxcm9lcFN3Z3Z4RUVZZnp0MzFQd2JkYVNWRE50bWk0ZmY4cjB3aHM0VFA3c0l4eDRUdFhvUW1LWEhaUmZJWm1SOWE4RHlaRloyUmFNRktoWjVZMEY0WlBrOUZjS2ZfZUYybFh4SU9BU0wyWGh5MTRkLUQtVk1wQWJNYTVra3QwNTBBb0tQWnpuVWFucFJlV3lmNFNGSDcxQVdjT0tVVlEtOE8zYXdXdzRpTWwyaWVXOF9IWFktMW13SFlJOXFiaTl6bzBYbXhmWnRFa0ZaWHducjh5LWhYbzdHRVppY3lKWmYzRUtlNklFd0d5WQ?oc=5",
+      "title": "Five alleged Tren de Aragua members captured in Norte de Santander",
+      "summary": "Five individuals suspected of belonging to the Tren de Aragua organization were arrested for extortion in Norte de Santander, Colombia.",
+      "original_title": "Capturan a cinco presuntos integrantes del Tren de Aragua por extorsión en Norte de Santander",
+      "original_language": "es",
+      "source": "CAMBIO Colombia",
+      "published": "2026-08-23T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "Tren de Aragua",
+      "primary_event_type": "ARREST",
+      "country": "Colombia",
+      "region": "Norte de Santander",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a concrete arrest operation against a criminal organization.",
+      "related_articles": [
+        {
+          "title": "Tren de Aragua cell members arrested",
+          "original_title": "Detienen a 5 miembros de célula del Tren de Aragua por secuestro en Providencia: se habrían equivocado de víctima",
+          "original_language": "es",
+          "summary": "Five members of a Tren de Aragua cell were arrested in Providencia for a kidnapping incident.",
+          "published": "2026-08-27T07:00:00+00:00",
+          "source": "Teletrece",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0ZCZjNRSjR2SXdPYm45RVc1TmN1Qm1saFJRRmhrR0FDSU1vSWo3emtfWUdRenNMdTJ0UHBLQTNpalZ1VGVmWFJyQmlwR3BGdGs3Mm56cXNxcnZVVTI4R1M0NVZJazRLcWtvell4cDBmeUd4NnVnalVQZnZDVHdFUXFvT2VDSzBFSVdGaC1LaDdBRVBiWmJIQkp4ZWFXV1RnMlJDUEZ4ckVIbFpiRF9oc3pVQ0tvczdaQjVjWkh3ay1KQzQ?oc=5"
+        },
+        {
+          "title": "Tren de Aragua members imprisoned",
+          "original_title": "Encarcelan a cinco miembros del Tren de Aragua capturados tras investigación de secuestro de ciudadano peruano",
+          "original_language": "es",
+          "summary": "Five members of the Tren de Aragua criminal organization were imprisoned following an investigation into a kidnapping case in Chile.",
+          "published": "2026-08-27T07:00:00+00:00",
+          "source": "La Tercera",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdlphTGFHSmoxNlpIR2M1dUZQQzRmOEFvQkJaSWZxcjlkNFhtbEJJeldJbU9jOVd3NGZlVDgzSHphTUJVYnFvd2tKSGJGU3FMeElweW1qdE02VW9EdnM0eEk4YUpfN0NkNmpLNzh1YjBfdEZBNFVHWEVDLW1OT2NsdERUOXVRcXozNFBxS2NueWhwRVRFUTc5el9qclNObl9mWVZLV0p1RVFKN1lQSGEzQWNRV3N3U2MtYVQ5SUMzSE14VmZ0Mm4tZEN0OWZBTnJyLURQTVN4SF9RWktUSVZaeGFiUnRCZ2RlOVHSAYsCQVVfeXFMTzlqRG1xVHdpX293VGtDLWRRa2NpYmRTYkNYS1lzeTQ2RFB6WnB5dFBwNmpNM0VYNzJYM19nNEZLT2k2THlfLW1oNE1PbDVHNnhteXV6VENoUkMyUDBSV3FSVHEybEZzNHVUTGNqNFloWnR3dnQ0ZzFJSnE5aXdVZm5wZGxhUTZmOC1UZTQtVjQyNi1mdHZtcDRPX0JsVVRTeURRQ2k0WS13b3F1SXFRWm53VVZyN1ZpSTR6cGJIcW1YS0pQandLNWlDX1NUWlpTWXlXUFdpaEtQOENTc3VULU1zRWRhcDdtVnlBUmdjVmN1M0pQSWFwbmJZbzVKVmVMS3NyaG9sa3AzOHZR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "173e3f15b3406410",
+      "incident_id": "inc-2c0dfad18806a6f6",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSjdVR25Kb21yOHJvdmpsWGVnU3pWT3ZsZnBid3BZOVBUejU1RkRHalFkX2FXbUlZYzl4TjFTY1UtRl9fOGRicHF4Qjd2cVYtaTdwcm9yYjJUSVVnYTlObklhMzVtYUJkeVdrVnVtQ2VIalk5M3FGR3RSSVRVZGtOSkZiUGlidjV0UDFiQlJseXpUVWZkNFE0V9IBngFBVV95cUxNMVlReF9RZmxiSFZSZ1l4UDhtZnJnckp6Y2s5YjRiSm8yazlQZkw0NzRQb1BPM1hMUXFiRkxHZkZMaktPTmhUV0luTVVydHY4NUZLRUpIRnZ5UjZ6NWlLa1NUWXBvSjdRX2U5cXBFMFdRcjQxRnNQVlE1a2N5cDlKYk5hMWxrTzd4NGV6MzREdE9tZnY2b05QdE43bkxEdw?oc=5",
+      "title": "Airstrikes against terrorists in Borno",
+      "summary": "Military airstrikes under Operation HADIN KAI (OPHK) neutralized scores of terrorists in Borno State.",
+      "original_title": "OPHK airstrikes neutralise scores of terrorists in Borno",
+      "original_language": "en",
+      "source": "Vanguard News",
+      "published": "2026-08-23T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Borno",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete offensive counter-terrorism operation reported.",
       "related_articles": []
     }
   ]

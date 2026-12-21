@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "bc2d251d2a0f0399fd1abcac9663385c163083400170830ffda3faf2faf85bc6",
+  "events_sha256": "90cf61eb10da4e8ec910fd71f25b449c7c1ea5b5c52f7920effdeb25cc4d6419",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 2865,
-      "bytes": 17673386,
-      "sha256": "9bbad1f9c55cdd943d8007a277b56a0ae39b7cc18b52c7d0d2a9f44df3d59e68"
+      "events": 2894,
+      "bytes": 17859293,
+      "sha256": "531d2c6d6ae9bd1d7a1c4bdae4ac273eb98a9ab0c1b31bdbf2ebc8b59de1064a"
     },
     "2026-11": {
       "events": 4156,
@@ -61,9 +61,9 @@
       "sha256": "6ce08bb2f17330faa10fb1b5327dde503b1961185905f480287dda6204eb4455"
     },
     "2026-08": {
-      "events": 146,
-      "bytes": 758210,
-      "sha256": "2106fc518e19f15f485711f28eea4ea8e51c33abf93d563d182889c4fae82b66"
+      "events": 138,
+      "bytes": 726391,
+      "sha256": "d8938e3d0a03b09ad5084f1ba86c1f4545ec6c30ba91f3419d1580cd56834309"
     }
   },
   "metadata": {
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-21T05:19:18.065869+00:00",
-      "last_attempt_at": "2026-12-21T05:19:18.065869+00:00",
-      "published_at": "2026-12-21T06:56:29.027528+00:00",
+      "run_started_at": "2026-12-21T11:18:56.857842+00:00",
+      "last_attempt_at": "2026-12-21T11:18:56.857842+00:00",
+      "published_at": "2026-12-21T11:52:40.140838+00:00",
       "recent": {
-        "candidates": 3722,
-        "reviewed": 3722,
-        "cached": 2433,
-        "new_reviews": 1289,
+        "candidates": 3649,
+        "reviewed": 3649,
+        "cached": 2893,
+        "new_reviews": 756,
         "official_auto_accepted": 0,
-        "retained": 291,
-        "rejected": 3431,
+        "retained": 152,
+        "rejected": 3497,
         "pending": 0,
         "status": "complete",
-        "calls": 49,
-        "primary_calls": 35,
-        "overflow_calls": 14,
+        "calls": 20,
+        "primary_calls": 19,
+        "overflow_calls": 1,
         "reasons": [],
-        "window_start": "2026-12-18T05:19:18.065869+00:00",
-        "window_end": "2026-12-21T05:19:18.065869+00:00"
+        "window_start": "2026-12-18T11:18:56.857842+00:00",
+        "window_end": "2026-12-21T11:18:56.857842+00:00"
       },
       "backlog": {
-        "candidates": 735,
-        "reviewed": 735,
-        "cached": 695,
-        "new_reviews": 40,
+        "candidates": 756,
+        "reviewed": 756,
+        "cached": 740,
+        "new_reviews": 16,
         "official_auto_accepted": 0,
         "retained": 4,
-        "rejected": 731,
+        "rejected": 752,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -272,15 +272,15 @@
       },
       "source": {
         "google": {
-          "retry_waves": 1,
-          "throttled": 40,
-          "failed": 14,
-          "successful": 1206,
-          "empty_feeds": 497,
-          "deduplicated_urls": 288
+          "retry_waves": 0,
+          "successful": 1218,
+          "empty_feeds": 498,
+          "throttled": 15,
+          "deduplicated_urls": 288,
+          "failed": 2
         },
         "gdelt": {},
-        "errors": 14,
+        "errors": 2,
         "status": "partial"
       },
       "reasons": [
@@ -289,9 +289,9 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7883,
-        "retired": 484,
-        "cancelled_history": 456,
+        "expired": 7868,
+        "retired": 490,
+        "cancelled_history": 461,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -304,15 +304,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 36,
-          "used_today": 82
+          "used_this_run": 20,
+          "used_today": 20
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 14,
-          "used_today": 16
+          "used_this_run": 1,
+          "used_today": 1
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -321,50 +321,48 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 11663,
-        "unlocated": 632,
-        "completed_unlocated": 632,
+        "located": 11677,
+        "unlocated": 639,
+        "completed_unlocated": 639,
         "outcome": "success",
-        "processed_this_run": 58,
-        "review_required": 438
+        "processed_this_run": 30,
+        "review_required": 440
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-20T15:28:47.958761+00:00",
+          "last_attempt_at": "2026-12-21T09:28:50.237086+00:00",
           "status": "partial",
-          "reviewed": 141,
-          "pending": 498,
-          "candidates": 639,
-          "recent_pending": 30,
-          "backlog_pending": 468,
+          "reviewed": 126,
+          "pending": 494,
+          "candidates": 620,
+          "recent_pending": 45,
+          "backlog_pending": 449,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
             "attempted_queries": 48,
-            "searched_queries": 48,
-            "failed_queries": 0,
-            "pending_queries": 2,
+            "searched_queries": 47,
+            "failed_queries": 1,
+            "pending_queries": 3,
             "complete": false,
             "stop_code": "queue_capacity_reached"
           },
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-21T06:57:53.186070+00:00",
+      "finalized_at": "2026-12-21T11:53:37.468212+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 14,
-        "gemini-3.1-flash-lite:ReadTimeout": 1,
-        "gemini-3.1-flash-lite:503": 1
+        "gemini-3.5-flash-lite:503": 1
       },
       "health": {
         "state": "healthy",
         "reasons": [],
         "events_published_last_24h": 102,
-        "events_published_median_14d": 154.5,
-        "new_reviews": 1289,
+        "events_published_median_14d": 146.0,
+        "new_reviews": 756,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -380,47 +378,39 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 21 Dec, 07:56 Paris: Recent counter-terrorism developments include a thwarted ricin plot targeting political headquarters in France, a fatal car explosion and suspected assassination in Tehran, Iran, and a deadly dawn attack by gunmen leaving 17 dead in a fishing community near Lake Chad.",
+      "overview": "As of 21 Dec, 12:52 Paris: Recent high-impact CT developments feature a fatal car explosion in Kyiv, Ukraine, resulting in four deaths and ongoing terrorism investigations. In Iran, a targeted assassination blast in Tehran killed two individuals. Meanwhile, French authorities arrested two teenagers plotting a ricin attack targeting the headquarters of La France insoumise.",
       "developments": [
         {
-          "event_id": "78c8613d1781d3fc",
+          "event_id": "0f641f1468421ccb",
           "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Severe Car Explosion in Central Kyiv Leaves Four Dead and One Injured",
+          "detail": "A powerful car explosion in central Kyiv resulted in four deaths and one injury, with authorities investigating the possibility of a terrorist attack.",
+          "location": "Ukraine, Kyiv"
+        },
+        {
+          "event_id": "fc955679aa971fa0",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Two killed in Tehran explosion, and Iranian media describe the incident as an assassination operation",
+          "detail": "Two people were killed in an explosion in Tehran, with Iranian media describing the incident as a targeted assassination.",
+          "location": "Iran, Tehran"
+        },
+        {
+          "event_id": "78c8613d1781d3fc",
+          "severity": "HIGH",
           "category": "Counter Terrorism Action",
           "headline": "French police thwart terrorist plot by two teenagers",
           "detail": "French police have arrested and jailed two teenagers who were plotting a ricin attack against the headquarters of La France Insoumise.",
           "location": "France"
         },
         {
-          "event_id": "fc955679aa971fa0",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Two killed in Tehran explosion described as targeted assassination",
-          "detail": "Two people were killed in an explosion in Tehran, with Iranian media describing the incident as a targeted assassination.",
-          "location": "Iran, Tehran"
-        },
-        {
-          "event_id": "3a03a67421c9215f",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Gunmen kill 17 in dawn attack on Lake Chad fishing community",
-          "detail": "Gunmen killed 17 people in a dawn attack on a fishing community near Lake Chad.",
-          "location": "Chad, Lake Chad"
-        },
-        {
-          "event_id": "0f641f1468421ccb",
+          "event_id": "d870f94a2acb9503",
           "severity": "HIGH",
           "category": "Attacks",
-          "headline": "Severe car explosion in central Kyiv leaves four dead and one injured",
-          "detail": "A powerful car explosion in central Kyiv resulted in four deaths and one injury, with authorities investigating the possibility of a terrorist attack.",
-          "location": "Ukraine, Kyiv"
-        },
-        {
-          "event_id": "0fe382c95107b8b0",
-          "severity": "HIGH",
-          "category": "Attacks",
-          "headline": "ISIS claims attack on Mozambican army killing ten soldiers",
-          "detail": "ISIS claimed responsibility for an attack against the Mozambican army that resulted in the deaths of ten soldiers.",
-          "location": "Mozambique"
+          "headline": "Car bomb attack prevented in Cumbal, Nariño",
+          "detail": "A car bomb attack in Cumbal, Nariño, has been prevented, according to President Abelardo De La Espriella.",
+          "location": "Colombia, Cumbal"
         },
         {
           "event_id": "76c1839dac6a8b70",
@@ -429,14 +419,22 @@
           "headline": "Florida Man Arrested with Kalashnikov Planning Mass Attack Against Jews",
           "detail": "A young man was arrested in Florida after acquiring a Kalashnikov rifle and threatening to carry out a mass terrorist attack against Jewish targets.",
           "location": "United States, Florida"
+        },
+        {
+          "event_id": "09396ee80cd5254c",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Suicide bombing at a church in northeastern Nigeria leaves 15 dead",
+          "detail": "A suicide bombing attack targeting a church in northeastern Nigeria has resulted in 15 deaths.",
+          "location": "Nigeria"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-21T06:56:14.483877+00:00",
+      "generated_at": "2026-12-21T11:52:33.672754+00:00",
       "candidate_events": 80,
-      "top_hash": "58a49456740de00113d4182286459893bb13bf5ac3bbbebe9fd97e974fc8afb5",
+      "top_hash": "1d09a7702d957c119be90483aa7866ba2548b6eb43a60b9d8c7dfc4557ef2dd0",
       "top_event_count": 10,
       "reused": false
     },
@@ -714,10 +712,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 95,
+      "corroboration_hold_same_minute_burst": 94,
       "corroboration_hold_listed_outlet": 11,
-      "already_reviewed_articles": 2194,
-      "duplicate_input_articles": 9248
+      "already_reviewed_articles": 2473,
+      "duplicate_input_articles": 9084
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -799,8 +797,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-21T06:56:29.027528+00:00",
-    "number_of_events": 12295,
+    "last_updated": "2026-12-21T11:52:40.140838+00:00",
+    "number_of_events": 12316,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -813,23 +811,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 19,
       "ai_for_every_event": true,
-      "cached_events": 12237,
-      "ai_processed_this_run": 58,
-      "ai_pending_at_start": 58,
-      "city": 4489,
-      "region": 3836,
-      "country_capital": 3338,
-      "unlocated": 632,
-      "mapped_total": 11663,
-      "high_confidence": 10580,
-      "medium_confidence": 1170,
-      "low_confidence": 545,
+      "cached_events": 12286,
+      "ai_processed_this_run": 30,
+      "ai_pending_at_start": 30,
+      "city": 4495,
+      "region": 3838,
+      "country_capital": 3344,
+      "unlocated": 639,
+      "mapped_total": 11677,
+      "high_confidence": 10595,
+      "medium_confidence": 1172,
+      "low_confidence": 549,
       "methods": {
-        "unresolved_city_no_capital_fallback": 403,
-        "ai_city_geonames": 4360,
-        "ai_region_coordinates": 3833,
-        "ai_country_capital": 3337,
-        "ai_unlocated": 192,
+        "ai_country_capital": 3343,
+        "ai_city_geonames": 4366,
+        "unresolved_city_no_capital_fallback": 405,
+        "ai_region_coordinates": 3835,
+        "ai_unlocated": 197,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 98,
         "reviewed_unsupported_point_withdrawn": 17,
