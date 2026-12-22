@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "36550720dff4b2955ca6df4f3062445e634980f05fc1a8d0c243ea011719ac3d",
+  "events_sha256": "d01b95c3ac176c26498c389559e28c050d83488e0b842efce8d3b5111006c1e4",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 3027,
-      "bytes": 18792209,
-      "sha256": "c4fd32a6b7530926552a445c375904520c82ae72889b41c671743206241a059f"
+      "events": 3094,
+      "bytes": 19179415,
+      "sha256": "172c5668c089d4d1a27824066b7886f46409d3e27b4ff3d16514f168b9a9b2f6"
     },
     "2026-11": {
       "events": 4156,
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-22T11:19:05.949966+00:00",
-      "last_attempt_at": "2026-12-22T11:19:05.949966+00:00",
-      "published_at": "2026-12-22T11:57:32.973542+00:00",
+      "run_started_at": "2026-12-22T17:19:03.305124+00:00",
+      "last_attempt_at": "2026-12-22T17:19:03.305124+00:00",
+      "published_at": "2026-12-22T17:58:34.452469+00:00",
       "recent": {
-        "candidates": 3874,
-        "reviewed": 3874,
-        "cached": 2987,
-        "new_reviews": 887,
+        "candidates": 4036,
+        "reviewed": 4036,
+        "cached": 3016,
+        "new_reviews": 1020,
         "official_auto_accepted": 0,
-        "retained": 187,
-        "rejected": 3687,
+        "retained": 215,
+        "rejected": 3821,
         "pending": 0,
         "status": "complete",
-        "calls": 38,
-        "primary_calls": 24,
-        "overflow_calls": 14,
+        "calls": 44,
+        "primary_calls": 29,
+        "overflow_calls": 15,
         "reasons": [],
-        "window_start": "2026-12-19T11:19:05.949966+00:00",
-        "window_end": "2026-12-22T11:19:05.949966+00:00"
+        "window_start": "2026-12-19T17:19:03.305124+00:00",
+        "window_end": "2026-12-22T17:19:03.305124+00:00"
       },
       "backlog": {
-        "candidates": 728,
-        "reviewed": 728,
-        "cached": 718,
-        "new_reviews": 10,
+        "candidates": 712,
+        "reviewed": 712,
+        "cached": 686,
+        "new_reviews": 26,
         "official_auto_accepted": 0,
-        "retained": 1,
-        "rejected": 727,
+        "retained": 3,
+        "rejected": 709,
         "pending": 0,
         "status": "complete",
         "calls": 2,
@@ -274,8 +274,8 @@
         "google": {
           "retry_waves": 0,
           "successful": 1220,
-          "empty_feeds": 497,
-          "throttled": 16,
+          "empty_feeds": 506,
+          "throttled": 11,
           "deduplicated_urls": 288
         },
         "gdelt": {},
@@ -287,9 +287,9 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7906,
-        "retired": 480,
-        "cancelled_history": 461,
+        "expired": 7659,
+        "retired": 477,
+        "cancelled_history": 452,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -302,15 +302,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 25,
-          "used_today": 25
+          "used_this_run": 30,
+          "used_today": 55
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 15,
-          "used_today": 15
+          "used_this_run": 16,
+          "used_today": 31
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 2,
@@ -319,49 +319,49 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 11791,
-        "unlocated": 650,
-        "completed_unlocated": 650,
+        "located": 11856,
+        "unlocated": 652,
+        "completed_unlocated": 652,
         "outcome": "success",
-        "processed_this_run": 35,
-        "review_required": 448
+        "processed_this_run": 67,
+        "review_required": 450
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-22T09:28:32.123973+00:00",
+          "last_attempt_at": "2026-12-22T15:28:52.897016+00:00",
           "status": "partial",
-          "reviewed": 116,
-          "pending": 495,
-          "candidates": 611,
-          "recent_pending": 33,
+          "reviewed": 88,
+          "pending": 497,
+          "candidates": 585,
+          "recent_pending": 35,
           "backlog_pending": 462,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 29,
-            "searched_queries": 29,
+            "attempted_queries": 31,
+            "searched_queries": 31,
             "failed_queries": 0,
-            "pending_queries": 21,
+            "pending_queries": 19,
             "complete": false,
-            "stop_code": "queue_capacity_reached"
+            "stop_code": "http_503"
           },
-          "stop_code": "budget_reached"
+          "stop_code": "http_503"
         }
       ],
-      "finalized_at": "2026-12-22T11:58:42.263893+00:00",
+      "finalized_at": "2026-12-22T18:00:19.014845+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 15,
+        "gemini-3.5-flash-lite:503": 16,
         "gemini-3.1-flash-lite:503": 1
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 93,
-        "events_published_median_14d": 148.0,
-        "new_reviews": 887,
+        "events_published_last_24h": 110,
+        "events_published_median_14d": 149.0,
+        "new_reviews": 1020,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -377,63 +377,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 22 Dec, 12:57 Paris: Recent counter-terrorism developments highlight major foiled plots, high-casualty attacks, and significant weapon seizures globally. Key incidents include a drone strike in South Darfur, Sudan resulting in 43 deaths, the seizure of ricin and firearms from terrorism suspects in Paris, France, and an airport attack in Niger claiming 35 lives.",
+      "overview": "As of 22 Dec, 18:58 Paris: Recent counter-terrorism reporting highlights significant kinetic activity and foiled plots internationally, including an assassination-style explosion in Tehran, Iran, the seizure of ricin and a firearm in Paris, France, and an intercepted bomb plot at a railway station in the Moscow region of Russia.",
       "developments": [
         {
-          "event_id": "10fc74e8b0ac73fb",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "At least 43 killed in drone attack in South Darfur, Sudan",
-          "detail": "A drone attack in South Darfur, Sudan, resulted in at least 43 deaths and over 150 injuries.",
-          "location": "Sudan, South Darfur"
-        },
-        {
-          "event_id": "c7a1ae497ef68119",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Niger: 35 killed in airport attack claimed by Al-Qaeda",
-          "detail": "Al-Qaeda claimed responsibility for an attack on an airport that resulted in 35 deaths.",
-          "location": "Niger"
-        },
-        {
-          "event_id": "5ca7de007f414c7f",
-          "severity": "HIGH",
-          "category": "Biological Terrorism",
-          "headline": "Ricin and pistol seized from two youths suspected of terrorist plot",
-          "detail": "Reports on the seizure of ricin and a firearm from two young individuals suspected of planning a terrorist attack in Paris.",
-          "location": "France, Paris"
-        },
-        {
           "event_id": "fc955679aa971fa0",
-          "severity": "HIGH",
+          "severity": "CRITICAL",
           "category": "Attacks",
           "headline": "Two killed in Tehran explosion, and Iranian media describe the incident as an assassination operation",
           "detail": "Two people were killed in an explosion in Tehran, with Iranian media describing the incident as a targeted assassination.",
           "location": "Iran, Tehran"
         },
         {
-          "event_id": "a01a24d9bada75aa",
+          "event_id": "5ca7de007f414c7f",
+          "severity": "CRITICAL",
+          "category": "Biological Terrorism",
+          "headline": "Ricin and pistol seized from two youths suspected of terrorist plot",
+          "detail": "Reports detail the seizure of ricin toxin and a firearm from two young individuals suspected of planning a terrorist attack in Paris.",
+          "location": "France, Paris"
+        },
+        {
+          "event_id": "b156b7a80b78a60a",
           "severity": "HIGH",
           "category": "Chemicals and Explosives",
-          "headline": "GMP operation seizes 27 kg of explosives and bomb shells, two arrested",
-          "detail": "Gazipur Metropolitan Police seized 27 kilograms of explosives and 46 bomb casings during an operation, arresting two suspects.",
-          "location": "Bangladesh, Gazipur"
+          "headline": "Man arrested for plot to bomb Moscow region railway station",
+          "detail": "Authorities arrested a man for attempting to plant an explosive device at a railway station in the Moscow region.",
+          "location": "Russia, Moscow Oblast"
         },
         {
           "event_id": "9945cab4ab8fdb73",
           "severity": "HIGH",
           "category": "Arrests",
           "headline": "Slovak police foil bomb plot in Trencin",
-          "detail": "Slovak law enforcement authorities successfully intercepted and prevented a planned bomb attack in Trencin.",
+          "detail": "Slovak law enforcement authorities successfully intercepted and prevented a planned bomb attack in Trencin, resulting in arrests.",
           "location": "Slovakia, Trenčín"
+        },
+        {
+          "event_id": "bb770610c88f7649",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Attack on defense company foiled with two arrests",
+          "detail": "Police have foiled a planned attack on a defense company in Baden-Württemberg and arrested two suspects.",
+          "location": "Germany, Baden-Wuerttemberg"
+        },
+        {
+          "event_id": "c7a1ae497ef68119",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Niger: 35 killed in airport attack claimed by Al-Qaeda",
+          "detail": "Al-Qaeda claimed responsibility for an attack on an airport in Niger that resulted in 35 deaths.",
+          "location": "Niger"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-22T11:57:24.508451+00:00",
+      "generated_at": "2026-12-22T17:58:21.451520+00:00",
       "candidate_events": 80,
-      "top_hash": "9780681526385ba5e7b1373692bb15630746c92b36210b579f32f727ddb1f37b",
+      "top_hash": "3d7ab59c363c233bc782ff6a80196bf9d281ef89d1c1e4fe5a4b6218fefa4302",
       "top_event_count": 10,
       "reused": false
     },
@@ -711,10 +711,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 93,
-      "corroboration_hold_listed_outlet": 6,
-      "already_reviewed_articles": 2466,
-      "duplicate_input_articles": 9378
+      "corroboration_hold_same_minute_burst": 108,
+      "corroboration_hold_listed_outlet": 7,
+      "already_reviewed_articles": 2449,
+      "duplicate_input_articles": 9590
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -796,8 +796,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-22T11:57:32.973542+00:00",
-    "number_of_events": 12441,
+    "last_updated": "2026-12-22T17:58:34.452469+00:00",
+    "number_of_events": 12508,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -810,22 +810,22 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 19,
       "ai_for_every_event": true,
-      "cached_events": 12406,
-      "ai_processed_this_run": 35,
-      "ai_pending_at_start": 35,
-      "city": 4553,
-      "region": 3865,
-      "country_capital": 3373,
-      "unlocated": 650,
-      "mapped_total": 11791,
-      "high_confidence": 10701,
-      "medium_confidence": 1180,
-      "low_confidence": 560,
+      "cached_events": 12441,
+      "ai_processed_this_run": 67,
+      "ai_pending_at_start": 67,
+      "city": 4573,
+      "region": 3895,
+      "country_capital": 3388,
+      "unlocated": 652,
+      "mapped_total": 11856,
+      "high_confidence": 10759,
+      "medium_confidence": 1187,
+      "low_confidence": 562,
       "methods": {
-        "ai_country_capital": 3372,
-        "ai_city_geonames": 4425,
-        "ai_region_coordinates": 3862,
-        "unresolved_city_no_capital_fallback": 413,
+        "ai_country_capital": 3387,
+        "ai_region_coordinates": 3892,
+        "unresolved_city_no_capital_fallback": 415,
+        "ai_city_geonames": 4445,
         "ai_unlocated": 200,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 97,
