@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-21T11:52:00.139574+00:00",
+  "removed_at": "2026-12-22T06:00:14.069336+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -20900,6 +20900,39 @@
       "ai_relevance_score": 80,
       "ai_relevance_reason": "Concrete offensive counter-terrorism operation reported.",
       "related_articles": []
+    },
+    {
+      "id": "5c2176d30574072e",
+      "incident_id": "inc-55432ee29ea8fe4b",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQandndlZWNGZ6eFdrZ0lveGktWkRzUzlkcFZoUG9zM3YwQ29TQV9oRTRZd053MHhpR1VHNVZrODlkUms3dGl4YUt5M3dhbnFKVmJkV1cyb1lvSS0yVGJ0LU5wYUxnVWtSb2oyVy13U1JTd0t1cFBCeWdlT2hDMThoaFdJQi1qVHlwNEtzRjRFMHFkR1U2MDVZZVQ3cDlpWFU?oc=5",
+      "title": "At Least 18 Security Force Members Killed in Terrorist Attack in SW Niger",
+      "summary": "At least 18 security force members were killed in a terrorist attack in southwestern Niger.",
+      "original_title": "At Least 18 Security Force Members Killed In Terrorist Attack in SW Niger",
+      "original_language": "en",
+      "source": "Goobjoog English",
+      "published": "2026-08-24T04:39:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Niger",
+      "region": "Southwestern Niger",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete, deadly terrorist attack on security forces in Niger.",
+      "related_articles": [
+        {
+          "title": "Troops repel attack and recover weapons in Niger",
+          "original_title": "Troops Repel Terrorist Attack, Recover AK-47 and Communication Devices in Niger",
+          "original_language": "en",
+          "summary": "Nigerian troops repelled a terrorist attack in Niger and recovered an AK-47 along with communication devices.",
+          "published": "2026-08-24T07:00:00+00:00",
+          "source": "ZAgazola",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM1V6WG4tZFMtVXg1U25acUxlbElHeWE1enVGdDRMZFR5a1J4YmpZUkJycVpIaG9hNk1aN0d5ekc3UlhDbTFsVXRLWmdxT2lwYTVLMXFIZ1JXR0RseUFXYmtKQ1hNdWxfUFFWS2c3S1ZaUnhYeG1pdTA0YkUwaXhJVzVEMzIyUEwycE1na0dTU0JpU3B5eTVUaGpnZEFodWtTc2h0SFl0T0pLdnBLVTJ3YzdqS0RlbDRwR3RjQUxoT04?oc=5"
+        }
+      ]
     }
   ]
 }

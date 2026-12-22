@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "4950756c8c3d1f0aa9115a9a86eb36d5dcca103e2c212cbc8cfee3c936e9d9b7",
+  "events_sha256": "96fa87b78ac09c38c4c42293baa3091751c7ed69a9d8409872eb5c1018b2b143",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 2945,
-      "bytes": 18148706,
-      "sha256": "c7f0e8c0fda4dba3a0a3542b94ba3c39017ada9016dcee276eba5c9c6f2d082f"
+      "events": 2993,
+      "bytes": 18518440,
+      "sha256": "2555f1c15fae13a3f6fb8c6168ba8adea4fcefb2a5e3bdc9dda494cb84059436"
     },
     "2026-11": {
       "events": 4156,
@@ -61,9 +61,9 @@
       "sha256": "6ce08bb2f17330faa10fb1b5327dde503b1961185905f480287dda6204eb4455"
     },
     "2026-08": {
-      "events": 138,
-      "bytes": 726391,
-      "sha256": "d8938e3d0a03b09ad5084f1ba86c1f4545ec6c30ba91f3419d1580cd56834309"
+      "events": 137,
+      "bytes": 722519,
+      "sha256": "4001e4aeed596b0745d9c0b70dd3b7789bcc5cbf9d43ea92a73f77db92588cbd"
     }
   },
   "metadata": {
@@ -220,39 +220,39 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-21T17:19:08.754811+00:00",
-      "last_attempt_at": "2026-12-21T17:19:08.754811+00:00",
-      "published_at": "2026-12-21T18:00:21.929801+00:00",
+      "run_started_at": "2026-12-22T05:19:18.078276+00:00",
+      "last_attempt_at": "2026-12-22T05:19:18.078276+00:00",
+      "published_at": "2026-12-22T06:00:59.205459+00:00",
       "recent": {
-        "candidates": 3796,
-        "reviewed": 3796,
-        "cached": 2670,
-        "new_reviews": 1126,
+        "candidates": 3897,
+        "reviewed": 3897,
+        "cached": 2722,
+        "new_reviews": 1175,
         "official_auto_accepted": 0,
-        "retained": 198,
-        "rejected": 3598,
+        "retained": 222,
+        "rejected": 3675,
         "pending": 0,
         "status": "complete",
-        "calls": 51,
-        "primary_calls": 32,
-        "overflow_calls": 19,
+        "calls": 42,
+        "primary_calls": 30,
+        "overflow_calls": 12,
         "reasons": [],
-        "window_start": "2026-12-18T17:19:08.754811+00:00",
-        "window_end": "2026-12-21T17:19:08.754811+00:00"
+        "window_start": "2026-12-19T05:19:18.078276+00:00",
+        "window_end": "2026-12-22T05:19:18.078276+00:00"
       },
       "backlog": {
-        "candidates": 744,
-        "reviewed": 744,
-        "cached": 716,
-        "new_reviews": 28,
+        "candidates": 751,
+        "reviewed": 751,
+        "cached": 702,
+        "new_reviews": 49,
         "official_auto_accepted": 0,
-        "retained": 2,
-        "rejected": 742,
+        "retained": 7,
+        "rejected": 744,
         "pending": 0,
         "status": "complete",
-        "calls": 2,
-        "primary_calls": 1,
-        "overflow_calls": 1,
+        "calls": 4,
+        "primary_calls": 2,
+        "overflow_calls": 2,
         "reasons": []
       },
       "maintenance": {
@@ -275,7 +275,7 @@
           "retry_waves": 0,
           "successful": 1220,
           "empty_feeds": 503,
-          "throttled": 11,
+          "throttled": 15,
           "deduplicated_urls": 288
         },
         "gdelt": {},
@@ -283,14 +283,13 @@
         "status": "complete"
       },
       "reasons": [
-        "geolocation_pending",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7852,
-        "retired": 485,
-        "cancelled_history": 452,
+        "expired": 7886,
+        "retired": 473,
+        "cancelled_history": 457,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -303,29 +302,29 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 33,
-          "used_today": 53
+          "used_this_run": 32,
+          "used_today": 85
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 20,
-          "used_today": 21
+          "used_this_run": 14,
+          "used_today": 35
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 2,
+        "historical_calls_used": 4,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
-        "status": "partial",
-        "pending": 51,
-        "located": 11677,
-        "unlocated": 690,
-        "completed_unlocated": 639,
+        "status": "complete",
+        "pending": 0,
+        "located": 11767,
+        "unlocated": 647,
+        "completed_unlocated": 647,
         "outcome": "success",
-        "processed_this_run": 0,
-        "review_required": 440
+        "processed_this_run": 101,
+        "review_required": 445
       },
       "categories": [
         {
@@ -350,21 +349,18 @@
           "stop_code": "http_503"
         }
       ],
-      "finalized_at": "2026-12-21T18:01:14.441615+00:00",
+      "finalized_at": "2026-12-22T06:03:25.893549+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 20,
-        "gemini-3.1-flash-lite:503": 1
+        "gemini-3.5-flash-lite:503": 14
       },
       "health": {
-        "state": "degraded",
-        "reasons": [
-          "geolocation_incomplete"
-        ],
-        "events_published_last_24h": 102,
-        "events_published_median_14d": 149.5,
-        "new_reviews": 1126,
+        "state": "healthy",
+        "reasons": [],
+        "events_published_last_24h": 87,
+        "events_published_median_14d": 154.5,
+        "new_reviews": 1175,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -380,16 +376,8 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 21 Dec, 19:00 Paris: Recent counter-terrorism developments include a targeted assassination explosion in Tehran, Iran, a thwarted ricin terror plot targeting political headquarters in France, and a major counter-terrorism arrest operation dismantling a 25-person terror module in Punjab, India.",
+      "overview": "As of 22 Dec, 07:00 Paris: Recent high-impact CT developments include a major disrupted ricin terror plot targeting political headquarters in France, a lethal vehicle explosion and targeted assassinations in Tehran, Iran, and the arrest of four individuals in Poland for Russian-linked sabotage operations.",
       "developments": [
-        {
-          "event_id": "fc955679aa971fa0",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Two killed in Tehran explosion described as targeted assassination",
-          "detail": "Two people were killed in an explosion in Tehran, with Iranian media describing the incident as a targeted assassination operation.",
-          "location": "Iran, Tehran"
-        },
         {
           "event_id": "78c8613d1781d3fc",
           "severity": "CRITICAL",
@@ -399,44 +387,52 @@
           "location": "France"
         },
         {
-          "event_id": "dfcb66a396137551",
-          "severity": "HIGH",
-          "category": "Arrests",
-          "headline": "Punjab police bust terror module and arrest 25",
-          "detail": "Punjab police busted a terror module over a 50-day period, arresting 25 people including three minors and uncovering foreign handlers.",
-          "location": "India, Punjab"
+          "event_id": "fc955679aa971fa0",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Two killed in Tehran explosion, and Iranian media describe the incident as an assassination operation",
+          "detail": "Two people were killed in an explosion in Tehran, with Iranian media describing the incident as a targeted assassination.",
+          "location": "Iran, Tehran"
         },
         {
           "event_id": "34ab96fe0a128e66",
           "severity": "HIGH",
-          "category": "Counter Terrorism Action",
+          "category": "Arrests",
           "headline": "Four arrested in Poland for Russian-linked sabotage",
           "detail": "Polish authorities have arrested four individuals suspected of carrying out acts of sabotage on behalf of Russia.",
           "location": "Poland"
         },
         {
-          "event_id": "ea1033f201a8c7fc",
+          "event_id": "d870f94a2acb9503",
           "severity": "HIGH",
           "category": "Attacks",
-          "headline": "Police officer killed in Canada in shooting linked to Iranian-backed terror cell",
-          "detail": "A police officer was killed in Canada during a shooting incident linked to an Iranian-backed terrorist cell.",
-          "location": "Canada"
+          "headline": "Car bomb attack prevented in Cumbal, Nariño",
+          "detail": "A car bomb attack in Cumbal, Nariño, has been prevented, according to President Abelardo De La Espriella.",
+          "location": "Colombia, Cumbal"
         },
         {
-          "event_id": "0f6f5f3c8859ca07",
-          "severity": "SIGNIFICANT",
-          "category": "Arrests",
-          "headline": "26 people arrested in Iran on charges of belonging to a terrorist network",
-          "detail": "Iranian authorities arrested 26 individuals accused of affiliation with a terrorist network.",
-          "location": "Iran"
+          "event_id": "3c3b9a71847fc3eb",
+          "severity": "HIGH",
+          "category": "Counter Terrorism Action",
+          "headline": "IDF kills two Hezbollah members on a motorcycle in Southern Lebanon",
+          "detail": "The Israel Defense Forces conducted a strike that killed two Hezbollah operatives riding a motorcycle in Southern Lebanon.",
+          "location": "Lebanon, Southern Lebanon"
+        },
+        {
+          "event_id": "a587b18a907cb5bd",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Possible attack on 'Shalom al Israel' in Korntal with attempted murder investigation",
+          "detail": "Authorities are investigating a possible arson attack on the 'Shalom al Israel' store in Korntal as attempted murder after a burning object was thrown inside.",
+          "location": "Germany, Korntal"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-21T18:00:16.041147+00:00",
+      "generated_at": "2026-12-22T06:00:46.448654+00:00",
       "candidate_events": 80,
-      "top_hash": "2887533d10f836801f49b7258e5f9eb34954401239b8ba005e326dfef1ce72f8",
+      "top_hash": "2e1b9ee63e123ca9f89ad7188ee039bf8eb458c14a09f2afcdf1bf26bf39698c",
       "top_event_count": 10,
       "reused": false
     },
@@ -714,10 +710,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 98,
-      "corroboration_hold_listed_outlet": 7,
-      "already_reviewed_articles": 2348,
-      "duplicate_input_articles": 9178
+      "corroboration_hold_same_minute_burst": 102,
+      "corroboration_hold_listed_outlet": 6,
+      "already_reviewed_articles": 2288,
+      "duplicate_input_articles": 9453
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -799,8 +795,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-21T18:00:21.929801+00:00",
-    "number_of_events": 12367,
+    "last_updated": "2026-12-22T06:00:59.205459+00:00",
+    "number_of_events": 12414,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -813,24 +809,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 19,
       "ai_for_every_event": true,
-      "cached_events": 12316,
-      "ai_processed_this_run": 0,
-      "ai_pending_at_start": 51,
-      "city": 4495,
-      "region": 3838,
-      "country_capital": 3344,
-      "unlocated": 690,
-      "mapped_total": 11677,
-      "high_confidence": 10595,
-      "medium_confidence": 1172,
-      "low_confidence": 600,
+      "cached_events": 12313,
+      "ai_processed_this_run": 101,
+      "ai_pending_at_start": 101,
+      "city": 4541,
+      "region": 3861,
+      "country_capital": 3365,
+      "unlocated": 647,
+      "mapped_total": 11767,
+      "high_confidence": 10679,
+      "medium_confidence": 1179,
+      "low_confidence": 556,
       "methods": {
-        "awaiting_ai_geolocation": 51,
-        "ai_country_capital": 3343,
-        "ai_city_geonames": 4366,
-        "unresolved_city_no_capital_fallback": 405,
-        "ai_region_coordinates": 3835,
-        "ai_unlocated": 197,
+        "ai_city_geonames": 4412,
+        "ai_region_coordinates": 3858,
+        "ai_country_capital": 3364,
+        "unresolved_city_no_capital_fallback": 410,
+        "ai_unlocated": 200,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 98,
         "reviewed_unsupported_point_withdrawn": 17,

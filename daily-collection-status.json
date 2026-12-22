@@ -1,39 +1,39 @@
 {
   "schema_version": 2,
   "status": "partial",
-  "run_started_at": "2026-12-21T17:19:08.754811+00:00",
-  "last_attempt_at": "2026-12-21T17:19:08.754811+00:00",
-  "published_at": "2026-12-21T18:00:21.929801+00:00",
+  "run_started_at": "2026-12-22T05:19:18.078276+00:00",
+  "last_attempt_at": "2026-12-22T05:19:18.078276+00:00",
+  "published_at": "2026-12-22T06:00:59.205459+00:00",
   "recent": {
-    "candidates": 3796,
-    "reviewed": 3796,
-    "cached": 2670,
-    "new_reviews": 1126,
+    "candidates": 3897,
+    "reviewed": 3897,
+    "cached": 2722,
+    "new_reviews": 1175,
     "official_auto_accepted": 0,
-    "retained": 198,
-    "rejected": 3598,
+    "retained": 222,
+    "rejected": 3675,
     "pending": 0,
     "status": "complete",
-    "calls": 51,
-    "primary_calls": 32,
-    "overflow_calls": 19,
+    "calls": 42,
+    "primary_calls": 30,
+    "overflow_calls": 12,
     "reasons": [],
-    "window_start": "2026-12-18T17:19:08.754811+00:00",
-    "window_end": "2026-12-21T17:19:08.754811+00:00"
+    "window_start": "2026-12-19T05:19:18.078276+00:00",
+    "window_end": "2026-12-22T05:19:18.078276+00:00"
   },
   "backlog": {
-    "candidates": 744,
-    "reviewed": 744,
-    "cached": 716,
-    "new_reviews": 28,
+    "candidates": 751,
+    "reviewed": 751,
+    "cached": 702,
+    "new_reviews": 49,
     "official_auto_accepted": 0,
-    "retained": 2,
-    "rejected": 742,
+    "retained": 7,
+    "rejected": 744,
     "pending": 0,
     "status": "complete",
-    "calls": 2,
-    "primary_calls": 1,
-    "overflow_calls": 1,
+    "calls": 4,
+    "primary_calls": 2,
+    "overflow_calls": 2,
     "reasons": []
   },
   "maintenance": {
@@ -56,7 +56,7 @@
       "retry_waves": 0,
       "successful": 1220,
       "empty_feeds": 503,
-      "throttled": 11,
+      "throttled": 15,
       "deduplicated_urls": 288
     },
     "gdelt": {},
@@ -64,14 +64,13 @@
     "status": "complete"
   },
   "reasons": [
-    "geolocation_pending",
     "category_pending",
     "geolocation_review_required"
   ],
   "queue_filter": {
-    "expired": 7852,
-    "retired": 485,
-    "cancelled_history": 452,
+    "expired": 7886,
+    "retired": 473,
+    "cancelled_history": 457,
     "duplicates": 0,
     "from_queue": {
       "expired": 0,
@@ -84,29 +83,29 @@
     "primary": {
       "per_run": 100,
       "per_day": 300,
-      "used_this_run": 33,
-      "used_today": 53
+      "used_this_run": 32,
+      "used_today": 85
     },
     "overflow": {
       "model": "gemini-3.1-flash-lite",
       "per_run": 65,
       "per_day": 195,
-      "used_this_run": 20,
-      "used_today": 21
+      "used_this_run": 14,
+      "used_today": 35
     },
     "historical_calls_per_run": 20,
-    "historical_calls_used": 2,
+    "historical_calls_used": 4,
     "maintenance_calls_per_run": 2
   },
   "geolocation": {
-    "status": "partial",
-    "pending": 51,
-    "located": 11677,
-    "unlocated": 690,
-    "completed_unlocated": 639,
+    "status": "complete",
+    "pending": 0,
+    "located": 11767,
+    "unlocated": 647,
+    "completed_unlocated": 647,
     "outcome": "success",
-    "processed_this_run": 0,
-    "review_required": 440
+    "processed_this_run": 101,
+    "review_required": 445
   },
   "categories": [
     {
@@ -131,21 +130,18 @@
       "stop_code": "http_503"
     }
   ],
-  "finalized_at": "2026-12-21T18:01:14.441615+00:00",
+  "finalized_at": "2026-12-22T06:03:25.893549+00:00",
   "collect_outcome": "success",
   "geolocate_outcome": "success",
   "temporary_failures": {
-    "gemini-3.5-flash-lite:503": 20,
-    "gemini-3.1-flash-lite:503": 1
+    "gemini-3.5-flash-lite:503": 14
   },
   "health": {
-    "state": "degraded",
-    "reasons": [
-      "geolocation_incomplete"
-    ],
-    "events_published_last_24h": 102,
-    "events_published_median_14d": 149.5,
-    "new_reviews": 1126,
+    "state": "healthy",
+    "reasons": [],
+    "events_published_last_24h": 87,
+    "events_published_median_14d": 154.5,
+    "new_reviews": 1175,
     "recent_pending": 0,
     "review_share": 1.0,
     "thresholds": {
