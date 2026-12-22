@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-22T06:00:14.069336+00:00",
+  "removed_at": "2026-12-22T11:57:00.395870+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -20933,6 +20933,211 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM1V6WG4tZFMtVXg1U25acUxlbElHeWE1enVGdDRMZFR5a1J4YmpZUkJycVpIaG9hNk1aN0d5ekc3UlhDbTFsVXRLWmdxT2lwYTVLMXFIZ1JXR0RseUFXYmtKQ1hNdWxfUFFWS2c3S1ZaUnhYeG1pdTA0YkUwaXhJVzVEMzIyUEwycE1na0dTU0JpU3B5eTVUaGpnZEFodWtTc2h0SFl0T0pLdnBLVTJ3YzdqS0RlbDRwR3RjQUxoT04?oc=5"
         }
       ]
+    },
+    {
+      "id": "d457bd9c7fb2805c",
+      "incident_id": "inc-084568a48cbd5da9",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLeTBqWWtQNm5VNjgxZ2w0R2xXeW5iUVZuSE9LcWpoZ0xaMjl4NnlYTHFIMUtWNDRKc3Qxa0JrVUpqM2ZDa3JpY2xtQVA5NVh3dnc?oc=5",
+      "title": "Iraqi National Security announces recovery of rare artifacts and targeted operations in 6 governorates",
+      "summary": "The Iraqi National Security Service announced targeted security operations across six governorates and the recovery of antiquities.",
+      "original_title": "الأمن الوطني يعلن استعادة قطع أثرية نادرة وينفذ عمليات نوعية في 6 محافظات",
+      "original_language": "ar",
+      "source": "وكالة الانباء العراقية (واع)",
+      "published": "2026-08-24T09:15:51+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Iraq",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Iraqi National Security conducted targeted security operations across multiple governorates.",
+      "related_articles": [
+        {
+          "title": "6 قتلى حصيلة أولية لانقلاب عبّارة قبالة قبرص",
+          "original_title": "6 قتلى حصيلة أولية لانقلاب عبّارة قبالة قبرص",
+          "original_language": "ar",
+          "summary": "6 قتلى حصيلة أولية لانقلاب عبّارة قبالة قبرص سكاي نيوز عربية",
+          "published": "2026-08-30T13:32:00+00:00",
+          "source": "سكاي نيوز عربية",
+          "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPOGZVeVptRVM4VkwzR0U5TXpsTHNLT2V1NUZnMXFEUHBlWUtLbFZrZC1aaVFVaEJEaVNEU05QZTlmZVZJaGEzUVRndzloa3hHOG0zczJLTDQteEZlZlVyTGFKY3hFSWZQTzlMYUNfbVVZdmhiNXVHWks2a1VqYWJUT3VEZl9Db2JoQzVZRTEtUFBRdGhnMnhvM2pEbEt5LXY2MEFiWjNoM1F5NXlScEVqTzRJUzJsUE5WMDNxQklEcGhGZDZzQ2ZEMFVfSUhraDBqcTl6Q19CU3dSWThIa2dPRHljZUQ0RmtxaVpRSDNnanVRYlJaQW8wVjJ0TnpUQnZFUTlwaG53SHFlekhXMk9UNldHQ2NWcjJvazJoU2owR1h0dndBQnFnZXdQTUlJVWM4cTRtcVlUeFR2VjJfTWVrVXNsaGtqdTh0TnZ6bHdRN0lSUHFkemNlZUJ0WWN1RGthOEZheEhBWHpuYU5FSzBibW5XamhRdFFoeHfSAf8CQVVfeXFMUEUxM1FWOU4xcmlWTzRjZDJqRHRaeDZEVU9YdUNPOGxaZzZDelFSbTRCSXAxTVd3ekljc0Z4bmdvbEhfSUNNOG9lOTJlRUNsVVpUVFlPY2VON19lemNiZGkwV05NWEVSMENKRmlPd1NVUTNfVVNhN1lYM2ZSbWEwak15cmFBeUIzSlgxTGJwRW1ycl9JQTVlMGlZaXc4Rm9kakM5cExyS2x5QnB5QWxRQzN6WHNYX3EwU2trTVlUbjE1b2JCYzFVd0gyRGstMXVNMGF2dGIyWTV4S254THhZaFR3UGlGRzlmbUs3S3lEeGphZHBfVHpNS3FpVWtKMWEzWWg4d19NanNDbUc5alBURlFlQ1JLcjhyYUdCY2lRS1hoU2NTU2I5eVcxQVBzbFNOYkxvM2kzY0ZhNkdyVzl1MTF0Ny1EY2FDVUNJOVJrTFdfeGRzSjdIVzJaTC01S19FWThrUk5OV0xaWjlCalFOYWxRVUUxSG93Tl9ZMUFCZG8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "40fd2f63b7df69c1",
+      "incident_id": "inc-33e4394d0ed45499",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNmV1TDh2V21qMHJYc2M1WW1maGpzejc4QnZNOUt2VjJ6VVoxbHIzYmZOWGpuN2ladF9Rdm5lb2JXc1FyT0FTT1Z2VXU4QkpIYWJva2Q2dk1wS2pUTG42ZmI3YlpXdHBaN0NmUEo2bENWM2tNRzBmSEZfcEFxMldsY2VENnhrM0NFZE9vaFRDMFVwZzJrTEdfRnd6a1NJYjhUaGtmTFlINDdVc0JnNXd3RjhyV21FRlZj?oc=5",
+      "title": "Troops arrest suspected ISWAP member in Borno",
+      "summary": "Nigerian troops arrested a suspected ISWAP member and recovered visual evidence of armed groups in Borno state.",
+      "original_title": "Troops arrest suspected ISWAP member, recover image of armed men in Borno",
+      "original_language": "en",
+      "source": "ZAgazola",
+      "published": "2026-08-24T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Counter Terrorism Action",
+        "Weapons",
+        "Attacks"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "ARREST",
+      "country": "Nigeria",
+      "region": "Borno",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete arrest of a suspected militant.",
+      "related_articles": [
+        {
+          "title": "Troops foil ISWAP infiltration attempt, kill four terrorists in Borno",
+          "original_title": "Troops foil ISWAP infiltration attempt, kill four terrorists in Borno",
+          "original_language": "en",
+          "summary": "Troops foil ISWAP infiltration attempt, kill four terrorists in Borno ZAgazola",
+          "published": "2026-08-27T07:00:00+00:00",
+          "source": "ZAgazola",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWnJBcVlHZ2NRdC1LUmZQb29HMDA1T2JBbGZMMkJVWWNCTWxNSFp0bTh1OGFzanlfS1VjSUM3OEJCMWJXRTNEUV9jUVpDcWoyblRYMjhET3o5QzRiM19hTnRqOFhhS1FiOWVwRjFrRjkwaUt4SWc1OElQUnpvbWZaTjktVXBFUHo0aVJHYkd4OXpfblpoelItVVBmNFF3dWdaTG12eUxyNVBFVnRvTkxlb2hraw?oc=5"
+        },
+        {
+          "title": "Airstrikes neutralise four ISWAP terrorists in Borno",
+          "original_title": "Operation Hadin Kai airstrikes neutralise four ISWAP terrorists, destroy 12 boats in Borno",
+          "original_language": "en",
+          "summary": "Operation Hadin Kai conducted airstrikes that neutralised four ISWAP terrorists and destroyed 12 boats in Borno.",
+          "published": "2026-08-26T07:00:00+00:00",
+          "source": "zagazola.org",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSXFKcTMxRGJBSDVTcW1xdmdnXy1Hd3pDSDZBclUyclF4ZWpCWXAxZTl4RVRKWi1vNU5HLWNRcndyRVdhc3dIOHl4a1NVdjhXbG9SMHRQSkp1M1ZKS3BlSXpCUVJBQ21uVXVvYURYQW0zdGpxZFpSbi1vQ1V1WHdEVkUzeWt0eFVuVzIzeDgzeUNuM0hCMzdoNnZMc19mMHZuRm95dnE1R0hjdlY3X2N3ZnJkc1FxZ2FhM1RIQWh1SEdsQjc1c3NoRmJjWENPMUU?oc=5"
+        },
+        {
+          "title": "Troops repel suspected ISWAP attack in Borno",
+          "original_title": "Troops Repel Suspected ISWAP Attack on Hawul Community",
+          "original_language": "en",
+          "summary": "Nigerian troops successfully repelled a suspected ISWAP attack on the Hawul community in Borno State.",
+          "published": "2026-08-24T07:00:00+00:00",
+          "source": "ZAgazola",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHEzUUNXSHNjdVp1ckhZM1J1dGN5eFJVbWozcWFHZUFpSDZUQVlpX09jSlhnYUdMNER6X25kTy1yMkZHbTFDcVZQZ1BhalYtQm1hY2tfYTBvejB3QkVEX2JXS2lOdzB5ZGY1cUNPNzBEUmtRbHVYNkh3QkRDR3dqdDR0VmQzemwxMi1FdGhGbVdKN1pMR3BNZm9zSjlNelQ4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f8c529b704bf6a48",
+      "incident_id": "inc-92730069465ebdde",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQnlFT1ZTanBOdFFMaW1idXhqWEQ2dXFnUXJ6ekVmSk41Rlo5Y0docjFReFkzSUFIMHNTSmMxanRydnNLYnp6NW5EMmV0M0FGb2lPQzBUU1JaRjZPci1fV3R3YTBVZzhzS1RpdlFCRU5HcWZLNWR1TWFJV2tiVlNHX0poZGk2QVRkM1UwRlNJdmUzelNMUzQ4dUxRQnZ6Zlow0gGmAUFVX3lxTFBzVGFHX0E3eUR4TGVscnZoSXk1ckdwM0tsVDFxWER0T1hrTzhnQXBJWndhM1RiRTJRZlhlTHlvZEhQRUlfRkxneGkzZEFhNnVqd0sta0hPa1RKR3dJWFkySm9uU0Q3UUkxbF96SVYtR0VEYjJXQk8yQTIzTjJnX1ptdmsxQ1UxSnU1WDJyXzlUNzFobFdZRFk3dkRSSFNhbnZUQnJLbFE?oc=5",
+      "title": "Investigation Tightens in Pietracatella Ricin Incident",
+      "summary": "Italian authorities are intensifying their investigation regarding a ricin-related incident in Pietracatella.",
+      "original_title": "Mystère de la ricine : l’enquête se resserre à Pietracatella",
+      "original_language": "fr",
+      "source": "ilmattino.it",
+      "published": "2026-08-24T07:00:00+00:00",
+      "category": "Biological Terrorism",
+      "categories": [
+        "Biological Terrorism",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CBRN",
+      "country": "Italy",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete ongoing CBRN toxic agent investigation.",
+      "related_articles": []
+    },
+    {
+      "id": "b87975708e1f225a",
+      "incident_id": "inc-b0f09627ab8f38cb",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWWx6OGFuaXhUSTBPeUZNODZINzBORDNESkUyN3k5dXVTRVJRTG82NjhyUXpBeFVic2tqQ2lwbVVNUU1OY1BZbXJIT3EtNVFhRmpPYTRwaHlkWlM4TFlPc3BzM2RTUDZSVWJRQklFcFRoV2JGc2R0NWhtWElNaVVVVWpsbG8?oc=5",
+      "title": "Somali Pirates Hijack Six Ships",
+      "summary": "Somali pirates have hijacked six vessels amid a broader naval posture shift.",
+      "original_title": "Somali Pirates Hijack Six Ships Amid Naval Shift to Hormuz",
+      "original_language": "en",
+      "source": "조선일보",
+      "published": "2026-08-24T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "country": "Somalia",
+      "region": "Strait of Hormuz / Somali coast",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete series of maritime vessel hijackings by Somali pirates.",
+      "related_articles": []
+    },
+    {
+      "id": "97f674f61337922f",
+      "incident_id": "inc-8168119e974deccd",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92SURfb2Nmdk52dDBJS1JWNldwX2R1azNYclNyNTB0QnFDQjNldWVNcjBsTzkwX1Q0NUUwOGI1QUduOTNCV3NxcVBRSVVOX0gwbS1B?oc=5",
+      "title": "Mali: Army strikes terrorist positions southwest of San",
+      "summary": "The Malian Armed Forces conducted airstrikes against terrorist positions located southwest of San.",
+      "original_title": "Mali : L’Armée frappe des positions terroristes au sud-ouest de San",
+      "original_language": "fr",
+      "source": "leFaso.net - L'actualité au Burkina Faso",
+      "published": "2026-08-24T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "The Malian Armed Forces conducted strikes against terrorist positions.",
+      "related_articles": [
+        {
+          "title": "Several strikes against terrorist positions in Mali",
+          "original_title": "Mali : plusieurs frappes contre des positions terroristes en 48 heures",
+          "original_language": "fr",
+          "summary": "Report on multiple military strikes against militant positions in Mali over a 48-hour period.",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "https://malijet.com/",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV1otc1dxam1XX3BTUFVBYmZ6dURFWENsUWM3aEtfcXFmMEFEM1RlNzFkNXo1Zl82MHc0STFvRjBiaXU2S1Z1b2wxUXY3OWQ4QkZMNHBxdEgyaEdsWEN6S3V6TlJDSTRBWW0tSGVvaFdFZWxQR29FUGxWWnh4SEFtMzdrRnhmVzVCaVRJNkkzUngtMVYwcGpWai0wVHBiT0huR2gxN1BmQTJwMU9hXzM1OURad3dJd2tEaGRERDJhMzRYZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9501fbaff4d366c9",
+      "incident_id": "inc-8e0353bf6b2841c0",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlVNT2FIY2tNXzlTd3hmUVdHX3pyUjBiaW5fT0JWQm53NmhfTF9vdWZ6dDJ5M2FXWHdQbW9nUjIzd0FSVVA4X0x3RXBVMHVxWEtLdTctMmU4RnpNWnplYnhFbDcyR0k4QTV2b2VqUXZoZjZfb3Z5YmFHQ1F2TU1FNzlBUEp2a3dxZEJRNVB0MWRVcHNuZUNV?oc=5",
+      "title": "Fishermen kidnapped by suspected terrorists in Quissanga, Mozambique",
+      "summary": "Suspected terrorists have kidnapped a group of fishermen in the Quissanga district of Mozambique.",
+      "original_title": "Mozambique: Fishermen kidnapped by terrorists in Quissanga",
+      "original_language": "en",
+      "source": "CLUB OF MOZAMBIQUE",
+      "published": "2026-08-24T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Maritime Piracy"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ATTACK",
+      "country": "Mozambique",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete ongoing terrorist attack involving the kidnapping of civilians.",
+      "related_articles": []
+    },
+    {
+      "id": "177438280574eaea",
+      "incident_id": "inc-8d77078328abb2a5",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTEJRdlpsUnFsRnJ1WXM2NEc3ZnVoSjhtMzdOYXNub0Z5N0tyT2ZubGNZT0gxQzM3LWU0aW1KREdkT0pvdldOUG5rM0VIUlhicG53WmNhMUVfMF83X1lBSTBKcjVsOG51aVIzS0VzcHVaUVpaTHFCVVU2Vnl2ZjdmSEV6cUQ4ckZsVzJoeDRSVE1yeTdQOUQ2allSdnp2U2lEQTZsVHZfSWMtbXdkRTU5VmRTSy15dWdYdjR4cjRsWV8?oc=5",
+      "title": "Malian forces and Africa Corps neutralize terrorists in Ségou",
+      "summary": "The Malian Armed Forces and the Africa Corps conducted a joint operation resulting in the neutralization of terrorists in the Ségou region.",
+      "original_title": "Les FAMa et l’Africa Corps éliminent des terroristes dans la région de Ségou",
+      "original_language": "fr",
+      "source": "Maliweb",
+      "published": "2026-08-24T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "region": "Ségou",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete, joint counter-terrorism combat operation.",
+      "related_articles": []
     }
   ]
 }
