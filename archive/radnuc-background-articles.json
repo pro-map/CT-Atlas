@@ -3,8 +3,227 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-22T09:28:32.123973+00:00",
+ "updated_at": "2026-12-22T15:28:52.897016+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-91d38890abc72e46",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEtqSEV3VWZSSWFhYjhYcG44VldsMXJsVmUtMktFd3R2d3F3bkNhOFJ5cm5WazdCeXQtejVmYXlpb1NCYzJfSi1mMlZGX0ZocU0tME5lbHM4UTl6WFZIU0RGUFRUZzdzX1FpUmJQNzN1RlEtSk9nZ1lleFpzWllnTkJrZEMwb1FaXzExZDVaUGxFSFRXRnBMSUt0amw?oc=5",
+   "title": "Bahlil's Office Accelerates Finalization of Regulations for 100 GW Solar and Nuclear Power Plants",
+   "summary": "The Indonesian government is accelerating the completion of regulatory frameworks for renewable energy, including solar power and nuclear power plants. This initiative aims to establish the legal foundation for large-scale energy development.",
+   "original_title": "Kantor Bahlil Ngebut Tuntaskan Aturan PLTS 100 GW Sampai Nuklir - Pltn | Esdm Berita",
+   "original_language": "id",
+   "source": "Head Topics",
+   "published": "2026-12-22T14:27:00+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Regulatory development for nuclear power."
+  },
+  {
+   "id": "radnuc-background-1d51071c5dafd62c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNekJFd3pocElaUzJza1d2R01vMzE0QzNadnpocmFMWlIwWEFQdmYxa2NZVHYzQ1M2dW1fRm04aU42Sk12VWo4dGxfUmJ1QURMQWk4QmZUZzF1Vmh0YTJScmxTamItZEluSUtRSDhfUFU5YjNxRXBrR0hxXzVkcW9VSDc4bWNxZkhPbVE?oc=5",
+   "title": "Biological Defense and CBRN Symposium at BUU",
+   "summary": "Bursa Uludag University (BUU) hosted a symposium focused on biological defense and CBRN safety measures. The event facilitated academic and professional discussions on preparedness and protection strategies.",
+   "original_title": "BUÜ’de biyolojik savunma ve KBRN sempozyumu",
+   "original_language": "tr",
+   "source": "Hey Haber",
+   "published": "2026-12-22T13:49:41+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The article describes an academic symposium on CBRN safety and defense, which fits the safety_security_meetings topic."
+  },
+  {
+   "id": "radnuc-background-2bee3417a35035e9",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObTlPX2wxaFRFTUxQWmM4WWJkRFJ4T1RqS0FodUlGV3BUbWFSRWp2Vl90SktjT1RmLVpGMjFDX3h4Zjczc0VVZmlBRjV5TXhOZmlJTXVES1Z3cFY2SjdjT3ByT0Rsb2JTTkhqUzR4VXdpRlZtYzNhNGlqMWZTWHcwaG43UTl5bjdGajhQMVR5V1o?oc=5",
+   "title": "Startup receives US government approval to operate nuclear reactor that already powers AI computer",
+   "summary": "A startup has received regulatory clearance from the US government to operate a nuclear reactor currently supporting AI computing infrastructure. This development marks a milestone in the integration of nuclear power with high-demand AI energy requirements.",
+   "original_title": "Startup recebe aval do governo dos EUA para operar reator nuclear que já alimenta computador de IA",
+   "original_language": "pt",
+   "source": "Engenharia é",
+   "published": "2026-12-22T12:43:00+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Regulatory approval for nuclear reactor operation related to AI energy infrastructure fits the background criteria."
+  },
+  {
+   "id": "radnuc-background-43430432fa2aea68",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3ViNUR0OG9qQnotbTFreXR0ZFBTY3JUX29FQWRjNFJaSEhLRk9fd2V0M3pMdHlZSDJRcTFHTmkwMGQ2aHNWZmhJNm43OW1VZ0hsY3RXaTBZemIxejJudVZ5cWk0RUJiSkJpRWQyZGJtUjBtSnJhVDZXeXZ1Z2xXRXZMcElCd2RNU1hGREFHRWQ4TUdLaUVHdmw3OXNZUQ?oc=5",
+   "title": "Turkey's biological defense agenda addressed at BUU",
+   "summary": "A symposium at Bursa Uludag University examined Turkey's biological defense framework and emergency response protocols. Participants discussed ongoing efforts to enhance CBRN safety measures.",
+   "original_title": "Türkiye’nin biyolojik savunma gündemi BUÜ’de ele alındı",
+   "original_language": "tr",
+   "source": "DHA | Demirören Haber Ajansı",
+   "published": "2026-12-22T12:13:13+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report discusses a meeting concerning CBRN safety and defense policy."
+  },
+  {
+   "id": "radnuc-background-7039abc35b36994f",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2c1RGdOQVNhWTlUUnVlT3ppRUZMMjluQ3JTZmNuZzdRcjRSVXRMdWdMSHVMZFllbVNtM2c0emQ2bU9VLXBmd1hQSUZ3SDdsNkQwYjRXWm5nS255UHV6QnhuMXNIRlNLQTQ5dDBPSHFscHkwNjZTdmJ3VHZ0REFmajI2VFFwcTk0UExGVERoOGpFcExXdHlUU0Q3aEdKbTc0Z3p0Mmx1RXRlaEdUVnVyWGxBcTNlNlZfWWxQLTJldk0?oc=5",
+   "title": "North Halmahera Floating Nuclear Power Plant Investment Reaches US$ 4 Billion, Opening Opportunities for National Industry to Supply Components",
+   "summary": "A planned US$ 4 billion investment in a floating nuclear power plant in North Halmahera is expected to create supply chain opportunities for domestic industrial suppliers. The project highlights potential integration of local components in nuclear power infrastructure.",
+   "original_title": "Nilai Investasi PLTN Terapung Halmahera Utara US$4 Miliar, Buka Peluang Industri Nasional Pasok Komponen",
+   "original_language": "id",
+   "source": "Ecobiz Asia",
+   "published": "2026-12-22T10:50:44+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Industry development and supply chain opportunities."
+  },
+  {
+   "id": "radnuc-background-c5198ee170ed1837",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ0VnMjVYem4xeFcwVGREOW1UcmtYWS05ZHhNMXlZMzVGNjdkcGR2TWhMZE1VSXdXZmRVTHh1M3NhRVZHT0paT1htb01QbG4tRElwTDR4RHdtOERISlk0YUlScE5EeDgycnRFSlp5U0k4UFpwZ0lyRkYwbUZOUmlITXVrOEgtSDljTGc?oc=5",
+   "title": "Inertial fusion: RSE develops models to design the reaction chamber",
+   "summary": "The research organization RSE is developing advanced computational models to assist in the design of fusion reaction chambers. This research supports the development of future inertial confinement fusion technology.",
+   "original_title": "Fusione inerziale: RSE sviluppa modelli per progettare la camera di reazione",
+   "original_language": "it",
+   "source": "Ingenio",
+   "published": "2026-12-22T10:26:00+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a technical development in nuclear fusion technology."
+  },
+  {
+   "id": "radnuc-background-f9ed903934657083",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12Wk9xbm1IY2JJRnhONG1obVBlTUItOEt0a3U5aVNFU0ZKQkpDN1ZCTlZiV2pES3VCLTBpbG1oT003MGdYTFNBUmp3MHFwcDBpOGpSNFhUeFU?oc=5",
+   "title": "The Japanese government initiates a revision of the Fukushima Daiichi Nuclear Power Station decommissioning plan",
+   "summary": "The Japanese government has officially started the process to update the decommissioning roadmap for the Fukushima Daiichi Nuclear Power Station. This revision aims to reflect the latest progress and technical requirements for the facility's long-term dismantling.",
+   "original_title": "日本政府启动福岛第一核电站退役计划修订",
+   "original_language": "zh",
+   "source": "维度网",
+   "published": "2026-12-22T09:21:00+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Fits the criteria for facility regulation, licensing, and industry lifecycle management."
+  },
   {
    "id": "radnuc-background-5be8288fb6baaa0d",
    "kind": "radnuc_background",
@@ -130,6 +349,37 @@
    "ai_relevance_reason": "RadNuc background only: This is a significant update regarding civilian nuclear industry supply and infrastructure planning."
   },
   {
+   "id": "radnuc-background-26e2a57f81ceb760",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkpyQXhld2h1WHlyZ1FySFp2WFRTWHllZ1piY19pUHZiUWNESmNfQUNxanM3eHZ5bUxaUC1OLUxSLXcyZldLM1JlakFUTURLQkhYWFlvaXM0RGlLZGRqRGJsc0lYTEM5VTFsc2k4czB4cTEyRnlWVDJFTzhMS3NycUtLQkpyZjJTMkxNSlNMY3lkb2RqbGZacV9DaDI?oc=5",
+   "title": "National Energy Council (DEN) Explores Nuclear Technology Mastery for Indonesia",
+   "summary": "The National Energy Council is evaluating strategies for the acquisition and mastery of nuclear technology in Indonesia. This initiative aims to support the development of national nuclear capabilities for energy purposes.",
+   "original_title": "DEN Jajaki Penguasaan Teknologi Nuklir untuk Indonesia",
+   "original_language": "id",
+   "source": "Listrik Indonesia",
+   "published": "2026-12-22T07:50:00+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: National policy development regarding nuclear technology."
+  },
+  {
    "id": "radnuc-background-eeb96adeef03e55b",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -159,6 +409,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Valid science and technology update for the nuclear sector."
+  },
+  {
+   "id": "radnuc-background-d92105e1d203ad13",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUhnU1BoWFRwMDI1TXczZ1h0TUhuSGtKVjlfMmVIOVl2NjdhRmVpMEVtRm1HNHJacWs1REV3X2YxOFBicE45dV93aHdWSWZINWp3X0JnQ0hFRGNZYWFYUFYzTTdaZUpnMVplQzFZb19ZWndhMU5QdkxnNTROZHpDcnVKWVBfS2YtT3QyeU95dEE?oc=5",
+   "title": "Madeira admits to exploring nuclear energy",
+   "summary": "The Portuguese region of Madeira has expressed interest in exploring nuclear energy as a potential power source. This development reflects early-stage energy policy considerations.",
+   "original_title": "Madeira admite explorar energia nuclear",
+   "original_language": "pt",
+   "source": "SAPO",
+   "published": "2026-12-22T06:00:00+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Retention: Represents early stage civilian nuclear policy consideration."
   },
   {
    "id": "radnuc-background-bb3bfeb0d1bc28c1",
@@ -438,6 +719,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear energy supply chain development."
+  },
+  {
+   "id": "radnuc-background-7a3ae705323c3362",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONjNZNTdwUDFNRGFSbGt4M1E3NGFDU2xOc240ZEU5eEEzbUpmSkxsN0tlQmZoOG9yak9JaXI2WkpSbGlQcFE4LU44TWZoTFhMSmRtQl9FWWJVaGpaWEtKZXFsS1FkamdVTmJVNXNRSWl0bEg3VFpjLVl0amxZXzdoeDBzZXhDQ0Vya3dtelRHOHZabUNmLThISWVyN3NtMlFjbHdsR2RIbkZJZTdnRmFTVVplME1ZSGNhNjJiNWQxdkQ1MDFrRmJ2RnY3bDEtR2d3cnNXbE45ejF2MXdBcnFnU2xWSHA2Y0ExMmpwNHloRDlhVlFHN3VmdkY5NjBLUnJ5bkVHRi1XWUlRdw?oc=5",
+   "title": "Global Momentum in Nuclear Fusion, WEST Tokamak Records and New Industry Alliance",
+   "summary": "Recent advancements in nuclear fusion have been highlighted by performance records achieved at the WEST Tokamak facility. A new industrial alliance has been formed to support ongoing global efforts in fusion energy development.",
+   "original_title": "নিউক্লিয়ার ফিউশনে বিশ্বজুড়ে গতি, WEST Tokamak-এর রেকর্ড ও নতুন শিল্প জোট",
+   "original_language": "bn",
+   "source": "ZoomBangla",
+   "published": "2026-12-22T03:49:20+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details significant technological progress in nuclear fusion, which falls under the science_and_technology background category."
   },
   {
    "id": "radnuc-background-033e48d548adb983",
@@ -905,6 +1217,37 @@
    "ai_relevance_reason": "RadNuc background only: Industry supply chain development regarding civilian nuclear facility construction."
   },
   {
+   "id": "radnuc-background-1abd51412c81a883",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQjBnUlJwWjR6WHYwd2FCd2FqRnk3b1FRY0UyYTN0b25NUmFkTGRQV0laX1RXc0gyaFFqNHlvWnBFVlFNZjlJbERtcjFUYWJGMF8wd1c4b2pMbHNDdUQxc2xOcVpOQUZLNVNvcUQycDE3dzJ6dG00RjJPcF9zeW02SVlyV2JUQTlkckhNOWVLNGw1ZGczZ0c2bFdOaDJDZ2R2aVJoM080bGY?oc=5",
+   "title": "Vietnam and Singapore promote cooperation in the field of atomic energy and nuclear safety.",
+   "summary": "Vietnam and Singapore have agreed to cooperate on nuclear energy development and safety standards. This collaboration aims to enhance regulatory and technical frameworks within the region.",
+   "original_title": "וייטנאם וסינגפור מקדמות שיתוף פעולה בתחום האנרגיה האטומית והבטיחות הגרעינית.",
+   "original_language": "he",
+   "source": "Vietnam.vn",
+   "published": "2026-12-21T16:23:06+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Matches background topic for safety and security cooperation."
+  },
+  {
    "id": "radnuc-background-7a3b4c6c85ec3881",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -965,37 +1308,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Discusses safeguarding and regulatory monitoring within the civilian nuclear fuel cycle."
-  },
-  {
-   "id": "radnuc-background-652b1b61328ade91",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOS1hdEYydHNVQU9xWUpieFhXUnl3R0VZNHRSc3NHNnJJYlZyY21iR1Y2NWNuTzhKQ1BhQVVEVHM1dzFTZUJtQ3djc2J4U3NfbFpIdl9nbVlTQ1hEX04tcVlHUlZELTZSSUFZbngzTUVfazJ2djd2QXJvS3hXZWhaem1Rb21KMzVKVmM4TTlZTnNReEpFX3I0eHk0d0diSi1XWURGV19iR2Q?oc=5",
-   "title": "Vietnam and Singapore enhance cooperation in the field of atomic energy and nuclear safety.",
-   "summary": "Vietnam and Singapore are strengthening their collaborative efforts concerning atomic energy and nuclear safety standards. This represents a formal international cooperation agreement on civil nuclear issues.",
-   "original_title": "تعزز فيتنام وسنغافورة التعاون في مجال الطاقة الذرية والسلامة النووية.",
-   "original_language": "ar",
-   "source": "Vietnam.vn",
-   "published": "2026-12-21T15:52:10+00:00",
-   "collected_at": "2026-12-22T09:28:32.123973+00:00",
-   "background_topics": [
-    "safety_security_meetings"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: International cooperation on civilian nuclear safety."
   },
   {
    "id": "radnuc-background-12e4e705b2faf5ec",
@@ -1213,6 +1525,69 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report concerns the application of AI in the radiological sector."
+  },
+  {
+   "id": "radnuc-background-23c25e8bdec50ecf",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FQkw3UFRPbVRYeHVFMHY3MHlHSkRlUVFNcUxnVDUycEtCUU1CcEFoOERUMXFJc1RlOWtpOXFjOE12RDdJLWNTSWR0VEh0UDFnenNZdA?oc=5",
+   "title": "Valar Atomics received approval to operate a nuclear reactor independently and is running an NVIDIA AI model on it",
+   "summary": "Valar Atomics has received regulatory authorization to operate a nuclear reactor independently. The facility is utilizing NVIDIA AI models for operational purposes.",
+   "original_title": "Valar Atomics קיבלה אישור להפעיל כור גרעיני באופן עצמאי, ומפעילה בו מודל AI של NVIDIA",
+   "original_language": "he",
+   "source": "Israel Defense",
+   "published": "2026-12-21T12:09:24+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers regulatory approval and AI application in a nuclear facility."
+  },
+  {
+   "id": "radnuc-background-eb45fb38e70a1365",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRFNDaURhZzRtcU1mU0piRkQyMW1zdmc1RnZ0cXkzNE9rRlFwd2E2dldQSzhjdG9LQzRKdTloR09UWFRhY25tYmY4S1ZoNGN1OHpxeVJERXhYZmZyYlNRSlk1TzdGWXVyNThOcDRBWDA2Q2lXbXdJWUlMVmhVNk9CbC1GdXNVNVdUSmNVd0FzaWFGaUo4bFR6Q2xqeUdlajM3Qjh3cnFfa0pZclpjdk5mR2tFb3NpdXFjVzdvOXFrZUw5Wl8wSUFjNUZERXR6N08zMkxrOFZXaDIzdi1PRENhVnplSTlUdGlNQnpRTWwxVDlmWGVIX1l5NXg3aXdvajluZm5peGxzZlljZEgwVUxldkdFU2Y?oc=5",
+   "title": "Goodbye to nuclear waste: this accelerator created by China could be the solution to our pollution problems",
+   "summary": "China has developed an accelerator technology that may assist in managing nuclear waste. This development potentially addresses challenges related to radioactive waste contamination.",
+   "original_title": "Adiós a los residuos nucleares: este acelerador creado por China podría ser la solución a nuestros problemas de contaminación",
+   "original_language": "es",
+   "source": "La Razón",
+   "published": "2026-12-21T11:35:00+00:00",
+   "collected_at": "2026-12-22T15:28:52.897016+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Matches background topic for technological advances in nuclear waste management."
   },
   {
    "id": "radnuc-background-d17113a8adc28edb",
