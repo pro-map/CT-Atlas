@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-23T11:54:57.591919+00:00",
+  "removed_at": "2026-12-23T17:57:16.509442+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -21495,6 +21495,161 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORjY5enZoUk9QZXIyWnl5di1OckFLVmJKN05adV9temo4NkJVYXVrVVNzZmFUeDZNRUx1UEVzVEFWSDZieVVGZURRdFRFNDFCY0xTSkZOWmRiTmg4MnBGRjFOV2N6cUx4Z1NJR3plamdzejB6X0NzcWZPSXk2TzVfV0RBbkdXTTlSTVdpTm1KUkZ5bWFuR1R2MkJCZnhUWlBwVmw4?oc=5"
         }
       ]
+    },
+    {
+      "id": "dab0602174710c66",
+      "incident_id": "inc-dbb2edc1cc3f8ea5",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWkRLa0xNSGlyLXVNM3NUSGExbnRKLUt3aGVUYXVnSl9GMk9NOWxOc0hwQjlNM3NSTmo4eENlQ2l0M3VRbHYzZDdEcVo0MkJwdzNQVEJ3VlZUa0tLWjdEQWJVSFloT1B3TUp0amZZZW9Kd2hnRVdHZ0gwR3ZKNC1UV3dyWmpIdHA1Y0tDM0ozMF8yTC1ubmtKQ1UtMllpd3NDS1FUeVVnSmxKWHJMNWxIa25VT1JZUGc2QXp6Vl8wNWYyTnhudXRBWGwtcE1lVHUyX3Jkek9WZUxRRE53VU5YMVZoWFJ5bkk?oc=5",
+      "title": "US Offers Multi-Million Euro Reward for Information on ISIS Leader in Afghanistan",
+      "summary": "The United States has offered a reward of approximately seven million euros for information leading to the leader of Islamic State in Afghanistan (ISIS-K).",
+      "original_title": "Afganistán.- EEUU ofrece unos siete millones de euros por información sobre el líder de Estado Islámico en Afganistán",
+      "original_language": "es",
+      "source": "Notimérica",
+      "published": "2026-08-25T17:56:20+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing"
+      ],
+      "actor_group": "ISIS-K",
+      "primary_event_type": "FINANCING",
+      "country": "Afghanistan",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete US financial/reward action targeting a terrorist leader.",
+      "related_articles": [
+        {
+          "title": "EEUU ofrece una recompensa millonaria por datos sobre el jefe de Estado Islámico en Afganistán",
+          "original_title": "EEUU ofrece una recompensa millonaria por datos sobre el jefe de Estado Islámico en Afganistán",
+          "original_language": "es",
+          "summary": "EEUU ofrece una recompensa millonaria por datos sobre el jefe de Estado Islámico en Afganistán Demócrata",
+          "published": "2026-08-25T17:56:45+00:00",
+          "source": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXhjV0NackhFc3p1c09URmdtY3ZZQ0ktWnBSWW02ZTRsSEFjWXNvOVhRVThNeWRUdm05OHhzaVBTV0pSbUhsX1dIbjMzOXp3eXMtQ1RITUVQZE1Ob05WWjV1eTEzR2xQNVEzSnBaQkNFanNoQUNJVWJVZEprSi1Od1h1cEhwSnhmUFRLZUFNc2FIVndDSTNmdExJSFhiNzE1S09fQ2czRjBIRjYwMTUtMDJETndtc0pOZjhvNjRsY21CeDlrWW10Nmt5bEFscTTSAdQBQVVfeXFMTXdLbWpxSEVsZktrOUpZdmpFUmtoQ1ptN1JEOE5ELTBoSW1PY3hUZURzcDBFS2hmc3lwWFZ5TFFrdVhTdVdwaVc3VlRTaTlsUVFYUVlnWk1RX09iTjZrM0sxS2QzajV3d09VTkNRYzhOc0RCV2cwOHlZSFh5bTN6WjFRaGYzalBmREdfTmtpNUpMdnNrWGZBYlEzZ08xZHppOEVkdGY5a283UU9seHJLeWphZWh4cWJWZGh3dnBabDBna0RPeHczc3dwQ3hrRUdQbk1heXM?oc=5"
+        },
+        {
+          "title": "EEUU ofrece unos siete millones de euros por información sobre el líder de Estado Islámico en Afganistán",
+          "original_title": "EEUU ofrece unos siete millones de euros por información sobre el líder de Estado Islámico en Afganistán",
+          "original_language": "es",
+          "summary": "EEUU ofrece unos siete millones de euros por información sobre el líder de Estado Islámico en Afganistán Teleprensa",
+          "published": "2026-08-25T17:57:19+00:00",
+          "source": "Teleprensa",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQREowTzEtVE9jUWN0YmdvNi13aXhSSmpTZXhSNElSXzRpamRWS1JjV1g4Vk82ZC1OVUF5T2dRbldRWUpFc3BJR3NfNlB2bkx0V2YwaUp3MzhTSUhHWVB4OGJWUTltUnFmNF9UUlFDa1VnRWNzMG9vTXpfZUp1b1ZmaFhiMmVuc3B4TVQ0ZkpGR183VXZGNmszSUpieUpobTNtbmRzQlFjbVpEcmZMTERtT0ppTnVkT2dqdURYa3Q5OXpYUWVHRnJRaGtCeENBcldiZUozZ3dQZHAta0pyUWJReUtCVFl6NVVfVGfSAe8BQVVfeXFMUGc2SXNiZUZOdnh3NzVGUTc5dG1pZUZtQXZid3NkWkJuUVNwdTNyWFZuemUyZ2JyWFF6OEJMN2M0ZmJBenBJeWxNMmJZbE9IbEVOc0l0UVdTX2hDXzBaWnlmYnZJX21iOG9NTlpxSzIwMDZLNE9rUjljRHZNaGRrWFpmTWU0NTNLN2l3NGswU3VuMXdDcGRfT3BDUTVPSDBCejBPZjNEV3lYR1NDRmtHVjRZMEpCVnVGUXU5alFXeW9sb0JOdmh5SmZQa2ZpNWdjd21nU3ZmTzVqX3g1WWZOUjJ2NmYtam4yYnhCMWZkN1U?oc=5"
+        },
+        {
+          "title": "Ampliación | EEUU ofrece hasta siete millones por datos del jefe de Estado Islámico en Afganistán",
+          "original_title": "Ampliación | EEUU ofrece hasta siete millones por datos del jefe de Estado Islámico en Afganistán",
+          "original_language": "es",
+          "summary": "Ampliación | EEUU ofrece hasta siete millones por datos del jefe de Estado Islámico en Afganistán Demócrata",
+          "published": "2026-08-25T20:12:38+00:00",
+          "source": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVDlsME83OFhvNU84aFpXV1F3cFlzMUNodTVyMDUzbmNucFV1bUFmZ0ZsMlBDSGZlZHdhWnYzSWQxcGY2OFNJWXI3a0NmeWNxR2pNVDlVaTR1aXFzbzhsRVdOUDhzcFhwZDdzYzZ5T1AtVUpIS1hJamE5YlhZcF9FOEJnMEtxZ2FmeGwyNGhCc3pZUnBfd21pVUxGWExBejZnMURabTM0ZXhlbTB1SDd4eGdtT0lpS0V3czh6WG9PSndzTG1tQ3lxTF91V2d1NzN10gHWAUFVX3lxTE9iLUdJbW9tTjh3Zk52dERMV2ExMWNxRmJ2ZGFHRmxtT3ozek1tcUh4VElCd0xYNG1oM0ZkMkc3MUhuMjJkV2dHMktkZDZ0MF9WUFh2bEMyUW5IWjZpbEQxQ2VNWV9uSHJZeEl2YlltVkl6c01FX3JZWnlpUDBCRl8wY09HZk9GaWpmb2pDaEdIYTdZRzVoZW9FY2VjbzhGMEF5S29pYk5vSGRSbTFXS1RkaExFdE0xSlluUEVEcXI1d1NYUG01MHlSODllMVpOLTRFMHVnZUE?oc=5"
+        },
+        {
+          "title": "United States offers eight million dollars for the capture of ISPK leader",
+          "original_title": "Estados Unidos ofrece ocho millones de dólares por la captura del cabecilla del ISPK",
+          "original_language": "es",
+          "summary": "The United States Department of State has offered an eight million dollar reward for information leading to the capture of an ISPK leader.",
+          "published": "2026-08-26T10:49:29+00:00",
+          "source": "larazon.es",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTTU0b3Z2Y2tXUkY2TXJmOFc1REIyQ3RDekIzS1JqNjFETV9WZVNfVUpGV3RsN3BtNDB5b0lwbkpNNjF6VW9VWkpZNHZJdE0xYzFFejVhY2g3Ymw0Z0dOTl9rT3I4U29MOVpqa250ZE9rdUhEaXAwVFczclRLSzVyLXhDWE1VdWxQMlhZNUN0LTROZXV0VjVuOHQ4RnN5Z3g1S19IRGUzNGZieEVmVE1Db0hFRHBza0hEal9LU1hIYWtRT1Ribk42SXR5U0JLZE1aRFJBNFJ3bFLSAewBQVVfeXFMUFo5clR1RFNEMUhzbllzdmVEbmxia0pYQUczMWFlNEkxa1BvZDZURXpmZUhjT0gzUGxpR2dMQkVNVE9nSWpoRFV1cWg4OGxJTWhNNWdJWTQ0bU9rTkUtemV0bG5acDhxSG9KejhXYTh6TWJuZVVQR1kyVWc5MkZ5akg4a0tWOXhnYUVEUEVUNFNVdThad0pZTTBNdC1WdDNWcGxrM3dKTEdMTW05dUUxdVdPMHBHYU44WV85eW96RXJxWnNIT3JWbF9yczE1YXVjc1E5bkdiUDU1QW1YY2hDaXZKS0NOSmRxazl3Tlc?oc=5"
+        },
+        {
+          "title": "18 million for information on ISIS leaders",
+          "original_title": "18 مليوناً لمعلومات حول قادة بـ\"داعش\"",
+          "original_language": "ar",
+          "summary": "A reward of 18 million is offered for information regarding leaders of ISIS.",
+          "published": "2026-08-26T15:42:00+00:00",
+          "source": "alarabiya.net",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNOGlvazdQSzZ1cktrVTN3bWlPMWpLWW9IcmFXeGs2Q2h6VERZZnhyLV9wS1RSeGRpY2tsZlhHNFhJcEJoOFotZnNVbXVOTkhyVGtSczJjWjdPVGtMcTVXVmJ2YWpGNjJ2b2E5NWs5MFZQOGVuTEZuY2tRYVV2NnlVX3dSSVVMQWVtZ1BGX0Z6YmJTcHdWUDhfTXk0Q3VGZlFqZVlLTGNMaGZ4NWJNRzdMajNweU5MUVVhY2VIa0g3SkNQQVI4dmcxbnNVWW8zVl9vbFZzU0ZfaWE1akVnS0NUWHNBQlNxX0s0QXRWbHpWVk5RU0xUeWNxVS1MMWQ2cmNsQVFueXNOT3ZhWGU0WU8td2hIcml2a2hPajRXWHRGd3NvSmlHbTZMS3JwNHpNWDRQVzdjNzFHQ3BJR1djejRvUVdhOGo?oc=5"
+        },
+        {
+          "title": "Information Updated on 7 Individuals and 4 Entities Linked to ISIS and Al-Qaeda",
+          "original_title": "Terör örgütleri DEAŞ ve El Kaide ile bağlantılı 7 kişi ve 4 kuruluşa ilişkin bilgi güncellendi",
+          "original_language": "tr",
+          "summary": "Turkey updated information concerning 7 individuals and 4 organizations connected to the terrorist groups ISIS and Al-Qaeda.",
+          "published": "2026-08-27T06:04:39+00:00",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzNZdEJYVVUzR3plSElGODQ5Q1o2cl8yTmVJT1JOaE0yRzMyeTFCeVR1NjhvVV9tRFZmMkhZaV9iWllzZC1POEtNX2t4MXlEaUJ1STkyRHQxaVlDN2NUQ3ZONHNIZGxraUhiSldxMUktOTUtSkZVTG1qdm8zQllzT0hEaFU2bHk3azRja1dqeHFEckRRT0NfTEt5MlJncnp1M2dWd0xlUmVZZW1RMWNsVGhLa1ZFZ1RpaVpoODVUbUE0Q05UN2stU2lpQWp3dw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c60a60e4a1ba157d",
+      "incident_id": "inc-879af614f94c0386",
+      "url": "https://www.tanjug.rs/svet/hronika/276061/italija-istraga-protiv-petorice-maloletnika-zbog-nacisticke-propagande/vest",
+      "title": "Italy: Investigation against five minors for Nazi propaganda",
+      "summary": "Italian authorities opened an investigation against five minors linked to online neo-Nazi propaganda and extremist activities.",
+      "original_title": "Italija : Istraga protiv petorice maloletnika zbog nacističke propagande",
+      "original_language": "sr",
+      "source": "tanjug.rs",
+      "published": "2026-08-25T16:45:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Italy",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Concrete law enforcement investigation and action against extremists spreading online propaganda.",
+      "related_articles": []
+    },
+    {
+      "id": "f3d7527fba17f53a",
+      "incident_id": "inc-e8adf03929bf4377",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRTU3eTV4TDh6WlJ0WWZOREpqaUxYeFBUa1l3OUJ1b2dFSjJSQnRrMnE0VzJDbml4WkozTm1KVU94eDNYNkp2Y3BaRE1zQVVwbkVmMi1oNUM3ZjBQVTZoN21MYWJiY3FIU0I3OVdobVViSzg5MEI3V2swV3VrX0drTDFNdlJMcVBmbUx2cW0yQ2hBZmlZNlJqOFhDdjlkY1hRT3c?oc=5",
+      "title": "Suspected Arson Plot Against Drone Factory in Slovakia Prevented",
+      "summary": "Slovak police have thwarted a suspected arson attack plot targeting a drone factory.",
+      "original_title": "Mutmaßlicher Brandanschlag: Möglicher Anschlag auf Drohnenfabrik in Slowakei verhindert",
+      "original_language": "de",
+      "source": "DIE ZEIT",
+      "published": "2026-08-25T15:30:23+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks",
+        "Weapons",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "Slovakia",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Reports a concrete disrupted terror/sabotage plot against a military-relevant factory by police.",
+      "related_articles": [
+        {
+          "title": "Two Latvians and a Ukrainian detained over attempted arson at UAV factory in Slovakia",
+          "original_title": "Двух латвийцев и украинца задержали по делу о попытке поджога завода БПЛА в Словакии",
+          "original_language": "ru",
+          "summary": "Law enforcement detained two Latvian nationals and one Ukrainian in connection with an attempted arson attack targeting a UAV manufacturing plant in Slovakia.",
+          "published": "2026-08-26T14:55:04+00:00",
+          "source": "kommersant.ru",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03ZXdEWXlwX0hEQVQzQ21DaWJsQzdudTBFekFVMDFNMlpEZVNkWE9fRE9adDFJMFVTM0hQMTdpY2VLeVpXNFk5OW5TOEJDdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9308c397a0f3f70c",
+      "incident_id": "inc-df67687c13ddb955",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qS1BLVUJVVXg2SFBadzMtemRIV29VWk9oMkhJS1gyYk9IOHdNbVpXTXk1a1gzNjVXdnN3RC1aNUtRTV9Yb0tn?oc=5",
+      "title": "Terrorism Financier and Money Launderer Overthrown in Salah al-Din",
+      "summary": "Security forces in Iraq's Salah al-Din province apprehended an individual accused of financing terrorism and money laundering.",
+      "original_title": "الإطاحة بممول للإرهاب وغسل الأموال في صلاح الدين",
+      "original_language": "ar",
+      "source": "وكالة تنوع نيوز",
+      "published": "2026-08-25T13:50:11+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Iraq",
+      "region": "Salah al-Din Governorate",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Reports a concrete counter-terrorism security operation resulting in the apprehension of a terrorism financier.",
+      "related_articles": []
     }
   ]
 }
