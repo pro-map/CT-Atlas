@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-22T11:57:00.395870+00:00",
+  "removed_at": "2026-12-23T05:54:45.854045+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -21137,6 +21137,128 @@
       "region": "Ségou",
       "ai_relevance_score": 85,
       "ai_relevance_reason": "Reports a concrete, joint counter-terrorism combat operation.",
+      "related_articles": []
+    },
+    {
+      "id": "a3dc8299f3ceb390",
+      "incident_id": "inc-a178cdecbea398c0",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUnhkRHc1ZjlIb1lkczY4QnYtR2dEbFFxNXI1eXdCa0ppSHMyaEFRQnFUSWhHSXdyQmw5dnNOWUg3Z0pnc1Z6MzZYREJlQWhSaU1GNVRwbkI1UmcxY2FoNTJuV3A3b1BJME80a1g0YkhyMVBaOEZSOUZEalMyWkdVbm92amFEZFVSRmREZnA2LVpvNDMwX193SlNUZ0ZlN1haTGdEWFdQcllsQ2FZZnVHN1RzUllyeC1oVEhLLUU4dW1QWmZZOTljdDhlcmUzdkR4?oc=5",
+      "title": "Hexogen and drones: New revelations regarding the Leipzig-Halle bomb plot",
+      "summary": "Investigative revelations uncover the use of hexogen explosive and drones in connection with the disrupted Leipzig-Halle terror attack plot in Germany.",
+      "original_title": "Hexogène et plusieurs drones : nouvelles révélations sur la tentative d'attentat de Leipzig-Halle",
+      "original_language": "fr",
+      "source": "Euronews.com",
+      "published": "2026-08-25T05:25:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "WEAPONS",
+      "country": "Germany",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Reports concrete investigative finds of explosives and drones in connection with a terrorist plot.",
+      "related_articles": [
+        {
+          "title": "Flughafen Leipzig/Halle: Weitere Drohne und möglicherweise militärischer Sprengstoff entdeckt",
+          "original_title": "Flughafen Leipzig/Halle: Weitere Drohne und möglicherweise militärischer Sprengstoff entdeckt",
+          "original_language": "de",
+          "summary": "Flughafen Leipzig/Halle: Weitere Drohne und möglicherweise militärischer Sprengstoff entdeckt tagesschau.de",
+          "published": "2026-08-25T07:00:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oV1dVNjVoSEx6MFdCUTdWVlpYX0c0eFVUSU1XY3lFV1p3Z2h6YWJHTm1UdWgwbU5kR0NJWVluYm0wdFBhV3plQVlBMXk0UFlERUt0bHZHQ2VRLV9VdFJQMzVvYWtvRXU2akZReVhhcDZjWm8weG1SOUhn?oc=5"
+        },
+        {
+          "title": "Jörg Diehl speaks on the third drone discovery in Leipzig",
+          "original_title": "Jörg Diehl, Leiter Recherchekooperation, zum dritten Drohnenfund in Leipzig",
+          "original_language": "de",
+          "summary": "Investigative cooperation head Jörg Diehl discusses the discovery of a third drone in Leipzig.",
+          "published": "2026-08-25T07:00:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTNnAwUWc1NTF6NzFCeW1ZTkdncFpmNW5pR1Ewb2VDVWdLWElodnlNbGtBVjhTR1JwejlTZ0ZLZ3RBMkhsSFZQZllrRGNzTVlpQklwZUJVUEpjNTF6UDd0QTJ0bl9HLTQ?oc=5"
+        },
+        {
+          "title": "Leipzig, third explosive drone discovered: 'It was a plan to kill at the airport'",
+          "original_title": "Lipsia, scoperto terzo drone esplosivo: “Era un piano per uccidere all’aeroporto”",
+          "original_language": "it",
+          "summary": "la Repubblica reports the discovery of a third explosive drone in Leipzig as part of an alleged plot targeting the airport.",
+          "published": "2026-08-25T23:00:00+00:00",
+          "source": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSEFqSlZkX0MzbFZWazFUNDI1OVQtSHNtYjdHczQ4NWp0Z2x6VEdSMU9lbTVpQlc5NUllMjBmN19aaHFuUzJ3YW04dWpveGxUMF95Z1YzN1RNdHNoQXhoY2k5b3k3dTh3UlJtU2RzN0NMelpzQVRBY1poaWNPaUY3Y2FDUnJSUlBJQnBMSnRHVFo3YzhKWUJ5b2dfd0dUNkdYWEHSAacBQVVfeXFMUEY1MUExSFR6R2hkV1hRdldVd0NpOXBBQ2dKQk4zZEVDbTkwUTZkZU1QNmxjM1dZaUNHSnV4ejhBZUZHYTltc2hNck1adWFLdzR3UGNQTDlhbk5pZHdNSGlfbjZHeXhiTGRjSXpPVlBUdzRLNUpka0g3cDcwY3dZZHIwMnpEYU5mNVBmSGhhSUFSTUEtU3FEOGxtc1paYVM1cHpnZ3BuVTA?oc=5"
+        },
+        {
+          "title": "Hexogen and drones: New revelations regarding the Leipzig-Halle bomb plot",
+          "original_title": "Hexogène et plusieurs drones : nouvelles révélations sur la tentative d'attentat de Leipzig-Halle",
+          "original_language": "fr",
+          "summary": "Investigative revelations uncover the use of hexogen explosive and drones in connection with the disrupted Leipzig-Halle terror attack plot in Germany.",
+          "published": "2026-08-25T07:03:31+00:00",
+          "source": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUnhkRHc1ZjlIb1lkczY4QnYtR2dEbFFxNXI1eXdCa0ppSHMyaEFRQnFUSWhHSXdyQmw5dnNOWUg3Z0pnc1Z6MzZYREJlQWhSaU1GNVRwbkI1UmcxY2FoNTJuV3A3b1BJME80a1g0YkhyMVBaOEZSOUZEalMyWkdVbm92amFEZFVSRmREZnA2LVpvNDMwX193SlNUZ0ZlN1haTGdEWFdQcllsQ2FZZnVHN1RzUllyeC1oVEhLLUU4dW1QWmZZOTljdDhlcmUzdkR4?oc=5"
+        },
+        {
+          "title": "Leipzig/Halle: Investigators Find Additional Drone and Explosives at Airport",
+          "original_title": "Leipzig/Halle: Ermittler finden weitere Drohne und Sprengstoff am Flughafen",
+          "original_language": "de",
+          "summary": "German investigators discovered another drone and suspected military-grade explosives at the Leipzig/Halle airport.",
+          "published": "2026-08-25T05:25:00+00:00",
+          "source": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNX0lNN0QtcEN5VTRGeGJISVFzalRJeGYtUXBHWnBqR1pLeHhUZVdHa2ZOZENOTEJPakdMLU9GcHFoV0VUMFVGQndab2trcURkWXVMM1NiSTNNeERjMmdyT3pIX2NicWdGOGRmUnZaNWV0NHV5S0w3SUVMYzRuQzJmOEUwZlRkOWdPX2NtbThwaWtlMXBkWWdWV09Bc1ZoMElLdEQ2eEtzOTM0MzBBUUlyZ25QMm9vbU93b1lVSGhoemhTU2o3Nmg4X1ktUWVLZURTUjZucEZQSm1IbWtYNVNWVm1RRHhkMHhYblg2dkVwT0tzQlpBTWhv?oc=5"
+        },
+        {
+          "title": "Another Drone and Explosives Found at Leipzig Airport Ten Days After Attempted Attack",
+          "original_title": "Hallan otro dron y explosivos en el aeropuerto de Leipzig diez días después del intento de atentado",
+          "original_language": "es",
+          "summary": "Authorities discovered another drone and explosives at the Leipzig airport ten days following an attempted attack.",
+          "published": "2026-08-25T08:11:47+00:00",
+          "source": "El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcmswbzJDT2ZsNkxiaTNjUnBlbGF0MGFzQmJhWlUwTUlNMUxUQ1JmUHdJS29xRnVHdVdsZ044dkgtcUFhdXhzejVIRnFKcDJQLTFZQ2dBaXNLcFgzaExqNGNwNHBIenh0RjVkdm1uUlRDSjlSUlF3eGYyLXdDc0g3U3ZUc9IBgwFBVV95cUxNYUdyR2s5UUxTNm5PNk1wMWNCcHlnVl9WVlFXUHV5emxrVVEwTHMzczdUNGt0aTdfeWZnZU8ydjRMX0t0N3hOYUVNaEthVkJRaDA2dzFMVnItM0lhVmRXNWIzVHA2TnB0cHI1WGJfVmt3ckVEOVpMYlZBcFFteHpYMTVtOA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d36f10a668760984",
+      "incident_id": "inc-8af69acfe6b546e8",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckxxRHJ3OHZIMGdiOXV0SEhkWVYxbFhMbTRqc1JXck5CX0NaOU5lMnBDRDJZSTVVc3dkdjhma0lnR3Z5dVM4TzRuRXRXYnRDQ2VuNlYxU3lORWxFUlp0VHBYaHNzYTUzWnJ1dTJydTBzajU1aUZwLXZTMklBbHVIWGprMWd4cHdRWFh3eHk5MjVIdnM1aTJ4Yy1Eb3Jmb3RRM2JKS1c0aEFfbjNwMjYyME5BUjJleDc3UHJGeVJlUdIBxAFBVV95cUxPSE5hR0JnaG0zRnZNTmJMODdkaDV1M2xQR2VBLTUyUktJRVJJRXVCT0dPRVRiQnJxSFVLQ0Izc2hBck1FVHBEMjJqSEFEamZrZGgySFZER1pRakZzbzBYNlgxZ2ZQbnktZDlFcXRkcVdtSmtUM2JWTlBoc0d6cHZ0azJ0Sks5dHF0MVVzdmN6WDR0MGtQengweDI1aHRiMXg4WldzTEZxSHdnSXR4N1dLd3lST2xVT3hWUW1ibzk0NG9qQmUx?oc=5",
+      "title": "Bomb attack against Ranucci: investigation into motive and statements from suspects",
+      "summary": "Investigators are searching for the motive behind a bomb attack directed at Ranucci, awaiting statements from detained perpetrators and associates.",
+      "original_title": "Bomba contro Ranucci, caccia al movente: attesa per le dichiarazioni di Lavitola e degli attentatori",
+      "original_language": "it",
+      "source": "la Repubblica",
+      "published": "2026-08-25T04:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Italy",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports ongoing investigative developments and suspect interrogations regarding a recent bombing attack.",
+      "related_articles": []
+    },
+    {
+      "id": "5880c28201189faf",
+      "incident_id": "inc-96f93c541d944acc",
+      "url": "https://news.webindia123.com/news/Articles/India/20260824/4490344.html",
+      "title": "NIA raids five places across Telangana in 2025 Ahmedabad cyber terrorism case",
+      "summary": "India's National Investigation Agency (NIA) conducted raids across five locations in Telangana regarding a cyber terrorism investigation.",
+      "original_title": "NIA raids five places across Telangana in 2025 Ahmedabad cyber terrorism case",
+      "original_language": "en",
+      "source": "news.webindia123.com",
+      "published": "2026-08-24T20:15:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "India",
+      "region": "Telangana",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "The National Investigation Agency conducted concrete counter-terrorism raids across multiple locations in a cyber terrorism case.",
       "related_articles": []
     }
   ]
