@@ -3,8 +3,939 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-22T15:28:52.897016+00:00",
+ "updated_at": "2026-12-23T09:28:34.580943+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-1b9d2918c7533165",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGt0b3NmMUkyLWpxT2Ftd3R3WVZHWkl6RGxjZGt6OVNBdW1TRU9weWNYaEVVbFdRNkpSbUxTTUpDVUJsWEh2ekZnd1FWU2VCa1JiWUdzbGx3REZfTDJwSUgxYTgycVI3dGhPejc3UExfaUFxUnkzeEZIcDU2NEZfckZWX3M1RHdndDUzV0FfZGFZd2VwRzN5ZlVoSGU?oc=5",
+   "title": "CBRN exercise in Biga! AFAD and teams took the field",
+   "summary": "Turkish disaster management agency AFAD and local emergency teams conducted a CBRN exercise in the Biga district. The drill aimed to test and improve readiness for potential radiological or chemical incidents.",
+   "original_title": "Biga’da KBRN tatbikatı! AFAD ve ekipler sahaya çıktı",
+   "original_language": "tr",
+   "source": "Çanakkale Kalem Gazetesi",
+   "published": "2026-12-23T09:22:00+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a radiological/nuclear emergency exercise."
+  },
+  {
+   "id": "radnuc-background-5918cc9530851263",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWpZZjZkcVJCV1c3WmdodFBEZno1UjJyZ2VZX2MwQ1lIRlY5Sjd5MTA0U2RNM2ZMb3FzOXJhZUgzbWlFeEFCcEw1VjRYM1hCNmRsZEx5Y05BVEJyRmM0ZUxBLXFjc0htSWR2Y0NnWEZCeW1fUzAyem53MFplMWl5cV84RzQxVUVDdjhHUG54RHZqWTExS2d4NzlLN21FNkRv?oc=5",
+   "title": "CBRN Exercise Held at Cenal Electricity Facilities",
+   "summary": "A CBRN emergency response exercise was conducted at the Cenal power plant facilities. The drill focused on organizational readiness for potential chemical or radiological threats.",
+   "original_title": "Cenal Elektrik Tesislerinde KBRN Tatbikatı Gerçekleşti",
+   "original_language": "tr",
+   "source": "Çanakkale Aynalı Pazar",
+   "published": "2026-12-23T08:48:00+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a radiological/nuclear emergency exercise at a power facility."
+  },
+  {
+   "id": "radnuc-background-f9e09d7eef2e125b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTFiZFFqSjNkNm9uVFRocHJMVDN6cVVmUk5tQlluQVdFU0F4NllIcGltZTdyZDZIVGcwUkd4OEVnSE80dzBqYUF1dDZsc2JaZzU1OFdCMG5KZTd3c1ZCSDNMbGlUenpOV090RUU3QWFUMjIwTFF2ZHh0c3M1Vk5SSVdXbGttUzNyOFFCcHMxSzM5UmpYN1pWazVXVW8tRE0?oc=5",
+   "title": "Rosyth pioneers new 'world first' way to dismantle nuclear subs",
+   "summary": "The Rosyth facility has pioneered a new method for dismantling nuclear submarine reactor compartments. This development represents a significant advancement in the decommissioning and management of nuclear-powered vessels.",
+   "original_title": "Rosyth pioneers new 'world first' way to dismantle nuclear subs",
+   "original_language": "en",
+   "source": "Central Fife Times",
+   "published": "2026-12-23T08:33:17+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear industry lifecycle and facility operations."
+  },
+  {
+   "id": "radnuc-background-08f1005285290c9c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWF1LWZQQ1IzS2h4X2hvT2kzTE5aYkJVRHB0allSYUhiRUtxSjlXeGxCOGFsQ1laR09ZV21xa3hHeXAzeF9PbnVUdmh0emZocFpuSlVlT3E1Rk9ZRDZ6NThveGMwMkNBbEFRYk9LR3Ntb1VweUdLakY4S0c1U2NwRVdONmd4OFNBcUE?oc=5",
+   "title": "An exercise was held in Karabiga against CBRN threats",
+   "summary": "Local authorities in Karabiga conducted a drill to practice response procedures for potential CBRN threats. The exercise involved multiple agencies to ensure inter-departmental cooperation during radiological incidents.",
+   "original_title": "Karabiga’da KBRN tehditlerine karşı tatbikat düzenlendi",
+   "original_language": "tr",
+   "source": "Kalenin Sesi",
+   "published": "2026-12-23T08:21:00+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "emergency_exercises"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a radiological/nuclear emergency exercise."
+  },
+  {
+   "id": "radnuc-background-86a3ffc1a56027f9",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFBFRXBpaHR0LXlVX0VKQzhCcmowdGMtQmJsenVQbTVWMFA1emltSVJpMFpaMmtGQ3AybE9YMUUxeVh5SWJSTnJnVlRqbklyNkwtbHdQRVpCNnlDc1UyN3pRWEotbFgtc2lwYlJiVzdrMEU0aTE4djVKRjJPWmJLTmJnSnd4Vm1Qalh0cEd5ZklsWnBUS3hxRGVfb3E0OE52MUlZU0M4WFVEenpUNEVoSVcxREc?oc=5",
+   "title": "Insurance Association of China releases two group standards to facilitate nuclear power risk reduction and collaborative governance against fraud",
+   "summary": "The Insurance Association of China has issued two new group standards aimed at improving risk management for nuclear power facilities. These standards focus on reducing operational risks and enhancing anti-fraud coordination within the industry.",
+   "original_title": "保險業協會發布兩項團體標準 助力核電風險減量和反欺詐協同治理",
+   "original_language": "zh-Hant",
+   "source": "富途牛牛",
+   "published": "2026-12-23T08:19:09+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report documents the development of industry-wide standards for risk management, which falls under regulatory and policy development for the nuclear industry."
+  },
+  {
+   "id": "radnuc-background-c897fa7f66b84f52",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVEtyWFJzS0hVX2dWQVdGRFlkVi1XajZwTGtBby1oNTlqWFFzUnRFcS14NEJjYXNpMGJsNHk4N19Uc0RDZnc5bzRQZXhUa0dGT3FuZHBNdkpaRlQwTVF5Y1NIMzVRQXJYVFlVTlJfNVdpeUJLVUtycGk5X0VhRVh6UkZMaTdLUkdYVXN4SW9WRmFnRlkzT3VxaFlMa0RYdW95VVFhNHFBZlR4aEFBZWF2UGtPTTZTOUZoTVl1NEVVM01PaEpTc2pmZ3puczJlWXNMc1pz?oc=5",
+   "title": "UAE sets new national standard for radiation protection to strengthen public, patient safety",
+   "summary": "The UAE has implemented a new national standard for radiation protection. The initiative aims to enhance safety measures for both the public and medical patients.",
+   "original_title": "UAE sets new national standard for radiation protection to strengthen public, patient safety",
+   "original_language": "en",
+   "source": "Big News Network.com",
+   "published": "2026-12-23T08:15:00+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This constitutes a new national regulatory development for radiation protection."
+  },
+  {
+   "id": "radnuc-background-5985fd2c963ebf68",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLNk9sU0c0dDQzMXE0eEJwTmxfY284UXNKdnpaUC1TekQwbnhPd0hFRWVmN3dEMmQ3SXN4VThQcjRpaUluTG1lRjlFNA?oc=5",
+   "title": "The UAE adopts a national qualification for radiation protection officers.",
+   "summary": "The United Arab Emirates has officially approved a new national certification standard for professionals responsible for radiation protection. This measure aims to standardize safety requirements across the country's radiation-related sectors.",
+   "original_title": "الإمارات تعتمد مؤهلاً وطنياً للمسؤولين عن الوقاية من الإشعاع",
+   "original_language": "ar",
+   "source": "البيان",
+   "published": "2026-12-23T08:03:00+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update pertains to national regulatory policy and qualification standards for civilian radiation safety."
+  },
+  {
+   "id": "radnuc-background-eb034a1c95c44e6e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nenFWZE5FMUp4T3hGSUtIaVY4YmRUVGxpNVREVDVJT01QamVqS0dYS1VpWGZOT0otOFJDMEY4eTE0Y1VsX0FTSC1PR0htWFM3WWtBYXJhaTF6RFRsSWJ1ZnhMNGxCZm93NG9wdGZYWll1ZGFGN3c?oc=5",
+   "title": "EU Commission Gives Final Approval to Czech State Aid for Two Dukovany Reactors; Korea Hydro & Nuclear Power Secures Financial Backing for ₩27 Trillion Project",
+   "summary": "The EU Commission approved Czech state aid for the construction of two nuclear reactors at the Dukovany site. Korea Hydro & Nuclear Power has simultaneously secured the necessary funding for this multi-trillion won project.",
+   "original_title": "EU Commission Gives Final Approval to Czech State Aid for Two Dukovany Reactors; Korea Hydro & Nuclear Power Secures Financial Backing for ₩27 Trillion Project",
+   "original_language": "en",
+   "source": "BigGo Finance",
+   "published": "2026-12-23T07:35:00+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This represents a significant development in the lifecycle and supply chain of a civilian nuclear project."
+  },
+  {
+   "id": "radnuc-background-108adba3d09b8b12",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTU9fXzZkV2M1RktmWUg5NW5pY2JBZkZ1U1FlMjZ3a1ducFZXWHAzZXpnTkhfSUVpcndvQkJ5UFl3SHNpenVuMm1xX1NPZkZmUHZaQVdmaXpCTmVIRHFWLUEwa1ZTaWF2TEpXbkR4SUFTY2tKcExkdlk3XzlhcmhEOXZIYzlNdlo3NVdYcnRubG1XYU5pQkdPVGpyRENNa0kw?oc=5",
+   "title": "NRA decides to conduct additional inspections of reactors at Hamaoka plant",
+   "summary": "Japan's Nuclear Regulation Authority (NRA) has ordered additional safety inspections for reactors at the Hamaoka nuclear power plant. This move follows ongoing regulatory review processes.",
+   "original_title": "NRA decides to conduct additional inspections of reactors at Hamaoka plant",
+   "original_language": "en",
+   "source": "The Japan Times",
+   "published": "2026-12-23T07:32:00+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This relates to regulatory oversight and inspection processes of a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-9b4a570d8854babd",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMRWl6OXVjMzZwaGpBMC1mMXF1ZzJydkFSeXdackNEbDFCcGVJcThjMFF1SmRlVk9QSnUzRGFiQ3MxQ0lZWEtuM2FtcWsxZ1pvTEdkZTAtR3M?oc=5",
+   "title": "Japan suspends nuclear reactor restart reviews over seismic data manipulation",
+   "summary": "Japanese authorities have suspended the review process for restarting nuclear reactors following reports of seismic data manipulation. The suspension is intended to ensure the integrity of the regulatory assessment process.",
+   "original_title": "Japan suspends nuclear reactor restart reviews over seismic data manipulation",
+   "original_language": "en",
+   "source": "TRT World",
+   "published": "2026-12-23T06:48:24+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a significant regulatory policy shift regarding nuclear facility licensing and safety standards."
+  },
+  {
+   "id": "radnuc-background-1294199f3255faf1",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVlRpZGJrYlJQS1NCR1NpRzNIUFlGODl2XzU3RTB3T3BLR1p3MHZ2SFg1U3F3MjhuOGlPVGVocC1aS0lyNzViZ1hvclYxdEJ6eVhCNXVIVXZ3NkhDNnpPY3NMQlJWUUJCZkthRnRvNTVoU2tWSW81N0h5WS16aHVZYUVKM2ZvYm1rakxkWkpTNzRkOUU3c1g5R3dfQnd1d3lUMC1tUkd1Yi0?oc=5",
+   "title": "Communication about nuclear energy should be accurate, transparent and increase public trust.",
+   "summary": "Reports on the need for accurate and transparent public communication regarding nuclear energy to foster public trust. The focus is on regulatory and industry engagement standards.",
+   "original_title": "परमाणु ऊर्जा के बारे में संचार सटीक, पारदर्शी होना चाहिए और इससे जनता का विश्वास बढ़ना चाहिए।",
+   "original_language": "hi",
+   "source": "Vietnam.vn",
+   "published": "2026-12-23T06:05:56+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to communication standards for nuclear industry regulation and public engagement."
+  },
+  {
+   "id": "radnuc-background-f905c70ad28839ba",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOWFJNTHFOTFBqV2otWVl2WnhPLU5YamJPODVOWDJRRF8zLUFCb1E5UFVpWHh0aDdCekpJQndpQm5odHJGQ0RNUWFGdzRiNjhGbDZLVzVfemxpSk52aWRMWjZ6bnhtN1lES0Z2ZlA2Y2hjVDNYWWpUR3lBVGQ2R0trVUhXT1FWRWRtWWFCbV81Sm5VU1psemJoRXRkcnY0dVhPdkphN0RMYzQ4VnlIWG83LW5Ob2hKc09oYzhNN21aRGxrMVNfYzZid1Z2NVg5S0xuMmRfUUdrdWRtS2w5djhaQlc0MjliU2d2UTNsT3ZLTGd0d0dTSHVoR3BfSUJsZXZBRGFEM0dIWXlrM1JkN0VfVkl1SFpTQnROdzBkSFJuNlNNVUp3QWZuQUh6Qlc4N1VJaGgyWTBkd3Ztd3laekNkeFBDQWRGZW5HR3M2a3JyNHd6ZFVWYkNxZmx4MFd0azZjeVNsTk1IMUtGbEtTUy1rYnNHY19WZktWMWRMdUs2OEN6MzFvU09hVEpfb2l1Wk1uZHc?oc=5",
+   "title": "Korea Electric Power Engineering and Construction targets Czech nuclear power, develops marine SMR for 2038 commercial launch",
+   "summary": "Korea Electric Power Engineering and Construction is pursuing nuclear projects in the Czech Republic. The company is simultaneously developing small modular reactors (SMRs) for maritime use with a target commercialization date of 2038.",
+   "original_title": "韓國電力工程建設攻捷克核電 同步研發海上SMR拚2038年商轉",
+   "original_language": "zh-Hant",
+   "source": "商傳媒 - SUN MEDIA",
+   "published": "2026-12-23T05:47:58+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to international nuclear industry supply chain and development."
+  },
+  {
+   "id": "radnuc-background-b3a38df858308625",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFFhai1aVG5PTkR1RmpiTTZ1Q0RDY21ZMHYwckU4MXpBZE1lMGtWZjljcUhwNlNQQWVxYnBwVzBxeU1mSUZYX1NhUUR0eUtyQzk3eTgxcW1UQ1VHNjBDOWJma0RreUthRFFOb3ZBdklhWlJ5MC1EXzhHbDdVTFEtMDVoNHBUMFFYNHAzT0Z1Y3NfSlpuY1VURTlqYzF1NXJ5aE9wTnM0bnU?oc=5",
+   "title": "Conditions for granting eligibility certificates for the operation of technology assessment services.",
+   "summary": "Outlines the regulatory conditions and certification processes for entities performing technology assessments. This falls under civilian regulatory oversight frameworks.",
+   "original_title": "प्रौद्योगिकी मूल्यांकन सेवाओं के संचालन के लिए पात्रता प्रमाण पत्र प्रदान करने की शर्तें।",
+   "original_language": "hi",
+   "source": "Vietnam.vn",
+   "published": "2026-12-23T05:03:50+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to regulatory processes and licensing conditions."
+  },
+  {
+   "id": "radnuc-background-37a52a9de2a9819d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTVBLRmg4Mi1nS29JeGg3NWMzcWNWem5ta3ZjZnNPOWlKSzZPbVBnM2JDOGFrNzZLRjltTDZqaTFIczJDTE5EZnhaRVJMYTZxakRnelVud0lPZ0pRbEF1ZnIyeTZESXlYSFc0dWZWWFdzTDlVRXFPV2pLcGxaZFVQeNIBlAFBVV95cUxOYTdGcUNnWVhSM1FjZlJMR0lfOUdFZF9XY0VjYVR5dUxaVi1WNHl6ZFN3MW1McHpjdXhIU2tHcTlnVEREdWFWQktNWHhQQWJtRURjaURSRW91bm5jNXBRb0Y1ejgyQVRvNVBya1dueEN2TUNnMHFOQjVaSHFZcnBDVTZkbWVIRHBXdnJoc0pZOTctSjZp?oc=5",
+   "title": "South Korea to develop safety rules for marine nuclear reactors",
+   "summary": "The South Korean government has announced plans to establish safety regulations specifically for marine-based nuclear reactors. This initiative aims to address the unique regulatory requirements for non-land-based nuclear power applications.",
+   "original_title": "South Korea to develop safety rules for marine nuclear reactors",
+   "original_language": "en",
+   "source": "Chosunbiz",
+   "published": "2026-12-23T05:00:00+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: New civilian regulatory process development."
+  },
+  {
+   "id": "radnuc-background-1f01336a852fe134",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdTRNZTI2SUZwSkliTTdCdWJiU2xYUXVtU2x5TTJwUFhiS1A4akhLRGhJanctSUVqc3BPN0hTVklLa0xCY2JPUUtCOTRRVEtBSFdZb3BsZ256N3EwdXE1NUdMQjE5VGpDR09LREs5OUo4M0NmMi1rWGlra1VKN29QUV9WNDJxSDRhV3hRaA?oc=5",
+   "title": "Hanoi develops a plan to respond to radiation and nuclear incidents",
+   "summary": "The Vietnamese government has developed a new emergency response plan for radiation and nuclear incidents. The framework aims to strengthen national preparedness and regulatory oversight in the event of a radiological emergency.",
+   "original_title": "Hanoi develops a plan to respond to radiation and nuclear incidents.",
+   "original_language": "en",
+   "source": "Vietnam.vn",
+   "published": "2026-12-23T04:58:10+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "emergency_exercises",
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate governmental policy and preparedness development regarding civilian radiological safety."
+  },
+  {
+   "id": "radnuc-background-fa3b8a29fa57794b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFlPZ29BaGZQYXBFUTItZTBPN0lwei1icFRkNXUwSlEwU0dMLXhLOXRENGVuczctODc1NTUtMnh1bFF3R2xET3RKOTRfRVZRZ2RiM3hNOUh4cVJyWFJZcDNCTVY2Y01KenpaQ0xQVlMxXzE0S2xhTmJ3QzlnamNfcnZ1NTM0RFg2V1R0YQ?oc=5",
+   "title": "Hanoi develops a plan for responding to radiological and nuclear incidents.",
+   "summary": "Authorities in Hanoi have formalised a new response plan to address potential radiological and nuclear emergencies. This initiative is part of broader efforts to enhance local safety and emergency preparedness.",
+   "original_title": "هانوي تضع خطة للاستجابة للحوادث الإشعاعية والنووية.",
+   "original_language": "ar",
+   "source": "Vietnam.vn",
+   "published": "2026-12-23T04:36:18+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report details a new national/local policy development related to emergency preparedness."
+  },
+  {
+   "id": "radnuc-background-c05ec830a1b6d174",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDZIZUxFdWxlUlNtX2FzdTY2YzJDWHNhSlREM25VT0RWUmJfUEdXVzBuRUdTWVd1dExvVUJrSnI0R3R0eS14TTR6bzBORUZyQXdacHBVWkhTV0h5T1l1Sm1RUXAtYUpCSUVZVUVld2V3eDE5VWZTVzhraGpqbld0QjltX181WjRkb3A1MW1OWUZ5Y2VIN1E?oc=5",
+   "title": "Decommissioning road map for Fukushima nuclear power plant to be revised",
+   "summary": "The Japanese government is set to revise the decommissioning roadmap for the Fukushima Daiichi nuclear power plant. This adjustment reflects ongoing technical assessments of site cleanup and waste management requirements.",
+   "original_title": "Decommissioning road map for Fukushima nuclear power plant to be revised",
+   "original_language": "en",
+   "source": "The Japan Times",
+   "published": "2026-12-23T04:10:00+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Civilian facility decommissioning policy update."
+  },
+  {
+   "id": "radnuc-background-b5cf7866bb35dabb",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wN1hyTVVaQkNUN0tjODJyZG9ybWpTeFBkcnJ6anlmRkVGNGFpSE5HZFp0SG9Hc0hsSjkzS2ZzdmVuNVJnVUliVWhpZEdOclFacXBmbmh6M2pGYXlIeGZKQy1nbnpYRDZENURKQmRTYlJ2LTJPMkFFTHRn?oc=5",
+   "title": "Chinese company maintains nuclear fusion plasma for 5.5 hours and announces world record",
+   "summary": "A Chinese company reported a new world record after successfully sustaining nuclear fusion plasma for five and a half hours. This achievement represents a notable advancement in fusion energy technology research.",
+   "original_title": "Empresa chinesa mantém plasma de fusão nuclear por 5 horas e meia e anuncia recorde mundial",
+   "original_language": "pt",
+   "source": "Engenharia é",
+   "published": "2026-12-23T03:30:54+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details a specific technological advancement in the nuclear fusion sector, which falls under the science_and_technology category."
+  },
+  {
+   "id": "radnuc-background-71786780109223cb",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RRWMtaG9sX0o1YXpJcF9fSmpPV3c1ZTZ5d1JnZG5qZ2plWldnMjFBOU8xTjAxMFBscjBIVzQyV19XcWF0Z1VrYzhTM3RjS3dDMF9ha2tIU2x4TmdsSUxsNlY4TzRxXzBnN0hVNXhXb0VDaEE1TUE?oc=5",
+   "title": "UK Dismantles First Nuclear Submarine at Rosyth",
+   "summary": "The UK has successfully completed the dismantling of its first nuclear-powered submarine at the Rosyth shipyard. This is part of a programme to address the long-term management of decommissioned nuclear submarine components.",
+   "original_title": "UK Dismantles First Nuclear Submarine at Rosyth",
+   "original_language": "en",
+   "source": "Demokratis.co.id",
+   "published": "2026-12-23T02:20:36+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to nuclear facility decommissioning and industry supply chain lifecycle."
+  },
+  {
+   "id": "radnuc-background-c040763557c830ed",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KOWVQdlJ0MHhnT2xqWUNuQm8wNzRQTnVvRTd1OHFtaGQ5VE1XbUIyWG1QM2J3bkFuZmM2Z3NydHVhVzVMRnZxb19BdmNPRUdNOW1HTUY3YUJVRW5LOU0zRmd0amI5MHQ2QmtERzl3?oc=5",
+   "title": "Royal Navy Dismantles First Nuclear Submarine at Rosyth",
+   "summary": "The Royal Navy has finalized the dismantling of a decommissioned nuclear submarine at the Rosyth facility. The project marks a milestone in handling nuclear-powered naval infrastructure.",
+   "original_title": "Royal Navy Dismantles First Nuclear Submarine at Rosyth",
+   "original_language": "en",
+   "source": "Peradaban.id",
+   "published": "2026-12-23T02:18:05+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to nuclear facility decommissioning and industry lifecycle."
+  },
+  {
+   "id": "radnuc-background-004c1f6d9bc3d5b2",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ2ItREx5X2JZNl9zZ2F2T3JBYXZhSXdMeFp2cjRjOV9pZWtsUlZGTEx1VE53Zm81Q1k2ZHh4WXZuV3QwdThveE1kbElTNXlaNUFCV3gzUFgtdVc2MVNrWHlqbGNyV1l5OV9mQjVVMW9MUVl5dDFPNndFZ3g3V0lDYW8teWwwdU9yR2pjS09DUkVCbWpIQjJLcTRsOUJRa3F1VUh6RWIzZEVMN0hZS1BBeQ?oc=5",
+   "title": "Senate approves permitting bill with nuclear energy amendments—what’s next?",
+   "summary": "The US Senate has passed a permitting bill containing specific amendments aimed at streamlining nuclear energy industry regulations. These legislative changes are intended to impact future facility licensing and development processes.",
+   "original_title": "Senate approves permitting bill with nuclear energy amendments—what’s next? -- ANS / Nuclear Newswire",
+   "original_language": "en",
+   "source": "American Nuclear Society -- ANS",
+   "published": "2026-12-23T02:09:31+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear regulation and licensing policy."
+  },
+  {
+   "id": "radnuc-background-d28a1e8cb9c8ad56",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZG9yZEotMjZsc00xY1FSODlzYnBIWnpCakJuVE5vSTFtWUJPUXBqamNHcjJwT2NGNll2NC1ZQnZfNFdVaDg3T0NieWItcmJEa0VidG5DV0prZDAzOTZsU3hEaFVzYTVwZHpHQ2Q4TTl2eFNTVW1YR2hHWGI4azVfX215VC02UWd2QUdlUk5zeTJtSVQtM1lQeGpmQzg?oc=5",
+   "title": "At Akkuyu, Rosatom completes concreting of the internal containment for reactor 3",
+   "summary": "Rosatom has finished the concreting process for the internal containment structure of unit 3 at the Akkuyu nuclear power plant. This construction milestone marks ongoing progress in the facility's development.",
+   "original_title": "Em Akkuyu, Rosatom conclui concretagem da contenção interna do reator 3",
+   "original_language": "pt",
+   "source": "energynews.pro",
+   "published": "2026-12-23T01:35:11+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update describes a construction milestone at a civilian nuclear power facility, aligning with industry_supply_chain topics."
+  },
+  {
+   "id": "radnuc-background-db1f88fafbdb62be",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWjFBOTQtOVVUN0hFbmtLRlpQTG1LZ21wTDBVSjhrQ2FqQXdUcGVxa1dxVVQ1TFBFM29JYXg4VV9NX2Q1eUhrUDYzYUxsb3c3T3JNb01QdW9fOHNyTXFLb3MtSFp3MXcwV2RqRHBkNFdpeEFacUh4RUxaNGxJOURDUEdMTkRUVHdqRmc?oc=5",
+   "title": "Electrons synchronize with nuclear spin to pave the way for reducing qubit noise.",
+   "summary": "Researchers have demonstrated a method to reduce qubit noise by synchronizing electrons with nuclear spin. This advancement contributes to the development of quantum computing technologies.",
+   "original_title": "Elektronlar nükleer spin ile senkronize olarak kübit gürültüsünü azaltmanın yolunu açıyor.",
+   "original_language": "tr",
+   "source": "Vietnam.vn",
+   "published": "2026-12-23T01:27:48+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This represents a dated scientific/technological advancement in the field of nuclear physics applications."
+  },
+  {
+   "id": "radnuc-background-d6a18c0ec6e7486a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3YwVlppa3A2RWs0X2NKTjY4aS1pYmlvd0ZCMUhVMnhoR19MbHZmZlhRVjZsV1hBYkRWZnpsM2wxSVZ2RmVKaTJrYld3SUxVUUloWUZYZ0ROTjJQUU9NcnN4Q2NiWGRlRHJUbUx4ZllrWlp4LUN6Z3RRcWZWanZtZnJQUXp4MjEzQWR0SDBadw?oc=5",
+   "title": "Improving institutions and strengthening nuclear energy management capacity.",
+   "summary": "Efforts are underway to enhance the institutional framework and management capacity for nuclear energy. This initiative aims to improve regulatory oversight and industry governance.",
+   "original_title": "Kurumların iyileştirilmesi ve nükleer enerji yönetim kapasitesinin güçlendirilmesi.",
+   "original_language": "tr",
+   "source": "Vietnam.vn",
+   "published": "2026-12-23T01:22:13+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This discusses administrative and regulatory developments in nuclear energy governance."
+  },
+  {
+   "id": "radnuc-background-1858c65b99a61d02",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbXlJdlRiWmdHbHdDUUh3Q1RzMG11QTJmckFJWjMzRUNrT2k5dWY0ZUhCM0RvM3ZyaW9jc29iSzE5dno2anhIYUVIUklJUndEeEotV0RpMmVrMEhCbFp5TWJkS09Wd0lJcXM1bkZacnRKUmtOY0M3UEcwUWFDZ2h5aWZjdGxVUQ?oc=5",
+   "title": "UK recycles nuclear submarine for first time",
+   "summary": "The UK government has reported the first successful recycling effort of a nuclear-powered submarine. This marks a new phase in the environmental management and disposal of nuclear material from retired vessels.",
+   "original_title": "UK recycles nuclear submarine for first time",
+   "original_language": "en",
+   "source": "GOV.UK",
+   "published": "2026-12-23T00:03:38+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to nuclear facility decommissioning and industry supply chain lifecycle."
+  },
+  {
+   "id": "radnuc-background-36e209af7192756c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3lXOVozTEx5bkN1QkpFemI5NkNlZWVpTUxBMnZoNnBtbl9HbTBRM2ZPRzJYYTVXQk1GWXF5WWU1UkJHVFZLcElBaGJSczMzUVZTX2pNcXlnMURUM2FMaEk5WklCRVpiRXFLSlZadjBUTG51QTZ5UnBzdEQzeWNJalV0NEt3djZ4VWViSjhndkJCdDBqX2JYNGlCOTlJd2V1N1dZ?oc=5",
+   "title": "A big step for infinite energy: A new record has been broken in nuclear fusion",
+   "summary": "A new record in nuclear fusion performance has been reported, marking a technological milestone. Such developments are central to advancements in the pursuit of fusion-based energy.",
+   "original_title": "Sonsuz enerjiye büyük adım: Nükleer füzyonda yeni rekor kırıldı",
+   "original_language": "tr",
+   "source": "Magazin Life",
+   "published": "2026-12-22T21:42:09+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a report on a technical milestone in nuclear fusion energy research."
+  },
+  {
+   "id": "radnuc-background-57e5925a550211bb",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11Wjh0ZlgwN3N1T1l3SWg5ZGtyYlV6Y0Q1RkN1QjJ1LS13YWE3c2pVV2x3V0ZKTnFuZEEybm1hZExfeTR2cXFwTV9iaVBmRi1TUG5LeVdwMjBaZHB0bmlRVVZFN2g4eXRPQmpKVGI3NFVMUEhnQndz?oc=5",
+   "title": "US company Valar Atomics receives Department of Energy approval to operate a nuclear reactor independently to power NVIDIA systems",
+   "summary": "Valar Atomics has received authorization from the U.S. Department of Energy to operate a nuclear reactor for independent power generation intended for NVIDIA computing systems. The development marks a significant regulatory milestone for private industrial nuclear power integration.",
+   "original_title": "شركة Valar Atomics الأمريكية تحصل على موافقة وزارة الطاقة لتشغيل مفاعل نووي بشكل مستقل لتوليد الطاقة لنظام NVIDIA",
+   "original_language": "ar",
+   "source": "TechRitual",
+   "published": "2026-12-22T17:31:33+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Included: Reports a concrete regulatory approval for a commercial nuclear facility development."
+  },
+  {
+   "id": "radnuc-background-a26840b6460c006d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONU8yS18ya0VkV1hrY19WR3hKbFhuOUR4X2lVSUs3TEZVRjlwQVpHMlJZU0hYLXR6bDlvWnZyS2xGY2h1enFxRWZpZTZMeWp3SzU2ZDFjM1EtX1FfYUFJQWpfYUNsYTZUcFNlWk9KV0ZQSnVuX2VseVFjd2RvZDV1WTE4akdUeDd4R3BvOVNKR1RKRzhw?oc=5",
+   "title": "Japan's plan to develop physical AI for the decommissioning of Fukushima",
+   "summary": "Japan is planning to develop advanced physical AI technologies to assist in the decommissioning process of the Fukushima Daiichi nuclear power plant. The initiative aims to improve safety and operational capabilities during the cleanup efforts.",
+   "original_title": "फुकुशिमा के निष्क्रियकरण के लिए भौतिक एआई विकसित करने की जापान की योजना",
+   "original_language": "hi",
+   "source": "Unite.AI",
+   "published": "2026-12-22T17:13:05+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Reports on the application of AI technologies in the nuclear industry, specifically for decommissioning."
+  },
+  {
+   "id": "radnuc-background-ad837b9354297f36",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOXRhV3J1YS1GTWFpRjlHSGFFOW1PaEhnOGt6WUlIUGZOczhJT25tdVJhckFvZF9nOWs1MzQzQTlVa3QtMGExenRZbUx0N2g0STRMdDRjN3MxYklLVVFiUVNTZm9KaXl1RUU5TVJZWWVDVHQyVGRYbFM3Z0lmanh0eTE3SzFDSnBrWExjUTJnNHF4QkI1dU9pR2VRN1hySTN4NkYtUVYyVG0wa00?oc=5",
+   "title": "Japan to revise Fukushima nuclear plant decommissioning plan",
+   "summary": "The Japanese government is set to revise the official decommissioning plan for the Fukushima Daiichi nuclear power plant. The update aims to address ongoing challenges associated with the long-term site cleanup process.",
+   "original_title": "Japan to revise Fukushima nuclear plant decommissioning plan — OilPrice",
+   "original_language": "en",
+   "source": "UA.NEWS",
+   "published": "2026-12-22T15:06:37+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details a regulatory change to the decommissioning process of a civilian nuclear facility, which fits the regulation_and_licensing criteria."
+  },
+  {
+   "id": "radnuc-background-ee17604bdf4e228a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84YzJ5Z0tVS0hXajFLUi15S0JuOEVsbktNTjRPOXMyb3p1eGRuX1ZQcUxmTUdxaEg5Unh1U2plRmZ2Tnk5bGZYYng3UUQtZHJwQk13UDlIWjEyelB3bkxXc0ppTF9MVnF2Sm5ORVVWUFhaTllYcm1Eb0JB?oc=5",
+   "title": "Japanese government plans to introduce embodied AI for decommissioning work at Fukushima Daiichi Nuclear Power Station, with policy and project schedule revisions to be finalized by next summer",
+   "summary": "The Japanese government is planning to incorporate embodied AI technologies into the decommissioning process at the Fukushima Daiichi nuclear facility. Detailed policy frameworks and updates to the official decommissioning schedule are expected to be completed by summer 2027.",
+   "original_title": "日本政府擬將實體AI導入福島第一核電廠廢爐作業，明年夏季前敲定政策配套與工程表修訂",
+   "original_language": "zh-Hant",
+   "source": "BigGo 財經",
+   "published": "2026-12-22T14:35:00+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "industry_ai_applications"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details the application of AI technology in a civilian nuclear decommissioning project."
+  },
   {
    "id": "radnuc-background-91d38890abc72e46",
    "kind": "radnuc_background",
@@ -66,6 +997,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: The article describes an academic symposium on CBRN safety and defense, which fits the safety_security_meetings topic."
+  },
+  {
+   "id": "radnuc-background-d4890ee1774d60a0",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT1dGNEMwLVdURXlxX3ZoWElqR3Znd1hIR2czQjctRlFpU3Y4Q3hCREJSY0xtWDFqcDBWeE9YekU4aXMzWVAwbF9NQVJZY0JFZDRCY2lRUXdiNEV3QkRDcDVCM3h1TU1YUnd3TVJXQS1WYnF1cFRHR0xvN0xfZDBMOTktVi1TcHBxblNrWHFXRXZUMERuT1VlZHFwa1JkeE1XYzlzU0tISk4?oc=5",
+   "title": "Improving the capabilities of dedicated supervisory and audit bodies in the field of radiation and nuclear safety.",
+   "summary": "Efforts are underway to enhance the oversight and auditing capabilities of regulatory bodies concerning radiation and nuclear safety. This initiative aims to strengthen the regulatory framework for nuclear facilities.",
+   "original_title": "שיפור יכולתן של גופי פיקוח וביקורת ייעודיים בתחום הקרינה והבטיחות הגרעינית.",
+   "original_language": "he",
+   "source": "Vietnam.vn",
+   "published": "2026-12-22T12:55:43+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to the development and strengthening of nuclear regulatory and oversight processes."
   },
   {
    "id": "radnuc-background-2bee3417a35035e9",
@@ -131,6 +1093,68 @@
    "ai_relevance_reason": "RadNuc background only: The report discusses a meeting concerning CBRN safety and defense policy."
   },
   {
+   "id": "radnuc-background-76886ad1f774b405",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWENmVDg5WWJFODk5eUJTaUdESG12bXVrX0w3eFV3Y3VhSVZBM3RENFlOUHhUajRZaXFqVHJCTU1ZclN2RHNMb21DLWVUSERBMi1HbVB0a2ZOdENkSUEwNVZ0b3hoLUhfd3E3akNCazVBVkZZM3dEdHU4dzZBTi15bmlWS00yUDZ6clNyYmEtQXZhRjg?oc=5",
+   "title": "Cameco – Trading Activity and Integrated Nuclear Fuel Supply",
+   "summary": "Cameco continues its operations within the integrated nuclear fuel supply chain, focusing on trading activity. The report confirms ongoing industry lifecycle activities in fuel supply.",
+   "original_title": "Cameco – Trading Activity and Integrated Nuclear Fuel Supply",
+   "original_language": "en",
+   "source": "kalkine.ca",
+   "published": "2026-12-22T12:10:00+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Included: Relates to the industrial nuclear fuel supply chain."
+  },
+  {
+   "id": "radnuc-background-9e56b1ffe40670d1",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYnpuc3BHSE45UUFkNlNKRzFTUFpiQ1l4SkR0Rko5MXQ2NGl4YlZVZkdyaTNPakJDTk1qX1JEaU1RaFlzMkNKT0EtRFdCN2E3Z0NVUzRqTWVpUEZ5Z3dsTTlyTXhUMTdZVHdPb1VtWGx5MjNfdG9qYmZ2aU42TV95eGVEclRnYlBnRUtCM3BNVWdZWThoS3Br?oc=5",
+   "title": "Russia and the IAEA are consulting on the safety of the Zaporizhzhia Nuclear Power Plant.",
+   "summary": "Representatives from Russia and the IAEA are holding consultations focused on the safety and security of the Zaporizhzhia Nuclear Power Plant. These discussions are part of ongoing efforts to address the facility's operational safety.",
+   "original_title": "रूस और आईएईए ज़ापोरिज़िया परमाणु ऊर्जा संयंत्र की सुरक्षा पर परामर्श कर रहे हैं।",
+   "original_language": "hi",
+   "source": "Vietnam.vn",
+   "published": "2026-12-22T11:50:34+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Consultations between state authorities and the IAEA concerning the safety of a civilian nuclear facility."
+  },
+  {
    "id": "radnuc-background-7039abc35b36994f",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -160,6 +1184,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Industry development and supply chain opportunities."
+  },
+  {
+   "id": "radnuc-background-c41347a048fa3070",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOQ1NXOTNtWFRjQU1GQllXWVpHTUppZGRYRE5xQm0wNEFqOWc5OUxTcnVQXzkxbTVBUnlkS09pVnFKd1praGRJa3hvVXcxdVI0SG1RVDhVb29QbWpFZTZhTHVITG1BVElPRmxtelZ4OTZnemFJSGtybXZYUnZ2U2xqTFdGODNRYlhoQ1BpYWNHeXI0b0lXemkxU0RtRlFtSVJiZkplU3VFUlNxdl9fYUhBSEY2M0dNNm1lRnBmdDYwVmFLSEd1VDlnRTdheHh4YWVxX1hEbTN5YWl3ZVVVeWpiQ1RCOXphUFBmTFhRZ2lXRmNlMUpYNVlWUlBIRFdkZ0x6dld6X0VzSGt2dDdfT2J4RlUyUDVEM05kYkNDWFpGcDVUOXVRNUJ6N0ZXd1JncWN1T1h0TmR1NkVvUFlWUWM4Skd1ZzNKZE1JVmpCbU51c2U0Q1p2MTFsY1pvMUVuajBUd05LS3VWY2dQYnZ5MU9xNGVqWnhUMXVPeGoxYTNjaEhvbmhLNi1TTmhMUHFidWltS3JCRXpiRUlfUQ?oc=5",
+   "title": "Russia's Rosatom tests a self-propelled robot dog for radiation monitoring at radioactive waste sites",
+   "summary": "Rosatom is conducting field tests of a robotic, self-propelled dog designed to perform radiation monitoring tasks at radioactive waste disposal sites. This initiative aims to improve safety and automation during site maintenance and inspection.",
+   "original_title": "‏مؤسسة روساتوم الروسية تختبر روبوت كلب ذاتي الحركة لمراقبة الاشعاع في مواقع النفايات المشعة | إضآءات",
+   "original_language": "ar",
+   "source": "ida2at.org",
+   "published": "2026-12-22T10:48:40+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Included: Reports on a technological advancement for industrial safety and facility inspection."
   },
   {
    "id": "radnuc-background-c5198ee170ed1837",
@@ -1588,6 +2643,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Matches background topic for technological advances in nuclear waste management."
+  },
+  {
+   "id": "radnuc-background-a42f7e41c164b463",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR09DMUlQRmNnNzVlX2RfeG9VUC1EWGNrcnBHbG81WThwRGNzUkRWZWQwaTRzSnZydTRGektiYnFCeEpLeEhRZjEwdC1fMWpZZF9kM0tjR0xWZ2hZU1owVExlVGxyMmNFcnNaQWswUXIwblNzN2s0dm50U21vY19wME80dVo4X01GYmtYZlphdVlONlNlMFg0bTJqRmYyallU?oc=5",
+   "title": "Amazon supports Vistra's proposed 960 MW nuclear project in Beaver Valley",
+   "summary": "Amazon has announced support for Vistra's planned nuclear power project at Beaver Valley. The project involves a proposed 960 MW capacity addition to the site.",
+   "original_title": "Amazon Dukung Proyek Nuklir 960 MW Usulan Vistra di Beaver Valley",
+   "original_language": "id",
+   "source": "Securities.io",
+   "published": "2026-12-21T10:21:07+00:00",
+   "collected_at": "2026-12-23T09:28:34.580943+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Development in nuclear facility project planning and supply chain infrastructure."
   },
   {
    "id": "radnuc-background-d17113a8adc28edb",
@@ -4355,38 +5441,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Administrative development within the national nuclear regulator falls under regulation and licensing background."
-  },
-  {
-   "id": "radnuc-background-2ac5d60c66113f69",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OSGR3RTYwQm1fTVhadVg2OFRGbGZ2anktalBmM3pFcWN0bl9qd01uUFBnLW5wVF92YjktZFJWLTdHd2cwLXN2cThCZkVEOUpnazd2MUVCQVFUUmVUUU9DU3lTTktTOUlmWU55NG1zWW52QkYtMGFv?oc=5",
-   "title": "Valar Atomics receives US Department of Energy approval to independently operate nuclear reactors to power NVIDIA systems",
-   "summary": "The US Department of Energy has approved Valar Atomics to operate independent nuclear reactors to provide power for NVIDIA systems. This development marks a new regulatory approval for private nuclear energy applications in high-compute industrial settings.",
-   "original_title": "Valar Atomics 獲得美國能源部批准 獨立運行核反應堆為 NVIDIA 系統供電",
-   "original_language": "zh-Hant",
-   "source": "TechRitual",
-   "published": "2026-12-19T10:18:51+00:00",
-   "collected_at": "2026-12-20T09:28:44.199910+00:00",
-   "background_topics": [
-    "regulation_and_licensing",
-    "industry_supply_chain"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: Reports on a new regulatory approval for civilian nuclear facility operation."
   },
   {
    "id": "radnuc-background-d6c3c7a56c35285c",
@@ -50411,37 +51465,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Covers regulatory and policy developments related to the civilian nuclear industry."
-  },
-  {
-   "id": "radnuc-background-004c1f6d9bc3d5b2",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ2ItREx5X2JZNl9zZ2F2T3JBYXZhSXdMeFp2cjRjOV9pZWtsUlZGTEx1VE53Zm81Q1k2ZHh4WXZuV3QwdThveE1kbElTNXlaNUFCV3gzUFgtdVc2MVNrWHlqbGNyV1l5OV9mQjVVMW9MUVl5dDFPNndFZ3g3V0lDYW8teWwwdU9yR2pjS09DUkVCbWpIQjJLcTRsOUJRa3F1VUh6RWIzZEVMN0hZS1BBeQ?oc=5",
-   "title": "Senate approves permitting bill with nuclear energy amendments—what’s next?",
-   "summary": "The U.S. Senate has approved a permitting reform bill that includes specific legislative amendments related to nuclear energy development. The move marks a procedural step toward streamlining regulatory processes for the nuclear sector.",
-   "original_title": "Senate approves permitting bill with nuclear energy amendments—what’s next?",
-   "original_language": "en",
-   "source": "American Nuclear Society",
-   "published": "2026-11-24T18:39:53+00:00",
-   "collected_at": "2026-11-26T09:28:23.547836+00:00",
-   "background_topics": [
-    "regulation_and_licensing"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This report describes legislative changes to nuclear regulatory and permitting policy."
   },
   {
    "id": "radnuc-background-12406bf75ba7abce",
