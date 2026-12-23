@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "794fd5f9b4b9811bc4d037585c42990a67463041a043983520a9e85c49ce7947",
+  "events_sha256": "c31e2c582323d0edb0f6711ad7653e8d803603911b0f3efb3222d5125669aecb",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 3161,
-      "bytes": 19550739,
-      "sha256": "d03bafc2c8f5e23866cd0734a919c362229d36753421a105d9f7ba2647c85309"
+      "events": 3207,
+      "bytes": 19829129,
+      "sha256": "fdf7f86ade9ffa8de5e473fb39aff7f55657c12ecbb3cd311800db8a11707a41"
     },
     "2026-11": {
       "events": 4156,
@@ -61,9 +61,9 @@
       "sha256": "6ce08bb2f17330faa10fb1b5327dde503b1961185905f480287dda6204eb4455"
     },
     "2026-08": {
-      "events": 127,
-      "bytes": 683240,
-      "sha256": "5189064a7925f31ab59d461afb804bee6afd5dc4f60ec137876d65a300bcc58c"
+      "events": 119,
+      "bytes": 654797,
+      "sha256": "d7a63a9374745ff8655c416287c8b0e9b9e388b42a83c4ff4e9f288afe75f24f"
     }
   },
   "metadata": {
@@ -220,39 +220,39 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-23T05:18:55.483969+00:00",
-      "last_attempt_at": "2026-12-23T05:18:55.483969+00:00",
-      "published_at": "2026-12-23T05:55:32.058165+00:00",
+      "run_started_at": "2026-12-23T11:19:12.379728+00:00",
+      "last_attempt_at": "2026-12-23T11:19:12.379728+00:00",
+      "published_at": "2026-12-23T11:55:32.409289+00:00",
       "recent": {
-        "candidates": 3962,
-        "reviewed": 3962,
-        "cached": 2916,
-        "new_reviews": 1046,
+        "candidates": 3848,
+        "reviewed": 3848,
+        "cached": 3182,
+        "new_reviews": 666,
         "official_auto_accepted": 0,
-        "retained": 208,
-        "rejected": 3754,
+        "retained": 171,
+        "rejected": 3677,
         "pending": 0,
         "status": "complete",
-        "calls": 32,
-        "primary_calls": 27,
-        "overflow_calls": 5,
+        "calls": 29,
+        "primary_calls": 17,
+        "overflow_calls": 12,
         "reasons": [],
-        "window_start": "2026-12-20T05:18:55.483969+00:00",
-        "window_end": "2026-12-23T05:18:55.483969+00:00"
+        "window_start": "2026-12-20T11:19:12.379728+00:00",
+        "window_end": "2026-12-23T11:19:12.379728+00:00"
       },
       "backlog": {
-        "candidates": 678,
-        "reviewed": 678,
-        "cached": 653,
-        "new_reviews": 25,
+        "candidates": 646,
+        "reviewed": 646,
+        "cached": 634,
+        "new_reviews": 12,
         "official_auto_accepted": 0,
-        "retained": 2,
-        "rejected": 676,
+        "retained": 0,
+        "rejected": 646,
         "pending": 0,
         "status": "complete",
-        "calls": 1,
+        "calls": 2,
         "primary_calls": 1,
-        "overflow_calls": 0,
+        "overflow_calls": 1,
         "reasons": []
       },
       "maintenance": {
@@ -273,23 +273,25 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1220,
-          "empty_feeds": 496,
-          "throttled": 15,
+          "successful": 1219,
+          "empty_feeds": 495,
+          "throttled": 22,
+          "failed": 1,
           "deduplicated_urls": 288
         },
         "gdelt": {},
-        "errors": 0,
-        "status": "complete"
+        "errors": 1,
+        "status": "partial"
       },
       "reasons": [
+        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7718,
-        "retired": 476,
-        "cancelled_history": 448,
+        "expired": 7655,
+        "retired": 468,
+        "cancelled_history": 446,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -302,65 +304,65 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 28,
-          "used_today": 83
+          "used_this_run": 18,
+          "used_today": 18
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 5,
-          "used_today": 36
+          "used_this_run": 13,
+          "used_today": 13
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 1,
+        "historical_calls_used": 2,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 11918,
-        "unlocated": 654,
-        "completed_unlocated": 654,
+        "located": 11955,
+        "unlocated": 655,
+        "completed_unlocated": 655,
         "outcome": "success",
-        "processed_this_run": 70,
-        "review_required": 450
+        "processed_this_run": 46,
+        "review_required": 452
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-22T15:28:52.897016+00:00",
+          "last_attempt_at": "2026-12-23T09:28:34.580943+00:00",
           "status": "partial",
-          "reviewed": 88,
-          "pending": 497,
-          "candidates": 585,
-          "recent_pending": 35,
-          "backlog_pending": 462,
+          "reviewed": 139,
+          "pending": 493,
+          "candidates": 632,
+          "recent_pending": 21,
+          "backlog_pending": 472,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 31,
-            "searched_queries": 31,
+            "attempted_queries": 38,
+            "searched_queries": 38,
             "failed_queries": 0,
-            "pending_queries": 19,
+            "pending_queries": 12,
             "complete": false,
-            "stop_code": "http_503"
+            "stop_code": "queue_capacity_reached"
           },
-          "stop_code": "http_503"
+          "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-23T05:57:12.818824+00:00",
+      "finalized_at": "2026-12-23T11:56:52.514865+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 5
+        "gemini-3.5-flash-lite:503": 13
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 131,
-        "events_published_median_14d": 146.5,
-        "new_reviews": 1046,
+        "events_published_last_24h": 123,
+        "events_published_median_14d": 148.0,
+        "new_reviews": 666,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -376,27 +378,11 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 23 Dec, 06:55 Paris: Counter-terrorism operations during the past 24 hours featured significant developments globally, including an Al-Qaeda-claimed airport attack resulting in 35 deaths in Niger, a deadly armed assault causing 11 fatalities in Pakistan's Balochistan province, and a military bombing in Guainia, Colombia, that killed five members of the Segunda Marquetalia.",
+      "overview": "As of 23 Dec, 12:55 Paris: Recent intelligence highlights critical counter-terrorism developments globally, including a deadly military bombing in Guainía, Colombia, that killed five Segunda Marquetalia members. Additionally, security forces thwarted a major terrorist plot in France involving two teenagers targeting political headquarters with ricin, and neutralized a significant explosive plot in Nariño, Colombia.",
       "developments": [
         {
-          "event_id": "c7a1ae497ef68119",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Niger: 35 killed in airport attack claimed by Al-Qaeda",
-          "detail": "Al-Qaeda claimed responsibility for an attack on an airport in Niger that resulted in 35 deaths.",
-          "location": "Niger"
-        },
-        {
-          "event_id": "9d6f07e1b0e1019f",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "11 people killed and others injured in an attack in Balochistan province, Pakistan",
-          "detail": "An armed attack in Pakistan's Balochistan province has resulted in at least 11 deaths.",
-          "location": "Pakistan, Balochistan"
-        },
-        {
           "event_id": "b7f930970331df11",
-          "severity": "HIGH",
+          "severity": "CRITICAL",
           "category": "Counter Terrorism Action",
           "headline": "Guainia bombing leaves five Segunda Marquetalia members dead including alias Mario",
           "detail": "Five members of the Segunda Marquetalia were killed in a military bombing in Guainia, including commander alias Mario.",
@@ -404,35 +390,51 @@
         },
         {
           "event_id": "78c8613d1781d3fc",
-          "severity": "HIGH",
-          "category": "Counter Terrorism Action",
+          "severity": "CRITICAL",
+          "category": "Biological Terrorism",
           "headline": "French police thwart terrorist plot by two teenagers",
           "detail": "French police have arrested and jailed two teenagers who were plotting a ricin attack against the headquarters of La France Insoumise.",
           "location": "France"
         },
         {
+          "event_id": "afdcb05f66b28a6d",
+          "severity": "CRITICAL",
+          "category": "Counter Terrorism Action",
+          "headline": "Terrorist Action Neutralized with Nearly 200 Kilograms of Explosives in Nariño",
+          "detail": "The Colombian National Army neutralizes a terrorist plot involving nearly 200 kilograms of explosives in Nariño.",
+          "location": "Colombia, Nariño"
+        },
+        {
           "event_id": "fc955679aa971fa0",
-          "severity": "HIGH",
+          "severity": "CRITICAL",
           "category": "Attacks",
           "headline": "Two killed in Tehran explosion, and Iranian media describe the incident as an assassination operation",
           "detail": "Two people were killed in an explosion in Tehran, with Iranian media describing the incident as a targeted assassination.",
           "location": "Iran, Tehran"
         },
         {
-          "event_id": "bb770610c88f7649",
+          "event_id": "78f7407ada58fdd4",
           "severity": "HIGH",
-          "category": "Counter Terrorism Action",
-          "headline": "Attack on defense company in southern Baden thwarted with two suspects arrested",
-          "detail": "Authorities in Baden-Württemberg thwarted a planned attack on a defense company and arrested two suspects.",
-          "location": "Germany, Baden-Württemberg"
+          "category": "Arrests",
+          "headline": "Terrorist attack preparation thwarted in Dnipro, suspect is a Russian agent",
+          "detail": "Law enforcement in Dnipro disrupted the preparation of a terrorist attack and detained a suspect acting as an agent for Russia.",
+          "location": "Ukraine, Dnipro"
+        },
+        {
+          "event_id": "8da5a7108a9401a3",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Suicide attack at police academy in Somalia kills 10",
+          "detail": "A suicide bombing targeting a police academy in Somalia resulted in the deaths of ten individuals.",
+          "location": "Somalia"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-23T05:55:26.020522+00:00",
+      "generated_at": "2026-12-23T11:55:25.833013+00:00",
       "candidate_events": 80,
-      "top_hash": "58a85a8510831b28f4da9e3a1e59aa4153921b9b035920cb1a71a6535e1ca0b1",
+      "top_hash": "f1af37fd98d573cede4d8453d27be9ba0494c4d202473509944fbda1f4e20f15",
       "top_event_count": 10,
       "reused": false
     },
@@ -710,10 +712,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 94,
+      "corroboration_hold_same_minute_burst": 105,
       "corroboration_hold_listed_outlet": 5,
-      "already_reviewed_articles": 2471,
-      "duplicate_input_articles": 9527
+      "already_reviewed_articles": 2584,
+      "duplicate_input_articles": 9438
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -795,8 +797,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-23T05:55:32.058165+00:00",
-    "number_of_events": 12572,
+    "last_updated": "2026-12-23T11:55:32.409289+00:00",
+    "number_of_events": 12610,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -809,23 +811,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 19,
       "ai_for_every_event": true,
-      "cached_events": 12502,
-      "ai_processed_this_run": 70,
-      "ai_pending_at_start": 70,
-      "city": 4600,
-      "region": 3911,
-      "country_capital": 3407,
-      "unlocated": 654,
-      "mapped_total": 11918,
-      "high_confidence": 10814,
-      "medium_confidence": 1196,
-      "low_confidence": 562,
+      "cached_events": 12564,
+      "ai_processed_this_run": 46,
+      "ai_pending_at_start": 46,
+      "city": 4618,
+      "region": 3920,
+      "country_capital": 3417,
+      "unlocated": 655,
+      "mapped_total": 11955,
+      "high_confidence": 10849,
+      "medium_confidence": 1198,
+      "low_confidence": 563,
       "methods": {
-        "ai_country_capital": 3406,
-        "ai_city_geonames": 4472,
-        "ai_region_coordinates": 3908,
-        "ai_unlocated": 202,
-        "unresolved_city_no_capital_fallback": 415,
+        "ai_country_capital": 3416,
+        "ai_city_geonames": 4490,
+        "ai_region_coordinates": 3917,
+        "unresolved_city_no_capital_fallback": 417,
+        "ai_unlocated": 201,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 97,
         "reviewed_unsupported_point_withdrawn": 17,

@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-23T05:54:45.854045+00:00",
+  "removed_at": "2026-12-23T11:54:57.591919+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -21260,6 +21260,241 @@
       "ai_relevance_score": 75,
       "ai_relevance_reason": "The National Investigation Agency conducted concrete counter-terrorism raids across multiple locations in a cyber terrorism case.",
       "related_articles": []
+    },
+    {
+      "id": "4183bdb64974534c",
+      "incident_id": "inc-2d7a2bb36406540d",
+      "url": "https://saharareporters.com/2026/08/25/nigerias-nfiu-uncovers-terror-financing-network-using-dead-persons-identities",
+      "title": "Nigeria NFIU Uncovers Terror Financing Network Using Deceased Identities",
+      "summary": "The Nigerian Financial Intelligence Unit has uncovered a terrorist financing network exploiting the identities of deceased individuals.",
+      "original_title": "Nigeria NFIU Uncovers Terror Financing Network Using Dead Person Identities",
+      "original_language": "en",
+      "source": "saharareporters.com",
+      "published": "2026-08-25T07:00:00+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "FINANCING",
+      "country": "Nigeria",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete counter-terrorism financial investigation uncovering a terrorist financing network.",
+      "related_articles": [
+        {
+          "title": "NFIU identifies new methods of terrorist financing in Nigeria",
+          "original_title": "NFIU uncovers how terrorist financiers use women's bank accounts, crowdfunding in operations",
+          "original_language": "en",
+          "summary": "The Nigerian Financial Intelligence Unit (NFIU) has disclosed findings on how terrorist financiers are utilizing women's bank accounts and crowdfunding platforms to facilitate operations.",
+          "published": "2026-08-25T07:00:00+00:00",
+          "source": "Premium Times Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNnNyc29LT2hHRG04bXlzbmVOYW4zUVJ1Z3lQQWRIY2JtQlJ6R3VTN0FZclR6SUlBanRyS3RvZmlKUnNOMG5KWVoxV1FkbkdFSzBlYS0tZW5NQXBLdnlDaTZOeE1Ba2dhdHdDdEI3cURxamFRQ185SjZfVFRqYmptQlBKcEYyRUZuS1BGRW5TeVBjak8wQjRoa3lVdUhKZTE1VmNhbWE2WWpTREF3Zm84Ujg4cE9LVGNFRTFXX3RVX29ROVVfbEsxN3o2T2pjQUtJUmEzUml5bnhwU3BTUnNWWnFHSWJERS1LRVNESg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "77800331d5253f13",
+      "incident_id": "inc-1930bec8988f4477",
+      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPTHZreFUzbTVyNGFmRHRBbXAxbm5PZkktYkVOZ2tHNDk5VUtycE43NmZQRmtaV0VKSmpocnFhbkRLWE8xdUJwVWFiZGVpTTdCQzFaeldxbFQtdXFsV0hYWVI5VDZLdGlOTWRrQ2pxZEw3SU9Hbkkzc1lJa3BuNE56LXRZYXdkNlAwTEVpR2lVUk50X3RTRHFselR4ckZsWUdacjF1ekFnendlOTNEdnp5YTVxSXIwdk1aZUJkVnZPd1A2T05LN2J6Q3VobUpyQ3U3eFRvYmx6R2ZmdzVoZW42SXI4bEpTaTREQmhHcFZPRkJ0YlE3cXRNQVA2OTR3VjBlUy1JWHVMWHVhNEtNOWlfbkdKNlMyUjBCMUFOazlyY0U4T1AyMVZPTk9mWlMzTElpYXdrczdiZjJQekJxTGJ0NjkxblRWSTh6UmNZQzhVaGZvekNDS2FILXJyaXpCYXJFMVFibVNTTWF4cFJXdnlPa2swWlRSeGNKWDBIVlNneTN2eXRhaTB3WU1JOWlwT2oyYVM5V1FLcUtCY1BzQmxhMWV2dmRJbnVNMzdsQWIyNDJ4YnVEMnZDV0JZdljSAcIDQVVfeXFMT2tzNlJRZFFnZHA3WVYwR0tBUE96YVF6SVphQURpWjJIT0dWNGJPNjhqaEo0UHktUkJCX1dFT2hyU3NlN3ZEU0ROY1lqX29tUlZKYTRwOS12aEhWeklOX2lHYTBKVjVFbXp6aEdoRmtFQ0JMMTVqTUhtejRFc29GdjJCVFAwZTJFdXJfLVpCWTI1UWxBNjBXYUpQeWN6MU84ZXpIQ2F2NXVnRDVsWmQ1Y1dLdnlua2ZwTy0wWnZvbEMxNU01OTE4RnNrT0FzVWFhaHh6YzVBR1NfQVBFLVA5T1JWUnJiTm5rQUIyRVF5NEtnSzhqMWJjaHFhNFFLZmdra0hhaHU0TjhrV0VDYzloVXQ2TWxwcDhSazdtOEhOX2RQSm1Hb2NNQ0lnSHAxNnlPMUhYSXdjd0cxVXp4OFo3R01wblBHYzhNNnYtS2k0c3VtOFZaOFFZdEFiRGpaWUVYemR3VWk1WUhsbHRpN3dxUm43LUhKUUY0RmFQN3I3WW9odVd3MXZ3eUJzS0hvTk80NTllOWkxbkg2X1Yya3E3eW1DYnZ2eWM0VDZEZWNOdnNQTkpYa2I0VnBfbWlmYy1mLVpR?oc=5",
+      "title": "Israeli Military Announces Assassination of Two Hamas Operatives in Gaza",
+      "summary": "The Israel Defense Forces announced the targeted killing of two Hamas operatives in the Gaza Strip.",
+      "original_title": "الجيش الإسرائيلي يعلن اغتيال عنصرين من حماس في غزة",
+      "original_language": "ar",
+      "source": "alarabiya.net",
+      "published": "2026-08-25T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "region": "Gaza Strip",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete military/counter-terrorism strike eliminating specific militant operatives.",
+      "related_articles": []
+    },
+    {
+      "id": "8d994028eef522c0",
+      "incident_id": "inc-24e849c6afd1604d",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRENoclJkUkpQV0daYXdwNXpIYWxLeUdkVWNMeGZ5REFTckFVcnhQYXZQQUY5RHo0WnBRVWZwcGpRYW9YUFZCemVRa2gzRm95OTdrNUZYQm1VdFpNYWhHQkVuTnFPWkQ0dGlsd3Jjb2IyTjhfNFRJRGdTQWdQcF9aRG9aNmt0OEFDeGdadkQzQXBWRlZRWjdkR0VFUzlvZjJIM3FkQ2xrdnNLRXlqYnc?oc=5",
+      "title": "IMO Calls for Action as Somali Pirates Hold Hostages",
+      "summary": "The International Maritime Organization urges action as Somali pirates continue to hold over 90 seafarers captive.",
+      "original_title": "IMO calls for action as Somali pirates hold more than 90 seafarers",
+      "original_language": "en",
+      "source": "Seatrade Maritime News",
+      "published": "2026-08-25T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "country": "Somalia",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Ongoing maritime piracy hostage situation involving Somali pirates.",
+      "related_articles": [
+        {
+          "title": "IMO calls for action as Somali pirates hold more than 90 seafarers",
+          "original_title": "IMO calls for action as Somali pirates hold more than 90 seafarers",
+          "original_language": "en",
+          "summary": "The International Maritime Organization is urging action as Somali pirates continue to hold over 90 seafarers hostage.",
+          "published": "2026-08-26T07:00:00+00:00",
+          "source": "Shabelle Media",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbExRUjcxaUFpMk51REhlemZMTGpXTVk5Ri1hU1lpWG5zXzRFT2M3cEJSTnMwczRzV1NIYVZ1bFVFaldPelp3RHlTUHhITktaZUdST1lXdlNSZ0JRMTRibXY0RW5lQk9FZWJSWU5zdmhZNER4aHpTQVRiQkRKX2RrOW9YZDE5UVBWdExzMjhNTVFSMEx4d2N2Uw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cbbef233e6e051d6",
+      "incident_id": "inc-2b818550d236abc7",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTWFqc2Yzam1RTF82THp3MTRMR1hOb284SGhHbWhVUGg5b1hhRWZYM1lUWkdhVW1iM0I1SUpweklqVWdDdEdySGU4UTV1N0VkMW9RcEtUYkhhVWU5Q2pOZnM1a0oyOHBaalZUMFR6Y1JUM2J3T3lJTXJKV1RPdTJfQzNEdU55My1VMmNuemVOcDd2NTYzYkdMTlpR?oc=5",
+      "title": "Troops arrest suspected terrorists, recover AK-47, ammunition in Zamfara",
+      "summary": "Military troops arrested suspected terrorists and recovered an AK-47 rifle along with ammunition in Zamfara State, Nigeria.",
+      "original_title": "Troops arrest suspected terrorists, recover AK-47, ammunition in Zamfara",
+      "original_language": "en",
+      "source": "Daily Trust",
+      "published": "2026-08-25T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Weapons",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Zamfara State",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete military counter-terrorism operation resulting in arrests and weapons recovery.",
+      "related_articles": []
+    },
+    {
+      "id": "af5168180123e19c",
+      "incident_id": "inc-d022ec30a6ec44dc",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdTAzeC1TVXAtWTZvNjYtWk13YmZPdWRDNFpmNWRxZTUtRl9ZLUVrb3dEMlFjdGRRdnhJQnlRcWN1NUo2WmFPOE5TNzU0MFdCOFh3M08xZnNIQV9yWXJvMjhqeTlXY3BXS0RfZ0FNbHFGV3BVVUYzTG9OUVdoajdlVUFtTE5YRjV4MkV4NjVtbEhsLU54SUtxb1pB?oc=5",
+      "title": "KDF repels suspected al-Shabaab militia attack in Wajir border",
+      "summary": "Kenya Defence Forces successfully repelled a suspected al-Shabaab militia attack along the Wajir border.",
+      "original_title": "KDF repels suspected al-Shabaab militia attack in Wajir border amid fears of more incidents",
+      "original_language": "en",
+      "source": "the-star.co.ke",
+      "published": "2026-08-25T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Kenya",
+      "region": "Wajir",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Reports a concrete counter-terrorism military engagement where security forces repelled a militant attack.",
+      "related_articles": []
+    },
+    {
+      "id": "ec54f18412a22be1",
+      "incident_id": "inc-519304583ae824c0",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZ3lLWTFJajNKUkp6T0kwSzNlcHN0MTlxVWVpSk1SelhPeHNIZnlSVDdRTnBDT3NnSk9adUdsOFphdnUycHJhRDROcVpRX1VwNXNDWlJ4Z2dIUzJQX08wR3ZDcnByVlpMWEt2SEVhaF9FZ2VLVWdPVkZvelFUUmtMREJ2S3ZNcXBGU081T0I4ck5raUhCYVItSi11eEg2aTBneUw4TzdOUmJzclhLaWNBOG9ocXIzQlBZeDYtcnIzTXR5Umxjb2VJY24wMU52RDFaaFV5MExiMjBORUttbkFYemFpQzlEQ1NJTFU2SzRXQXRnek9SSVBnTg?oc=5",
+      "title": "Man charged after suspicious package sent to Marion fire station",
+      "summary": "A man is facing charges after allegedly sending a suspicious package to a fire station in Marion.",
+      "original_title": "Man facing charges after suspicious package sent to Marion fire station: Police",
+      "original_language": "en",
+      "source": "WPDE",
+      "published": "2026-08-25T07:00:00+00:00",
+      "category": "Biological Terrorism",
+      "categories": [
+        "Biological Terrorism"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "United States",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Report of a criminal act involving a suspicious package, triggering a security response.",
+      "related_articles": []
+    },
+    {
+      "id": "455212e8f215da99",
+      "incident_id": "inc-7398cf1ebc93d4e5",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWTlzOU9FdXlaNG9GcnNCVU9vc2FhZWRzbDhQb090ZS10Zm9YT1R6T2hUSmNvY3M5QUE2a2h6RzBLTHpoN3Vieks0MHVmVzA5a1R1SDdfakVGMzRyOWRiVlRxemI3a2lBV2FzSkdER3JUaDZwdGFPUHFPOEo0blRDOXZIZzhMQkpPT3Fv?oc=5",
+      "title": "IMO warns of high number of captive seafarers",
+      "summary": "The International Maritime Organization reported that more than 90 seafarers are being held hostage by pirates, warning of a surge in activity.",
+      "original_title": "IMO warns piracy surge leaves more than 90 seafarers captive",
+      "original_language": "en",
+      "source": "Splash247",
+      "published": "2026-08-25T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Update on a ongoing hostage-taking incident and maritime piracy surge.",
+      "related_articles": [
+        {
+          "title": "IMO calls for action as Somali pirates hold more than 90 seafarers",
+          "original_title": "IMO calls for action as Somali pirates hold more than 90 seafarers",
+          "original_language": "en",
+          "summary": "IMO calls for action as Somali pirates hold more than 90 seafarers Shabelle Media Network",
+          "published": "2026-08-26T07:00:00+00:00",
+          "source": "Shabelle Media Network",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbExRUjcxaUFpMk51REhlemZMTGpXTVk5Ri1hU1lpWG5zXzRFT2M3cEJSTnMwczRzV1NIYVZ1bFVFaldPelp3RHlTUHhITktaZUdST1lXdlNSZ0JRMTRibXY0RW5lQk9FZWJSWU5zdmhZNER4aHpTQVRiQkRKX2RrOW9YZDE5UVBWdExzMjhNTVFSMEx4d2N2Uw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "587262b69ac97355",
+      "incident_id": "inc-61fdd3eb6221b618",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRDJ5LURGS0NmSk9QU0ZiVE42c1RnX1FtMVU2RmJGaG1OMzBTc0JvNzdIZjBIRl80bFNaZ0VUTVRocEdLWHJwcjctOXBUY0trSUVyOGZCeGtySkptTjMzWE9Bdk9uSUxYR1p6cjFGbUtCZjdfNEF2ZVZkQTdPUzB5RmFubmdRdUhwWHJRdnNB?oc=5",
+      "title": "Counter-terrorism operation against ISIS in Izmir results in 26 arrests",
+      "summary": "Turkish security forces detained 26 suspects during an anti-ISIS counter-terrorism operation in Izmir.",
+      "original_title": "İzmir’de DEAŞ operasyonu: 26 gözaltı",
+      "original_language": "tr",
+      "source": "TRT Haber",
+      "published": "2026-08-25T06:16:35+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests",
+        "Terrorist Financing"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Turkey",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Turkish security forces carried out a concrete counter-terrorism operation against ISIS, arresting 26 suspects.",
+      "related_articles": [
+        {
+          "title": "İzmir’de DEAŞ operasyonu: 26 gözaltı",
+          "original_title": "İzmir’de DEAŞ operasyonu: 26 gözaltı",
+          "original_language": "tr",
+          "summary": "İzmir’de DEAŞ operasyonu: 26 gözaltı TRT Haber",
+          "published": "2026-08-25T06:18:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRDJ5LURGS0NmSk9QU0ZiVE42c1RnX1FtMVU2RmJGaG1OMzBTc0JvNzdIZjBIRl80bFNaZ0VUTVRocEdLWHJwcjctOXBUY0trSUVyOGZCeGtySkptTjMzWE9Bdk9uSUxYR1p6cjFGbUtCZjdfNEF2ZVZkQTdPUzB5RmFubmdRdUhwWHJRdnNB?oc=5"
+        },
+        {
+          "title": "İzmir’de DEAŞ operasyonu: 26 gözaltı",
+          "original_title": "İzmir’de DEAŞ operasyonu: 26 gözaltı",
+          "original_language": "tr",
+          "summary": "İzmir’de DEAŞ operasyonu: 26 gözaltı Muğla Yenigün",
+          "published": "2026-08-25T06:16:35+00:00",
+          "source": "Muğla Yenigün",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLd1hUR3J0UmZaMXVUcjBWVC1tazZFcjVtWGNmemdSZGxBWGRZVU02UjFWUXR0N0h6b0J3YWVvdW40WTlxYWpOVHkyS0ZsT2o5RjVrT3V1VVdLOUs2UE1lQmFRbG9CQ21qTDJlcTJQYzVldw?oc=5"
+        },
+        {
+          "title": "Operation Against ISIS Financial Structure: 14 Detained",
+          "original_title": "DEAŞ'ın finansal yapılanmasına operasyon: 14 gözaltı",
+          "original_language": "tr",
+          "summary": "Turkish authorities detained 14 individuals in an operation targeting the financial network of the ISIS terrorist organization.",
+          "published": "2026-08-25T07:44:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORjY5enZoUk9QZXIyWnl5di1OckFLVmJKN05adV9temo4NkJVYXVrVVNzZmFUeDZNRUx1UEVzVEFWSDZieVVGZURRdFRFNDFCY0xTSkZOWmRiTmg4MnBGRjFOV2N6cUx4Z1NJR3plamdzejB6X0NzcWZPSXk2TzVfV0RBbkdXTTlSTVdpTm1KUkZ5bWFuR1R2MkJCZnhUWlBwVmw4?oc=5"
+        }
+      ]
     }
   ]
 }
