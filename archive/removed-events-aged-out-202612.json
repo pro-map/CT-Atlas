@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-23T17:57:16.509442+00:00",
+  "removed_at": "2026-12-24T05:55:58.732710+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -21649,6 +21649,49 @@
       "region": "Salah al-Din Governorate",
       "ai_relevance_score": 90,
       "ai_relevance_reason": "Reports a concrete counter-terrorism security operation resulting in the apprehension of a terrorism financier.",
+      "related_articles": []
+    },
+    {
+      "id": "369293b963576e90",
+      "incident_id": "inc-24c4ea1ef67540a6",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcXpfLS1KTlNmSWlGYUlRQm4tcDQ2NGdPTjZ1bmMyaU5KOVVSWFp5aUl2WDJYcnctb1ZLc1dJWUdnRlZpUWZPSHRhQkU1MDJ5QlpMU2JFclJDLTlfd1hZUDN5czFvRHhCZU5qakFtWnRpaDRwejFIci0telNCUDVtLTNxTU1fU19vQ2RXYm9oNkpYcFJoRkJTMkZMZmxvT1ZEek9mMTBFMXA1cDlQMHhj?oc=5",
+      "title": "Islamic terrorist killed in police raid in Aceh",
+      "summary": "An Islamic terrorist suspect was killed during a counter-terrorism police raid in Aceh, Indonesia.",
+      "original_title": "Aceh, terrorista islamico ucciso in un raid della polizia",
+      "original_language": "it",
+      "source": "AsiaNews",
+      "published": "2026-08-26T05:54:12+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Indonesia",
+      "region": "Aceh",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "An Islamist terrorist suspect was killed during a counter-terrorism police raid in Indonesia.",
+      "related_articles": []
+    },
+    {
+      "id": "68969add17ca6a8f",
+      "incident_id": "inc-519153369c6bab2a",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mdGxNTGVfdVJianZkYWN3RzJ0a1lMTU5wTGNGSUFldU5KZ3plcWw3R1V0M2NPUTNVV1JUUnFNX3N6TXNtRnRsNXQwZw?oc=5",
+      "title": "Newroz-related arrests continue in Turkey",
+      "summary": "Police detentions and arrests continue in Turkey in connection with security investigations surrounding Newroz celebrations.",
+      "original_title": "Nevruz Gözaltıları Devam Ediyor",
+      "original_language": "tr",
+      "source": "bodrumtime.net",
+      "published": "2026-08-26T03:30:50+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Turkey",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Reports ongoing counter-terrorism related detentions and arrests by police in Turkey.",
       "related_articles": []
     }
   ]
