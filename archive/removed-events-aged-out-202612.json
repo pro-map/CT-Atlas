@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-24T05:55:58.732710+00:00",
+  "removed_at": "2026-12-24T11:54:45.339078+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -21692,6 +21692,148 @@
       "country": "Turkey",
       "ai_relevance_score": 65,
       "ai_relevance_reason": "Reports ongoing counter-terrorism related detentions and arrests by police in Turkey.",
+      "related_articles": []
+    },
+    {
+      "id": "7a134d188d00b991",
+      "incident_id": "inc-936be2a4e57afe26",
+      "url": "https://www.bk55.ru/news/article/259893/",
+      "title": "Omsk Region resident transferred funds to Ukrainian terrorist organization",
+      "summary": "A resident of Omsk Oblast has been implicated and accused of transferring funds to a Ukrainian terrorist organization via messenger.",
+      "original_title": "Жительница Омской области переводила средства украинской террористической организации",
+      "original_language": "ru",
+      "source": "bk55.ru",
+      "published": "2026-08-26T08:15:00+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "FINANCING",
+      "country": "Russia",
+      "region": "Omsk Oblast",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete arrest and charges for terrorist financing via messaging apps.",
+      "related_articles": [
+        {
+          "title": "Self-employed Omsk resident accused of financing terrorism via messenger",
+          "original_title": "Самозанятая омичка обвиняется в финансировании терроризма через мессенджер СуперОмск",
+          "original_language": "ru",
+          "summary": "A self-employed resident in Omsk is facing criminal charges for financing terrorism through a messaging application.",
+          "published": "2026-08-26T10:45:00+00:00",
+          "source": "superomsk.ru",
+          "url": "https://superomsk.ru/news/165027-samozanyataya_omichka_obvinyaetsya_v_finansirovani/"
+        }
+      ]
+    },
+    {
+      "id": "de0bf8c58101a96a",
+      "incident_id": "inc-ca6de43879605adc",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GeFJ1eWJ4VVVBcFZydUVPOEJ5TmNucDJpY2ZOUGhWWDRnamRNb3NWcDBnVEp0eDFvRVQ4Vmo3VUZaYm5WbS1LNUstOGR0N1dZSUtOUA?oc=5",
+      "title": "FSB reports detention of a group of radicals in Zolsky district",
+      "summary": "The Federal Security Service reported the arrest of 11 participants of a radical group in the Zolsky district of Kabardino-Balkaria.",
+      "original_title": "ФСБ рапортовала о задержании группы радикалов в Зольском районе",
+      "original_language": "ru",
+      "source": "Кавказский Узел",
+      "published": "2026-08-26T07:22:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Weapons",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "region": "Zolsky District",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete counter-terrorism arrest operation by the FSB apprehending 11 members of a radical group.",
+      "related_articles": [
+        {
+          "title": "FSB detains 11 participants of a terrorist organization in Kabardino-Balkaria",
+          "original_title": "В Кабардино-Балкарии задержаны предполагаемые участники террористической группировки // ФСБ задержала 11 участников террористической организации в Кабардино-Балкарии",
+          "original_language": "ru",
+          "summary": "Russia's FSB detained 11 suspected members of a terrorist organization operating in Kabardino-Balkaria.",
+          "published": "2026-08-26T14:00:32+00:00",
+          "source": "prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYm9qQlBFXzdzSGJUOFlQcWZOcE1SUURVRUd3WENwTWtPN2doWlZidTFMLTJySUg5UmFjTVZEdXRLeW1BOW1abnlkdWlZY2kwLXFrTmxLWW5wSTRXOS1CV3lrSXhsQ0Y3bldTVkRtbVdRZ1NaNGx3T2Q5Ymhab0pkXzUzMTdoY2VPUjBuMmdPNWV3dlNtT3VNSlNvTnlkandUWWI1UmMzemRsOW52c3JESHJUNEF2c2dfUkdIbnpQYW85UnVMb29WTUdELVpSbjFfOWFudnR4SmoyUQ?oc=5"
+        },
+        {
+          "title": "Counter-terrorism operation in North Caucasus: 12 suspects detained",
+          "original_title": "Kuzey Kafkasya’da terör operasyonu: 12 şüpheli yakalandı",
+          "original_language": "tr",
+          "summary": "Security forces detained 12 suspects during a counter-terrorism operation in the North Caucasus region.",
+          "published": "2026-08-26T08:05:46+00:00",
+          "source": "OGÜN Haber",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLXRDN1hOejZQRVFWUG9WZHA5eXQ4aFlQQ0J5emZHcGJ4WFNsSjc2M0p1eWt5T1ZrTWpPNV9TMGg3MlU2Y1BjVFFsSkhja1FlMUI1ZkQtZHpRWkFMSlBMOENtalpCQzNOTmpSZ2hrN1YwYnE2dGhIZF82eVhtd2FtVy04alBnS0hGZUNyMVltWEd5QUxCMDBiZi1vMExQeWMzTnZz?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2b99892a4e70c41b",
+      "incident_id": "inc-fc764beeff8303c9",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2NvYUs2Umw1UmRIMmMyeXYtV08tSlZINy1UU09mMXdHSU5OR202NVJ3VG5jU0RIV3ZKVFV6T2VXbld5SV9TaVVGTUltNmlVWmQ1Rm5rbVdWcmpyQ0ZlRWVMdnFLQnFRY2FzUWlkbVBYcC1PWVBORzZtTG5HYUJ3aGhTYW9YX2pDcjd4b1hNb3NuelRQaFk2OXIxVnlLdFFyTWJQUHFqQ0R0OUF0UmRjME1NdFZYY0dN?oc=5",
+      "title": "Royal Navy Reports 25 Piracy Incidents off Horn of Africa",
+      "summary": "The UK Royal Navy reported 25 maritime piracy incidents over a six-month period off the Horn of Africa.",
+      "original_title": "Royal Navy Reports 25 Piracy Incidents in Six Months off the Horn of Africa",
+      "original_language": "en",
+      "source": "The Maritime Executive",
+      "published": "2026-08-26T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "country": "Somalia",
+      "region": "Horn of Africa / Gulf of Aden",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Official operational report detailing concrete maritime piracy incidents.",
+      "related_articles": []
+    },
+    {
+      "id": "1d90860eb8e805a1",
+      "incident_id": "inc-ef49fb7f9e1cf6a7",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV0pEWkFLOU4yM3hiR3djZ2dVYXV3QW1jZTFoZ0lQYTIzNHE0Z0hfMUl1QjM2TENQWWdIS0RzVFJNQXVYN2xKQVRKUU9FZHFScktmWVVDZ25qbU1DQ0xzQmh5LXlQZDJ1RVJ4LUJNSXBDWW1IT1gtLU5HYWNFeWNLVFczdWNRaEFwbEhlMXQ2UzJ5bXVMR2YxalpLaVoyQVgwVVc3OHl6Qm1CN05BU1UwTEFXU1F4OWlDWm95T3l6SFVFRUNlTGVsNw?oc=5",
+      "title": "4.9 Tons of Suspected Nuclear Material Smuggled at Bangka Barat Port",
+      "summary": "Indonesian authorities intercepted 4.9 tons of suspected nuclear material being smuggled through the Kalian Port in Bangka Barat.",
+      "original_title": "4,9 Ton Diduga Bahan Baku Nuklir Diselundupkan Lewat Pelabuhan Kalian Bangka Barat",
+      "original_language": "id",
+      "source": "Kompas.com",
+      "published": "2026-08-26T07:00:00+00:00",
+      "category": "Radiological/Nuclear",
+      "categories": [
+        "Radiological/Nuclear",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CBRN",
+      "country": "Indonesia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete seizure of material suspected to be related to nuclear proliferation, which falls under CT/CBRN operational oversight.",
+      "related_articles": []
+    },
+    {
+      "id": "0a2f059da46e6920",
+      "incident_id": "inc-52d9fb994430a704",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11bW1nLTBBX25EUU9LRTloYzhheVYzak9Wd1VSZEhrdFBnMWx2YnZDMUFsU19fVjQ5NXVISXVRZjA3ci1zaUFrNE5ZR1p3aknSAUtBVV95cUxQQkt2bXozYVlvYmhlTk0tU20yclNvSmxGUHlXeld6cTlhRzBoNC1xVVQ1b0s0NkRVa1NWdjlRTXByMVF0NXl6Y2lUaVk?oc=5",
+      "title": "FSB detains resident of Adygea for preparing terrorist attack at military facility",
+      "summary": "Russia's Federal Security Service reported the detention of a resident in the Republic of Adygea who was preparing a terrorist attack at a military installation.",
+      "original_title": "ФСБ сообщила о задержании жителя Адыгеи за подготовку теракта на военном объекте",
+      "original_language": "ru",
+      "source": "Интерфакс",
+      "published": "2026-08-26T06:55:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "region": "Republic of Adygea",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete FSB apprehension of a suspect preparing a terrorist attack against a military installation.",
       "related_articles": []
     }
   ]
