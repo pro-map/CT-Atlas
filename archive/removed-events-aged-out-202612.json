@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-24T11:54:45.339078+00:00",
+  "removed_at": "2026-12-24T17:56:52.767111+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -21835,6 +21835,171 @@
       "ai_relevance_score": 85,
       "ai_relevance_reason": "Concrete FSB apprehension of a suspect preparing a terrorist attack against a military installation.",
       "related_articles": []
+    },
+    {
+      "id": "0e2ce9ae4c8734b2",
+      "incident_id": "inc-bd0089e3850a5092",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYmVvdmVCMmwzUmZkMEszUjlKbzdHUWVGaGFkQzVoYWxrWWZEc3Q5RktZd0tER3FHNVpwci1hUmJRZ3hNQm9tcV91WnQ2SVVJQVd4QlVrZWVfYUV5cGhPR2w0bTk2QW9RLWdETlhyUEtCZUo3alFhUy1VQUpmcXBvUlRVeTJ5dGpYekctRmlOYzBrSk93MTA4XzJhNkE2VzNPdUlnV2xralc3V3JtcTVjenRCNHd1cXVjVEhnWjZMQ0wwcHdxOEJIdklfS3UzV2dZazVxTzN0SVc3dm9rYmdtQWZNNjRtZ2VrcVhGVy1aMV8zVmfSAYcCQVVfeXFMTmJXTFFtMmplaExuVUdlY0RXY0VHaGxkR3hMVkY4RWxUT043dkVKcXZvRW1nSm90cmFycV9SOF9tLWpwT05TQThiUTRBTU8yemx1UEtBM21taVd6ZThwQnNaVXY1bm5LaWhDV3NjdDh6MVQ2TFlKXy1oZzYwUXZ4TjVpOGVyNDktNjI2WW1HYVMzUERZRTIwMU0wV3UyOHY1MjUzVzFNeXJlS0hVUzFBT3R6UVdRT3U1dDFaUmxlWmlEckl0N3JrQUlIWFN4a0J5ZndnYmNRVHFLZHQ2ODNFZDJKVG5WRGhYWUZwcGpSUWVEU0FidHV6TDZ0M01sSHRlRUY1NVpudW8?oc=5",
+      "title": "Kast government completes transfer of 1,500 high-risk inmates to Talca prison under Operation Cerberus",
+      "summary": "The government has concluded the transfer of 1,500 high-risk prisoners to the Talca penitentiary as part of Operation Cerberus.",
+      "original_title": "Operación Cancerbero: el Gobierno de Kast concluye el traslado de 1.500 reclusos de alta peligrosidad a la cárcel de Talca",
+      "original_language": "es",
+      "source": "EL PAÍS",
+      "published": "2026-08-26T17:34:45+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Chile",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Concrete security operation involving the high-security containment of dangerous prisoners.",
+      "related_articles": []
+    },
+    {
+      "id": "5b51833efedee7ee",
+      "incident_id": "inc-d791f8c1256ad00a",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdE5XbVczV2tDNXNHZ3J5cnljR0ZuOENlNHRKeHJXVi1zVjBhSmY0d0FMZzhhcjE0SXc5UHQzV3NYYm1RUVVwbFA2UXNCY1QxU0xndmJCdlpUTzY5MFhaLVBNZGxCNVl6aEhXQnNKQUV2dXZSY1c2QldRaGNJdW9BX25SRTBjSUxDSjJkWEcyMmJHQlJnelBxU25PWXJUYjVUVHBVQWdzQ3E5MGNJLVRNTk02VnFRMlJlLWdVRmV6Tl9RU3c?oc=5",
+      "title": "US sanctions three entities described as far-left terror networks",
+      "summary": "The United States has placed three organizations designated as far-left terror networks onto its sanctions list.",
+      "original_title": "ABD, \"aşırı sol terör ağları\" olarak nitelendirdiği üç kuruluşu yaptırım listesine aldı",
+      "original_language": "tr",
+      "source": "Anadolu Ajansı",
+      "published": "2026-08-26T17:30:00+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "FINANCING",
+      "country": "United States",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete counter-terrorism sanctions action targeting non-state networks.",
+      "related_articles": [
+        {
+          "title": "US imposes sanctions on extreme left terror networks",
+          "original_title": "ABDden aşırı sol terör ağlarına yaptırım",
+          "original_language": "tr",
+          "summary": "The United States has announced new sanctions targeting extreme left terrorist networks and financiers.",
+          "published": "2026-08-26T17:30:00+00:00",
+          "source": "haberler.com",
+          "url": "https://www.haberler.com/ekonomi/abd-asiri-sol-teror-aglari-olarak-nitelendirdigi-20179310-haberi/"
+        }
+      ]
+    },
+    {
+      "id": "c0bddfcd46ab56b1",
+      "incident_id": "inc-c3c7f17b915f976e",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Kdnc4dXNuWWN5YnNXdDFHZ0t3LWhQbUlMNGtUZXhhN2l5X2pfb3k3QzVUNGR5VDF1ZEs2clUtd1JCeVlVb1pFaWpNbnp3SXF4V0lTMVp3SThVdw?oc=5",
+      "title": "Armed female terrorist arrested carrying knife while planning attack in Samaria",
+      "summary": "The Israel Defense Forces announced the arrest of an armed female terrorist carrying a knife who was planning an attack in Samaria.",
+      "original_title": "צה\"ל: נעצרה מחבלת חמושה בסכין שתכננה פיגוע בשומרון, אין נפגעים",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-26T13:41:52+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Palestinian Territory",
+      "region": "Samaria",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete operational arrest of an armed militant carrying a knife and planning an attack.",
+      "related_articles": []
+    },
+    {
+      "id": "558928a37a3d8a50",
+      "incident_id": "inc-f732508dcd93da01",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTZXUGdtRFA0RVRtaDI4aVhTbXZnSGtfbHlDemNGZ0JjbDc1QjA2clA0VVQ5ZDJmSkdxOUNieDFlRU4wWGZ4Z0hpOHk2clF3Yy0xWXdSZ0R5RHRTUHZmN0JVSWs0TDlCdTJ5UVdNdTdzOTY2QWVhWEx3YVNEMlVQUElCcnhWYjVxMFcwaFZteERGZzUwVzh0YzRHYnFGX2loVWd2QXVrclZXWTk5dVpoYzFpM0JmY0tmZUk5YTZtVE15bnBxeFRSR19ZdWVYX1pP?oc=5",
+      "title": "Social media accounts targeting 'Terror-Free Türkiye' process under scrutiny",
+      "summary": "Turkish authorities have placed social media accounts targeting the 'Terror-Free Türkiye' initiative under investigation.",
+      "original_title": "'Terörsüz Türkiye' sürecini hedef alan sosyal medya hesapları mercek altında",
+      "original_language": "tr",
+      "source": "Habertürk",
+      "published": "2026-08-26T12:11:33+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ONLINE_CYBER_AI",
+      "country": "Turkey",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Concrete state investigation targeting online accounts and propaganda regarding a domestic counter-terrorism context.",
+      "related_articles": [
+        {
+          "title": "Terörsüz Türkiye sürecini hedef alan hesaplara inceleme",
+          "original_title": "Terörsüz Türkiye sürecini hedef alan hesaplara inceleme",
+          "original_language": "tr",
+          "summary": "Terörsüz Türkiye sürecini hedef alan hesaplara inceleme Takvim",
+          "published": "2026-08-26T12:57:43+00:00",
+          "source": "Takvim",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeUhyUlR3UlowS2U0UEhhSnZyTHJ6Z3ZsSk1maGNYZGlBdGIyZndDR3MxSE5QN1dmRkFSeHhWMlJYMFhNVFhCeGZsTTR6ckpObG92dGVFT1pTSzhNUzUwOGY1cG10TUM1aDYtSEc0MTN5ZXI0NjhtRURSdFlPQ2d2UlpIaDJRTDdvOFpmcXJDNUdLUUNkTlVVWDhvNHZ3T3Js?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f67e5376abe4f874",
+      "incident_id": "inc-3b826f137f1627b4",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tWmlsQkpTRnhaeFAtbUR2RW9naVdlZnBPTWZjeW1wb2hWOHpKSHh2WjRRcXdaT0ROZWxiOHFxSWlxZWJsZWdMbng5VG9VZw?oc=5",
+      "title": "18-year-old resident of Izhevsk placed in pre-trial detention for posts calling for terrorism",
+      "summary": "An 18-year-old in Izhevsk has been placed in pre-trial detention over social media posts allegedly containing calls for or justification of terrorism.",
+      "original_title": "18-летнего жителя Ижевска отправили в СИЗО за посты с призывами к терроризму",
+      "original_language": "ru",
+      "source": "kommersant.ru",
+      "published": "2026-08-26T12:00:08+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete detention and legal action against an individual for online terrorist incitement.",
+      "related_articles": [
+        {
+          "title": "18-летнему жителю Ижевска вменили оправдание терроризма из-за картинки в соцсети",
+          "original_title": "18-летнему жителю Ижевска вменили оправдание терроризма из-за картинки в соцсети",
+          "original_language": "ru",
+          "summary": "18-летнему жителю Ижевска вменили оправдание терроризма из-за картинки в соцсети prospect.com.ru",
+          "published": "2026-08-26T17:23:24+00:00",
+          "source": "prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLXBCMEgzX1J0Z3A0QUpJbE9INXQ0SkFEckpQeUM5LWN6Uy02OTV0aHdvVWhLaGtiQ0pjOUFzaTh4OVZpdmpqTzZKclptWnNRYThkVjd4MWt5bnRCeWhxWFA0R2hsRmxTUmg0eklyNzNNeTJQNFM0N3JYWEQxNFAwbmpyNmtHcVRySkpwalpNWjdsUTBSaVVhNlJPLXlNNC1CWjh2d09nMmF2T0NGRWJLUm1fanhTYW83Y21kSjFfZw?oc=5"
+        },
+        {
+          "title": "В Тюменской области 18-летнего парня арестовали за оправдание терроризма",
+          "original_title": "В Тюменской области 18-летнего парня арестовали за оправдание терроризма",
+          "original_language": "ru",
+          "summary": "В Тюменской области 18-летнего парня арестовали за оправдание терроризма URA.RU",
+          "published": "2026-08-31T05:30:00+00:00",
+          "source": "URA.RU",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKQW5Ed1AtYzVud3ZwbHhWU2licVdBMldHSzExLXlMa0lKQVFNN25qaEwzSm4zS09OeFZiOElDUk5CdWVFMEV3?oc=5"
+        },
+        {
+          "title": "18-летнего тюменца арестовали за оправдание терроризма",
+          "original_title": "18-летнего тюменца арестовали за оправдание терроризма",
+          "original_language": "ru",
+          "summary": "18-летнего тюменца арестовали за оправдание терроризма Тюменская область сегодня",
+          "published": "2026-08-31T06:43:00+00:00",
+          "source": "Тюменская область сегодня",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWVsbng5bnMtZnM0RVlwQ2lHMUttWGJQdF9ydDNabUhmXzl6SUhZR2NxODZ3MGt1c0lGb1ZzR3RCLWh1ZWVtak5RU1A5ZHFaMzJ6bFFWdmhFVTdBSTZQVHdOOEhHQnQ5WEp5MDBFVzFJMU93QzJQRVRLOGpRMkoxSXJ3TEFRUUlPR1lQVHg1SQ?oc=5"
+        },
+        {
+          "title": "Суд заключил под стражу 18-летнего тюменца за оправдание терроризма",
+          "original_title": "Суд заключил под стражу 18-летнего тюменца за оправдание терроризма",
+          "original_language": "ru",
+          "summary": "Суд заключил под стражу 18-летнего тюменца за оправдание терроризма Тюменская линия",
+          "published": "2026-08-31T12:05:00+00:00",
+          "source": "Тюменская линия",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9QdTJlbjFaUmZXS0NlY21oSzFRREtxWUNma3VWV1VXWnlfMWRyaDFQZlgwOGpwM0FKRzZVY2RrOA?oc=5"
+        }
+      ]
     }
   ]
 }
