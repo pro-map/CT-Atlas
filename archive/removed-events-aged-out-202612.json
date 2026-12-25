@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-24T17:56:52.767111+00:00",
+  "removed_at": "2026-12-25T05:57:06.786558+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -21998,6 +21998,157 @@
           "published": "2026-08-31T12:05:00+00:00",
           "source": "Тюменская линия",
           "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9QdTJlbjFaUmZXS0NlY21oSzFRREtxWUNma3VWV1VXWnlfMWRyaDFQZlgwOGpwM0FKRzZVY2RrOA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9faca1f7a58de10f",
+      "incident_id": "inc-038c2d1e6d564599",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVHV2VDEzazhEWGlTOFdxNzVtWjdKQlhaZHFEZTI3M0pBVVVCdmNTbTNRbTRlLUEtWTAtZ0szRWJRNF84eUZnVThoNm9NZ184bU5rM0MwcThnTElpdy1FVGlMNzFOZFV1ZFpSbGh1NXZxdklpV0VzUnBIMHpVSXlxd0p5QXpRRF9XOFAyTnRCME1Xamp6YldxOHFR?oc=5",
+      "title": "Five Mandera Herders Abducted by al-Shabaab Freed After Elders Intervene",
+      "summary": "Five herders abducted in Mandera by al-Shabaab militants were released following intervention by local elders.",
+      "original_title": "Five Mandera herders abducted by al-Shabaab freed after elders intervene",
+      "original_language": "en",
+      "source": "the-star.co.ke",
+      "published": "2026-08-27T04:20:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "ATTACK",
+      "country": "Kenya",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Militant kidnapping and subsequent release involving Al-Shabaab.",
+      "related_articles": []
+    },
+    {
+      "id": "de8f3698e09c67a3",
+      "incident_id": "inc-d246dd13644bec66",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2590110/terror-funds-seized-israel-confiscates-cash-gold-and-cars-from-terrorists-freed-in-hostage-deals.html",
+      "title": "Israel Confiscates Assets from Released Terrorists",
+      "summary": "Israeli security forces have confiscated cash, gold, and vehicles from terrorists released under hostage agreements.",
+      "original_title": "TERROR FUNDS SEIZED : Israel Confiscates Cash , Gold And Cars From Terrorists Freed In Hostage Deals",
+      "original_language": "en",
+      "source": "theyeshivaworld.com",
+      "published": "2026-08-27T03:15:00+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "FINANCING",
+      "country": "Israel",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete counter-terrorism financing operation confiscating assets from convicted terrorists.",
+      "related_articles": []
+    },
+    {
+      "id": "7da3c30c7dac990d",
+      "incident_id": "inc-ae7b9825e7660456",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnMyWWpUbGVrOWdkaEo5eTFkNlYyckctc3gtZmgyRHFSbU5INWNUV3FYcFRyXzBEZVpWVTA5Q2M1NDcwNFU2T0tZcVB2ckNXRVNLM1FGWnZ4OGs2YjVWTnVhSGNyMkpBaUExV2J0Vzh3RFRhVUQtQ3VrVm5iMldpM1pfRWZZM2pXVm1Bd2ZrZ1dEYXJETkZhMURzUEY3MDdjVFE?oc=5",
+      "title": "Planned attack on drone factory thwarted with arrest in Hamburg",
+      "summary": "German authorities arrested a suspect in Hamburg on a European arrest warrant over a planned terrorist attack targeting a Ukrainian-linked drone factory.",
+      "original_title": "Ukrainische Firma im Visier?: Anschlag auf Drohnenfabrik geplant - Festnahme in Hamburg",
+      "original_language": "de",
+      "source": "n-tv.de",
+      "published": "2026-08-26T20:15:50+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "German authorities executed an arrest in Hamburg for a planned attack against a drone factory.",
+      "related_articles": [
+        {
+          "title": "Europäischer Haftbefehl: Möglicher Anschlag auf Drohnenfabrik - Festnahme in Hamburg",
+          "original_title": "Europäischer Haftbefehl: Möglicher Anschlag auf Drohnenfabrik - Festnahme in Hamburg",
+          "original_language": "de",
+          "summary": "Europäischer Haftbefehl: Möglicher Anschlag auf Drohnenfabrik - Festnahme in Hamburg DIE ZEIT",
+          "published": "2026-08-27T07:46:30+00:00",
+          "source": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPamdERF82Q2Etdk8xVTdyUFRQMTZzbDlrSTVtalFtUGlvcFNNMUdOTWRvVjI0TEpRYmtLbENOdEYxcjFyNnNKX1lSUEVmQ1pWRXhocllpY0JBaEVfdUNFbzkwblhiSm45aTQyendrVHJxY1lOSklxTkNFQlE1bGJ0Z0t4V0tTSHgyZDdIUnBRTDdsMHBmX1UzX2dR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1994111352191be0",
+      "incident_id": "inc-244228b0e006025b",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRmlCRGlfalBrd0x3SGdSakhybWJNRDZDdEdNdlRjMDFBc3RwdUlrb0hDOHNXVHdZdTNBdHRQX1VZYW1kRmpxMFhiTWdLNUhDcnkwUU9RVk9pd3V4RlJsTG0yV3VMZWI5N2hCRmg5ZGtmX2Iydm4zaGtuWXltTVdYQUNRSXQ0aDBYMmlCMmZtNmdoQ29BTFBsa0NVWFgybkUwTEpsSzQyQUx3WVBJZ0xYLUpIZ3RaZFZPM3hQb0NzdDJwaVk?oc=5",
+      "title": "Joint Maritime Information Center Advisory Update",
+      "summary": "The Joint Maritime Information Center published an advisory update covering recent maritime security and piracy incidents.",
+      "original_title": "Joint Maritime Information Center Update 090 to JMIC Advisory Note: 01 March – 27 August 2026",
+      "original_language": "en",
+      "source": "UKMTO",
+      "published": "2026-08-26T20:11:14+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "country": "United Kingdom",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Official maritime security advisory detailing ongoing piracy and security incidents.",
+      "related_articles": [
+        {
+          "title": "Joint Maritime Information Center Update 091 to JMIC Advisory Note: 01 March – 30 August 2026",
+          "original_title": "Joint Maritime Information Center Update 091 to JMIC Advisory Note: 01 March – 30 August 2026",
+          "original_language": "en",
+          "summary": "Joint Maritime Information Center Update 091 to JMIC Advisory Note: 01 March – 30 August 2026 UKMTO",
+          "published": "2026-08-30T17:49:30+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUE9MMm1PNEI3Y0pZSzRHUkFNX2RkN0FXOWdiRExpcnZySlZPV1FXNkRaSVQ4dVplWUR6c3JfaXFfRTBUNFBnR3BrYk41ekRmLVVSLWJLaXdMSXNtN1prYUhQdmV6czJUWGJhYzFjTWl2Yk1Sa3djVXZlWXhMRkNjd3UyWDNzVjkxbDV0Y3RXemplNDNUTXJXcUd1aHlnNlpIWlpaMmpVWkt1OHd2V2xVQzhDbDhSV0ZVdjhHaXRBYUxuNTA?oc=5"
+        },
+        {
+          "title": "Maritime Risk Intelligence Blog on Piracy",
+          "original_title": "Maritime Risk Intelligence Blog | Maritime Piracy (27)",
+          "original_language": "en",
+          "summary": "Dryad Global published a risk intelligence blog focusing on current maritime piracy developments.",
+          "published": "2026-08-27T18:06:03+00:00",
+          "source": "channel16.dryadglobal.com",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OMEdULWdHMWtnQ1g4aExBOGxRV29jUU5uRlRuYVNSTTdlWXE2VUNUeEllV01hZXYza3hoc3FhdVFSTHdtRVpWMnVTRi1iNXg3Z09rdVhCaXlMOW9zRS1mN3p1RUE0Z1ZhanQ0aWx1d09wZGRaZDRzNw?oc=5"
+        },
+        {
+          "title": "Maritime Risk Intelligence Blog | Security (10)",
+          "original_title": "Maritime Risk Intelligence Blog | Security (10)",
+          "original_language": "en",
+          "summary": "Maritime Risk Intelligence Blog | Security (10) channel16.dryadglobal.com",
+          "published": "2026-09-01T18:35:30+00:00",
+          "source": "channel16.dryadglobal.com",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKWEVPc2F3clpoN1VDOGZ3Zkx0X0dKVnlXOE1SMDNEOHROM0JDcnBNM1FCdHczZzNibXg4ZzRxRzRiOV9RNE5iQ0RtbmRUYldVSzNyd3YzZnpvcllYcVYwLWRXbzdwNFNhVGxJUlFmTQ?oc=5"
+        },
+        {
+          "title": "Joint Maritime Information Center periodic update",
+          "original_title": "Joint Maritime Information Center Update 093 to JMIC Advisory Note: 01 March – 03 September 2026",
+          "original_language": "en",
+          "summary": "Routine maritime security advisory update covering the period March-September 2026.",
+          "published": "2026-09-02T07:00:00+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0VVLW90eHBDR0wzb1Y3QzdHcHg0T0N3OTQ4UTJ0TDF4RW1DcnAxaDItYWpnOV92LWdyZU8zb1AtM0VCbE4ycTZfSVRDTVdMWkI1Wkx5UUgwOG9Cd0FBcEJqWHU3cU1aTmhYcVZIRW1FZm9KaXRSNF9GbndFVV9RdWFwN3p0S1pscEY4UzVWdmU3UHhmQTI5dG9iV1ZnbXExRGhUTHRFNEFZSVN3Tm1MQlQ5aTJ1S2lxZ0h3TEJWZmxqWGxWREEw?oc=5"
+        },
+        {
+          "title": "Joint Maritime Information Center update on maritime security",
+          "original_title": "Joint Maritime Information Center Update 084 to JMIC Advisory Note: 01 March – 13 August 2026",
+          "original_language": "en",
+          "summary": "The Joint Maritime Information Center issued an update to its advisory note detailing maritime security threats and incidents.",
+          "published": "2026-08-26T20:11:14+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0ZJaEFwZkZiTEpsSlZXVDRTamh6ZURhZkN5QnJnVDVFajl3eXBnbV9aa1c1U1BDeUw0OGY0SkZpYnBPam15OFNodlc0MzlIRkVHanFvdXJBVHc0eW5QUzk2UWZFdDlYMk5iVHNhc2ZzS0U5X3VBdWlIQ25QNlZ4dGNXYkIzRjd2SWpTUDRxeWVadVhtOGwwcUYtcWZKTzExaGtJdWFsOS1ZakNOcXRBRlIxaw?oc=5"
+        },
+        {
+          "title": "Joint Maritime Information Center Update 092 to JMIC Advisory Note: 01 March – 01 September 2026",
+          "original_title": "Joint Maritime Information Center Update 092 to JMIC Advisory Note: 01 March – 01 September 2026",
+          "original_language": "en",
+          "summary": "Joint Maritime Information Center Update 092 to JMIC Advisory Note: 01 March – 01 September 2026 UKMTO",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOakNvbjVuekczRy1iSmRjSldQSk9IbGhXSTYzWVJLcnR4THZJZk5LTFFROWxVWFpxaUQ5bnpXYkdZYnRuNElNVlVyaHl6UnNmNUszdUY2T2d6QWV3NUQ3cldlRXNZT3hncFRIOElTbTNiR0tvZVk1QWNra0ZNSlFyYXo3a2JDVDZEMjA2RU9FR0xBY2VGUXJKR1poU0VMRk5Obk54cGdBdWRSLTM0aFlHNjd6TGlNYzBScmVyNUNUQUUyaGFLa2Y4?oc=5"
         }
       ]
     }
