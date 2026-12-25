@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-25T05:57:06.786558+00:00",
+  "removed_at": "2026-12-25T11:53:44.713705+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -22151,6 +22151,321 @@
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOakNvbjVuekczRy1iSmRjSldQSk9IbGhXSTYzWVJLcnR4THZJZk5LTFFROWxVWFpxaUQ5bnpXYkdZYnRuNElNVlVyaHl6UnNmNUszdUY2T2d6QWV3NUQ3cldlRXNZT3hncFRIOElTbTNiR0tvZVk1QWNra0ZNSlFyYXo3a2JDVDZEMjA2RU9FR0xBY2VGUXJKR1poU0VMRk5Obk54cGdBdWRSLTM0aFlHNjd6TGlNYzBScmVyNUNUQUUyaGFLa2Y4?oc=5"
         }
       ]
+    },
+    {
+      "id": "35a1efe9b5e8eba3",
+      "incident_id": "inc-1a1fd1f736b85738",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NZEsyOWstMGhOM3V0OU5rQjZzcFp5bVRYOTBLd091N0YwQ1lBU1M2SDdNb2dKR1NwTnozMWtlbE00dHVqWjZjUWJWS1prNFhXbGdCd2ZDbVduelk?oc=5",
+      "title": "IDF attacks Hezbollah targets in southern Lebanon in response to drone launch",
+      "summary": "The Israeli military conducted retaliatory strikes against Hezbollah targets in southern Lebanon following an explosive drone launch.",
+      "original_title": "צה\"ל תוקף מטרות חיזבאללה בדרום לבנון בתגובה לשיגור הרחפנים",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-27T11:16:31+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "Hezbollah",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Lebanon",
+      "region": "Southern Lebanon",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete non-state actor attack and subsequent counter-terrorism military response.",
+      "related_articles": [
+        {
+          "title": "Hezbollah against Lebanon",
+          "original_title": "حزب الله ضد لبنان",
+          "original_language": "ar",
+          "summary": "An editorial or report discussing Hezbollah's actions and posture regarding Lebanon.",
+          "published": "2026-08-27T12:23:00+00:00",
+          "source": "alarabiya.net",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeUdqMWFISndqWGVydTFhLVlJUTdvdTRSU1JIX0czLWE2bThBdTZaOUF6TS1CbFJ4THJYZW9PWjlKa0tJdExZc2xRVkhDTmVwdmh5MlM3dGliY2R3b3NZQVdnUjlGQ25YZEdQWmE1eXBldGpXUFhSenNvYndPWXBaN3dYaUdhaDc4M2ZsY0M1cEFyU2dLOVV5THJsVHRmWVp1eG5vZDZkNjFzRVpxN29Qem5qVEFtczdLMVY0Y1FLcEJtay14cnRQMXZNMG1qcWxVNVZtLXhJRVRaUdIB3wFBVV95cUxPQWpKUURIYkpYblFqNU5VelhCdmNsZzdiXzlZOVNPNF9WR2tSNEViUW13UU9hbmhrWkVOdTZVdGxrY2VFdDFUd2ZPdlVlUWxXS3hLaGZuNjBkTzRvdVI2Q0U4NkswclhlVlE2ZnktazYxM2kyWkZfVGFRR2c0ZEl0YjZxWTNEcEk5NkZNU0pvRUJPSi11MWRvQjEyZHZfa21YR2ZMeGI3VjZWZnZGcWNzWVYwVkxiSGZHNGZsUWVISnpaRUhpSHBjTW1OX1NPQXNxdFRxRFJBQ1JTeW9uenVV?oc=5"
+        },
+        {
+          "title": "Hezbollah launches explosive drones at Israeli forces, IDF responds",
+          "original_title": "הלילה שיגר חיזבאללה רחפני נפץ לעבר כוחותינו – צה\"ל תקף בתגובה יעדי טרור | צפו",
+          "original_language": "he",
+          "summary": "Hezbollah launched explosive drones toward Israeli forces overnight, prompting the IDF to strike terrorist targets in response.",
+          "published": "2026-09-02T06:55:25+00:00",
+          "source": "0404",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE82SFJ0SVhjWGdzX2twSzY5ZXlpcThDVUp3ZktnYjd0QkM2SXdIY0lJM19BNFpWU09YTE9pLWN0aThPYTByUUhBTnFB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f60a2f756184f6cd",
+      "incident_id": "inc-e3a68e957eb0cdc8",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4taTF4bS1HZnR1SVJtbzVUTjhFUE5aR1lGekdlcG4yU05udGdhVF9FRWppUzJOMVNReGhQNmMxOTVMNE1xTXJFaS0zSHRZUQ?oc=5",
+      "title": "Car of military serviceman blown up in St. Petersburg",
+      "summary": "Fontanka reports that a car belonging to a military serviceman was blown up in St. Petersburg, prompting a manhunt for the suspect.",
+      "original_title": "«Фонтанка»: в Петербурге взорвали машину военнослужащего",
+      "original_language": "ru",
+      "source": "kommersant.ru",
+      "published": "2026-08-27T08:56:26+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Russia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete violent explosive attack and subsequent suspect flight.",
+      "related_articles": [
+        {
+          "title": "Suspect in St. Petersburg military car bombing flees Russia",
+          "original_title": "«Фонтанка»: подорвавшая машину военного в Петербурге девушка сбежала из России",
+          "original_language": "ru",
+          "summary": "According to Fontanka, the female suspect who blew up a military serviceman's car in St. Petersburg has fled Russia.",
+          "published": "2026-08-28T08:23:33+00:00",
+          "source": "kommersant.ru",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZFhiNDZ1M3lpM1VkZ3ZEWnNlcm5hLWQzYkE0YmFJaE9MTnR0LUVnWkxMdVl6cHA4V1NtWnQ2TjJUZjR0NTg1dmw1S1YwUQ?oc=5"
+        },
+        {
+          "title": "Russian lieutenant colonel killed in car explosion in St. Petersburg",
+          "original_title": "Un teniente coronel ruso muere al explotar su coche en San Petersburgo",
+          "original_language": "es",
+          "summary": "A Russian military officer was killed after an explosive device detonated in his car in St. Petersburg.",
+          "published": "2026-08-27T09:36:51+00:00",
+          "source": "El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVhlbzhTR0tZV0JhNU1wYWlZZ2RfX0thNENTMmtQUzA5aU9Oby1nUVZlRU5tNWJfblYxRl9vQkh0Zm9nM2Z4WGdrQjhDclZhcGR6VUhqRkRJbEdfUkNEdkNNdy0yWi03Y2NfLW5kOUZvMlo1V2ZoSy02eXRnVWhsb3VOa9IBgwFBVV95cUxNLXk2Y0NxbUxWVXA5QzJ0UVo5YVp1TFlJTTdia0c2MlVNbXo2T0szSG9ZcFZFYWI1LTc1R3JPQ05odVRPc25LRmFQUzJZQU4tdkw2RG84SGZMMDZVa1diLVRwUVhqVTR4TWktdVYyMm4yRWpITVhPT1ViYTBIQVlQbWNlTQ?oc=5"
+        },
+        {
+          "title": "Russia: Officer dies in bomb explosion in his car in St. Petersburg",
+          "original_title": "Russland: Offizier stirbt bei Sprengstoffexplosion in seinem Auto in Sankt Petersburg",
+          "original_language": "de",
+          "summary": "A Russian military officer was killed when an explosive device detonated in his car in St. Petersburg.",
+          "published": "2026-08-27T16:12:00+00:00",
+          "source": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeXNXckVGRHIwZmw5UkQxSHFzbEVtb2hUM2JHcTNnUk0wTHY4dGxNVUlVNFdydEo0cWdwQ3ZUY2tKNXFvTkhOS05UZmp3U2Z5TzdyTkpIWWEyNmRhbER0aG5XNFMzZmJNMDB2aUREdmMxbTV3ejNTM3ZxU0J0ZDc3RTZTc3hUcHRSNGFISEV4SWxBYnRNVmkxb3RLRVpBbjZqeVUtcEcwWkdzUkhyYzRlSHFHZmRCYk50VmZJdWpRRVRvVXZhVF9GMDRtRWZrREJaMDEwS08wa2JKcmJ0MGdlY0NPVW5uNWFr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5682b0c5e5f837f5",
+      "incident_id": "inc-06d6c61c009524aa",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MdGJMalRPdlZrOTM5cW9CdHlhVkw0VXNqc0h3Q3hPeDROU0RWYzVMM2kxQU5CRTdVWW5YRjlYQW12UXJXeC1reTZuR3BabDFOYWx2SjlwMVd4QQ?oc=5",
+      "title": "IDF and Shin Bet eliminate Nukhba terrorist who served as Yahya Sinwar's bodyguard",
+      "summary": "Israeli forces targeted and killed a Hamas Nukhba terrorist who previously acted as Yahya Sinwar's bodyguard and participated in October 7.",
+      "original_title": "צה\"ל ושב\"כ חיסלו מחבל נוחבה ששימש כשומר ראש של יחיא סינוואר",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-27T07:56:59+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Israel",
+      "region": "Gaza",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete targeted counter-terrorism operation resulting in a militant's death.",
+      "related_articles": [
+        {
+          "title": "Sinwar's bodyguard, who infiltrated the Re'im military base on October 7, eliminated",
+          "original_title": "חוסל שומר ראש של סינוואר, שחדר למחנה רעים ב-7 באוקטובר",
+          "original_language": "he",
+          "summary": "An operative who served as Yahya Sinwar's bodyguard and infiltrated the Re'im base during the October 7 attacks has been killed in Gaza.",
+          "published": "2026-08-27T08:08:52+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yUHR6WjR0SWRsZHoxMDAwS1RWWHpPUWI4M3FuS09QZU52ckhJcGlYX3BmT1VwMGlDUlA1dy01OXdhTUlNRlhqSFN4WmhQSGRGdHQ4d2QyQjBidw?oc=5"
+        },
+        {
+          "title": "Hamas commander who held Israeli hostages eliminated",
+          "original_title": "חוסל מפקד בחמאס שהחזיק בשבי את עידן אלכסנדר, מתן צנגאוקר ואברה מנגיסטו",
+          "original_language": "he",
+          "summary": "An IDF operation eliminated a Hamas commander who had held several Israeli hostages captive.",
+          "published": "2026-08-27T14:56:34+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEV09vd0I3RVdvU21oSUthMTVNUGFfZ09qR0UtUkY2WFYzSHJGQkNyN3RaemxraXc2cHBtYjNudjdBdUpBTjFzRl9ObllqWHBJZzZ2ODYtcjd4SE0?oc=5"
+        },
+        {
+          "title": "COGAT/NSC approved opening Erez crossing, Netanyahu and Katz deny; additional targeted killing in Gaza",
+          "original_title": "המל\"ל אישר לפתוח את מעבר ארז, נתניהו וכ\"ץ: אין הנחיה כזו; חיסול נוסף בעזה",
+          "original_language": "he",
+          "summary": "Political dispute over opening the Erez crossing accompanied by reports of a targeted killing operation in Gaza.",
+          "published": "2026-08-27T12:27:41+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MR2JnN2tsazkyLTQzX3FWYjBSTnZwdmJ0RXhxeUQ4bmpNcEI0UE9zRkpUOVhQT09nOWRWUEZuSmpTS3E2SDBTZ0tzbWRKVEJUS1BuWlZrSHdEQQ?oc=5"
+        },
+        {
+          "title": "IDF eliminates Hamas terrorists in Gaza including unit commander",
+          "original_title": "עינב צנגאוקר על חיסול המחבל שהחזיק בבנה בשבי: \"מודה לצה\"ל על סגירת המעגל\"",
+          "original_language": "he",
+          "summary": "The IDF eliminated Hamas terrorists in Gaza, including an anti-tank unit commander and militants involved in holding hostages.",
+          "published": "2026-08-27T15:56:59+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ueDk5dkp2bW90ZDY0ZngzY0xVRnlMemtfbFZkOFR3UXVUYkZEQXhjZTdNaEhYb2c5QlNHR2U1XzJ0WklxZ1ZkcTJ2d3JTVXdSQzFlb2N6WHMyZw?oc=5"
+        },
+        {
+          "title": "Matan Zangauker comments on the elimination of his Hamas captor",
+          "original_title": "מתן צנגאוקר על חיסול המחבל שהחזיק בו: \"אני יצאתי מהשבי, הוא יצא מהסיפור\"",
+          "original_language": "he",
+          "summary": "Former hostage Matan Zangauker commented on the military elimination of the Hamas militant who had held him captive.",
+          "published": "2026-08-27T16:24:31+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZbkdfNllJdVEwLW5mT1BqSXdvRGZnTWRnQ1haMXN0dHZUWlZhRXZjc0Z4NEtWckFfM2RkaXFPM2NNYUhZVVVVa2tNTV9Ub0JudDhOa0doMENzUQ?oc=5"
+        },
+        {
+          "title": "IDF eliminates two Hamas terrorists in Gaza including anti-tank unit commander",
+          "original_title": "צה\"ל: חוסלו 2 מחבלי חמאס בעזה, אחד מהם מפקד במערך הנ\"ט",
+          "original_language": "he",
+          "summary": "The IDF announced the elimination of two Hamas operatives in Gaza, including a commander in the anti-tank missile unit.",
+          "published": "2026-08-27T19:10:41+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QZEZubjFjdlFFM29SeEYyLUFYY2tRWEJocWwydlVjR3VDMnJ6QkhmOWZ6VkktNGNwSFN1Wk9sVThBanNEOVFpcUh2NUhmRU9ES2JGQkZwQ2Z5ZXM?oc=5"
+        },
+        {
+          "title": "IDF Eliminates Hamas Commander Operating from a Hospital in Central Gaza",
+          "original_title": "צה\"ל חיסל במרכז רצועת עזה מפקד חמאס - שפעל מתוך בית חולים",
+          "original_language": "he",
+          "summary": "The Israel Defense Forces announced the targeted elimination of a Hamas commander in the central Gaza Strip who was operating from inside a hospital.",
+          "published": "2026-08-29T13:19:08+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiRkNwUmZ2YnY1QkRScEUwVzRSeTdvZkoyd3NGRm9NMW8tcEhCQ3pRTEk3MVd2NkFXM2VPbjlfdFFOdHpveHFteVFza1pfY1V2WDBKYmd6Z0NLd0Rv?oc=5"
+        },
+        {
+          "title": "IDF eliminates two Hamas terrorists, including Oct 7 participant",
+          "original_title": "צה\"ל: חיסלנו אתמול 2 מחבלי חמאס, אחד מהם פשט לישראל ב-7/10",
+          "original_language": "he",
+          "summary": "The IDF announced the elimination of two Hamas militants, one of whom participated in the October 7 attacks.",
+          "published": "2026-08-30T06:08:18+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByQ1JjQTFNeDBISHhzWEp0cXhTdnVCc0JxTWZ3UjZSY0pfSFZYSFJEQlZ0dG5pRU04NjNTOGtZdmw1ZkZOZTVIWWR2TThOeWtnY2FGQmNBQk9Cdw?oc=5"
+        },
+        {
+          "title": "IDF Eliminates Hamas Terrorist Posing Immediate Threat in Deir al-Balah",
+          "original_title": "צה\"ל חיסל בדיר אל בלאח מחבל חמאס שהיווה איום מיידי",
+          "original_language": "he",
+          "summary": "The IDF targeted and killed a Hamas operative in Deir al-Balah who presented an immediate threat.",
+          "published": "2026-08-30T10:50:56+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96eXFuaUlqN2hSanVlS2ZTSkdUSENhdExOTXVuWGltSURMQ1VTb2s1QlBlTkRxel9nalR5Mm1tc1VCWU1WOS1RaE4zaHBTSXc2SGEyLU1zaTFXZw?oc=5"
+        },
+        {
+          "title": "IDF eliminates Hamas logistics and supply commander in Gaza City",
+          "original_title": "צה\"ל: חיסלנו מפקד בפלוגת האספקה והתחזוקה של העיר עזה בחמאס",
+          "original_language": "he",
+          "summary": "The IDF announced the targeted elimination of a commander within Hamas's supply and logistics company in Gaza City.",
+          "published": "2026-08-31T17:07:49+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oeVA1NFNIRXUwRzI5RXlqRVMwdTZiMXV3a0dWY1EzS1hvcmcyV3VoaEl0Z25sQlBoYVFlVEM1Y2FFTXlJOTVIU052b01HYWtISzlZblRLVXQxUQ?oc=5"
+        },
+        {
+          "title": "IDF announces elimination of a Hamas military security commander in Gaza City",
+          "original_title": "צה\"ל: \"חיסלנו ביום שני מפקד במחלקת הביטחון הצבאי של חמאס בעיר עזה\"",
+          "original_language": "he",
+          "summary": "The Israel Defense Forces stated they targeted and killed a commander in Hamas's military security department in Gaza City.",
+          "published": "2026-09-02T07:07:36+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jcVZTQzNyOVo5Wmh2ZmF6TG1hTFdBY1dKZ2RWam05ZFBYSDdzNHpsZzVQQmlremlFY0MzUW1rYUpTMWZsRk9ocGZuZnpDSmpab1VSY19VXzY5S2c?oc=5"
+        },
+        {
+          "title": "IDF: Hamas military wing commander eliminated in Jabaliya",
+          "original_title": "צה\"ל: חוסל בג'באליה מפקד מהזרוע הצבאית של חמאס",
+          "original_language": "he",
+          "summary": "The IDF announced the elimination of a Hamas military wing commander in Jabaliya.",
+          "published": "2026-09-01T12:42:58+00:00",
+          "source": "ynet.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pM1dTdWlWRDkxRi1wT3BvNTBmRGxUamhEU2hzMmVWcENrT2NUOTUwZVhmN0xxakdSRmlHQzBuM1VoNDlIemhuTHpOc015WTZOZW5hOXhJOTRTOTg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "894c2dc5a555ff53",
+      "incident_id": "inc-1619cc482ea6162d",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSEwxLXhObDFmelcxVHJOckdFdU1WUnBtaElvdjVlcjlDTXhENWNyakZZUTcwRGRNMVNUbDFWSVd1ckp2WTBaRExxX1ZqRXdmRjRrcmxxYXdHUElyT0pHcFA5RjlDd1NVTUJnS1pNMmw3ZU85UVUtcFo5eFpXUFZFbVpiUjdlTTJqeFBEUG14TllwVXBCVmRWYUpOdVlQekFwcmJRMTJwenowWGfSAbABQVVfeXFMUDN0RXZKUUNCTTd0NXpudVB4czdqLV9FSE1BWEJZR3puZGdQQWthUXVyMXl6eTBtRTZXRkVvc1JXTjcyRDhDcXRRX2lKRUJhcWVnbHY1SU5CMlVuMjdqSGJvTlg0SVFXSUhIWTVMYUpuZmdlTG1pUEtxSWFocmxpem9HdHRpMGgwV3h0QzV2cUVxQ0w0WnZmY095T1RBdnJISGJIT3ZDNzNkdVEtM25McDM?oc=5",
+      "title": "Joint Troops Neutralize Over 21 Boko Haram and ISWAP Terrorists in Adamawa",
+      "summary": "Joint military forces neutralized over 21 Boko Haram and ISWAP terrorists during operations in Adamawa State.",
+      "original_title": "Joint troops neutralise over 21 Boko Haram, ISWAP terrorists in Adamawa",
+      "original_language": "en",
+      "source": "Vanguard News",
+      "published": "2026-08-27T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Boko Haram",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Adamawa State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete military offensive resulting in multiple militant neutralizations.",
+      "related_articles": [
+        {
+          "title": "Troops kill 21 terrorists in Adamawa offensive",
+          "original_title": "Troops Kill Over 21 Terrorists In Adamawa Offensive",
+          "original_language": "en",
+          "summary": "Nigerian troops killed over 21 terrorists during a military offensive in Adamawa.",
+          "published": "2026-08-27T07:00:00+00:00",
+          "source": "Channels Television",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaXplUkYzNWh0Qjd4NEpURUpVV1JZdUVTTU5YTDBnVUhqdndPZEE4RVdkU1h4M0Z1U1VINTZvdjJUR3UtNEs1RWl0Smw4MmlmTFpvY1JQME9ZdDU0djNoNFJNR2Y1ejBSRmN3dzNFZzRnTTZPVXd4RllYODExUm01RU5tQWFWTDJUSmFqejNTR3hKUkw0?oc=5"
+        },
+        {
+          "title": "Troops kill 21 Boko Haram terrorists and destroy camp in Adamawa",
+          "original_title": "Troops kill 21 Boko Haram terrorists, destroy camp in Adamawa",
+          "original_language": "en",
+          "summary": "Nigerian troops killed 21 Boko Haram militants and destroyed their camp in Adamawa State.",
+          "published": "2026-08-27T07:00:00+00:00",
+          "source": "ZAgazola",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2ZfZG5sVS15YUxwZWVDSEZVLUZVY0VBYWNYVGVBTGJwOXVjUzk2QWFtb3NTbGZWbTBkMkExS2Z2Z2ZoNG5xQUZfSHdGbTl3LVhwQkszTUhabkVydW5fU29LV3RiYVdWSElvTUNmVzl3d0J1SFdVWGlOY3FnRV9oLUpmb1FtcU01WDc0MFdsMXdjS0RQVzJyWkdzNEhhaFVfTGs5ZlVjVU4?oc=5"
+        },
+        {
+          "title": "Nigeria announces the neutralization of over 20 alleged Boko Haram and Islamic State members",
+          "original_title": "Nigeria anuncia la \"neutralización\" de más de 20 supuestos miembros de Boko Haram y Estado Islámico",
+          "original_language": "es",
+          "summary": "Nigerian authorities announced the neutralization of more than 20 suspected fighters belonging to Boko Haram and the Islamic State during military operations.",
+          "published": "2026-08-27T15:46:27+00:00",
+          "source": "Europa Press",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQzh5VGdxZGVPVFhLZ2pfWFpXcjJON2ZWN0NiemZ2T291ZXdYMmoxbmlINW1HYVlNczc3SmpCZUNLMzc4dEhCVk9McXowdXdoNmNyRWZvT2NPaWlXU2JPMk90SzVUUzlfTDJWWEplZHpjamtHajVBNGJDOXJUcTRjaU9FbkVmSFJiMDJDQURydW9TY2U2emhSRlctenZGNm11ZS1UdmRLRUhYRVRuU1NXekZDMXpuQUZjdmJ0Q2JhOHVLYkdhbDRBbGt5RTlmeWV0UTZoSTlsQ1BDWm1xdzE1aXVJWkl6c0E?oc=5"
+        },
+        {
+          "title": "Nigeria afirma haber neutralizado a más de 20 presuntos combatientes de Boko Haram y Estado Islámico",
+          "original_title": "Nigeria afirma haber neutralizado a más de 20 presuntos combatientes de Boko Haram y Estado Islámico",
+          "original_language": "es",
+          "summary": "Nigeria afirma haber neutralizado a más de 20 presuntos combatientes de Boko Haram y Estado Islámico Demócrata",
+          "published": "2026-08-28T13:50:36+00:00",
+          "source": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaUtXSHVYcGJnbUxZREVCVzRSZUhkRkJ6S0k2TU01aUs2QlF4RE10Vi04RzM5dnlqQnRGOHJSVHJyMGk5X05YaGh1WDFnUl91cjZremlLMXF3ckYwaWJCT1ctWW5yUEx3ZS1XM0NyXzdVVXd0TmV1Mm5JeWFyT0R0N0M4U3RGTU10bHhqM2RrZ21hR01abllublFUekdLdWF0WWRZbG9Ia1BMeDY1eTFlazhucFlrdnlPeWIxUnJ0SEFjMlR0alhzMjVuNTM3OTMxSk9fb05Pa9IB3AFBVV95cUxNRzVxZ0FXR201X01Nall6ZmdESU1GTGQ0WlJ3LUFHdkRuay12ZV85dEJZZi1qNU8xT3hKU0k2Ti1Ca1JJV21YR2pfd3ZfMXBlRy1HcnRNZTVPSnk4OTFmUTRxZkhseTVOQnhlaXRaVVExWnFrMTVVWlZJZHJlQlpHV2YyUjVqMHhQZHpheHJpLS1qMlZDODlYSlpzaWVWQjJsQlFPTUhRY3BDTW5NVWVJR0lvRkdzd2M0M3U3Y3VTeWhHejZpUWhWLWVaU2M2MHNkS0lEUVdqSmRYcHcw?oc=5"
+        },
+        {
+          "title": "Over 7,000 People Kidnapped Across Nigeria, Boko Haram Got 90% of Ransom — Report",
+          "original_title": "Over 7,000 people kidnapped across Nigeria, Boko Haram got 90% of ransom — Report",
+          "original_language": "en",
+          "summary": "A new report reveals that over 7,000 individuals were kidnapped across Nigeria, with Boko Haram accounting for the vast majority of ransom proceeds.",
+          "published": "2026-08-27T15:46:27+00:00",
+          "source": "Premium Times Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdDV6NDdBY3pyR1FhY0lHaGlDbjBXZzB6Z2dpN1FwYWZENEN3OTVoZF9XZTNaRDZxR2VyZUF5bGdHZG9CWUpTb1ZSRUR6eGg0OG5nX0RzMHlTcklydHU5eG9CZFpRNUdMc3VFYjJZcWN0WWRlaURVYzluNnRiVnBycGJXaEpzOUMzV3NwX3RIZDMtRFdLSThOcjBKUTBHTURLZXNUSEdLaV9zcmdmVFJ3RllnRi0zVjRMY1p6MU1zeDZHM1pSZ2RrbWhSaDFqdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "213c14bcbeee1cea",
+      "incident_id": "inc-c1af5d1def4a844e",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSU5rX2xoSl9sdlpIQXdGUTNzWEVqSXFBSExOcF9OZWJmclpfRmJzUDFENUdaMEpzOGNWWGVxaHVkNFlHRDFnV1lndTRfLWZCcy1ucXZTNFNaTTFFd1ZySER5b1F0bTdmNUw0SjZPY3RGMk1TQ1dyeFJrSDZ3RmVlTnh4bWtRSkJFd0plcUVDS0VtSVBhQzJiNW1WME5fU0dZa0p5d0hEZHA1amExVktBT1o2OXVzeTJfUDhUbEdBSnNSN3pxR09QV0loVzZlSlNUUnUwOWl3azI0NmIzWm9BTXVRa3hHUQ?oc=5",
+      "title": "Criminal leader linked to CJNG arrested",
+      "summary": "A female criminal leader linked to CJNG and Tlahuica was arrested and is under investigation for kidnapping in Morelos.",
+      "original_title": "Detienen a “La China”, presunta líder criminal vinculada al CJNG y Tlahuica; la investigan por secuestro en Morelos",
+      "original_language": "es",
+      "source": "El Universal",
+      "published": "2026-08-27T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "CJNG",
+      "primary_event_type": "ARREST",
+      "country": "Mexico",
+      "region": "Morelos",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Concrete arrest of an organized crime leader linked to a major group.",
+      "related_articles": []
     }
   ]
 }
