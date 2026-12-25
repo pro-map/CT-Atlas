@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-25T11:53:44.713705+00:00",
+  "removed_at": "2026-12-25T17:50:37.159531+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -22465,6 +22465,73 @@
       "region": "Morelos",
       "ai_relevance_score": 70,
       "ai_relevance_reason": "Concrete arrest of an organized crime leader linked to a major group.",
+      "related_articles": []
+    },
+    {
+      "id": "52080714c2267805",
+      "incident_id": "inc-4ce1e2e6b192762b",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOS3FEcDBOc1N1N3ZieUNLWk4zVFhkSk1lVlhxbFdUSUZsTFZJaTlyNVJpZDV4bUxsWHZtbmtGYkFVcGFVUUxrVFpkLThBbFhjNUNoRnllanh6eFdpNWpNeXZsNWdVMGNmVmNZNkFLY3QtcHlEbmxmSzN1dXJSdlREVVo2SFllZGhtbDQxZ2tGbXhsWi02eVN6M093T1pOeTZtRE9kUWNmcS02ZkFBMXIydWR4c1dYZzlyZDNHMkFIZ0pKU1ZuY2VMZHp0RU9GOVcxRWFmVWNLVzV4eVUtX3g0UC1KbDYyQ09wbE53dVVZTlB1c092VlJSMHJGclk5UURmSkZtS3ktYnpCSFRsbTNnS21KVjNiWUZKV3JtNXFZVnA3N2Y4UFdQOHR0d2dFVTRRLUFadzdVbEJrUm1TMDhSOWhfUU9rc3Y5bzlBRUtZTy12SG5MYmpJdWtfZGJHYjVlNExtN1dacktGMGpkUUI0Wmg4Vm9iREhlRk9vazhFR1R2MG90bkFHdVJvWlhRV1kwU0R6XzQzRW9DTG00bnZBcXY3YzM3VHVfUU8xX2RXbjlBVWNzRXRZTWNrYWpSWkdPckdPc2p4NWlycFVGV1BnbUN0bG9ISXl5OEJMd9IB4gNBVV95cUxOVjRNV1BIc2VSUGg3YnNCUUNRUG0yUFNHWVZ4NTRHNG1JMnVZRUkzZ2c4LXRmRHJKbmpSa1Z5YXNxSmFTdlg1OGYzS1NJNXVLdmdaSU1lMklOdDNVYkktTEVzdlNZXzZxTm15aGpybHBJWS1nUnNzdE80MkZHVGt2a1pTNEhPUnUxenIyTm9wZW1SZTZWRjcxRXFhODZzTTFqd2ROSG1UTTR3cG01VmVJQWdWSVY0ZTZabEc3RHNySU9BR05GNmdYcHdKMExyYk1oSl9WdWNBRkk0RDZ6bzFmTG9jYzlFUjJ1bGxwNFE1dU15TG4xZUpFQlp0ak9ockRFR2k0MlF6NnZuZnZ5R1l5QkNtUG9pbmJZN185ek16ajY5ZVZiWDFjM0Fvc21zSW9hd1QxcVFCZGx6NzhkdGYtUk5LWG45NDk1MUVQUFVtdzltRmNtTzcxWm12d2FyaUd2cjVzeDdDN0FfRnByZFRPN0lOYk0xUGxpa3ZsUGxILXV1Q0JnWmM1OVZaTE03VjZMeG9vUjdvaVExZC04Y2pZWV8yRjM2SjVOdURzUnM3ekRGYUY3Q0tja1JIY0JESnYzXzN3U2xibld2YUpYS2dBbzk0S0UyaXpTTVZIbWRVTkxGdw?oc=5",
+      "title": "Advanced drones on their way to Hamas, and Israel acts to intercept them",
+      "summary": "Advanced drones being transferred toward Hamas prompted Israeli interception and security actions.",
+      "original_title": "مسيرات متقدمة في طريقها إلى حماس.. وإسرائيل تتحرك لمنعها",
+      "original_language": "ar",
+      "source": "alarabiya.net",
+      "published": "2026-08-27T17:08:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "WEAPONS",
+      "country": "Palestinian Territory",
+      "region": "Gaza",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Operational weapons interdiction targeting arms smuggling to Hamas.",
+      "related_articles": []
+    },
+    {
+      "id": "8ee88b857e2eb6fe",
+      "incident_id": "inc-7a76f1459388c91f",
+      "url": "https://arynews.tv/balochistan-announces-rewards-for-arrest-of-nine-female-terrorists",
+      "title": "Balochistan announces cash rewards for arrest of nine female militants",
+      "summary": "The government of Balochistan has announced cash bounties for information leading to the arrest of nine female militants.",
+      "original_title": "Balochistan announces rewards for arrest of nine female terrorists",
+      "original_language": "en",
+      "source": "arynews.tv",
+      "published": "2026-08-27T13:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Pakistan",
+      "region": "Balochistan",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Official counter-terrorism measure offering financial bounties for the apprehension of specific militant suspects.",
+      "related_articles": []
+    },
+    {
+      "id": "a23d423029bae843",
+      "incident_id": "inc-8fbe4b2ff9051015",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOcFlvdFNqVW5sRHVFRllrMzVENHBhMkY3bXBrNGttSE9FamhpZ2M1emduZXd0ekhlUzRtU1ZtNTBZbGY3QUZYY1FnNjZNTGJoZUE3OWRjQllDNElON05URmZ0VHNLUnhrYkE3bHZlNFlycTQ1UkpmcXlaUHF2b1lMMjNSLTJPOW1zZy1uOWdIVjlicGtOS050TjV6QlR2VGZRdW9tRlFUd2QzX0VQMzFsVGZxZmZqakxHbFNuWkY1eUo0S1dLZnpaekNNaWY5eUVQVjRuSnBnQUlROEJ1UnBac1g0bVd5ZHFqUkpWVGo0ZVJ0VmQzMWFCLWYweWFVTk9FNzdvR1BFNUc0OUt2eG8tS2lxZC1zRWhJcmtRLVg3RjgwOUJCb0NxQ1hrMWlubWlMcUR6WkpXc2Vydk9hdUpoUHRR0gHHAkFVX3lxTFA3eGZGMFBBTEViM3lRMlVjZTVlaGVZanM2YUYyY0paSG5rUnpLbk1KUVU1TXh5dk1uUklBSG9ZNlhMQndZRkE1R1o0SWhSXy1BOE5NeGVKY1FoSmFOSkxnUTVnQkRnQVVZVjFBSU53b0JOYklvQjJGdXNtcElodWdvNzBTY0VGZWZfNklsZm5IYjF6eUp0OERRVklPS2pHOHRGYnFKdFRKeC0wVEhVREwzMkFDbDBzZjlsNHZtSk1UZWdONUFFa3RCVXEyX2ZpYlJuRWg1VXhUU1Q1bWl5bTNLcGVCSTJKRExtS3FzRWFNcS1MNmZieFRBLWdqRjFDT211bDRveE5LSVBCRXFjUzlHa0d5cTBKV2hNcGluUmQ2UFVZQW10dHFUbF9IZnJyMk5JWlpBUVY0cGpfWDZoYjd2ckZXdkVTZw?oc=5",
+      "title": "Iraq announces thwarting of drone manufacturing attempt and pledges weapons control",
+      "summary": "Iraqi authorities announced they have thwarted an attempt to manufacture drones and pledged to consolidate weapons control.",
+      "original_title": "العراق يعلن إحباط محاولة تصنيع مسيرات ويتعهد بحصر السلاح نهاية سبتمبر",
+      "original_language": "ar",
+      "source": "الجزيرة نت",
+      "published": "2026-08-27T11:56:47+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "WEAPONS",
+      "country": "Iraq",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Operational disruption of illegal weapons manufacturing.",
       "related_articles": []
     }
   ]
