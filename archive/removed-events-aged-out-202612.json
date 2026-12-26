@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-25T17:50:37.159531+00:00",
+  "removed_at": "2026-12-26T11:49:34.983023+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -22533,6 +22533,287 @@
       "ai_relevance_score": 80,
       "ai_relevance_reason": "Operational disruption of illegal weapons manufacturing.",
       "related_articles": []
+    },
+    {
+      "id": "1c30524a2950c3d7",
+      "incident_id": "inc-77c0b0d06c487dc1",
+      "url": "https://www.kikar.co.il/police/temple-mount-terror-plot-isis-arrests-north",
+      "title": "Two suspects arrested for planning Temple Mount attack and pledging allegiance to ISIS",
+      "summary": "Israeli authorities arrested two suspects on suspicion of planning a terrorist attack at the Temple Mount and pledging allegiance to ISIS.",
+      "original_title": "תכנון פיגוע בהר הבית : שני חשודים נעצרו בחשד לשבועת אמונים לדאעש",
+      "original_language": "he",
+      "source": "kikar.co.il",
+      "published": "2026-08-28T09:15:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ARREST",
+      "country": "Israel",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete arrest of two individuals linked to ISIS plotting an attack at the Temple Mount.",
+      "related_articles": []
+    },
+    {
+      "id": "76bb56120056d187",
+      "incident_id": "inc-ba3c61d0f95f68ce",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY2lCSDl1Y3NOUzMtR2NVd3pyNFZ0Rk9TYVRCRkVQOEtEZU94NFYtMkIxcW9GLWkzRFlPU2Q4aFBfZXFCblR2WXVhbkVVWnVkeGdGRHI5SmdDa2dJdUh6R09tQmxDRklmci1rTGp5b0NXNXNoRk8tVGhyR3R0MmpUdA?oc=5",
+      "title": "Troops raid ISWAP camp, kill 21 terrorists in Adamawa",
+      "summary": "Nigerian military troops conducted a raid on an ISWAP camp in Adamawa, killing 21 terrorists.",
+      "original_title": "Troops Raid ISWAP Camp, Kill 21 Terrorists In Adamawa",
+      "original_language": "en",
+      "source": "LEADERSHIP Newspapers",
+      "published": "2026-08-28T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Adamawa",
+      "ai_relevance_score": 95,
+      "ai_relevance_reason": "Concrete military operation against a named terrorist group.",
+      "related_articles": [
+        {
+          "title": "Army raids Boko Haram/ISWAP camp in Adamawa, kills 21",
+          "original_title": "Army raids Boko Haram/ISWAP camp in Adamawa, kills 21",
+          "original_language": "en",
+          "summary": "The army raided a Boko Haram/ISWAP camp in Adamawa, killing 21 militants.",
+          "published": "2026-08-28T07:00:00+00:00",
+          "source": "Punch Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0teW1KUXItUlBmdkJ0V2VVNEtIRk5KU0YzbEtWWWwzVHFuc0hjckFhb09fY2hhOWxuMUVSaHJTdDBUUWYtVHZ0MGdCVEdiMzA1SWNCS21jaGM2RnAtcWt2aDV1ZmVhclNsaVFrclhDVU1ac1F5amJoOTFaWnNXZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4b79d9be5f5c8b92",
+      "incident_id": "inc-e853980e0dea37b6",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejQ1U0YzaVJ5T2t6ZjF4Q2hYODdSQUs2d3hMMFZicldDd1gyLWdZdzZVVTBGajFhYlk0eTBiQVFPNDJhVld6eTQxTzY4cmpybDRubFhjYmxCdU4xQVFMRUdqeWpUTkxkMTVud2VkaVQ3NGFsMURTd1IzS0V0LWhMSzlhQ21ySThKamtaUElaWDZ1d3Fianc?oc=5",
+      "title": "Nigerian troops foil ISWAP attack in Borno and Sokoto, neutralizing 27 terrorists",
+      "summary": "Nigerian military forces foiled an ISWAP terrorist attack across Borno and Sokoto states, neutralizing 27 terrorists and recovering ammunition.",
+      "original_title": "Troops foil ISWAP attack on Borno, Sokoto, neutralise 27 terrorists",
+      "original_language": "en",
+      "source": "The Guardian Nigeria News",
+      "published": "2026-08-28T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Borno and Sokoto",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Major counter-terrorism operation neutralizing ISWAP militants and foiling an attack.",
+      "related_articles": [
+        {
+          "title": "Troops foil ISWAP attack on Borno, Sokoto, neutralise 27 terrorists",
+          "original_title": "Troops foil ISWAP attack on Borno, Sokoto, neutralise 27 terrorists",
+          "original_language": "en",
+          "summary": "Troops foil ISWAP attack on Borno, Sokoto, neutralise 27 terrorists The Guardian Nigeria News",
+          "published": "2026-08-31T04:00:00+00:00",
+          "source": "The Guardian Nigeria News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejQ1U0YzaVJ5T2t6ZjF4Q2hYODdSQUs2d3hMMFZicldDd1gyLWdZdzZVVTBGajFhYlk0eTBiQVFPNDJhVld6eTQxTzY4cmpybDRubFhjYmxCdU4xQVFMRUdqeWpUTkxkMTVud2VkaVQ3NGFsMURTd1IzS0V0LWhMSzlhQ21ySThKamtaUElaWDZ1d3Fianc?oc=5"
+        },
+        {
+          "title": "Troops foil attack on Borno town, kill 26 terrorists in multiple operations",
+          "original_title": "Troops foil attack on Borno town, kill 26 terrorists in multiple operations",
+          "original_language": "en",
+          "summary": "Troops foil attack on Borno town, kill 26 terrorists in multiple operations businessday.ng",
+          "published": "2026-08-30T15:05:27+00:00",
+          "source": "businessday.ng",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUxjUWdOazgtNUxubnFucEViNWRzLUt5dmZrVUJOdFJXTHNUM202MXlRQ2pTaEZVMnBtRkY3YjgyRGpUNGdpOXRremRZc0VVS1Z6c0JZUWpseldfTlNyTnRPSlRqUTRkbjBTQUgzWDU2a1E5ZDd2MWZsbWxLdmoyRGhlX3J0TnhXTnh2UjlETTZrdUJmVlhWc1BvVjlkNTRCbk5uT3BkM3g4RjVBV251ZA?oc=5"
+        },
+        {
+          "title": "Troops foil terrorist attack in Borno, recover ammunition",
+          "original_title": "Troops foil terrorist attack in Borno, recover ammunition",
+          "original_language": "en",
+          "summary": "Troops foil terrorist attack in Borno, recover ammunition TheCable",
+          "published": "2026-09-01T08:16:00+00:00",
+          "source": "TheCable",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRzJkWTRMbUxYenVRM0pmRmc0ZW9zNTJRVUlDdmt5d0tMWHlUQzFsdDJKSjlmY1dPRVlSaHJ5SjdUa1R6N3FHSk5kaFdwVTc3QmZUTld1VlF4VjllZ1NHOE9qQklOWklDSGxZMlpXUFpMbTBXcWs2QWU3aFdZRV9YVFBLTU4xdHdf?oc=5"
+        },
+        {
+          "title": "Troops Repel Terrorist Attack In Borno, Recover Ammunition",
+          "original_title": "Troops Repel Terrorist Attack In Borno, Recover Ammunition",
+          "original_language": "en",
+          "summary": "Troops Repel Terrorist Attack In Borno, Recover Ammunition TVC News",
+          "published": "2026-09-01T09:14:00+00:00",
+          "source": "TVC News",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0NkZkx6V3FPVy0zZE14WWtTUTktS2tES0s3WmxRTlVtYl8teW9rNm1HVExDbC1BaTBrem1FNGt0dzZaTjJlTW5SeUg1OHVJdEwyV3Q5ajVzenROb3J3T1czZTZETUlDTDFLV0loVzRvWmJKdTYxenlWM1BsblM3Tm02cldYVVA2?oc=5"
+        },
+        {
+          "title": "Nigeria: 26 terrorists killed in clashes with the army",
+          "original_title": "Nijerya: Ordu ile teröristler arasındaki çatışmalarda 26 terörist öldürüldü",
+          "original_language": "tr",
+          "summary": "Turkish-language report on the Nigerian military killing 26 terrorists during clashes.",
+          "published": "2026-08-31T04:04:25+00:00",
+          "source": "turkish.aawsat.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQazcyRDNwUTl1S185d0J5cXFwMlNTV2V2SzgxNEFFYXRUTlRCYnlZR3FWQ1lDczRNTFNEcklKUDc0N0ZXMjRCdThjWHNtNzBtWGQ1em5pRXU4RFpBSHMyYmdVaTdBb3p6ZDdzMHIyMHVDZm9kcnJybXZFWE96bk1OZmgxX0ZPWnBNNk4yajJhOGxFQW10clJLY0ZDSHVTeG1VSTctRXQ2U2pmaVh4NlVSeHlnOUdsaXhYZGcyVWtBblE2Yldma1J2QmdNV3ZNSm5zcklQTEQzRjhqNktCRUI0T1JYcjF6SGhZTGpnSmlNeHZoQVNQemRCVkpRRlNlZDZnVXVGTVE3WEc?oc=5"
+        },
+        {
+          "title": "Armed Attack in Nigeria: 11 Farmers Lost Their Lives",
+          "original_title": "Nijerya'da Silahlı Saldırı: 11 Çiftçi Hayatını Kaybetti",
+          "original_language": "tr",
+          "summary": "An armed attack carried out by unidentified assailants in Nigeria resulted in the deaths of 11 farmers.",
+          "published": "2026-08-31T16:02:16+00:00",
+          "source": "Haberler",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkR6UzkwZ09jaHBFOWNWd1RLU3NDdFNHa2M4aW9yR290V3Exa1Y4SnZsWFBpX19NcnBlYmdSeExGYkExS28zdHd5RkxqZ3Vad0p0RkpreTktYlpNLTVXOXdzS2hWcGg1VnBESE1YaU5jYkdTbWJFYUVvLWR2a2g5TGV1cjRNZFVvN01BQ05zWGlIWmlYd205aEZrVdIBmwFBVV95cUxPQkR6UzkwZ09jaHBFOWNWd1RLU3NDdFNHa2M4aW9yR290V3Exa1Y4SnZsWFBpX19NcnBlYmdSeExGYkExS28zdHd5RkxqZ3Vad0p0RkpreTktYlpNLTVXOXdzS2hWcGg1VnBESE1YaU5jYkdTbWJFYUVvLWR2a2g5TGV1cjRNZFVvN01BQ05zWGlIWmlYd205aEZrVQ?oc=5"
+        },
+        {
+          "title": "Armed Attack on Farmers in Nigeria: 11 Dead",
+          "original_title": "Nijerya'da tarlada çalışan çiftçilere silahlı saldırı: 11 ölü",
+          "original_language": "tr",
+          "summary": "An armed attack on farmers working in a field in Nigeria resulted in the deaths of 11 people.",
+          "published": "2026-08-31T16:04:21+00:00",
+          "source": "bursadabugun.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTktJa2xycGticnZaeGFHRjI2ZXNpOGpJcWpHQU5RXzBzdFJpREIweHcwOGZJLVU5Ukg5cElFN1BvYjJaM3psWHVWN1RYUGxpaGMxOVFEVllOcjdGc0UzelcxYTRreTF5VExsWWY4RnB2alVkVVZGQUFIMldUa0NPSm82dVRGQlE0RnZ1U1VESzZ5bjJ3SnRhYWl4VkRBWHY1MXBJcVNHUEg4U08yNGlz0gGvAUFVX3lxTFBOS0lrbHJwa2Jydlp4YUdGMjZlc2k4aklxakdBTlFfMHN0UmlEQjB4dzA4ZkktVTlSSDlwSUU3UG9iMlozemxYdVY3VFhQbGloYzE5UURWWU5yN0ZzRTN6VzFhNGt5MXlUTGxZZjhGcHZqVWRVVkZBQUgyV1RrQ09KbzZ1VEZCUTRGdnVTVURLNnluMndKdGFhaXhWREFYdjUxcElxU0dQSDhTTzI0aXM?oc=5"
+        },
+        {
+          "title": "Nigeria: 26 terrorists killed in clashes with the army",
+          "original_title": "نيجيريا: مقتل 26 إرهابياً خلال مواجهات مع الجيش",
+          "original_language": "ar",
+          "summary": "Twenty-six terrorists were killed during military clashes with the Nigerian army.",
+          "published": "2026-08-31T21:43:44+00:00",
+          "source": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOdl9hQl9LVmNsQl9LaVB1OW5CN0Jjc2NuektQbVhLNWswaEtxWG02TDdaQ2VnWktsa3lzbHhkSTV4enBad09ZajltaFRyaHAyWEJEUlE5TDg2OFBxekRfX1phbkZaZkNxSklvV29JLUZ6Zy13YWtBOVVFZGNKTnJtcGl2amt0RzFpTjVONExNS1BPZkQ4Ums0dXVuSFh1ZVFoRkpaMWp6eUoxVTRRNUNEZzFNSHdONV92SmRFVXJDNkJPWkpWSWRvOWRNZ2ttcTQ0VmZOem5JWWFGb3dldEoxS2J0aHNkUXlJQ04zWHJFeGl6WFZ4bDdZT3kzSElmWldSa2ZQNzZ4bGZWaFpsaVJUVEtQNEJQb3psTnJWVVVUQnhOeDhNTVE2dDFaTkwyMFpIdmQ2b1JMcFctWVZGNTVka3kxQ3NkdFRmYVk1RkZtR0NzQWpnbjZqNVcxdk80S2MyZHVmTHg1c0N6bzhXX21GbWxRUGRiY2twUW94ckxybDhtS21JTHZ0QnBGM1pHRjFRZ1l4cnlmT3RKelI1SFNzR0tLU1l5V1AyNk4wNVpVU3I3ZGxCRXlSX2JfaGktUWJLU1NTaGw2ODNYUDFNX19KTWcyNTJvalRjU0FUTDJjRQ?oc=5"
+        },
+        {
+          "title": "Troops Kill 26 Terrorists and Injure 4 Soldiers in Borno",
+          "original_title": "4 Soldiers Injured As Troops Kill 26 Terrorists In Borno",
+          "original_language": "en",
+          "summary": "Nigerian military forces neutralized 26 terrorists and foiled an attack in Borno State, resulting in four injured soldiers.",
+          "published": "2026-08-28T07:00:00+00:00",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZUpKdEpaaHRObnp6MW9ldkQtc3BrVDVkQjV1VjlaeVk0c2NVUEpTSG5sWUpHNllScGptMVg2TkcyYWxUYjZJT0lJdVVxN0JLaXZVVXItaXQzYlE4RUtUVkpaem5XQkdZbHJaNGpuTkd3TEFoZzJRWTRrSzNfWFhBblNMeGdXUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6ea2be640b576b18",
+      "incident_id": "inc-1107653be71beb1c",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWU5QbEdxM2NHcHQ0V3pxRWNwaGhmdGM4V20xZ3lmZS03dVVXcl9CUWFzTV9hTXozZWZmbEhEOGludGxLUEtBMVBvd2VsbWhBeXhXeVJsdTJFZnJnV1l2dTRhV3VJcENsSmlGWTVHLTRfR2MyclAwYkdkYlpDUjVIU0FXeWlHX2UzMWc?oc=5",
+      "title": "Removal of high-risk radioactive material from facility",
+      "summary": "Authorities have removed high-risk radioactive source material from a facility to prevent potential misuse.",
+      "original_title": "High-risk radioactive source material removed from key facility",
+      "original_language": "en",
+      "source": "Interesting Engineering",
+      "published": "2026-08-28T07:00:00+00:00",
+      "category": "Radiological/Nuclear",
+      "categories": [
+        "Radiological/Nuclear"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Security operation involving high-risk radioactive material.",
+      "related_articles": []
+    },
+    {
+      "id": "b7fe7d856ea9d41e",
+      "incident_id": "inc-14a5f6216986e40f",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR3VRRlJFbzYtUXN4WXJCYTVGRDFNZ0NXX2ZOWldKbV9nT2xXa0kyYmt5dFJLNVgtd1RXVHQ2ZW96TmlFblJVbDEtM0NuZTg2WnBBRjBuR25ncVRaZlg3NGtKU0Jnbk0xV0FVSDBWd2VCLWhxcjFLc3ExTGhJc2NYZDNETERwaDFnc3F1MnhsNnFNVkNyM21fQ0pfMkRfN1RpMHfSAaIBQVVfeXFMTzhyd0lJaEVDbTF0UldJVXVqUTc1RTR0c0hLWGdwMVhBT1otZi1nU1ZLaERmcEdEMGpGbDY3VEdOZzVQZ0FRMjJQUWJvMEtyM1ItLWw2Y0QxNG1PQ2w4UzdpMkZ1dS1EZzctYlQzbHJOaU0xU3JIV1VIbWVfc1JJR1JZT3JfZENkUGh0LThpNU9iMngwbTBFN2FKcFZ1TFZ0cV9R?oc=5",
+      "title": "IAEA report on drone incidents at Zaporizhzhia NPP",
+      "summary": "The IAEA has confirmed multiple drone incidents occurred at the Zaporizhzhia nuclear site.",
+      "original_title": "МАГАТЭ сообщила о нескольких инцидентах с дронами на ЗАЭС",
+      "original_language": "ru",
+      "source": "DW.com",
+      "published": "2026-08-28T07:00:00+00:00",
+      "category": "Radiological/Nuclear",
+      "categories": [
+        "Radiological/Nuclear"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "Ukraine",
+      "region": "Zaporizhzhia Oblast",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Official international body response to the security incident at the nuclear facility.",
+      "related_articles": [
+        {
+          "title": "IAEA official comment on drone strikes at Zaporizhzhia NPP",
+          "original_title": "Глава МАГАТЭ призвал к сдержанности после атаки беспилотников на Запорожскую АЭС",
+          "original_language": "ru",
+          "summary": "IAEA head calls for restraint following reports of drone activity at the Zaporizhzhia nuclear site.",
+          "published": "2026-08-28T07:00:00+00:00",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxQT2JQeDRIbWNrVHBVLW9fZnB6d1g5Qk83SUtnVFF1VVFZVGZGSFNCZW9wcGFXY2VHUzdqSlNBODRRTk5EbFZmODRfY2FoNFJvMk1USkRWVjlCU2luZnV6ZE1mcXhwRjhTRURpd0RsWjdPZHlaTUtTdmNpNFQtMXd3S2ZyQWdXYU9HSWdiam1zWE1XcXlmd0RQYkRfNXZfMGwzYmlFcmRoeldZSkZ0WndHOTFxTENvWE5rWjZaaDdaQzJhc0hyRVo4aUF0dlJ2aWFiZU9nRl94VEctZnJUaExkSFBBSE9sQ1JaUk5rVVVwVFNweGtRa19iMkxybGVXNnBBeGhJRjZiZXN4UTNBYVdON1ByUUtScWtvWko5OGZiTlRsTlFoZ2MtQVRNejFxcEliREM2RmFiZGJMMnBwLURpcFZHTWszRERhNF9oZ0dwX1NubzZONjY0Q3N0cm9PT0VnTWZ5M016Mng0UmNSUDJNbGMySVdVcW1Da19xZHEwblJpVmlOTHloRm9tU1hkQmxaQzFhQzRJWWZJNDJPZmtCTkktbjJlNW84OENVOVU4N0JPTkkyZWx0M05jc2dVYkFhWXJZbnNBQ2ttMFg5eldwT2oyQno1bUliWkhZMkZ0S3dnQUo4SkdOSG9JWWdjZUZ6MXhSR0hrZy1qc1hMbDlhWWgwOXZsSlNHVjM3UEt1bnZPV01EekJCaTZPR0dOY3lZdEJHcGhfdXFjLVlaYzZIN0g5cVVrb1VEMGJhSlQwU3E5dExyakZFOENNU3NRZVhnQlBWQld4VGF6eGN4dDAwamsxU2xkdU9NYllPV2hQRU5vSDMwM3hiWDNFRWFjQW9NaEd0MU5QODdyeUY4QjVRaE0xaFlQZVhWd19WRFZmcw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "db06ad76c5366273",
+      "incident_id": "inc-9928c45f46375cf8",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLVh0bm1hRGpya2xfblQtODNRa0tYODZZS0lPUkJOSktjTUR5ZmVvb1V2akF6VWFHZ0Frb1NpcE5sTURqckhwMDlGc3hLZ2hhQXhPd1l5X2E2ZUJMS0RmUTlScU95T2gzdUowUV9DQWVZT3JJMkNUeTN0TkVEMnYwaF9CT3hwNG1KT1dtd2VTMEpXaEt1WUJqWkxmcEg1cUNjb0hF?oc=5",
+      "title": "JNIM ambush kills 19 Malian and Russian troops in Tombouctou",
+      "summary": "An ambush carried out by JNIM has killed 19 Malian and Russian troops in Tombouctou.",
+      "original_title": "JNIM ambush kills 19 Malian, Russian troops in Tombouctou",
+      "original_language": "en",
+      "source": "zagazola.org",
+      "published": "2026-08-28T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "JNIM",
+      "primary_event_type": "ATTACK",
+      "country": "Mali",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete reporting of a JNIM terrorist attack resulting in military casualties.",
+      "related_articles": []
+    },
+    {
+      "id": "59d75eb60997fffa",
+      "incident_id": "inc-650013de712d27d6",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWUtBM09nZmpMR3E2djZGZktlYlhudDR1NzN0dkNyNm9ZU0VSUG55aEYzQzVNU3VWVTlRbS1VUUdlcUhVYU5zYk9FU0lwbVZ0cFVva0F3Qm9vMTY2QTE4MzBnQVl1d3VIZHpWQmdZdUVCRjZvdDQxVlFKVGJnWmlXOUNwc2xxR3RZOFpQVWNkY1V3a2RyXy1obFB5OGlfNFZ4WkV6X052VEZ3QUM5Q1lvamF6X08yLUxTR19LcmhB?oc=5",
+      "title": "Two suspects captured in operations targeting FETÖ network",
+      "summary": "Turkish security forces apprehended two suspects during operations targeting the current activities and structure of the FETÖ network.",
+      "original_title": "FETÖ'nün güncel faaliyetlerine yönelik soruşturmada 2 şüpheli yakalandı",
+      "original_language": "tr",
+      "source": "TRT Haber",
+      "published": "2026-08-28T05:56:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "FETÖ",
+      "primary_event_type": "ARREST",
+      "country": "Turkey",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete security operation resulting in the apprehension of suspects linked to the FETÖ network.",
+      "related_articles": [
+        {
+          "title": "FETÖ'nün güncel faaliyetlerine yönelik soruşturmada 2 şüpheli yakalandı",
+          "original_title": "FETÖ'nün güncel faaliyetlerine yönelik soruşturmada 2 şüpheli yakalandı",
+          "original_language": "tr",
+          "summary": "FETÖ'nün güncel faaliyetlerine yönelik soruşturmada 2 şüpheli yakalandı Anadolu Ajansı",
+          "published": "2026-08-28T10:05:13+00:00",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkhPbFE2Q0tOd2Z6VzU1NktNZFNYUnVBZl9OejhzWmFfb2hRR2RpYzh4dmdoZk5rSy1rb2ZQUVhfdzVXdlBRQjVTcmNESWRyNU1ZbUw3ekd2VDB6VGowY1Y1Wkxiem1FV0xyQ21vLXo5emdRQXZoOTVGd1YtRTFabzdkcktLN05ldGREcENFVzVoOER6WFJOM0lCRGZLX2RPRjd1VkFiRXQ0Q2FiUmhn?oc=5"
+        },
+        {
+          "title": "FETÖ'nün güncel faaliyetlerine yönelik soruşturmada 2 şüpheli tutuklandı",
+          "original_title": "FETÖ'nün güncel faaliyetlerine yönelik soruşturmada 2 şüpheli tutuklandı",
+          "original_language": "tr",
+          "summary": "FETÖ'nün güncel faaliyetlerine yönelik soruşturmada 2 şüpheli tutuklandı TRT Haber",
+          "published": "2026-08-31T15:10:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTThnYXdDSWJHcVluLWVWT2dDbWFkbEJNRDVNNWJTbUtUdlhfM2owdjMxU3pBYnlXRFJpYV9keXBlRFhmbTBaTHlvS3hHNXlqVzhhYzNhdGhBZjZpeTktLW16QkFDT3lKek1nQU1BXzdmUHpteTBqWlRIVEVhVURtbGxQNklHd19sQzEyQjVxX2FLZHdrVGoxMXE3S1JuUHRZS2JjdjNib0s3RUlxVzZYNjZyak1rb2N1TzJHY1kxRQ?oc=5"
+        },
+        {
+          "title": "Operation against FETÖ's IT structure: 10 suspects detained",
+          "original_title": "FETÖ'nün bilişim yapılanmasına operasyon: 10 şüpheli yakalandı",
+          "original_language": "tr",
+          "summary": "Turkish security forces detained 10 suspects in an operation targeting the digital and IT network of the FETÖ terrorist organization.",
+          "published": "2026-09-01T05:59:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHFDZEN4cU1oWTJ5UElCcEFvczhFQWk5WjRZajZLWlFFdXVfY19wdEhjc05KUjNfdjVXU2NhMTVOVUczY29fZ1hONjQ5MUttYWpLX2JVcVcyYllJQ2hSdlBGV24xN0p1LU01ZUNGdmR0akxJQndrNU5xZ2s0RnBma3lsemNidDJ0RXBnVHRsSjlHdUNuNExWLW9PbGZPWUstTmRlV2JuYnNjTkZYZnZn?oc=5"
+        }
+      ]
     }
   ]
 }
