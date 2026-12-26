@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-26T11:49:34.983023+00:00",
+  "removed_at": "2026-12-26T17:51:03.431129+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -22814,6 +22814,130 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHFDZEN4cU1oWTJ5UElCcEFvczhFQWk5WjRZajZLWlFFdXVfY19wdEhjc05KUjNfdjVXU2NhMTVOVUczY29fZ1hONjQ5MUttYWpLX2JVcVcyYllJQ2hSdlBGV24xN0p1LU01ZUNGdmR0akxJQndrNU5xZ2s0RnBma3lsemNidDJ0RXBnVHRsSjlHdUNuNExWLW9PbGZPWUstTmRlV2JuYnNjTkZYZnZn?oc=5"
         }
       ]
+    },
+    {
+      "id": "b11a7fc65154bdde",
+      "incident_id": "inc-dc306b88db87c926",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03MDZVdU5fWFBvNGpGZmxRZnlUX0FsczdMcGYyZlJ6Y2I2Smtod21UdlItczFRMC00NkxuUjFzNFRpVnlRQ19hX1hmeXB0dEx3OTVTSU1mNDlPQ3VhS1RZQ2J6dDBLZDJMR21tOGdCS2VvdE9EVWdseHlR0gF6QVVfeXFMTm5yYWlzeWVFa01maHlXRE41TXZ2cjE5bUZXdHJ5N3JTV0lyM2pCZUhwd3Y1empJMWR4NEZPcElPazdRU0dZT2k0OGd0Qmo1UTlhMk9QdWRTekhwb2ZfN1BXWDNCMmZuWXpiSjI3RnZkS2piOXc0LUVKRkE?oc=5",
+      "title": "Eleven suspects arrested for attack on military personnel in Ceuta expelled to Morocco",
+      "summary": "Eleven out of twelve individuals arrested in connection with an attack on military personnel in Ceuta have been expelled to Morocco.",
+      "original_title": "Expulsados a Marruecos once de los doce detenidos por el ataque a militares en Ceuta",
+      "original_language": "es",
+      "source": "El Mundo",
+      "published": "2026-08-28T17:11:11+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Spain",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports on the deportation to Morocco of 11 suspects previously arrested for an attack on military personnel in Ceuta.",
+      "related_articles": []
+    },
+    {
+      "id": "39a8e15b7a695464",
+      "incident_id": "inc-ced2562d5f35c099",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMlFhR1BNcFZwUUgtZk1JMzRoZUVCaGM3UURXU2FPcmdJWjM5em5YVG9MRWNsb0lqNVpZdnVfSEpRLXRXZC1BdDV3dkpwUldNblFwSXRlaGV4WjF3Y0tzRFZ2QmZSRVloai11bFM3a2NFNTR3Nkh2cVFiWnY0aWxFSUZmaXpLNzlkY2lqdnhla3RGb2RCcEllUkpB?oc=5",
+      "title": "Iraqi Kurdish soldier killed in ISIS attack in Makhmour",
+      "summary": "An Iraqi Kurdish soldier was killed during an attack carried out by ISIS militants in the Makhmour region.",
+      "original_title": "Iraqi Kurdish soldier killed in ISIS attack in Makhmour",
+      "original_language": "en",
+      "source": "کردپرس",
+      "published": "2026-08-28T15:00:35+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ATTACK",
+      "country": "Iraq",
+      "region": "Erbil / Ninawa",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete terrorist attack by ISIS resulting in a soldier's death.",
+      "related_articles": []
+    },
+    {
+      "id": "4cad1ae1d2012e56",
+      "incident_id": "inc-3c57e09da6aeb300",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVUxVLVRNb1ZvcDFEbmhCdTR3emdaelBCQlQ1alFZUmxIOHBDX1h1b00xOUtSNlhMTWNkMGFSRVJNcEZrRXRnajJhMmdnT2xMR2R6TTMwS3BDMW5DS25QWExCcnJiWlpTMVpWQ3BULU1MOEdZUUdmQ09xWkl6WjJjMVI3LWtmWmFfMGNNbl9aT2pWOWNYYTdWU1JFU0hSRHBPMWJmazZOWTlhRlhMNFV1cHZPdW9zMFUtUE1oMjNhT2hqTEU?oc=5",
+      "title": "Israeli army says it killed three \"terrorists\" in the occupied West Bank",
+      "summary": "The Israeli military reported that it had neutralized three terrorists during an operation in the occupied West Bank.",
+      "original_title": "L'armée israélienne dit avoir tué trois \"terroristes\" en Cisjordanie occupée",
+      "original_language": "fr",
+      "source": "France 24",
+      "published": "2026-08-28T13:23:39+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Counter-terrorism operation by security forces eliminating a militant cell leader.",
+      "related_articles": [
+        {
+          "title": "Three terrorists, including former Jenin terror cell senior Qais Bitawi, killed in security forces operation",
+          "original_title": "בפעילות מיוחדת של כוחות הביטחון: חוסלו 3 מחבלים בג'נין בהם קייס ביטאוי, בכיר בהתארגנות הטרור בג'נין לשעבר",
+          "original_language": "he",
+          "summary": "Israeli security forces killed three terrorists in Jenin, including Qais Bitawi, a former senior figure in the Jenin terrorist network.",
+          "published": "2026-08-28T14:39:07+00:00",
+          "source": "idf.il",
+          "url": "https://news.google.com/rss/articles/CBMi5wlBVV95cUxQbzVxNGxoc25XSy1TVURLTGJsRTB6RzFMZEh0ZXotV0c2MTZ3ZUZvSmZ1TjRtOVJQZGNqUkFBYU02c1VnTjZibjdfZkVGcFo0b0hGSGpsd29CejdMSTczek1Qam5iZ0lMMzA2eWl0ZGxTbkNQUEc5bUN5dHVXQmxta0pHTUIyb2lVLUJSTHEzdVVmYkM3eDdyZWgxRkxOTzhBejBnUzBXTUR6WkZPRmZyVXVSZjhyODEtODhmSWFBWUU3YzZnSHlGMExaX2lnT21MMmhxWGk5OC1tQ2t5U0l4YlFRNnY2VVFJWTAtT0lhTmNpZkhTUXdNemxWa1VYVGUwaUxHb2sxcV9QMVMweWVOaFpDVmR1UUkyazlycG55NjNUZ3gzaEMtV0h5bmpDNnhfR2J6alM1NzJXZ0pGNVdkWmF0ZlBNOWJsMzJnczE4bVdKWFRybDAxQXJ4M2NpQ0Z1Z1lDY01hX3JWUXZGaGg3SlhWVWhKbDRqUEk2RHZaZ0dQTDdhXzdKaXJLcTVnaFlGbVBtLUhzSDUxNHJLRUJfMlY3X3VEZEJ5UFE4R3R0YndGUUhHakFGNHVSRnpLcEZMYTlsMVRORllBNnlqbndWZHFhcHhGaVBuQmhkZWdCRTdfR0dDZmQwQjN0bUdUYlNIRFZpR2VYbkdnbEVZSEVieDVPMHRDeVhrZy0yVUdPMWZjbllUZ2hWV3lSc3JSMGl0dWZ4OXkzN3NjLXYyQktCXzdhUXRzUjlud2s4bFFXbEdVcHZUdkc3S0JVdF9PdS1JTjE4dzJCUFJYYWhvbU9mTTd0M3JObXh0WndkbDJ3ZER0Z0JZTTljSWtFVGlqLVpncVBGM1J3SG1tVVpaa3BhLTA5NVZVVVBJdW5Qc2ZZUjVQdjVsUXgtcEtRUU5zQUVCODJhR2l3ZTV5cndXd3M0Ul9uUll4RTQ5bjA0MjFGbXUxTEdxOHVRUHpZSGg3TkxFbzRGTEhEaUtUTnJXQzE2WFY4bzAyX3B0c1BBMFpWSWc2TzYxaUpsenJxQWdOTlYyVnd5Ty1hWUJTaTA2bkVhRjdSYVlQT2Z3Q0stVXRWcDhNWXMxd3N1MS1DdVdjb0lPaGJycHljTUYydERhdUNjUUoyLXlpSE9PV21WcEJEOVFPczdqaGg4eDVJZmlfTkVzMXFVLUlIRGtZMWU1NVlUM3dVaWJUUkVIWHh4UzhvRFBFVXEwbjRtbmJucm5YbFFEUzFlZGtvdHg1SXd5WTRNem9XSURldi1YeDE3aVhpSndWejZNdU5hNHZWQnpsNDdMc3J6amxvXzZHQ3VEX2ViUlFVeHA5RHY2NVdCTVZ1Y0xFYUtKYXNiMXluMzJ1ZFlQb2taNW5sZkRJV1ptOFdmX2hPaTlqTFd1eEZFbklOS0tYNW5KaDJuZWlpcUhfQXJJQ2VmSFN5eldsQ0JGWTYtTGV3ZDVoVkNZaXoxY3hWaFplY0x5Ti01eWRYMXoyNHVwdlY1TFpEWTZMTXdYRkVuYlV1dHFIQzdDdWQtcjJxRngzM2diZDdGdHdIcGhSRUhYMWxQd1lIT0VBcFVqbU9raGMtS3owTFRRR3FJR1VxZW5VRWFMLXZZSUJ5T3ZJcTE0NkNnY3JaeURGSk1pQS0yVEt0eWVDTEhEWWxVeGhWZjNmUWNFQVlN?oc=5"
+        },
+        {
+          "title": "Senior Hamas operative targeted and killed in Jenin",
+          "original_title": "חיסול מדויק בג נין : בכיר החמאס נמחק מהמפה",
+          "original_language": "he",
+          "summary": "A senior Hamas operative was killed in a precise security strike in Jenin.",
+          "published": "2026-08-28T16:30:00+00:00",
+          "source": "kikar.co.il",
+          "url": "https://www.kikar.co.il/security-news/idf-eliminates-hamas-commander-jenin-bitawi"
+        },
+        {
+          "title": "Dans une frappe en Cisjordanie occupée, l’armée israélienne dit avoir « neutralisé trois terroristes »",
+          "original_title": "Dans une frappe en Cisjordanie occupée, l’armée israélienne dit avoir « neutralisé trois terroristes »",
+          "original_language": "fr",
+          "summary": "Dans une frappe en Cisjordanie occupée, l’armée israélienne dit avoir « neutralisé trois terroristes » Le Monde.fr",
+          "published": "2026-08-28T14:34:56+00:00",
+          "source": "Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPdjZjdXlvZlRoRGZndXk5Vk5paENpdjU1RXYwWlg1QTlTWF9lTlBtejc0OHF2UFZtUkVuNk0wS21JS0RiWEttT2ExblVYYnRnVUMtZ0ZSVzNySWJwZVFDa1g0czlabTRRRk9faWxkWDdCZmNzNzJwSVB0U3RQWHRBaV91V0JyQ21yeEsxbzRONXNHaVJsQkxkdjlIQ2pCRGU2R2dWbDI5ZW5ucDhjdjVnQUxadUZoMjdURVRva0VUV1pSTXVld0NJdTgyckRGLUxKOXZCdzNfX2huQlgwQjhtdDF3V1NFZFBINV9pM3k2U1Q4OWtlRE9YVm9CdzFobGtoQ0c5MWpSSHktMmdCV0t1UzJB?oc=5"
+        },
+        {
+          "title": "Terrorists targeted and eliminated in an airstrike in Jenin",
+          "original_title": "על הכוונת - ראש התארגנות טרור: מחבלים חוסלו מהאוויר בג'נין",
+          "original_language": "he",
+          "summary": "Israeli security forces carried out an airstrike in Jenin, eliminating terrorists including the head of a local terror cell.",
+          "published": "2026-08-28T13:23:39+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtcXZkYnkzTnlWRnptUE95c2NaVTM2LXFZX3NLS2txYWw0Y0E0UHBOSmJhVEJBNEUyN0M4dDFJT3NUU3dHdFhiSXl5djAtdHJXZXVSb1RuR2l4VFU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b77e5662a06e0154",
+      "incident_id": "inc-fa52b72ef79cacf8",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTTJWZDJyYnEyaDdUT0pyU3VaVmkxa2lWNUFFT0FwVkQ2VUdKSjZMTU1makJlX2hBUWVydXFZX2hTZ0FqZW5hZ1pGQXVMVXlTbUVVRzN4SWNuWTVNa0FNSURlNnNRUE5hWFNocEVQeFozd2RoMmVIWDVsaWhJUWJwZ25aSURxMzJuZWVpQm9mSFFkVWMzRFhqZTZOZzFYdXh6OXhnWnF4RktkeGZCS1pjSW1uT3YzeFpibWJkSnIzaEpXMldE?oc=5",
+      "title": "Former South West Leader Denies Al-Shabaab Alliance Following Baidoa Clashes",
+      "summary": "The former leader of Somalia's South West state denied forming an alliance with Al-Shabaab following clashes in Baidoa.",
+      "original_title": "Somalia: Former South West leader denies alliance with Al-Shabaab after Baidoa clashes",
+      "original_language": "en",
+      "source": "Garowe Online",
+      "published": "2026-08-28T12:31:15+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "OTHER_CT",
+      "country": "Somalia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Security developments and political fallout involving Al-Shabaab clashes and alleged militant links.",
+      "related_articles": []
     }
   ]
 }

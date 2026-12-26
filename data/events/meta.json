@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "948b41735c00c7cea72d13181f4739a9be98847bd844271d5d77c2075d9a5b2b",
+  "events_sha256": "a2f848e88bd3697470fad463b661db4ea587223870cbcc17a4b94c18aa1d3fda",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 3628,
-      "bytes": 22717356,
-      "sha256": "40221769e9fbdc0f899cb63d1a57c2f18bc69981de5673942bd9ab7b4ba47fce"
+      "events": 3677,
+      "bytes": 23098909,
+      "sha256": "3b048c164cd740497ba92dc84e83a490d7dc0488f90b0ae02d241e38a7fdf8e4"
     },
     "2026-11": {
       "events": 4156,
@@ -61,9 +61,9 @@
       "sha256": "6ce08bb2f17330faa10fb1b5327dde503b1961185905f480287dda6204eb4455"
     },
     "2026-08": {
-      "events": 84,
-      "bytes": 506750,
-      "sha256": "534f975f08b543d230638559f20bb4c7b00cb00782eadad3e5e8d7706ba031bc"
+      "events": 80,
+      "bytes": 491298,
+      "sha256": "3201b43ff440efa0ff920b1193d046b8234e0e35fc1707c8fefc957e18049e5a"
     }
   },
   "metadata": {
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-26T11:19:00.824726+00:00",
-      "last_attempt_at": "2026-12-26T11:19:00.824726+00:00",
-      "published_at": "2026-12-26T11:50:02.352646+00:00",
+      "run_started_at": "2026-12-26T17:19:13.944486+00:00",
+      "last_attempt_at": "2026-12-26T17:19:13.944486+00:00",
+      "published_at": "2026-12-26T17:51:31.309220+00:00",
       "recent": {
-        "candidates": 3377,
-        "reviewed": 3377,
-        "cached": 2658,
-        "new_reviews": 719,
+        "candidates": 3338,
+        "reviewed": 3338,
+        "cached": 2471,
+        "new_reviews": 867,
         "official_auto_accepted": 0,
-        "retained": 181,
-        "rejected": 3196,
+        "retained": 252,
+        "rejected": 3086,
         "pending": 0,
         "status": "complete",
-        "calls": 19,
-        "primary_calls": 18,
-        "overflow_calls": 1,
+        "calls": 27,
+        "primary_calls": 23,
+        "overflow_calls": 4,
         "reasons": [],
-        "window_start": "2026-12-23T11:19:00.824726+00:00",
-        "window_end": "2026-12-26T11:19:00.824726+00:00"
+        "window_start": "2026-12-23T17:19:13.944486+00:00",
+        "window_end": "2026-12-26T17:19:13.944486+00:00"
       },
       "backlog": {
-        "candidates": 692,
-        "reviewed": 692,
-        "cached": 652,
-        "new_reviews": 40,
+        "candidates": 713,
+        "reviewed": 713,
+        "cached": 685,
+        "new_reviews": 28,
         "official_auto_accepted": 0,
-        "retained": 2,
-        "rejected": 690,
+        "retained": 0,
+        "rejected": 713,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -273,25 +273,23 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1219,
-          "empty_feeds": 513,
-          "throttled": 10,
-          "deduplicated_urls": 288,
-          "failed": 1
+          "successful": 1220,
+          "empty_feeds": 514,
+          "throttled": 6,
+          "deduplicated_urls": 288
         },
         "gdelt": {},
-        "errors": 1,
-        "status": "partial"
+        "errors": 0,
+        "status": "complete"
       },
       "reasons": [
-        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7639,
-        "retired": 461,
-        "cancelled_history": 462,
+        "expired": 7636,
+        "retired": 476,
+        "cancelled_history": 467,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -304,15 +302,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 19,
-          "used_today": 19
+          "used_this_run": 24,
+          "used_today": 43
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 1,
-          "used_today": 1
+          "used_this_run": 4,
+          "used_today": 5
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -321,50 +319,49 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 12309,
-        "unlocated": 687,
-        "completed_unlocated": 687,
+        "located": 12350,
+        "unlocated": 691,
+        "completed_unlocated": 691,
         "outcome": "success",
-        "processed_this_run": 33,
-        "review_required": 470
+        "processed_this_run": 49,
+        "review_required": 473
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-26T09:28:43.111722+00:00",
+          "last_attempt_at": "2026-12-26T15:28:49.389365+00:00",
           "status": "partial",
-          "reviewed": 144,
-          "pending": 493,
-          "candidates": 637,
-          "recent_pending": 18,
-          "backlog_pending": 475,
+          "reviewed": 142,
+          "pending": 479,
+          "candidates": 621,
+          "recent_pending": 0,
+          "backlog_pending": 479,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 45,
-            "searched_queries": 45,
+            "attempted_queries": 50,
+            "searched_queries": 50,
             "failed_queries": 0,
-            "pending_queries": 5,
-            "complete": false,
-            "stop_code": "queue_capacity_reached"
+            "pending_queries": 0,
+            "complete": true,
+            "stop_code": ""
           },
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-26T11:50:54.337183+00:00",
+      "finalized_at": "2026-12-26T17:52:41.733503+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 1
+        "gemini-3.5-flash-lite:503": 4,
+        "gemini-3.1-flash-lite:503": 1
       },
       "health": {
-        "state": "degraded",
-        "reasons": [
-          "few_events_published"
-        ],
-        "events_published_last_24h": 74,
-        "events_published_median_14d": 151.5,
-        "new_reviews": 719,
+        "state": "healthy",
+        "reasons": [],
+        "events_published_last_24h": 83,
+        "events_published_median_14d": 145.0,
+        "new_reviews": 867,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -380,63 +377,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 26 Dec, 12:49 Paris: Recent high-impact counter-terrorism developments include a deadly clash in the Lake Chad region of Chad resulting in the deaths of 56 soldiers, the FSB thwarting a car bomb attack plot in Moscow, Russia, and an extremist attack on a chapel in Nipepe, Mozambique, causing 32 fatalities.",
+      "overview": "As of 26 Dec, 18:51 Paris: Recent high-impact developments include a deadly extremist attack resulting in 32 deaths at a chapel in Nipepe, Mozambique, a significant seizure of two kilograms of Uranium-238 in Moldova, and the targeted killing of a prominent ISIS leader by US Central Command in northwestern Syria. These operations and incidents underscore persistent cross-border terrorist activity and proliferation threats.",
       "developments": [
-        {
-          "event_id": "1eeb01e0f6db3d91",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "Death toll of Chadian soldiers in clash with Boko Haram rises to 56",
-          "detail": "Clashes between Chadian military forces and Boko Haram militants in the Lake Chad region resulted in 56 soldiers killed and 145 wounded, prompting a major pursuit operation.",
-          "location": "Chad, Lac"
-        },
         {
           "event_id": "a508b2502c56ba8f",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Extremist attack on Nipepe chapel kills 32",
-          "detail": "An extremist attack on a chapel in Nipepe, Mozambique, resulted in 32 deaths, according to local church leadership.",
+          "headline": "Mozambique: Nipepe attack on chapel killed 32, archbishop says",
+          "detail": "An extremist attack on a chapel in Nipepe resulted in 32 deaths, according to local church leadership.",
           "location": "Mozambique"
         },
         {
-          "event_id": "8a71109a3ca2e824",
-          "severity": "HIGH",
-          "category": "Counter Terrorism Action",
-          "headline": "FSB claims to have thwarted car bomb attack in Moscow",
-          "detail": "The Russian Federal Security Service reported disrupting a car bomb attack plot and arresting connected suspects in Moscow.",
-          "location": "Russia, Moscow"
-        },
-        {
-          "event_id": "d982853154262a5f",
-          "severity": "HIGH",
-          "category": "Weapons",
-          "headline": "Seizure of 74 Grad Rockets on Siniyah Island in Salah al-Din",
-          "detail": "Security forces successfully seized a cache containing 74 Grad rockets on Siniyah Island in Salah al-Din province.",
-          "location": "Iraq, Salah al-Din"
+          "event_id": "c993ed5f2efabbed",
+          "severity": "CRITICAL",
+          "category": "Radiological/Nuclear",
+          "headline": "Two kilograms of Uranium-238 seized in Moldova",
+          "detail": "Law enforcement authorities seized two kilograms of Uranium-238 during a specialized operation in Moldova.",
+          "location": "Moldova"
         },
         {
           "event_id": "5fc8b2cf4e83ddbc",
-          "severity": "HIGH",
+          "severity": "CRITICAL",
           "category": "Counter Terrorism Action",
-          "headline": "Senior ISIS leader killed in airstrike in northwestern Syria",
-          "detail": "US Central Command announced the successful elimination of a prominent ISIS leader during a targeted airstrike in northwestern Syria.",
+          "headline": "CENTCOM: Senior ISIS leader killed in airstrike in northwestern Syria",
+          "detail": "US Central Command announced the successful elimination of a prominent ISIS leader in a targeted airstrike in northwestern Syria.",
           "location": "Syria, Northwestern Syria"
         },
         {
-          "event_id": "efac5d41fdbb4462",
+          "event_id": "1aba14f19e153aa9",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Chad: Death toll of soldiers rises following clashes with Boko Haram",
+          "detail": "The death toll among military personnel has risen following intense armed clashes with Boko Haram militants in the Lake Chad region.",
+          "location": "Chad, Lake Chad"
+        },
+        {
+          "event_id": "c2687850ff0b5589",
           "severity": "HIGH",
           "category": "Counter Terrorism Action",
-          "headline": "Brazil police thwart attack plots targeting Congress and airports",
-          "detail": "Brazilian law enforcement successfully thwarted planned explosive attack plots targeting the national congress and airports ahead of the presidential inauguration.",
-          "location": "Brazil, Brasília"
+          "headline": "Kuwait announces thwarting of two terrorist plots",
+          "detail": "Kuwaiti security authorities formally announced the successful disruption and foiling of two separate terrorist plots.",
+          "location": "Kuwait"
+        },
+        {
+          "event_id": "3d3949ddddad3e50",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Two police officers killed in attack in El Tambo, Cauca",
+          "detail": "Two police officers were killed in an armed attack involving rifles and explosives directed at a police station in El Tambo, Cauca.",
+          "location": "Colombia, El Tambo"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-26T11:49:55.874221+00:00",
+      "generated_at": "2026-12-26T17:51:27.456545+00:00",
       "candidate_events": 80,
-      "top_hash": "326b744ce13c44ef8a00d1fce35044fc40741c4dcc759006c22f8f4e957203e6",
+      "top_hash": "a0fbe1d806e28aa6f0b2a539ee60e03dc38440bb524c242ceeade093c5428245",
       "top_event_count": 10,
       "reused": false
     },
@@ -714,10 +711,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 80,
-      "corroboration_hold_listed_outlet": 8,
-      "already_reviewed_articles": 2691,
-      "duplicate_input_articles": 8891
+      "corroboration_hold_same_minute_burst": 104,
+      "corroboration_hold_listed_outlet": 14,
+      "already_reviewed_articles": 2612,
+      "duplicate_input_articles": 8876
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -799,8 +796,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-26T11:50:02.352646+00:00",
-    "number_of_events": 12996,
+    "last_updated": "2026-12-26T17:51:31.309220+00:00",
+    "number_of_events": 13041,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -813,23 +810,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 18,
       "ai_for_every_event": true,
-      "cached_events": 12963,
-      "ai_processed_this_run": 33,
-      "ai_pending_at_start": 33,
-      "city": 4764,
-      "region": 4011,
-      "country_capital": 3534,
-      "unlocated": 687,
-      "mapped_total": 12309,
-      "high_confidence": 11170,
+      "cached_events": 12992,
+      "ai_processed_this_run": 49,
+      "ai_pending_at_start": 49,
+      "city": 4781,
+      "region": 4024,
+      "country_capital": 3545,
+      "unlocated": 691,
+      "mapped_total": 12350,
+      "high_confidence": 11211,
       "medium_confidence": 1236,
-      "low_confidence": 590,
+      "low_confidence": 594,
       "methods": {
-        "ai_city_geonames": 4637,
-        "ai_region_coordinates": 4008,
-        "ai_country_capital": 3533,
-        "ai_unlocated": 216,
-        "unresolved_city_no_capital_fallback": 435,
+        "ai_city_geonames": 4654,
+        "ai_region_coordinates": 4021,
+        "ai_country_capital": 3544,
+        "unresolved_city_no_capital_fallback": 438,
+        "ai_unlocated": 217,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 96,
         "reviewed_unsupported_point_withdrawn": 17,
