@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "b1cdb99590ed4a36f25f4971432ae4277d2c90b2706874d2164dbc4126d2f3b2",
+  "events_sha256": "5b96ad7782c494c61a37488fa716c8c93d8372ea9a58c0568045463774a8180b",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,14 +41,14 @@
   ],
   "months": {
     "2026-12": {
-      "events": 3549,
-      "bytes": 22167327,
-      "sha256": "764c3cf8884481685f1081236fa4b0b42b6567d6890d7d835475f3a3421837fc"
+      "events": 3597,
+      "bytes": 22487516,
+      "sha256": "9fa20f51e7a9d3b51e592c50d374170f74b9b5791693972f6a2613139af6e4eb"
     },
     "2026-11": {
       "events": 4156,
-      "bytes": 25921106,
-      "sha256": "1291d72dd6e4fcd143678e7232f91088cb2a4f272bd330f2b27f6210bdacb9c4"
+      "bytes": 25921173,
+      "sha256": "3e58aabc28216b23b5fd435d2122e43893df15f6e1ce88a4b177aaf8bc9a874e"
     },
     "2026-10": {
       "events": 3625,
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-25T17:18:48.651749+00:00",
-      "last_attempt_at": "2026-12-25T17:18:48.651749+00:00",
-      "published_at": "2026-12-25T17:50:59.243104+00:00",
+      "run_started_at": "2026-12-26T05:19:12.173437+00:00",
+      "last_attempt_at": "2026-12-26T05:19:12.173437+00:00",
+      "published_at": "2026-12-26T05:52:29.630539+00:00",
       "recent": {
-        "candidates": 3526,
-        "reviewed": 3526,
-        "cached": 2653,
-        "new_reviews": 873,
+        "candidates": 3453,
+        "reviewed": 3453,
+        "cached": 2566,
+        "new_reviews": 887,
         "official_auto_accepted": 0,
-        "retained": 150,
-        "rejected": 3376,
+        "retained": 202,
+        "rejected": 3251,
         "pending": 0,
         "status": "complete",
-        "calls": 25,
-        "primary_calls": 24,
-        "overflow_calls": 1,
+        "calls": 26,
+        "primary_calls": 23,
+        "overflow_calls": 3,
         "reasons": [],
-        "window_start": "2026-12-22T17:18:48.651749+00:00",
-        "window_end": "2026-12-25T17:18:48.651749+00:00"
+        "window_start": "2026-12-23T05:19:12.173437+00:00",
+        "window_end": "2026-12-26T05:19:12.173437+00:00"
       },
       "backlog": {
-        "candidates": 630,
-        "reviewed": 630,
-        "cached": 605,
-        "new_reviews": 25,
+        "candidates": 645,
+        "reviewed": 645,
+        "cached": 607,
+        "new_reviews": 38,
         "official_auto_accepted": 0,
         "retained": 2,
-        "rejected": 628,
+        "rejected": 643,
         "pending": 0,
         "status": "complete",
         "calls": 1,
@@ -273,23 +273,25 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1220,
-          "empty_feeds": 498,
-          "throttled": 10,
-          "deduplicated_urls": 288
+          "successful": 1219,
+          "empty_feeds": 492,
+          "throttled": 6,
+          "deduplicated_urls": 288,
+          "failed": 1
         },
         "gdelt": {},
-        "errors": 0,
-        "status": "complete"
+        "errors": 1,
+        "status": "partial"
       },
       "reasons": [
+        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7646,
-        "retired": 451,
-        "cancelled_history": 456,
+        "expired": 7703,
+        "retired": 468,
+        "cancelled_history": 462,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -302,15 +304,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 25,
-          "used_today": 47
+          "used_this_run": 24,
+          "used_today": 71
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 1,
-          "used_today": 4
+          "used_this_run": 3,
+          "used_today": 7
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 1,
@@ -319,12 +321,12 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 12244,
-        "unlocated": 680,
-        "completed_unlocated": 680,
+        "located": 12283,
+        "unlocated": 689,
+        "completed_unlocated": 689,
         "outcome": "success",
-        "processed_this_run": 32,
-        "review_required": 465
+        "processed_this_run": 50,
+        "review_required": 471
       },
       "categories": [
         {
@@ -349,20 +351,20 @@
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-25T17:51:55.330903+00:00",
+      "finalized_at": "2026-12-26T05:53:51.787927+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 1
+        "gemini-3.5-flash-lite:503": 3
       },
       "health": {
         "state": "degraded",
         "reasons": [
           "few_events_published"
         ],
-        "events_published_last_24h": 68,
-        "events_published_median_14d": 154.0,
-        "new_reviews": 873,
+        "events_published_last_24h": 75,
+        "events_published_median_14d": 154.5,
+        "new_reviews": 887,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -378,63 +380,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 25 Dec, 18:50 Paris: Recent counter-terrorism developments include Kuwaiti authorities thwarting two major terrorist plots orchestrated by ISIS and Al-Qaeda against vital infrastructure and religious gatherings. In Russia, the FSB successfully neutralized a planned car bomb attack in Moscow and detained suspects. Meanwhile, security forces in Colombia thwarted a major attack by neutralizing 78 explosives and 10 cylinders along the Pan-American highway in Cauca.",
+      "overview": "As of 26 Dec, 06:52 Paris: Recent counter-terrorism developments include the FSB thwarting a car bomb attack plot in Moscow, Russia, heavy clashes between the Chadian army and Boko Haram in the Lake Chad region resulting in numerous casualties, and a deadly extremist attack on a chapel in Nipepe, Mozambique, that left 32 people dead.",
       "developments": [
-        {
-          "event_id": "ba1b2d305970b0fa",
-          "severity": "CRITICAL",
-          "category": "Counter Terrorism Action",
-          "headline": "Kuwaiti Interior Ministry foils two plots by Daesh and Al-Qaeda",
-          "detail": "The Kuwaiti Interior Ministry announced the preemption of two separate terrorist plots orchestrated by ISIS and Al-Qaeda targeting vital infrastructure and religious gatherings, leading to multiple suspect arrests.",
-          "location": "Kuwait"
-        },
         {
           "event_id": "8a71109a3ca2e824",
           "severity": "CRITICAL",
           "category": "Counter Terrorism Action",
           "headline": "FSB claims to have thwarted car bomb attack in Moscow",
-          "detail": "The Russian Federal Security Service reported thwarting a car bomb attack plot in Moscow, arresting involved suspects.",
+          "detail": "The Russian Federal Security Service (FSB) reported successfully thwarting a car bomb attack plot in Moscow.",
           "location": "Russia, Moscow"
         },
         {
-          "event_id": "38b5988536018be9",
-          "severity": "HIGH",
-          "category": "Counter Terrorism Action",
-          "headline": "Army avoids major tragedy on Pan-American highway by finding explosives",
-          "detail": "The Colombian Army intercepted a truck carrying a large cache of 10 explosive cylinders and 78 components in Cauca, preventing a potential massive attack.",
-          "location": "Colombia, Cauca"
+          "event_id": "1aba14f19e153aa9",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Clashes in Lake Chad leave 11 soldiers and 60 suspected jihadists dead",
+          "detail": "Heavy combat between security forces and militants in the Lake Chad region resulted in the deaths of 11 soldiers and 60 suspected jihadist insurgents.",
+          "location": "Chad, Lake Chad"
         },
         {
-          "event_id": "d982853154262a5f",
-          "severity": "HIGH",
-          "category": "Counter Terrorism Action",
-          "headline": "Seizure of 74 Grad Rockets on Siniyah Island in Salah al-Din",
-          "detail": "Security forces successfully seized a significant cache consisting of 74 Grad rockets on Siniyah Island in Salah al-Din province.",
-          "location": "Iraq, Salah al-Din"
+          "event_id": "a508b2502c56ba8f",
+          "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "Mozambique: Nipepe attack on chapel killed 32, archbishop says",
+          "detail": "An extremist attack targeting a chapel in Nipepe, Mozambique, resulted in 32 deaths according to local church leadership.",
+          "location": "Mozambique"
         },
         {
           "event_id": "ad4b73efb606d7a4",
           "severity": "HIGH",
           "category": "Arrests",
           "headline": "Germany Detains Two Latvian Suspects Over Alleged Weapons Factory Attack Plot",
-          "detail": "German authorities detained two Latvian nationals who were suspected of planning an attack against a weapons factory.",
+          "detail": "German authorities detained two Latvian nationals suspected of planning an attack against a defense weapons factory.",
           "location": "Germany"
         },
         {
-          "event_id": "a4ba8df466871d83",
-          "severity": "SIGNIFICANT",
-          "category": "Terrorist Financing",
-          "headline": "Guardia Civil dismantles jihadist financing network in Valencia",
-          "detail": "The Spanish Guardia Civil dismantled a network linked to the financing of Hamas in Valencia, resulting in multiple arrests.",
-          "location": "Spain, Valencia"
+          "event_id": "d982853154262a5f",
+          "severity": "HIGH",
+          "category": "Weapons",
+          "headline": "Seizure of 74 Grad Rockets on Siniyah Island in Salah al-Din",
+          "detail": "Security forces successfully seized a significant cache consisting of 74 Grad rockets on Siniyah Island in Salah al-Din province.",
+          "location": "Iraq, Salah al-Din"
+        },
+        {
+          "event_id": "efac5d41fdbb4462",
+          "severity": "HIGH",
+          "category": "Counter Terrorism Action",
+          "headline": "Brazil police thwart attack plots targeting Congress and airports",
+          "detail": "Brazilian police thwarted planned attacks targeting the national congress and airports prior to the presidential inauguration.",
+          "location": "Brazil, Brasília"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-25T17:50:52.971697+00:00",
+      "generated_at": "2026-12-26T05:52:24.597870+00:00",
       "candidate_events": 80,
-      "top_hash": "5b68e0c3c6f317a3f147e0c5615cc6162a1db6b6a8f204b128953c7e71ed2eb0",
+      "top_hash": "9cd709755793706655e9fc6c60302578f287d9328b5b6aaf89b46dae4c2b1f3a",
       "top_event_count": 10,
       "reused": false
     },
@@ -712,10 +714,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 56,
-      "corroboration_hold_listed_outlet": 5,
-      "already_reviewed_articles": 2738,
-      "duplicate_input_articles": 8865
+      "corroboration_hold_same_minute_burst": 67,
+      "corroboration_hold_listed_outlet": 7,
+      "already_reviewed_articles": 2642,
+      "duplicate_input_articles": 8869
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -797,8 +799,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-25T17:50:59.243104+00:00",
-    "number_of_events": 12924,
+    "last_updated": "2026-12-26T05:52:29.630539+00:00",
+    "number_of_events": 12972,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -811,23 +813,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 19,
       "ai_for_every_event": true,
-      "cached_events": 12892,
-      "ai_processed_this_run": 32,
-      "ai_pending_at_start": 32,
-      "city": 4742,
-      "region": 3985,
-      "country_capital": 3517,
-      "unlocated": 680,
-      "mapped_total": 12244,
-      "high_confidence": 11114,
-      "medium_confidence": 1225,
-      "low_confidence": 585,
+      "cached_events": 12922,
+      "ai_processed_this_run": 50,
+      "ai_pending_at_start": 50,
+      "city": 4757,
+      "region": 3999,
+      "country_capital": 3527,
+      "unlocated": 689,
+      "mapped_total": 12283,
+      "high_confidence": 11151,
+      "medium_confidence": 1229,
+      "low_confidence": 592,
       "methods": {
-        "ai_region_coordinates": 3982,
-        "ai_city_geonames": 4615,
-        "ai_country_capital": 3516,
-        "unresolved_city_no_capital_fallback": 430,
-        "ai_unlocated": 213,
+        "ai_country_capital": 3526,
+        "ai_region_coordinates": 3996,
+        "ai_unlocated": 216,
+        "ai_city_geonames": 4630,
+        "unresolved_city_no_capital_fallback": 436,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 96,
         "reviewed_unsupported_point_withdrawn": 17,
