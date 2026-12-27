@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-26T17:51:03.431129+00:00",
+  "removed_at": "2026-12-27T11:49:05.893586+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -22937,6 +22937,289 @@
       "country": "Somalia",
       "ai_relevance_score": 75,
       "ai_relevance_reason": "Security developments and political fallout involving Al-Shabaab clashes and alleged militant links.",
+      "related_articles": []
+    },
+    {
+      "id": "28a71420f5361dbe",
+      "incident_id": "inc-85e13d4fb77ee06a",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFlzY0lTRWtRQjVDMFd3aFpGVFhSckc1OVU2WFJ5UFJCZU9NWGpESzRrWDVYZW9YR3N3T2VybldtTUhTTFE4MEJtdXR6VFp1QkNMWXdBaVZOTGM0QVJXRHBFT0pCMDFqeUlJa1ZUbW1udzRfN1E5YUl4bGVITmZMUERfbkhublRKSmd6QWJlSDIyelVLbHVGQzFIdGNGcEQtUkFkUUk3a3NpRU5qYVJ2U2JNaVBsZGEtQWVz0gHAAUFVX3lxTE5uNUR2WW9uc1N0Z3YtekJQRDVhUTFmMkRpc19LbVRmS3JsN0pWZUExeE5objRjTzZlLWMxaXBPZHY5dFRBYWdpeEpMRGU2T0Y4UEcxWHV0Q1ZfOTd4QjhIZnVZMEpoRzZLUDdxS1RhbU1FR3J5UHEwamZSMGJVSXpTc2lLbUZsdXFwT2txa3pfdDZDaklmTFZUMlBFd2JMNzVRVE9wejVaQTVYUjFwWXZzZlpKajBORWJqbkxxNEQ1dg?oc=5",
+      "title": "Troops arrest 3 alleged terrorist collaborators, destroy enclaves in Kaduna, Katsina",
+      "summary": "Nigerian troops arrested three suspected terrorist collaborators and destroyed insurgent enclaves during operations in Kaduna and Katsina states.",
+      "original_title": "Troops arrest 3 alleged terrorist collaborators, destroy enclaves in Kaduna, Katsina",
+      "original_language": "en",
+      "source": "Vanguard News",
+      "published": "2026-08-29T08:38:36+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Kaduna and Katsina States",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete military operation resulting in collaborator arrests and enclave destruction.",
+      "related_articles": []
+    },
+    {
+      "id": "9680f9286106103d",
+      "incident_id": "inc-f066cb942f1e0e84",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1hMWFI2RDVlRm43cHdiMTJoMnZMRE5GUExRYXcyYmROLXdIRXIwZHFHQjU1N0gxM2ZSSERkSVBvdnY4N2dVSkUzbzNCUnI1RmpvM2Izd3ZlTnR5a1gyd0ZhSGdRZHg0V3JiREpwbldDWkhHNWFvM2FkUmVub04xZGhNOG1wbzR2Y1pUa2RaRHg0SlpFQ2Jr?oc=5",
+      "title": "Troops repel terrorist attack in Kukawa and neutralize several insurgents",
+      "summary": "Military troops successfully repelled a terrorist attack in Kukawa, neutralizing several attackers.",
+      "original_title": "Troops Repel Terrorist Attack in Kukawa, Kill Several",
+      "original_language": "en",
+      "source": "THISDAYLIVE",
+      "published": "2026-08-29T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete counter-terrorism military operation responding to a terrorist attack and neutralizing attackers.",
+      "related_articles": [
+        {
+          "title": "Troops repel terrorist attack in Kukawa, neutralise 26",
+          "original_title": "Troops repel terrorist attack in Kukawa, neutralise 26, destroy 10 motorcycles",
+          "original_language": "en",
+          "summary": "Military troops repelled a terrorist attack in Kukawa, neutralizing 26 attackers and destroying 10 motorcycles.",
+          "published": "2026-08-29T07:00:00+00:00",
+          "source": "ZAgazola",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWhqbDluQ0xjUHZ1ZWtqeVlMdjhtWGl6NncxbjcySEN3Q296M2xsVDFiRVhXc09wN3Zvdm9kcmktWjJUNEhydVhnZUd4eF9XOVM0NFozMldVM3NTM0hTWDhFNjJrX1Z6ekdqRG5uWE9FSDVsbWF5aEw5bTVRVmNHbEZIaFVmdGR3WENIdHZBWFY3UzFDWG8tOXlZbnhPZXE4azFIM1NPVWlaamN1MHNBVDZFcXpkWTVhNXdSLTN3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5aa4dcc731d469c8",
+      "incident_id": "inc-d08ae085647a3f96",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMi11d3hudURQazNrNWtQUm54TDVvaHdPb1BJZDVxWWM4c1FlUWlkRWMzVFpfb3pqREVmclB4bDQ0RklxbXl4N3U2QXg0UUZYRHFpd1RQakxOY01OeThRTTZXbUtfNXdXZW9Bc3NQeXBXcWlFN1libkxxT3hKVVQ0TExnSzZGNDBUSExUZ3pJRU10dm1MbE5EdXFSNNIBmwFBVV95cUxQb25lUWNMbFBCd2k5SjlfZFAzckVNcFJBWDRmNG9YbVJpR3JtVF9sRmxJY2U0RU02Nk5tUGNEaGpqUFJadjQxMm9ZMDVoN1kweW5vbUt1WlJZby1YdjNtVkFqZTVxSjVxNUR5YTlnblpfd08wM0R1d2VjR1pfd183NzdXNV8zSFp5MnlvMDVFRHItTEpVQ0N0ODZlNA?oc=5",
+      "title": "Turkish, Somali Forces Free Pirate-Seized Vessel in Somalia",
+      "summary": "Turkish and Somali armed forces successfully freed the hijacked cargo ship MV Lutuf after a 10-day operation, killing 14 pirates.",
+      "original_title": "Turkish, Somali forces free pirate-seized vessel in Somalia",
+      "original_language": "en",
+      "source": "DW.com",
+      "published": "2026-08-29T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Maritime Piracy",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "country": "Somalia",
+      "ai_relevance_score": 95,
+      "ai_relevance_reason": "Major maritime piracy rescue operation resulting in armed engagement and pirate casualties.",
+      "related_articles": [
+        {
+          "title": "Turkish Navy helps free hijacked vessel in deadly battle with pirates: Somalia",
+          "original_title": "Turkish Navy helps free hijacked vessel in deadly battle with pirates: Somalia",
+          "original_language": "en",
+          "summary": "Turkish Navy helps free hijacked vessel in deadly battle with pirates: Somalia A News",
+          "published": "2026-08-29T17:53:56+00:00",
+          "source": "A News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSWVRbjdXZU1JUVVmSDI2X2VGbUNQWmFicS1Xd25RUnQwUm1reVJrcEc4ZEZRZXR3MEtKZWNMNHRZdWIzTnJtMHRTWTZoWW9tME8tUkU4Y1RKUUsyWmZaMEtEN0E0aHJXcm9qQUtmdF9yekFpalZSOVJCbW1tMENnbW9abEQyemFGNGhKbG4xUUxBTWZxc3hweU1Yd3kxRjVQcm1uV0I0c0RTMDhVeVNsOERsMGNxRkRYdnNN0gHAAUFVX3lxTE5BbmhpQmpaN1F5dUQ2VEtfYjRuc25WRHpxMWNQdmlaUndRNS1lZ0FBbC03TEdWTlJZam5nZHZpMzF6ekwwQ0p1UEI5c3JOaWJYTkNheHhXNzY1TFVYdDc0ckNhRHJkZk5UMGZaUGJHNGhhUVZvUktXMXJpUjZUd2pDVHNOUUUtMmJraDhPdGVNbUg4Sk12VmFoWWxiVXVZM0xSZnFPNnNKS2ZGeWJFc3ZNNFhla1RvM25sTjR2QzJIMg?oc=5"
+        },
+        {
+          "title": "Turkish-Somali Forces Rescue Weapons-Laden Cargo Ship Hijacked off Somalia, 14 Pirates Killed",
+          "original_title": "Turkish-Somali Forces Rescue Weapons-laden Cargo Ship Hijacked off Somalia, 14 Pirates Killed",
+          "original_language": "en",
+          "summary": "Joint operations by Turkish and Somali forces freed a hijacked weapons-laden cargo ship, resulting in the deaths of 14 pirates.",
+          "published": "2026-08-29T16:15:08+00:00",
+          "source": "Defensemirror.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSjc2N01XN3MxbDRjUm1mUWJ6YldHd2lzTVRVWDVBdnkxdzRCLWE5dkNUQ1g0UHlZbmdGVVBETVNkdy1pSGtoQ3FPU2x3ZXU2SUNQdGNQNVhiU281RjJ4UTk4dHlaeU9WVkxLdzlSMVBPbE1EcjR4Rjh2c0UxS09Ub2VLdlZCaFYzb0xXcU5CdnJYdFFDVjM5cVdKR1paT2l3QV9FeC1OSU9ORzRTdy10bm1lYkdLMnBBaGg2LWpqRkRZLWRxUjZZY0Zn?oc=5"
+        },
+        {
+          "title": "Turkish, Somali Forces Free Pirate-Seized Vessel in Somalia",
+          "original_title": "Turkish, Somali forces free pirate-seized vessel in Somalia",
+          "original_language": "en",
+          "summary": "Turkish and Somali armed forces successfully freed the hijacked cargo ship MV Lutuf after a 10-day operation, killing 14 pirates.",
+          "published": "2026-08-29T21:00:39+00:00",
+          "source": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMi11d3hudURQazNrNWtQUm54TDVvaHdPb1BJZDVxWWM4c1FlUWlkRWMzVFpfb3pqREVmclB4bDQ0RklxbXl4N3U2QXg0UUZYRHFpd1RQakxOY01OeThRTTZXbUtfNXdXZW9Bc3NQeXBXcWlFN1libkxxT3hKVVQ0TExnSzZGNDBUSExUZ3pJRU10dm1MbE5EdXFSNNIBmwFBVV95cUxQb25lUWNMbFBCd2k5SjlfZFAzckVNcFJBWDRmNG9YbVJpR3JtVF9sRmxJY2U0RU02Nk5tUGNEaGpqUFJadjQxMm9ZMDVoN1kweW5vbUt1WlJZby1YdjNtVkFqZTVxSjVxNUR5YTlnblpfd08wM0R1d2VjR1pfd183NzdXNV8zSFp5MnlvMDVFRHItTEpVQ0N0ODZlNA?oc=5"
+        },
+        {
+          "title": "Turkish Navy Helps Free Hijacked Vessel in Deadly Battle with Somali Pirates",
+          "original_title": "Turkiye navy helps free hijacked vessel in deadly battle with Somali pirates",
+          "original_language": "en",
+          "summary": "The Turkish Navy and Somali forces successfully rescued a weapons-laden cargo ship (MV Lutuf) hijacked by pirates off the coast of Somalia, killing 14 pirates in the operation.",
+          "published": "2026-08-29T14:31:56+00:00",
+          "source": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WWmp3ZkF1RmdtamttVUppd05TVFVvMXNyaDVQc1pIMkRRbHctdHlxM2JuZGwyOGdfcVdnT3NRV3JleXNUVmVIQVpyTENDbXRra2R0c3BR?oc=5"
+        },
+        {
+          "title": "Türkiye, Somalia Forces Free Cargo Vessel Hijacked by Pirates",
+          "original_title": "Turkiye, Somalia forces free cargo vessel hijacked by pirates",
+          "original_language": "en",
+          "summary": "Joint forces from Turkey and Somalia freed a cargo vessel seized by pirates, eliminating 14 pirates during the operation.",
+          "published": "2026-08-30T00:30:33+00:00",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVhURmZUS2dzU0pEVDZwdDJwU2RKYlFERGRKX3R1QTVheVBxODlyaWk2QnQ1cnRZQ0lzUzVVRmtXQndvcTVtS3RfUkJkVWVfcElSVTAzUFhUdTZQREFDNmgtckRxNVJJTU1OQXpWWnZGNW4zdEQtZEcwOTE2RGdPOFNIUXJnMDdndmZyNnNqam1yR2QyMDQ0aVRBR2FISHZLb0ZNaNIBqgFBVV95cUxOak51NWg2SFhJOHJPNDRTQzFmUVNKZVRGbTRLejRUdlNOUUdRSVJTMndYTWJDSTkwWDBKNlFzVEJ0Tk9hcVV1NTBGcHozWTdxckgtTWJrNTJlT3FXS19FNk1tbkcxT01MU0lkZ1NHcjh1Q2J5amVCdXI2Xy1IUVdxblB2aHRnQmJtTHNsc3BJVTVjMTFSV2ZRQ3Rfa3NCYXJIUzBMM09NcTczZw?oc=5"
+        },
+        {
+          "title": "Türkiye and Somalia retake pirate-seized vessel after 10-day operation",
+          "original_title": "Türkiye, Somalia retake pirate-seized vessel after 10-day operation",
+          "original_language": "en",
+          "summary": "Turkish and Somali forces freed a cargo vessel hijacked by pirates in a 10-day operation, resulting in the death of 14 pirates.",
+          "published": "2026-08-30T14:37:33+00:00",
+          "source": "nation.com.pk",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTN2UWNCZnAySXdsN0lRRkJxTU1JbFdXSDQ1bW9xQ1dwN0Z1ODJoQjNKb3BsNjJNZnRDT1RFT2M3cFduaG9lQ0pwNF9QcG1aVnJIRVp6VFRwY21HaHI1X0k1c3l6ZHVWTVZ1ekx1VWVSNWhWWl9MQXJvTFVEWGo1NG5HUDlNaFA1VkhEbUkwdmRGS0VaQXVTUjJ6X1ZxSDg?oc=5"
+        },
+        {
+          "title": "Turkiye and Somalia forces freed cargo vessel hijacked by pirates",
+          "original_title": "Turkiye and Somalia forces freed cargo vessel hijacked by pirates: Authorities",
+          "original_language": "en",
+          "summary": "Turkish and Somali armed forces successfully freed a cargo vessel that had been hijacked by pirates.",
+          "published": "2026-08-30T21:00:00+00:00",
+          "source": "Qatar Tribune",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUhQRXJ5eFZPTXB0YUx5Qm5FRUppWVlNQjVGNzYySmNsTTRvSXFicnVlNnBndFh4U2JNTGQ3WEpqVlY4QVBSWFBDSTVHM25nNXZaTTEzQXBaYmNReVlWMmhQX2FjU2R4ZURuUE1fRzkySFhCUDVIVlRObGc2TUl4RlJ4RFZtR1Rkc3BPblNJNDlGVjBaeVY1bTQ2cVRMUHI1dGRWbHN6M1ZHblc4ODQ0RHRhTXVCZmdiN2h0UmZKVWZ2cTZRSHlsc0E1aUfSAcwBQVVfeXFMTi1IUEVyeXhWT01wdGFMeUJuRUVKaVlZTUI1Rjc2MkpjbE00b0lxYnJ1ZTZwZ3RYeFNiTUxkN1hKalZWOEFQUlhQQ0k1RzNuZzV2Wk0xM0FwWmJjUXlZVjJoUF9hY1NkeGVEblBNX0c5MkhYQlA1SFZUTmxnNk1JeEZSeERWbUdUZHNwT25TSTQ5RlYwWnlWNW00NnFUTFByNXRkVmxzejNWR25XODg0NER0YU11QmZnYjdodFJmSlVmdnE2UUh5bHNBNWlH?oc=5"
+        },
+        {
+          "title": "Turkish and Somali forces free cargo vessel hijacked by pirates",
+          "original_title": "Turkiye and Somalia forces freed cargo vessel hijacked by pirates: Authorities",
+          "original_language": "en",
+          "summary": "Authorities confirm that joint Turkish and Somali forces successfully freed a cargo vessel that had been hijacked by pirates.",
+          "published": "2026-08-31T05:19:42+00:00",
+          "source": "Qatar Tribune",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOE14ejhON3hoOU9PelNLT25zWW5iOFBmTC1VaDFoSjRua3g1MUxWblpoUW51TXNsQUtFaXR4U3ZrMnlfZXpoR1JLbHd0X05aR0VkQ1VUQW9yVGUtVlQzOU1WZS1CdmQwNWlWa1FqTjZ5TlQwcnF1UklBNUh3WmdVQUs3WDM3eWtqa19GdWlRVVBIWldyS1M1LWZMbTFkU3cxRlcxYkhNYUhfdDgyRTRRSXJCOElXZGhXOXdKY0hBWldMYmoxTmd30gHMAUFVX3lxTE4tSFBFcnl4Vk9NcHRhTHlCbkVFSmlZWU1CNUY3NjJKY2xNNG9JcWJydWU2cGd0WHhTYk1MZDdYSmpWVjhBUFJYUENJNUczbmc1dlpNMTNBcFpiY1F5WVYyaFBfYWNTZHhlRG5QTV9HOTJIWEJQNUhWVE5sZzZNSXhGUnhEVm1HVGRzcE9uU0k0OUZWMFp5VjVtNDZxVExQcjV0ZFZsc3ozVkduVzg4NDREdGFNdUJmZ2I3aHRSZkpVZnZxNlFIeWxzQTVpRw?oc=5"
+        },
+        {
+          "title": "Turkish navy helps free hijacked vessel in deadly battle with pirates off Somalia",
+          "original_title": "Turkey navy helps free hijacked vessel in deadly battle with pirates: Somalia",
+          "original_language": "en",
+          "summary": "The Turkish navy intervened to liberate a hijacked vessel during a lethal clash with pirates near the coast of Somalia.",
+          "published": "2026-08-31T08:02:10+00:00",
+          "source": "African Insider",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUUNmN1BETS1Yd1M0N1V2ZkMwUXg0dnNXaEVQZU9PaURGaTM4M2FBUjBlTU9UajREcWFpeGhsYnktTWFGelNBdlJncjN0aHdkLWw5S0h5ZkZYNFBqbk5wMjFtWmpxS2JjUXRuRk95SWtlTVVIN1pFNnpvbFY1YjBpNUpjYW4tNTNzWGNLRW9qZ0RHQUxRUHhkZFplOXZSQ3BnY0YzcHFiUWJuZw?oc=5"
+        },
+        {
+          "title": "Somali and Turkish forces free ship seized by pirates",
+          "original_title": "Somali and Turkish forces free ship seized by pirates",
+          "original_language": "en",
+          "summary": "Somali and Turkish military forces collaborated to free a commercial ship seized by pirates, reportedly killing multiple pirates in the operation.",
+          "published": "2026-08-31T06:49:00+00:00",
+          "source": "irishsun.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnVHRmFUWG5wdHg4a19NV0EyWGlqcUEzd3VLRFNiSF9HY1RCNVlKSm54ckNpRHB4RzBSQndvZ1VnMlctWHE0WVFsRlJRM2JZMHVfaDhmUjJaLUhvVHhzelZLZlZPVVpZMlRrUzhtUkR4d1NzZ0tCLXJKaXBfSm9wMnAtbXRUNmZLNWRuRWFobXBqajF2dEZtbg?oc=5"
+        },
+        {
+          "title": "Somali and Turkish forces free ship seized by pirates",
+          "original_title": "Somali and Turkish forces free ship seized by pirates",
+          "original_language": "en",
+          "summary": "Joint forces from Somalia and Turkey have successfully freed a vessel that was seized by pirates.",
+          "published": "2026-08-31T10:19:00+00:00",
+          "source": "Big News Network.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWdLaE5BcWFCZnNaY2IxSDFYSWN1S09rTC01WEMtcGVtR1FGZ0xSQWNNd01EWEFONy1mR21HWkc1V210U0pCUjUxV0ZUczRUOFZyNmdNZXNJalJjb20wN0U3U2tmVW1nckZkTG5WbGE2WXBMeFUwYWltVE5vZFhEZXpKM1RXeDNjU1E5OWloR2M1M0R2QzdhcDFDMHZnb3BL?oc=5"
+        },
+        {
+          "title": "Turkish Commandos Retake Cargo Ship and Kill 14 Somali Pirates",
+          "original_title": "Turkish Commandos Retake Cargo Ship Killing 14 Somali Pirates",
+          "original_language": "en",
+          "summary": "Turkish commandos successfully stormed a hijacked cargo ship off the coast of Somalia, killing 14 Somali pirates and rescuing the vessel.",
+          "published": "2026-08-30T14:53:58+00:00",
+          "source": "The Maritime Executive",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ2ZGT3VUdzRHOHBrd052ZHBIWmRncmNKUHB1MTc1U2g5ZlpMTDZHaWFDbWlla1NKeFdDSjltXzBXUE13Q1RobVBKbmpua1hOYTBPemUxS0NEREZXV0RTRkZBOU1Dd2hzeVYxYV96OWRGTGVxUVJUd1h1SEJuRlpDdng3VmZSaGg3cFdpRW5WakYtM1Rheko3cWRTQ1MtRVYxRHc?oc=5"
+        },
+        {
+          "title": "Turkey-Somalia forces free hijacked vessel, kill 14 pirates in 10-day operation",
+          "original_title": "Turkey-Somalia forces free hijacked vessel, kill 14 pirates in 10-day operation",
+          "original_language": "en",
+          "summary": "Turkish and Somali forces freed a hijacked vessel and killed 14 pirates during a 10-day joint operation.",
+          "published": "2026-08-30T01:16:27+00:00",
+          "source": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaWtqTW05eGRSVGtDeDFIRmRGRFZTR2FseUlLeFNWOUVXMklXZlM3eXhWRERaWG94N1g1T0xTNkNyeTFEOTRSMHFSaVZFZ2tMU214N2U2MHMxcGNTM3lXMWNld1FZYXR4dnBZVksxSFNJWmFlZmxHa1JOVEJmU0dZQVNwdnNmcFV5LXhVaS1qbnFNV2pEY24xaGlhOVBDM3hnVVNJNXRKdEcwdFFEWFFFbTVmTWFSb0FUb0lzd1VpdDJnUdIBxwFBVV95cUxPci11X2F3Qk83amZtWG9BRG9QWlBJV3BRLUFDTEh1VmdNYXRUX1JHRjBkNDFqR2lZc1g1LUZOLTNfR2dhXzFnUFVxR0NMUWF2T24xZVo2Q2Nmc1JVenUyV3pQNE9EUG52ckJ5aHdGZU5tbzFFaV9RS3dKM05LbkxYRUo2ZVdPSTFjZWhrSjNlSEVVdlc2a1BIZ3RSMjg3SUNxYmxFUy1wNXhPeXl4LTBVZXMySV9GcUdveUVDWG4wYXhUbTlxLVJv?oc=5"
+        },
+        {
+          "title": "14 Pirates Killed by Turkish Navy and Somali Forces in Operation to Free MV Lutuf",
+          "original_title": "14 Pirates Killed By Turkish Navy & Somalia’s Armed Forces In 10-Day Operation To Free Hijacked Vessel MV LUTUF",
+          "original_language": "en",
+          "summary": "Fourteen pirates were killed by the Turkish Navy and Somalia's armed forces during a 10-day operation to free the hijacked vessel MV Lutuf.",
+          "published": "2026-08-31T11:17:56+00:00",
+          "source": "Marine Insight",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9vblZUOWxjV3JZWVBDU2ZXTmktLUpTY3ZjZGd4blJ0bHllaERqVzFDNzRkUXlmTzhEX3hJUFhSS3dJQ2pSbFRoNUFaN042dl8xaW9vZEctS0d5OGN5ejNEQ1hWaWdPOVV1eGppX1ZwVFVhZEJUaWJ5Qmc5U3dFbnpOaUpTNjlCV0puOFFDRktrRGE2U2t3U1JzdmRSbWw1d3lCU2RYMlIzOG9FV0hiOHNnMUFuQ2NCMWNodDNrTGJELW5QODE0OFJjWnFvNl9zWWMwVUtn?oc=5"
+        },
+        {
+          "title": "Turkish and Somali forces rescue hijacked vessel",
+          "original_title": "Turkish Navy Frees Hijacked Cargo Ship in Cooperation With Somali Forces",
+          "original_language": "en",
+          "summary": "The Turkish Navy and Somali forces conducted a maritime security operation to rescue a hijacked cargo ship.",
+          "published": "2026-08-29T07:00:00+00:00",
+          "source": "Shabelle Media",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaGFoNGdva2Y4cG4zS2duYkxIQmRIQjRBX2pFY0M1ZERGcUZpRXhNTGkwX19OVUJOVm5QZVVsbG1tVGpMQ0dEWjQycGg0U3g3eE9Oa0VHbjFLZVp1STc4VV84aW5vR1NiQmtJb2NkeGhieVBKZ3JvTDY3MTRDZ0hweDB0Nlpuc1FubVZEZDlReWZkVFd1NEllX2wtQlZaMXBi?oc=5"
+        },
+        {
+          "title": "Somali and Turkish forces free MV LATUF, 14 pirates killed",
+          "original_title": "Somali and Turkish Forces Free Hijacked MV LATUF, 14 Pirates Killed",
+          "original_language": "en",
+          "summary": "Somali and Turkish forces successfully rescued the MV LATUF and killed 14 pirates during the operation.",
+          "published": "2026-08-29T07:00:00+00:00",
+          "source": "Somali National News Agency",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOTJiUy1tY2F6bTh4WEhZd2ttbS1mZFc0Zl8xUjBqLXA2MWZnV3I4akNpX2x4em9CcVhBTHlWQnpkMURScmR3Y1ZrNGRxWWdjdlR5YjVCYkIyZTlETnFkSnc4c2NTa1J2aWlLUjNROWlCQVRPS0ZVdnFKaUNiVGhmY3luMVJuU3dTMVlLaF8tdFFRcUFnejUwZDVB?oc=5"
+        },
+        {
+          "title": "Somalia and Turkey forces free hijacked vessel off Puntland coast",
+          "original_title": "Somalia, Turkey Forces Free Hijacked Vessel Off Puntland Coast",
+          "original_language": "en",
+          "summary": "Somali and Turkish forces successfully freed a hijacked vessel during an operation off the Puntland coast.",
+          "published": "2026-08-29T15:34:08+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdExaUFBKSXBCc2xaclJMNkVIZjVMcnh2Uk84VVRKdkIzTHJING1qVnpBWkdFd1Q1amlOMjlGb2xNOWxfTnBaZm84WUNrcWNsNlNZOHpsNXYyeFZtREREYmhkc2wtYmI3RkgtWXotM2tZUHBaYWNrVjc5ZWR0VnFDWkdpTE1SQzl4elI5dVdqSQ?oc=5"
+        },
+        {
+          "title": "Turkish forces storm hijacked ship killing 14 Somali pirates",
+          "original_title": "Turkish forces storm hijacked ship killing 14 Somali pirates",
+          "original_language": "en",
+          "summary": "Turkish forces stormed a hijacked vessel off the coast, killing 14 Somali pirates in the rescue operation.",
+          "published": "2026-08-30T07:00:00+00:00",
+          "source": "TradeWinds News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZVBaTUdBWVdVb01tNWNCSlItV29WUFB4dm5Rb0ZQSVZCYzZtRnFQMFQ0VEFTM01VejN5MkxJZm94b3JKSkJvb1RpVjY4MXhGb2UzZ2hFblJzVlEzWU5wMGlvMTBMRzREeGtjSDBKc19GeWEyVkdpOU54aUhtUFFHcEViNS1zU1hTdklpR3lJZHlBN2ltSDRuaEh4ckVyLUs5SGdkcTN1MXk1RjdBd2xpTg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "767e3a3ba11a08a8",
+      "incident_id": "inc-0e2f39815acb2653",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONG5kOTdkbWU1a1pDS2ZKVnhMZjZmLXl2b3lmYmpqSzJndnFlVXJraFppdWZObElQTFA5WlZrX0ljekdoRkttNERGRHRwaUxYQURuU2pVNzVGUFU2cFg5M3c3X0dreEtSQ3pLNFgzeF8weUQ3UGF4WG9NdWpJSTVpRkIzcHdZaEUteVFnekxvZ1hpRDZJVUVBUUQ4RU9XdFN5aUM5VTlIaDBVNWstVGlhUHQtUzhSYnU5QUFnR3VkS3TSAbcBQVVfeXFMUGpKWWJyRWhDNElyZEZvdENCZXVkS2MxNzV0YmxOa3pab2FsZ1dBOEEzWEhDT19RYWlHNVg4LUoxdmpkVkx6S1FMaUNSck1yQzVYZHBkUm8zSkV5ZHk4Ymk0UkgxbGdFeW9RdU1FZHNFcXJFR1BwTGtGWmdGMWR6OFFVUkxkQzJCMk5yUWVKcFZGQ2tfczRtYl9lT2tzdFBpSFhsc1IzUWNfdTROV3kwajlSQlk5dmww?oc=5",
+      "title": "US recovery of radioactive Cobalt-60 in Guatemala",
+      "summary": "US authorities conducted an operation in Guatemala to secure and remove radioactive Cobalt-60 due to concerns it could be used for a dirty bomb by criminal or militant groups.",
+      "original_title": "Спецоперация в Гватемале. США вывезли радиоактивный кобальт-60 из-за угрозы создания «грязной бомбы»",
+      "original_language": "ru",
+      "source": "NV Техно",
+      "published": "2026-08-29T07:00:00+00:00",
+      "category": "Radiological/Nuclear",
+      "categories": [
+        "Radiological/Nuclear"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CBRN",
+      "country": "Guatemala",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "This is a concrete operational event involving the seizure of dangerous radiological material to prevent a potential terrorist-style (dirty bomb) plot.",
+      "related_articles": []
+    },
+    {
+      "id": "9a149f92cb3a6ddb",
+      "incident_id": "inc-ff5004aee2829c5c",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPckxsams0dE1Ba2JJamRNMjI4ek12aFdYenR2NEt2MU9fMThvSzFEYmo2T1N6el9iU0RxQ3RScmZ2dzVJTGdaVnBxRVdQaWdXVGF0dTN0TnFiUmJMU1dOdzBIOHRGdzB5QkxyaWhLdFh5S2pIZnB5V2h3bjVhZllNeXlNV0hZMFZta3FwbFVtMDJWckdLUkctR2s4bmJ5N04xYlhxU2xVY0tBbE5tTUVpenpCc0pCUkRDU0s5R1hjQ1FfdFF5TWxtOWl2bFZzQQ?oc=5",
+      "title": "Jihadists besiege northeast town in Nigeria, army orders curfew",
+      "summary": "Jihadists have besieged a town in northeastern Nigeria, prompting the military to impose a curfew.",
+      "original_title": "Nigeria: des jihadistes assiègent une ville du nord-est, l'armée ordonne un couvre-feu",
+      "original_language": "fr",
+      "source": "RFI",
+      "published": "2026-08-29T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a current jihadist siege and military curfew response in Nigeria.",
       "related_articles": []
     }
   ]
