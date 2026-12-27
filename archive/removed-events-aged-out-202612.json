@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-27T11:49:05.893586+00:00",
+  "removed_at": "2026-12-27T17:51:08.670440+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -23221,6 +23221,65 @@
       "ai_relevance_score": 75,
       "ai_relevance_reason": "Reports a current jihadist siege and military curfew response in Nigeria.",
       "related_articles": []
+    },
+    {
+      "id": "fa38f431097880f5",
+      "incident_id": "inc-4082f812b0da1055",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT1pZUnJQT0Y2eWp0Q2F1NF9JaS1mQWQ3NnZfa25zak1WNG1VTTNwZ29fZG9fa2xrNk1wd1hKVHk5ajlXUmF1NzY2ZHRacFQtemRRV3ZvS1dDTmF2d3RpZmMyVVNIeWliZEE2WTlNRWItOXdQb1M3b2pVd1l5SWg5R1JTQ3dwLXg1QlN5a19jV2RXdXdUSzg3bGpqakp6OWE5WS1INklJR1U1R1Y2RGFZaFcxVll6dWZna3FGV1JnMzhJUUExbFlmU3RYTVh3TEszdDlQQWhOYw?oc=5",
+      "title": "Chad: New displaced persons following a resurgence of Boko Haram attacks",
+      "summary": "Civilians in Chad are newly displaced following a renewed wave of attacks by Boko Haram militants.",
+      "original_title": "Tchad : de nouveaux déplacés après une résurgence d'attaques de Boko Haram",
+      "original_language": "fr",
+      "source": "France 24",
+      "published": "2026-08-29T17:26:03+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Boko Haram",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "Borno State",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Current wave of terrorist attacks by Boko Haram causing civilian displacement.",
+      "related_articles": [
+        {
+          "title": "57 primary schools closed and 80 students held hostage due to Boko Haram attacks in Borno",
+          "original_title": "Borno'daki Boko Haram saldırıları nedeniyle 57 ilkokul kapandı, 80 öğrenci rehin tutuluyor",
+          "original_language": "tr",
+          "summary": "In Borno State, 57 primary schools have been closed and 80 students are being held hostage due to ongoing Boko Haram attacks.",
+          "published": "2026-09-01T14:36:23+00:00",
+          "source": "Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR0lCZUJ3ZmVMUmp6dzhlVWhhNHltUV9zNHdYWXJ5akE2WVBLY2wtN1oyc2Z5a1dnWndmcFpyRjMwdkV3Ri1YbGtTZlo3aGdFbVZIbjd5SzdHVlVtZXFINUJtR1JtaWlCcHFaV2k1QXNYSkRmZFlKd2JwMnRYVk0tN2VQNlEySzJlWjJTU1Q3YWZsRGdFQ1hrQUpob1DSAZwBQVVfeXFMTUdJQmVCd2ZlTFJqenc4ZVVoYTR5bVFfczR3WFlyeWpBNllQS2NsLTdaMnNmeWtXZ1p3ZnBackYzMHZFd0YtWGxrU2ZaN2hnRW1WSG43eUs3R1ZVbWVxSDVCbUdSbWlpQnBxWldpNUFzWEpEZmRZSndicDJ0WFZNLTdlUDZRMksyZVoyU1NUN2FmbERnRUNYa0FKaG9Q?oc=5"
+        },
+        {
+          "title": "Chad: New displaced persons following a resurgence of Boko Haram attacks",
+          "original_title": "Tchad : de nouveaux déplacés après une résurgence d'attaques de Boko Haram",
+          "original_language": "fr",
+          "summary": "Chad experiences new displacements of civilians following a renewed wave of attacks by Boko Haram militants.",
+          "published": "2026-08-29T17:26:03+00:00",
+          "source": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT1pZUnJQT0Y2eWp0Q2F1NF9JaS1mQWQ3NnZfa25zak1WNG1VTTNwZ29fZG9fa2xrNk1wd1hKVHk5ajlXUmF1NzY2ZHRacFQtemRRV3ZvS1dDTmF2d3RpZmMyVVNIeWliZEE2WTlNRWItOXdQb1M3b2pVd1l5SWg5R1JTQ3dwLXg1QlN5a19jV2RXdXdUSzg3bGpqakp6OWE5WS1INklJR1U1R1Y2RGFZaFcxVll6dWZna3FGV1JnMzhJUUExbFlmU3RYTVh3TEszdDlQQWhOYw?oc=5"
+        },
+        {
+          "title": "57 primary schools closed due to Boko Haram attacks in Borno; 80 students held hostage",
+          "original_title": "Borno'daki Boko Haram saldırıları nedeniyle 57 ilkokul kapandı, 80 öğrenci rehin tutuluyor",
+          "original_language": "tr",
+          "summary": "Boko Haram attacks in Borno State have led to the closure of 57 primary schools, with 80 students reported held hostage.",
+          "published": "2026-09-01T14:36:23+00:00",
+          "source": "Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0Zld0daNVM4cFJPRTJzTndFTzVSaERVVi1nQ3d5cXdRV09YNzEwWkZ0RWVoQTZJSFA2VXZzWUdxa0pob0tOVG5OalF1TFBGYlJwZThfTVlaYUItX3JwTFlqTjdPZ1dlWE95OWF6eU9QRXBBOUVKSXpBbzFjTDZrdTdEOFUtdS1RLWlvLTgxV09UMkdDZkR0S25OdzZWeUp10gGcAUFVX3lxTE1HSUJlQndmZUxSanp3OGVVaGE0eW1RX3M0d1hZcnlqQTZZUEtjbC03WjJzZnlrV2dad2ZwWnJGMzB2RXdGLVhsa1NmWjdoZ0VtVkhuN3lLN0dWVW1lcUg1Qm1HUm1paUJwcVpXaTVBc1hKRGZkWUp3YnAydFhWTS03ZVA2UTJLMmVaMlNTVDdhZmxEZ0VDWGtBSmhvUA?oc=5"
+        },
+        {
+          "title": "Terrorism Impact: 57 Primary Schools Shut, 80 Students in Captivity in Borno LGA",
+          "original_title": "Terrorism: 57 primary schools shut, 80 students in captivity in Borno LGA – Official",
+          "original_language": "en",
+          "summary": "An official reports that terrorism has forced the closure of 57 primary schools and left 80 students in captivity in a Borno local government area.",
+          "published": "2026-08-31T18:47:07+00:00",
+          "source": "Premium Times Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcXhIVm1QM0pMUDJoTHFOTDUzb25wdS1LQUIyV2k4bUVPTm5QdjdHODlpcU9xVEVUWVZ2X3JLeVlsZDBxWnNIZ1RHcXhhRkVETGpyTFJMZngxTHpUWU9CVkVVNlhyekQ0M0UtUmZSLWVlakZDUU1ackp4Nm95SnJZNldKcUE1a0VmWkIwLXExTUxrTXhyZ3pqamxGM3dkNmFTVEJSRGZVQ1hXUU9KNkVnd2w3b1ZmcWc5VG0zU25SS3E5SnRvb2w0THRHcGdwLVhCSTlj?oc=5"
+        }
+      ]
     }
   ]
 }
