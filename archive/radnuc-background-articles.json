@@ -3,10 +3,10 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-27T15:28:29.638741+00:00",
+ "updated_at": "2026-12-28T09:28:37.362926+00:00",
  "articles": [
   {
-   "id": "radnuc-background-9901d4d5ec18f9cc",
+   "id": "radnuc-background-7b63731fd9fc3849",
    "kind": "radnuc_background",
    "archive_only": true,
    "background_reviewed": true,
@@ -22,19 +22,888 @@
    "parent_incident_id": null,
    "country": null,
    "region": null,
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MVENnb01oWFBVNEtlTE11a2FQSWpQanFSZm51UVlwR1FGc1hSM3pPQXZUa2VpMm9GWDRoUmgzRHJEMXlMdHdzOEhIMGMtTHNmM3ZXQ21faWtrSE1GblBKVGZKNXZSdjEwclV2QlZB?oc=5",
-   "title": "First unit of Rooppur Nuclear Power Plant receives license for trial operation",
-   "summary": "The first unit of the Rooppur Nuclear Power Plant has been granted a license to commence trial operations. This regulatory milestone marks a significant step toward the facility's commissioning.",
-   "original_title": "ট্রায়াল অপারেশনের লাইসেন্স পেল রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের প্রথম ইউনিট",
-   "original_language": "bn",
-   "source": "The Business Standard",
-   "published": "2026-12-27T14:24:14+00:00",
-   "collected_at": "2026-12-27T15:28:29.638741+00:00",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVW9OSGR4U1pBMmVYak8td1BJb0FpR2o1bXhibERyZ2FVQk9KSEpheEVjTUc0dmVGYU9vRGE1RkpxVzFwNjlNc25NYTFnYUM5amFSZVRITVo5NmhrdVFrUmQwci1lSEI1TFBKNmN0RWJLMmYxYWRkem1keXEyWDJmanp6V1FoRk1vWU9GcXZfZlFTV0FLNjFtcFkzaEJkcG1xRmlQWGpRakFmQkNXNm9IcTdMZGcxSGRVV0lSYWhqaU9uU2xK0gHKAUFVX3lxTE5lbVZIQUh2TkxHSnJfYjF5bDdydjA3bEVuYk4wbi1hd0xCZ011cHhEdktZaDdMaVB2M2xaeGQtUWVlRi05NHZTcjAwazFJNmZKaDhMaWI3YzZvbGJrcEl3cnU3ZVhnWmluejNraHZib2szZEs3X191eklDdEJLUUZFX3JLRlhEMzc0cjRWN3o3UTl1UWVnajBmcGxzWlIxanpYSkd3cmxfRlZEMTBTNmRRMHM4V00yeHA3NzdaTlQ0WlVzRktCbkQ4Z2c?oc=5",
+   "title": "Chinese automotive giant Geely is looking for a nuclear expert: Monthly salary goes up to 9,700 dollars",
+   "summary": "Chinese automaker Geely has initiated a recruitment drive for nuclear experts to support research and development efforts. This development marks a shift toward exploring nuclear propulsion technology in the automotive sector.",
+   "original_title": "Çinli otomobil devi Geely nükleer uzmanı arıyor: Aylık maaş 9.700 dolara kadar çıkıyor",
+   "original_language": "tr",
+   "source": "Mynet",
+   "published": "2026-12-28T09:23:41+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report highlights a novel development in civilian industrial applications of nuclear technology, specifically automotive propulsion."
+  },
+  {
+   "id": "radnuc-background-6a3442097a655cb7",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zc0NzWnpIcktNT1Z1QjZHZVBpR1BiSnNJZDMxYmxieU9qS0N4SHFXalgzTDNkS1k4Q3FKNVIwWllRZXJPZjM2NkVEdWJtYXdQNkRWY19pUU5FVEHSAWBBVV95cUxObGY0Nk5kN0t6VDR3QnEyUl81TUJibnByYnNCcHVINGNzdTNySGhqUHJmREVWamhJU0duREdnY18zT3BOUzM4aWN5NmVlOU94QTRydU91cllqaFI2Nmk1NE0?oc=5",
+   "title": "Jisheng Biotech to list on櫃 (OTC) on the 29th; invests over 1.5 billion TWD in new Zhunan nuclear medicine plant for production next year",
+   "summary": "Jisheng Biotech is expanding its manufacturing capacity with a new nuclear medicine facility in Zhunan. The plant is scheduled to begin production in 2027.",
+   "original_title": "吉晟生29日以36.38元掛牌上櫃 斥資逾15億元打造竹南核醫新廠明年投產",
+   "original_language": "zh-Hant",
+   "source": "經濟日報",
+   "published": "2026-12-28T08:26:25+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Reports on the construction and commissioning of a nuclear medicine facility, falling under industry supply chain."
+  },
+  {
+   "id": "radnuc-background-6c4ddcead31a2119",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85clladkl4UEZ3bDB2Qmp0U2ZGcnJ5LXFtTC1UUHNOQ0Z2T3R6Rk5ITlRzRnp4bGN0ZVNuMy1ialY1RWxSMXlic0Jqd0hVTWNxcnJnUlNydGpJdWpteVVZRzc1dkE5d2Y3a1ZZcjZCV3AxQk5zQTJN?oc=5",
+   "title": "Geely Seeks Expert for Nuclear Propulsion: When Will It Be on the Roads?",
+   "summary": "Geely is seeking specialized personnel to research nuclear propulsion systems for potential future use in vehicles. The initiative highlights an experimental interest in integrating small-scale nuclear technology into the transport industry.",
+   "original_title": "Geely Nükleer Tahrik İçin Uzman Arıyor: Yollara Ne Zaman?",
+   "original_language": "tr",
+   "source": "R10.net",
+   "published": "2026-12-28T07:51:52+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Matches background topic for science and technology regarding industrial applications."
+  },
+  {
+   "id": "radnuc-background-1c085a37a725d7a7",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TcV9Qd19UcHJkQTRlc1dCby1sNWVBNE16UHdSNkpkeEVFeHhLcUlRMjctR3BDTlRHMi1rSXByRnpnYkh6Z2hVbjRCN2xiaVBBWlAyVkluZ2FEU1FKeWVUUlFwbTRIeEZWRVlGd2RXQjY1ZThlQzczXw?oc=5",
+   "title": "Geely recruits nuclear energy experts to research automotive nuclear power and atomic batteries",
+   "summary": "Automotive manufacturer Geely has initiated a recruitment drive for nuclear energy experts to explore nuclear propulsion and atomic battery technology for vehicles. This development signals private sector interest in integrating nuclear-based energy solutions for commercial transport.",
+   "original_title": "吉利招核能專家 研究車用核動力及原子電池",
+   "original_language": "zh-Hant",
+   "source": "unwire",
+   "published": "2026-12-28T07:49:22+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This relates to the scientific and technological application of nuclear energy in a commercial transport industry context."
+  },
+  {
+   "id": "radnuc-background-7e6f5ff6685bda36",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZURSbzJvbENUS3ZSQ3F5SHdvcjROemJRYUJfeHVkVUNxV18yRDNMTWpGSWNLQllrZTRreUVqTlNVRjZlMHUyX1daTzE2Ukh3SnZmY0ZaNmNna1lxUlJlR1k4QWhIRk03ZllQMjFLT05WZlhQckdBSXF5TnN5NFR6VTlleFAxQTBuZzJDbG1oSVZ5aDBseG8ybjJDX3FleDg?oc=5",
+   "title": "Amazon Bets on Nuclear: Agreement for 12 Small Modular Reactors",
+   "summary": "Amazon has entered into an agreement to deploy 12 Small Modular Reactors (SMRs). This initiative aims to bolster energy capacity for infrastructure needs.",
+   "original_title": "Amazon punta sul nucleare: accordo per 12 piccoli reattori modulari",
+   "original_language": "it",
+   "source": "DigiTech.News",
+   "published": "2026-12-28T07:45:00+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Industry development in nuclear energy infrastructure."
+  },
+  {
+   "id": "radnuc-background-12aaf8a4c3fc6a7d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1na1F6ZVVPdWRDUEpkRm9EVzc0WG5SczQwM3ZWQllhTXZiY3g4T3k5NF8tX3QxemVZLWplUjNpYXJRYW9JTm1icl9rNA?oc=5",
+   "title": "Low fuel costs of micro-reactors aim to enter niche segments of the US nuclear power market",
+   "summary": "Industry reports highlight the potential for low-cost micro-reactor fuel to penetrate specialized segments of the United States energy market. This development focuses on the commercial supply chain and market integration of advanced small-scale nuclear technologies.",
+   "original_title": "“微型反应堆燃料成本低廉……要打入美国核电市场细分领域”",
+   "original_language": "zh",
+   "source": "매일경제",
+   "published": "2026-12-28T07:13:09+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to the commercial advancement and market entry of nuclear industry supply chains."
+  },
+  {
+   "id": "radnuc-background-36f7eae676910c05",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YaGhrVUxFYjg0RlVHeXlhbFlxcVdZWm1EenowemxQSi1XMjQ3NVJ1OWZ0bnk3RzZVOUlzMUNxbTZ2UVd2dV9HekpQRQ?oc=5",
+   "title": "Microreactor Fuel Costs Are Low ... We’ll Break Into the U.S. Nuclear Power Niche Market",
+   "summary": "Industry analysis highlights the competitive pricing of microreactor fuel as a key factor for entering the United States nuclear power niche market. This development reflects ongoing efforts to scale commercial microreactor deployments.",
+   "original_title": "“Microreactor Fuel Costs Are Low ... We’ll Break Into the U.S. Nuclear Power Niche Market”",
+   "original_language": "en",
+   "source": "매일경제",
+   "published": "2026-12-28T07:13:09+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to the civilian nuclear industry supply chain and commercial market entry."
+  },
+  {
+   "id": "radnuc-background-f424440e4d5c8e4f",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnlxa2xhTUcwbW5VdUdleVQ1cy15Um5RdzN0ZzdqM3lJeU84Z3poaTNpaVVlZWFzaFMzN19tNE44VlVIUjRkMHo1QTgwWjlBRWRfeEFjSklGeTdXXzFHVVNta1ZPLUJIcEZHdEF5Wk9RY3JTUy0tQklaT2RjbXg1TktVU0pvdXZrZXlNWWdmZDlxTWxnRVR6QWdTOA?oc=5",
+   "title": "Iran Collaborates with Russia to Build 20 Mini Nuclear Reactors to Overcome Electricity Crisis",
+   "summary": "Iran and Russia have partnered to develop 20 small modular reactors to address energy shortages. This development marks a significant update in nuclear energy infrastructure collaboration.",
+   "original_title": "Iran Gandeng Rusia Bangun 20 Reaktor Nuklir Mini untuk Atasi Krisis Listrik",
+   "original_language": "id",
+   "source": "TIMES Network AI",
+   "published": "2026-12-28T07:00:05+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Fits industry_supply_chain regarding civilian nuclear infrastructure development."
+  },
+  {
+   "id": "radnuc-background-142c43dcd1091cf3",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdERjNTdGUlNXd2hTTnlHWkRRU0k1UThhWEFzTTFBdW80WkFKS1dMVEVTTGR3TzZyRkdZUXhLQmhNX2dtR1JwZzgwTUZQZWFVNlFsTFNDam1MQ3pxTy1oeloxUTlPa3RtQ1hoZVN5THRIZHpGX05LQk82WXhXSEN2Q05KdEEyaUlfSFFRbDltclNKX3RweFpoY2d1SGR0TmpRYzYyQ0JJODFERHFiSEVuWnlobnQ2c1dsYXVV?oc=5",
+   "title": "Geely Recruits Nuclear Experts, Prepares Atomic Technology for Future Electric Vehicles",
+   "summary": "Automotive manufacturer Geely is exploring the application of nuclear-related technologies for future electric vehicle propulsion. This indicates a potential R&D shift towards advanced energy applications in transport.",
+   "original_title": "Geely Rekrut Ahli Nuklir, Siapkan Teknologi Atom untuk Mobil Listrik Masa Depan",
+   "original_language": "id",
+   "source": "NTVNews.id",
+   "published": "2026-12-28T06:17:00+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Fits science_and_technology regarding new nuclear-related technological applications."
+  },
+  {
+   "id": "radnuc-background-9c9584d3f71b683d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2xsVXB2NXZOUGV6ZVV6dUpZY0VlOW5lVnpZckdObng1c3czYzdzRVlpX0pRTTI5VEppb3hoN0I1djdTUHJ5ZVZVZi1QTlAzdmFHWkk5dTQ0VTcwTmV1ZmZucGc5bWY2R1JPM1ljMGIyT3FXVVU2bU1ObGlKNUF1VXMzM2gxSk5mWGNiWkdUdk1sRHdnTExYQWVDNHJ4T1JwTDVqaDJ6LXEydE0?oc=5",
+   "title": "Strengthening national management in the field of radiation and nuclear safety.",
+   "summary": "Vietnam is taking steps to enhance its national regulatory framework and oversight mechanisms for radiation and nuclear safety. This update concerns the development of national policies for civilian nuclear governance.",
+   "original_title": "加强国家在辐射和核安全领域的管理。",
+   "original_language": "zh",
+   "source": "Vietnam.vn",
+   "published": "2026-12-28T06:03:55+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
    "background_topics": [
     "regulation_and_licensing"
    ],
    "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This is a legitimate regulatory licensing development for a civilian nuclear power facility."
+   "ai_relevance_reason": "RadNuc background only: Concerns national regulatory and policy developments for radiation and nuclear safety."
+  },
+  {
+   "id": "radnuc-background-0fd02ee79032620d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNXhnQ1ZvVW9QZVpPOGxIYlRXSXhQLThzb1BWY3pGMFAwSlJYV1BQbXNXM3pyYVRqZHd1V1NGOGtJc2tVX0tkaVBrWTZJSmZoellJLUFYeEF4LXU0Yy10bk1JSmt4WmNzcnZmdW80dm40enBVWTMxbG9ZSlpKcWx4UzBxWTc3Ui1FdC1DS1F1T1dGVnFoVDB4SjFMN0cxaEJLWVJmOU9fbGhNYzFlSUNLZjZYbmpaMXhUd2FrTDV6cGprazRHUVI3cXAwdVl1Z2FGUXFiWTFveGtzaVRjczZ2QTNYM2JCUQ?oc=5",
+   "title": "The World Nuclear Association asks Spain to extend the entire nuclear fleet",
+   "summary": "The World Nuclear Association has called for the extension of the operational lifespan of Spain's nuclear power plants. This involves policy and regulatory decisions regarding the civilian nuclear industry.",
+   "original_title": "La Asociación Nuclear Mundial pide a España alargar todo el parque nuclear",
+   "original_language": "es",
+   "source": "El Periódico de la Energía",
+   "published": "2026-12-28T05:03:14+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Acceptance: Regulatory and policy development concerning civilian nuclear facility operation."
+  },
+  {
+   "id": "radnuc-background-1713fd2af039ad24",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOHFhRTlPNk1taVVCYUc5MEZ2NndzS3VKWEp1dWJfc3h5RUpJTHc4OGQ2b1NORDhBOUhBZENKYlpKalZ3dWt1b3NyNTRMU0RlajAwWkVwLXdmaGdWa0lfTXJGLUQxRjRJY05iNkY3MGg2RFJtSlVUV2hsQnJER1ItVmN3bHFIaUxKa1AwWU9temI2TllYbTAxSHhRckwySjJVYldYRWNqY0t1dkJ3RlBGZlFadmpuWGp5SkRFZy1ZRFM0eDRZd1p1dVR4QzFYRG9FVXhwYzFJMkRrZw?oc=5",
+   "title": "South Korea accelerates i-SMR research and development, plans to launch large-scale R&D and commercialization project for next-generation reactors",
+   "summary": "South Korea is intensifying its R&D and commercialization efforts for innovative small modular reactors (i-SMR). The initiative includes a major project aimed at advancing reactor design and industrial implementation.",
+   "original_title": "韩国加快i-SMR研发 拟启动新一代反应堆大型研发及商业化项目",
+   "original_language": "zh",
+   "source": "디지털투데이",
+   "published": "2026-12-28T05:00:00+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers civilian industry supply chain development for next-generation nuclear reactors."
+  },
+  {
+   "id": "radnuc-background-31a363f4e77a639d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yUFVWeXg2MFlndkh2cXRkbUVLRExDT2pvb3ZjY3F5dHF1T3kxYnlzQXhqRkdNTi1BMU1wbW5ib1NoS2FpaFpNekJJVEtsSWs1NDk4Sl9waXZDck4tMVE?oc=5",
+   "title": "Nuclear Energy Dual-Track: Orders from the Xuwei project's three units starting construction in the same year and expectations from fusion bidding",
+   "summary": "The simultaneous construction start of three units at the Xuwei nuclear power project is generating significant industry orders. Additionally, current bidding processes for fusion energy projects are driving further expectations within the sector.",
+   "original_title": "核能双线：徐圩项目三台机组同年开工带来的订单，与聚变招标带来的预期",
+   "original_language": "zh",
+   "source": "金股讯",
+   "published": "2026-12-28T04:59:37+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain",
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers nuclear project infrastructure construction and emerging fusion technology developments."
+  },
+  {
+   "id": "radnuc-background-42222cbd5dd072ce",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0g0cDczWVNzdHJIby1INmEwT0JCcDBmMjZHZ1VIWHZOY2JMNm9sVWk1LThTejNtenoxYjEzWGZtX0RHUG5BUTlsZzNtOWpaSDJac0Fkd3pWcTdDUzEzRlVBRFNpZzE2NlJDSWYtWkNiYW5Ndl9aUUx2ZUdDbXN1TXcwTk5sQXZDZWhRb19SaFhhamZiVDZ3aXRQTVNOLTZEWUlDVW1iVGxWZTVP?oc=5",
+   "title": "Nuclear: the State raises the discount rate ceiling for provisions",
+   "summary": "The government has adjusted the financial regulations governing how nuclear operators calculate long-term decommissioning and waste management provisions. This change impacts the fiscal management of nuclear lifecycle obligations.",
+   "original_title": "Nucléaire : l'État relève le plafond d'actualisation des provisions",
+   "original_language": "fr",
+   "source": "Dosya Haber",
+   "published": "2026-12-28T04:47:56+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Reports on national regulatory adjustments to nuclear financial provisions."
+  },
+  {
+   "id": "radnuc-background-0c8874aa71065944",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlhOOEtrenBuQXNHYjhheWxtTEJ1V0JOcVl1VUp0WUd0eTNkMWNobUtLSElEVWx5THhkUTctWmh3UDd2WXdfalZOM2dyNkVTbjNRTmllM0J1eTBrSi1pcC0yWTFmT1Joa0wyZGFmdmJDLVoxYkpsbDdoQ0NQeDFlMDJmUTQxUksyN3pva1NtS2dpSDU3c01sOWhqcGlMei1ZS2E2S2RtaUptSXd1S012bFd6THhnWHltRVR0SkJB0gHDAUFVX3lxTE5IbUJZMXIwa1FaTHpiWElnV3A0eDVRWGFWLVZNQXVhelFDbmUyTzNUaGwtbGhwYVdQTkxDYnNlcUxxdkZsSVNDZXZUYThSNC0wN1B4Sl9ITXlPNE5tR2V1YURiR3NnZ3pJTG1SaDY4LVJKSGJjVTlPMEkyajlfcjQwUXM0YlpxYWFTSjE3MEVCSHhEeDVQRlZEdjNKT1djU2kzZTJuYWg2OFFjem1rRzctVUJKdTM3R1h6NDlsekRxcXY1VQ?oc=5",
+   "title": "Oklo (OKLO) Expanded Its Alliance To Cover Fuel Recycling And Isotopes",
+   "summary": "Oklo has expanded a partnership to incorporate nuclear fuel recycling and isotope production capabilities. This development signifies a shift in their business model toward broader nuclear fuel cycle services.",
+   "original_title": "Oklo (OKLO) Expanded Its Alliance To Cover Fuel Recycling And Isotopes",
+   "original_language": "en",
+   "source": "Simply Wall St",
+   "published": "2026-12-28T04:25:22+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a specific industry supply chain development concerning nuclear fuel recycling."
+  },
+  {
+   "id": "radnuc-background-be819c57ddcaa43c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNbnFkM2VNeFlLLW5tcE05Yy1vNUNPQ1VCcjh0TlJPdzg5eTY3bldxcE5lZnhpa3FWSVpVbFpSNFFfVzRlSFRVWENuSzBXeEUyQVl4UWptRnJCSUt5eDl3N3RBb19CYVdnSmFMYm5KdlVidl9zQ3hSMFMtbWlnYXpSUjBQenBGQ1hSOFRPUzdadTBHRUNuUzZ5LXlzSUJHSFJYd0Ewd25mYWVSTGVPZUFoSnBhTFd2eExBQVBYZjByOHNnRmh3STFySmJLRVhpaFV4TDk0ZWRoUUF4TS1CbldtYVVmdlZ6N1ZSZThoZlRHVkJCb0l1TkNTb1R5ZW1sVjZrbGxNdlBHUE5jeE5YRmEzU3N1bHhIZnJKR3h1UUFnYXR3SDFaQTJzRmJVbmt4d21rLVRzdGplSDhmZmQtSE9hLVNWMXBKUzZ3eXZmWVlsbjhEbUl1bXFYNmtONXdZcm8tZTl1SEtFa09GOHQyQjdNdi1YNnpWam40YWJVYjF1S2VJVWE5SFFKUUNaZXczOXV3VzQ3TTVBalA1RXVETDZhSg?oc=5",
+   "title": "US pushes for small modular reactors, aims to break free from Japanese supply chain constraints and launch specification competition",
+   "summary": "The United States is promoting the development of small modular reactors to diversify and secure its nuclear energy supply chain. This move aims to reduce reliance on existing Japanese industrial standards.",
+   "original_title": "美國力推小型核反應爐 擺脫日廠供應鏈牽制展開規格博弈",
+   "original_language": "zh-Hant",
+   "source": "商傳媒 - SUN MEDIA",
+   "published": "2026-12-28T04:20:40+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Focuses on strategic developments in the nuclear supply chain for advanced reactors."
+  },
+  {
+   "id": "radnuc-background-111899d420783891",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IT3BuODd2YXVzTDMwSHFpaEdnSWpST25sd2hVeUlCNmU2N0RZTl9JS1ZQT0p2NWtCckVtcDRzeWlCUS1ScjVpTnFIcER4enlPV3RpNENobEdQTWxVWV9Mb2lUWQ?oc=5",
+   "title": "EDF Signs $10.7 Billion of Nuclear Fuel Contracts",
+   "summary": "EDF has secured nuclear fuel supply contracts valued at 10.7 billion dollars. This development reflects significant activity within the civilian nuclear fuel supply chain.",
+   "original_title": "EDF Signs $10.7 Billion of Nuclear Fuel Contracts",
+   "original_language": "en",
+   "source": "ESG News",
+   "published": "2026-12-28T04:20:36+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers civilian nuclear fuel supply chain developments."
+  },
+  {
+   "id": "radnuc-background-223247fa1e356d37",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWG9XUV9PbmRVcWg5S0RuRzl6NURzV1N2RHlTM0ZzbnpGQVZiS1owam9zNlpoYlJiZ0VLdlRMVm9GQ09hN3d6OFNIUnpneFlFVFlsaVhEWkdRRmc5X3AtWmZ0enU0bUhjeDBXV2dfcnJSR0VpeWJmd1JwaGpmLThmS1NLb2I4bFVHQ3JOQ1dDb1BZY21ub3pwVGE0OTIzZzlEN1dDYVhxM3NPbkg2dmJKUTVqQmF2dkwtVkE?oc=5",
+   "title": "NRC accelerates safety review for University of Illinois microreactor project",
+   "summary": "The U.S. Nuclear Regulatory Commission is expediting the safety review process for the University of Illinois microreactor project. This regulatory adjustment is intended to facilitate the project's development timeline.",
+   "original_title": "NRC accelerates safety review for University of Illinois microreactor project",
+   "original_language": "en",
+   "source": "Chicago Construction News",
+   "published": "2026-12-28T04:17:23+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Involves a specific regulatory process for a civilian nuclear project."
+  },
+  {
+   "id": "radnuc-background-bbb1c4e8a8c9c018",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWx4eXBDMmVLdzF0RWxjUjN5em5IbDhqMVNzR2lzT3BpRE94RWZZVmdudGtpcnRmMFltQzlZZl81R3NhcV9VN3lLQnV4Ymk4bmNWNjBTTjdsTEhMcnZfdVlEWEZ3c2xCTExzS3Bub2p4cXYwbTJ2TU5HUjFkNmxFYUpKb05VOEFzMHpiUk51US1HczZkRGxiY0hpOGx5RVN2WURPekF5TDNmNTBaQnhrVGVYQmxQajVWTmNXOXE5N0ZwUQ?oc=5",
+   "title": "Oklo’s (NYSE: OKLO) Indiana Isotope Facility Signals A Pivot Beyond Power Sales",
+   "summary": "Oklo is developing a dedicated isotope production facility in Indiana, marking a strategic expansion beyond traditional electricity generation. The facility aims to support broader market needs for specialized isotopes.",
+   "original_title": "Oklo’s (NYSE: OKLO) Indiana Isotope Facility Signals A Pivot Beyond Power Sales",
+   "original_language": "en",
+   "source": "Foreign Policy Journal",
+   "published": "2026-12-28T04:16:00+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report highlights a specific facility development within the nuclear industry supply chain."
+  },
+  {
+   "id": "radnuc-background-74acc629f327227c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MLWpKWHk0OGRfUHQ5MmtTYlhGWnBQV2JRYmdRQW9yblZ4dl9UYzNWdFdMMDFwckVtY0dIYUc4NWM2SkpOOUVQYVlQelZ4bmlqWUJlLUk1QlNQXzdzMWc3d2phemV4RmNaM2lFelRZOVhNSUd1SkE?oc=5",
+   "title": "China Clears Reviews for 6 Nuclear Reactors",
+   "summary": "Chinese regulatory authorities have completed the review process for six new nuclear reactors. This approval signifies progress in the nation's civilian nuclear power licensing and construction pipeline.",
+   "original_title": "China Clears Reviews for 6 Nuclear Reactors",
+   "original_language": "en",
+   "source": "ESG News",
+   "published": "2026-12-28T04:11:08+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers civilian nuclear reactor regulatory approvals."
+  },
+  {
+   "id": "radnuc-background-9739b969b7f85d04",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUlVSWdaZi00SUMwR1had0NRMjZWMDRkWEoyWnNBVDJXdXNoOWFIX3BPODhMa0sxZ1QtbktzbVA1ak9meXRsSUNFOEZidFB6Nk1TU25FZDFLVW11d0NNM0Y1OFRic3lZS2dGTV9yT18wZ1dvLWd1eTMzS0twTnRzeDE5VVRQUV9VSnAtb2dXMUxMSDFGNnptZ25SSkZjbFc2R2JB?oc=5",
+   "title": "Iran prepares 20 small-scale nuclear power plants, Russia becomes a priority partner",
+   "summary": "Iran is preparing for the implementation of 20 small-scale nuclear power plants. Russia has been designated as the priority partner for collaboration on these civilian energy projects.",
+   "original_title": "Iran siapkan 20 PLTN skala kecil, Rusia jadi mitra prioritas",
+   "original_language": "id",
+   "source": "ANTARA News Riau",
+   "published": "2026-12-28T03:45:03+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers international industrial cooperation and supply chain development for civilian nuclear projects."
+  },
+  {
+   "id": "radnuc-background-d249dd55b20ecd63",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVd2RGS0oxSHgzRWstT2g5QnlEZ1JBSUxETlQ4cWFVX0xEc0FrV1JGeWNmR2VFb0Z5UDlXYk4zN3BEanBLSTNDQ3lPRHNQN2ZFQkduamRPb2hCbmNBMjVoNUM1elgzbVZfQWRITEpwcUQ?oc=5",
+   "title": "Baidu Smart Cloud invests in space computing; Kunlunxin and startups explore radiation-hardened chip modification",
+   "summary": "Baidu Smart Cloud and several startups are collaborating to develop radiation-hardened chips for use in space computing applications. The initiative seeks to improve the resilience of electronic components in high-radiation environments.",
+   "original_title": "百度(09888.HK)智能雲佈局太空算力 崑崙芯與多間初創探索芯片抗輻射改造",
+   "original_language": "zh-Hant",
+   "source": "AASTOCKS.com",
+   "published": "2026-12-28T03:24:00+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This relates to technological advancements in radiation-hardened electronics, which is relevant to radiological and nuclear facility monitoring or instrumentation."
+  },
+  {
+   "id": "radnuc-background-b9f4309b9d6143c7",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTVpucUIyQzBwdU4yLWQ1Q2duSUFjcTZ1SHgxcVh1MGxka2prS3h3SXZXQnIxZUVERS1aWW00Y2taaWNkdWJ2S2J4cWtGUGVuTVFFaGlqR0lnTDFfUWdraDlnb0pQcF91WFZkZjdYSmZ1Q242TC1xbnVCUkFWaEZMNi00bm5ES3pQdmFzRGx5Nzk0NGhyS3ZvN01tNmFpeUdwUlBKbkVGNjV1d3VnT29fNnFfNHdjVDZPeWhKSFFqQllhVkVWTUE2S1hhWEcwQXIwaUJYUmxJb0RpS3o5QkFKLTdjV0hwOWlpWWJ3X0FR?oc=5",
+   "title": "Implementing the overall development plan for nuclear power infrastructure: Linking the Ninh Thuan project with the development of the nuclear power industry.",
+   "summary": "Vietnam is integrating the Ninh Thuan nuclear project into its broader national infrastructure and industrial development plan. This update reflects the strategic planning for civilian nuclear power sector growth.",
+   "original_title": "落实核电基础设施发展总体规划：将宁顺项目与核电产业发展联系起来。",
+   "original_language": "zh",
+   "source": "Vietnam.vn",
+   "published": "2026-12-28T03:02:53+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to national infrastructure planning for the nuclear power industry."
+  },
+  {
+   "id": "radnuc-background-3f437c009a1c02f4",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMipAdBVV95cUxQNnVERWV6dmVFVVAtVXRHcnBWTGloM2FVdlB4X29MdEpfMF83bmhfSkkzS3dlb3V5dU1TOUFraXFaamlfMG5SZlhaTXVMUkFmeFRkUjZkSk5SRDZicGNVdllmUjQ2OHd0aXAtSmJVbzZ4dENTWGVaUXJHcGJJUlpYVDNTeDZPUkFfekk1bkJjWmxZSFdXeUVaR2tFYlk4MnBKN1A0aC1fRkpodFo3Ym51OXhKTjBweE5jclhGc1Bydi1WUXZpd3dTY2Y2Q0laVFBkdG9pTDRnSnRKZDFlRTh3MmszRlV5ejN6RzVxd1NmOFdfV1hqZldYcmxtVmRtcG1WYnp6Znl6R0dDNmFwTjA3LTh4NGk0MTNNdjhlX09TVXl4ZHM4UnVWejJKWUQ2Q1VYVTN5cjdKQmllREx0SEFNc2psV0thejhmaU1SZFZXZnc5bzNaVnpMdkY1eGtHVDR1VlZoemhYbExNVXlmLVhBc0hKRkRUQk9iaS1SQmVsdkhmbnllUVVQVnoxMzhJdlhpNWNQNzdzTFdMLVRYNkpxTGtqcGlrQXNWakZEajdvWjZGVEdFZlliNzZscHktV3V5SzMwYWkzdVU1eENWTkZWbXBNZ2duTHRyNTlaV25PRHQzQWplMlY1Um5KVFVLcFVNZzNSQnJXVnQ1Yk9CaVVYbkZrd2lkZndwZ2RyLWpHc3J2OVF3azhpeEJZdVBya3RlenRwWU10YVRVZEhpUHBfVkk2YlRVNjc1R2lYOG5feThoMzBnYVp2M1FERVJmY3NQWkphaFZpZkt3MW1ldXlQMnVDMW1aYlFMNU96VjFuQ2lzVUVORHpVQWZ2eUFQTjBySFlub3l5TVVyT2hlZ1FMNV9lSVI5S25VamltbWJabzJXTllWNjBoRmN5ZFYwSl9Nd3V5YTFKU05qY1FNRHhWQVBIV2d3RGtUamNHYkFLTVdGVm1Jc1JLZTNycGJ5U0ZNclhlNkZtSE81S0FfUXVoTHpqbVhxVm9BdmRCTVBRcXY3bkxJSFYwOVAxYmcyeEZCaG43MWV4Q1V1WUlxMUp2bTk3WVJwOHdHcmNDMGIyMnBmVVhPbVN6LS1LQWc3SmdrSl84THljelFqeHlwRkU5RDlRN3lua1hkc3Mxd283eXRZWVEtaW9RVk1GeDZUUldJbmZaamQwRzFiWjhaNGpoTFRockNyV0UzR1pYS3l6OU5PVHdaTlVuTVBUYldha3RMWjNlOA?oc=5",
+   "title": "Rooppur Nuclear Power Plant receives license for trial operation of the first unit",
+   "summary": "The Rooppur Nuclear Power Plant in Bangladesh has been granted a license to commence trial operations for its first unit. This is a significant regulatory milestone for the facility's commissioning process.",
+   "original_title": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের প্রথম ইউনিটের ট্রায়াল অপারেশনের লাইসেন্স পেল",
+   "original_language": "bn",
+   "source": "Daily Tritiya Matra",
+   "published": "2026-12-28T01:44:42+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Concerns regulatory licensing and commissioning of a nuclear power facility."
+  },
+  {
+   "id": "radnuc-background-e8830eb0d7c13e1f",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSzd5UnVid0IzRXlxSzBqcjMzNXZzd0FxR0ZEUkl3dUc3al9KeFd6YkltN2NrUlBLZ0g0cGltWGVLQTBVUzNfazBXVk83c1B3RTZCeUVtdU82MWhzOTE2MUhEVGc4Zk5Nc2RkQlUzUGZVeURSeUp1bHJqOUZwRW1hakxqZkQyekhuZmFLOHB1U3hoenJYbFFTbGFRMDRhaWF5SmdqVkdxMFhwODJtdWxPNWtoZ1Nkbm8yMENMaFc0UTAtUzBVUlVkOGdFc21XSnY4UUYtaERleGp4SHVXQXQ3WlFvVG8wU2VwMGV0UXFmUG1WcWdwUG8zQ280Qm1mU2ctS0RkeHYyVGNVa0NtN2ZjdjliY1JKeHhTc2ROMk1ZN3NEMFlXajRfZVYzTVdBTVlGLVA0?oc=5",
+   "title": "Iran showcases three major nuclear technology breakthroughs, expanding into late-stage breast cancer treatment and rice breeding",
+   "summary": "Iran has announced advancements in nuclear medical and agricultural technologies, specifically focusing on oncology treatments and crop mutation breeding. These developments highlight non-power applications of nuclear technology in civilian sectors.",
+   "original_title": "伊朗展示三大核技術突破 跨足晚期乳癌診療與水稻育種",
+   "original_language": "zh-Hant",
+   "source": "商傳媒 - SUN MEDIA",
+   "published": "2026-12-28T00:31:47+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This pertains to civilian applications of radiological and nuclear technology in medicine and agriculture."
+  },
+  {
+   "id": "radnuc-background-fce765d1f68f0869",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSQzY4V2JxM0pOTk5ubkwtMEpJOTFUX19CX0lEeUZKM29qRXphNEdoUloxdnJrZlpiR1lsSUlRa2Zsd1JTdmVVUlRZcGxsT3Rv?oc=5",
+   "title": "Rooppur granted license for experimental operation",
+   "summary": "The Rooppur nuclear power plant has been issued a license to begin experimental operations. This marks a significant step in the facility's commissioning and regulatory compliance process.",
+   "original_title": "পরীক্ষামূলকভাবে পরিচালনার লাইসেন্স পেল রূপপুর",
+   "original_language": "bn",
+   "source": "Shomoyer Alo",
+   "published": "2026-12-27T23:23:34+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers a formal regulatory approval for a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-086a8f592abc7949",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOGNrYi02QjU1LUx3c3lic0lnNDZZM2lxcUROakRjOFgzdGJjRXBkNmNTamtwMnZ4ZVVQeFUtVTkzaXViWDV0aC1RYnRWeVNldDVqM2h5dHMyRUVnVXlJcFF1UnhXQnJCZ2x3RU1fd3hRdmNuX0RCNUFmUmh0aEV1WlJoZzFCa3YxUHlUVDMzY2lQcWNzZFQxdGFNNHdoSFZndFhuVU0wcjJjVDI2d05RN3g0bF82V2w2RXVOWklR?oc=5",
+   "title": "A thorium-229 nuclear clock improves research on dark matter and physical constants",
+   "summary": "Researchers have demonstrated a clock based on the thorium-229 nucleus, which offers high precision for fundamental physics research. This development leverages nuclear physics for advanced measurement technology.",
+   "original_title": "Une horloge nucléaire au thorium-229 améliore la recherche sur la matière noire et les constantes physiques",
+   "original_language": "fr",
+   "source": "KarloBag.eu",
+   "published": "2026-12-27T22:10:02+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Dated scientific advancement in nuclear technology."
+  },
+  {
+   "id": "radnuc-background-5f5c25c4d5134988",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObVctTFdnUnhGVDdnVi1FMElGTVJVNWViOEVhNU13cHZqclhaM1Vzd1NneUJ3allGY0t3VG1Db1dCR09nVmJzTHFNN1g4VlFxdnhCMEx0M0RWOVJOVnJmX2lvVUo0cUNidVRVeVFSLTZSb010Q1czcWN4SXVKVnRNZ2tnN01QVlk0VWIzSGl2b1hnZlF1SjV3c0JrLWZkZlM4VHJiVjdlZmRIam80dFlYZ2Y2Z1dLMS1M?oc=5",
+   "title": "U.S. TerraPower, South Korea’s SK Innovation Sign Preliminary Deal on Global SMR Projects",
+   "summary": "US-based TerraPower and South Korea’s SK Innovation have signed a preliminary agreement to collaborate on global Small Modular Reactor (SMR) projects. This partnership marks an early stage development in the international nuclear supply chain.",
+   "original_title": "U.S. TerraPower, South Korea’s SK Innovation Sign Preliminary Deal on Global SMR Projects",
+   "original_language": "en",
+   "source": "EnergyNow.com",
+   "published": "2026-12-27T18:51:45+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Acceptance: Relevant development in the civilian nuclear industry supply chain."
+  },
+  {
+   "id": "radnuc-background-2ddc8a7777a67618",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGVpVWxabzR4NjFxWEZRSEZvUWVjejh2MFhIZngwVWllM2lhbWItb3dETzZUakxtYTNlR1o1QThtVjdvM1loSmNabjVtaEJkZ3hXa2dHZ1YzQ1BzWXcxNm9JSWdneHRDNXFDRG5hTjhfSXZmWklLbS1tZU5aMzZPMGlGWDJMSDFGaWF4cHVUX1pGQ1A4NHQ0?oc=5",
+   "title": "EDF and Orano sign more than €10 billion of nuclear fuel cycle contracts",
+   "summary": "EDF and Orano have signed contracts valued at over 10 billion euros regarding the nuclear fuel cycle. These agreements cover services for the lifecycle of nuclear fuel.",
+   "original_title": "EDF and Orano sign more than €10 billion of nuclear fuel cycle contracts",
+   "original_language": "en",
+   "source": "MLQ.ai",
+   "published": "2026-12-27T18:20:04+00:00",
+   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report pertains to civilian nuclear industry supply chain activities."
   },
   {
    "id": "radnuc-background-16ce6bb3f59c084a",
@@ -3981,37 +4850,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This update pertains to the construction and commissioning lifecycle of a civilian nuclear power facility."
-  },
-  {
-   "id": "radnuc-background-8659f4168e85e3e3",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa1JDNXpma0lndWNJOHJhRlh2cXVjdTRlaDE0dnhKa01XZnU3enRvZVU4Y1REUGlfWjJubnVlYWcxQnE2QlhETmtGSFRudk0xV3BHV2hkeTA0RmlILVpoZzYycE1ZcTdGY3VUUUswODYyVXZsTFlTUXJhcnpmMVVNWjJ4aC1QX0hhM3pZ?oc=5",
-   "title": "EDF and Orano sign more than      10 billion in nuclear contracts",
-   "summary": "EDF and Orano have entered into long-term nuclear contracts valued at over      10 billion. These agreements support the continued industrial operations and supply chain requirements for the nuclear sector.",
-   "original_title": "EDF and Orano sign more than €10 billion in nuclear contracts",
-   "original_language": "en",
-   "source": "energynews.pro",
-   "published": "2026-12-24T14:34:17+00:00",
-   "collected_at": "2026-12-25T09:28:26.271599+00:00",
-   "background_topics": [
-    "industry_supply_chain"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: Significant industrial supply chain development for the civilian nuclear sector."
   },
   {
    "id": "radnuc-background-867901af1d093e5d",
