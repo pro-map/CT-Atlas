@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-28T05:52:53.335371+00:00",
+  "removed_at": "2026-12-28T11:53:02.880231+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -23366,6 +23366,595 @@
           "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxOcmhHV3YtUGFVd0R0RGFpY2lNMTRsTS1RMlo3NXNra29QQ0F0ZEp0cTQyVXg1aWx2WHBscUJRR0NBbEtYMWJHMkNYREhyTDR1bWEzd1lpSHdhdlBBQklMVFIzbkFDXy1uejV3azdvOUFnN0pUVms1UHhJYUdJVlhQT3J2T3pPMWVScmM3NWVDZi1Wb011WmlyeEtPWjBkR21UUnJwUVFaWEVBbTdNS3NUbzFQWEUtOFV5MGZaOXB1T294S0pJcWZicXdjZmxIZnE2cDZ0RllrS1JvNUVrUi05cFRIZjA4aVFTbmFiaEEwZzYyWGdaY1VoLWs5SFpiaHp5a3FwbWx1RkhLUmVITml4TW5XQWhCTThaNUlXNkhlUWstUFd3Y0NGSkhaYS0xcno2UkRFZndReHdQU2tHWkZKRDRtUzB6VHZ6Z3lRUHViX0x1cTNtZzA3OWRNOUZkRGtqTUdaQjloNVRNOFgwdDBsRmhEa3R1cm5zU0k1akVlLURVUnVFaFR6MVZERFlNWEh4ZFlBRXR4UjlyNVgyaGc5S1Voc2xHeXI0d3NIa1JXdkZpblpqWWltajBQWGVqVlFyUTY3Q2JSaElmbVA0X0JnVW9ibHg0WEJhXzd1bHU5SkNtNkhhb2dJaVprVTNIZnZVX3ZRcFpUTHNxakpta1RXM2ZHTWlrUmI4emZfNm1QRldQTUF3MWVZNDVCbjBoUU5Xc3NhdnBxWVBvV2lkNG9kRGpZa2VQZVNtWnRqUk80RzM3R3dSZ0tWMl9xV1A0TjdBWERiOXl30gHbBEFVX3lxTE5JNkJSR1FHOXhBTHhpbVlJV3hOaWhyMF9mWF9PTVFKeGprZlViQ29jZTU4Z0dyUEVkZ0x4N3B6SHQ2X0tQR0hlWmtQZnJ1czhpS3FxODFyLVJWbUlxQWRETHdqdHVMOEJmLXZ6VV8xamJtLVBNcXhKRlJ4N09hR003SGRCMS1CVGJYLVhrZmhfU2RGNUNPN3Z2MXVnc1p5a1JfN0FNa2h5UXJXQ0lhRzZxcVU4Z0MyMFpsRWhnNnVVT0VhSHV5eE43UVdBSEVVd1BqTnJ1Y1ZtdGpCbkwzdjZjcDNWcWhvS3phVTNCdm1RSFgwMTh0cUFNOFB6c09vQ0J5U3YyaUt0endhVnVDQWtfVFB0QU9oT2VuTklxSlpfbkpoTHNSVXJuVUg4WGI2MGdIOV9JVDVFcGpmQlJvbTlKWWIteTVXeXdWbmZXbEpnelh5ZlVwNEd3d3ZGMzhNZjc1eDAwbjZoZVBzdzZGbUJBOVVMLWZnd0RfbXVORDdsYnYyRUI3NVV6ekQzNmVRcWs3a2NfNWJEZ0xBWktqNVdpbEVzZGNjUGdVTnpMa0Y3VjNjcnc3OV9YNGtfRTc4M2pXbzFhZEozYXY2NExXaDh5R0JYb2dkcGNteTRVek05N3YyNC1qUlRKMUd2MlBsaTJjUTNWY2lyYWxRVWRqZnFzMXJWMXQ0dVJoeFZqaDhwN0lWYldOTV9qUEl5WlZ5SlZiVGtNcWNiYUdJMU1tazV0OGlwblduWEJwSjJwNFpDMlBrRXpqMTlxTDZpWFJCS0hWQlQ2OEtrZUZabw?oc=5"
         }
       ]
+    },
+    {
+      "id": "ddad45f4edc6cb98",
+      "incident_id": "inc-f77bb3f12a6bd505",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xRWllQllFTk1ENlI3SDVYUXh3a2MwMVdySHB1bkstbWRjU3hHMEVrVGtYRC1GT3dZd1VPdElnUC1XTVRQZUVFN2ZFQk5jTWhzTTRMQUZDUjZDYU0?oc=5",
+      "title": "IDF Eliminates Two Nukhba Terrorists in Khan Yunis",
+      "summary": "The Israel Defense Forces announced the elimination of two Hamas Nukhba terrorists in Khan Yunis.",
+      "original_title": "צה\"ל: חיסלנו אתמול שני מחבלי נוחבה בחאן יונס",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-08-30T10:40:18+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "IDF military operation resulting in the killing of two Hamas militants.",
+      "related_articles": []
+    },
+    {
+      "id": "e7692a57c2fae8e6",
+      "incident_id": "inc-d7c68db5f1579a38",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUs3bXBfb1M5ejdxa3hOVS1Ta1laQzk0VUx5ZURMdjdPNm5NSTFqR2ZHV2xtbXgxS0llcHgxVUthYjRkelZHY3lfNl96TE90SU9mYlJJai1JN2tJcXdjaTFrMzFPWHVWbkdWekdIUjIwM2xna3dGeHZJbTRuSmR3VDBB?oc=5",
+      "title": "Soldiers Kill Terrorist and Recover Machine Guns in Katsina",
+      "summary": "Nigerian soldiers killed a terrorist and recovered machine guns during an operation in Katsina.",
+      "original_title": "Soldiers Kill Terrorist, Recover Machine Guns in Katsina",
+      "original_language": "en",
+      "source": "Punch Newspapers",
+      "published": "2026-08-30T09:54:37+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Katsina State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete counter-terrorism operation resulting in a militant's death and weapon seizures.",
+      "related_articles": [
+        {
+          "title": "Troops Kill Terrorist Lieutenant and Recover Arms in Katsina",
+          "original_title": "Troops Kill Terrorist Lieutenant, Recover Arms In Katsina",
+          "original_language": "en",
+          "summary": "Nigerian troops killed a terrorist lieutenant and recovered weapons during an operation in Katsina.",
+          "published": "2026-08-30T14:57:30+00:00",
+          "source": "Channels Television",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX0g0dWRTcWZsTmNtWGJPbmozUjc3N2NKaTBuMmZxb3p5a0RnLVdOUTI2TFg5WEZwMWZSSEdHb1dBaGR0S2dGZTZPUDg4LTZnWkVDbDhyUHB2elFiTzdjSlltaWhfSFZwZlozWnoxWUlvOGgzTTJaQUxRX0hHUFNsM2ZwcmZTU3VYLThUa1AtelJwZXBlcHgxYVRnaw?oc=5"
+        },
+        {
+          "title": "Troops Kill Terrorist Commander ‘Smally’ and Recover Weapons in Katsina",
+          "original_title": "Troops Kill Terrorist Commander ‘Smally’ Recover Weapons In Katsina",
+          "original_language": "en",
+          "summary": "Nigerian troops killed a terrorist commander known as ‘Smally’ and recovered weapons during an operation in Katsina state.",
+          "published": "2026-08-30T21:58:30+00:00",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmNPVXVQeHB5UDFjUTVIZTAxZzdBdU91MDB2VlIwc0lXMTZYS0RpNU5uU25MakFucDZDQjlZUVo4VjdtRzFwaUtNSTFzM0xQakJ5cTNYcC1WUHNockY3S25VVjJxMzdDNUgwa1pJV2p2NTV2aTJmWnhLZjNuYTVkQkI3a3ZNMWpubGFRNFFlWER1QQ?oc=5"
+        },
+        {
+          "title": "Troops kill terrorists, recover weapons in Katsina, Sokoto, Plateau",
+          "original_title": "Troops kill terrorists, recover weapons in Katsina, Sokoto, Plateau",
+          "original_language": "en",
+          "summary": "Nigerian troops killed terrorists and recovered weapons during operations in Katsina, Sokoto, and Plateau states.",
+          "published": "2026-09-01T08:27:34+00:00",
+          "source": "Punch Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFB4RmNHXzRoVE4tNTJMWmVJamVMUlpfeDFBMEM3ZFhoYTBsd1ZtaTV4TXlLVWxlWnpGWnllMUlZTEpJTGc3d1JPdXNJZGF5YnkyU05wU1RndFI1ZWFVWnhkaWNYYy0xMFNNdUc2NjBNb2VsRU9walpkZUY0OW5JWmNjLWJsbXdJanV3Sl9B?oc=5"
+        },
+        {
+          "title": "Troops Neutralise Terrorist, Recover Arms, Ammunition In Yobe",
+          "original_title": "Troops Neutralise Terrorist, Recover Arms, Ammunition In Yobe",
+          "original_language": "en",
+          "summary": "Nigerian military troops killed a terrorist and recovered weapons and ammunition during an operation in Yobe State.",
+          "published": "2026-09-02T13:50:05+00:00",
+          "source": "Channels Television",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY1JlcFQ2Um5UUTRXcS1aYUEzX2toaFBocXpvNDlUa1ZWRnVXclZfLXRRR2VESk5RNXRjOVA4bmczODFLSjFIUlFQRndfMF9fNnkzcjl2bjZtNTJLclBaeExyR1Rhem5UemM4UEVoYm1meG9CYk1Ic3FNeHg0b3ljdHZteWpXRDVtWnFiNVE5SkxZd00ydFgxbzl3ME5jUkU?oc=5"
+        },
+        {
+          "title": "Troops Kill 2 Terrorist Commanders In Katsina, Leader Escapes Wounded",
+          "original_title": "Troops Kill 2 Terrorist Commanders In Katsina, Leader Escapes Wounded",
+          "original_language": "en",
+          "summary": "Nigerian troops operating in Katsina State have killed two terrorist commanders, while a factional leader reportedly escaped with wounds.",
+          "published": "2026-08-31T21:57:27+00:00",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNankwb0E1bXh3eU9SQmRacEFqWlJKczdrY3pGNmNfeXM1T3BmRU5qQWJGVVNwOVZWMm1oell5UHZxcmlSd0JkcnpodWNFMGNmVXBOQUY3dTE0SV9KVW5VWTB5R0h1RGY0dnlQWkh4aFpKTWl1X3VZazJnSC0yUjVieENCbElBdGJIbFd4WmdVdWxTcjNNSGc?oc=5"
+        },
+        {
+          "title": "Troops kill terrorists, recover weapons in Zamfara and Kaduna states",
+          "original_title": "Troops kill terrorists, recover weapons, ammunition in Zamfara, Kaduna",
+          "original_language": "en",
+          "summary": "Nigerian troops engaged and killed several terrorists while recovering weapons and ammunition during operations in Zamfara and Kaduna states.",
+          "published": "2026-09-02T07:00:00+00:00",
+          "source": "Daily Trust",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTUlpZHZHLVpvdFQ3ajAzZ2pQd3FVZ2I0N1ZGdEktN19RSlQzd3JHSU1ja1hBVnpoVk9LcGdpdWxlRlRUOUtQUEFhWHk2aFU2WnlLaExFbXVtTmRvNkh4TnVWRExzck9oWWFUYkZDQTZzcGZQNE45S1l3T2lfSXJyd3NlNEhlcW5PZFdlVEVyX1hGVVRHUUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fbed57258a6dba16",
+      "incident_id": "inc-d55b4774f6d88555",
+      "url": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxNUjdjODZ6bVFFeUdGRzYyVDg5ZWNDdXRiYlZXUDhueFBVRW8tVThWWkZfNG9IMFV4cHVhSENOZ1NudWtoc1lnRjBvX0xDOWhzc0FCUUNDdXk0S3RKVHVaYVQ4TGtNTVdSOXo5LThnMmh3NlFwdVFYUEw5UUxNcmM3TEdTNVpYM056VVd1T19QM1BJVHdEb3E2Zjd6U1JPR0p0RDBfVGFrSnlBM2hsamlXRTR4MUlCaUE1OF84aGxDRzJieFNocldwQWM1YWJEVUZ2MTFSNHktX2RqUlJULTRHeDI1ZjVGZ1hETGpkLWtFMng2Y1RQTDg0WXBXZHNUbENwc1JlUjBfbDNHQU51Y05UbVh6ZVdmVXJYZnJYR01uZkJaZm91NVlzNVJSNE5FanVjUG9oS3Fqa0I5QmdlX1Z6RS04LUJ6dXY0YTJ6TmxMYXZEMjVUWVJEQXRBa0xuVnFxdm1FMi1zcFhici1Hc0FHODdNamFVYnlTS0dKN25TblhCX2xCZUNPZDBqSlJybWFVNlhlV1RIUDJRMHpqSm9kWHJjSmVoUVptY3pMZm1oQjhLVUljR3UxTlgzNkliWkRCXzRsSlFtQUhsMkRLbVNRcmJfcG5MVXBiWXJ0WG90bGpWem5ZeVBfTmtXcXNkU2ZlRXNwSVJGRVAxSVl4RkNyNDk3TnVtbzRTY0NXejJqRFc4NkxKWUpDcFQ0eVRDNUplSXN4TERzQ18zMGswc3NwajhsWE5NOFVrbF8xV2t3ZDFpZF9oSWJnLXlYWGt6bEhRb0lrOU1TVm5rT2x4cHhGbTNGQTJlbUJOVEE?oc=5",
+      "title": "'WhatsApp' as a secret gateway for ISIS funds: Hawala network moves hundreds of millions out of sight",
+      "summary": "Investigation detailing how ISIS uses WhatsApp and secret hawala networks to move hundreds of millions of funds away from regulatory oversight.",
+      "original_title": "«واتساب» بوابة سرية لأموال داعش.. شبكة حوالة تحرك مئات الملايين بعيدًا عن الرقابة",
+      "original_language": "ar",
+      "source": "hafryat.com",
+      "published": "2026-08-30T08:39:00+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "FINANCING",
+      "country": "Iraq",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Detailed operational disclosure and investigation of an active ISIS terrorist financing and hawala network operating via digital messaging.",
+      "related_articles": [
+        {
+          "title": "Terrorism messages.. How WhatsApp is used to finance ISIS?",
+          "original_title": "رسائل الإرهاب.. كيف يستخدم \"واتساب\" لتمويل \"داعش\"؟",
+          "original_language": "ar",
+          "summary": "An investigative report or discussion on how terrorist groups, specifically ISIS, utilize the WhatsApp messaging application for fundraising and financial activities.",
+          "published": "2026-08-30T08:39:00+00:00",
+          "source": "سكاي نيوز عربية",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPQWRTSnFVb19sbW03cTJjN2l4U1VjNXZxSUZQQW1oX0JHY0RtTWo2UUxCRWZveU9meGZibUNFRTFkaWNxUVJBZDVmbXcxY1h5a2EyNXNjUjVOQmgwQTZnYTEwUzBVN185SnRCOEVVWjA3RzhXZDlYUGZ2VndOdERWSW9vN09lTE5SOTJXWEl0Y0NWSlpyMFZKclBCYVBXZ05SdDdhRmNuWWNENk5ubkZGLU9YLWkyeGEyaXVmQnRBVk9XQjJBS1NGRWFJM1o1M054Tkl5RXNPNGpNX0hLR1R0NU9MWWtmd2hPRnVPWnhJR0RNVjAtZVN0a09OY2ExbTR0WVc2UmpxeW9FYXFTU1c2MHVyeUxWR1UxZmJWQllXMjB6UWdQNnZJblB3WGhEVVNISFF1aW9PTkZCZ281T0VPbHhsVFlranBINFBDYjJ2QS1vYllTaUJ0V0R1WHJBM2FDTi1VR3FRNzBtdTFyaXfSAfMCQVVfeXFMUFZLMFVlbGIwRUdtc25wbTNMNDJFRjZyOTRTdVI3bmFVdy1hWWhzdkdLU2pmX2NUOXR6Q2Z3VnVrTlo5b3NCV1BjMVh5ajJacTlVR3JQSllyTEM5ZjdhQk5ESU9jZldhTFFXcGZaTzliWHk2NU9UeHA1bEY3MERpaFpqQ1dvX1lLVXNPRzJSX0pGbWl4Q2xFT1ZXZjdGRTJlbld6bURTXzNqdmxUYWxNdFBLRVl6Ym1HMTU0TEZpSEpSajVQNFNZc2k2WWNvN3dxUDZVNjVBQzk2WFBodU9oV1VXeWJibS1qUUN1cjZrRDU2YS1wRDA2XzFiLXU2X1pYMU5fVEVqOC1aNU1sbG9HbG0tc0pKN2l0QUh1LUdMVUNRcjJtcHdKZkVrMjJOMTBMdGtoY3JGOHlheG9PUlpncnJqQ2FVNmxOSlR0TGY2cXdpa2RsZXdCeURoYVVGTnM5eC14LXJwTVZKbWc0Y19SRmprem8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d842b10e44c2faad",
+      "incident_id": "inc-f0f8269b6ea8cc07",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM1NoSFFscGEzNUtXZ296NlFvaWN5RVhEVW9DVHBVRUxoZ1R2Vi01ZEhmWFlva0NFR2pvTE1XZWZuaDJLT2FSS3dNQ1VReS16WnlYU1gxbGxEcHBGOUhfcm9KN1dERDdFRFladVA5andhREVBcXo2Mk1laXRMNUI1YkJiUW5yb1E3RXZqWTg2R1VENkZOMkRhY0h0bm9CazJDdExMZFRJQndaZVBLc21Kek9IR0xxZU9CbWJlWmpKS242N0hXZjhuYkd1SWlDejVkaGplUlBtMHhyOW9haWRzdw?oc=5",
+      "title": "Four individuals arrested in Diyarbakır for hanging terrorist posters",
+      "summary": "Turkish security forces arrested four individuals in Diyarbakır who were caught hanging posters associated with terrorist organizations.",
+      "original_title": "Diyarbakır'da provokasyonun önüne valilik geçti: Sokaklara teröristlerin posterlerini asan 4 kişi gözaltına alındı",
+      "original_language": "tr",
+      "source": "GZT",
+      "published": "2026-08-30T07:58:38+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Turkey",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Turkish security forces arrested four people for hanging terrorist propaganda posters.",
+      "related_articles": [
+        {
+          "title": "Four provocateurs arrested in Diyarbakır for hanging terrorist posters",
+          "original_title": "Diyarbakır’da terör posteri asan 4 provokatör yakalandı",
+          "original_language": "tr",
+          "summary": "Law enforcement in Diyarbakır apprehended four individuals who posted terrorist propaganda materials.",
+          "published": "2026-08-30T08:32:29+00:00",
+          "source": "Takvim",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbWhxa3J6VFJ3azkybWVuaXVYaXYybFdmbXpQbnM5MHE3Qk12ZUV0NFBZWk90V0lyQktRWllKWkY5OWxwZU85bWdXbm0wbVFlZWY3c0dzT3ZiLTE0OFJmREJpYzdLYS1ZTDBKX29yYk5RdFFEZEl6ckd4eVZ4Q2RBOWxPN05OYkk0SDl0Z1pLWGR4TU40X2laSW5RbUlwbGc?oc=5"
+        },
+        {
+          "title": "Four Persons Detained in Diyarbakir for Hanging Terror Organization Posters",
+          "original_title": "Provokasyona geçit yok: Diyarbakır’da terör posterleri asan 4 kişi gözaltında",
+          "original_language": "tr",
+          "summary": "Turkish security forces detained four individuals in Diyarbakir for allegedly hanging posters associated with a terrorist organization.",
+          "published": "2026-08-30T09:56:06+00:00",
+          "source": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGVDT0M3Y1ZOeWd4MDFLUFBrNU9reUFoNDlSNlRxNWtHd3E3Q1d5SmJQLVFNZEhqUi0xbEJ2U2UzZTNDWFQ1YkNQUU1YY01KTUxwY2RBUXo1Q3h4QW5pRnhldHBKMF9sOXNRb2VfOXoxeEhqMDlNbTU0a25oQUl1QWc4dzlkNG5ub2xtaDBMS3lVcmF5a2Nmcjl3WnJ4dUhObnItbExPVFNUZEVnZk5SSlYyeTdTTEHSAcIBQVVfeXFMTjJhR0UwWEFNZnFfc3FhLXdpZHBDZnpMR25Qc09SUXdjU21kbWVNUlBkaWtDSXRJWFdFOWtfREFqM0FNTXJyUjJIWTNQOWJGT1dSMjVVZ3kydnhKMlQtOFlCY19INGRsSV9wRFRnem03S2FWZ3lTSWx2d3oxODNaM1JIWjZCeHNmM3JuSXZTM21NcHB2cm9tdEFaX2xBUTluVWYxN2xTXy1fWDB4QzAtMlJmSER0R2laQ3Z0RU0tY0xobHc?oc=5"
+        },
+        {
+          "title": "Interior Minister Mustafa Çiftçi: 4 people hanging terrorist organization posters in Diyarbakır detained!",
+          "original_title": "İçişleri Bakanı Mustafa Çiftçi: Diyarbakır’da terör örgütü mensuplarının posterlerini asan 4 kişi gözaltına alındı!",
+          "original_language": "tr",
+          "summary": "Turkish Interior Minister announced that four individuals have been detained in Diyarbakır for hanging posters of a terrorist organization.",
+          "published": "2026-08-30T11:55:00+00:00",
+          "source": "T24",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNekpGX0ZhOVk1WlFkLW9zdDg1c2JraXgxWk04S29YWjllUzM0SFgxWEh3dlRNOF9PY3hEdVgzT2ZYVmp3WmZzU0hwSDkzUXhTN1JoREJfc1h1M1BiZE1jdkR4WTR2cDVLZVVvMlo3dUxfNDJidFRWWjFMUk80V0VTNEFwejhJM2RDTDFkc0toanVUWV9iX3NJVVh4TEtWRXdTQ1JGU0plZXk3QnBkbkpoUG8xMjVUYm10N1B0S2JNWDJsbjZpYzZ0NWVwS3hWYUdVZUVRemx6Yk5GUHE0SGF3?oc=5"
+        },
+        {
+          "title": "Four individuals arrested in Diyarbakır for terrorist organization propaganda",
+          "original_title": "Diyarbakır'da terör örgütü propagandası yapan 4 kişi yakalandı",
+          "original_language": "tr",
+          "summary": "Turkish authorities arrested four individuals in Diyarbakır on charges of spreading terrorist organization propaganda.",
+          "published": "2026-08-30T21:00:00+00:00",
+          "source": "Toplumsal Haber",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYV9tQVM3Ty1xSWNvZkdDc0g4Z18wYjFienlRRFVEYWxEbHlwNWJfa09tZWMtVlJkOElZd0JRVHVCaklGbGRyczlkWldkZVYtS0dwN3NYQmFGYnRmN2psOFBrckVObFhJaFB4LU16REdqQmhwT2J3VEc0R3U2bG5JNGpYeTZJem9vSXJNZUxqRHJvY1o0TTBqcVBwUkdNV0ROY1pGSjVIdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ba4822bb5b4ccb5c",
+      "incident_id": "inc-792150e228e52236",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT1pDTlFiM3k5R2l6akx2VklIa2lMWFg1NDh4cHZ1UVMwXzgxT0tzbzUwYTV1MkFvX1N1cnN2TEROODBOd2lkWFRDWERsTE1lWk5VdFZKUm94WHhHaWhDNEZpVXUxN1RIVVhMOE9td1dtTnpXV2ZvZ0ZaSmpmRnFyTGRMRWpzczlrRUZ5ZTFIZWdmN255TTFrbW9ETlpJcVJObG9OQm5UMFRMSUNxN0VSWjBVOXBaQ25XWElnQjhoYldIREpmZll4YTVud2U4MzQ?oc=5",
+      "title": "Four soldiers injured in repelled terror attack on Borno military base",
+      "summary": "Nigerian military forces repelled a terrorist assault on a military base in Borno State, resulting in four injured soldiers.",
+      "original_title": "Four soldiers injured in repelled terror attack on Borno military base",
+      "original_language": "en",
+      "source": "Premium Times Nigeria",
+      "published": "2026-08-30T07:08:55+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Borno",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete non-state militant attack on a military base and subsequent counter-action.",
+      "related_articles": []
+    },
+    {
+      "id": "c98399aaf0c36bc0",
+      "incident_id": "inc-1ea2e624c621ee0b",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnVXUWpnT2VkSHNiRmItMWlKQ0YzV1U0QzV3V24zYUYyTGNkMHJENmktUEpIMTVYVVBTbDNlbEk0R1Y3TW5Kd2Q4OGdXYWlucjRGVWUxc09kd0IwMTROZnFrQ1FYSnNPX0wxNmtrU1ZpTTQtYUhzLUYzQ0tMOEZRUXUyX1NrZk5xSVBwUTZKZVJvSzQwUTI4dUFZVERZME5EMEVGME82TmFheThXcWpmODdUOEtXYXBNOERsZU9n?oc=5",
+      "title": "Shooting at a party in Switzerland: Italian woman killed and 5 injured, police investigate terrorist motive",
+      "summary": "A shooting at a dance party in Switzerland left an Italian woman dead and five injured, with police arresting a suspect and investigating a terrorist motive.",
+      "original_title": "إطلاق نار في حفل بسويسرا.. مقتل إيطالية وإصابة 5 والشرطة تحقق في دافع إرهابي",
+      "original_language": "ar",
+      "source": "ANF | Articles",
+      "published": "2026-08-30T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Switzerland",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "A fatal mass shooting incident at a party in Switzerland with an ongoing terrorism motive investigation and suspect arrest.",
+      "related_articles": [
+        {
+          "title": "Switzerland party shooting: Police arrest a suspect and do not rule out terrorism motive",
+          "original_title": "إطلاق النار بحفل سويسرا.. الشرطة تعتقل مشتبهاً به ولا تستبعد دافع الإرهاب",
+          "original_language": "ar",
+          "summary": "Following a shooting at a gathering in Switzerland, police arrested a suspect and stated that a terrorist motive is not being ruled out.",
+          "published": "2026-08-31T12:54:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxOVlRyOWV0a3FpTDhpRHlkYnVOdlNhM2lkT3kyM2diMG8zYW9pdXRtSHI5Z3ZKakZacmZuX3dtQVptZ0FnaUVaVmFHRDdDaVJ6M3R0d2hHaFlPTnliYmdpTmY1OXNzcHdsLXFQRVRqc0JKMktFQnB1alJJblVSbjZKM2RYbzVCS296WDVPMU9FMFl0cXBscUhRY2dOU19CM0xjVjdXeVN1Xy04RTE3Y3E2N195aXA0SWlDMUF5MU9iVEtveVhhZ2JSU3dLQ1h1VU5tQkZHZElhakhsOGtzRFRiSVdrclgtTHZTQ1UtUEtXSk5aWTZjX3JDTUVSQV82SWNjODlKRGZOeGFUTFJrX0NWQU04VUg3OHR6ZUpZc3pUQWJjYmlId0pscXhhN09XeW0zTW1SdHdGRVNXN29HNlFERVN2QTVyZldEYkN4WUhEc0ZzeFNGSUVSZDlubW44RllJaGNnT1V3OXpSQlRZVm9RemlWZzI3UlB0V1VCeXB6ekZkUmhHT2RsUnJKV2FWQXlid291bVliQTUxQ0RKdXNIV0wxbE1yeC1ibFFNc2ZWTzhBcFU2eG9OYnFnam1za2ZsVDZTS3BVLVRzdjJwN25sSFB4SWhVM3VDSC03T25uRVBuV2JuTlZxeWhMdlo3ZXVCWGZXSUVPOWNTYm9GMGc5QXMzSnkyOFo1cG5JNmVHVHBZMVNhc2pDSU9MYzhfaGJlMGlkZHZ3aHVJR1pmSEJZek1iSldKcjFrb0NhNWZkbUdhQdIBxwRBVV95cUxOTmJ3QXRYbnlpZWRlcEVEYmllTzJyRG9KTzdWcnhiUzJIbnVkdzdZUmswZ3pSTlFHUFhQdmUzQ3gxd2o5M05sa2h1MHpnWHpQUERLcWEwakRRSXIxblpfeGdNV3VqRW9WcHlCSl9GVmpuZVpKZE01TkNIQmNaLUw4UVpaWHFzNXhTUG5oSXFUc1BVRnVra3hkekYzWnN4d1lIQ2hnN0ZtbVNScXJEc1VtX1RNSnJva1JNWUpPVE5xTFNXTFNrVHhOa242bWxOUWQ4QXpPb1VKVTI1bzRSV203ZDF3b2ZkYndQYy1hUnhhTXBETUFqMWpJcWoyNlI1T1N6OGZLZ0REM2MtRy1UaWE0UGxfM09QaWV1ck5SWm1xd2daeDRYUFBvc2FSY3BRYW92Z0ZXTDNmeXlTblVwRFUwZnk1bnFfOWMxR2xObUVKa2RIT1lGdm1UWTRVY2FJMDBXcUd6VEQ3eEpXMEFzbDFNaWFrUlE1TjBsUUgxcnJ4TG1xbXNmZVZnMW9BWjNxbEVXNy1TZ1JMVW1GelNnaHBiSmswXzBrbm9KdEtVcS1ZcXJuQV9KcHFCYmNfRnZTMVhPZUlkY2lfWWtLNWNDRlV5N0FMVFdOOWNOVGJ2OVNCc012ZFl4MV9EQWJ1TlZMUkFfNjYzY2Qyek5LZERIdXE2NFp1cTZtRmY0d2duX08wdXhja2tQOHdzS3FKLWpiNE5SQUowb0hMdzgtZkZSTGx4TVp1cHVTOWc4OEo4OFUxY1ltb0dZR0RV?oc=5"
+        },
+        {
+          "title": "Shooting at a party in Switzerland: Italian woman killed and 5 injured, police investigate terrorist motive",
+          "original_title": "إطلاق نار في حفل بسويسرا.. مقتل إيطالية وإصابة 5 والشرطة تحقق في دافع إرهابي",
+          "original_language": "ar",
+          "summary": "A shooting incident at a dance party in Switzerland left an Italian woman dead and five others injured, with police investigating a potential terrorist motive.",
+          "published": "2026-08-30T07:44:01+00:00",
+          "source": "ANF | Articles",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnVXUWpnT2VkSHNiRmItMWlKQ0YzV1U0QzV3V24zYUYyTGNkMHJENmktUEpIMTVYVVBTbDNlbEk0R1Y3TW5Kd2Q4OGdXYWlucjRGVWUxc09kd0IwMTROZnFrQ1FYSnNPX0wxNmtrU1ZpTTQtYUhzLUYzQ0tMOEZRUXUyX1NrZk5xSVBwUTZKZVJvSzQwUTI4dUFZVERZME5EMEVGME82TmFheThXcWpmODdUOEtXYXBNOERsZU9n?oc=5"
+        },
+        {
+          "title": "צה\"ל: חוסל בג'באליה מפקד מהזרוע הצבאית של חמאס",
+          "original_title": "צה\"ל: חוסל בג'באליה מפקד מהזרוע הצבאית של חמאס",
+          "original_language": "he",
+          "summary": "צה\"ל: חוסל בג'באליה מפקד מהזרוע הצבאית של חמאס ynet",
+          "published": "2026-09-01T12:42:58+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pM1dTdWlWRDkxRi1wT3BvNTBmRGxUamhEU2hzMmVWcENrT2NUOTUwZVhmN0xxakdSRmlHQzBuM1VoNDlIemhuTHpOc015WTZOZW5hOXhJOTRTOTg?oc=5"
+        },
+        {
+          "title": "הטרוריסטים היום בקוסרה ובג'אלוד, הם צאצאי משה לוינגר וחנן פורת",
+          "original_title": "הטרוריסטים היום בקוסרה ובג'אלוד, הם צאצאי משה לוינגר וחנן פורת",
+          "original_language": "he",
+          "summary": "הטרוריסטים היום בקוסרה ובג'אלוד, הם צאצאי משה לוינגר וחנן פורת הארץ",
+          "published": "2026-09-02T03:00:00+00:00",
+          "source": "הארץ",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVFBNmE0MTZSMEJlNW1RMTd0UEFxSVR1SWo2ZmFzV09yTEw3S0p4NTVvWTgtXzlBcWhuS2MtdkZrNmZoWEt2dmt4ZDRPcUZpZTdibEx6ZXg1RTI1dmJVWndHN1pfd2Y5ekhYR1ZEbm1OT0U0azd5eVpfMkFIOENDMEQ4X28tUmZobU9GdlphaFl4Q3Y4ZHFZWW11VTI3cXRVcndpdmptY3c1UW80UDIw?oc=5"
+        },
+        {
+          "title": "One killed, others seriously injured in shooting at techno party in Switzerland",
+          "original_title": "הרוגה ופצועים קשה בירי במסיבת טכנו בשווייץ: \"התחבאנו מתחת לעמדת הדי ג'יי\"",
+          "original_language": "he",
+          "summary": "Eyewitness accounts detail hiding under DJ booths during a deadly shooting attack at a techno party in Switzerland.",
+          "published": "2026-08-30T07:44:01+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyYXVLRmFod0ZqRi1zM05nMTItZ250NHNWYXNtMXpDdFkzWFhvREh3TmdCSkVfQm5ManZDSzhRdU9UcXA5X2pkaG9hTk9paVBnaHhGaUlhTG45cFU?oc=5"
+        },
+        {
+          "title": "Switzerland concert shooting: Police arrest a suspect and do not rule out terrorist motive",
+          "original_title": "إطلاق النار بحفل سويسرا.. الشرطة تعتقل مشتبهاً به ولا تستبعد دافع الإرهاب",
+          "original_language": "ar",
+          "summary": "Swiss police have arrested a suspect following a shooting at a concert in Switzerland, and authorities have stated that a terrorist motive cannot be ruled out.",
+          "published": "2026-08-30T07:00:00+00:00",
+          "source": "alarabiya.net",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOTmJ3QXRYbnlpZWRlcEVEYmllTzJyRG9KTzdWcnhiUzJIbnVkdzdZUmswZ3pSTlFHUFhQdmUzQ3gxd2o5M05sa2h1MHpnWHpQUERLcWEwakRRSXIxblpfeGdNV3VqRW9WcHlCSl9GVmpuZVpKZE01TkNIQmNaLUw4UVpaWHFzNXhTUG5oSXFUc1BVRnVra3hkekYzWnN4d1lIQ2hnN0ZtbVNScXJEc1VtX1RNSnJva1JNWUpPVE5xTFNXTFNrVHhOa242bWxOUWQ4QXpPb1VKVTI1bzRSV203ZDF3b2ZkYndQYy1hUnhhTXBETUFqMWpJcWoyNlI1T1N6OGZLZ0REM2MtRy1UaWE0UGxfM09QaWV1ck5SWm1xd2daeDRYUFBvc2FSY3BRYW92Z0ZXTDNmeXlTblVwRFUwZnk1bnFfOWMxR2xObUVKa2RIT1lGdm1UWTRVY2FJMDBXcUd6VEQ3eEpXMEFzbDFNaWFrUlE1TjBsUUgxcnJ4TG1xbXNmZVZnMW9BWjNxbEVXNy1TZ1JMVW1GelNnaHBiSmswXzBrbm9KdEtVcS1ZcXJuQV9KcHFCYmNfRnZTMVhPZUlkY2lfWWtLNWNDRlV5N0FMVFdOOWNOVGJ2OVNCc012ZFl4MV9EQWJ1TlZMUkFfNjYzY2Qyek5LZERIdXE2NFp1cTZtRmY0d2duX08wdXhja2tQOHdzS3FKLWpiNE5SQUowb0hMdzgtZkZSTGx4TVp1cHVTOWc4OEo4OFUxY1ltb0dZR0RV0gHHBEFVX3lxTE5OYndBdFhueWllZGVwRURiaWVPMnJEb0pPN1ZyeGJTMkhudWR3N1lSazBnelJOUUdQWFB2ZTNDeDF3ajkzTmxraHUwemdYelBQREtxYTBqRFFJcjFuWl94Z01XdWpFb1ZweUJKX0ZWam5lWkpkTTVOQ0hCY1otTDhRWlpYcXM1eFNQbmhJcVRzUFVGdWtreGR6RjNac3h3WUhDaGc3Rm1tU1JxckRzVW1fVE1Kcm9rUk1ZSk9UTnFMU1dMU2tUeE5rbjZtbE5RZDhBek9vVUpVMjVvNFJXbTdkMXdvZmRid1BjLWFSeGFNcERNQWoxaklxajI2UjVPU3o4ZktnREQzYy1HLVRpYTRQbF8zT1BpZXVyTlJabXF3Z1p4NFhQUG9zYVJjcFFhb3ZnRldMM2Z5eVNuVXBEVTBmeTVucV85YzFHbE5tRUprZEhPWUZ2bVRZNFVjYUkwMFdxR3pURDd4SlcwQXNsMU1pYWtSUTVOMGxRSDFycnhMbXFtc2ZlVmcxb0FaM3FsRVc3LVNnUkxVbUZ6U2docGJKazBfMGtub0p0S1VxLVlxcm5BX0pwcUJiY19GdlMxWE9lSWRjaV9Za0s1Y0NGVXk3QUxUV045Y05UYnY5U0JzTXZkWXgxX0RBYnVOVkxSQV82NjNjZDJ6TktkREh1cTY0WnVxNm1GZjR3Z25fTzB1eGNra1A4d3NLcUotamI0TlJBSjBvSEx3OC1mRlJMbHhNWnVwdVM5Zzg4Sjg4VTFjWW1vR1lHRFU?oc=5"
+        },
+        {
+          "title": "Arrest following fatal shooting at a rave in Switzerland",
+          "original_title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Police in Switzerland have made an arrest following fatal shooting incidents at a rave party.",
+          "published": "2026-08-30T23:38:00+00:00",
+          "source": "Nordkurier",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcjNuTHptc3hqS0lhc1cxa2hGWHJONWw4Zl94UGFUdW9JOGhySmtFODI4M3lOelcxdWxSSUdiemlXTFl1WkQ2MjJ5emJYMWEteFZ2cl9sc0VRRXhtSDRYME9PN3JsREJtTjRCWTM4S0tHTkJJZnNZcHU1ZFhqX0xoZUppdFhoSTRTbkZ3bTJiTmx3YjlzeWFkckQyVU5UdzNfQ0E?oc=5"
+        },
+        {
+          "title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz lz.de",
+          "published": "2026-08-30T23:38:13+00:00",
+          "source": "lz.de",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY05oVVJaUjZmVlJpOV9YNGtfMWQtd2N5LS11OERsck85YTZyUWkyRTh0MTN3QWhqU25XdzktXzdObG5IY1ZBVllkVVV3SEY1WTRiS2V6T3h0RnA1YjZFSE1qaVlRc3F1X0JYbzhtMDBIR2ZsNUREYmhyU2lOdkRvMHhTOHpBTTJ1OEoxcGpwemZEaE5VWGRiSDJrSjZ0LWxRbW9JTy10LVo4YTJqaWY4ajBOQmpNRG9oS0NwUjVR?oc=5"
+        },
+        {
+          "title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach Schüssen bei Rave in der Schweiz FAZ",
+          "published": "2026-08-30T23:39:00+00:00",
+          "source": "FAZ",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaW1LeEVZRldoeURaZWI5LWZwUzE3T0QzdDdjak9KSmRBWEp6eHIxZVFzZlB3aDk2WmdqWlV1QUVWWEVPOG9YUUticGdJY0NDMFJWN3d1djBNQmhWZ3ZxejBvQzBLakNGWXlLaEdGdnVIaHR0Ym5xamkza0F1VnZqdlRSY2s2WE9qVG51OG9BNEw0V1VVR0dpc3RENEFQMmdFMWtoRVRMUQ?oc=5"
+        },
+        {
+          "title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach Schüssen bei Rave in der Schweiz T-Online",
+          "published": "2026-08-30T23:39:17+00:00",
+          "source": "T-Online",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSERHWE0xYnppbjhaaTlSc3JXTXlrcU9lYVlabl9hdXgzSXZKdWpvWm05NTYwWDZZdi1GbWJvclBpU3VhZWdfQ1lsakJHQ1Z4Rm4xbHM5bG5sbndJeHltY2EzZEotTU9BWE5xdnBKa1BSX0lXaUw3NTVyMTFqSmQzNmV0bkVFME1UR1ZweDl1elZiQmphZXRxX3JNam5FQVkyRENoZE5UNUhfOElhZlMxU1BEMTlWVFBuZjB4V2dZV19wQ28?oc=5"
+        },
+        {
+          "title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach Schüssen bei Rave in der Schweiz Oldenburger Onlinezeitung",
+          "published": "2026-08-31T11:12:00+00:00",
+          "source": "Oldenburger Onlinezeitung",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0dJRzRTMEU5NVhpaDZwN0t5LUxncWdXSjhvRVZVRG9TaXJ3RDJCdVFiSHBPc1JrV3ZkcEE1aUxtdWlBeXF1cmJXZTFTN1lJUk93aFczN2E4Rk0yOEsydDN0NGpSQllObXU3c0ZpUURzOXZxVnhHY1NNOTBuNmZ4RFo5WngwdGptVklKejQ4d09oT2EzdFZHZ0tqMFFjcWsySGViRjNpdHlJbGNkT3JxLTVSUQ?oc=5"
+        },
+        {
+          "title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach Schüssen bei Rave in der Schweiz Allgemeine Zeitung",
+          "published": "2026-08-31T11:17:00+00:00",
+          "source": "Allgemeine Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnhOTlo0QjRjTDBfbFFmczdnb3gyWm41dFAwdkJnalhOakNfVEVkUGlTZ3BvR3cyT3pGbUpyMkZUWVNmdjM1RUVYNXZZUW1kbTNFYS1ldVZXOFYwTzdjemVqeG96NW5wXzlXYmNRSHN1YkE0c1BNcGhsaFdlTy1DRE9KQzVqWTZpWEVOSEMxSVFUME84UWNuVDB1OTd1cGtYb3EtZHZ3TTBmYWthb2U5Q2FGREI?oc=5"
+        },
+        {
+          "title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach Schüssen bei Rave in der Schweiz AD HOC NEWS",
+          "published": "2026-08-31T11:17:18+00:00",
+          "source": "AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFQwSzlkMUV6b3VpYnRybDhiRlVoZTF5UzVkY19aZ3ZwOWdfdUw5ODlGTGU3R0hnVVpfTXdFUHlMY3ZQblloNWtVSU5EWnN2LXQwRDNDWThrNFU4elVHdURuUzZMUXU3ZGdEOEVEejZUS1RrS3FhSnEtQ19aTkluTVMzU0M5Q0hvVEZYcFgtSi1VUjVqNzJLejA2aExsLV9vWVFUSnhFZw?oc=5"
+        },
+        {
+          "title": "Verdächtiger nach Schüssen bei Rave in der Schweiz festgenommen",
+          "original_title": "Verdächtiger nach Schüssen bei Rave in der Schweiz festgenommen",
+          "original_language": "de",
+          "summary": "Verdächtiger nach Schüssen bei Rave in der Schweiz festgenommen FAZ",
+          "published": "2026-08-31T11:22:03+00:00",
+          "source": "FAZ",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNS1czTTYwRWhJa0s4OEtRWlJDWHNxYkpYSVFBUzE3N1VnLTZSUmI4aGJRRF9XQzJxNlFoeEVLX2xONFAxM2NrRVJmMTJnRXlsSjRKZll4ZUR3el9uWVBJZnU5X091dzJjRnptMk5uSXMtdTNjZFJPcWx0aFJXTkt1eGI4ZTBWS0poTkdZekNkNk1uNzhrMU9SY2x5aEE2YUJlU1ZwRlF5SlFiU3VjLWoyQzJ0SFJ6MHd0cmdKSG9uZHpiWVdxdFNqVHNwbGV5Rk1MOGpDbmJsQQ?oc=5"
+        },
+        {
+          "title": "Festnahme nach tödlichen Schüssen bei Rave-Event in der Schweiz",
+          "original_title": "Festnahme nach tödlichen Schüssen bei Rave-Event in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach tödlichen Schüssen bei Rave-Event in der Schweiz Kleine Zeitung",
+          "published": "2026-08-31T11:28:00+00:00",
+          "source": "Kleine Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTDNuTW5EWVgtU21KTUcxU3ZWXzRhVVIwX1VzX2hFWk40QUswQ1lTbEJRMXdENUFRZkZDckRrLTYwWUZxSndMbWpwN3lwTWk2VXVId2FlN2lrb2xiNkhnWDByZ0xVaFhuV0tWWG1HVEZ2cVJKNGtYeE1WRm8zRkxaRDI2VWxGaHF6QnpkZE9sZmgxc2ttWEZXTllfV0NvXzJTQkU1ZTFGcWNvODQ?oc=5"
+        },
+        {
+          "title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz Oberösterreichische Nachrichten",
+          "published": "2026-08-31T11:35:00+00:00",
+          "source": "Oberösterreichische Nachrichten",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3JVaGVnSElpQzlnUWo2QU41aFI2QzJ5Zkw5SUdEQTZYajNuNGlibW5wV1dWNjZlS2xyTW9zS1Y4NGN0cmZkZDh6VllZUGVrVkxqajh3UDVKMmotQzVCVUt2YzZ3ZzZVSklpT2lreFgyRnMtNjJYaHYxckNQbzFScTlGYmM4cGg3SFBfWEcxT1BIaDY0cGtUa0Npd1lMVlJnUW9MRFdJRHRJUVcyM1FfWEM3Y0tSdE5paXdCTl9B?oc=5"
+        },
+        {
+          "title": "Blutbad auf Techno-Festival in der Schweiz: Festnahme nach tödlichen Schüssen",
+          "original_title": "Blutbad auf Techno-Festival in der Schweiz: Festnahme nach tödlichen Schüssen",
+          "original_language": "de",
+          "summary": "Blutbad auf Techno-Festival in der Schweiz: Festnahme nach tödlichen Schüssen salzburg24",
+          "published": "2026-08-31T11:35:33+00:00",
+          "source": "salzburg24",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa1RaY0hXR3UwVEFZM0FWLVZxTWxET2V2Mlp2QUpnV1daamJwRHdFM3NCVHJLeFYteE1qY1RuQTVtQkxJeUU5VE00b0h5Q3YwSU13dXBVZ2xHZi1CdHNQT25rUlpjNy1ZVzB1SXdRdV90TFBMSXlHM1A0NW5hWWx2TVo5V29lRnV1Q2FWWm1VQ1JQTkNsTHlMSk5yb0w4c1dCMzJ0SXBVTUN6R0hJWktjZWw1elBLZXc0ek9vTW5WTTU2LXM?oc=5"
+        },
+        {
+          "title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach Schüssen bei Rave in der Schweiz Zevener-Zeitung",
+          "published": "2026-08-31T11:35:48+00:00",
+          "source": "Zevener-Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU2l1bzkyMmRobVZPUW52RFlwM1lBa0cwRkRsRjVpU01YR0l2TlNoTXNIZ29hbzNsa3hFdkMxWUQ4MXFhWkozSEdUeVY3MUFUdWJ2b2lvRWlQdHVPaUpTWkxmdXotMjZiNFA5dktrdkJvc2wzRElGZXhVVEt2aUFvMUdxbWtjNVlSYkE0TEdtSDJkNDB2amdsdTNzaWxobWJUaHV6YVpZYmdWWUNDbHUxQVdB?oc=5"
+        },
+        {
+          "title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach Schüssen bei Rave in der Schweiz Kreiszeitung Wesermarsch",
+          "published": "2026-08-31T11:47:06+00:00",
+          "source": "Kreiszeitung Wesermarsch",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVnRXV2dvSlVJMzJZQ3BnanVEQjFja1cwNlhtXzlnZGh2WF9tMjhxeFJzdndZMV93TWV6VjBGU3ByY05qN2NNY0g4WGJEQThrclRqTW5PM1ktRTFBNGhjbGhHYTd1ZFNXbVZyQ3JMenIwMzNmU3laLVhEZ2Ziek5WcVdRb0xJLWswWUJvYWlyd3h3VXdHcHdKUzlxamQ2dFgyNXRMZk40MjBhT1lNUDZtdmxYUjVQc1JwR0dFZGdn?oc=5"
+        },
+        {
+          "title": "Verdächtiger nach Schüssen bei Rave in der Schweiz festgenommen",
+          "original_title": "Verdächtiger nach Schüssen bei Rave in der Schweiz festgenommen",
+          "original_language": "de",
+          "summary": "Verdächtiger nach Schüssen bei Rave in der Schweiz festgenommen tagesschau.de",
+          "published": "2026-08-31T12:15:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLVdMaU9XenVzd3JFVGgwdlMyQnI4V0UxUFBlMTdCTHhONFhwdE5TMnp3NXdKamYxb3BKZVFyUjFqZTR2NV9LTlhYTTlSeDZyc3pPOGJwUUpSQnpMRVVOLUI2dVMwODZ2enA0blVWOG5DeUczeVlzMmY0NlRuTVB2clJlSzVQM3ZD?oc=5"
+        },
+        {
+          "title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz BVZ",
+          "published": "2026-08-31T12:16:00+00:00",
+          "source": "BVZ",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGlvcDh3N1hOa0dvdzV2THBwWUpGR1V4ZEpqbDRTSmdGTGtQVDdaRVkyZ2hZS3hnTVhVVUtxN2hPdTVRQWdOanBJWFNYZTg5S2NaYTIxb1dmQm5YU3hMUTdOTWlIdG1PZnlwOGhOQjF3OGxTM1Y2LVFtV3VvRHBHa1NEUUdrV1hYTTFHOUdkNmplS21DWWc?oc=5"
+        },
+        {
+          "title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz bluewin.ch",
+          "published": "2026-08-31T12:25:06+00:00",
+          "source": "bluewin.ch",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWZKNXRRRWVQdTkydmc0bXNvbFBmTmJKRTlRRkFRd3FiNE95cW9La0FIMDZHcUxJUE9YdlMtd0p5d3pEMEQ5YU9ZQXNCWW1PY05QVWc3dTFHdnBKTHZMYnJLQlpiaWJoNTB3QzFaUjNzRHRVVnFDbXJGcExHZlo5VlY2NmJrS1FyMnNiMHM1TmxPRlVlLXpYdkp4VmNJNEY3cmNV?oc=5"
+        },
+        {
+          "title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz - Panorama - SZ.de",
+          "original_title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz - Panorama - SZ.de",
+          "original_language": "de",
+          "summary": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz - Panorama - SZ.de SZ.de",
+          "published": "2026-08-31T13:20:00+00:00",
+          "source": "SZ.de",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTkJ6eXEtZmZyWHRQUnIyMldrMTBhb0pOVE5uQUhiZGNfNjNCbU05MHVVX3NxaUZ5NDJheU1HZzhkZnAxZHJHYTZTYUxxQlhIWjFBNFpZRWowRFJXRkN5bXhLZHdwa2N6SjVTN0ZIZ1loNm51bDUzalExaGo5T1FrWTVZZExlQzlib0Nkc2lYZ19UOVpiRnUzWDBiNF9uZlpRX05zWkdyZC1uU0k?oc=5"
+        },
+        {
+          "title": "Schweiz: Festnahme nach tödlichen Schüssen bei Rave",
+          "original_title": "Schweiz: Festnahme nach tödlichen Schüssen bei Rave",
+          "original_language": "de",
+          "summary": "Schweiz: Festnahme nach tödlichen Schüssen bei Rave ORF",
+          "published": "2026-08-31T13:35:13+00:00",
+          "source": "ORF",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBzeVk3WE1wWERWeDdtWHlHb1gxc2lCQV91bV9IdnNHOFNzcGVsRHFBdjV3b2VWYnZSVE9Pc21QdFJvcGhJYlE?oc=5"
+        },
+        {
+          "title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz Yahoo Nachrichten",
+          "published": "2026-08-31T13:35:26+00:00",
+          "source": "Yahoo Nachrichten",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYTVMVUNpT3I0MTR0aTVsemtucXpEU3Z2NldoSGxOdklxTGtNZDBvZGRZb3ZBRDN4Qnk0RU1xU2R6MVVFcTJjc3lmR1pRN3ZhbGg1cG93bkF3VDFqY2tkQWFGTmpwUXJRU0gxSmVuR3JmZkM1dElIV1pLMUlTYWFXMzQzaHlYVWxiVm9QQnQtRUxaRGdkSjF6eW4zT1o1SGVQ?oc=5"
+        },
+        {
+          "title": "Festnahme nach tödlichen Schüssen bei Techno-Festival in Aarau",
+          "original_title": "Festnahme nach tödlichen Schüssen bei Techno-Festival in Aarau",
+          "original_language": "de",
+          "summary": "Festnahme nach tödlichen Schüssen bei Techno-Festival in Aarau trading-house.net",
+          "published": "2026-08-31T14:56:25+00:00",
+          "source": "trading-house.net",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmU1R0hXTTdFZ3JSLUVabjU3V2gzX1ZKVElQVVFrdUFEUTdvYVlYTVhITmRqU3JQOTZuTVBsd3Z5TVdrRmRWWXdLMHZYODZxSmRrUWFOU25nSjZQbWZxTW5sWVhEdlEwTVFXbXBkTUhHcXBVbjdBU2oxdUdvdXd2ZUlOeU13NUZ6b282RUk3UGdKYVprVzZQNVk0cnRNWXN3bkFqenFR?oc=5"
+        },
+        {
+          "title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz GMX",
+          "published": "2026-08-31T14:58:33+00:00",
+          "source": "GMX",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVFsRWJJbXlLRHc3Yjdoa0QyVTBNZTE3M003NVhDSTh0VTFYMmNUY3Z5cU5aRXd6Znl1aTVsOHIwNllOZkMwYkVhNUNXRF9HR29OanVzM2NQbGhpWllpelFWcmk3UWY4WXhUWDhyelRkeERRZHBTWG1OWTUzRnZGUEZlTktBNDdxZllhMVdCQ04yVkl2eUl0cEUzcm9OeER5OExJa19kVGJ3am9SVlljdEg2blFKVXN3VjRyVnpMczI1YlE?oc=5"
+        },
+        {
+          "title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_title": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Festnahme nach tödlichen Schüssen bei Rave in der Schweiz GMX.AT",
+          "published": "2026-08-31T14:58:33+00:00",
+          "source": "GMX.AT",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUHZjbjFpN3hDTEpneVo3OHBYQmtTU1lxQldwZXRMbFRycV81S0EyRFVtMkN0TTNXclRVU3cxVzBmaVhLVkxTZlQ5eHlfMzRwY2FHbnE3OTgyc0ZMTmdOV2FyN3FQcFNKTnJyaEZ5YThiZV9mX0c2MXBRNVlNa0Y3dTk5d3h3TGE5WEk0N09ZdVotZmE3MjFnVmEzN0NHbFZkb0MyWF9XeGtYYVZrNU4wcEtxOHdxOWg3T0JfX0NaQnVSZw?oc=5"
+        },
+        {
+          "title": "Festnahme nach Schüssen bei Rave in Aarau – Polizei sucht Videos",
+          "original_title": "Festnahme nach Schüssen bei Rave in Aarau – Polizei sucht Videos",
+          "original_language": "de",
+          "summary": "Festnahme nach Schüssen bei Rave in Aarau – Polizei sucht Videos Badische Zeitung",
+          "published": "2026-08-31T15:22:00+00:00",
+          "source": "Badische Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlhlNkh1a0QwaE1mdlhfOEhvbUpTU0x5MXdmY0NuWDVRT1R6bGlqZ3JSNS1fa2U4R2diUzUzOWU4ZkRaSjFhaGdwaHhiWEhoR2Y2Qjc1bDVSOUx2YnhTNXFfcE5FRklEUGtGWWJYUncySWt4dHgyZVRxS05PZWNNYjcxdjNsXzh1TEFrcXlUS1NZcEpNdmVyaXBCMA?oc=5"
+        },
+        {
+          "title": "Aarauer Rave Ticker: Festnahme nach tödlichen Schüssen",
+          "original_title": "Aarauer Rave Ticker: Festnahme nach tödlichen Schüssen",
+          "original_language": "de",
+          "summary": "Aarauer Rave Ticker: Festnahme nach tödlichen Schüssen Toggenburg24",
+          "published": "2026-08-31T16:07:00+00:00",
+          "source": "Toggenburg24",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjZROERkUWt5MEphTmJoTVVyZUowSnFvZHhHQzROVzhTcFMyVlJScnBRMVlZc1FXOUdTUDRDTUx1cHgwSnloN2ZvWTlQckF0b0xTSGtNWDU0aWEydGpQdGh4UU91QllmRkZ6dUtfTUNHb0EzclVuWjRZN0R5R1RuUnBWdWt0ZG9IME1jUXBpUDZIR0lDa1NRYjVHcw?oc=5"
+        },
+        {
+          "title": "Schweiz: Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_title": "Schweiz: Festnahme nach Schüssen bei Rave in der Schweiz",
+          "original_language": "de",
+          "summary": "Schweiz: Festnahme nach Schüssen bei Rave in der Schweiz Südkurier",
+          "published": "2026-08-31T16:35:00+00:00",
+          "source": "Südkurier",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1Jjb0s3LU55UXEySDMzOVZfaXZ6STBGWFlTVnZBeHdrdmJNY0p6OGswMC1ZbVdHOVFCWTE3bENrNWVvd3BlV3FoSUw4YnRrMDNDRktqQ0N5ZURueUZvUlVDbTU4T2ZTWEZDYlYwbDJJT29BOXJsWDNwRVg1Y2lLZUU0bWRlVWdMX2Q0T1FWVXpWY29zLXpNQV8zLXVIX2VCQkdrWWIxbEF3MUtlbVZQTUNYeW43Ny1MMWV2U2NfVjJEWFRaQi1mcw?oc=5"
+        },
+        {
+          "title": "Police investigate terrorism as a hypothesis in Aarau shooting",
+          "original_title": "Après la fusillade d'Aarau, la police oriente ses investigations dans trois directions: un attentat terroriste, une tuerie de masse ou un règlement de comptes criminel. Sur les lieux, les douilles retrouvées pointent vers un type d'arme fréquemment utilisé par la m",
+          "original_language": "fr",
+          "summary": "Following a shooting in Aarau, police are actively investigating potential motives, including a terrorist attack alongside mass shooting and criminal scenarios.",
+          "published": "2026-08-31T15:00:56+00:00",
+          "source": "facebook.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdWszUHdMYi1EU0E2OVFySXF5NlJvYm9mYjROM1lCTzFNaWtVdTVDcDczVmZsbEJZaklxb3Foc1BUVVZBVFV5d045eTVNVWJROVM4RFdsRTB2cl9kODdVazR2T3BDajlKcUswR29PbjdpQWhWUXMtdE1BYUVGTk4yX1VNOHVnenRLTUczTkQ1eFB1dTYyRll6cVUwR1l0Nm5MSERwaTVPTmxUR0o1M3Q2WkNDTVBySnhmSm1mYlM4eWxZWkp2U2ZrLTJ1UDR4U0VpSG5KOE9iX1hvdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "35db281840ebf244",
+      "incident_id": "inc-85ba15ec0e2677d4",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVB0bVc4WUlNZ1p0b2EtT29aS2p2RHl4eGVUQVBDaHpxdmF2eW42UThaS3k5S010Y2Z6NUJEekZpQWE1ZFFBN19SeVZhMGxOeXlLcUhRczNhSmNlcTVBYjBhSHBiaU1McXBkWFBzY1R2SUFFMVQ3RXp4UDRfQWxGdEhPSUVVYlRBYkhyalpwc20tdDRZYktudEE4YkZzRElGWjRJMlhNM0xfQ2h6ZDZyd2JuYl8?oc=5",
+      "title": "Puntland official comments on piracy and airstrikes",
+      "summary": "A Puntland official accused Turkey of carrying out airstrikes following a controversy over ransom payments to pirates.",
+      "original_title": "Puntland Condemns Alleged Ransom Payment to Pirates, Accuses Turkey of Deadly Airstrikes",
+      "original_language": "en",
+      "source": "Shabelle Media",
+      "published": "2026-08-30T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "Somalia",
+      "region": "Puntland",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Reports on an ongoing investigation/controversy related to piracy and security operations.",
+      "related_articles": []
+    },
+    {
+      "id": "61f8f26ed6d6dfaf",
+      "incident_id": "inc-53d06c3ac27142cb",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQXZ5dGNCUDl3d1pSLWVTTjZiQzdGVFROU0xYbVViaXVrSV9RelJFaTJFazE0RHo4YkdnUHF6eFBHSU5NdDB3MktlRXNqbjVxYnpjVmMtdUZ2SzZ2eXBYc05KMmVJT1hhZlNuc0gwbmxXSjNZcERmc202YWtCZldUa00zYW1XNlE0VjRyOVk5OUZldGtNbmZ2WEE5Zw?oc=5",
+      "title": "Troops neutralize terrorist in Plateau",
+      "summary": "Security forces in Plateau, Nigeria, neutralized a suspected terrorist and recovered weapons.",
+      "original_title": "Plateau: Troops neutralise suspected terrorist, recover rifles, ammunition",
+      "original_language": "en",
+      "source": "Daily Trust",
+      "published": "2026-08-30T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Plateau",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete offensive combat operation.",
+      "related_articles": []
+    },
+    {
+      "id": "44f46988af5d5923",
+      "incident_id": "inc-16e03dd11f62aabf",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZVBaTUdBWVdVb01tNWNCSlItV29WUFB4dm5Rb0ZQSVZCYzZtRnFQMFQ0VEFTM01VejN5MkxJZm94b3JKSkJvb1RpVjY4MXhGb2UzZ2hFblJzVlEzWU5wMGlvMTBMRzREeGtjSDBKc19GeWEyVkdpOU54aUhtUFFHcEViNS1zU1hTdklpR3lJZHlBN2ltSDRuaEh4ckVyLUs5SGdkcTN1MXk1RjdBd2xpTg?oc=5",
+      "title": "Turkish forces storm hijacked ship killing 14 Somali pirates",
+      "summary": "Turkish forces successfully stormed a hijacked commercial ship, killing 14 Somali pirates during the rescue operation.",
+      "original_title": "Turkish forces storm hijacked ship killing 14 Somali pirates",
+      "original_language": "en",
+      "source": "TradeWinds News",
+      "published": "2026-08-30T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Actual maritime piracy hijacking and military rescue operation.",
+      "related_articles": []
     }
   ]
 }
