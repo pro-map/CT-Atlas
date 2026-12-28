@@ -3,8 +3,878 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-28T09:28:37.362926+00:00",
+ "updated_at": "2026-12-28T15:28:46.167176+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-2b8185ef35a5169b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaG1XdGx6VkkzcDZsU2JKZjdhclg1UGlkTk1mT3RGM0FWeXVrczgzV3ZyZXJJUS02QTF3dWtkdUlSQUk4dWM1eWFWZmVibmZ2YTRXTi1ISlFBcWV2NHcyUjVIMnhSZVh2TXYtWE11SWFjZF9fMXI0aHFJdVI2VUIxYVk1N1lUalNxTktmRDBicG9kby11TVJ3?oc=5",
+   "title": "Unit 1 of Akkuyu NPP is in the physical start-up phase",
+   "summary": "The first unit of the Akkuyu Nuclear Power Plant has entered the physical start-up phase. This represents a significant milestone in the facility's construction and commissioning progress.",
+   "original_title": "Akkuyu NGS’nin 1’inci Ünitesi Fiziksel Başlatma Aşamasında",
+   "original_language": "tr",
+   "source": "Haber Ege",
+   "published": "2026-12-28T15:32:55+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update describes the commissioning and technical progress of a civilian nuclear power facility."
+  },
+  {
+   "id": "radnuc-background-1d1138d378c87511",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNHBuei1IR2d0bXhDbkloTmp5ZEllVGRsVTRueUsyNDUzOHJ3dnNaR1NqRFdkNEF5bW5rMkpJSFdpV0dpU25oN3JxcWJ2dUQ5Yk1xOG4xYXMtSEQwbnZPeWhzMGNjdkhNT3Y3MGctSVFVMHFObWYzQUh6X3loQl9TREVVdjBfZUtXQmV1QXRRcl9kZm1oVXBlN2h5Vm1KQW0weXRUd2RmVno0SG56d25jckphdC1fS19mNXZfZUdmSnlFQlo2NHBxemV6Vmc3X3psT0V0UEFnY3FxOElqTkF1WkI2UlR6WU9sTlVfSzc4REFyTG82cmVJd3VxYlNUQzdTM3YxNXl2OA?oc=5",
+   "title": "Fuelling IP: Building Britain’s Nuclear Supply Chain – Why IP Matters To The Companies Behind The Reactor",
+   "summary": "A report discusses the importance of intellectual property management for companies participating in the development of the British nuclear supply chain. The article highlights legal considerations for firms involved in reactor construction.",
+   "original_title": "Fuelling IP: Building Britain’s Nuclear Supply Chain – Why IP Matters To The Companies Behind The Reactor",
+   "original_language": "en",
+   "source": "Legal 500",
+   "published": "2026-12-28T15:23:37+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report pertains to the nuclear supply chain, falling under the industry_supply_chain topic."
+  },
+  {
+   "id": "radnuc-background-952797e432b938c9",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVVJvYkZ2TTZnRVRCQ19QeThPb1p0M3ZmV3NGN0ZVVUJ6MVJieWVJbFFiUG5VdkFvdTVjQ0NEb2NITm5maDZ3WXlTVEdFRzJLa1lKSWNrX1BGUHVSVFFuUlFSNjFHNUw3UUdvTGVpdjUtRkw5ZkRCdGdEMDh1WjFHQlhfY0hLNWxBckpKLXllOC1INDBuSTBDTVpNZDMwdlNEZmh6dg?oc=5",
+   "title": "Work with nuclear fuel has begun in the first unit of the Akkuyu Nuclear Power Plant",
+   "summary": "Operations involving nuclear fuel have commenced at the first unit of the Akkuyu Nuclear Power Plant. This development marks the initiation of the physical start-up phase for the unit.",
+   "original_title": "Akkuyu Nükleer Güç Santrali’nin ilk ünitesinde nükleer yakıtla çalışmalar başladı",
+   "original_language": "tr",
+   "source": "Webmasto",
+   "published": "2026-12-28T14:59:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The event reflects a key stage in the fuel supply chain and commissioning process of a civilian nuclear plant."
+  },
+  {
+   "id": "radnuc-background-067d4f6941c7fe71",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNy1qSHgzVE95dUp1U0FYQmNBb1hGRWtwMzBYRFgzVDR3NG9DXzQ0bnVoWkU3MmtBVy1RLWRFU0VJUlRRd3hBNkdpSGlmWGNfc0RsYkZ2dW1JYzdxcFcyRlY4WncxSnBUOHNUYi1pZzlSTFJ5QlM3Z015VE1acEpFNXUzS1BPbzdhLS02VTVyTnBEZUpKN1lONTNZUHpUZGZtNXIwMjhkQkRvV2pkbjZWN09OaG1aUQ?oc=5",
+   "title": "Geely Explores Nuclear-Powered Vehicles, Opens Recruitment for Specialists with High Salaries",
+   "summary": "Automotive manufacturer Geely is recruiting nuclear technology specialists to research the potential application of nuclear energy in new energy vehicles. This development signals interest in exploring advanced propulsion technologies for the automotive sector.",
+   "original_title": "Geely Jajaki Mobil Bertenaga Nuklir, Buka Lowongan Ahli dengan Gaji Fantastis",
+   "original_language": "id",
+   "source": "Mashable Indonesia",
+   "published": "2026-12-28T14:31:43+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate background report on automotive industrial research involving nuclear technology."
+  },
+  {
+   "id": "radnuc-background-839aa02aae6e829a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPczJPUDlfMGthZ0VxQVdYTFkxZHd2M3Z0OHN5b0pmV1pJS2t3SVdJckxQS1RtZGFJWXRjWWhBY05fU0x2R2x5b3JRRWVhekdSUTdjWm9YTTMtSkVzRGRMVDVVbVJ0dG9qVlNUdm4tYzNBMVU4dDJHV2JMQ1RwSGtIVA?oc=5",
+   "title": "‘One Fire Away From Radioactive Santa Fe’: The Atomic Waste Problem the Feds Left Behind",
+   "summary": "The article highlights ongoing concerns regarding the management and storage of legacy atomic waste near Santa Fe. It focuses on the environmental and safety challenges associated with the long-term containment of radioactive materials.",
+   "original_title": "‘One Fire Away From Radioactive Santa Fe’: The Atomic Waste Problem the Feds Left Behind",
+   "original_language": "en",
+   "source": "Popular Mechanics",
+   "published": "2026-12-28T14:30:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report addresses nuclear waste management, which is a component of the industry lifecycle."
+  },
+  {
+   "id": "radnuc-background-e9b87d04a7e2632e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGhidFUxcTBhaVY4VzBER2k5Vkpka2RRelJ2aUk3Nll4S2lIR0xoUTlmeko5TTNvQlNXenExMkhsZ3BTMC00SFRhcXY2M3VGZnZ2cFQ3cUoxV3JOWktraTFsRUgtaVR2MU5yMDF1R1BYbmZ5UXh5NUxOX2Njc0ZvaE9NUUw0UUpBQUtQVTBmV01ZaVNOVHJyZE5uN1B6RmNBcUU3Tld0ekpWZ2YzUzc3NFZZRnQ?oc=5",
+   "title": "‘Not about science’: Proposed changes to nuke worker radiation protections raises concerns",
+   "summary": "Proposed regulatory adjustments to radiation protection standards for nuclear workers in New Mexico have triggered criticism from stakeholders. Critics argue the changes lack sufficient scientific justification.",
+   "original_title": "‘Not about science’: Proposed changes to nuke worker radiation protections raises concerns",
+   "original_language": "en",
+   "source": "Searchlight New Mexico",
+   "published": "2026-12-28T14:27:57+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This concerns regulatory policy changes for nuclear worker safety, which is relevant to regulation_and_licensing."
+  },
+  {
+   "id": "radnuc-background-8693a975b261ee90",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUZJQ2xIaFJ4Nk91a3Y4bDkyRE9JUUVCOE05cVlYYWhmYU12VWxrU0pZbnZwcklDUjRBSnlWcmRlblBDRXNJemtQQWhBMUpmNlIzR1lfUGRQX2hCaXFVcUFhakZ3OWR4QkJFMnVwekVWa3JOZTBmd1FXbG5icjhWNHpGWGVYTzlnRG53bmVlTXE?oc=5",
+   "title": "China Discovers Potential for Over 33 Million Tons of Uranium in Ordos Desert",
+   "summary": "Geological surveys in China's Ordos Desert have identified significant uranium potential. This finding may influence long-term domestic fuel supply chain planning for the civilian nuclear industry.",
+   "original_title": "China Temukan Potensi Lebih dari 33 Juta Ton Uranium di Gurun Ordos",
+   "original_language": "id",
+   "source": "gadget.qoo10.co.id",
+   "published": "2026-12-28T14:24:45+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate supply chain development regarding uranium resources."
+  },
+  {
+   "id": "radnuc-background-7bb82f5b75b8a014",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQW5xcExiRDRVa2stZXUyYUZUZGl1eDBocTRNNDVOcU1IRjNTOFB0R3V3bjhMTmhZWmRwTHFUV09CeDNtMUJaMlN2QXFiQjB6VWJMT014RnhibFBPMVBsVGZPLUtQYURKRjZWckwtTmt1YlQ4bVdrYUZkMGdWeFh4R0oyUEg5anN2aGtPdkNqSQ?oc=5",
+   "title": "Vietnam needs to start preparing its nuclear power workforce today.",
+   "summary": "Vietnam is urged to begin the development of its professional workforce in preparation for potential nuclear power infrastructure. This reflects national policy and regulatory planning stages for the civilian nuclear sector.",
+   "original_title": "Vietnam needs to start preparing its nuclear power workforce today.",
+   "original_language": "en",
+   "source": "Vietnam.vn",
+   "published": "2026-12-28T14:22:06+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to national nuclear policy and regulatory capacity building."
+  },
+  {
+   "id": "radnuc-background-b73c6de9afe3484b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPUE14YlBNUXQ3REc0RURfZWhPWTVhQkRJVTNZa21VdXhUSFNDUlJJM2drM2YwOXYzU1VTbEh2LTJuZmd5Wm1uSXlJX3BPTHVfZnl5M1N1Sk1pR2dFM0Z5UERBbG90dHRpQmhzODJXbzF1bVo0TG9ycmZHS1BUYmYxT2dlbWdqNXdWc25sQzZteG5EeU8tRDNVaEQ4NFFwcDdCZXYwMWRJVlZrSmlqUksyZmtPYkllWHZGSW0wVWZvc25QU1phS2k3Y3llcEFMbjQyWFBYaEhxanlZb3ZlLVhkeFVmbWF2bmlKcW9ReUYtdngwalQ1cDlycFM1X0RKWVBCMkM5ejZFYkRtcXF3NHBqUFh1QlJ6a2hDV1lKSmJKVW91a0FjZWJMcGFhZ3M1TXhWZzVIVlVWdVhvVmhwZzZ0WDNBVXFMNnRzNjM3VktHTk9SUEp0MzVlaEpjMUt4c1Z1cW5FSzJRTVVDLUlwS29xbk5ESDItUU1qSlFGR1hB?oc=5",
+   "title": "Accreditation of artificial intelligence training programs for researchers and a new professional master's degree in radiopharmacy",
+   "summary": "New academic programs have been approved, including research-focused AI training and a professional master's degree in radiopharmacy. These initiatives aim to advance professional development in the radiological and pharmaceutical sectors.",
+   "original_title": "اعتماد برامج تدريبية للذكاء الاصطناعي للباحثين.. وماجستير مهني جديد في الصيدلة الإشعاعية",
+   "original_language": "ar",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "published": "2026-12-28T14:11:17+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant scientific and technological advancement in radiopharmacy."
+  },
+  {
+   "id": "radnuc-background-2ff9ca43e7b37a16",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0lHU0JScmJGdWdUN201UGJDdkxXTUlZdnBOeS1zZm5XVEQxaDF2OFJvbEt0RW9VdzQzaDlpWjUzMFNubHZLY3M2d1lJQi1QOU8ta3pZZ3U2a1drRG9uSkhGQUNqRFJUVFhkM2NfTDExWklZMGs0ZjdDQUdLeVFhT1JtbTVXdDh0aW1GUzJ5WG9ITW1WSWFYVw?oc=5",
+   "title": "When will the first electricity be supplied to the grid at Akkuyu?",
+   "summary": "Industry reports are discussing the timeline for grid synchronization of the first unit at the Akkuyu Nuclear Power Plant. The facility is currently transitioning through its initial start-up phases.",
+   "original_title": "Akkuyu’da ilk elektrik ne zaman şebekeye verilecek?",
+   "original_language": "tr",
+   "source": "Sanayi Gazetesi",
+   "published": "2026-12-28T14:11:13+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a developmental update regarding the industrial commissioning timeline of the Akkuyu facility."
+  },
+  {
+   "id": "radnuc-background-59a7efd17e4d3c34",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52N2h6U08wS0tULWFOQXhFeWxyUWdwckJBU0ZReF9NV0E0aGl5bHdINEZzbjlTa1huNVNOMml0OG5pQnNFWncxZVRkQTgyWWx3aXdxTmd0VmozLWdtV29Hb09kRzdpLVFuMUE5NDJIb0RMY2xZdjhzSzdJRTJ3Zw?oc=5",
+   "title": "Countdown for first electricity at Akkuyu NPP",
+   "summary": "The Akkuyu Nuclear Power Plant is progressing toward grid connection, with reports indicating a countdown for the generation of the first electricity from the first unit. The project is currently in the physical start-up phase.",
+   "original_title": "Akkuyu NGS’de ilk elektrik için geri sayım",
+   "original_language": "tr",
+   "source": "Haber Aero",
+   "published": "2026-12-28T13:54:18+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report tracks the industrial progress and construction-to-operation transition of the site."
+  },
+  {
+   "id": "radnuc-background-8c6b87d1ec784282",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWjgxODZ3TEdPZG5iUVFTQUsyUE1JNUUyekdJMFpOd1RueTEyeWcwUjNrNThZMjlGVzFUN0d4djliNXpKaXRkX2JWR2J1aV9mNHFNVmVJSEtCTTJsZTJHd181emJLSElOTWRfaTl0dWNYenh5dTgwTjNSUGdReDNZNERLMHM2UmpQMU1VNWJNSm1jOXpWLW5IVEdYX1k1bjQxRFYzaDBCUU1ibVV5dVN4TE1kaFZoMUhN?oc=5",
+   "title": "Rosatom has started the physical commissioning of the Akkuyu nuclear power plant in Turkey and is looking for investors for the project",
+   "summary": "Rosatom has officially commenced the physical commissioning phase of the Akkuyu nuclear power plant in Turkey. The company is currently seeking additional investment to support the ongoing development of the project.",
+   "original_title": "Rosatom ha iniziato l'avviamento fisico della centrale nucleare di Akkuyu in Turchia e cerca investitori per il progetto",
+   "original_language": "it",
+   "source": "Informat.ro",
+   "published": "2026-12-28T13:32:54+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant industry lifecycle development regarding a nuclear facility."
+  },
+  {
+   "id": "radnuc-background-4a683ecced6e3de8",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTTJKWDRnakZyb1poWEFxSEpqWHEwX2ZQQVVmVDB6WXVQSl9nS2MzRVBuMTljWDdQUWtxMkM1REpvTFJTWFJuNGtqV083c3RheHhMUGJWOXhqUkk3MW9MTU55OGExOGtTZEVPTzY5SGQ1dHNDckpxWXY5cGZqNU1WUktORlFYbzA?oc=5",
+   "title": "Eagle Nuclear Energy (NUCL) agrees to buy Noble Plains",
+   "summary": "Eagle Nuclear Energy has announced an agreement to acquire Noble Plains. This acquisition represents a development in the nuclear industry's corporate supply chain landscape.",
+   "original_title": "Eagle Nuclear Energy (NUCL) agrees to buy Noble Plains",
+   "original_language": "en",
+   "source": "Mugglehead Investment Magazine",
+   "published": "2026-12-28T13:22:06+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a corporate development within the civilian nuclear industry, falling under industry supply chain."
+  },
+  {
+   "id": "radnuc-background-e53ef40358aa1599",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFtYk5qSldjMjFiTENZeE16YzJoZDg5YzQzSkk4cjh0dG50R1VrLXlNbW1xdS1wZThIXzZ6QVhUeDF5MXdVaXQ5dnBGWmlHQXZVWVRaandHS0stWXVWNDNWTkI1WWUtMDlqTDBJTzItcmtaczh4SlVScFlUMFZrWWhXVTBVTVVtRFJ3dXZjOTlvRUk?oc=5",
+   "title": "Vietnam needs to start cultivating nuclear power industry talent now.",
+   "summary": "Vietnam is urged to begin developing its workforce and talent for the nuclear power industry. This development focuses on the foundational capacity building required for future nuclear sector growth.",
+   "original_title": "越南现在就需要开始培养核电行业人才。",
+   "original_language": "zh",
+   "source": "Vietnam.vn",
+   "published": "2026-12-28T12:46:53+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report relates to the development of the civilian nuclear industry supply chain through workforce preparation."
+  },
+  {
+   "id": "radnuc-background-9f6f27c03f0ab470",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBOWERHbTRRMkJKZWpOOG9pVXdDR0V2ZWlTdDZhd29SdnkwWE43eGFrd3Fya2dFdy1HMnNwMU1rTWU?oc=5",
+   "title": "Cairo workshop on nuclear safeguards applications with the participation of the Nuclear Power Plants Authority and the Radiation Regulatory Authority",
+   "summary": "A workshop held in Cairo addressed the application of nuclear safeguards. Representatives from Egypt's nuclear power and radiation regulatory bodies participated in the session.",
+   "original_title": "ورشة عمل بالقاهرة حول تطبيقات الضمانات النووية بمشاركة هيئتي المحطات النووية والرقابة الإشعاعية",
+   "original_language": "ar",
+   "source": "بوابة الغد",
+   "published": "2026-12-28T12:44:43+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant safety and security meeting."
+  },
+  {
+   "id": "radnuc-background-48c7215f99d56e4e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmFweHFRYkNYdmJvcXdXbF9TU2ZTMEd1RHh5T2tpMHhteU9YRmJwRm80Q0ZzMlVkUC0weTVvT3cteUpFa3BscGRxTUdsM3NhOG1hcjQ3YjVyTm5NbHVXQ0Nfd3FuQXJZY19XcldBVjNMdmF2MURiYVpLWkdkRkVkQTN0NTlTSE8yNFF3TnYwVVROTGhGWXl3ckJ3UU9fZnJB?oc=5",
+   "title": "Date given for first electricity at Akkuyu NPP! Targeting end of March",
+   "summary": "Target dates for the first electricity supply to the grid from the Akkuyu Nuclear Power Plant have been announced for the end of March. The plant is currently executing its physical start-up phase.",
+   "original_title": "Akkuyu NGS'de İlk Elektrik İçin Tarih Verildi! Mart Sonu Hedefleniyor",
+   "original_language": "tr",
+   "source": "16 Haber",
+   "published": "2026-12-28T12:42:39+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report provides an industrial timeline update for the commissioning of the facility."
+  },
+  {
+   "id": "radnuc-background-4075a1885f7f712f",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRTZGdWFZV0FRbGxPaWp3ZUlZdktkbkZJNG9SWUFiVnlQM2FBMFFSbEFTZ2o0ZFdzb0V1X0g3c0Jyd1JRWDdKRDZUdWNGWkIxaEY3d0pfSXhrUGZZZG14V2dCelVCdlpFT2xEQzBxWUhyN2lHYUFwTVJHTXRhS0dlanBBUkgyQW1XdVBYbQ?oc=5",
+   "title": "China builds new unit at world's first hybrid nuclear-chemical site",
+   "summary": "China is expanding its hybrid nuclear-chemical facility with the construction of a new unit. This development marks ongoing progress in integrating nuclear energy with chemical manufacturing infrastructure.",
+   "original_title": "China builds new unit at world's first hybrid nuclear-chemical site",
+   "original_language": "en",
+   "source": "Interesting Engineering",
+   "published": "2026-12-28T12:41:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This update describes facility construction and industrial development, relevant to industry_supply_chain."
+  },
+  {
+   "id": "radnuc-background-958beef8d6433a4e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tY053Qk9Obi1pM3BzeWtRd3Ewc1NqRHVtek45Zy1lY29NWlJ3eEtXQTgzZHFtVlRsUzNSaFR6VWdPaW0zRWY5RTBUWmRqRnZNbkhKLVdiZE0wVkJ6TWZxMk9wbVRSeFFlajFmRW9B?oc=5",
+   "title": "Grants Awarded For Nuclear Plants",
+   "summary": "New grants have been awarded to support the operation and development of nuclear power plants. These funds are intended to bolster the industry's capabilities and infrastructure.",
+   "original_title": "Grants Awarded For Nuclear Plants",
+   "original_language": "en",
+   "source": "EastTexasRadio.com",
+   "published": "2026-12-28T12:23:56+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This concerns funding for nuclear plant operations and supply chain support, fitting industry_supply_chain."
+  },
+  {
+   "id": "radnuc-background-50dc473f0951e2ba",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1Oek5PZ19lc2p2VjM1SVN0Ym9RYjJsNWw2TzVEZFdzWHBuTTJidG9sOEs1MEQ1NHNvVkltZFY4TWdjOUZj?oc=5",
+   "title": "Nuclear Power Plants Authority organizes a workshop to implement the nuclear safeguards system at the El-Dabaa plant",
+   "summary": "The Nuclear Power Plants Authority is conducting a workshop focused on the implementation of nuclear safeguards at the El-Dabaa facility. This event is aimed at enhancing regulatory compliance and site safety measures.",
+   "original_title": "\"المحطات النووية\" تنظم ورشة عمل لتطبيق منظومة الضمانات النووية بمحطة الضبعة",
+   "original_language": "ar",
+   "source": "جريدة الدستور",
+   "published": "2026-12-28T12:20:51+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "safety_security_meetings",
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relevant meeting for safety and regulatory implementation at a nuclear site."
+  },
+  {
+   "id": "radnuc-background-b1927eb48fe30250",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOak10Y0Ztb2ozQnAyVkFmQTJicWFRNXMtZnVWd2Z1M214VFdiTElEMGVLUjVpQXBHYy1kcG1QZzFqQ3FVVmluazAtNzYxeldscmJ0VnQyT0s2UXU5ODJsUFJvcF9QdDhWNi1Wck5vc2hEVmVrZDBXdVNXaUJSUG9CX19FRTlIa1RNTkNiS0Uzc0gtR3BxRnFaWVFoZjJWMkNGclZJYURScw?oc=5",
+   "title": "Rosatom has begun the physical startup of the first power unit of the Akkuyu NPP in Turkey.",
+   "summary": "Rosatom has commenced the physical startup phase for the first power unit at the Akkuyu Nuclear Power Plant in Turkey. This milestone marks a key development in the facility's commissioning and operational preparation.",
+   "original_title": "Росатом начал физический пуск первого энергоблока АЭС «Аккую» в Турции",
+   "original_language": "ru",
+   "source": "360.ru",
+   "published": "2026-12-28T12:16:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Reports a significant lifecycle development for a civilian nuclear power facility."
+  },
+  {
+   "id": "radnuc-background-10b1b490291b379a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQb0lZd21mclFPNFM3WWkyWHhCZkxXeDNiLUNncGVVZWdKS3VOcnI4R0RPeFFXNjZ3cDZGY3BHLWk3UnlaU0U0RjdMZng0YjJxVk5QM3VsbWV0X21uQlZ4T2xPbVZRdTI5eGFmV0pUNXpGd2dGczNzUjNXZnJfNnJLT19SRWVMNksweGxaSXVVSk1uQUpMNjhOLUJqb0Q4NkRUaS04Q3EzQ3c5UFluc3ZNWmEtMHA0eHRCendVVFhmSmNkM21fRjBrRmpDTGhXMmRweW5jSER1Z0poejU1QWN6QUNmVVJwa3FxRzdaNEhuNlFicmt6bTcwUks2Rm1TWmw0b0tWeTFmUmlVM09abUtKbVItQ1_SAZoCQVVfeXFMTzlZdTdERzNSU0RqcEVLWUZtZlROMXJBOEsyNTh6d0hOY0FpRDZOcF9DTFV6NDB5TGpZVHhmOU9yT3hoSGZBMWFBZnduYWRKVEdXUXdfYjFjeW5TX0Nfemw2akVmZUlka3dBbWlNSW9hQ2E2ejh4YWZWNC1sNjFzVFVqZVFMcDVKTi11ZDFIWlVPc0QwZ3BHa0NGYUtvOW9EOU9pelZpakE2dXBJWEtpY2w3YllIa0tEcUVQUWZxTl9ieWxuRUhvdE5kbk44OVJTajVXQi16d2lmcWVhd3VoOFJqempEUGJxQm40cWtZQlRlRWdBVjVKempvSWhETC1TN2ZBdndMUHQxZk9xd0V1Zm5hRDUyQWxINW1n?oc=5",
+   "title": "Will electric vehicles now be powered by nuclear technology? Geely's research on atomic batteries and SMRs.",
+   "summary": "Automaker Geely is conducting research into small modular reactor (SMR) technology and atomic batteries for potential applications in electric vehicles. The move highlights emerging research into civilian nuclear power miniaturization.",
+   "original_title": "अब परमाणु तकनीक से चलेंगी इलेक्ट्रिक गाड़ियां? Geely का एटॉमिक बैटरी और SMR पर रिसर्च",
+   "original_language": "hi",
+   "source": "Navbharat Times",
+   "published": "2026-12-28T12:09:16+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers scientific and technological development in the nuclear industry."
+  },
+  {
+   "id": "radnuc-background-0f9f1ad8825ee5ef",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTW5vZlhSbmZSYzVYTFJBTk1WRGh2UDVwb0lxVHBIbHhkMm9CcFV6LWJhc2Z3MDE5N1dvcUd5TnJKZW1IQ2tqZVBHQWhRWHhac0FNTUVJR0Z4MVFyOVNld1VfNXdLM2g3S0o3TGliUDlJaEg0c3lqWHNkVDRMcGx1Y2FwSDM?oc=5",
+   "title": "Geely Opens Recruitment for Nuclear Specialist for NEV Research with Salaries Up to 267 Million Rupiah",
+   "summary": "Geely is seeking nuclear specialists to support research into integrating nuclear energy into new energy vehicles. This initiative underscores the industry's interest in applying high-level technical expertise to future transportation technology.",
+   "original_title": "Geely Buka Lowongan Spesialis Nuklir untuk Riset NEV Bergaji Hingga Rp 267 Juta",
+   "original_language": "id",
+   "source": "gadget.qoo10.co.id",
+   "published": "2026-12-28T11:59:58+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a duplicate, legitimate background report on automotive industrial research."
+  },
+  {
+   "id": "radnuc-background-6ccf7798fc9c19d6",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1GdG8yZ2dDcVotNmVhX3V5MGZCT0dEd1JMdG4yMmVDRUc1TDVCTG52V0FCN2dDVGtUMlJCTDBETXRrU3Z2ZXc?oc=5",
+   "title": "Nuclear Power Plants Authority enhances staff readiness to apply nuclear material control standards",
+   "summary": "The Authority is improving staff training and operational readiness regarding the control and regulation of nuclear materials. This initiative supports ongoing safety and compliance standards for the facility.",
+   "original_title": "المحطات النووية تعزز جاهزية العاملين لتطبيق معايير الرقابة على المواد النووية",
+   "original_language": "ar",
+   "source": "القاهرة 24",
+   "published": "2026-12-28T11:50:56+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Regulatory and licensing preparedness update."
+  },
+  {
+   "id": "radnuc-background-63331dc000b62983",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSERrVkRoeWJEaEpPR3N5UGV1UnNrOEFvQUJDWTJybVdvNXFZSklJTWYyZ0RuR01DWDlMM3doUEpEcmZmYi03dVV1aWtLSHppQnVSMjRMTkRldmJZREFYdkxwUm1HUEFXWDVvMUlndEZQUTFTU0U5MU1hYjJuSTlackJ1UG5kd1pWN3lKZ21faDd4NUpvSG1hblVCOU9MVklMdUpEQUpEZW9FLWdyU3Nj?oc=5",
+   "title": "Critical threshold crossed at the nuclear power plant in Mersin! New era at Akkuyu",
+   "summary": "A significant technical milestone has been achieved at the Akkuyu Nuclear Power Plant in Mersin, transitioning the project into a new operational phase. The plant is currently moving through its physical start-up process.",
+   "original_title": "Mersin’de nükleer santralde kritik eşik aşıldı! Akkuyu’da yeni dönem",
+   "original_language": "tr",
+   "source": "İmece Gazetesi",
+   "published": "2026-12-28T11:44:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report covers the advancement of a civilian nuclear site into a new commissioning stage."
+  },
+  {
+   "id": "radnuc-background-80e8481073fcd0fd",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50TmU2ZTRYdklpZWgyX09DdEk2eWVvLXRlbUIyd2hLQTZVVU1ONWRob3NTVUJNTHJPX3NicTJYU2R6SUpLTk1JVkFqNkIzaXFMeFdBS3ZGNkZYWTYtT3ZFanFjNVpfX2F1ZUhJbnRn?oc=5",
+   "title": "Armenia plans to choose new nuclear plant model in 2027",
+   "summary": "Armenia is scheduled to select a specific reactor model for a new nuclear power plant in 2027. This decision marks a significant step in the country's civilian nuclear energy expansion strategy.",
+   "original_title": "Armenia plans to choose new nuclear plant model in 2027",
+   "original_language": "en",
+   "source": "Azat TV",
+   "published": "2026-12-28T11:15:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain",
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate background development regarding civilian nuclear facility infrastructure planning."
+  },
+  {
+   "id": "radnuc-background-e21ddea79b8cc512",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvdVZza1NmMFkzUzhXUXpYVEVJcm9UR3BmMHg3bmlydnV6b1Y5amNCQk9NaGNTZzlpR2t3bVVaYjVfY0VZMzJQcTFPUTlXbV8tTlNlSmwyOEJOYjZxd2FMZGdqY1phQQ?oc=5",
+   "title": "[Exclusive] Countdown to nuclear power generation - The electricity crisis test in the AI era.",
+   "summary": "The article discusses Malaysia's potential implementation of nuclear power and notes the nation's 40 years of experience in nuclear technology. It emphasizes the foundational status of existing nuclear safety management capabilities.",
+   "original_title": "【独家】核能发电倒计时——AI时代的电荒考题：没有核电，大马的灯会暗吗？(下) | 核电安全管理非从零起步 马有逾40年核科技经验- 国内 - 全国综合",
+   "original_language": "zh",
+   "source": "Sin Chew Daily",
+   "published": "2026-12-28T11:01:19+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to national-level policy and capacity development for civilian nuclear energy."
+  },
+  {
+   "id": "radnuc-background-cad306c78171ae4f",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMElkVlZaUXcxMzJpTU9Ka25zVS1yR1ZWRkd6LWdMTFQybVNQZmxDN0dHdnlHRzVrTWR4SE5VNVVLakc0S1NyVDlqRXNsa2JBVUh2bVlJS0lCd1NkTTZiVkxUdmYyR3dzNjdKLTZRYktwVDNuRHpuYUthVjNINDNUdE03R3JtODdWeUlCd1JLUzBOSVlOYlo5dA?oc=5",
+   "title": "India targets 100 GW of nuclear capacity by 2047",
+   "summary": "India has set a long-term national policy goal to reach 100 gigawatts of installed nuclear power capacity by 2047. This expansion reflects a major governmental commitment to nuclear energy within the national energy framework.",
+   "original_title": "India targets 100 GW of nuclear capacity by 2047",
+   "original_language": "en",
+   "source": "NewsBytes",
+   "published": "2026-12-28T10:47:51+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Significant civilian national nuclear policy and development goal."
+  },
+  {
+   "id": "radnuc-background-3e05acbfcaae3347",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JUEtDTkg5bXprcFRXam5NdDRiMV9WQ0swVGgtMDRDWXFndlNORTBidllJOVF5TndseUZOekR5WWdVT2gyd212NXo4dWk?oc=5",
+   "title": "China Nuclear Power's Xuwei Nuclear Power Unit 2 pours first concrete for nuclear island",
+   "summary": "The first concrete for the nuclear island of Unit 2 at the Xuwei Nuclear Power project in China has been poured. This marks a milestone in the construction phase of the civilian nuclear facility.",
+   "original_title": "中国核电徐圩核电2号机组浇筑核岛第一罐混凝土",
+   "original_language": "zh",
+   "source": "www.itsdw.cn",
+   "published": "2026-12-28T10:31:50+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report tracks the construction milestone of a civilian nuclear power facility."
+  },
   {
    "id": "radnuc-background-7b63731fd9fc3849",
    "kind": "radnuc_background",
@@ -37,6 +907,161 @@
    "ai_relevance_reason": "RadNuc background only: This report highlights a novel development in civilian industrial applications of nuclear technology, specifically automotive propulsion."
   },
   {
+   "id": "radnuc-background-e43b440e9d0117e8",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9va2xKVWd6MzIzaVZhTS1VMnNwbXFGQWxjTGdxZ3B0XzNpbmZqNkNEZk1GNWVDWnNlMXpZRk1nTlgwUGtHdVVnZEp4bk9XOUNBSFE?oc=5",
+   "title": "Breeding new rice varieties using nuclear technology: Is radiation changing the seeds or the way of agricultural production?",
+   "summary": "This report discusses the application of nuclear irradiation technology in plant breeding to create new agricultural varieties. It examines how this scientific technique impacts agricultural development and production methods.",
+   "original_title": "用核技术培育水稻新品种：辐射改变的是种子，还是农业生产方式?",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-28T09:22:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report covers scientific and technological advancements in the civilian application of radiological techniques."
+  },
+  {
+   "id": "radnuc-background-84eb5404fb46ef77",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50ZkRKZGZCWWZZOHRpY0V1RnBvVmIwcjYwV21pUFZ6eE90a19qeTJFd3Jqd3FPbmlwNnBHc0lUMmVMaFhmYnNVOUxFZHV3cFJCamc?oc=5",
+   "title": "The nuclear power plant has been grid-connected; why does it still take nearly ten months for official commercial operation?",
+   "summary": "The article explains the regulatory and technical procedures required for a nuclear power plant to transition from initial grid connection to full commercial operation. It highlights the rigorous testing and approval processes involved.",
+   "original_title": "核电站已经并网，为什么还需要近十个月才能正式商业运行?",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-28T09:21:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Explains regulatory and commissioning processes for civilian nuclear facilities."
+  },
+  {
+   "id": "radnuc-background-d971ec8614eae986",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QT2hNaDREZElqVFQ0RXpxeEV2dkFqWGdsSmxQa2pWem0tM2NXV1hjM2phTmdkMzZfbnk5c3hnMko0VkFEeGJteGR6T21kaUhFSkE?oc=5",
+   "title": "Rosatom will start the first unit of Akkuyu.",
+   "summary": "Rosatom is preparing to initiate the first power unit at the Akkuyu nuclear power plant. This marks a significant phase in the facility's construction and commissioning lifecycle.",
+   "original_title": "俄罗斯国家原子能公司将启动阿库尤首台机组",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-28T09:09:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Updates on the commissioning phase of a civilian nuclear power project."
+  },
+  {
+   "id": "radnuc-background-f281c7a3930e98f3",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd01ISWdJQmtvVTZGOUQwNWVTRGRJN29JXzBJLWtfc0paYVJCeFlUak00NmNKSVdUNms2N1I3V0RoVHFrNE02cm9xSTNxNEdlMUFoNGFpQW5TRU9ibkJNQ3RkYzBMWDdKbEcwb2Y1TmhWWE5DdndEMzlIX3VDWWF6ZnNjcGQ4V3k1VE5uaG94SkNrTkQ3VG1QcUpFYkRIVnZVZUV4S3Bycnd3ZGRBYUZlZFEzWHdDUQ?oc=5",
+   "title": "Amazon, Vistra and X-energy to assess construction of 12 SMRs in Pennsylvania",
+   "summary": "Amazon, Vistra, and X-energy have announced a collaborative assessment for the construction of 12 small modular reactors (SMRs) in Pennsylvania. This project represents a new phase in civilian nuclear facility planning and development.",
+   "original_title": "Amazon, Vistra and X-energy to assess construction of 12 SMRs in Pennsylvania",
+   "original_language": "en",
+   "source": "oEnergetice.cz",
+   "published": "2026-12-28T09:04:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Captures a specific development in the nuclear industry supply chain regarding facility construction assessment."
+  },
+  {
+   "id": "radnuc-background-8a329ed89dd5dc90",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95SWc3aURIZnplb0RkTE5DMFJJcDN6dVpBMmhtdm1vTlBya2ZQRTl6SUg0MVZRb09oMGp1NkZzUFQ5TU5DMkRRbDkxbmRVd2ZiS0JLLWxvc1B5SWFUVXhUQUNLRmtSV1BTODBkSlYyYUY3OTFxZUtJ?oc=5",
+   "title": "From 'Nuclear Fear' to 'Nuclear Harmony': Qinshan Nuclear Power builds trust with a 'hard foundation' of public relations",
+   "summary": "Qinshan Nuclear Power is engaging in public relations initiatives to improve community trust and acceptance of nuclear facilities. These efforts represent the social-licensing component of nuclear regulatory and operational management.",
+   "original_title": "从“谈核色变”到“核谐邻喜”：秦山核电以公共关系“硬支撑”筑牢信任基石",
+   "original_language": "zh",
+   "source": "中国经济网",
+   "published": "2026-12-28T08:35:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report discusses public acceptance and industry communication, which are critical elements of maintaining a social license for civilian nuclear facilities."
+  },
+  {
    "id": "radnuc-background-6a3442097a655cb7",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -66,6 +1091,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Reports on the construction and commissioning of a nuclear medicine facility, falling under industry supply chain."
+  },
+  {
+   "id": "radnuc-background-d26c9b3de28227e2",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uU052M1RBREVOOWUyOTJ0ZGJHcTFpZGtoNzZUWXhiNkoxdDFoekppQk5CR2tYSXVRMElVR1RDYS1zYkZtZDBjUWlXX09OZnhNcXc?oc=5",
+   "title": "CNNC Xuwei Nuclear Heating Unit 2 begins main construction",
+   "summary": "The main construction phase for Unit 2 of the Xuwei nuclear heating project, led by CNNC, has officially commenced. The facility is being developed to provide nuclear-powered district heating.",
+   "original_title": "中核集团徐圩核能供热2号机组启动主体施工",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-28T08:07:00+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report tracks the construction milestone of a civilian nuclear heating facility."
   },
   {
    "id": "radnuc-background-6c4ddcead31a2119",
@@ -285,7 +1341,7 @@
    "ai_relevance_reason": "RadNuc background only: Fits science_and_technology regarding new nuclear-related technological applications."
   },
   {
-   "id": "radnuc-background-9c9584d3f71b683d",
+   "id": "radnuc-background-3d475456dcf5bbf9",
    "kind": "radnuc_background",
    "archive_only": true,
    "background_reviewed": true,
@@ -301,19 +1357,19 @@
    "parent_incident_id": null,
    "country": null,
    "region": null,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2xsVXB2NXZOUGV6ZVV6dUpZY0VlOW5lVnpZckdObng1c3czYzdzRVlpX0pRTTI5VEppb3hoN0I1djdTUHJ5ZVZVZi1QTlAzdmFHWkk5dTQ0VTcwTmV1ZmZucGc5bWY2R1JPM1ljMGIyT3FXVVU2bU1ObGlKNUF1VXMzM2gxSk5mWGNiWkdUdk1sRHdnTExYQWVDNHJ4T1JwTDVqaDJ6LXEydE0?oc=5",
-   "title": "Strengthening national management in the field of radiation and nuclear safety.",
-   "summary": "Vietnam is taking steps to enhance its national regulatory framework and oversight mechanisms for radiation and nuclear safety. This update concerns the development of national policies for civilian nuclear governance.",
-   "original_title": "加强国家在辐射和核安全领域的管理。",
-   "original_language": "zh",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2p5NURWeTZJUGJLWDluS21YSm0tbERmNmk4U0RNM2lxdlc1alAxUDBzSHY4TlBTRExKeThza2NmMDlScHRDdTZ3eFBBSEF5R1h2aTJvbDB5cUQyaDVuQUNEUXVLdHl2SnUtZE1QdV9IZTQ1eUJuUkhJdDdEZWFBZmpHTWFSekxwOEdBSFBBRTBMQWpuNGNUaS00c1djUWdkRlBDQXhRbw?oc=5",
+   "title": "Strengthening state management in the field of radiation and nuclear safety.",
+   "summary": "The government is taking steps to enhance its oversight and management framework for radiation and nuclear safety. These measures aim to improve regulatory processes and ensure stricter safety compliance within the country.",
+   "original_title": "חיזוק ניהול המדינה בתחום הקרינה והבטיחות הגרעינית.",
+   "original_language": "he",
    "source": "Vietnam.vn",
-   "published": "2026-12-28T06:03:55+00:00",
-   "collected_at": "2026-12-28T09:28:37.362926+00:00",
+   "published": "2026-12-28T06:04:26+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
    "background_topics": [
     "regulation_and_licensing"
    ],
    "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: Concerns national regulatory and policy developments for radiation and nuclear safety."
+   "ai_relevance_reason": "RadNuc background only: Describes national regulatory developments regarding radiation and nuclear safety."
   },
   {
    "id": "radnuc-background-0fd02ee79032620d",
@@ -749,6 +1805,38 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Concerns regulatory licensing and commissioning of a nuclear power facility."
+  },
+  {
+   "id": "radnuc-background-06ce7c99264a50b5",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTEVHWlhleDNneEhNeUFMR2xySklaX2llTXdmcG1UQmZkRlBuaHVHT2g4bk16UVRfY2F0cFVYVXpEUFBxVVRCSU81NEMzczFqcC12YXZGRFFTUmFkVUpkMFVCNXY1b3JNdW1QQWRjNlJMVWk0OEJtSGhUZVlzUFNQc3J5VVlCV21wTkstbXVpTDE0Zy1pcllmOWRLQ05rRXJ2ZkUyNnA2aFZGSF9vc180WDYxNng2am4zTGdkWUNLQWk4eHplalRnUmJEYklIZ2JqSjBlam4xR3d6RWJzTzNpVS03bHdhOFF4Ync?oc=5",
+   "title": "Implementation of the Master Plan for Nuclear Energy Infrastructure Development: Linking the Ninh Thuan project to the development of the nuclear energy industry.",
+   "summary": "The implementation of the master plan for nuclear energy infrastructure aims to connect the Ninh Thuan project to the broader growth of the nuclear energy sector. This initiative is part of a strategic development effort for the region's nuclear infrastructure.",
+   "original_title": "परमाणु ऊर्जा अवसंरचना विकास के लिए मास्टर प्लान का कार्यान्वयन: निन्ह थुआन परियोजना को परमाणु ऊर्जा उद्योग के विकास से जोड़ना।",
+   "original_language": "hi",
+   "source": "Vietnam.vn",
+   "published": "2026-12-28T01:09:58+00:00",
+   "collected_at": "2026-12-28T15:28:46.167176+00:00",
+   "background_topics": [
+    "regulation_and_licensing",
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This discusses national-level planning for civilian nuclear infrastructure and policy."
   },
   {
    "id": "radnuc-background-e8830eb0d7c13e1f",
@@ -4819,37 +5907,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This report details a development in the construction and commissioning schedule of a civilian nuclear facility."
-  },
-  {
-   "id": "radnuc-background-4e944cba9dea24f4",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa0ZCV08wUG9pWGRIdTJaRUtaT0ZrSG5LZDJGZnRpbzI3TGtFamtYcDA3ZTlySENoc1h6dmE4SVhNNkFSdnhjSFk1X0NvemRCWlRoY1lYZWxndndrVVhVRFRNWjlMWWxlY1BaNTlpM3pucUJPQXhpczZYVE1kcmNiNldGdTBGOXRwLW1kdnhVZUItRHdWUno3UGFmV1Y?oc=5",
-   "title": "Akkuyu NPP is transitioning to the physical start-up phase: First electricity in 2027",
-   "summary": "The Akkuyu Nuclear Power Plant is entering its physical start-up phase. The project schedule aims for the first production of electricity by 2027.",
-   "original_title": "Akkuyu NGS'de fiziksel başlatma aşamasına geçiliyor: İlk elektrik 2027’de",
-   "original_language": "tr",
-   "source": "DonanımHaber",
-   "published": "2026-12-24T14:45:00+00:00",
-   "collected_at": "2026-12-25T15:28:46.297370+00:00",
-   "background_topics": [
-    "industry_supply_chain"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This update pertains to the construction and commissioning lifecycle of a civilian nuclear power facility."
   },
   {
    "id": "radnuc-background-867901af1d093e5d",
