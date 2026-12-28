@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-27T17:51:08.670440+00:00",
+  "removed_at": "2026-12-28T05:52:53.335371+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -23278,6 +23278,92 @@
           "published": "2026-08-31T18:47:07+00:00",
           "source": "Premium Times Nigeria",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcXhIVm1QM0pMUDJoTHFOTDUzb25wdS1LQUIyV2k4bUVPTm5QdjdHODlpcU9xVEVUWVZ2X3JLeVlsZDBxWnNIZ1RHcXhhRkVETGpyTFJMZngxTHpUWU9CVkVVNlhyekQ0M0UtUmZSLWVlakZDUU1ackp4Nm95SnJZNldKcUE1a0VmWkIwLXExTUxrTXhyZ3pqamxGM3dkNmFTVEJSRGZVQ1hXUU9KNkVnd2w3b1ZmcWc5VG0zU25SS3E5SnRvb2w0THRHcGdwLVhCSTlj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cb3f768db006ffcd",
+      "incident_id": "inc-e1d0a2ca34721545",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZnNvQ1V2RjB4RHExeWFwVHJGUnZ1VkhxZjNvT2NNLXBiV3dSQXJfYlVjd3UtODU3aWdXMUlWNVBMU1JwQlhYV1JsVVIxMlZMVWVaTy0ySDRYLWwxV0MzYmhDbmU0dWZSTE5QZmRvMHhsUHM1cG5fT1pQZ2pueGQ2bFlRUTl6UHJQcDZEZkxSZEZEQUpEVlE?oc=5",
+      "title": "Soldiers rescue 16 civilians and repel terrorist attacks in Zamfara and Sokoto",
+      "summary": "Nigerian military forces repelled terrorist attacks and rescued 16 kidnapped civilians in Zamfara and Sokoto states.",
+      "original_title": "Soldiers rescue 16 civilians, repel terrorist attacks in Zamfara, Sokoto",
+      "original_language": "en",
+      "source": "Punch Newspapers",
+      "published": "2026-08-29T21:40:46+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Zamfara and Sokoto States",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Military counter-terrorism operation repelling terrorist attacks and rescuing hostages.",
+      "related_articles": []
+    },
+    {
+      "id": "6894775e5e064231",
+      "incident_id": "inc-cc70055ba5a3e9d6",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3VuNTVrQVc3VkE0N2Z0aDhaRlJMV3diTmhVMEtXMHR4bDlzVzRVX0VCRm84MExkNWFKdndoZDI1a25KWHhweDU5dEFOTS12U25hbHFwMmZSZ3p4YVJyZkpBWEpfOXBWTE5SbDlaMEQ4azAxbzV5RDFPa1d4d3ZJRlp1S3ZfSEYyZnEwTnV1djk4N2F0VV80WDZBZXU4eGFJSU1PUA?oc=5",
+      "title": "IGP Disu Renews Push To Rescue Abducted Niger State Worshippers",
+      "summary": "Nigeria's Inspector-General of Police renews efforts and operations to rescue worshippers abducted in Niger State.",
+      "original_title": "IGP Disu Renews Push To Rescue Abducted Niger State Worshippers",
+      "original_language": "en",
+      "source": "Channels Television",
+      "published": "2026-08-29T21:10:33+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Niger State",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Active law enforcement operation and pursuit following a mass kidnapping.",
+      "related_articles": [
+        {
+          "title": "IGP Disu vows rescue of abducted Borgu worshippers",
+          "original_title": "IGP Disu vows rescue of abducted Borgu worshippers",
+          "original_language": "en",
+          "summary": "Nigeria's Inspector-General of Police has vowed to ensure the rescue of worshippers recently abducted in Borgu.",
+          "published": "2026-08-30T06:59:49+00:00",
+          "source": "Premium Times Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzg3dEFFS1JGdE9pTDM4M3hTVlkyYkVMaVhSMHIybkF5Z2toc0pGLVhGbldweXhkNHd2aFhSREVsemNwY3NtLWhtOFlKemU0b2FzWEF4c2EzUGp0WjdJVmlDMVhRMVdBZ1ZWWVBJdWhkbWhORjVVZXRpaHJPV0hYMGhmY09Tb0ZLVWQzcGxXT05PdGMwMmpLX1ZJU2FUNWJ2d2phalNzWnJsNDhPczJxd2RmOG5VbEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "22c665cb20605b3c",
+      "incident_id": "inc-1a17ff234a557c05",
+      "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxNWkpKdnFTNmdrQjRZbnQ0R0hTZ0tOUlpDb0ViTGNVeFlfaHZvZXF5ZWNZZzlKbkJXY0dUNTdrR1RrVk9FOWxfb1RZbEVQcGVXYVM3VEJETERoeWdjSWF2SkZ5ZDZIVXkyMTFrcHo2NUl4ZGJ5N2ZtX2c4OVFOSFlEeThUejF2Z2t3UEJNMGtweE5ZTkk0QWl0TjdnM1d3aVlHWVZGTFdOU21kaXVaLTJUWjRwTGpDR2ZmbGxOelplbXhFMUxyY0xRWTRvNTUyVTd4Z2N2VVVjT3VqTFlkLWJLZ0llRi1makstaTk2aHU1M213dmhjSC12cUdVUjBWM194bjFWMlptTS1VU0dHM3ZKMkpncXlYUmlNZHplV0g4cUJoTlB5WWpidU1aek9RQ2VMNkFNNnRwZjVfblVTZmhBWWRNZUdRMzVIdU9vZlJsR1JBOG5nRWxZSU5rQkROZHR3NjNUNHFCYVYyeldtc1MzdlBSSGh4WUZZREFHSWZJMXlvR0Fta2psc0dzTVJZU3JHNWNHSEdtMkhETUJiNVlqaEV4MmRYZkMwMjJxcDhqSnowekRYTXBvb0l3MmNUeGdtaDR5bzNCVWNpN29YMWZmRFkwejJQeHQ0Zkk1UnpyelJYa2kwR29FbVJxRnVYUUJmTTNCeUVYTjl1YXA2SEtPQW9KdHl3bm50Sm9VQ3dVM011UXRSV1E1dEFZMXltR21xN1gzaVd6OHpvM0pmVGdwa0pzVDB5bi1BbldmdThTSXg2N1g5aU5pY3ZxY2UyUHpSZFAyTTVhWXNCbWFxOFJ4eUk5ZmRiOC1jSXgxbU9KLWZrQVBXWU1sWkV2XzB4TWJsS0g2WmlQNzhRUdIBjwVBVV95cUxQZXd6b2F2ZUh2ZjNmeFQxNU5haWoydUR0V3lhaXNkVGRoNGg5dlFZWEozSmQyaHFQNWpIVHNRbExiaWY3Qk9abTEtTVRObDU0R0RwXzU5aHFuVGtEaExxVXdTeDFWY2ZXVkFVMkl4WS02a1VTVTNINGJjVlN6NUtiR05zOTQ2WGl4Y2hkWW1nMUFFbUtNM3pmb0FtQjlJVk1sZTJxelNiUWNTWHBzT210UVRqQ0V3ZndzQTRiWFdQY0F0bDUtU0ttWURsRWVLWm1taVJONFhaWjlWSGNCV1FGbGluNmwyTzd2d1pvY3Z6NzZiY0hxZHZ0TkFPbGpBQTZUZ0d3YVJEYjhoVTRWVlJXWVNwYTNCaURzaGI5blNuM3RLT1Q2YWVTaHZaUFYwR3lOQktkc0VsYjJzUFExSFZLTjBYa1lBcmUxcGlEYjdxWWN4ZkNnYTFXZVJwWXlMMGd5cFNKZ2VZWGRobVJSb244ck1Qbks2dGRsVk9UN18xWkpfVnlVZnNzM2NSTEFJZ2RNclp3cmVybm1PZG5EYWN4RlFiWFdxS19LMXBCT1Q2Y0cyZ2ZrMjRzeUs4a0NHWjJQSGgydVgyZmJxOEZDYkwtUlhfdmdQQm1Ec01JVXhkRnBqYk9BTWhZY1VHYlQ1WTQzT09WM1hiOWtTenBFRWwyQXY0a0NCUmxYUm94Y3FOelZ0S1c5RjRlS080bklHRFhMeURXRkg2UDcyS2R6enYxOHhFaXB4ck5NRUN3T0tLQnlhWTlMQ1NCRGhsZzdwcjl4TmVxMnhGWi10RERodURPejBJQjA0ZmRuNXFGTmFMX3JXS05IV3BEa283S0tBbURJamdoZnZrNWlxZHh2T0xz?oc=5",
+      "title": "UAE Central Bank Orders Urgent Inspection of Bank of Egypt Branches Following US Treasury Statement",
+      "summary": "The Central Bank of the UAE has ordered an urgent inspection of Bank of Egypt branches following a statement issued by the US Treasury regarding sanctions or compliance issues.",
+      "original_title": "\"المركزي الإماراتي\" يقرر تفتيشاً عاجلاً لفروع بنك مصر بعد بيان الخزانة الأميركية",
+      "original_language": "ar",
+      "source": "alarabiya.net",
+      "published": "2026-08-29T19:35:00+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "FINANCING",
+      "country": "United Arab Emirates",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete regulatory enforcement action and inspection ordered following US Treasury counter-terrorism financing compliance disclosures.",
+      "related_articles": [
+        {
+          "title": "A global network: A WhatsApp group transferred hundreds of millions in cash to finance crime",
+          "original_title": "شبكة تغطي العالم بأسره.. مجموعة على واتساب حوّلت مئات الملايين نقدًا لتمويل الجريمة",
+          "original_language": "ar",
+          "summary": "Investigations reveal a worldwide network utilizing a WhatsApp group to transfer hundreds of millions in cash for criminal and illicit financing.",
+          "published": "2026-08-30T11:12:00+00:00",
+          "source": "alarabiya.net",
+          "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxOcmhHV3YtUGFVd0R0RGFpY2lNMTRsTS1RMlo3NXNra29QQ0F0ZEp0cTQyVXg1aWx2WHBscUJRR0NBbEtYMWJHMkNYREhyTDR1bWEzd1lpSHdhdlBBQklMVFIzbkFDXy1uejV3azdvOUFnN0pUVms1UHhJYUdJVlhQT3J2T3pPMWVScmM3NWVDZi1Wb011WmlyeEtPWjBkR21UUnJwUVFaWEVBbTdNS3NUbzFQWEUtOFV5MGZaOXB1T294S0pJcWZicXdjZmxIZnE2cDZ0RllrS1JvNUVrUi05cFRIZjA4aVFTbmFiaEEwZzYyWGdaY1VoLWs5SFpiaHp5a3FwbWx1RkhLUmVITml4TW5XQWhCTThaNUlXNkhlUWstUFd3Y0NGSkhaYS0xcno2UkRFZndReHdQU2tHWkZKRDRtUzB6VHZ6Z3lRUHViX0x1cTNtZzA3OWRNOUZkRGtqTUdaQjloNVRNOFgwdDBsRmhEa3R1cm5zU0k1akVlLURVUnVFaFR6MVZERFlNWEh4ZFlBRXR4UjlyNVgyaGc5S1Voc2xHeXI0d3NIa1JXdkZpblpqWWltajBQWGVqVlFyUTY3Q2JSaElmbVA0X0JnVW9ibHg0WEJhXzd1bHU5SkNtNkhhb2dJaVprVTNIZnZVX3ZRcFpUTHNxakpta1RXM2ZHTWlrUmI4emZfNm1QRldQTUF3MWVZNDVCbjBoUU5Xc3NhdnBxWVBvV2lkNG9kRGpZa2VQZVNtWnRqUk80RzM3R3dSZ0tWMl9xV1A0TjdBWERiOXl30gHbBEFVX3lxTE5JNkJSR1FHOXhBTHhpbVlJV3hOaWhyMF9mWF9PTVFKeGprZlViQ29jZTU4Z0dyUEVkZ0x4N3B6SHQ2X0tQR0hlWmtQZnJ1czhpS3FxODFyLVJWbUlxQWRETHdqdHVMOEJmLXZ6VV8xamJtLVBNcXhKRlJ4N09hR003SGRCMS1CVGJYLVhrZmhfU2RGNUNPN3Z2MXVnc1p5a1JfN0FNa2h5UXJXQ0lhRzZxcVU4Z0MyMFpsRWhnNnVVT0VhSHV5eE43UVdBSEVVd1BqTnJ1Y1ZtdGpCbkwzdjZjcDNWcWhvS3phVTNCdm1RSFgwMTh0cUFNOFB6c09vQ0J5U3YyaUt0endhVnVDQWtfVFB0QU9oT2VuTklxSlpfbkpoTHNSVXJuVUg4WGI2MGdIOV9JVDVFcGpmQlJvbTlKWWIteTVXeXdWbmZXbEpnelh5ZlVwNEd3d3ZGMzhNZjc1eDAwbjZoZVBzdzZGbUJBOVVMLWZnd0RfbXVORDdsYnYyRUI3NVV6ekQzNmVRcWs3a2NfNWJEZ0xBWktqNVdpbEVzZGNjUGdVTnpMa0Y3VjNjcnc3OV9YNGtfRTc4M2pXbzFhZEozYXY2NExXaDh5R0JYb2dkcGNteTRVek05N3YyNC1qUlRKMUd2MlBsaTJjUTNWY2lyYWxRVWRqZnFzMXJWMXQ0dVJoeFZqaDhwN0lWYldOTV9qUEl5WlZ5SlZiVGtNcWNiYUdJMU1tazV0OGlwblduWEJwSjJwNFpDMlBrRXpqMTlxTDZpWFJCS0hWQlQ2OEtrZUZabw?oc=5"
         }
       ]
     }

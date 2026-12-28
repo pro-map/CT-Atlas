@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "aa73601f0f9b28605d3cf086e6955e65b6141516f9351b7cb19e2e2e36117005",
+  "events_sha256": "13b5763b9c21b497faa6a2181b303cbfcb8665dc5fd66f8f4d39a04f777f362e",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 3816,
-      "bytes": 24023595,
-      "sha256": "4842a34d9a7cc808fecdd5c93f19192553b7016c3f837449f235f0f9db51d66b"
+      "events": 3866,
+      "bytes": 24446843,
+      "sha256": "50f246216752471b9c14a261dbafbffb71a78c32b36cf9979d0b0810fa2e14c4"
     },
     "2026-11": {
       "events": 4157,
@@ -61,9 +61,9 @@
       "sha256": "6ce08bb2f17330faa10fb1b5327dde503b1961185905f480287dda6204eb4455"
     },
     "2026-08": {
-      "events": 75,
-      "bytes": 456122,
-      "sha256": "6c2893325afc6b17a6668292c1986d9dc30641116c55d469e91ae34e2d1fdda2"
+      "events": 72,
+      "bytes": 442424,
+      "sha256": "caec8f523d3d4e2a3ee52d1838f6e9ceb646cfae240ba1bd7b1ef784146657b1"
     }
   },
   "metadata": {
@@ -220,38 +220,38 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-27T17:19:17.886873+00:00",
-      "last_attempt_at": "2026-12-27T17:19:17.886873+00:00",
-      "published_at": "2026-12-27T17:51:49.167014+00:00",
+      "run_started_at": "2026-12-28T05:19:05.290657+00:00",
+      "last_attempt_at": "2026-12-28T05:19:05.290657+00:00",
+      "published_at": "2026-12-28T05:53:33.335138+00:00",
       "recent": {
-        "candidates": 3071,
-        "reviewed": 3071,
-        "cached": 2248,
-        "new_reviews": 823,
+        "candidates": 3182,
+        "reviewed": 3182,
+        "cached": 2146,
+        "new_reviews": 1036,
         "official_auto_accepted": 0,
-        "retained": 196,
-        "rejected": 2875,
+        "retained": 221,
+        "rejected": 2961,
         "pending": 0,
         "status": "complete",
-        "calls": 23,
-        "primary_calls": 21,
-        "overflow_calls": 2,
+        "calls": 26,
+        "primary_calls": 26,
+        "overflow_calls": 0,
         "reasons": [],
-        "window_start": "2026-12-24T17:19:17.886873+00:00",
-        "window_end": "2026-12-27T17:19:17.886873+00:00"
+        "window_start": "2026-12-25T05:19:05.290657+00:00",
+        "window_end": "2026-12-28T05:19:05.290657+00:00"
       },
       "backlog": {
-        "candidates": 748,
-        "reviewed": 748,
-        "cached": 712,
-        "new_reviews": 36,
+        "candidates": 741,
+        "reviewed": 741,
+        "cached": 694,
+        "new_reviews": 47,
         "official_auto_accepted": 0,
-        "retained": 7,
-        "rejected": 741,
+        "retained": 1,
+        "rejected": 740,
         "pending": 0,
         "status": "complete",
-        "calls": 1,
-        "primary_calls": 1,
+        "calls": 2,
+        "primary_calls": 2,
         "overflow_calls": 0,
         "reasons": []
       },
@@ -273,25 +273,23 @@
       "source": {
         "google": {
           "retry_waves": 0,
-          "successful": 1219,
-          "empty_feeds": 532,
-          "throttled": 8,
-          "deduplicated_urls": 288,
-          "failed": 1
+          "successful": 1220,
+          "empty_feeds": 530,
+          "throttled": 11,
+          "deduplicated_urls": 288
         },
         "gdelt": {},
-        "errors": 1,
-        "status": "partial"
+        "errors": 0,
+        "status": "complete"
       },
       "reasons": [
-        "source_errors",
         "category_pending",
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7710,
-        "retired": 491,
-        "cancelled_history": 457,
+        "expired": 7704,
+        "retired": 492,
+        "cancelled_history": 454,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -304,29 +302,29 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 22,
-          "used_today": 40
+          "used_this_run": 28,
+          "used_today": 68
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 2,
+          "used_this_run": 0,
           "used_today": 3
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 1,
+        "historical_calls_used": 2,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 12471,
-        "unlocated": 705,
-        "completed_unlocated": 705,
+        "located": 12515,
+        "unlocated": 708,
+        "completed_unlocated": 708,
         "outcome": "success",
         "processed_this_run": 50,
-        "review_required": 482
+        "review_required": 485
       },
       "categories": [
         {
@@ -351,18 +349,15 @@
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-27T17:53:10.540876+00:00",
+      "finalized_at": "2026-12-28T05:54:42.444309+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
-      "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 2
-      },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 98,
-        "events_published_median_14d": 146.0,
-        "new_reviews": 823,
+        "events_published_last_24h": 87,
+        "events_published_median_14d": 147.5,
+        "new_reviews": 1036,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -378,15 +373,15 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 27 Dec, 18:51 Paris: Recent high-impact counter-terrorism developments feature a devastating Boko Haram assault in Nigeria resulting in heavy casualties among Chadian soldiers in the Lake Chad region, a Houthi drone strike on a school serving as a shelter in Taiz, Yemen, and a major Indonesian National Police sweep that secured active bombs and resulted in multiple terrorist arrests across Jakarta, Makassar, and NTB.",
+      "overview": "As of 28 Dec, 06:53 Paris: Recent intelligence highlights critical kinetic activity and counter-terrorism operations globally, including a deadly extremist attack in Mozambique, a Houthi drone strike in Yemen, and significant military operations against Boko Haram in Chad. These incidents underscore severe regional instability, ongoing insurgent violence, and active counter-terrorism responses across multiple continents.",
       "developments": [
         {
-          "event_id": "7794088139c7b07e",
+          "event_id": "10663a93fa806706",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Boko Haram attack on Chadian soldiers in Lake Chad region",
-          "detail": "Boko Haram militants attacked a Chadian military patrol in the Lake Chad region, resulting in 56 soldiers killed and 145 wounded. The Chadian army has launched a response operation to pursue the attackers.",
-          "location": "Nigeria, Adamawa"
+          "headline": "Northern Mozambique chapel attack leaves 34 dead as insurgency pushes into Niassa",
+          "detail": "An insurgent attack on a chapel in northern Mozambique left 34 dead as the violence expanded into Niassa province.",
+          "location": "Mozambique, Niassa"
         },
         {
           "event_id": "bdf974e2192a3191",
@@ -397,44 +392,44 @@
           "location": "Yemen, Taiz"
         },
         {
-          "event_id": "5aeea5dbe6f584ba",
-          "severity": "HIGH",
-          "category": "Arrests",
-          "headline": "Indonesian police secure five active bombs and arrest 13 suspected terrorists",
-          "detail": "Following a suicide bombing, the Indonesian National Police secured five active bombs and arrested 13 suspected terrorists across Jakarta, Makassar, and NTB.",
-          "location": "Indonesia, Jakarta, Makassar, NTB"
-        },
-        {
-          "event_id": "ae6e2062895a43a8",
-          "severity": "HIGH",
-          "category": "Chemicals and Explosives",
-          "headline": "Army seizes 227 explosives and cartridges in rural Caqueta",
-          "detail": "The Colombian army seized 227 explosive devices and over 10,000 cartridges in a rural area of Caqueta.",
-          "location": "Colombia, Caquetá"
-        },
-        {
-          "event_id": "b02e962ef169eddc",
+          "event_id": "1aba14f19e153aa9",
           "severity": "HIGH",
           "category": "Attacks",
-          "headline": "Two killed in Houthi attack on Saudi capital",
-          "detail": "Authorities report that two people were killed in a Houthi missile attack targeting the Saudi capital.",
-          "location": "Saudi Arabia, Riyadh"
+          "headline": "Chad: Death toll of soldiers rises following clashes with Boko Haram",
+          "detail": "The death toll of soldiers has risen following intense clashes with Boko Haram in the Lake Chad region.",
+          "location": "Chad, Lake Chad"
         },
         {
-          "event_id": "cf948cf1cacd6c99",
-          "severity": "SIGNIFICANT",
+          "event_id": "ad4b73efb606d7a4",
+          "severity": "HIGH",
           "category": "Arrests",
-          "headline": "Syrian asylum seeker arrested in Ede on suspicion of planning terrorist attack",
-          "detail": "A Syrian asylum seeker has been arrested in Ede on suspicion of planning a terrorist attack.",
-          "location": "The Netherlands, Ede"
+          "headline": "German police detain suspect with Islamic State links on Christmas Eve to prevent attack",
+          "detail": "German police detained a young suspect with alleged links to the Islamic State on Christmas Eve to prevent a planned attack.",
+          "location": "Germany"
+        },
+        {
+          "event_id": "0ee4e744b60f1c9d",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Police officer killed in bomb attack and shooting in Jashore",
+          "detail": "A police officer was killed in a bombing and shooting attack by unidentified attackers in Jessore, Bangladesh.",
+          "location": "Bangladesh, Jessore"
+        },
+        {
+          "event_id": "75df42d86aecb33f",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "ISWAP strikes Cameroon, kills eight soldiers in Darak",
+          "detail": "ISWAP carried out an attack in Darak, Cameroon, killing eight soldiers less than 24 hours after a strike on Chadian troops.",
+          "location": "Cameroon"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-27T17:51:44.433942+00:00",
+      "generated_at": "2026-12-28T05:53:26.547662+00:00",
       "candidate_events": 80,
-      "top_hash": "18e74ea2bf939384be50d213068b1932cb8099817b67a59db820e718a0824bae",
+      "top_hash": "77afe3bfcc380921668b7cf8d53dc69c8e5d0c4ae889237ccb4231465ced43a2",
       "top_event_count": 10,
       "reused": false
     },
@@ -712,10 +707,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 106,
-      "corroboration_hold_listed_outlet": 12,
-      "already_reviewed_articles": 2584,
-      "duplicate_input_articles": 8825
+      "corroboration_hold_same_minute_burst": 120,
+      "corroboration_hold_listed_outlet": 7,
+      "already_reviewed_articles": 2460,
+      "duplicate_input_articles": 8908
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -797,8 +792,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-27T17:51:49.167014+00:00",
-    "number_of_events": 13176,
+    "last_updated": "2026-12-28T05:53:33.335138+00:00",
+    "number_of_events": 13223,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -811,22 +806,22 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 18,
       "ai_for_every_event": true,
-      "cached_events": 13126,
+      "cached_events": 13173,
       "ai_processed_this_run": 50,
       "ai_pending_at_start": 50,
-      "city": 4826,
-      "region": 4066,
-      "country_capital": 3579,
-      "unlocated": 705,
-      "mapped_total": 12471,
-      "high_confidence": 11322,
-      "medium_confidence": 1248,
-      "low_confidence": 606,
+      "city": 4850,
+      "region": 4074,
+      "country_capital": 3591,
+      "unlocated": 708,
+      "mapped_total": 12515,
+      "high_confidence": 11363,
+      "medium_confidence": 1251,
+      "low_confidence": 609,
       "methods": {
-        "ai_city_geonames": 4699,
-        "ai_country_capital": 3578,
-        "unresolved_city_no_capital_fallback": 447,
-        "ai_region_coordinates": 4063,
+        "ai_city_geonames": 4723,
+        "ai_region_coordinates": 4071,
+        "ai_country_capital": 3590,
+        "unresolved_city_no_capital_fallback": 450,
         "ai_unlocated": 222,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 96,
