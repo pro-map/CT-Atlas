@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-28T11:53:02.880231+00:00",
+  "removed_at": "2026-12-28T17:54:07.104337+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -23955,6 +23955,212 @@
       "ai_relevance_score": 90,
       "ai_relevance_reason": "Actual maritime piracy hijacking and military rescue operation.",
       "related_articles": []
+    },
+    {
+      "id": "a8e27fe854e19222",
+      "incident_id": "inc-d24af5874ed99a3e",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qSHM0aUhCVWxsa093YW5ZQXY3SDNtUENyUFlFbWtWT0hjZXBhTmtwTU1QYnlFMFN5alkyRWxEQ2NoR1dRRm51UWI2WGpadDVQamJTZA?oc=5",
+      "title": "Person murdered in stabbing attack at Gush Etzion junction",
+      "summary": "A person was killed and others wounded in a stabbing attack at a shopping mall in Gush Etzion junction, and the attackers were neutralized.",
+      "original_title": "פיגוע אכזרי: אדם נרצח בדקירות סכין בקניון ב\"צומת הגוש\"",
+      "original_language": "he",
+      "source": "כיכר השבת",
+      "published": "2026-08-30T17:16:28+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Israel",
+      "region": "West Bank",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "A fatal terrorist stabbing attack occurred at Gush Etzion junction where attackers were neutralized.",
+      "related_articles": [
+        {
+          "title": "Combined Stabbing Attack at Gush Etzion Junction: Terrorists Neutralized, 4 Wounded, 1 Fatality",
+          "original_title": "פיגוע משולב בצומת הגוש: מחבלים יצאו מהרכב, החלו לדקור - ונוטרלו; 4 נפצעו, נקבע מוות לפצוע אנוש",
+          "original_language": "he",
+          "summary": "Terrorists exited a vehicle at the Gush Etzion junction and began stabbing people before being neutralized; four people were wounded and one critically injured person was pronounced dead.",
+          "published": "2026-08-31T21:09:35+00:00",
+          "source": "כיכר השבת",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YR1FSUDBuN3VwSVRKMFA1TmM3OVhOQl80S0dOUmQxS0pSUlgzV1E1T1JsOG5zR1VlSUdsZTU2NTlCMU53eDgxaVNlZ1NhcFg4NUZKU19CVy1GX0YyQXFKVFhMRXBTT0NpbkU0MXFIWXk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "243c9e0edda062bb",
+      "incident_id": "inc-2a153236750a2934",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXSHFuYVVqLXF3ZFcwVzF6b0xnNkZPaG5iSVRjemtXN0VLbmFyUjJsVm9YbUREenUwQTd3SWVUcXNfR2ZCZkJBVmt5R001WTBQUmRzZmJVN0dLSHcxTXI5VFBNckw?oc=5",
+      "title": "Extremist settlers attack citizens' homes in Beita",
+      "summary": "Settlers launched attacks targeting homes of local residents in the town of Beita.",
+      "original_title": "مستوطنون إرهابيون يهاجمون منازل مواطنين في بيتا",
+      "original_language": "ar",
+      "source": "النجاح الإخباري",
+      "published": "2026-08-30T17:07:56+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "An operational violent attack by extremist settlers against local homes in Beita.",
+      "related_articles": []
+    },
+    {
+      "id": "bcfe1404ca231b03",
+      "incident_id": "inc-2830386b6979b496",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41T1dETDc2MjVaNkxBMHBRRXVVQjZKbjdvR19hcGVHM2k5Vi1rR3FaRFkySTF1OUxtNVRTUDZUTkNvTTI0QWVIZ2NyRDBqdU9vVWtSa0I5SmVjZ0VMZDVJcWdpd0Q?oc=5",
+      "title": "Four injured during extremist settler attack on Al-Mughayyir",
+      "summary": "Four people sustained live-fire injuries during an attack by extremist settlers in the village of Al-Mughayyir.",
+      "original_title": "4 إصابات بالرصاص الحي خلال هجوم للمستوطنين الإرهابيين على المغير",
+      "original_language": "ar",
+      "source": "النجاح الإخباري",
+      "published": "2026-08-30T17:03:53+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete violent extremist attack resulting in multiple injuries.",
+      "related_articles": [
+        {
+          "title": "(محدث) 4 إصابات بالرصاص الحي خلال هجوم للمستعمرين الإرهابيين على المغير",
+          "original_title": "(محدث) 4 إصابات بالرصاص الحي خلال هجوم للمستعمرين الإرهابيين على المغير",
+          "original_language": "ar",
+          "summary": "(محدث) 4 إصابات بالرصاص الحي خلال هجوم للمستعمرين الإرهابيين على المغير وكالة الانباء والمعلومات الفلسطينية - وفا",
+          "published": "2026-08-30T19:45:17+00:00",
+          "source": "وكالة الانباء والمعلومات الفلسطينية - وفا",
+          "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxPanZpWkRPVTlHcFVHd1JWU05TREdzU1RCeklzT0w1bVFkNmctM3hNSzBwSmdZbjZWaV9LZUdPSjVUOHNmMGJwMjFublNfZGx3MENXcmhYUE9QNzNJS3Aza0QwQmRFZXVtQVZ6emwxYjBpbEc3NzlFX044SDdtUzBHZVFGeXBtTWVBeXdDYmpfd3lYTDRoX0pBM2tlT19QZVc0Ti1zeEQ2OS11NXRLMENaSGxBNUJMOUNtM3dSUGtJOVdvTVRBRndtNkJBZ2hUMDA0WTB5TUhWdTdEOTMwM0tBd3YyNkl4NnlySmI5TlJkWmVsLTFUTHY0ck9rR0xQZVdwY2p6VlZ5blNxMjhSNHNsa09SYlJiRUpObTZCTGQ2b2VSN3ZXUmtjbGh1elNhVFU5YUlzaWRhYkZ4Ql9wYWhrUmk3ODNtMXhYeGlhSGlGdmpOa2g4ck05M0JIeDNrUUpGUVVlSF9sMzhtMTNXeFlXcVJ0Y2tUV3IxdDRmeGlVSElJSkpzdGdoWVJ2SGY3S2ptOGJZVUxkWFBzTzdVZjJ1UHg5ZF9oMmJCLWVuRVBpSEgzbnA1SVh5OUZ1ekw2TFFNU0RtMU92M1FETjhxaTUyZmVrbzJndGJFUjlCZkNaWUVLLXpoN2RmczhyejNBeTd2QXFLN2wyZ1FISjVpU1ZIUG15ckQ2S05TTGUzNEJhZjk3YjdBRll3bTJZT214M2JTQWdiSHVob3dfZlhWaFR1VVA5SQ?oc=5"
+        },
+        {
+          "title": "Bullet injuries during an attack by Israeli settlers on Al-Mughayyir in Ramallah",
+          "original_title": "إصابات بالرصاص خلال هجوم للمستوطنين الإسرائيليين على المغير فى رام الله",
+          "original_language": "ar",
+          "summary": "Several individuals sustained gunshot injuries during an attack carried out by Israeli settlers in the village of Al-Mughayyir near Ramallah.",
+          "published": "2026-08-30T17:06:00+00:00",
+          "source": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxOZ25uVnV6eV9IY2NxMUFsOGxKZDFhQ254MWN1SzZUZ0FYUkVIQ296TW1vZE0wNTR5T1hLZVRkN0ZDMEx2b04zRlJobFNuSDJ2eE9GS1VxaUNkUnlRSmpYZFdIc2d4Rlp2TWgwTjJxZTd2WVRBWUtTR1pEU3h2aC1Ebm5OZzVVTEFmcW9tdXFjOURYYVBGWm9iYkp1RlhySk0ycXQ2bmU1X0pRdGtBY3hkeW9yelJMNG43MWNjVHFRT1kyNTZOcGhVbVNMcEhKcURqUmlfcll2aGkwVUFYZlhCVXJVSjg0NnFPczhNOTdYcVlVQW1IVG0zZmRab015NTlvRmJDTW5ub1NpQlBWVHpHX0VkN19abnk5X2J4TUJiRW9TLWFMaFdZR1pvVXpXQlFnUFJKTWtaSVdaZ2EwTWhzelRNYWVGc3JuUXN6NWlHbW1uclFWQmV2clkwdDhLODV6NGowMjRSak5HZXAzU0l1SEdpVTd0LU92M3JkQnA5QlBpMzZVU2lfZjhWZUM2dW5UbXNxektvaFVhcGFLZjJzbFlsWEtvUVJTUnNCX2RzeE9WY3VEV1g0WHZ6NEgxQmx3ZVFPTEV0WVVIRE5yTGwxOVBNeG9jNG5JZlJENjRrazdveHFyRTcwZWtURXpvVmFSZEt0RzYzRk9YZ3JnUktyd3dBRzJKMVJFeU0walpYa19aV0JDa1JxYUpCQVVPSUFGMVBiZ1NySmprQ0JuVnfSAagEQVVfeXFMTV94dVRLSFhwUW9qNS0xZFR3aWZoS1ZJLWJ4NERDNWV3VHJBQmpsaXc4RmxGSm52ajI2eTJPY2tvSzJTaFRCN2ZmQklCOEIwRHBlM3Z3WkdvSXRxUVFjRENTODZjeXNqcjJHbU1abHBvVjkzbHZWaDNKNzRhelN4S3NhUk90WHdwSmlqYWJfdUlTalV5NnRtR1lFZ1B5LWJWVUltNGMyb3ZwYWVnNktPY1IyU0NhWkpFMUlvdU96QzczX2tMcE1aRVRxZmZrUGF2VlphdWtWNjZSOURQZDUyeWZqN0g4U1ZLOUdGZm5fR2pnalpFWWJURVpfaEtvZkpJaVlHNmdvR1hjaGVtNWVDNllkb2dVVkI4VWRmZXRSdlM4U3FJSC14eUxEelRUbUd3b1lNS09pQXEzV3N3b1JOUUNsVlJ5a1o0TFA0b3hKVEtGZnpYSTdwNzF4RkJCT2sxa2ZZV0Z4TjNHQm5fVDk0VHJpOHZCSWdYYW1RQnFMSmYtTEpTcFhxWnFzRXdwNTZobVFZVXMzSnc4Qk1NeDZpLTF5UEt6OUh5d3hqTl9ZTFdkZFJ1MnR6RVdDOGROd3hGQUpKc2d4bEF2VktlVDJ4bXFWUTBCNEhPSl92OE5XRWthNmpWR1pqc2FQQ21VcHB1X1p2M1NkM1F4cEZBekd4SWhLNUpUX2xIdU1lYWg1ZWgyVGhDM3JVVC0yb3ZtamdROEZaVkUzb0l1?oc=5"
+        },
+        {
+          "title": "Ramallah: Four injuries during settler attack in Al-Mughayyir",
+          "original_title": "رام الله: 4 إصابات خلال هجوم مستوطنين إرهابيين على المغير- فيديو",
+          "original_language": "ar",
+          "summary": "Four Palestinians were injured during an attack by settlers in the village of Al-Mughayyir near Ramallah.",
+          "published": "2026-08-31T08:32:23+00:00",
+          "source": "أمد للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxPX095UGNidnBic1Z0WDBUOGgzaUxRQ1JkU1BNVC14WG5ETzFKWm5MYVB3MENvMXNibzJTQ2dYMnUxa0xHWGM3cWhKUUplUDhfZEg5WlNvQUw3UlJCaF9tTXdQeDNoOVQ0REdJb013TW84UXd1aEY1SnpkakNGQU1XOEd3QjI4bVp4VzVrQ2JSamNqdDhlcVlXZF9VVUFGSFpoVER2R3VydXRmMS1leTBDbHhxNHRQLXdFT2pxM28zcVpJcW53SmdRMTJUdXphQjFMTXotdzZvVzM3M1l2Tmt0YUI0b2o1aEJfZ0RsMUFfZkxvbTJOYzkzOFBTQzRzc0pTa2hBVGJOSkR5dGlSSVR5cjgwdGt1ZklrQU9mZFhDYUs3OXZISDhoMkNnU29NTGNidC1NWDR1aGhUMk10U1dBblhNQmsyblBDNGo4QnlvdHdnUlY5NmxEaExuRXRvQ2h6ZTNVNkRfLXJodFBjVEVvQTcxQ2lMZ3VBWHRWZ0VvcWZObldSYWV5OFpIY2hFZnc4aGR1WktUT0dQV1RYbnNLMFgxYVZhMVMyVGFrX1ktX3d3TWliX01jbFlJN1AwVlRLSUFuSF9yMlUwVksxNXpGeHEzM0Nac3ZNcmN6cFFNRmh2eDF4bG1zYkxmMkRLUF9BVHdfRHR5RDJDZTlDX3J5clAxZ1dRQ0pZamdvcGs1b3NQMjc4N3pFNXhaSXZlZGZrS08tMGlmNmZ5X3h6Z2JQYV9uTDdIQnFMeGJwaFV0cjRnV1lIS29MekdXdkM3SnotSDN4OUIxRXNtMHhnRXA1MjVLa0dCTEVZczJB?oc=5"
+        },
+        {
+          "title": "Two Palestinian youths killed by occupation fire during settler attack on Al-Mughayyir village",
+          "original_title": "استشهاد شابين فلسطينيين برصاص الاحتلال خلال هجوم للمستوطنين على قرية المغير",
+          "original_language": "ar",
+          "summary": "Clashes and casualties reported following a settler attack and military response in the village of Al-Mughayyir.",
+          "published": "2026-09-03T06:11:00+00:00",
+          "source": "بوابة اللاجئين الفلسطينيين",
+          "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxNU3Jkd05WRXRUM2FhZklJRlBUbjVGZGFvY29od1IxaG1nN3duZmFJUDRMNG5FRVpUWXZGN0VoaTFTNEFENGRQblRfZDhPbGQ5ODlkbHJVUHhpSFhZcng5Z0tBSW1zQkowSW12czRYVm5ZbHg3QzRfQWgxQjAyNkRBRFJjclVmNEkzRXhXV0hESWoyY21CSi00RDAyb0NzS3dwVm84U0ZWa19YeDUyWGphTXBYSHM2cmpVRjRPQXA1M29zN3ljejJ0dGpES2R3TU91UXlyLXZLczJyRDl6UDRlVi1tRG45QWkteFVNWTN2ZGJma080ZGNMUEF2aTJ0N3R1SGRpUElxVE5GMDhWR21UUWhyc3hyaEtxMDh3TExZS0RYSnlCNWppdi1hQmpvWHhWUmFFVy1HcUFUV2dsMXpNUzlTbWJPZ01uUDNYeVViMVZKVDJ5UWdKRG1wMXNTMVJieHNiVXlLLUVMNHYzTGhYckdMNWpWcmZIV0k4Y3djN0tVVVJLdlRkdldDNWY4YWFvVFBBVjV4bFJ6SXA5RDEzWUp4bzNSeVJXTy00dllfeDhjMS1Xa1VQdkE3NUxtMU9JY0lrV2Z6RHFnWGJCT0ZHOERrVWJrLURTeXJMekZGUmpiRmFYbUpiTE5ybHBXbXZ0UUZaNWoxbVh5dTQ2dXJ2ZTdkN2tQNjNTS0pjdXdqV0MwMjFWT2RpTFFDMFJlc2czZ2pVejNMVkE4cmJNMjYxcUFJaUo4Qzc2UE5NbU1fcG1tYnBKZEx6c0tRZVVSM1F3RXBLSktVd3piLThpMkhj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b8d400f77fc84dc3",
+      "incident_id": "inc-5f8690898a4e1679",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxPNzZlYUtQRmI2bFFpaE5RWEpVeXdRaVptbmpwYWZfMXZPNHZfTTdFOHFOQUEtYnYzRE1XQ1ZwU2JiSXp6QU5tamhGRGdZMUZjVHpZWWFFb080bFh1ZWM0TU9vNmdKbzVHTVlxbVdrSEFva0QzSE0temFOMWZ4aEp0cjZtU21pR1JlRzVEY1FMTE9HUWg4M3BnUW9kOHdzOUU5NEZMRnpldWh6MjBid3dta09RRzR1TlBlX09QWU42OUtDYTZlMTNicTRDUE1OcGdtMHh0ZG5iOFhLbndDS2ZoTG5iV21qZ1VzY0ZaMHFzOFJ3UHFzbFVmdVJvTXJjbUQ1TDN5Y0tkc2tyaHF3M1l3cVdrZ3hibkl1QW5MV2Z1QVR1NThuXzJoUE90TjRGMTM5dXppeDhvUDlwaTIyM1czSTZISVNWaVR5Q0hFdGRaT0hlY0N2LXFUOUZtSUw3aEpRTWpwV1cwMW9zWG1RakhYMjNWTXBnemF5YXl4TGtaY1VpNEdzYmxsSDlxUU5kN0s20gGWA0FVX3lxTE04c0R4cGdrdmw3TVIwQmxJb1ZsOWFNazJ3UmE5NGJnSk9HRzY1MlZSZkFZbDZDMmFqYjNrNmZaWFE1U3JyMjBBdUV3LVMyOWhsU1RYNGtIcWEtTGRFRHMxekJacUNRWUw2UWpjQXY2ZmNpcTVpbF9qblA2TTN1RjJpcHo4LTFLZDg1dXlrWnlvWGhNeDQ1TndfMFI1eEZuN2hDSFZfUktfSjE3ZVNqcWFsMXFlMFJ1MGx5WjNVZ0FUWUNqeC0tNmhyd0k3RWZrZ3dFZm1OcmdxZlpjUm56Mk01QWdjel9JTTY1ZnJLMDFpSzdGZGY3WklzSGhwcjU1V1YycU43aVNpbWlMVEo2eGVBZno5MWJkVkwzZUpraHptOUlTVHo0eVU5MTJzZXNDS0Q2ZW9oSENsb0NIUmw1NU5yM0hzbjNKU3ptand4cURma1RITTI3QzVIOUR6N055U21PU0dFUlE0TmlicmdaLUJnalg2LTBrZU04RXJBRWsxZGlEZk5HcTFLYWlRLXR0OUhwX2MxWkE?oc=5",
+      "title": "New Attack in the Strait of Hormuz Targeting an Oil Tanker with a Projectile",
+      "summary": "An oil tanker was targeted by a projectile attack in the Strait of Hormuz.",
+      "original_title": "هجوم جديد في مضيق هرمز.. استهداف ناقلة نفط بمقذوف",
+      "original_language": "ar",
+      "source": "سكاي نيوز عربية",
+      "published": "2026-08-30T16:59:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Iran",
+      "region": "Strait of Hormuz",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "An armed projectile attack on a commercial oil tanker in a critical shipping strait.",
+      "related_articles": []
+    },
+    {
+      "id": "bde71c16a9da104c",
+      "incident_id": "inc-6420b29ab6e56cc7",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXYtdl9RTkxyY3gwaXctbzFuYlljS2lsbDM2M0ZYN3c3c0ExUFFMUWQ5a2FITVF2M0FnWnBLbDU4WWdnQm9iTm1CeFNVSzZ2Y1pEQ0lqc3dKUGlHQ0lORk1PNFg0dTFQOHdTQVB4dTVKWUVuNWxQaEZJM2lyTU5hWjl0bjZZLWU5SXc3WUlidHh0UjZqenMtck9zMlFWU0pReERxaFZzaw?oc=5",
+      "title": "Palestinian arrested in Greece for alleged Hamas membership",
+      "summary": "Greek authorities arrested a Palestinian national on allegations of membership in Hamas.",
+      "original_title": "Palestinian arrested in Greece for alleged Hamas membership",
+      "original_language": "en",
+      "source": "DW.com",
+      "published": "2026-08-30T16:58:48+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "ARREST",
+      "country": "Greece",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Greek authorities arrested a suspect linked to Hamas.",
+      "related_articles": []
+    },
+    {
+      "id": "a72b6cd8833ee5d5",
+      "incident_id": "inc-a70f17996e67d75a",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT3hvWHdTQUNJbzJKOFU3SHJrRkYzbU9IakZ3b21Kekl6UTlrSkp0UWVsQU9fLVdsdWhOX0JpcmF0UTBwM2JteG5vbm9VTUdOVk8yN3dycmptZzNNaFJWeHdHaldja0lWSWpnb3NYUzk4OU1QWTZucUhrRmRwQms0UVFjSno4VHJFSlg2cnEtWTFPVDRM?oc=5",
+      "title": "Senior Al-Shabaab Intelligence Chief Killed in Jilib Operation",
+      "summary": "Somali security forces confirmed the killing of a senior Al-Shabaab intelligence chief during an operation in Jilib.",
+      "original_title": "Senior Al-Shabaab Intelligence Chief Killed in Jilib Operation",
+      "original_language": "en",
+      "source": "Somali National News Agency",
+      "published": "2026-08-30T15:00:22+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete CT operation resulting in the targeted death of a senior militant commander.",
+      "related_articles": [
+        {
+          "title": "Somalia Confirms Killing of Senior Al-Shabaab Intelligence Chief in Jilib Operation",
+          "original_title": "Somalia Confirms Killing of Senior Al-Shabaab Intelligence Chief in Jilib Operation",
+          "original_language": "en",
+          "summary": "Somalia Confirms Killing of Senior Al-Shabaab Intelligence Chief in Jilib Operation Somali National News Agency",
+          "published": "2026-08-30T16:30:43+00:00",
+          "source": "Somali National News Agency",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNEg1ZlNoNHJPLTBNQlhCS1pfSW1ZaWtGNTZWQWVpQW5NaHNkVDU1X3lKNGZOVWV0aTloRHhWSFNaY09KZTRNMzRBdk5IM05zQUlNZFlUa2hPRmRMem5QbmJPNERfR3lTZUlOeHM2QW1sVWlBTXdGN1o0eXlpTXhiYUZUUFNUMml0X0YxNzhOVEZyaTBzcG44cm94VHpGT2Y3cmZPTkVpa19RQ2ZNaXVOUw?oc=5"
+        },
+        {
+          "title": "Somali intelligence reports airstrike on Al-Shabaab vehicle",
+          "original_title": "Somali Intelligence Agency Says Airstrike Hits Al-Shabaab Vehicle in Lower Shabelle",
+          "original_language": "en",
+          "summary": "The Somali Intelligence Agency reports an airstrike targeting an Al-Shabaab vehicle in Lower Shabelle.",
+          "published": "2026-09-01T07:00:00+00:00",
+          "source": "Shabelle Media",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTmt3SG5lTUgwNlh5ZE9WS3BzN0lNNGE1djA3UWdGMlZrZ3RIbWdXR0FERnhuclFhaEhJZnE2UDQ4OGRjT0N1dVB6bkk5SS16Y2VfaWJGVGxaX05pQ000M1F2UWhlYU5NeEY5MWxTRDQzdWQ2MEdKOWxyeWU4SkhQR0tQS3cxWHJBNlQ3SnpYWGc0ZlpLdUpLTElzX1R0V01VYUo4UXQ2UVR1UkZmeXRN?oc=5"
+        },
+        {
+          "title": "Somali army kills several senior al-Shabab leaders in joint military operations",
+          "original_title": "Somali army kills several senior al-Shabab leaders in joint military operations",
+          "original_language": "en",
+          "summary": "The Somali army killed several senior Al-Shabaab leaders during joint military operations.",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "Hiiraan Online",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZjhGc1J2YWdkMk9CbzItVTcxLUpPT25iakVEZXlyRGlxLW1lQVFvbUhGb2lZeDJ0c3Z2UGk4b2VmY1kzMDJZejhCb1JRSGlDT1lnQVMtYzVYM1lnOWYxUlBjMGd2eFdPd1U4UWt1RnpORzlTSlpfRlFNRDg1RnYxMVV5dXNUc013YzJTTzFPLUcwbkhRMWg1QkpJem4yWTk0TXQ2YTFSNGNya2pZYm1XRExPbktqcXh3RFE4dVc4anZiazg3ajlocw?oc=5"
+        }
+      ]
     }
   ]
 }
