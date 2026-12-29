@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "1371b816f7c4d5bff3c6fbe73541a622fbbd3ac395f681708ad9558fb730a178",
+  "events_sha256": "646b577e4d6db63001227aa36696f07fef64ed2f8e9970c89ac31f81b1c2339d",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 4040,
-      "bytes": 25434729,
-      "sha256": "6f6b302c06f6b3040c1de815da60791020a402a23571ed3bd82e64eab27cb04a"
+      "events": 4088,
+      "bytes": 25724382,
+      "sha256": "f8b22620fb0afc178e333413e4c6ebb1e052942a5e04c0789e9adbbfae9805a4"
     },
     "2026-11": {
       "events": 4157,
@@ -61,9 +61,9 @@
       "sha256": "6ce08bb2f17330faa10fb1b5327dde503b1961185905f480287dda6204eb4455"
     },
     "2026-08": {
-      "events": 25,
-      "bytes": 193812,
-      "sha256": "575b31b5ab9dda1253d127487e8570eadd731fe3c11c7d79b1a6e21cb370d63a"
+      "events": 9,
+      "bytes": 73671,
+      "sha256": "aafc19c275b56b863397805ae7e3796be11a51a797fabbc3a132bd0b4ca1b1c1"
     }
   },
   "metadata": {
@@ -220,34 +220,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-29T11:19:10.354443+00:00",
-      "last_attempt_at": "2026-12-29T11:19:10.354443+00:00",
-      "published_at": "2026-12-29T11:56:45.451928+00:00",
+      "run_started_at": "2026-12-29T17:19:16.441536+00:00",
+      "last_attempt_at": "2026-12-29T17:19:16.441536+00:00",
+      "published_at": "2026-12-29T18:00:51.794528+00:00",
       "recent": {
-        "candidates": 3368,
-        "reviewed": 3368,
-        "cached": 2556,
-        "new_reviews": 812,
+        "candidates": 3439,
+        "reviewed": 3439,
+        "cached": 2592,
+        "new_reviews": 847,
         "official_auto_accepted": 0,
-        "retained": 149,
-        "rejected": 3219,
+        "retained": 165,
+        "rejected": 3274,
         "pending": 0,
         "status": "complete",
-        "calls": 40,
-        "primary_calls": 21,
-        "overflow_calls": 19,
+        "calls": 41,
+        "primary_calls": 26,
+        "overflow_calls": 15,
         "reasons": [],
-        "window_start": "2026-12-26T11:19:10.354443+00:00",
-        "window_end": "2026-12-29T11:19:10.354443+00:00"
+        "window_start": "2026-12-26T17:19:16.441536+00:00",
+        "window_end": "2026-12-29T17:19:16.441536+00:00"
       },
       "backlog": {
-        "candidates": 696,
-        "reviewed": 696,
-        "cached": 671,
-        "new_reviews": 25,
+        "candidates": 684,
+        "reviewed": 684,
+        "cached": 653,
+        "new_reviews": 31,
         "official_auto_accepted": 0,
-        "retained": 0,
-        "rejected": 696,
+        "retained": 2,
+        "rejected": 682,
         "pending": 0,
         "status": "complete",
         "calls": 2,
@@ -274,8 +274,8 @@
         "google": {
           "retry_waves": 0,
           "successful": 1220,
-          "empty_feeds": 532,
-          "throttled": 15,
+          "empty_feeds": 533,
+          "throttled": 11,
           "deduplicated_urls": 288
         },
         "gdelt": {},
@@ -287,9 +287,9 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7673,
-        "retired": 491,
-        "cancelled_history": 450,
+        "expired": 7658,
+        "retired": 488,
+        "cancelled_history": 446,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -302,15 +302,15 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 22,
-          "used_today": 22
+          "used_this_run": 27,
+          "used_today": 49
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 20,
-          "used_today": 20
+          "used_this_run": 16,
+          "used_today": 36
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 2,
@@ -319,48 +319,49 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 12625,
-        "unlocated": 725,
-        "completed_unlocated": 725,
+        "located": 12652,
+        "unlocated": 730,
+        "completed_unlocated": 730,
         "outcome": "success",
-        "processed_this_run": 45,
-        "review_required": 494
+        "processed_this_run": 49,
+        "review_required": 497
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2026-12-29T09:50:10.313228+00:00",
+          "last_attempt_at": "2026-12-29T15:28:42.975204+00:00",
           "status": "partial",
-          "reviewed": 92,
-          "pending": 441,
-          "candidates": 533,
-          "recent_pending": 111,
-          "backlog_pending": 330,
+          "reviewed": 24,
+          "pending": 498,
+          "candidates": 522,
+          "recent_pending": 205,
+          "backlog_pending": 293,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 50,
-            "searched_queries": 50,
+            "attempted_queries": 46,
+            "searched_queries": 46,
             "failed_queries": 0,
-            "pending_queries": 0,
-            "complete": true,
-            "stop_code": ""
+            "pending_queries": 4,
+            "complete": false,
+            "stop_code": "queue_capacity_reached"
           },
-          "stop_code": "http_503"
+          "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-29T11:58:09.494501+00:00",
+      "finalized_at": "2026-12-29T18:02:14.051583+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 20
+        "gemini-3.5-flash-lite:503": 16,
+        "gemini-3.1-flash-lite:503": 2
       },
       "health": {
         "state": "healthy",
         "reasons": [],
         "events_published_last_24h": 109,
-        "events_published_median_14d": 151.5,
-        "new_reviews": 812,
+        "events_published_median_14d": 142.0,
+        "new_reviews": 847,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -376,39 +377,39 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 29 Dec, 12:56 Paris: Recent high-consequence counter-terrorism and security operations include an ISWAP attack in Darak, Cameroon, leaving eight soldiers dead; a major counter-terrorism sweep in Iraq resulting in the arrest of 135 suspects under operation 'Silent Arrows'; and a significant explosives seizure in Berlin, Germany, where police recovered 132 kilograms of explosives and 43 spherical bombs.",
+      "overview": "As of 29 Dec, 19:00 Paris: Recent high-impact security developments include a deadly Islamist militant ambush resulting in twelve soldier fatalities in the Lake Chad region of Cameroon, an attack in northern Benin killing fifteen soldiers, and a significant counter-terrorism operation in Iraq where security forces detained 135 individuals.",
       "developments": [
         {
-          "event_id": "75df42d86aecb33f",
+          "event_id": "53a06f31c566c281",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "ISWAP strikes Cameroon, kills eight soldiers in Darak",
-          "detail": "ISWAP carried out an attack in Darak, Cameroon, killing eight soldiers less than 24 hours after a strike on Chadian troops.",
+          "headline": "Cameroon says 12 soldiers killed in Islamist militant ambush in Lake Chad region",
+          "detail": "Cameroonian authorities report that 12 soldiers were killed in an ambush carried out by Islamist militants in the Lake Chad region.",
           "location": "Cameroon"
         },
         {
-          "event_id": "d265528ef5867ad1",
+          "event_id": "6ecf4333f1a79433",
           "severity": "CRITICAL",
+          "category": "Attacks",
+          "headline": "15 soldiers killed in jihadist attack in northern Benin",
+          "detail": "A jihadist attack in northern Benin resulted in the deaths of 15 soldiers.",
+          "location": "Northern Benin, Benin"
+        },
+        {
+          "event_id": "c5753ac8cc75d046",
+          "severity": "HIGH",
           "category": "Counter Terrorism Action",
-          "headline": "Arrest of 135 terrorists: Iraqi security reveals 'Silent Arrows' tally",
-          "detail": "Shafaq News reports on the results of the Iraqi security operation 'Silent Arrows' capturing 135 terrorists.",
+          "headline": "Iraq detains 135 people in nationwide counter-terrorism operations against Islamic State",
+          "detail": "Iraqi security forces have detained 135 individuals across the country during counter-terrorism operations targeting Islamic State.",
           "location": "Iraq"
         },
         {
           "event_id": "fe38bd1bd716800e",
-          "severity": "CRITICAL",
+          "severity": "HIGH",
           "category": "Chemicals and Explosives",
           "headline": "Berlin-Wedding explosive cache seizure",
           "detail": "Berlin police seized 43 spherical bombs and approximately 132 kilograms of explosives from the apartment of a 23-year-old man in Berlin-Wedding.",
-          "location": "Germany, Berlin"
-        },
-        {
-          "event_id": "36dec6e176deb074",
-          "severity": "HIGH",
-          "category": "Weapons",
-          "headline": "Large weapons seizure in Dakoro, Niger",
-          "detail": "Security forces in Niger discovered 17 assault weapons and over 7,200 rounds of ammunition in Dakoro.",
-          "location": "Niger, Dakoro"
+          "location": "Berlin, Germany"
         },
         {
           "event_id": "32118262b2051bd1",
@@ -416,23 +417,23 @@
           "category": "Chemicals and Explosives",
           "headline": "Punjab police foil targeted attack plot in Amritsar and arrest five suspects",
           "detail": "Punjab police thwarted a targeted attack plot in Amritsar and arrested five suspects with external links, seizing explosive materials.",
-          "location": "India, Amritsar"
+          "location": "Amritsar, India"
         },
         {
-          "event_id": "6ecf4333f1a79433",
+          "event_id": "36dec6e176deb074",
           "severity": "HIGH",
-          "category": "Attacks",
-          "headline": "15 soldiers killed in jihadist attack in northern Benin",
-          "detail": "15 soldiers were killed in a jihadist attack in northern Benin.",
-          "location": "Benin"
+          "category": "Weapons",
+          "headline": "Large weapons seizure in Dakoro, Niger",
+          "detail": "Security forces in Niger discovered 17 assault weapons and over 7,200 rounds of ammunition in Dakoro.",
+          "location": "Dakoro, Niger"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-29T11:56:39.488160+00:00",
+      "generated_at": "2026-12-29T18:00:38.808789+00:00",
       "candidate_events": 80,
-      "top_hash": "494c9aadfa5def0f0d1134e687ef29bb808d31290cfae3b54cb41cc72cd65d80",
+      "top_hash": "b14f494e205fb91da7ec1b22997cdb3c4c27d0201d1ad5c980abc589f662f89a",
       "top_event_count": 10,
       "reused": false
     },
@@ -711,9 +712,9 @@
     },
     "incremental_collection_stats": {
       "corroboration_hold_same_minute_burst": 89,
-      "corroboration_hold_listed_outlet": 16,
-      "already_reviewed_articles": 2506,
-      "duplicate_input_articles": 8944
+      "corroboration_hold_listed_outlet": 15,
+      "already_reviewed_articles": 2337,
+      "duplicate_input_articles": 8974
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -795,8 +796,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-29T11:56:45.451928+00:00",
-    "number_of_events": 13350,
+    "last_updated": "2026-12-29T18:00:51.794528+00:00",
+    "number_of_events": 13382,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -809,25 +810,25 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 18,
       "ai_for_every_event": true,
-      "cached_events": 13305,
-      "ai_processed_this_run": 45,
-      "ai_pending_at_start": 45,
-      "city": 4889,
-      "region": 4108,
-      "country_capital": 3628,
-      "unlocated": 725,
-      "mapped_total": 12625,
-      "high_confidence": 11468,
-      "medium_confidence": 1259,
-      "low_confidence": 623,
+      "cached_events": 13333,
+      "ai_processed_this_run": 49,
+      "ai_pending_at_start": 49,
+      "city": 4894,
+      "region": 4116,
+      "country_capital": 3642,
+      "unlocated": 730,
+      "mapped_total": 12652,
+      "high_confidence": 11490,
+      "medium_confidence": 1265,
+      "low_confidence": 627,
       "methods": {
-        "ai_region_coordinates": 4105,
-        "ai_city_geonames": 4763,
-        "unresolved_city_no_capital_fallback": 460,
-        "ai_country_capital": 3627,
-        "ai_unlocated": 230,
+        "ai_country_capital": 3641,
+        "ai_region_coordinates": 4113,
+        "unresolved_city_no_capital_fallback": 463,
+        "ai_city_geonames": 4769,
+        "ai_unlocated": 232,
         "source_name_geonames_correction": 26,
-        "ai_city_coordinates": 95,
+        "ai_city_coordinates": 94,
         "reviewed_unsupported_point_withdrawn": 16,
         "ai_unlocated_final": 18,
         "source_verified_region": 3,
