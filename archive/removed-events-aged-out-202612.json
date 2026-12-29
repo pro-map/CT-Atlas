@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-28T17:54:07.104337+00:00",
+  "removed_at": "2026-12-29T05:56:16.981324+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -24159,6 +24159,564 @@
           "published": "2026-08-31T07:00:00+00:00",
           "source": "Hiiraan Online",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZjhGc1J2YWdkMk9CbzItVTcxLUpPT25iakVEZXlyRGlxLW1lQVFvbUhGb2lZeDJ0c3Z2UGk4b2VmY1kzMDJZejhCb1JRSGlDT1lnQVMtYzVYM1lnOWYxUlBjMGd2eFdPd1U4UWt1RnpORzlTSlpfRlFNRDg1RnYxMVV5dXNUc013YzJTTzFPLUcwbkhRMWg1QkpJem4yWTk0TXQ2YTFSNGNya2pZYm1XRExPbktqcXh3RFE4dVc4anZiazg3ajlocw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e37d0f0fdba4cbc5",
+      "incident_id": "inc-0a207727923bcf2c",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRGVlZmhRUnZydHhPSGo5bzhqSER4bE43ZTdSNXFlLXI1WkxRMTdmUXNqbWdjLURDNkNZTUJMTFNtX2QxZGVKLXhEeGVrTjR0aUFrYzR0S25ncDRqYWRDYlcyNEoxNURtZUwxWTVsN3VSd21NYlZlQndNM3lwY0ZrQnRuRE5uZmpKeTZrR292S2paa2YxS0dTNU13a3R2TEpSR2s3OG9vaXQ5WlROZ1VRU2RuWktTWG5zZTU5Sw?oc=5",
+      "title": "Yalutorovsk district resident arrested for justifying terrorism online",
+      "summary": "A resident of the Yalutorovsk district has been arrested on charges of publicly justifying terrorism on the internet.",
+      "original_title": "Житель Ялуторовского округа арестован за оправдание терроризма в интернете",
+      "original_language": "ru",
+      "source": "vsluh.ru",
+      "published": "2026-08-31T05:00:33+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "A resident was arrested for publicly justifying terrorism online.",
+      "related_articles": []
+    },
+    {
+      "id": "7472bd869e678f89",
+      "incident_id": "inc-76196d76ed9e36cc",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVU9EVU9QT19JOHZ2a2VDeGFPQktzTW5RZjAzUnNJWHpVbkVKN3NaaXNkOWtwOTVCQ01POUpTVWtTaUdxeEJtTkF4Z2pqUkljTXktbUNyVlNkbjUybXYwM3FnZVk1RTBUa2luNUVjWEVkam1SUGcyWUJLV1pqMHFLS3JoeFNSVW1s?oc=5",
+      "title": "Troops foil terrorist infiltration attempt into Sokoto and seize weapons",
+      "summary": "Military troops successfully foiled an infiltration attempt by terrorists into Sokoto and seized their weapons.",
+      "original_title": "Troops Foil Terrorists’ Bid To Enter Sokoto, Capture Weapons",
+      "original_language": "en",
+      "source": "LEADERSHIP Newspapers",
+      "published": "2026-08-31T04:53:10+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete military counter-terrorism operation foiling an insurgent infiltration and seizing weapons.",
+      "related_articles": []
+    },
+    {
+      "id": "def4fd818eba1a86",
+      "incident_id": "inc-e88067293c043559",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd01UVE9WLXUyM3c3UGlQOUxFUlMzRWlKeWJXU29Zc0N5VFdnMXgzVkR3SUtJd2dsTkdZa3JPTU9fM2JuX3pkM3k1NDZYQ09TQ2I4eE1CRkhqWW5HTUZQanhrVXJDdkVBaVlRNTZUcmx3Yjl6TWxsTXdRbjVDOGlVRlFjMmJ4NS1acjFldHU5NDBJRW1zUUFkazhRd2lxQQ?oc=5",
+      "title": "Two terrorists killed in intelligence-based operation in Washuk, Balochistan",
+      "summary": "State media reports that two terrorists were killed during an Intelligence-Based Operation (IBO) in Washuk, Balochistan.",
+      "original_title": "Two terrorists killed in Balochistan's Washuk IBO: state media",
+      "original_language": "ur",
+      "source": "tribune.com.pk",
+      "published": "2026-08-31T04:45:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete security forces intelligence-based counter-terrorism operation resulting in the killing of two militants.",
+      "related_articles": [
+        {
+          "title": "Two Terrorists Killed in Balochistan Intelligence-Based Operation",
+          "original_title": "Two terrorists killed in Balochistan's Washuk IBO: state media",
+          "original_language": "ur",
+          "summary": "State media reports that two terrorists were killed during an intelligence-based operation (IBO) in Balochistan's Washuk district.",
+          "published": "2026-08-31T05:59:01+00:00",
+          "source": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMXZXRnVrMGVHSFliS2FTZWNMellwNHpoRUZFV054QjFHQUFiamZPYnl1TzloR2FNWlhhSGw3dUxqT3h5Q281Mll1eTB0b3cyMHI2dHhYLUxyd1FOUHQ1a0FKTVFUSzhpNmwzb2tlYlVqd2JnalJEbElCSE85aS1uMHhucDJXWXJGbHVGNFh0TjludW5NcmpfMnowZDZiVnEyblB4dnNR?oc=5"
+        },
+        {
+          "title": "Two terrorists killed during intelligence-based operation in Washuk, Balochistan",
+          "original_title": "Two terrorists killed during Washuk IBO in Balochistan : security sources",
+          "original_language": "en",
+          "summary": "Security forces killed two terrorists during an intelligence-based operation (IBO) in the Washuk district of Balochistan.",
+          "published": "2026-08-31T04:45:00+00:00",
+          "source": "geo.tv",
+          "url": "https://www.geo.tv/latest/679914-two-terrorists-killed-during-washuk-ibo-in-balochistan-security-sources"
+        },
+        {
+          "title": "Two terrorists killed in Washuk IBO according to state media",
+          "original_title": "Two terrorists killed in Balochistan Washuk IBO : state media",
+          "original_language": "en",
+          "summary": "State media reports that two terrorists were killed during an intelligence-based operation in Washuk, Balochistan.",
+          "published": "2026-08-31T07:30:00+00:00",
+          "source": "tribune.com.pk",
+          "url": "https://tribune.com.pk/story/2626678/two-terrorists-killed-in-balochistans-washuk-ibo-state-media"
+        }
+      ]
+    },
+    {
+      "id": "8fadb2dbd2d9e76b",
+      "incident_id": "inc-22a14522cadd292a",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGJwSzJCTmRQZ3Y5ME1FeDBrdm9hS295NHBxUVRPLVBJMDRhRnV3OGtuTXFuV09hZ1I3UlpMa2U2MExrczIzZXlHWHRtRkJyaFBzRUxUZklEMXJHblRDenl2OS1NRGhxdVk2YVpKTWdac3BVSDRCa040a05aMy1TUlJQek1MSzdNMXQ2VFlJbmlwRkpO?oc=5",
+      "title": "Ann Widdecombe suspect re-arrested under terrorism act",
+      "summary": "A suspect previously investigated in connection with Ann Widdecombe has been re-arrested under the Terrorism Act.",
+      "original_title": "Ann Widdecombe suspect re-arrested under terrorism act",
+      "original_language": "en",
+      "source": "Sky News",
+      "published": "2026-08-31T03:29:22+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "United Kingdom",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Operational arrest under terrorism legislation.",
+      "related_articles": []
+    },
+    {
+      "id": "4dbf57c17a68ee3e",
+      "incident_id": "inc-a120520d96d69c5f",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQVnZiZlByS2NsMmVxbG81TVNnVmcwN1NDUUZJUDhNWjhuV2YzbWRJTW1aVVVsWGZiVVNxWWJXeGJoUUdJbm80d3hJc0cwaTQzVkhXSHhCT09GZEVoT09wXzZ0b2FTS012OEdrQkFCeGVMa3ZXU2NvTDVUQ0p2N3NKR1E1LWVNYm9HQVhwVzJvbDBDVEhVc21CSUl1SmV1dzByVGNqTkFHSENuN3ZuWDZSRzBCMXVhSUFsYmhKT0prN0hMNnB3OEZBSlVvRHRoNlJneHRoVjB2WkJmR2ZRLXZ3cEJsRVNRQWV4VTYxZk5ydzJvR0JSc2gwX3hfMklsdlBYTEh1ZXYzMml3T2tlWWw0TUgxNlFVeUk5TDVxbnpFVE03RDR4b2pweVBBLWs5NWY5X0JVNFUxRmxwN3VIcnl0TGJHSWVpeHNqT0YwSnZ0RTlEQ2RTRDkyNkJXb0tiQnpjS1BsR2tOdnRvME1paGZ5T19NQUVVMk1RZHFWbkZtcHI3c3BMdmFKSXVrb1VmeVZEbm45Wm1MMWo2RER2Q3pLdUhn?oc=5",
+      "title": "Authorities identify extremist terrorist behind Damascus bombing",
+      "summary": "Authorities have identified an extremist responsible for a recent bombing incident in Damascus.",
+      "original_title": "إرهابي تفكيري وراء تفجير دمشق",
+      "original_language": "ar",
+      "source": "كل العرب",
+      "published": "2026-08-31T02:46:29+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Syria",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Authorities identified a suspect behind a bombing incident.",
+      "related_articles": []
+    },
+    {
+      "id": "19013723a66de03d",
+      "incident_id": "inc-99cd3d3b6327c578",
+      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQeVVRWHUtckNxVmZBOGY0TEZrYTlEbmNYNnk3RXlGNjBkM19RQkRkX2FrbHFiYndYTVNFcktwZ2EwaG1ZYmd2QlRud181Q2RNc3QzbGg2eFU2QUp5ZmFuNk5XTm5uMnZGTVdTY3RTS25KUXVUOTFuNmlTeUt6aUFBMlhiOG15ZFVQWDJEejh4UmRDeDBVR2trTFRHNmF3TXJTblUwY3ljUmFFdms5V3c3Z3IteWRpam9sXzNYbEFSQTB1SE9lclFkRGRVWTYzMHkxaFZ6azRTRVFUNTI0OUFjcjhWdzBCd1UzQ05qR0gtWmp0dy1uN19tN3dmel83LUZDLVFVVmlFMnZBSDVTc0xSYW85Rm52TFhOSkZUdWJjRnhzTE5TTUZvaDBxWjVFc0ZkQ00wRnMzU3pQUUxZQTF3Vm1kZzB1SGYxdDZBamc4TTBoMXF6a01GYnN5dFpMQ0RtUXFFbUpNRVRxUXkxZUtScTVrQjZjeEpTTGxsWVZoQmVXV0FDWDdYbEE5bTFOYzNoeFppVmdkLTVnX0ZhS3ZIRmtOZ1FNQ2PSAUpBVV95cUxQcEFuVUNzVGtKOTZtYm85RTdTTmVZUWpQdmZLc3daako5OTFnSmt1aEFsX0ZQTFNhMWl2bmxUU19LWHB1WUhaYXItdw?oc=5",
+      "title": "Italy announces the thwarting of a terrorist plot",
+      "summary": "Italian authorities announced the successful disruption and thwarting of a terrorist plot.",
+      "original_title": "ايطاليا تعلن احباط مخطط ارهابي",
+      "original_language": "ar",
+      "source": "كل العرب",
+      "published": "2026-08-31T00:03:05+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "Italy",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Italian authorities announced the disruption of a terrorist plot.",
+      "related_articles": []
+    },
+    {
+      "id": "1014424eda126868",
+      "incident_id": "inc-831002baee617381",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPb19wUUVmNGhiQTViR0RZZThXQWJ4Sm1wc2dhbFU5TlEycHVUZHBwSEpYanRCVUlxV245NnFxUG44SHlUcnVQNHZTdzM1MlRSNFBPTXZVS3ducTFIVHJYdW9rN3Q1Qk1fX0VGYXdMUzU1R3JmZ2Y3TWZoTW0wT2N1RjgtNGNpVGFZRHBhSGZOMG9SZkx6VHhHQk16d29xYTl0OUhCT00wbHJobE8zVWIwZzVoSzhzckZ0RWpvdWRQV0dkSEhyYnlmTF9LSzJ5NHVLUHFrQlZBTHNGdmcyR2NzWEpEaEc0cEx5LW1FUXJHLUVzSlV4ZHNUMlF3ZTJLb0JDS2d4ZEMxTWFPRDVzRG9uZ2JFX09mOW5xNEN2dW83Z0NyZC1sSlA5MnJsZUlfelVHNkVfRGdkX0pKTUhySnM2UkFzdWVoYWJK0gHOAkFVX3lxTE1ZX3hiNGN0Vzd2b1dfNS1JMkRQZ1VRbnBzVThXampHd3NuUUtxbERNMUNSLTJhMzFpQXhMbkVVVjQzcVdSeXp3NGFZYlJqZVFieWdjcFdyb28tUFhaRVhOVUNURm11MDhBSkJKMVRwM2ZJVVZOWkVEWmFvd3d0VXZ3a0VsYllvbmtiSFlIRUJwa3U3U282OTdwRnpTWElubFpINWRkMlV1VzF0UEZES0R2T3FNdTMzbjFGZzFoSmNaSUtBUS03Wnc0ckNPamc5WThKM2RSMVNla0tyUGpHOWR2TjZDYkdDbExwZVFoaFA5eFg2c3hMeHNOMTN6WGJPMy16UDM1R2N5T1lxcVlDdWdLWTA0QlBQdG8wM1Ruc205SU5qY1BpbnFOem1tdk8ySnNxRmZ3aHpSM0lQQ0RwMWhoZzQ3N200TkhnV2xYQnc?oc=5",
+      "title": "Germany: 7 injured in multi-modal attack involving shooting, stabbing, and vehicular ramming",
+      "summary": "Seven people were injured in multiple attacks involving shooting, stabbing, and vehicular ramming in Germany.",
+      "original_title": "ألمانيا.. 7 مصابين في إطلاق نار وطعن ودهس",
+      "original_language": "ar",
+      "source": "سكاي نيوز عربية",
+      "published": "2026-08-31T00:02:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Germany",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete violent multi-modal attack incident in Germany.",
+      "related_articles": [
+        {
+          "title": "جابر رجبي: إيران مستعدة لحرب شيعية شيعية وحزب الله يخطط لأكبر من 7 أكتوبر",
+          "original_title": "جابر رجبي: إيران مستعدة لحرب شيعية شيعية وحزب الله يخطط لأكبر من 7 أكتوبر",
+          "original_language": "ar",
+          "summary": "جابر رجبي: إيران مستعدة لحرب شيعية شيعية وحزب الله يخطط لأكبر من 7 أكتوبر سكاي نيوز عربية",
+          "published": "2026-09-01T01:48:31+00:00",
+          "source": "سكاي نيوز عربية",
+          "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPdlBiaWc1T2ZFdEhxTlVlVGRoaDE5TVZYWEg1TDBxaWRnWHdJczAyT0xuLXVRTmFXX2I3ekJUTTFSNzM3cG15TnVQWk0xZmtsSEV6cXVaZDNhS0lVUmc2d2FaRzBOVXRUdHhoYVhGb3BCcm1xRWlNdUZLV21fOHlLdmNpRG50V3BuaXRUTFJfeXhRQklGajc0MFA0cG1xY1pwRFp1Q2xDRVJQUkRvR0RTVVhTMl9CVzJIU3VJeEJYZVNlX0ktcmZLZUcwQTBURGFZMmJWdEl0VEU3Q1VZWVdUb0I5aGppSGxiQ3RuNXhqUDFmTmlJQXhwWWYyU1ZsamYzWlIyZTdpYUpJTFpKQ05kVXZFdFVpWTJqVERrdWVSM2RHQjJmMFJJRERkSkU3M2VYR2x4cUhmVmplMXdaaWtfQ25xZUhlUHNmdmNUR2QwZ0Q4YXQzM0JsZ28wb2VLYUxRLTkzUUxnR0YzcVIwUmV4ZWluMTRSWWJFelZ1bQ?oc=5"
+        },
+        {
+          "title": "ضربات صاروخية روسية تقتل 7 في كييف",
+          "original_title": "ضربات صاروخية روسية تقتل 7 في كييف",
+          "original_language": "ar",
+          "summary": "ضربات صاروخية روسية تقتل 7 في كييف الشرق الأوسط",
+          "published": "2026-09-02T21:02:36+00:00",
+          "source": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNemxJNWxuMl9XazVmeXZQbjNlZ0NvcVZhR25zSXh3cGZTNktCdnFMcjd0YWQzVHpPc2hzMXZOVFl5WktRbTVKb3dJTjJnSlZsYXlyb0hCZDNIQWp6Q3VDVHROTkFGelNMSWR0cndHMjN5TnZwRHl1emlTSGpocVlxWEdfWmpRM1REdlVnWndVUlFIdXJ3eHVXcWVCRGVSczRhWVE1eUkzQjJ0bXIybHd5aEk0MzN4OWhDN0RORnBsaDdtU3FZOVpsWFdnUV9sbEVrTVpfajJnZ1ozaGdaRjVUVzZrbzAtb2JiMXVHUi1wMWZWSjJLUThYZzlmcmlYV05iOC1KbElVSkdweThYRWZFbFhySVZfQnI1UXFSdWJocTk4ZnIwTEJlUWNxclVENDNKRHUtR09TSlQwRkstQWduSGM1b0RiczU2RmZhLUFsVnhVMEhNREF6OVlZdzFlazBmV1pFdjN3eWZzZzN0Q19KZC1BMDZSSGdFcHNjcWM1cUhMSUMz?oc=5"
+        },
+        {
+          "title": "الحرس الثوري الإيراني يعتقل 7 عناصر تابعين لجماعات كردية",
+          "original_title": "الحرس الثوري الإيراني يعتقل 7 عناصر تابعين لجماعات كردية",
+          "original_language": "ar",
+          "summary": "الحرس الثوري الإيراني يعتقل 7 عناصر تابعين لجماعات كردية Masrawy",
+          "published": "2026-09-03T15:20:28+00:00",
+          "source": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxOcjkxYmNQRGJjb1l2RDJIRldTeGJ1LU8zSmFWbDhqUjJDSUQtRmwwRVQ4bW4yQXdVNVJnUlRDTGpzQ0plZmNsUi1MVU5Gb1hXVzZCV2w3WE53TTY2WEE0QS1qcElHODFkRE9aQnBjZjd5cVljYVJORHJmbVBNNFZuNklkdnB4d0F3TUg1Rml0Z0tuWlZ1NTRjWUd0R1JCci1RbGg4SS1vbmRsZjJWQWQwcXZQZ2tDSjU4MXFlX1RYM2tGUl9PRGtNRG85dzZWdHYzTGxPQmYtM2ZJYzIyWnlZMXc1dWptZkhOa3dNUlhBcUZRLWZXZnlWX0ZtTy1jNTE1anZJdTh4OHJTcWpGdkxRYk9MZVRkWkhuNTJrLTVxMTl6S0FkejNiT0lWbEU4UHZPbUxPR08wNkljUG1zMElXbWJjZklhcU5WeVAtWk9IMXNNZHZUZXVLMVVpYmkwZUdVVFVYdVpmTWhULTVLRW1CUGQ0Y1NqSHFhWE9tUmt2MzFYS0FXQjBTOXJ1eTdOckZKSktobVMxUHFGQ3JseEJ4Wkl6STRaX0RaWi1jRlljOGhUVDZfSlI2X204ZW9ZWXdjRklXWW9TMzJGdWdxODhESkZqRDVzRDQzMnpUZTdOaTRzTF9RdzI0LVlGdmlnTk01cTJKQ0dvTXpzNHN1dDZ1MjZwUdIBiARBVV95cUxQMV9xNUk0V1Z4SjJub2NISjhXcVN4T2pNMWJDMnZWN3hQOE1BRWE2d3hZbFJrN0FtS1lLV3ZNeWFINjNFUGhYV2Q3S1ZDdG1WTGtSM1BrMlQ0QWwxQ1o1ckhvWHNSczJrRWpucW1TR3RFaFh2YktHbjU3T3EzanROTkN0NDVXa2ZJUVFNNDhOSTNCa08yalFSR3BCeUMwUXVDX3F3aDdjRm52R3h6Uk01T3lnN0N6aHM5Zlg2dl9UUzhHZHpMT1M5VEl2TFBNQUJscTBQLTRvZktWUk01V0ZScHNhNFV5dlZkYkxFelhqV1k5OUdxYXoxRW1yZEpndGVpUVozdzN1ZW5KRVBaeGVna2xBYmIxbWJ2RTBtQTY0SjI2cDV3eUw1TnkyYnlVcnhFN3hqeEZSNURCZE5LWVNyRGQ4NUk5OVppcHgyWURGZ2kyUVRpLU9GNjMxOWN4bjdsOFlkYmF6bklQSmk0bFk4M0FzaG9zUW1fZFR4UTE0czlCSXBCdkZsVmFySE44MWlWeV9rNWlBdzJTampLOVpVREhoWHJncnNPdGdOX09ELTdzU3BhV0w2OVdUSkdSSTcxQ08zNTFadVY2LVhrT2ZsWEtoVkFUQVJsTjFRZmdpbTBrQmZkM25RZC1aTWFkd3JfdlFBNXVpNnVTcGY0NlpwejlOU0Rscnc1?oc=5"
+        },
+        {
+          "title": "כך נמנע נתניהו מקריאת תחקירי 7 באוקטובר",
+          "original_title": "כך נמנע נתניהו מקריאת תחקירי 7 באוקטובר",
+          "original_language": "he",
+          "summary": "כך נמנע נתניהו מקריאת תחקירי 7 באוקטובר ynet",
+          "published": "2026-09-03T21:00:00+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wNnpGUjVVU1ItcTB3WXE2MzRnMmcwdjV4bVpPWjBWaHJaTVc0WmhWaV9tR1VOb0o3ZDEtdVB1OHNQQ21Md29PUk5YVlFzVXV4b0RTeFpjQ0M?oc=5"
+        },
+        {
+          "title": "فرنسا تسجل 7 آلاف وفاة إضافية جراء موجات الحر",
+          "original_title": "فرنسا تسجل 7 آلاف وفاة إضافية جراء موجات الحر",
+          "original_language": "ar",
+          "summary": "فرنسا تسجل 7 آلاف وفاة إضافية جراء موجات الحر سانا",
+          "published": "2026-09-04T08:13:43+00:00",
+          "source": "سانا",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MQy1OeXZ2b2hKUkhwNkdCa2dPUXc1NXJ2RmE0dWRFcHFtY3hHRER0UVRxOW0yalh6Zlp5bk1lUjQ3WWwya3htOGM5emFZcnM?oc=5"
+        },
+        {
+          "title": "فرنسا تسجل 7 آلاف وفاة إضافية بسبب الحر",
+          "original_title": "فرنسا تسجل 7 آلاف وفاة إضافية بسبب الحر",
+          "original_language": "ar",
+          "summary": "فرنسا تسجل 7 آلاف وفاة إضافية بسبب الحر شفق نيوز",
+          "published": "2026-09-04T09:53:32+00:00",
+          "source": "شفق نيوز",
+          "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPUE1SSFdMSDdzUXF4b1VLTU1oT0lRVkMzV1RzdllKSWxLdy1TN0MtTEZ1VThLSktKZ2FTZjlkalo0dHpzWFRlMUE3TEVwa3d1NGdqS2tZcEdLMzlaTllLa2FnQzVYT3dKeGM3ckt6R3F2UEZvSEJzR2xYNGhUOU5rZHFZd2dLd1FoQm5KMkZtNTRfRE01NUc2ZVduQ0RSekhDZ0xFcm9ZQkZYUGxJMEQ3WHM4SVdkdzVUd2RHVml4cnJIOC1VMGRJaUdsSWVtRjVQXzNNOXpfWDJ5Vmg5cEpUV01aSkttWDRRNmFMQ3FFNW1xcFlwSGJCbHpiR052S2JmcUdPWTVFdzNJeXVQZS1vLWpOSmhQeFNtSVdIODY1ZENfR3RWX0tpbUc4VS1BUFBoLXVzNGlaUGJXZzlDRDJyaVpTRGpwNmxiUzhvYnZNTXdTS3NpX2pkX2k0UWNuZHZfNk9FM0ZQSTBvRnUwZDNXVHBQRXZyX1Y4MlZPT05KN1VMTkR1b0lBbmE0V0xIQ1dzZDJPOVE0NWRBTlBwQkxr?oc=5"
+        },
+        {
+          "title": "لبنان.. هجمات إسرائيلية تطال 7 بلدات في قضائي صور والنبطية",
+          "original_title": "لبنان.. هجمات إسرائيلية تطال 7 بلدات في قضائي صور والنبطية",
+          "original_language": "ar",
+          "summary": "لبنان.. هجمات إسرائيلية تطال 7 بلدات في قضائي صور والنبطية Anadolu Ajansı",
+          "published": "2026-09-04T13:49:12+00:00",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQUEhaVk9XMy1LdDlQOW9ac2M4Y0JFYWV0TDZTRjdxZGd6SGR4MkFtc2ZwcXFsMjNYVlVjOWhmTGJiVkNKV0poVEltVmpFM1RqU01xMzhiRmg5MEhPRWtSeU9yVVlNaTI3NHFVTGlJakR1NXFWNE45OFpZVmc1RHZ4c0UxMk1nb2RtQUFuNktrNVdRMHhCODJqdFY4OFZITlBRZElMN2FqLXhGaVBHQS05X05SNzJ1Tk1adnFUZUtXRmNCLTJTNHllWk81OUlLUHRMcF9HZ3QyZUdmQjJuOWowUTlYcXZwNEJqQ2hzVUFreEt4RV83VF9tM0hWeGJBeE9jNFZrSDJFaEVlU3oyM2Zud3JtM2RtY2hXZWQyN2VKMVdGalkwWDNLT19UdHFJcGd1bk1xV1ZaTjA1REdPLVJXNXVCV2oxZWViamRuSmxibS05NmgtV1UyRUhWVXREY09UU3g4WWdObklQU3I4OExkRElhRzVOLW0yNGxkOERpaVhSVGNjaUNseEpWcUJIMTlFdlB5TXo5UGVyTE5UTHI3TVp4Q1B3STRQaFBCLVFPRGQzSS1rc2FZMTQyNC02VldPQVpUQ3JsNTVFTjhUYUlkZWVUcGFNbGNpU2Y0bFJVZmpPbjg0c1JJeG1MWTYzSm52c1NmWEdlc1JxbVl0THB6WHJvNW1xQXJRa1F5ZEFQY09lRUlIQTU4VFJvdnU0czBGUHlRRWJGYXo?oc=5"
+        },
+        {
+          "title": "اليوم.. 7 ملايين برميل نفط تمر عبر هرمز بحماية أميركية",
+          "original_title": "اليوم.. 7 ملايين برميل نفط تمر عبر هرمز بحماية أميركية",
+          "original_language": "ar",
+          "summary": "اليوم.. 7 ملايين برميل نفط تمر عبر هرمز بحماية أميركية شفق نيوز",
+          "published": "2026-09-05T05:26:48+00:00",
+          "source": "شفق نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNQnNfQnJuSWhkZ21meTU1cFhrTHBudk5BbXlJbXE5OG9LRGJ3ZmRHLWdZOTFYNlVrUnpWTnlvcGNPY1ZRc0pMczh4YW9QblhUSUZwWXl6dlc2VXJTTVdxMW9CQno5dTV5ZlFYX0ZXUHRHU1BTaUhzMWc4bi1ncUViR3RVV2VPdkpYdVAwams4QlR0S2lqbGl3Y25DSDB4RHcxUFVxUHhFYjRWWFVoel9xRVFySllUWUp4OWFlOEp3Rkl0UUVKWFcxOVF0emhWSzZJUy1nbGR5SS1JT0MxNXByRTY1OHBTaE9LT3drRnlEYkJ0Mko1WEo5QnhMckRJM2tjbjJHSlBwdkthR29ZNzI1TWptczVmY3RTZU95WVBMYjVoenhqTFJPQm03N0JKMEczWmNfaHRfSDlVWXlZVGFCTmQ2clJDV1cxb3AyRHFzV0RtQUhXMmkxRlNBWE5VdHJ0TXZmTUxKNXhMUkRycWJ6eWx4ZTF5d3VqX3A0Q3Z4cUQ0R3gxWmZUUTNCaG5YUVlNbVBKRVh1VVNxN0hYS1MyRlJZUmtKOXB1V0FoWm5xYTRYbHg4amhfOTNVMTgwNU5TMzM4LTBNZEk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b6b85f61aa80eed8",
+      "incident_id": "inc-1ea2e624c621ee0b",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZWhXOW5rM2hCS3o1Mll1ZUpoOVhQQ3JiaWh4bDJNS0JwTjJSOUFyNnBDbDIyZGpBdDRzZl90VkwzQ0l0S3FIbTJoemJHLTUwMGtMeGlTMDJ4MU1aX0hQc3Q2VWNOZGlxZzJZNXgzVkJCVFFOTk0wLUpQWnBLRnk5Tml4RWdvblA2QWNhc0daMEtFckl5YXVwb1pfMlFTX0k5TEg4RjRyUG5WeV85aHl1eFBjbkEzSVN1OGEtUUJnQmhtN3ZmdnNQVjNJMHVIUW1iWFprZ3R4Z0h0VUZMSzNsSFhB0gHnAUFVX3lxTE9BSGZDS201WUh5dFJfa0hYeTlVcHN4WVZTZkJ1NVo0dXBxZmEwM3p2LS10NjFyYmwyMVFVMGNodHhyX1VIbGJ0T2lrNFJSXzdGT1k2d1VFWm8wdjBnd3FUYWcxX0p0djlWbGQwTUdRTEJ4cmxrWUE4Q3VGc2lTQzFweENaVENaeFI3Ri10dG03Z19MMjJ3bUpVQUI4Z2dubzdRX3lHX19Rb2VYOWZzeHlSMHk2OXJ2a3c4Y2p4czRubC1RZlFEb3A0cF9SdG11UjhVc2ZaMHEyTXR4a3FySjVOV3QxRl9SZw?oc=5",
+      "title": "Rave shooting in Switzerland leaves Italian national dead; terrorism investigated",
+      "summary": "A shooting at a rave in Switzerland resulted in the death of a 22-year-old Italian woman, with authorities investigating a potential terrorism motive.",
+      "original_title": "Sparatoria al rave in Svizzera, uccisa italiana di 22 anni: c’è anche la pista terrorismo",
+      "original_language": "it",
+      "source": "la Repubblica",
+      "published": "2026-08-30T23:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Switzerland",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Follow-up reporting on the fatal rave shooting in Switzerland with terrorism angle.",
+      "related_articles": [
+        {
+          "title": "Eyewitness accounts of fatal rave shooting in Switzerland",
+          "original_title": "Sparatoria al rave: “Le raffiche e la ragazza a terra, abbiamo provato a rianimarla ma era tardi”",
+          "original_language": "it",
+          "summary": "Witnesses describe the fatal shooting at a rave in Switzerland where a young woman was killed.",
+          "published": "2026-08-30T23:00:00+00:00",
+          "source": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVGR5eTRBSjFhTTlJalRYcTVoQVNxb2hHTkVOWkVBdV9ZazZQRXJqOUJ6SnhVbHA0MDZmVE9WWVJrOGpoUlJ0ZW1lTnl4MnktMVE3OHZIVmlnZ2ZfQ1Y1Qzk4Zk1vRWJDMGlKVzVMVXZpLTN6cGxTNmM0SzhUMTNDZFVJS2Q5TEowVUljYVRtMUxzcldXcjhRRzNFNGJwbHJTTXZWQ1BXSWNkY0VCVVFBb0tuMnRqemJXYlhqeXB1QUVHOTN0b3duNlc2dXVjRzBMbGhpaTVKa3Z5LUJvR2VGdTlkaW43TVJCRmwzd0pOSWE4Z9IB9wFBVV95cUxQN0tMQ2Nyb3g2WkxQUmxvdHFjaksxZ2U1alpEeXZOanROc29tZUJVSHlzLXZ5U1kwXzVBQkxTcy1mSUwwTGNja0RBYlNHYjZjeGJ3NzhhSWxaV25nOHFOaWEwQ0Z0TWJXZWl3cklWNF9zMy1TTS1vU0ZlTjJIUDFBbE1JeGZ2bFJiMmN0R2tfSGdFZWNCeFI0SnVVZlV5SVFXcTQ5TDkxNjdxdmRicmFNYUtQZWVDNE1FcWczUFZGSFhCSXJxRC0tb291SERBdzU2ckthV1Q5c0p4TExsS0Z6VTNya1Y0NV82MUtxNldTRHBmakJ0RUxj?oc=5"
+        },
+        {
+          "title": "Manhunt underway following fatal shooting at techno party in Aarau with terrorism considered possible",
+          "original_title": "„Auch Terrorismus denkbar“: Fahndung nach tödlichen Schüssen auf Technoparty in Aarau",
+          "original_language": "de",
+          "summary": "Police are conducting a manhunt following fatal shootings at a techno party in Aarau, Switzerland, noting that terrorism cannot be ruled out.",
+          "published": "2026-08-31T09:00:05+00:00",
+          "source": "FAZ",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdG90YlFYRzExMWQ5ZmNuUmZQUkJzLTNFX2xrYXpIQklXclhfdzdxcUhERVZVSDR1bHZHckZEVGxmamxxQU90RlJLcUtBYnhhQ1JySFY0eUl5UDhwVk4xUGNpcWZPaUdPcWZ6Nk1YMEZqamdXMEpFRGZOWDktdzdfUjBrM1lSMm9GSnJleVFncmdqN0k3bWZwX1RJeVdqb1BITEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "55e80ea54e03ae4a",
+      "incident_id": "inc-8e6a9b339a43d5e2",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVXN6MnVESFhHNHV3LUxoYXo5VVNLWDRUdldBSXpqeV9qOG5ZdFNSRTZFTEVvMlRSZXNLeUR6V0I5Zkcyb2lWWXFkQWJLMVZ3bFl1a1EwMzZYcHpNOTV0SXdXWW9XNnZ4MkpxNTVzN1diQU5oM0JFNTFVTGI2VHo2OFE2YVAza2ZyOGVHOFM5Y2Zab2dUNEJMQ28zQXRmcjF4QVRxSGdiSjd6aUF1X0U3NTBBb0d0MTZRU0dQLU9Td1hQU1pjUHFPZ0hPVDFJd1RzalZxbDlwRE1lVDRUVkE?oc=5",
+      "title": "Terrorist attack in Liège: Assailant was out on prison furlough",
+      "summary": "Reports indicate that the perpetrator of a terrorist attack in Liège was out of prison on temporary leave at the time of the incident.",
+      "original_title": "Attaque terroriste à Liège: l'assaillant sortait de prison pour un congé pénitentiaire (2/2)",
+      "original_language": "fr",
+      "source": "Orange Actualités",
+      "published": "2026-08-30T22:34:44+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Belgium",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Investigative follow-up regarding the background and judicial status of the perpetrator of a terrorist attack in Liège.",
+      "related_articles": []
+    },
+    {
+      "id": "58f0e68f8e5b3568",
+      "incident_id": "inc-61f809891526f2a8",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRkNnY0N4bkZkZmRRR3RKaDlVOTUzMGxNWVhHdU02NV95Q1Y5ejNBNTI2bi1wWFBpVzVtX2xBZ0ZRbUNzdnBZUHpFcGRVNmNVR2RrMjRwZU9RRWFwVVVzS1hwNDJsMFBHenNHOVJ1Z09KemtybVJSWS1CX0lDeE9URGF2YlZlXzhwbkc0ZTU0NUY5dHhGd1F4MFpYTklGaUw1RTFGTUhQZXd2b1R4Wnc?oc=5",
+      "title": "Israeli intelligence warns Iran and Hamas are stepping up West Bank attack plots",
+      "summary": "Israeli intelligence warns that Iran and Hamas are actively escalating and directing attack plots targeting the West Bank.",
+      "original_title": "Iran And Hamas Step Up West Bank Attack Plots, Israel Warns",
+      "original_language": "en",
+      "source": "i24NEWS",
+      "published": "2026-08-30T22:01:58+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "ATTACK",
+      "country": "Palestinian Territory",
+      "region": "West Bank",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Intelligence warning regarding active terrorist attack plots by Hamas and Iran targeting the West Bank.",
+      "related_articles": []
+    },
+    {
+      "id": "ad9aebd862da12d2",
+      "incident_id": "inc-4cf84b92155ace03",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QUHpINWdYTXlkU21ocU1VQS1LTkJpbGlDZlFmMEY1cU1IS2h4a2F5emFMUGwtR3hFZ1p3SWRqQ0Jmd3A2d1ZTWmROTUluRVh0aC0wUWdwMkFLZllPZ3EwQWRoMnAyMWsxRjBMX1hTTkhMcEo0SnY0Q0h30gF6QVVfeXFMTlNaVncxXzFXQUZQTVFXekpKNHBreV8wQzNISldHSEIwMlJHa2ZjcDhIbVRxRE43WWNCT1lZNE1IVTVVZjBXZ0NpX2U1NTZ3UjFsNW4zdnA5U1dxRGY5clBTSUdIcWRDa0dOM1RXcFYya1QtaU5zVWtTTkE?oc=5",
+      "title": "Police detect 10 radical Islamists in Ceuta who had already been expelled",
+      "summary": "Spanish police in Ceuta identified 10 radical Islamists who had previously been expelled from the country.",
+      "original_title": "La Policía detecta en Ceuta a 10 islamistas radicales que ya habían sido expulsados",
+      "original_language": "es",
+      "source": "El Mundo",
+      "published": "2026-08-30T20:44:50+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Spain",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Spanish police identified and intercepted radical Islamists who returned after expulsion.",
+      "related_articles": []
+    },
+    {
+      "id": "2a036e20de8bfd2a",
+      "incident_id": "inc-6c08f5561fce79e6",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uOTNndVJ3SmE0LWJWWllNYk8yenNHc0ZCcDFUVTNMWlVZeExRcjZRNE9NR3Z0Z1JfMVk0WlNyMjh5Um9rd0d5SmR4TQ?oc=5",
+      "title": "Major seizure at the Tunnels Crossing: 1.4 million NIS concealed in a vehicle suspected as terror funds",
+      "summary": "Israeli authorities seized 1.4 million NIS hidden in a vehicle at the Tunnels Crossing, suspected of being designated for terrorist financing.",
+      "original_title": "תפיסת ענק במעבר המנהרות: 1.4 מיליון ש\"ח המוסלקים ברכב נתפסו כחשוד לכספי טרור",
+      "original_language": "he",
+      "source": "jdn.co.il",
+      "published": "2026-08-30T20:39:23+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "FINANCING",
+      "country": "Israel",
+      "region": "Tunnels Crossing",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete operational seizure of large cash sums suspected to be terrorist financing.",
+      "related_articles": []
+    },
+    {
+      "id": "05f95d5ae209fff5",
+      "incident_id": "inc-d71dc4dd3b0a2f0f",
+      "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORng3S3h0NGRzVkphZXRBQlZ0eUNud0ZzT0lQTUVJRXVQZUMxUVFNSUpUaGRQS0JqV0hVZGdGSDJjSTNWNl9zQkZiQXAwa0Ztdi0xTU9WZTFqRHFCcEhuV0pHZ2JLUmJrQzQ0bE0xNkpiOFNnUkowdERka1Z1Y2RLRGl4YW51VVYzaTFKWlJQV1IyVkd1QlBObHhVLUhCMzRlOUVCVjYtNk5YNDFOSmdMS29xdjZ0UVdjdkN1N0VlUUFuXzl4Wm9SdlJSZWRvTnJEOTQ3NTRSOEFscHNHZE9tWDYtNjJhdjBsV0RPV0hNYTc1ZzViaVZvM3ZyeHVocHlubE9zYUxuWmIxYkFTTWhsZjR2TTB2cFlLMVhtLUstTGFKSlF1MHNFRENUMWdzWlJtUzk3a3dhM0drNmFvc0hlM3RtOW94alFDbnF3Qm1Sa1Frd3o0dGNGa3pTbVk5WUVrVTBIcDhSMEx6dHFkcWZscmk3TmpfcVZYUHdibWpNMFRFVnFxeldicjJ0cGtiZ0FGbF9DeUc1UDl6N3c4clNRSDdKc0RaWTlkb3hxLWVBclA4N0V4ZjVSSXoxS2M3SmVWeDhpNVhpQlE3eXkzbHhsWnp3aUZ2RmM0US1jelFGN1pmV0oxbnJjbnpXUQ?oc=5",
+      "title": "Popular Mobilization Forces carry out raid and search operation seeking remnants of terrorism in Anbar",
+      "summary": "Iraq's Popular Mobilization Forces executed a search and raid operation in Anbar province targeting remnants of terrorist elements, resulting in an arrest.",
+      "original_title": "الحشد الشعبي ينفذ عملية دهم وتفتيش بحثا عن بقايا الارهاب في الانبار",
+      "original_language": "ar",
+      "source": "المعلومة",
+      "published": "2026-08-30T20:39:21+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Iraq",
+      "region": "Anbar",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete military sweep and raid targeting terrorist remnants.",
+      "related_articles": [
+        {
+          "title": "Popular Mobilization Forces apprehend a terrorist while roaming Fallujah",
+          "original_title": "الحشد الشعبي يطيح بارهابي اثناء تجواله في الفلوجة",
+          "original_language": "ar",
+          "summary": "Iraqi Popular Mobilization Forces capture a wanted terrorist during patrols in Fallujah.",
+          "published": "2026-08-31T18:47:07+00:00",
+          "source": "المعلومة",
+          "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNVHhBd2REZU5nNWxlS0NHYXpaSjRQaE82amdNcDhMVjhMY1dxQklrNDhCMVpCN29aU2pVWG5nOGIwOEN4TGwwX1NGTjdmc2VJNXZOQTZCeDg4SExIc2Q1a1VOdDltemFpcndNQzRKc3pISDI0NjJLaDBfNmsyQ3hFaVdwOVhwVERjV2puX3RWdVhxRkxIandUdzNtSnhXTXVoQlRmYXJKaC1fd1hzWXBlQTM5cGVJUm04V2FTb20ydlRMdHl5N000RmVYVi0xNEpBSUpaZFRDeFpROGg5R3NOUzRJTVU3WkxtbkV2U2JoRFVfTUpfazAwZTFHa1hSVV80NzNnRVNPRGNod3BQajAxRTZlR3doZ1o5UEZsZ1g1ZWhQN3dGVTJRZG1HbTI3Y09ORzJmYlZiNHJWOVZwUEJhNnI3cHVNaFFFZXJHOERycUJ5SmwtZ1ZIR2tWWHhPZlNodjJDNm52U3ZPQ2xtWUQ3RXVnc1EtRTFkdDlEYVlfSWVrbmpsbEhSbmxkSWdZcVJjcnBMdlhvSlRKeFNEb2J6Y2o0N21UYVU5VFg4cVFvZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d2056d963c34046f",
+      "incident_id": "inc-84fe49bc8e6fa71b",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NeDI0YVp3a21iWnVYNXQtdVRzcjV4TU9XWHdobGRnaExPYVFucUwzLUQzTWtfY1RXbk5ENTFKREtwc2lQRUVEWGl2eVVrRURiUU12c3B5bTZKeVJSa1pIekV5bS10ZlpudlV30gFzQVVfeXFMTUlfdmRzUjV4T2NBX19PdnZIbDBlYmloRGc5RDlnOHlvY2FBb1BTX1RyU1Z6WUlVV2JvdnREY1RQa2xZcTN2YjBqLVNKcHJuQVd3Zi1pWDBIVHBINTdWZHF3LTZLWHN5Y2RmX2czWkFxalMwOA?oc=5",
+      "title": "Night raid in Nablus: Yamam arrests terrorist belonging to 'Lion's Den'",
+      "summary": "During a nighttime operation in Nablus, Israeli counter-terrorism forces arrested a terrorist affiliated with the 'Lion's Den' group.",
+      "original_title": "מבצע לילי בשכם: הימ\"מ עצר מחבל שהשתייך ל\"גוב האריות\"",
+      "original_language": "he",
+      "source": "israelhayom.co.il",
+      "published": "2026-08-30T20:18:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Israel",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Concrete counter-terrorism night raid and arrest operation.",
+      "related_articles": [
+        {
+          "title": "Special operation in Nablus: YAMAM fighters arrest a senior wanted suspect from 'Lion's Den'",
+          "original_title": "מבצע מיוחד בשכם: לוחמי הימ״מ עצרו מבוקש בכיר מ'גוב האריות'",
+          "original_language": "he",
+          "summary": "Israeli counter-terrorism forces arrested a senior wanted suspect from the 'Lion's Den' group during a special operation in Nablus.",
+          "published": "2026-08-31T06:19:51+00:00",
+          "source": "כיכר השבת",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcUdRU3c2eklJTGFaUnJqVFNKV0ROMTQtM0s5N1FBWExJQjlPUmktVWx1N2ZZRzFPUk41V3E3QTBGTVdHYUg5dU9pN0I5clRrV3c0MVdXdUx6ejVQbncwbmRiejJJLTM0YnFacmQ4c01DWG1ZUURVcUM2bHVWUVlNNXh5MA?oc=5"
+        },
+        {
+          "title": "Former 'Lion's Den' operative arrested at home in a covert night operation",
+          "original_title": "באישון לילה ובחשאי: פעיל לשעבר ב\"גוב האריות\" נעצר בביתו",
+          "original_language": "he",
+          "summary": "Israeli security forces covertly arrested a former operative of the Lion's Den militant group during a night raid at his home.",
+          "published": "2026-08-31T06:25:20+00:00",
+          "source": "מעריב",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tX044enlGMzFwSkRhNjJBZVBSMzBPMy0zN3ZzOHBodl9XekZSdGJ0YUt2UW5QTjBTSzlfWnk3Q19NdmZhNU5abW5UYUlfSnZUWHFXVl9MM0NYdWRFaVVLdXVVX0U?oc=5"
+        },
+        {
+          "title": "Operation in Nablus: Undercover Forces Extracted a Terrorist from His Vehicle",
+          "original_title": "מבצע בשכם | מסתערבים \"שלפו\" מחבל מרכבו",
+          "original_language": "he",
+          "summary": "Israeli undercover security forces (Mista'arvim) conducted a counter-terrorism operation in Nablus, arresting a terrorist from his vehicle.",
+          "published": "2026-08-31T15:19:00+00:00",
+          "source": "ערוץ 7",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3WEkyYTdBdVVWUHpIQVRQY29QcFMtckhWRWxoUGV4cF95cHp6LW1VSU1temNNSWtsYkFuT0s1M2JrdTVxYjJmZw?oc=5"
+        },
+        {
+          "title": "Wanted suspect formerly affiliated with Lion's Den arrested in Nablus",
+          "original_title": "נעצר בשכם מבוקש שהשתייך בעבר ל\"גוב האריות\"",
+          "original_language": "he",
+          "summary": "Israeli security forces arrested a wanted individual in Nablus who was previously affiliated with the Lion's Den armed group.",
+          "published": "2026-08-31T06:12:00+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qUGJ6WFppNnNEalBPT1U2V3VycUhyVFFwd243NE5ZanRBNFRyOENWa09JYzl4alBybnUya1ZVdVBxZjVaRXlGVmpZTWpvSFBFMU83ak1GZThZUQ?oc=5"
+        },
+        {
+          "title": "Attempted attacks: Wanted 'Lion's Den' terrorist captured in Nablus",
+          "original_title": "ניסה להוציא פיגועים: מחבל מבוקש מ׳גוב האריות׳ נלכד בשכם",
+          "original_language": "he",
+          "summary": "Security forces arrested a wanted terrorist from the 'Lion's Den' group in Nablus who was attempting to carry out attacks.",
+          "published": "2026-08-31T06:12:00+00:00",
+          "source": "בחדרי חרדים",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03SC1UcUhhTTJsZXFIOF9fbkhXeGV2cWNySXNNeHJOZFRTeXhLSklleWVGM1RTNVVhOFFWN0ltM1RmZlFYRng5cmQtbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f77ad085e8d2bdbb",
+      "incident_id": "inc-ec15f8d982f6341c",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUJZVHdocjRfcmNfc2RtR1hnaE9rVDlKVTFqN3hhblF2RXBLT2VpSlJJeHlETkl5Wl9pODduQjFLelppcTk2Y2JyU3otNm1FRTNhVGQwcFVtNEY1VjlUdFJLa0RvR1NnU194SkZBa3Y4aV92eGg2ZFlsdHFsbWkyRFN6QTBHcm9tdjRLWUkxMnQ3ODZYTXd4aDJNM1NfdnFZWTJKZ09lRFM?oc=5",
+      "title": "16-year-old arrested in Como for ISIS propaganda and bomb-making tutorials",
+      "summary": "Italian authorities arrested a 16-year-old in Como who was spreading ISIS propaganda and possessed instructional guides for building bombs.",
+      "original_title": "Faceva propaganda all’Isis e aveva tutorial per bombe, arrestato 16enne a Como",
+      "original_language": "it",
+      "source": "Il Moderatore",
+      "published": "2026-08-30T19:29:35+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ARREST",
+      "country": "Italy",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Italian authorities arrested a minor distributing ISIS propaganda and bomb-making instructions.",
+      "related_articles": []
+    },
+    {
+      "id": "3bdd11a61d954ec2",
+      "incident_id": "inc-3cdb06ac959e66af",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTVR1dE5aREp4ZG5nT24wR3ZGWnhLQmxYNTVETklQX29hQ2tUSjF0dDBkemk1VVNYZVhiV2pDSm9uRnFGQkVtaGlxcGRfdkhCNmhieXpndXhTNlAzRm5oSFNJRWMzZ1pIUE9MNm9PZ250ZEhPOTF0bEl2MEpXeEMzdTIwc0RvZjFmNFF1cnVDOTQxS0NXeG5xTTFwQUZsVXJuMzNVRXZLQXNlOVViUDc3RXF0QUUtNXIzajEyNFBR0gHDAUFVX3lxTE1ReWUxRFZrSnl3ODRHNlFoSFBBb1ozWHF6WW9SbEZSZ1MyMHYzZjdJcXl3Z0FhOEdpNG1UMEl5d1pMOUkxU1RlTGs4RmZORGZwaWpWNFk2Z3g2UnZpaTMyYV9ydFhRdzJ6bFR3QXF5elBsbGpuUVFQQkpKa19reFJ5WFpweEw3Vm9pQk1scHVyakdqbHNlbUJuR09wc0FLdWZ0dndpRkFEakZ5b0tvTlA2Q0tnV0Z3dXhxZmliSmlydFBqNA?oc=5",
+      "title": "Troops Intensify Pressure on ISWAP, Arrest 15 Suspects, Neutralise Scores in Northeast",
+      "summary": "Nigerian military forces stepped up operations against ISWAP in the Northeast, killing numerous fighters and arresting 15 suspects.",
+      "original_title": "Troops intensify pressure on ISWAP, arrest 15 suspects, neutralise scores in Northeast",
+      "original_language": "en",
+      "source": "Vanguard News",
+      "published": "2026-08-30T19:09:41+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Northeast Nigeria",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Concrete military operation with multiple neutralizations and arrests.",
+      "related_articles": []
+    },
+    {
+      "id": "5b0d3aaedbafaece",
+      "incident_id": "inc-0ed15385f6605a30",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hZEs5RFpPQ0tOODlkMU1HMkFFcFhURkRkQ3k4YkctUzM1YzMtMTQzTGZobXYxT1Nfb21BZm14UThNYzFrQTBrNUllOE1FOS15ejlzVDZJYVFHTjZOamNPaFIyOA?oc=5",
+      "title": "Goat herd poisoned in Binyamin, shepherds rescued under stone-throwing",
+      "summary": "A herd of goats was poisoned in the Binyamin region of the West Bank, and shepherds were attacked with stones before being rescued.",
+      "original_title": "טרור ההרעלות מכה שוב: עדר עיזים הורעל בבנימין, הרועים חולצו תחת מטר אבנים",
+      "original_language": "he",
+      "source": "ice (אייס)",
+      "published": "2026-08-30T19:06:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Israel",
+      "region": "Binyamin",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "A deliberate animal poisoning and physical attack on shepherds with stone-throwing occurred in the West Bank.",
+      "related_articles": [
+        {
+          "title": "Poisoning attack: Goats convulsed to death, severe documentation",
+          "original_title": "פיגוע הרעלה: העיזים פרכסו למוות. תיעוד קשה",
+          "original_language": "he",
+          "summary": "Media coverage featuring footage of livestock dying after a poisoning attack in the West Bank.",
+          "published": "2026-08-30T22:01:58+00:00",
+          "source": "אמס",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GeGprMm9BN1pwRkM0SzlfQ3dIN0lWdFJua0s0SjhfQ0NDby1mU0VOUVJCbkJSdG8zSWQ3YmRSYmRCMWMyT29lSjZLSzgxdw?oc=5"
         }
       ]
     }

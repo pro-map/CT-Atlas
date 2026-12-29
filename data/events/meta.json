@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "7da99d6602d1e9efc9756908eb31f70637ed19f2275fe6b6bddec5b311bc2d1e",
+  "events_sha256": "39bffef827277cbda831f64c7e2859a5a413eff4c4e0ee3d7fd65a5a9544f3d1",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,19 +41,19 @@
   ],
   "months": {
     "2026-12": {
-      "events": 3939,
-      "bytes": 24871767,
-      "sha256": "c5b1b19c8e021a268d4f192eff3b2e1a846ad464770175ccdcb4da1034c6cab4"
+      "events": 3995,
+      "bytes": 25201750,
+      "sha256": "66cdac0ec203a9eea92eb022c375498e90eb38f2066408032b00b85a3e82c43e"
     },
     "2026-11": {
       "events": 4157,
-      "bytes": 25925918,
-      "sha256": "3d612b372a1cfe2d92bce066c34187b26b56363bae0513f60db77b5009e21f4d"
+      "bytes": 25926822,
+      "sha256": "07f9dd402c1b92bcbae405118667497ec0bf64aec633fa95260b4b09259a0db0"
     },
     "2026-10": {
-      "events": 3626,
-      "bytes": 23699803,
-      "sha256": "6097d92569e010fb438fe976bbb3388b91d5cb707251f7638bac2dfe74fc99e9"
+      "events": 3625,
+      "bytes": 23697628,
+      "sha256": "cbd92fc3d798538cab2d639ef637b59c8d277570b135513c4c4b947317f35273"
     },
     "2026-09": {
       "events": 1503,
@@ -61,9 +61,9 @@
       "sha256": "6ce08bb2f17330faa10fb1b5327dde503b1961185905f480287dda6204eb4455"
     },
     "2026-08": {
-      "events": 58,
-      "bytes": 358055,
-      "sha256": "509c0356929a6848f5b3c0d834d3d34086dda42530943fa839445ceef3c5de01"
+      "events": 41,
+      "bytes": 289935,
+      "sha256": "484656a305f3a6914ec00e191121b89f50ef797c821a1b90fe295a6ec4290814"
     }
   },
   "metadata": {
@@ -220,39 +220,39 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-28T17:18:59.952146+00:00",
-      "last_attempt_at": "2026-12-28T17:18:59.952146+00:00",
-      "published_at": "2026-12-28T17:55:16.910275+00:00",
+      "run_started_at": "2026-12-29T05:19:14.548722+00:00",
+      "last_attempt_at": "2026-12-29T05:19:14.548722+00:00",
+      "published_at": "2026-12-29T05:57:21.312988+00:00",
       "recent": {
-        "candidates": 3190,
-        "reviewed": 3190,
-        "cached": 2363,
-        "new_reviews": 827,
+        "candidates": 3373,
+        "reviewed": 3373,
+        "cached": 2336,
+        "new_reviews": 1037,
         "official_auto_accepted": 0,
-        "retained": 136,
-        "rejected": 3054,
+        "retained": 185,
+        "rejected": 3188,
         "pending": 0,
         "status": "complete",
         "calls": 39,
-        "primary_calls": 21,
-        "overflow_calls": 18,
+        "primary_calls": 27,
+        "overflow_calls": 12,
         "reasons": [],
-        "window_start": "2026-12-25T17:18:59.952146+00:00",
-        "window_end": "2026-12-28T17:18:59.952146+00:00"
+        "window_start": "2026-12-26T05:19:14.548722+00:00",
+        "window_end": "2026-12-29T05:19:14.548722+00:00"
       },
       "backlog": {
-        "candidates": 722,
-        "reviewed": 722,
-        "cached": 679,
-        "new_reviews": 43,
+        "candidates": 699,
+        "reviewed": 699,
+        "cached": 649,
+        "new_reviews": 50,
         "official_auto_accepted": 0,
-        "retained": 1,
-        "rejected": 721,
+        "retained": 5,
+        "rejected": 694,
         "pending": 0,
         "status": "complete",
-        "calls": 3,
+        "calls": 2,
         "primary_calls": 2,
-        "overflow_calls": 1,
+        "overflow_calls": 0,
         "reasons": []
       },
       "maintenance": {
@@ -274,8 +274,8 @@
         "google": {
           "retry_waves": 0,
           "successful": 1220,
-          "empty_feeds": 540,
-          "throttled": 9,
+          "empty_feeds": 532,
+          "throttled": 14,
           "deduplicated_urls": 288
         },
         "gdelt": {},
@@ -287,9 +287,9 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7796,
-        "retired": 501,
-        "cancelled_history": 447,
+        "expired": 7710,
+        "retired": 486,
+        "cancelled_history": 444,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -302,28 +302,28 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 23,
-          "used_today": 44
+          "used_this_run": 29,
+          "used_today": 73
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 19,
-          "used_today": 30
+          "used_this_run": 12,
+          "used_today": 42
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 3,
+        "historical_calls_used": 2,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 12565,
-        "unlocated": 718,
-        "completed_unlocated": 718,
+        "located": 12600,
+        "unlocated": 721,
+        "completed_unlocated": 721,
         "outcome": "success",
-        "processed_this_run": 46,
+        "processed_this_run": 57,
         "review_required": 492
       },
       "categories": [
@@ -349,18 +349,19 @@
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-28T17:56:36.952534+00:00",
+      "finalized_at": "2026-12-29T05:58:53.572576+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 19
+        "gemini-3.5-flash-lite:503": 12,
+        "gemini-3.1-flash-lite:503": 1
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 89,
-        "events_published_median_14d": 146.0,
-        "new_reviews": 827,
+        "events_published_last_24h": 93,
+        "events_published_median_14d": 147.5,
+        "new_reviews": 1037,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -376,56 +377,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "status": "fallback",
-      "model": "gemini-3.5-flash-lite",
-      "window_hours": 24,
-      "generated_at": "2026-12-28T17:54:41.013597+00:00",
-      "candidate_events": 80,
-      "overview": "As of 28 Dec, 18:54 Paris: AI synthesis was unavailable for this update. Top-ranked reports of the last 24 hours, without analysis: German police detain suspect with Islamic State links on Christmas Eve to prevent attack; Abelardo De La Espriella announces bombing and dismantling of dissident road in Cauca; Police officer killed in bomb attack and shooting in Jashore.",
+      "overview": "As of 29 Dec, 06:57 Paris: Recent counter-terrorism developments include a lethal ISWAP attack in Darak, Cameroon, which killed eight soldiers, a major security sweep capturing 135 terrorists under the 'Silent Arrows' operation in Iraq, and a targeted military bombing dismantling dissident infrastructure in Cauca, Colombia.",
       "developments": [
         {
-          "event_id": "ad4b73efb606d7a4",
-          "severity": "SIGNIFICANT",
+          "event_id": "75df42d86aecb33f",
+          "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "German police detain suspect with Islamic State links on Christmas Eve to prevent attack",
-          "detail": "German police detained a young suspect with alleged links to the Islamic State on Christmas Eve to prevent a planned attack.",
-          "location": "Germany"
+          "headline": "ISWAP kills eight soldiers in Darak, Cameroon",
+          "detail": "ISWAP carried out a deadly attack in Darak, Cameroon, killing eight soldiers less than 24 hours after a strike on Chadian troops.",
+          "location": "Cameroon, Darak"
+        },
+        {
+          "event_id": "d265528ef5867ad1",
+          "severity": "CRITICAL",
+          "category": "Counter Terrorism Action",
+          "headline": "Iraqi security forces capture 135 terrorists in 'Silent Arrows' operation",
+          "detail": "Iraqi security operations under the banner 'Silent Arrows' successfully resulted in the arrest of 135 suspected terrorists.",
+          "location": "Iraq"
         },
         {
           "event_id": "10396c792ea400be",
-          "severity": "SIGNIFICANT",
+          "severity": "HIGH",
           "category": "Counter Terrorism Action",
-          "headline": "Abelardo De La Espriella announces bombing and dismantling of dissident road in Cauca",
-          "detail": "Authorities dismantled a dissident infrastructure route in Cauca through a targeted military bombing.",
-          "location": "Cauca, Colombia"
+          "headline": "Military bombing dismantles dissident infrastructure route in Cauca",
+          "detail": "Authorities dismantled a dissident infrastructure route in Cauca, Colombia, through a targeted military bombing.",
+          "location": "Colombia, Cauca"
         },
         {
-          "event_id": "0ee4e744b60f1c9d",
+          "event_id": "eac31a81bd0a9841",
+          "severity": "HIGH",
+          "category": "Arrests",
+          "headline": "Russian agent detained in Dnipro with explosives for terror plot",
+          "detail": "Ukrainian security services detained a Russian agent in Dnipro after he received explosives to prepare a terrorist attack.",
+          "location": "Ukraine, Dnipro"
+        },
+        {
+          "event_id": "d408b56073df0e13",
+          "severity": "HIGH",
+          "category": "Arrests",
+          "headline": "Terrorism suspect arrested in Tangier with suspicious chemicals",
+          "detail": "Moroccan authorities arrested a man in Tangier for allegedly preparing terrorist plots and possessing suspicious chemical materials.",
+          "location": "Morocco, Tangier"
+        },
+        {
+          "event_id": "8f6192d318937568",
           "severity": "HIGH",
           "category": "Attacks",
-          "headline": "Police officer killed in bomb attack and shooting in Jashore",
-          "detail": "A police officer was killed in a bombing and shooting attack by attackers in Jashore.",
-          "location": "Jessore, Bangladesh"
-        },
-        {
-          "event_id": "0ffc716c268d10f5",
-          "severity": "SIGNIFICANT",
-          "category": "Chemicals and Explosives",
-          "headline": "Army finds ELN explosive cache in Santiago",
-          "detail": "The military found a weapons and explosives deposit belonging to the ELN in Santiago.",
-          "location": "Santiago, Colombia"
-        },
-        {
-          "event_id": "bdf974e2192a3191",
-          "severity": "SIGNIFICANT",
-          "category": "Attacks",
-          "headline": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz",
-          "detail": "Seven people were killed and 60 others wounded when a Houthi drone struck a school used as a shelter in Yemen's Taiz province.",
-          "location": "Taiz, Yemen"
+          "headline": "Houthi forces launch 14 ballistic missiles and drones towards Taiz",
+          "detail": "Houthi forces launched 14 ballistic missiles and drones targeting Taiz, resulting in ongoing clashes, shelling, and civilian displacement.",
+          "location": "Yemen, Taiz"
         }
       ],
-      "warning": "Gemini trend temporary error 503",
-      "top_hash": "22cb20f4b3f78233db3fc1a8dbe9f096033344bd63bfa21d355fa81d1c107c84",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "window_hours": 24,
+      "generated_at": "2026-12-29T05:57:18.815311+00:00",
+      "candidate_events": 80,
+      "top_hash": "3c49a594cff1482b7fad436e44f19a64e162297c5da3ba602782f2bdf7da1b2f",
       "top_event_count": 10,
       "reused": false
     },
@@ -703,10 +711,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 121,
-      "corroboration_hold_listed_outlet": 5,
-      "already_reviewed_articles": 2562,
-      "duplicate_input_articles": 8944
+      "corroboration_hold_same_minute_burst": 116,
+      "corroboration_hold_listed_outlet": 9,
+      "already_reviewed_articles": 2479,
+      "duplicate_input_articles": 8977
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -788,8 +796,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-28T17:55:16.910275+00:00",
-    "number_of_events": 13283,
+    "last_updated": "2026-12-29T05:57:21.312988+00:00",
+    "number_of_events": 13321,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -802,22 +810,22 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 18,
       "ai_for_every_event": true,
-      "cached_events": 13237,
-      "ai_processed_this_run": 46,
-      "ai_pending_at_start": 46,
-      "city": 4873,
-      "region": 4082,
-      "country_capital": 3610,
-      "unlocated": 718,
-      "mapped_total": 12565,
-      "high_confidence": 11411,
-      "medium_confidence": 1254,
-      "low_confidence": 618,
+      "cached_events": 13264,
+      "ai_processed_this_run": 57,
+      "ai_pending_at_start": 57,
+      "city": 4878,
+      "region": 4097,
+      "country_capital": 3625,
+      "unlocated": 721,
+      "mapped_total": 12600,
+      "high_confidence": 11443,
+      "medium_confidence": 1258,
+      "low_confidence": 620,
       "methods": {
-        "ai_country_capital": 3609,
-        "ai_city_geonames": 4747,
-        "ai_region_coordinates": 4079,
-        "ai_unlocated": 225,
+        "ai_region_coordinates": 4094,
+        "ai_country_capital": 3624,
+        "ai_unlocated": 228,
+        "ai_city_geonames": 4752,
         "unresolved_city_no_capital_fallback": 457,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 95,
