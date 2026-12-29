@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-29T05:56:16.981324+00:00",
+  "removed_at": "2026-12-29T11:56:04.738488+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -24717,6 +24717,827 @@
           "published": "2026-08-30T22:01:58+00:00",
           "source": "אמס",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GeGprMm9BN1pwRkM0SzlfQ3dIN0lWdFJua0s0SjhfQ0NDby1mU0VOUVJCbkJSdG8zSWQ3YmRSYmRCMWMyT29lSjZLSzgxdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "812954bad63b055b",
+      "incident_id": "inc-dd7611a3867c65c8",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZW1ILTNLNHlZNGtLRDkyU2NNMHA1WE16aHAwQkU3cFNSeVN5MkVBMVc3RThZbk9WdmlfSXNJVTFJTmpHYm8zRngwZUJvUVFHZVE0VlhxTUJwY0RMQWNQeFc0U2V3cGt1elk0bE1JZTF3bDJfZjc0TFd5bVpJVDByZ0RNbGpkUXB1RENfZklGcF9TSHBHTGp3NXd0YVJrLU81YWpQamtlRmRmY3lmX1ozRjg1Qm5Td3lYdnZfaXQ3QVdHQnlSN2dXRnQyOEw1X0dzdlRvenk0dnVlc2l5a0M5U2ZqTkNRcjZPWHlxbGg4ei1uQQ?oc=5",
+      "title": "Military action against terrorist groups near Kignan",
+      "summary": "Security forces successfully engaged and neutralized three terrorist groupings near Kignan, Mali.",
+      "original_title": "Tentative d’attaque à Kignan : Trois regroupements terroristes de plus d’une centaine d’individus traités avec succès",
+      "original_language": "fr",
+      "source": "Maliweb",
+      "published": "2026-08-31T10:50:53+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "region": "Kignan",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete offensive combat operation.",
+      "related_articles": []
+    },
+    {
+      "id": "1987f7ba2b89c566",
+      "incident_id": "inc-10192dd86b69733d",
+      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOdl9hQl9LVmNsQl9LaVB1OW5CN0Jjc2NuektQbVhLNWswaEtxWG02TDdaQ2VnWktsa3lzbHhkSTV4enBad09ZajltaFRyaHAyWEJEUlE5TDg2OFBxekRfX1phbkZaZkNxSklvV29JLUZ6Zy13YWtBOVVFZGNKTnJtcGl2amt0RzFpTjVONExNS1BPZkQ4Ums0dXVuSFh1ZVFoRkpaMWp6eUoxVTRRNUNEZzFNSHdONV92SmRFVXJDNkJPWkpWSWRvOWRNZ2ttcTQ0VmZOem5JWWFGb3dldEoxS2J0aHNkUXlJQ04zWHJFeGl6WFZ4bDdZT3kzSElmWldSa2ZQNzZ4bGZWaFpsaVJUVEtQNEJQb3psTnJWVVVUQnhOeDhNTVE2dDFaTkwyMFpIdmQ2b1JMcFctWVZGNTVka3kxQ3NkdFRmYVk1RkZtR0NzQWpnbjZqNVcxdk80S2MyZHVmTHg1c0N6bzhXX21GbWxRUGRiY2twUW94ckxybDhtS21JTHZ0QnBGM1pHRjFRZ1l4cnlmT3RKelI1SFNzR0tLU1l5V1AyNk4wNVpVU3I3ZGxCRXlSX2JfaGktUWJLU1NTaGw2ODNYUDFNX19KTWcyNTJvalRjU0FUTDJjRQ?oc=5",
+      "title": "26 terrorists killed in clashes with the Nigerian army",
+      "summary": "Twenty-six terrorists were killed during military clashes with the Nigerian army.",
+      "original_title": "نيجيريا: مقتل 26 إرهابياً خلال مواجهات مع الجيش",
+      "original_language": "ar",
+      "source": "الشرق الأوسط",
+      "published": "2026-08-31T10:18:21+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports concrete operational clashes resulting in militant casualties.",
+      "related_articles": [
+        {
+          "title": "Nigeria: A terrorist leader neutralized in Katsina State",
+          "original_title": "Nigéria : un chef terroriste neutralisé dans l’État de Katsina",
+          "original_language": "fr",
+          "summary": "Security forces in Nigeria have neutralized a terrorist leader during an operation in Katsina State.",
+          "published": "2026-08-31T10:18:21+00:00",
+          "source": "Bamada.net",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnkxa0NNU3FwT21NZElhTGtoTmpuNUZsdzAzeS1QVzNka1BUdlZuUXctN2hnbVVObzljZnBBSlg5bEZuQ09xOXNLWENZaklhcm1KUENzQnAxcU9sazNTRzJ1VXZEbDNCZlVvT1lKb1h4amowZldnZS14V0tjV3RfYmNtQ3U?oc=5"
+        },
+        {
+          "title": "Armed Attack in Nigeria: 11 Farmers Lost Their Lives",
+          "original_title": "Nijerya'da Silahlı Saldırı: 11 Çiftçi Hayatını Kaybetti",
+          "original_language": "tr",
+          "summary": "An armed attack carried out by unidentified assailants in Nigeria resulted in the deaths of 11 farmers.",
+          "published": "2026-08-31T16:02:16+00:00",
+          "source": "Haberler",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkR6UzkwZ09jaHBFOWNWd1RLU3NDdFNHa2M4aW9yR290V3Exa1Y4SnZsWFBpX19NcnBlYmdSeExGYkExS28zdHd5RkxqZ3Vad0p0RkpreTktYlpNLTVXOXdzS2hWcGg1VnBESE1YaU5jYkdTbWJFYUVvLWR2a2g5TGV1cjRNZFVvN01BQ05zWGlIWmlYd205aEZrVdIBmwFBVV95cUxPQkR6UzkwZ09jaHBFOWNWd1RLU3NDdFNHa2M4aW9yR290V3Exa1Y4SnZsWFBpX19NcnBlYmdSeExGYkExS28zdHd5RkxqZ3Vad0p0RkpreTktYlpNLTVXOXdzS2hWcGg1VnBESE1YaU5jYkdTbWJFYUVvLWR2a2g5TGV1cjRNZFVvN01BQ05zWGlIWmlYd205aEZrVQ?oc=5"
+        },
+        {
+          "title": "1,487 terrorists and rebels killed over two months in Nigeria",
+          "original_title": "مقتل 1487 إرهابياً ومتمرداً خلال شهرين في نيجيريا",
+          "original_language": "ar",
+          "summary": "Nigerian military operations have resulted in the deaths of 1,487 suspected terrorists and insurgents over a two-month period.",
+          "published": "2026-09-03T16:26:27+00:00",
+          "source": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxNcWJ5VTNmc09mUXpKZk5mZnJlcUtUcDNqaGVlcWEzdzB6OXlLMV9fVllhTXdCeGtjWk9yMGUyMkJMOVN2WGhtRS1tbWZmanNvSUZmejI1SVczOE5CYmg1VDd6UlN4Qklxak9ncUxqcjU5YmoxZ20zLTY1SFlEaVlYZjhXak0tWkJMVmx1cWhNaFBHSGR2d1FrZWJGNUZQdHI2YnRmUDJxRC1ZQkx5QjlKbTlhQU5ZdkdZSGFtUDMxRHl0cGEwVFNaQTVnaVMtNDlPTnRqc21MbW1LNmc2Z2s5MGpid0NxREdGN09uY0JzV05qT0lUY2xCcGdVODdSVnhrWnk4WHY2SFk0WFBlWGVlNl9LNU8xRUNmN0N2ZlVNd0dadmdiX1o5WUV6VnBGQlp6aEdDX1doUDMzVTAtS3lHLS1NM3BCMWplaVkzeEozaFhGU25yRFBLTXdlWTNjeDFLQ2U1eG1JdjltYzR0cmV6RWJwcDM4aVNkMzZYMnNXUmpoYTlaR2hXNWlWWE95SDJqVXJ3S1FXQUhLNjN3QWsyMXI0YU5yVzRLLXNlUkZGWEliQ2pxNVhmZjJQMDF3ei1oOUlxMFF3YS1ocC1MMVRoczVfUk9CQ2VpOU9KTlN1b1JXUQ?oc=5"
+        },
+        {
+          "title": "Umm Al-Qura University organizes the 26th scientific forum for Hajj research; Nigeria reports 26 terrorists killed",
+          "original_title": "جامعة أم القرى تنظم الملتقى العلمي الـ26 لأبحاث الحج والعمرة والزيارة برعاية خادم الحرمين",
+          "original_language": "ar",
+          "summary": "Umm Al-Qura University organizes a scientific forum, while related news notes the killing of 26 terrorists in clashes with the Nigerian army.",
+          "published": "2026-09-01T17:19:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMiwwVBVV95cUxOa21veG83LTRHYTRmZXRxSzlsSm10V19TOGpTYWloNC02NFN6aEw3dHVlck16XzVkaVRNVmFtM1E0N3o4Y1NmZC0tNVBxZHFTaThNVDZCUUZ5WFROazdJRGR2SnRTTFNQeVloUXhDU1pieThYRGk0NkZfLS1pOURSQzBBTlpaZEhGUXpqSk05LXhHYjFVeHJDd21KMUozY2txUDl5ZUZoZ1BISXpTMlM5WFFJTndyNnROUTdGVjJrRTBhUE5TUXBnT0x3b2d0dml0bGdweEVyUWtHdGFhbHRabUhsM0Z6TDdlQmVvUFRVRkk1Zkx3dDlVVzRjR3ZhaEdYZUF0WkF4YXFudjZPd2tLMXlEM3Z2a052WDcwNWNlak5JNl9UejVBNXgtcFhiX2FRZWU2WVdrb0hWUGdiMkxoWnZUYW1DSHhkcnh3dlVSNTgyV0ZrLUNQeFp0ZGlkUHBPNDNKR2tBbzBOXzVBMjhXYTVDaTB4aHVzMk9xcVpwSzJRdm4tNHM2bzVlT0dyMmpDenpMMnREYmFOOHhCcTlSRlR6UFZpT0s4MWtXLWN1UjRCendBcjh0T0UyUjdFNXdndHJsMGV2TzljTW9PSTdBTXZyZ0QwWXg0cHRxNGNuSU1VWEVHWTFWazRMNEE5XzZ5ZXFMOFFnN3JTZlltZldDeUFtakJKUExZODJGU004cDBaTFh4MHVVWWZVUy1NUGxYcUZkZ0pNQk00cVVITW5CeTkyb2Z4blFMdWJJcDNxRzJNMXEtN1UzeXNBQnFRUTZCdnA1b1gtSU9EN3lYTEtXekZ4em55T3pJQjRVODFwSTRMenJUNnJPcWdURWkxQnpjRi13Yng2ZGlRU254UWlHRFZKVmFYOWlwOWFEa2p0a1NQUVEweTVEVDdRRXBVTDBhTFE3cDh4RXhLdGlUZk9GaEY4MNIByAVBVV95cUxQMEdNd1ZZTlUxbUp1UDR0bC0zd3JMbkptQjUtVk5BckpKdWhpbWU0elFlYkMzd0ZkaFU4MGVPbkNiMlJxN0lReEtNMThSNVNvNkNZR0pWU0JycUZHXzRtakRoTmtueGhWTDFOeU5BdjBsQV9hSEdCYmFEMm5EUFY2b3h3OWlBaXU5amlZdmZNZlJRVGdOQVNCZlpfVEo1ejl2U0JWVnlsSTJfYUZacENfb0Z1QzJxZHpxX0JTNTkzNXJMSG1HelJZTU5KYTZQUnZzQ21LVVJWLURrRXN3bFpodHEtMi1OYi1MRkJaYlFrVXRsSEpHUXhLM2YyMTMzUE5IQ2d1bS0ySXUzdkdlczBkMWJ5ZkpXY0tyZkhMRC0zVE5IdXNBazRfdnZzVGFmRWp0SG9zZ3ZqUnk2TlRLVl9wX1Rnazd6bWxtSllzeWFwM2RSTlJxNXo5RHBvYWd2SkFEX25uU0FlZDhjaHhkcklWMTR4MUF3cHdSaS1IOEtVT204aW5vVDBlMGN5NlhBSGh3S3BlVnp0WXlVdFBfRWtTY25kRG1zNmlQV0hmY3BDa2dFSm9fWVkyTFhtT2JPSGM4blZYY25rdWlibUVsZTA0QjE4SnNBODdjeVZTdEZVQXNCX1d0RVJuaVpEUUNCVUlVYTZoZ2hNVVdwcE01VG1VOFN4blNNZzQxRTkwaV8zdG9qcUlJQlE3TWpybVpsZUhqYzUya1h5cTdMeVFydndZSVBZZ1BpUUM3bDVjekpPMU1aNHB4WV82R1lVakdiM2FKWnRoVm5hUVBJZ0dXRmZJM2QxUkF5cmdqeDltbEpQY2RPTnVGbkM1TDliX21HUThVYndocXJWbkljV2d1WUFyVEp2LUIxZUY0NFN6ckRBWVpBdzJwamlXbkxsV1d2RmNJWjVpOUQ3cG41MWlvNm9vMVFtbkMyODQ1?oc=5"
+        },
+        {
+          "title": "1,487 terrorists and rebels killed in two months in Nigeria",
+          "original_title": "مقتل 1487 إرهابياً ومتمرداً خلال شهرين في نيجيريا",
+          "original_language": "ar",
+          "summary": "Nigerian military operations over a two-month period resulted in the killing of 1,487 terrorists and insurgents.",
+          "published": "2026-09-03T16:26:27+00:00",
+          "source": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPRmNQSHBlVWJRc1NiLUVuWWlFVFlWNS0wUzJoekdQQkMyVVpqeHN4RDVNUGdoYi1zRGx5NnBTRURyaGJqSnc4LWJzMm5PQ2RlZXI4X3RWTUhtb3dOdHVwTG5EX2s3SmFVUnh0Y0wzV1VSRVh6WXJQSFh6MmhRMnVnVFlYZXk3aG9rdldrQmFJTE1hU21KRndwelU1M2FQQ09HSjdUeWtXVzZqU243d1pZUnRDbDJ1OXNYcnBHazEtVzZ0LUJuaE5TRXI1N3lncElBaHhLNkJ0Y2ExTS1QMHl6dDVrQ2g1RDRjYS12Rm93b0ZubDF2bnpmM3hPc3RXNXF5ODFud0VIS19nek91andRaFB4U0s0STFocTFWTEhWcUtRSEtBM0dTeUhZUDF3aF83TFRHUGdrZ0VFLVExRU5jWEk0dWR2bWhZTER0b05zOGNPTnlkYVhLUjBrcjV6WUZKVzRzbzBhZjFHZWFBU1RRcmdRcjZXemRYblVDNElpZlBINlJSaGlGanY1UFpiTXJlT2d3d3ZYOHJWOHR0TkpiT0Q5cS03YURQUHI5MzNTakNwOEZITFlIVXctU1k5RGNoc3lENjY5MXRoS1dlcnhvSTVMUjBsUW5XcUozOE0wa3ZXUlhsUHNHdW93?oc=5"
+        },
+        {
+          "title": "152 terrorists killed, 142 arrested, and 219 surrender in Nigeria",
+          "original_title": "152 terrorists killed, 142 arrested, 219 surrender as Zulum hails troops",
+          "original_language": "en",
+          "summary": "Nigerian military operations result in the killing of 152 terrorists, arrest of 142 suspects, and surrender of 219 fighters.",
+          "published": "2026-09-01T10:37:12+00:00",
+          "source": "Vanguard News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjE1T3JBdlFJZktBU2hHOE4wVWc0eVo0eHRqYXJhT2xBbC1zM2xJSkdLenJPVEZZdGt2SUFmZ3dfYzFfT1AzWm5tNF9YSDBXLTFmNTRJb0RiNlYzVXN3ZG9FYm1zUmlhTENIakYtbXYtQmpWMmM0YnEzSHZMTmJnYU1fWXdDQmNUeERpSzFxYVhLb0JSbThmNHNNNHJpNXEzb1gwY1I2emZZQ0XSAbABQVVfeXFMUE9hdUhwdlR2TUs3dW1PUEZ0d1Z4QlQyYUhQUFM4UXlRXzRIVFVfdmhacVFGaE5WXzhzS2VGV0UxdldscWhLZ2VUanhMZ3hsU2dnU2JkWlplaDExRTVBSzEwRnVUb2xwOER2blJOQTB1aEpTZURaVXV0ZUN4eGtlcWV4V3J3Vk5JcGVuN1hTZU82ajduMDN1OGNxUG00XzZkVDJWWHcxOTdpUmlqUko0UHM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ad49fd52211c93b7",
+      "incident_id": "inc-49b6df94c506457a",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBTd0pvUWs3Zzh2bUNJQmxycUxVRThiMjNfVXJhQnZ0eWMyLUhKZUNuVktQVnhuQVNNdjlWTUVTSGdNQWNEckHSAUJBVV95cUxPanhzZ0N5TEtfVWIyRXRlU19UUHUtbGFkaU56VkJaazBmTEYyeFZEakVzcDhOTENKXy1IX25rVndsd0E?oc=5",
+      "title": "Bomb attack kills one in Pandeglang, Banten",
+      "summary": "A bomb explosion resulted in one fatality in Pandeglang, Banten, Indonesia.",
+      "original_title": "Un attentat à la bombe fait un mort à Pandeglang, Banten",
+      "original_language": "fr",
+      "source": "voi.id",
+      "published": "2026-08-31T09:29:47+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Indonesia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete fatal bombing incident.",
+      "related_articles": []
+    },
+    {
+      "id": "4c14b62716cb8856",
+      "incident_id": "inc-0f25a4b9d641c00d",
+      "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQYkhaZ244UnAwQTF6WFcxcjdpT1V0NEs1YlFZRllKT0ZiVUdRaE94VDc2aTFvNW5WN0dJenNIUU5Nc21FX1ktSnpsd2N1ZllzVnJHd05JLThGOENEX0FPV3prbERaVWFNWHJQRktQQ2dtdEFRTmNpTklfS3FjYWxyeUk5c0ZmSy1FV28tYmlYWXFKV0djdDdTR0p0Wk05WmI3V0UyM3BfakhobTJEdmhPeHllN2lLYlJJdi1xSDJMeFdqV1YtenRWY190aE54WldjaFBNM1NnVk5XQzVqSXFjaVBqUHhDekxWQko5YWEwMERVMS1rRllabHAwa0huSjJRSm9YdHJlbFpaaWtyT2hrRllBWDU5UDZUZjl5VXdwTjNkYWhLcXdha2d2YjNMUy1kdUpJaWUtLWZDY0hNM0NhNDdEdjktVnNMMlp1R3J0Qk93T2tzYTQ4TUxjb1BGRlI0SEQ1NmVsWl9HMmlNOHBSOFpVZzg2bDc4Z2M4SEtrc3pXdVNZYThyVmpfQS1vU0NHQl9kN3dvN3RWNWlBSGJkdWhuVXVSTTNYaFBXM0xIakFmRzQzVF9oc2tkU2FTUm42bnBpLU9xVmJON1VJOGRycXJpODIxYzZ0d2pzZFhfd0ludU5sX2NqbWhvUVY1d3pRbWJHXzFuM3BjSjJNd0c4MFBIc3M2eWFkUUJ1WV90cWZlREpSUFFSaXhn?oc=5",
+      "title": "Five ISIS members killed and a car-bomb manufacturing factory blown up in Fallujah",
+      "summary": "Iraqi security forces killed five ISIS militants and destroyed a vehicle-borne improvised explosive device (VBIED) workshop during an operation in Fallujah.",
+      "original_title": "مقتل 5 عناصر من داعش وتفجير مصنع لتفخيخ السيارات في الفلوجة",
+      "original_language": "ar",
+      "source": "alghad.tv",
+      "published": "2026-08-31T08:05:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Iraq",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Concrete counter-terrorism operation by security forces resulting in militant casualties and weapons destruction.",
+      "related_articles": [
+        {
+          "title": "مقتل 5 فلسطينيين بغارتين إسرائيليتين على غزة",
+          "original_title": "مقتل 5 فلسطينيين بغارتين إسرائيليتين على غزة",
+          "original_language": "ar",
+          "summary": "مقتل 5 فلسطينيين بغارتين إسرائيليتين على غزة العربية",
+          "published": "2026-08-31T12:54:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxNZ1Q0dXRHaGpQVnpFcXRyaDNvcnpJdGVmU3A3THdic2d0Y19yV3VNay15ZG9xOVduNUZlU0ZmYmdNU21HNUpEdjZ6OUM4RXZveEpQR0dMWWFwbFd6SGxGaUFNVGJkdEFEYklyOGtVVjFITEhySWlDeUJqcnpKNUNOVTJMOWFQOTRrRU5zZmtuVEE5R05USEhTM3pFTldMeUczMmdDVVpLQl9lNTRRQ2xtUFpWbUVsa2hyNV94aXNkUXJhUGNxSFhRbUV5clUtQWRPYzltdUdkNGQ0SlVIMFRxR0RCVDZHOHNabVgzQW4zWmlNOTFFaDdBM0xYTmFKQTducW1sWllMRzZ3S1VRazQzdWVPOFloWkY2eXRqNUh2OVA0QWIySDJuWXY0Q0NxeXpwRm5DUW9NaDJVOTlRQkgxblFjVF9wbTA5d1l6YTNEaEpadEc4eFM1Yzh4WHVCNDNwckV2dkZEM2J4OThtTzdXeGU2bW9vM3A2ejlLQXRRWHYwNzAxMmY4bGNsNUhYeERVcmstaDlFcmRidGtWbkJqeU1LdEdfZWxaNVJURDIyN3NRMmFfM0lDak5ub2pBS3VJNXh2TUdyNUM4MkpJT3N2WjMyWnRYRm9XaUk5TGQtMkd2YWRN0gHkA0FVX3lxTE1nVDR1dEdoalBWekVxdHJoM29yekl0ZWZTcDdMd2JzZ3RjX3JXdU1rLXlkb3E5V241RmVTRmZiZ01TbUc1SkR2Nno5QzhFdm94SlBHR0xZYXBsV3pIbEZpQU1UYmR0QURiSXI4a1VWMUhMSHJJaUN5Qmpyeko1Q05VMkw5YVA5NGtFTnNma25UQTlHTlRISFMzekVOV0x5RzMyZ0NVWktCX2U1NFFDbG1QWlZtRWxraHI1X3hpc2RRcmFQY3FIWFFtRXlyVS1BZE9jOW11R2Q0ZDRKVUgwVHFHREJUNkc4c1ptWDNBbjNaaU05MUVoN0EzTFhOYUpBN25xbWxaWUxHNndLVVFrNDN1ZU84WWhaRjZ5dGo1SHY5UDRBYjJIMm5ZdjRDQ3F5enBGbkNRb01oMlU5OVFCSDFuUWNUX3BtMDl3WXphM0RoSlp0Rzh4UzVjOHhYdUI0M3ByRXZ2RkQzYng5OG1PN1d4ZTZtb28zcDZ6OUtBdFFYdjA3MDEyZjhsY2w1SFh4RFVyay1oOUVyZGJ0a1ZuQmp5TUt0R19lbFo1UlREMjI3c1EyYV8zSUNqTm5vakFLdUk1eHZNR3I1QzgySklPc3ZaMzJadFhGb1dpSTlMZC0yR3ZhZE0?oc=5"
+        },
+        {
+          "title": "القضاء العراقي ينهي التحقيق مع أكثر من 5 آلاف «إرهابي»",
+          "original_title": "القضاء العراقي ينهي التحقيق مع أكثر من 5 آلاف «إرهابي»",
+          "original_language": "ar",
+          "summary": "القضاء العراقي ينهي التحقيق مع أكثر من 5 آلاف «إرهابي» القدس العربي",
+          "published": "2026-09-01T15:20:59+00:00",
+          "source": "القدس العربي",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQVmEyajR1QjgyNTNoM2ZxV1JrLUU4SEhCLWdnVW1oNkVjTGFhV08zNGtoUENQQUZkWjEwbVpWTEJzQ1FtcmhJVzdnX2hsT3BkSHdDV0NORlNRbEt2SEwtNWVIQ3ZHSHhEYjVnSDZTNjBMWDM2aXRDejNkd0EzOEFoM0VVZzFZeTRwWHNVZnBJVTBXaDVKTTJCMV80LWR3eDBBejZINkJlN3EteHZzX2FrOEx5MVZvUzBoa2xWN2pWRE9XSTJmYVFTSUo4R2p6QjNEMllMTWdURWZfMGZPam9tZWdoOVg4T1AtbnBzY3hnZ2ZqMVRNTHZKYTVrRnRTYnFmc3dqbUg4bjhScG9GY3dkTUhrMTdUWkxTOWpCRVJicGhkMmVReWpIN3ZIN29NVUxvb21ZQUJFTFZwRWdqV1U2REpxbENFMmNGb3c?oc=5"
+        },
+        {
+          "title": "كيف تصبح مليارديرا في أفريقيا؟.. 5 قواعد للثروة والنفوذ",
+          "original_title": "كيف تصبح مليارديرا في أفريقيا؟.. 5 قواعد للثروة والنفوذ",
+          "original_language": "ar",
+          "summary": "كيف تصبح مليارديرا في أفريقيا؟.. 5 قواعد للثروة والنفوذ الجزيرة نت",
+          "published": "2026-09-01T23:47:50+00:00",
+          "source": "الجزيرة نت",
+          "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOVTc0ZWlwWVhEaUlzaFNTUDFVUGN5MVVfTUMySmJSOGlFQWlLa1hGSTU0aHFuYjJRWGRLX2xjekt1OGlmVWJ2bFZuUk1vRVN1cXl2N0hIalVqU2NZRDJBMExXc0xubHdOa3VGRE56TVBjbFczU2d6Z25LcnF0bzFiTjFFaTk5U3AtMDROeWptVmc0OFdxekVYYUdXWkV1UE1XSkpwYjBoMlNVUW1PRTZkdXNscURQVHFscGVzUUo4Szg3WjBkaUNtekYwY25mM2JvaVBHTWc5Y2hzX0E1QkJ2bUpVUGhoQUhYMDdic2FDYXZqaXRFenUyUVduMUNHemN3X3NTSER1UzhDdlNNTnRzTVdXeFZNMFdKMkZsZXU3ZlhTT2xWekdzNDBEMWV6N2tnc0JyNTQzc2tERGZJTVZVRHRDcGZBMFhQbjBzcTVtZkFwNE5ZWXfSAdYCQVVfeXFMTlU3NGVpcFlYRGlJc2hTU1AxVVBjeTFVX01DMkpiUjhpRUFpS2tYRkk1NGhxbmIyUVhkS19sY3pLdThpZlVidmxWblJNb0VTdXF5djdISGpValNjWUQyQTBMV3NMbmx3Tmt1RkROek1QY2xXM1NnemduS3JxdG8xYk4xRWk5OVNwLTA0TnlqbVZnNDhXcXpFWGFHV1pFdVBNV0pKcGIwaDJTVVFtT0U2ZHVzbHFEUFRxbHBlc1FKOEs4N1owZGlDbXpGMGNuZjNib2lQR01nOWNoc19BNUJCdm1KVVBoaEFIWDA3YnNhQ2F2aml0RXp1MlFXbjFDR3pjd19zU0hEdVM4Q3ZTTU50c01XV3hWTTBXSjJGbGV1N2ZYU09sVnpHczQwRDFlejdrZ3NCcjU0M3NrRERmSU1WVUR0Q3BmQTBYUG4wc3E1bWZBcDROWVl3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e40ab9ceb8f9d2d9",
+      "incident_id": "inc-d04a4dca473043f7",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNanV4cXZMN3ZkSmNPdlktTDdwQWI0YXFwUVowdVc0MzFVWW0yNkV0aTI4b2FXZ1JoMFBrYjVjVndKSGg4WlQ3cXJMcE50SDlHczlCbVM2MDVmNllVdm8zSU0tRkp3b0RxM3dCZG1TS2xRb3R2SXppWlAtblFKYVlDMElxcG9OT19Dck9QRGNQVlFFVnhqNXdSNmtFbGs1MlRlb3JtMFJVY2dYdVB4Zk1wR3doWTJITGtYMDRVZFpB?oc=5",
+      "title": "Somalia’s Armed Forces Launch Major Operation Against Al-Shabaab Militants Near Basra",
+      "summary": "Somali national armed forces have initiated a large-scale military operation targeting Al-Shabaab militants near Basra.",
+      "original_title": "Somalia’s Armed Forces Launch Major Operation Against Al-Shabaab Militants Near Basra",
+      "original_language": "en",
+      "source": "Somali National News Agency",
+      "published": "2026-08-31T07:36:54+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a newly launched military counter-terrorism offensive against Al-Shabaab.",
+      "related_articles": [
+        {
+          "title": "Military kills Al-Shabaab commanders in offensive",
+          "original_title": "Military Kills Two Al-Shabaab Commanders, Seizes Weapons in Major Offensive Near Basra",
+          "original_language": "en",
+          "summary": "Somali military forces killed two Al-Shabaab commanders and recovered weapons during an operation near Basra.",
+          "published": "2026-08-31T07:36:54+00:00",
+          "source": "Goobjoog English",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXdJaHVxWmtvNk4zVThZSFhtTTRQQ2JEUmhoVk1YX0loUy1aSmdmUXJFdmZWSDNWeGFreDlyTGJmeHZEc1RJcHIxVkd5eEU5eWFnMzF1U093X2RfRmNmang5ZzBMXzBCNXhUeDhSR0tSMkRLR295MFFfX1FoOXlBbnk5OFFzV2drZUpvbk02b3Fld1p2MjNBWkhWMmVxdElobkRQdzBzTnVfVlVjbzNJ?oc=5"
+        },
+        {
+          "title": "US military strike kills key arms broker between Houthis and al-Shabaab",
+          "original_title": "US strike kills key broker in Houthi-al-Shabaab arms alliance",
+          "original_language": "en",
+          "summary": "A United States military strike has killed a key broker facilitating an arms alliance between the Houthis and al-Shabaab.",
+          "published": "2026-09-02T18:02:27+00:00",
+          "source": "samaa tv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaml2ek02M3RlakZIeGRFckk0N0d2ckZ4MjM3ZlRTNmEtdGw3NHRtdUJ4d25YSlNmZmY2WEY0am9vQWs1d2VkN2xqcGNKSkpLYVBlM1NWeW1RSGRxaUhJRm12M2owdTA3dTJSeTl2bnBORTYwLTlNZERIR1VyZGpuaDBQZEdfQTlnSmY0MVdBSWNsYTNOQ254RQ?oc=5"
+        },
+        {
+          "title": "Somali commandos conduct operations against Al-Shabaab in Lower Shabelle",
+          "original_title": "Somali commandos conduct operations against Al-Shabaab in Lower Shabelle",
+          "original_language": "en",
+          "summary": "Somali commandos carried out offensive security operations targeting Al-Shabaab militants in the Lower Shabelle region.",
+          "published": "2026-09-07T07:00:00+00:00",
+          "source": "Shabelle Media Network",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWoydWloeEFHWGZYNzg3QjJ5UGtSZzgwYlBEYUxUMnhnZ0JUbDZvWWJha0JlTEpxbzR4MVFqamFEV1o3RlRYc09mSEVNcVBIUVFTc3JMUHJnZ1V4Q1hmanNaT09xVXB5V24wb210SlVIMW1CQjlpSXVVVWdva1B4WmItcDZxSTQ5WGxnNnIxMHcxa1ZrQXhDd0E1dGZGVkti?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "14cb63ee3721badf",
+      "incident_id": "inc-59c29eee8b851dc5",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWFp0RDNFa21hY3dMV2x5VnlRSW54X3dNY0FIZFpGTllTUUJJeUNLRjdFaFMtSTFaNHdfOGpMVlFlOGJXNndObDQwUDZBdHZMcy05el9EbGRtWm1aRmdVX0VOY1ZBM040M3BrejVtRWV6N0M0aVNnZjN5RVFJeFNCcURPc1hicmp1ZkZ6THpKeFo4TGlNbkYxZFNqcDUzQ0h4cmg1dHZBZ3E2ZVRNQnY5clByajZLWUVUWlpSQndaazBUUEJvcGZRWE9nRk1EUVBr?oc=5",
+      "title": "Major police operation in Franconia results in 49-year-old arrest",
+      "summary": "A large-scale police operation in the Franconia region resulted in the arrest of a 49-year-old individual.",
+      "original_title": "Größerer Polizeieinsatz in Franken - 49-Jähriger festgenommen",
+      "original_language": "de",
+      "source": "Nordbayern",
+      "published": "2026-08-31T07:36:17+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "region": "Franconia",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Concrete law enforcement raid and arrest.",
+      "related_articles": []
+    },
+    {
+      "id": "1247b9c54b922f01",
+      "incident_id": "inc-46b52a75c33bcb18",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5hQi1lXzhIWHJMNDl0ZmZ5ZVlfRmFJc2Z1MV9vVjZLMHJWY1dxc29uenFLQWlCVE9RNVVGYVNicm9JMFFtLUE?oc=5",
+      "title": "20-year-old detained for terrorist attack/arson in Dzerzhinsk",
+      "summary": "A 20-year-old young man has been detained by law enforcement in Dzerzhinsk in connection with a terrorist attack/arson.",
+      "original_title": "20-летнего парня задержали за теракт в Дзержинске",
+      "original_language": "ru",
+      "source": "НИА «Нижний Новгород",
+      "published": "2026-08-31T07:11:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete arrest of a suspect for a terrorist attack/arson.",
+      "related_articles": [
+        {
+          "title": "Suspect in police car arson arrested in Dzerzhinsk",
+          "original_title": "Обвиняемого в поджоге автомобиля полиции арестовали в Дзержинске",
+          "original_language": "ru",
+          "summary": "A court in Dzerzhinsk has ordered the arrest of a suspect accused of setting fire to a police vehicle in a terrorist act.",
+          "published": "2026-08-31T07:19:46+00:00",
+          "source": "kommersant.ru",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qcThQUlYzeHlKUDRIMmhNeXlkZjROWmZyY09ra0RxUXQ1TUd2UkRoNHdST0JkVE5QY0djS3o5VlVnZ184cldPMXFzYUM1QQ?oc=5"
+        },
+        {
+          "title": "Resident of Dzerzhinsk detained for terrorist act near police department",
+          "original_title": "Жителя Дзержинска задержали за теракт возле ОВД",
+          "original_language": "ru",
+          "summary": "A resident of Dzerzhinsk has been arrested and detained in connection with a terrorist attack near a police department.",
+          "published": "2026-08-31T08:04:46+00:00",
+          "source": "нижнийсейчас.рф",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXNVOUFPcEJVMFItUm56cld1bXBSeG44dzFnRkVsRDNzOFNNX2tHWEZGLTljV3cxckFBYS1CNmVZOTNsNmFoOHYtVjYwYm5GVmRFbXNuZTloRnBCOURfYlg3RmkyY2gya0t5dmQ1UUZSZWlBMHQ2RU1VVEcxbUwyLU4zcThWRTVaX1MzcTdIMzJhRFg3b3c?oc=5"
+        },
+        {
+          "title": "Arson act: Young Dzerzhinsk resident detained for terrorism",
+          "original_title": "Акт с поджогом: за терроризм задержан молодой дзержинец",
+          "original_language": "ru",
+          "summary": "Law enforcement in Dzerzhinsk detained a young resident on terrorism-related charges following an arson attack.",
+          "published": "2026-08-31T10:40:49+00:00",
+          "source": "Дзержинское Телевидение",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPblNIaVVmdnpvYTBFOTM5Q1hWYTFSYkFxTlktSkNlNTJ2WlRYYXFlSVhnVGJNVjZXRmhvMnAtVnUxSFJ4blc0T2RTc2ZWcFlxeFBUUHM5aUVyUHVtMjZFTVBraWU4c2wzdWc0MWVyeVNiYV9DSGFocml0aDU4OEZ2YVFZQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c0758f5947768eba",
+      "incident_id": "inc-adc3cf99a028a256",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYXJfU2lXaDB6RzNGSDBPX2JvZ2lqSGwwY0xOQ1ZFMzIxcEhCby1XdXlNU3pidTZHWks1NkJ1ZldsTFJFeDR6WEViblgxa3lOemRjRjZEb1kwLUpyOGgxQnJ3eXVnTnNveDVhSVNnWnhrakd0RUdqMVJMNHI0UHY3SmtRcVUxQmZESDhyaFpfZXJkbEtNRlBBQ1JWMkVJcGZ4cDluaEdzM3d3UkQtVEs4bXhaTE1GMDlKbVE?oc=5",
+      "title": "CJNG allegedly ordered car bomb attack on Zacatecas police station",
+      "summary": "The CJNG cartel reportedly ordered a car bomb attack targeting a police station in Zacatecas.",
+      "original_title": "El CJNG habría ordenado el ataque con un coche bomba en una comandancia de Zacatecas",
+      "original_language": "es",
+      "source": "laopinion.com",
+      "published": "2026-08-31T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "CJNG",
+      "primary_event_type": "ATTACK",
+      "country": "Mexico",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a concrete terrorist/cartel bomb attack against a law enforcement facility.",
+      "related_articles": [
+        {
+          "title": "CJNG linked to car bomb attack in Ojocaliente, Zacatecas",
+          "original_title": "Fiscalía de Zacatecas apunta al CJNG por ataque con coche bomba en Ojocaliente tras rastrear vehículo robado en Jalisco; hay 10 heridos",
+          "original_language": "es",
+          "summary": "Zacatecas prosecutors have identified the CJNG as the group behind a car bomb attack in Ojocaliente that left 10 people wounded, following a trace on a stolen vehicle.",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "El Imparcial",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNm1qR09fbWdBOFdESnBWN09FTHBJeEpsVlU2ZXVtQXlWNDR4WmNXOTBGbGwyN1NxNXEwV0Z4R3lWMWhaR1M5Q1dpUG9WaElCSWNELTZaUFJOOGViZ0h6YkRyRlY2VjAyUkpYaTh1OS1TTmxINXBPeGhCd3ZfUEJWUGRBa1dZNzdLc25PZlE1MGxyalVndk52QzAtSm91cmRwMXMyMkl3d3VHYUV5VGRSYmtUVGU3UGhqZEt0ZV9EQ3RBSlhUSnpIeGRxbUV4ajQ0bEFEQl9YZmVSOFNNY2xFNGlGYU9MNmtyWHdKc05Dc0RFVk5FX3pOSXhPazBUZUxBdTFVcE1WeDhJeHpqV3fSAagCQVVfeXFMTXlmd0JOT1dtajhEYXVFVHlTWWFsX0JJUFZ5eUxwR0FYV2RuVzRYTUdxOTRsUEZZRUNvNTU1N3V0VmZpUjVialF2OVV4NFhxU1BlVXhPTk9vWlZkZ09LTEJfYWs4UTU3NXQ0Q0F3SjhSSUZGNFdNNDVpMnJVano2R29rY2w3RnhSSERoM256RG0yX3U2ME9wRThRNVBwaGlrVm9oY3hObktXZDRucFdLQkRZMXVQa1lKTnZZd21LdHlqd3JlQmNSRC15UWxkekRfa18wLUxNbEhfQTE4YU5oZWdRdWZQT01RV1hhTmJZbVhoS2staWtESEZSTE5FN0w0TnpFcldvekYtVGJLenpjaHlxMHBDY1JwOHBNdnlERzVUWk9vRXFhODM?oc=5"
+        },
+        {
+          "title": "Car bomb attack in Ojocaliente, Zacatecas, linked to CJNG",
+          "original_title": "Lo que se sabe del ataque con coche bomba en Ojocaliente, Zacatecas, vinculado al CJNG",
+          "original_language": "es",
+          "summary": "A car bomb attack occurred in Ojocaliente, Zacatecas, which has been linked to the CJNG cartel.",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "El Universal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRWhvUTYtclpNX0ZMVzR5bGN3QmpWbFl1TTRaVHZ0aTIwOFcySm1iU3hxdTd4UkZPREo0eUNqN1d5djlZYnZNWEhaWnpBUnRFQWlhc3o0RTZWMDZNQllOTmZ0UjdtRlBvXzZWUlRJeTFRT2w3cDRPSGd6Q0k4ckNBODJsalB0QjNadWxaaWhzbjF1aGROdnZEbkxGM0J0TmRFNG5NaXhDR1pOSzNPcE5qY3J0WDZYekFRbEdXMmx5M0JnbDhESmdmTHUzTGdQUFRySVJycWc4N3FpVVN2Mm1qSWg2cW1zdHdHdXJr?oc=5"
+        },
+        {
+          "title": "CJNG suspected in Ojocaliente attack",
+          "original_title": "CJNG estaría detrás del ataque en Ojocaliente, Zacatecas; surgen nuevos detalles",
+          "original_language": "es",
+          "summary": "Details emerge suggesting the CJNG cartel was responsible for a recent attack in Ojocaliente, Zacatecas, Mexico.",
+          "published": "2026-09-01T07:00:00+00:00",
+          "source": "UnoTV",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnVCSVVKcFFYRHZ2NUxISFFQTERCd0RjMG1QMWNIUGpOZFJmUUMySS1ZbmZySmhSeUt0RFAxQXhvaTlOV3NBX3IzNW5kNkxSWk91Q1dqRHRtRDlNaGdkaldZQ2JXRHBIcU9XaC1pNVkzNUludUtiZ2JKTWdpQjdqOEJuWktsOTJTZnRKd0piZkVaRE56VFBMQV8tYlJidG0yRG5vQzFxSnB6MXZSR1dIMWhHcmFSTlZfNFFN?oc=5"
+        },
+        {
+          "title": "CJNG linked to attack in Ojocaliente",
+          "original_title": "Apunta al 'CJNG' autoría de ataque en Ojocaliente, Zacatecas",
+          "original_language": "es",
+          "summary": "Reports link the CJNG to a violent attack in Ojocaliente, Zacatecas.",
+          "published": "2026-09-01T07:00:00+00:00",
+          "source": "La Jornada",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOE9mUzNabGZNMFY5NzFTdFR4VUhGU0xzTFFweWRhR3J4alhEeElma2czX1pXOGNwRm5nSVFZY3dJZ2JPbHpsb2lOeFBBZkJKTGh0dDcxdjV5MmNXa0RKSGw5Ny1SQ3JZQ0dFLXVZLXl0d2RXWUVyRjE1YTJxdWF1ZGdxbGdEVndUNDRzUzd1NDhxZWw2ZTdQT2I3SEd0aUtGTkk4TFlia3Nlek93TDZ4Yg?oc=5"
+        },
+        {
+          "title": "CJNG suspected behind car bomb at Ojocaliente police installation in Zacatecas",
+          "original_title": "CJNG incrementa violencia en Zacatecas: cártel estaría detrás del coche bomba en instalaciones de la Policía de Ojocaliente",
+          "original_language": "es",
+          "summary": "Violence escalates in Zacatecas as the CJNG cartel is suspected to be behind a car bomb attack at Ojocaliente police facilities.",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZW9yQ0I2X04waUJGT2ZYcUNuT2F2MmhUREljazJMQkpSbEN6T2ZQb1pyOThYdVc3LS03SUlFRmVqejdOdmRKWG56VUVaUThpRllkb1k0TnAzUWxVWnp2ZXRnUWl4OERPb29VSVhObG5TLVRUdXNVM1RXU2JGS0diN3Y0cFdtY05hUk9FSENiTTBnZkpjVndrZi1SQzZGTHFscW9RTTkyTzFENzktaFZmUkhReEdDVzZGVFdEZ0ZNTnItSWJfUkZrZ3pxa1JBZEhIMGxtMWw2LXM1TmpxdEJXVURmT0s0RVF4QUhGcW1Kb1ZMdTR0ZDRB0gGSAkFVX3lxTE94WU1NOGZJR3Vkb1ZtbkU4ZUJOeTl2YzlOZGlIZWkySGZ6T1VqQnIxRGJ3OVRDZERmYUR2VVZOYmZsTWFCMXVoNjFEaENwcFVWQ2FEUjZWMmdpX1pJLTVvMU4zeFBOaUg5WktLUVhMbW1DaGNUVF84R1pISG13TTY2M0ctTkV6NkMzdDE0Y091S0tVVjl3NXhPZHczOEpYQ1hLeC05RUZhSjlxTTRTSEdVaVNZZy05aUFmaWpKcHNjeWwyaXppM2xsMFduUU5mX0NLSUdwdTVHRllydGtQSGNFWDRHZHNadTh5d2ZkQnN4cEpGR0RPZWJnblNKV0syMzAtSXN0UnZMSW40WjFFaEx6ZWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d2be2a5ddc6292a5",
+      "incident_id": "inc-10c1396bc9d4afdb",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY2sycnJ6MmtBNmt0ZGNwWUtjRHlpVjVJZ01fbHU4TGpic0xFTVdSdjBkeUR1RG1oYi1pc1JTU21oRHQtX09KQW5OU0J4RWQ1ZDJDX2ZobFh3QmRxODFzN3Y2Nk1hc0Z5b2dwb05hWWV3U194a3Z4R1FKbS1pa1pCejl0ZWdyTF9TLW9oSWlHbW1Vc1ZrR0pjZ0Zn?oc=5",
+      "title": "Car bomb explodes in front of Mexico police station, wounding seven",
+      "summary": "A car bomb explosion in front of a police station in Mexico wounds seven people.",
+      "original_title": "Car Bomb In Front Of Mexico Police Station Wounds Seven",
+      "original_language": "en",
+      "source": "Channels Television",
+      "published": "2026-08-31T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Mexico",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete terrorist-style car bomb attack against a police installation causing multiple injuries.",
+      "related_articles": [
+        {
+          "title": "Zacatecas Government Points to Jalisco Cartel for Car Bomb Attack",
+          "original_title": "El Gobierno de Zacatecas apunta al Cartel Jalisco por el ataque con coche bomba",
+          "original_language": "es",
+          "summary": "The government of Zacatecas has attributed a car bomb attack to the Jalisco New Generation Cartel.",
+          "published": "2026-08-31T17:52:03+00:00",
+          "source": "elpais.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYjBVdWZNNTBuYjRRN2JLOWxlM3l4V1dJTjJlSTBzRXVVeXBhY1pWSXlxbkdMYThwOHN1SVNpYTE3MjVtTk9MSmRSYVZlLVpneXNXdHoxTU4zQ1dMbnYtX1RDQndJc1JtdkRBTjY1SFlRLUgwekM4aERMMGN6cE5LQ0k1S0FKY0RNS1h6T19CRG9VU08xdzJhUmE2a2diRm5GRldjNk96cDlRM2JITktrdEFOZHlVN0NWdl9keTRZTTRfamFtbmVnZlFibUpnZi1aTFHSAdIBQVVfeXFMUGIwVXVmTTUwbmI0UTdiSzlsZTN5eFdXSU4yZUkwc0V1VXlwYWNaVkl5cW5HTGE4cDhzdUlTaWExNzI1bU5PTEpkUmFWZS1aZ3lzV3R6MU1OM0NXTG52LV9UQ0J3SXNSbXZEQU42NUhZUS1IMHpDOGhETDBjenBOS0NJNUtBSmNETUtYek9fQkRvVVNPMXcyYVJhNmtnYkZuRkZXYzZPenA5UTNiSE5La3RBTmR5VTdDVnZfZHk0WU00X2phbW5lZ2ZRYm1KZ2YtWkxR?oc=5"
+        },
+        {
+          "title": "Car bomb explodes in front of police station in Mexico, 7 injured",
+          "original_title": "墨西哥警察局门前汽车炸弹爆炸 致7人受伤 - 国际 - 带你看世界",
+          "original_language": "zh",
+          "summary": "Seven people were injured when a car bomb detonated outside a police station in Mexico.",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "Sin Chew Daily",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVTJtci1QMnVFenI4M0lXOExhX0VtUkFHQkRodVFiaFFXdEJGOVFUZkdicHBPc0c1MmhoM0pKS1U1WWV2bVI5NDdobFExRHhpWnozNXQ4NDZxWVNhMUplZFQ4NTJRalo0cGZKNnNPeWZJMWhhVnM3QkV4OV9NWUpONkhqVlM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "82069edd3bebcaca",
+      "incident_id": "inc-10c1396bc9d4afdb",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0kyS2U2dG5QU2dDb3JPclFhUXg0T3ppY3otcmJZZ0xOVFpVWnlMUFhTSnRVaTRLSU9RZHpDRWgyajh2LUc1enFaWVZtcGlucFRCRW5sS1E5cUtSOE94Uk43SU1Ia2dnYi1URkt3dF8wSU8zWjQ0dVRmejBhNktlS1hQVXVfNXVHeklpU1Y0VFIwVWxoN19rVUE2ZGVXZF9mbGlrRkpELXVHaVBTQUtXT0dnTG9yU1k3c1h1QzJGc18yaVFCVDZQVzBqaElDazg?oc=5",
+      "title": "Suspect arrested in Mexico following car bomb attack",
+      "summary": "A suspect has been arrested in Mexico following a car bomb attack near a police station.",
+      "original_title": "Voiture piégée au Mexique | Un suspect est arrêté après un attentat",
+      "original_language": "fr",
+      "source": "La Presse",
+      "published": "2026-08-31T07:00:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Attacks",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Mexico",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Arrest update following the recent car bomb attack in Mexico.",
+      "related_articles": [
+        {
+          "title": "A car bomb attack near a police station in Mexico caused several injuries.",
+          "original_title": "Un attentat à la voiture piégée près d'un poste de police au Mexique a fait plusieurs blessés.",
+          "original_language": "fr",
+          "summary": "A car bomb exploded near a police station in Mexico, leaving multiple people injured.",
+          "published": "2026-08-31T08:35:51+00:00",
+          "source": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVFOdkNJZ3cyR1M0TEFhTl9BT1FSR1dpTVhIOTc4Q2lsZ0V3b3BXYy1NYlBpVHMtS2VacE9RZnhwczRyMTJ2d3ZWRENwSXJ3NC1CNDFFX1NKYTlwYVhxVFFJdzVmc2xZTzhyM212RllBN01ZSjJsV0ExMVBBeVE2V1pLV0s4T2tlRllHMFg0V3o?oc=5"
+        },
+        {
+          "title": "Mexico: Suspect arrested following a car bomb attack",
+          "original_title": "Mexique: arrestation d'un suspect après un attentat à la voiture piégée",
+          "original_language": "fr",
+          "summary": "Authorities in Mexico arrested a suspect following a car bombing incident.",
+          "published": "2026-09-01T19:35:00+00:00",
+          "source": "dhnet.be",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd1FTZXY1eWZkTG5WbGpvN1lOeHYxa2g3RlQ5NWJJY1pWdHRtNGNTeV9YOW5fM1FxZ0dsN0Y0cWdGWUZ1OGdyV1QzREJoa2s4N0sxM2J0d0E4N3hRUE5IWFpFNVB3VmZyM0hBbTZuUDNWRHdaa21fdVlBU2xWYzJESllYNVYyd0d1TUpVSkIzVFJhOW5mdVEzU1oyOFVndXR1OFpiNDJ6TDJpTm9PUlkzVl9hUGVYZG1kNlhLc2Iwc0FBUzV4eElkR3RHN0VIaGotc2t5eGdEUVlvNHlQeWZyS3dB?oc=5"
+        },
+        {
+          "title": "Mexico: Suspect arrested after car bomb attack against a police station",
+          "original_title": "Mexique : un suspect arrêté après un attentat à la voiture piégée contre un commissariat",
+          "original_language": "fr",
+          "summary": "A suspect has been arrested in Mexico following a car bomb attack targeting a police station.",
+          "published": "2026-09-01T19:39:43+00:00",
+          "source": "Le Figaro",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRndXTi1uU3hYZC0xTXZFbi1PR0xKanNGamg5X1VILWFsVjRJQkxQUGRiLXRNUGpLR05zTVFWbG1vVnZZbGRFa3Z4bFFrNmxDQ2RKOGg5TWNxay0zVE9rLTJyWFVJWHZ3WkYxaWNlNVMxN1VSR3hvRmRHT3BheHZublFhSEFPbWVmS0VmTDhCb2xpNlZjNmVJeU5GeDQ1WHlrb05ta21IV0ZfZjZhUmhxZl96YTdtZ29uamdmTXZ4UTRnUHN1WVVGOUV3?oc=5"
+        },
+        {
+          "title": "One person detained for the attack on a police command in Zacatecas",
+          "original_title": "Detenida una persona por el ataque a una comandancia en Zacatecas",
+          "original_language": "es",
+          "summary": "Mexican authorities have detained one individual in connection with an armed attack on a police command post in Zacatecas.",
+          "published": "2026-09-01T16:45:59+00:00",
+          "source": "elpais.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQXp5aW4tQWJsM3pmUUFOM21qMDlYc0IwaUtUck14c3VSR0dfVktMbUxhM3FuLUNGTi1vbEZmb3pmWUFWY0VBdFhPYlNVM0djUGNvQTBOdWNBWXNqNkRWcHNjR04zMHRBY183SUZuNHRrbElGaVRqNzEwSUR1akNwal9MSEhMdmI0NHdhNV9JbXBwUUVBTk1BZW1VUjJuemg5eHlIa3J0dW1ramPSAb8BQVVfeXFMUE9qOGVDWEVBeFVWdXFZdEI0czVKUWhTQjFqWl9NSjhiMUNFV2FnUk4yTDNobUN5NTlOOE1aZ0FhSXlZSzNZRzdNX2t0Z0pjMmp0R0YwcG1oMlVkWEx1NWtZUGc4ZjhxMnJmRjlYcVVTRlRHT2dZc2V3RVYyT1ZYcHVLYkdleGNHUkhIaVRPeGYzU29ZYUJXamxSXzZENlpRSFZqLUpfbzNQWkxzLTczcHprcEQxZkp2ek54Mkozc1U?oc=5"
+        },
+        {
+          "title": "Car bomb explodes in front of police station in Mexico, 7 injured",
+          "original_title": "墨西哥警察局门前汽车炸弹爆炸 致7人受伤 - 国际 - 带你看世界",
+          "original_language": "zh",
+          "summary": "Seven people were injured when a car bomb detonated outside a police station in Mexico.",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "Sin Chew Daily",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVTJtci1QMnVFenI4M0lXOExhX0VtUkFHQkRodVFiaFFXdEJGOVFUZkdicHBPc0c1MmhoM0pKS1U1WWV2bVI5NDdobFExRHhpWnozNXQ4NDZxWVNhMUplZFQ4NTJRalo0cGZKNnNPeWZJMWhhVnM3QkV4OV9NWUpONkhqVlM?oc=5"
+        },
+        {
+          "title": "CJNG suspected in Zacatecas car bomb attack",
+          "original_title": "CJNG, principal línea de investigación por ataque con coche bomba contra comandancia en Zacatecas",
+          "original_language": "es",
+          "summary": "Investigations into a car bomb attack against a police command center in Zacatecas are focusing on the CJNG.",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "vanguardia.com.mx",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSEVVNlU0Qks3QUNrOFRPODY5X3Y4YnNqREVhUjFpMjBWZDduc1B1a2xWaDVOOVhzdVRkOTNXNzViSHhZMEZEV2YxeVp5eGU5Ync4aVpBeGhNQnNRYUxRS3lidUJzOHZzVzUyaFZ2RVBFUXRlYnFkM1dGRTF5UTM4LUlvazJWWHZIcmhSaDN1cDdqdzBobVphUjFYRzdWaE9jUDNVTklJYVFWRWVKU3lONTRhdG04aEF5MzdSZTdXaXFjWHdUalc1Ti1FcE5Td2F5ZXVOcnA3cThLd2ZWWVVjeklIcw?oc=5"
+        },
+        {
+          "title": "Fiscal de Zacatecas liga ataque en Ojocaliente con el CJNG",
+          "original_title": "Fiscal de Zacatecas liga ataque en Ojocaliente con el CJNG",
+          "original_language": "es",
+          "summary": "Fiscal de Zacatecas liga ataque en Ojocaliente con el CJNG La Silla Rota",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "La Silla Rota",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWFJYSkhkZXp1QzlhaDMyNUtHMGtGY1pkekl2SkxUeHlqV0ZSQTdwTXk2TnIzbW1FS2VnWU0yclVnaEM5SEk0VDFOTm9PbTJvdHp2R0xsT05JTS1oRDkySWQxSHl0Nk1UU2k5WVNreWd2ODZhWmZnSThiVlZaVHZtTnRNZUJ6SUpGdmZtWjZhM2lnQkpGaGd5aERRSVdLb3pvOHB5MlhTcllIMm9rUzd4RmZR?oc=5"
+        },
+        {
+          "title": "CJNG habría perpetrado el ataque con coche bomba en Ojocaliente",
+          "original_title": "CJNG habría perpetrado el ataque con coche bomba en Ojocaliente",
+          "original_language": "es",
+          "summary": "CJNG habría perpetrado el ataque con coche bomba en Ojocaliente El Universal",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "El Universal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEI1OHdFTXJKdmtsbEZ0eUdxRS1qa2Q2TGlkOEV2RFEwNFhRSkdENHZQYTVFTHJidUpqSmtybkI2VUpLMzJXbFhobUVPX2M2enNzdXFmdXh6N0VzY2xSUmhKSEs4WURqT3NwamZXeFNOaDNMUlRucVVpRFEwNmFpQmhlOTlubWdqZ1oxb3VRQ2tDaWlrMFh3S2VsYlhaQjlWV0ZjOGtLblR4a2YwUXBVeTF0eFMtQTV4NUIteElxdUJ1Ulo4eXdzYUJ0WGx1UzhvSWVNVXQ4Sks4N0ZvRjZBTldLWGI2d29BZUQw?oc=5"
+        },
+        {
+          "title": "Lo que se sabe del ataque con coche bomba en Ojocaliente, Zacatecas, vinculado al CJNG",
+          "original_title": "Lo que se sabe del ataque con coche bomba en Ojocaliente, Zacatecas, vinculado al CJNG",
+          "original_language": "es",
+          "summary": "Lo que se sabe del ataque con coche bomba en Ojocaliente, Zacatecas, vinculado al CJNG El Universal",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "El Universal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRWhvUTYtclpNX0ZMVzR5bGN3QmpWbFl1TTRaVHZ0aTIwOFcySm1iU3hxdTd4UkZPREo0eUNqN1d5djlZYnZNWEhaWnpBUnRFQWlhc3o0RTZWMDZNQllOTmZ0UjdtRlBvXzZWUlRJeTFRT2w3cDRPSGd6Q0k4ckNBODJsalB0QjNadWxaaWhzbjF1aGROdnZEbkxGM0J0TmRFNG5NaXhDR1pOSzNPcE5qY3J0WDZYekFRbEdXMmx5M0JnbDhESmdmTHUzTGdQUFRySVJycWc4N3FpVVN2Mm1qSWg2cW1zdHdHdXJr0gH_AUFVX3lxTFBvNGQ5Yy01dnZ6eGgtVl9aMDlaclNiaUpqaFEzcDZieWloZ2ZUeVE0dzBoYl9SSWhjbHVsMTRhYllEc3NlalJxVEh2VDhsTFRmS2g4ZmxvYVFHeXB1SHVZTlc0WUNKRFFRQ3ZBLXVxQmRVMnF5dFVMaDNXM3VISlVZMkNsRy1LNDFJdDJlN004SklubEZKbjRReEhZZkpra1dScEpPM2VKLUpON3E5cGl3WVFwanpiTDAwMVRqNlhEQmtHOE1TNWh6dUVwRUNHU1VLaE54MXYwNkhucTZqM2wzVTdpREZVVDZRRXFTSkZTQjVlcDBYbVBEQzE1WThKaw?oc=5"
+        },
+        {
+          "title": "Adjudican al CJNG ataque con explosivos en Zacatecas",
+          "original_title": "Adjudican al CJNG ataque con explosivos en Zacatecas",
+          "original_language": "es",
+          "summary": "Adjudican al CJNG ataque con explosivos en Zacatecas La Jornada",
+          "published": "2026-09-01T07:00:00+00:00",
+          "source": "La Jornada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iaDYwYWo4VE5KNWQ2UkFUYkxpdGw0Q1NGVnU1VHRYWURDLWVwSVZ0VFh3eVdhaVE0SmplRU03MnJzZUgtNWdUU2xsQVlpQ1VyTllUVldnYUQwNjVPY3E3M3ZiVkM?oc=5"
+        },
+        {
+          "title": "Gobierno de Zacatecas detiene a presunto sicario del CJNG tras ataque en Ojocaliente",
+          "original_title": "Gobierno de Zacatecas detiene a presunto sicario del CJNG tras ataque en Ojocaliente",
+          "original_language": "es",
+          "summary": "Gobierno de Zacatecas detiene a presunto sicario del CJNG tras ataque en Ojocaliente UDG TV",
+          "published": "2026-09-01T07:00:00+00:00",
+          "source": "UDG TV",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY0kzZXFHUi1CbGwybmVjazBxelJQazhHVUZuTXRTZ1J4NjFjeHZfTFNVZmx3aHZUbVNfa3ZzUWNvZl8zcDMzTjZ6S3pPRHozR2Jsb3F4TjhVM24xLTV3TEluM1VVOHh0MWJaY0p5Vi1vbm9xbGk1dWhpa05BVm9JX3o0c1QwM1VxYmZ6NU1OZENydmFHa3I4?oc=5"
+        },
+        {
+          "title": "Fiscalía de Zacatecas atribuye al CJNG ataque con coche bomba en Ojocaliente",
+          "original_title": "Fiscalía de Zacatecas atribuye al CJNG ataque con coche bomba en Ojocaliente",
+          "original_language": "es",
+          "summary": "Fiscalía de Zacatecas atribuye al CJNG ataque con coche bomba en Ojocaliente Debate",
+          "published": "2026-09-01T07:00:00+00:00",
+          "source": "Debate",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM09lQzlQeS1PbXMzOENKLTg4R192Zi01LXBNX1lJUUszZWQ3U01fNnNPNHRxbTh4QVNjVHhFV3F3eVRFRXB5ckdMc3ljOFJTVVBoOWxRNGZTOFJncHo4N1RtWkRtM2t3RnN2Rk0tUnNPWlV2Wk9saUlKdlgzMmZZX01JZFNzaS1DcV9YS3Nqa0ZySWp0d1lBQzY3LVMyNEEtc2JudVFvRTh5X2dXVFltbENaWmNZMmhRQlhuR0IxSUl4ckJOUXlfRjVCLWM?oc=5"
+        },
+        {
+          "title": "Suspect arrested for car bomb attack in Zacatecas",
+          "original_title": "Suspect Arrested in Car Bomb Attack Against Police in Zacatecas",
+          "original_language": "en",
+          "summary": "Authorities arrested a suspect following a car bomb attack targeting a police station in Zacatecas, Mexico.",
+          "published": "2026-09-01T07:00:00+00:00",
+          "source": "teleSUR English",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3pXMVh5ZXR4R0MxRkdoNDFUajItLVV2UEVad0twaUFEbXBMM3FQNlVTVFBTQTVQQnREaWZPZUhNWkUzMGRTR1REcTM3U2tkN3VlMDBwUERGQjNhSmdxZ3lGX19CTURzSDI0QkRoTW81Qk5kbk1va2hLX1M2b1NjVUhZZTV4TUg1empBWDRPSUp0aE5rZndzX1VhSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7830563e23bbd5e2",
+      "incident_id": "inc-7d693757cb27beb0",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOGkxdWdJN3dfdUpQb1pCcmVWTVI2UG1GWElZUWVJWGhBMHgwZTJkUFpydXVMZHJPbjNpb1BjZkhOVzBXTzhrV0tQMGVGRjFkNl9UMS1nRUNZWWZQV3EwWHN3ZVVyNHZoSG01UnFGWkxHRlk0eFN5azVmRWsxZzZ3OWFnT01OOE41YXhseGgzSjNESlnSAZgBQVVfeXFMTWlySmttMW0tdDU0dWtlYjJOcm9wWkp3U2s5akNDRkt0S3R6RDdvZ0lZOE5lUUppNkFzU3RNdFpjTkVCSFd3NndFUXRMYXRKVXNKYllNYjdhM19DdnpfMnlQZjlTd3o0MGN0WGxJR3FuQXZNdlg5bVJnelpWZ2xfNUpiNlY2NGQxbjFVQWNlV1ZPZmx3NzVvQV8?oc=5",
+      "title": "Death toll rises to 68 following attack in Al-Bab",
+      "summary": "Following an attack in the Syrian city of Al-Bab, the total death toll has risen to 68.",
+      "original_title": "El Bab’da yine saldırı: Hayatını kaybeden sayısı 68’e yükseldi",
+      "original_language": "tr",
+      "source": "Yurtsever",
+      "published": "2026-08-31T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Syria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Casualty update regarding a major violent attack in Syria.",
+      "related_articles": []
+    },
+    {
+      "id": "2b9c62bf6cf152c6",
+      "incident_id": "inc-a39335b181090427",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QczJPZEVTX3Zua1l2enN6M2dpTEZFV2d4d2lOOU1JbUtFS0hxYXZJSy1YNjR3RGdhbDhYbmZHRU91eVBXcnVIc0FfMWpBdw?oc=5",
+      "title": "Due to terrorist financing: Ultimatum issued by Israeli banks to the Palestinian Authority",
+      "summary": "Israeli banks issued an ultimatum to the Palestinian Authority over terrorist financing compliance concerns.",
+      "original_title": "עקב מימון טרור: האולטימטום של הבנקים בישראל לרשות הפלשתינית",
+      "original_language": "he",
+      "source": "c14.co.il",
+      "published": "2026-08-31T07:00:00+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "FINANCING",
+      "country": "Israel",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Concrete financial compliance enforcement / ultimatum regarding terrorist financing risks.",
+      "related_articles": []
+    },
+    {
+      "id": "1b0ca4bd0e94f9fe",
+      "incident_id": "inc-38d689d07f7ff7eb",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORDFmQWFpRHJKR2lLMWFmSTF1WnI2R0ZPeVZpemh4REVXZjdxOVZseDBYS1ZVaUdIRmlrZGFvNnZRMXRFeklneWc2Y2lzZHFaOEViTDZhMUtwbXdCNDl4cnVJQkd3TTFxNlZRSVkzZEhTTW9xN1RkbkFsNFJmUVBUcm5RUXpGM28xLVZaaV91Y2NnWTM1WHB0ZHZjay1udWFQVUtuNmtSSE02aG9IazViWElzMUJOM09WSFhCLUZOMFdTdHZFZ05MMzJmcktMRXpuQm5oRlNXbzdIcUtyR3FtalRCdUJMVVdvcllKYTMyQdIBigJBVV95cUxOYjdOaEdzcWZVM2FEYVROZUIxRUdjQ2llVFY2ZXM3Y2JUYUprN0w5ZmtCQlJtUUQ4NDIyQUpDcFhPTFVYdTJud3VRWGZHY21OWndvZm56ZFRxS2F2SFE4Y2RNcUVkYTBBNlp5YWxSdGdoTWJpd2l1R1dzQUdobzFabUM2ZXdRdEstN3NkY1hHRlhHTW5pZE40Z2dlMWJFNGZmenpwWndVV1ZVNmlEX1FnZE1sUURGeXFwUUFzZGhPblRWb2l1aTlVRkpYRFNZN2d3OXFxSVRQR0ttT0xiUzdnZHdiUE52V1Nab1dTMWhCRC1wQ0h5TTJ1X19acVFLclVvMV9haXdib2poZw?oc=5",
+      "title": "Tren de Aragua's role in Ronald Ojeda kidnapping",
+      "summary": "Reports provide details on how the Tren de Aragua planned the kidnapping and murder of Ronald Ojeda in Santiago.",
+      "original_title": "Así fue cómo el Tren de Aragua planificó el secuestro y crimen de Ronald Ojeda en Santiago de Chile",
+      "original_language": "es",
+      "source": "Infobae",
+      "published": "2026-08-31T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Tren de Aragua",
+      "primary_event_type": "ATTACK",
+      "country": "Chile",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Details on the operational planning of a past attack/kidnapping.",
+      "related_articles": [
+        {
+          "title": "Instrucciones de la cúpula del Tren de Aragua: revelan detalles del secuestro y crimen de Ronald Ojeda en Chile",
+          "original_title": "Instrucciones de la cúpula del Tren de Aragua: revelan detalles del secuestro y crimen de Ronald Ojeda en Chile",
+          "original_language": "es",
+          "summary": "Instrucciones de la cúpula del Tren de Aragua: revelan detalles del secuestro y crimen de Ronald Ojeda en Chile ADN Radio",
+          "published": "2026-08-31T07:00:00+00:00",
+          "source": "ADN Radio",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX2ZJQ0dzTTIwTFdXampOMWRKeVNiUHUyZHBvMlE5RFFnZUxhLXRoU2pUMkNoVXhiZ25kbDJlX0hWYlBpUUs3SWpLNjZIOFh6cFRvQmtYSkZSZllfRFJUakZMUVphU0c0QVVFVFRLcWVFclNrUXlxVVdwZ2hCM1JBSDlCZFJmYk5aWHNGYURBd3E2ZDc4TEtYR2I3bVBVWFFWbWFRekE5VlB6aFMxYWFNMXRZdUxnTG5KSkRKRk1UMmdsb25jUjlQVVV1ckVhaWZfTVBhSlNINW5uMF9PVHJz0gHzAUFVX3lxTE04dUxBckw1b1FUUFg2RFdGYUpXTXFDbW1QQVl0YTdsZjJwRnR0Wl9hckhTeXplSGdubXJZUkFBN1NiODFZaVJuaVo2eXdGM2FpbFMybmNiamhVc0Q2QVdyTnRrYTJwNXBqV0FlMkZac0ZVMGhpOUp5cmhESEc3VFJ2SmUxOTRDcUdMclBsRGZCLXpzZmhRMDhMZTJGR0hrcWtENVg3ZEV6RTNZbjhSdVRobnZ2WFdKSm9XNVN1aXZEWWNTZ2JNR1JBdlkwV3UzN3VDRWRlN0MzMmI2Y2Z0TUpjcDZqZFpVb2cyTkhNS3RPbmZxZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "76b8b761708858ce",
+      "incident_id": "inc-92ac02ed2e6eddfc",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMDkxRmRicXVWSnp3ZldoNWl3dGtzYlIwMHZQazZ6alowR0VlM0RxNnM4dTFqY3ZLQlFmbVo4QWtZV2pUT3hpVExIWG05TzlJU1F3V2NJV0xjSlBfTGlvcXlfNlBCR25nalFxMFBRcWhSYkpJSldzdDFGTXo1dGY3bzJkSEhrZ0E?oc=5",
+      "title": "Turkish-Somali forces free hijacked cargo ship off Somalia",
+      "summary": "Joint Turkish and Somali security forces successfully rescued and freed a hijacked cargo vessel off the coast of Somalia.",
+      "original_title": "Turkish-Somali Forces Free Hijacked Cargo Ship Off Somalia",
+      "original_language": "en",
+      "source": "gCaptain",
+      "published": "2026-08-31T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "",
+      "primary_event_type": "PIRACY",
+      "country": "Somalia",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Maritime piracy rescue operation freeing a hijacked vessel.",
+      "related_articles": []
+    },
+    {
+      "id": "fc284169b59939e0",
+      "incident_id": "inc-08d23f50b3ac76e7",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oaEgzTHhNajNEejlpVVQwOGJ1eVRwbG4xTlpXS1dUT2NxTGJNVFAwdkJPSnZCaEsyMnczWkJ2eEwzRkFFZjhCeE9SUG9rZw?oc=5",
+      "title": "Two Crimean residents detained for passing military facility data to Ukraine forces",
+      "summary": "Two residents of Crimea have been detained by the FSB on suspicion of passing information about military objects to Ukrainian forces.",
+      "original_title": "Задержаны двое крымчан, подозреваемые в передаче ВСУ данных о военных объектах",
+      "original_language": "ru",
+      "source": "kommersant.ru",
+      "published": "2026-08-31T06:52:57+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Ukraine",
+      "region": "Crimea",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete security service arrest of suspects for passing military intelligence to adversary forces.",
+      "related_articles": [
+        {
+          "title": "FSB: Two Crimean residents arrested for passing military facility data to Ukraine",
+          "original_title": "ФСБ: двое жителей Крыма арестованы за передачу Украине данных о военных объектах",
+          "original_language": "ru",
+          "summary": "The Russian FSB has arrested two residents of Crimea on suspicion of transferring information about military installations to Ukraine.",
+          "published": "2026-08-31T07:51:37+00:00",
+          "source": "kommersant.ru",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwakZnVHRfR1FqRlBQOF9ER1NQWXdwRUF2dEpCWTVxQnJnbzd4NlU3RjhBUy1CTTJaNW5rWU5MVXlmdGl4dzQtbEZVdFdDQQ?oc=5"
+        },
+        {
+          "title": "FSB detains Crimean residents for espionage and preparing terrorist attacks",
+          "original_title": "ФСБ задержала крымчан за шпионаж в пользу ВСУ и подготовку к терактам",
+          "original_language": "ru",
+          "summary": "Russia's FSB arrested individuals in Crimea accused of spying and plotting terrorist attacks.",
+          "published": "2026-08-31T07:33:34+00:00",
+          "source": "news.newizv.ru",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZTJLYjY5Q0tDTGhQSjFlZGVDZGMwWm5GTmtVVnZjWTlQajVVeElidHdlNGpaWERqTUlSNS1SdlJpRUwzWUJGeG5SZk5jbTFlOHFEUzl5YUtSZzREaVRlMFVDcml0T3hmS1NwRmVnOEFpTVBHa1dGbGRZcUg3aXA4RGRwQ0FNeENqU3hMRjNWWWlDU191MURKNU1hOENYOVNRRW5GZDBqMWotWTZmVXB1TGZKTQ?oc=5"
+        },
+        {
+          "title": "Two Kiev agents preparing terrorist attacks arrested in Crimea",
+          "original_title": "Двух готовивших теракты агентов Киева арестовали в Крыму",
+          "original_language": "ru",
+          "summary": "Two individuals allegedly preparing terrorist attacks on behalf of Kyiv were arrested in Crimea.",
+          "published": "2026-08-31T08:09:05+00:00",
+          "source": "nsn.fm",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX05jcUJrTkh4dEJQXzdYNVJDVHhLSmpYb2RveGF5Qy1rTXA2OFdmS28zck1kOGN6aUU5dUh2dnVpdHN3LXpKQU9IRmZiOUZ6ejhZUFAySGUtN3JCS053SjREdEY2RzItTUFnV0h5TDhQS0FKa2xDY2duVjBLYW5NV0ZVdWZjZUZN0gGOAUFVX3lxTE8zQzByQnhvNm9KdEpES0RDNnFrazFxRGUxRUZibC12YlJ5NmFCRVpvRVN5Y1dBSUNkMFdNMkJrWjlqbWtxMGNJSkYtbXhPbXpTNjZuNHp4ZThURmVGb1Z5QUNlcHNlVzhxOC1sN3FQakhlTm04TTVteVNDeDZmQ3lHNENEYnIyYnpvdWhmQWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c6ac9fb5950202a5",
+      "incident_id": "inc-545206d8d9a19849",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS1dvY08wWUVmMGNwR3hXbVR4anpDeXoxcndHakhnUzRqNk9Ub3ZqcEhsUUdHTTM3dGxuODQ4bXpNRGkxQjhyTmR5QkVFR2FKVTVaOEhwUi1PTTVSal9xZjd2ME4yUjhleFFSMUFHc1RmNVBUSjBtNUhpRndqb25sVi1HaDBmYmpyR0xFY1lKTVgyd2pSdlBJMEYtb1lMTTVkU2Vya1FjSjR3ZjZnQmlEbnlHeW1ZSmc5eURPTHFNSndsVEk?oc=5",
+      "title": "Israeli special forces capture Hamas official in raid on Gaza City",
+      "summary": "Israeli special forces launched a raid in Gaza City resulting in the capture of a senior Hamas member, alongside reported strikes and casualties.",
+      "original_title": "Israeli special forces capture Hamas official in raid on Gaza City",
+      "original_language": "en",
+      "source": "Reuters",
+      "published": "2026-08-31T06:12:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Concrete counter-terrorism raid resulting in the capture of a senior Hamas figure.",
+      "related_articles": [
+        {
+          "title": "Israël annonce l’arrestation du chef de la sécurité intérieure du Hamas dans la bande de Gaza",
+          "original_title": "Israël annonce l’arrestation du chef de la sécurité intérieure du Hamas dans la bande de Gaza",
+          "original_language": "fr",
+          "summary": "Israël annonce l’arrestation du chef de la sécurité intérieure du Hamas dans la bande de Gaza Le Monde.fr",
+          "published": "2026-09-01T13:15:26+00:00",
+          "source": "Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOa2FQWEhxSU9fR1Vvd2w0bmFadkV2SVZBOTNOMjJrMzM5YWFfVGNGVkc1dnZDcUVDdUVHOHgzdm5kNFlMUHNJT3dldWNGQUpFTjhZYjNVcUk4Zm1hWWxTYnlzaXFwRFp1Y2laaW9oODMwMHIxRUdFUm1xdXlUSDA5Z0JjMk8xOTV5cGJ6NTdCcldONU8xVGczYVpBaVUwYVZ1dGcwbC1pZ3BUOV9aUTNWbzFUYlFHTWR5WVN3c1V2UVAtMEE3ak5QeXJ5R2lZcnMtSWVMQVdsMk5uZG96d2hWaG90a0lJS1JUcml0V05aWXRhcmQ4T2pLTjl4dGxidw?oc=5"
+        },
+        {
+          "title": "Una operación israelí para capturar a un mando de Hamás en Gaza acaba con cuatro palestinos muertos",
+          "original_title": "Una operación israelí para capturar a un mando de Hamás en Gaza acaba con cuatro palestinos muertos",
+          "original_language": "es",
+          "summary": "Una operación israelí para capturar a un mando de Hamás en Gaza acaba con cuatro palestinos muertos EL PAÍS",
+          "published": "2026-09-01T15:48:10+00:00",
+          "source": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVg0eVFkUk1MU0VhVTVFSE5acUxQcGZiRXU0OGt2YVFsd2g0WWFqREJMWWE3WEZDcUJENjAyVVV3YldRa3kydVN2Rk1YemtSaG5BRXp0QWR1bThUb2RBYTNTZEhOWEdkNk50MFRvallyT00yeGdFVmdsM3lpQkpXSW05RWpmWlNyV0lVU3NneDBnRkdHanVjcHI5N1lYblRyeGc0S0ZzS3lxNjgzS01FU1dMdFlOejJ2U2E3VlMyYm4yYkRhM2h6by1hc1ltQUlSSkVoNTdTb1JQMm0xRENDNVpR0gH2AUFVX3lxTE03dy1KSUswV2w0cS1TY2o1S2VJZzdTOTJiVW5KZkljN2pWWjNieTc3S3Fqa1RNWW1uRHhPaWRVdThkUmNCdjlVRWZWWHdLNTd5d0F3VFdVMzFPUEZwT2Utc21pY2NRUnJNbk1rdzBudmd2MjQwaU1jaVMxOWlXbDBzdTVacDNqNDlUVFZUMC12SXZWek5SSGZVWGF6LTVOdGJBeWNYNEthWkpHakpPZWgwcXVadzRRVmxPdHFNQVI3MVZSajZLSGdyVXBLMjVTTzN1RDZyNkNCcjZFSm0tRGw5eU13Z09RTTU0aGJYRFRpalRJRHVFZw?oc=5"
+        },
+        {
+          "title": "Israel says Hamas security chief captured as strikes kill four during Gaza raid",
+          "original_title": "Israel says Hamas security chief captured as strikes kill four during Gaza raid",
+          "original_language": "en",
+          "summary": "Israel says Hamas security chief captured as strikes kill four during Gaza raid BBC",
+          "published": "2026-09-01T20:24:28+00:00",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LcWFoakdULTZMUzFIeTJPZzlXWGlMR3JfU05mMzEwc3U0Q25wRTNGZms5c3hGVXMtUl9FZnVRNWl4X1NQTzRRSEIxWjdrWkRsUE1jWnR2blBNUQ?oc=5"
+        },
+        {
+          "title": "A Gaza, cinq morts dans des frappes lancées par Israël, qui affirme avoir visé des membres du Hamas",
+          "original_title": "A Gaza, cinq morts dans des frappes lancées par Israël, qui affirme avoir visé des membres du Hamas",
+          "original_language": "fr",
+          "summary": "A Gaza, cinq morts dans des frappes lancées par Israël, qui affirme avoir visé des membres du Hamas Le Monde.fr",
+          "published": "2026-08-31T15:50:09+00:00",
+          "source": "Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUVZSdUFsTjZwZlFyS3lLNUJheTI0SE1HTl9ZUWJJeUQ4SG9JVndWbmQ3VENNYVBCeUlUWmUxb2N6QmFtUVhpREtjSm5oSVdPUV9KcFE5WjRzNU9HTTlqd0FxU3hiTDdRbFVVWTViR19ZN3NjSFpoQ2pLdEh5d19GVmlfNHZKbldwMW0wSW40MDdLeGgzM0FEb2pmVVdXaVVsYVBhU0pSelg2Tko0VGxoY09lRmNIVnlwMUx0TXJxOGxPSGdkejVBQm1LLUV4R0FRU0VraURvRzhGZjZNSHhZRGdlOGh3Ql9EY2Y0RXpSdjloTHR1Y18ydXpnQ1d2eUtR?oc=5"
+        },
+        {
+          "title": "Israël affirme avoir arrêté le chef de la sécurité intérieure du Hamas à Gaza",
+          "original_title": "Israël affirme avoir arrêté le chef de la sécurité intérieure du Hamas à Gaza",
+          "original_language": "fr",
+          "summary": "Israël affirme avoir arrêté le chef de la sécurité intérieure du Hamas à Gaza France 24",
+          "published": "2026-09-01T23:02:00+00:00",
+          "source": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeFlTUjVuYU5ZMWRXaDg0VmhvdTZ4bmlPbkZrWmJyTXBMT1F5UktCMUlHOU5MUTFIcFJnTWFGbmpaQnNNcl9xeUluVDQ0blFPbzRCVFd4SWZNWWZ4T3REOXpud2dScE9RXzNmWFlIMmVaWlZXLVhXZk8zU3dHSVotMFc3Q2Z4bm5CLXdOOFVvd0N4MURVSV8yenFVdG9mN0U3MGNueDQ0MEVRQVc2VnQ5cGd0MFllbmE5cnpwcURFZlJTRUpWeEVhVDRZMWhnOXZEclA0YTJaMlU4cG4ydWI3T0RvaXNOYjF0WndMbEhB?oc=5"
+        },
+        {
+          "title": "Unusual strikes in Gaza City, Katz: Senior Hamas official arrested",
+          "original_title": "תקיפות חריגות בעיר עזה, כ\"ץ: בכיר חמאס נעצר | תיעוד",
+          "original_language": "he",
+          "summary": "Following heavy strikes in Gaza City, Israeli officials confirmed the arrest of a senior Hamas terrorist operative.",
+          "published": "2026-09-01T08:25:17+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nYlVPLWowSEdEYTVKc3hrekp3eXJ1UFhDRW9mYkFsV1YxWW95T1dxeGZ1Nks0Q2x6dmg2aXNhaXRfT0NaOXdIQ0s0V3g0d3FBSW1XWFVYUzhIT25v?oc=5"
+        },
+        {
+          "title": "IDF and Shin Bet arrest Hamas internal security head",
+          "original_title": "צה\"ל ושב\"כ עצרו את ראש ביטחון הפנים בחמאס בסיוע מיליציות פלסטיניות",
+          "original_language": "he",
+          "summary": "The IDF and Shin Bet arrested the head of Hamas's internal security in Gaza with the assistance of Palestinian militias.",
+          "published": "2026-09-01T08:27:00+00:00",
+          "source": "הארץ",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOV9WRFl5T245TFo3Y1Qtal9kTUVPeS0xOXNYRV9raWJKbDV1b3hPYmpGczNGdEwydGE4ZXE2V3pTYUw4ZGM1bHRQalhXTnVqUzdjRFBpOWF2ZzNUWHZCMVlKejFRUEFuYXBSSV9Jd2dBczdrdHVjQlMwOE8tTG1aMUxpY0hCc08xSE9fYVU5V2QwQXhhcEg2VTlOeWR3RlpFeWcyb1RmcEFsTzA?oc=5"
+        },
+        {
+          "title": "Katz Following Unusual Strikes: Senior Hamas Terrorist Arrested in Gaza",
+          "original_title": "כ\"ץ אחרי התקיפות החריגות: \"נעצר בעזה מחבל בכיר בחמאס\"",
+          "original_language": "he",
+          "summary": "Following heavy strikes, Israeli leadership confirms the capture of a senior Hamas commander in Gaza.",
+          "published": "2026-09-01T09:45:35+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwam1PNFB4MzVjVlg1eWRKMUhKa1Jxa1dMVHlHUDc3Q0JVQm84eV8xRDJFN2JYOTZsZ3RqSnQxY3VGY1ZYU0dPUEdnLUVFcWlGbGFrNVVfZWRPY28?oc=5"
+        },
+        {
+          "title": "Israeli special forces capture Hamas official in raid on Gaza City",
+          "original_title": "Israeli special forces capture Hamas official in raid on Gaza City",
+          "original_language": "en",
+          "summary": "Israeli special forces launched a raid in Gaza City resulting in the capture of a senior Hamas member, alongside reported strikes and casualties.",
+          "published": "2026-09-01T16:35:08+00:00",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS1dvY08wWUVmMGNwR3hXbVR4anpDeXoxcndHakhnUzRqNk9Ub3ZqcEhsUUdHTTM3dGxuODQ4bXpNRGkxQjhyTmR5QkVFR2FKVTVaOEhwUi1PTTVSal9xZjd2ME4yUjhleFFSMUFHc1RmNVBUSjBtNUhpRndqb25sVi1HaDBmYmpyR0xFY1lKTVgyd2pSdlBJMEYtb1lMTTVkU2Vya1FjSjR3ZjZnQmlEbnlHeW1ZSmc5eURPTHFNSndsVEk?oc=5"
+        },
+        {
+          "title": "What happened in Gaza City? Details of the Israeli operation",
+          "original_title": "ماذا حدث في مدينة غزة؟ وما تفاصيل العملية الإسرائيلية؟",
+          "original_language": "ar",
+          "summary": "Coverage details the Israeli security operation in Gaza City involving the capture of high-ranking Hamas security figures.",
+          "published": "2026-09-01T17:10:55+00:00",
+          "source": "الجزيرة نت",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZXVjc1BFMHBodEdiX3ozOV80MnFmTDJ6VTNZdC1JS2RlNnpXOU00N21sWXNRcmV3TjkxZ2JXaW9GLUpoOVpKVlJGWE9DeE95d0s4OEQzeW9yMml0ekVSeURBcXpCLW1qYVBDV2RTOW5TeVdzUGhlcGdxOG1pbG9LZGhvbU81eTNxd1UzX29IOFJyejdzLUMzQzVjcm9pOXFYSGYzRG5qX2pfakJ0X0UyRExYSlprLWtlNklsOGs4UnlkSWVZYkhKYkRfSF9VWDdNTDA0c1RjR0t2ejZiY0V1MDhuMGJaQWdZY1hTZWI3Sy15dEdwTGdVdU9sWDhxVzVYcV9hc3A2VXg2RWlZMmFoZXRteU8yOEM4XzlQeVV6MkZzWnFUTXNUUHRvSdIBsAJBVV95cUxNc0pHM2VOUkhncXVLRXNtQzFnQTRnQjQ2OFI1SHFVSkpUaXFWaW9JRUx4VmNjSEZXR0xZWDdlZ2g4ZUNmVUhNTzFlaGpFMjBGeUVjNk5iRUpobVdyck9HOE5RbEFhNDN2bFBMZDNUU2pEV3pNYVJoelN5QlBHVzJGaHMwdUJVbndYVWxSTVBBYjhsU25hYldDZWMyWEMtT2NGZWVNelFUQTJZaTdUcGx4V2ZDOVpabDJSNklweGFTa3FWQVI3cGh2aVpOUmdVV0RTQkhSY1Bad1BFQk5qcjJFN1BldUNIcy1MSTVMa1NyLXJGOGVKOHVyaDhNNkpEWFJyUWlQMUdFWmdzMC1DeU1xRE0zWVFiQlNNdEVQclZFa0trM01HRkZXaFEwV0NlSksy?oc=5"
+        },
+        {
+          "title": "IDF eliminates Hamas supply and maintenance commander in Gaza",
+          "original_title": "צה\"ל חיסל מפקד אספקה ותחזוקה של חמאס בעזה",
+          "original_language": "he",
+          "summary": "The Israel Defense Forces announced the elimination of a Hamas supply and logistics commander in the Gaza Strip.",
+          "published": "2026-08-31T14:46:00+00:00",
+          "source": "C14",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zbXk2OTU0NlBnaE1iRmo1LUtSM1pNS2NUSmRjVEE5Sm1nSkpnc294aUFyWnRjQXZ0ZVAxMXFUaW9nby1md1QzbWtockxkQQ?oc=5"
+        },
+        {
+          "title": "Israel Announces Targeting of Hamas Supply Commander in Gaza",
+          "original_title": "إسرائيل تعلن استهداف \"قائد إمدادات حماس\" في غزة",
+          "original_language": "ar",
+          "summary": "The Israeli military announced that it targeted and struck a Hamas supply commander operating in the Gaza Strip.",
+          "published": "2026-08-31T17:21:00+00:00",
+          "source": "سكاي نيوز عربية",
+          "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNWVd3V1R3NHF3ZjYzNlFKdHAtZkVrRzVsa2F1aGVNS0FJNWU5dE5ZS0VPOVhSdkZvZGdQZFF5UlR0amVaNDFoM0ZHZGZZVUxoZ3FRNXlXRGVNWnQzXzZvbVVrdUJYUjNVY0tvcXlDUE5hSXIweUMtSnNULTV4dUZPTkFINTV3MFdxTEUtcWQ5MkFFM1BRbi0wUFFQdjVSay1fdFlwakFtQUd2ZkhObGdYR1RIamlITmtVTTN0a0x2S1JicFV3LUxxclVlMkxfalExTzR2dXMtOFBWMm43TF9oRkNHZ1BneFdKbHRPamU2MzBuMXdUMnJFWjRvV3RmSjRxSC1XM0Z6UlJRZEtLUE9rakRkWUxCN3Jtc21HRm92VEJVaTF3MkkwWHA5UWNBR3VfYzBGc0ExUWo1bVoyTmpDWUZ3d0l6N29MZnQ5aEx1enpCOGV3dm43N0lzQVVGc3IwRUZkcTEwalhJRzNhLWRBWEZSa185bjluS0I1aFJrWnEtYVZRX05R0gGMA0FVX3lxTE1xUGEtclBFLUNjaTdZY0w4bVloR05raWg2X0NSb3hhN2JUM016czJoZmR5TERWRGFEZUhrRS16aVBXZ0pnSlBER2pXNXlRQUtLeXoxaXMzOW5LZTNWVlAtQXFadmlyTjZyM1NQWEpmTDN5NEkwWFhhNVdrOXFfc1EzY0VSejFWLWxwX2JWb1FQUnhrbW5GT3I1dHo2S1dnal9kVGJJRzVOWjkwaGN2SHdtVHZ6bkN6eEJDY19zTlFxcW53S2kzNFlrc3BrVFR4UTBmQ0pyTTBDTmwwdER0b2tCb09xSF9HQTB4UHhzbklyZkl0R3J2Vng5YWx2bUQ5MFFQVmV1S3BhbUo0VnEzXzJGQnN5TldlaWlVYVcxelZUdUNHZXpyaUFGM1Y1bFhabDhVcjhGTklHRXdWNWE4Zk1qaHZOaXpTNXFqRnJsQmtNY0llOXgtM0JTTXZDYm1WTzZaS1Vmb2FCRGRlMFJiR04zSTlIelRQU29GZ2Q0d3pkRnEzeTN4bFV6Ym1XLQ?oc=5"
         }
       ]
     }
