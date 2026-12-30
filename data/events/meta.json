@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "646b577e4d6db63001227aa36696f07fef64ed2f8e9970c89ac31f81b1c2339d",
+  "events_sha256": "65820199d6efbc0c1bcef92d760fb799d8002ebef318fda15c4e07a7dceed363",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,9 +41,9 @@
   ],
   "months": {
     "2026-12": {
-      "events": 4088,
-      "bytes": 25724382,
-      "sha256": "f8b22620fb0afc178e333413e4c6ebb1e052942a5e04c0789e9adbbfae9805a4"
+      "events": 4138,
+      "bytes": 26028583,
+      "sha256": "122d83f5ae07e6b767393707bdb9e099234ecdbc1173a1da7ea22762f9c0bc10"
     },
     "2026-11": {
       "events": 4157,
@@ -56,14 +56,9 @@
       "sha256": "cbd92fc3d798538cab2d639ef637b59c8d277570b135513c4c4b947317f35273"
     },
     "2026-09": {
-      "events": 1503,
-      "bytes": 8554860,
-      "sha256": "6ce08bb2f17330faa10fb1b5327dde503b1961185905f480287dda6204eb4455"
-    },
-    "2026-08": {
-      "events": 9,
-      "bytes": 73671,
-      "sha256": "aafc19c275b56b863397805ae7e3796be11a51a797fabbc3a132bd0b4ca1b1c1"
+      "events": 1501,
+      "bytes": 8542474,
+      "sha256": "47fdc6b6aed34be727b24abe33ccd1021d5e73ae93f1b80b3f49bd986737958f"
     }
   },
   "metadata": {
@@ -220,34 +215,34 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2026-12-29T17:19:16.441536+00:00",
-      "last_attempt_at": "2026-12-29T17:19:16.441536+00:00",
-      "published_at": "2026-12-29T18:00:51.794528+00:00",
+      "run_started_at": "2026-12-30T05:19:07.065752+00:00",
+      "last_attempt_at": "2026-12-30T05:19:07.065752+00:00",
+      "published_at": "2026-12-30T05:55:08.934004+00:00",
       "recent": {
-        "candidates": 3439,
-        "reviewed": 3439,
-        "cached": 2592,
-        "new_reviews": 847,
+        "candidates": 3493,
+        "reviewed": 3493,
+        "cached": 2485,
+        "new_reviews": 1008,
         "official_auto_accepted": 0,
-        "retained": 165,
-        "rejected": 3274,
+        "retained": 178,
+        "rejected": 3315,
         "pending": 0,
         "status": "complete",
-        "calls": 41,
+        "calls": 35,
         "primary_calls": 26,
-        "overflow_calls": 15,
+        "overflow_calls": 9,
         "reasons": [],
-        "window_start": "2026-12-26T17:19:16.441536+00:00",
-        "window_end": "2026-12-29T17:19:16.441536+00:00"
+        "window_start": "2026-12-27T05:19:07.065752+00:00",
+        "window_end": "2026-12-30T05:19:07.065752+00:00"
       },
       "backlog": {
-        "candidates": 684,
-        "reviewed": 684,
-        "cached": 653,
-        "new_reviews": 31,
+        "candidates": 653,
+        "reviewed": 653,
+        "cached": 627,
+        "new_reviews": 26,
         "official_auto_accepted": 0,
-        "retained": 2,
-        "rejected": 682,
+        "retained": 1,
+        "rejected": 652,
         "pending": 0,
         "status": "complete",
         "calls": 2,
@@ -274,8 +269,8 @@
         "google": {
           "retry_waves": 0,
           "successful": 1220,
-          "empty_feeds": 533,
-          "throttled": 11,
+          "empty_feeds": 538,
+          "throttled": 15,
           "deduplicated_urls": 288
         },
         "gdelt": {},
@@ -287,9 +282,9 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7658,
-        "retired": 488,
-        "cancelled_history": 446,
+        "expired": 7670,
+        "retired": 459,
+        "cancelled_history": 449,
         "duplicates": 0,
         "from_queue": {
           "expired": 0,
@@ -303,14 +298,14 @@
           "per_run": 100,
           "per_day": 300,
           "used_this_run": 27,
-          "used_today": 49
+          "used_today": 76
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 16,
-          "used_today": 36
+          "used_this_run": 10,
+          "used_today": 46
         },
         "historical_calls_per_run": 20,
         "historical_calls_used": 2,
@@ -319,12 +314,12 @@
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 12652,
-        "unlocated": 730,
-        "completed_unlocated": 730,
+        "located": 12687,
+        "unlocated": 734,
+        "completed_unlocated": 734,
         "outcome": "success",
-        "processed_this_run": 49,
-        "review_required": 497
+        "processed_this_run": 50,
+        "review_required": 498
       },
       "categories": [
         {
@@ -349,19 +344,18 @@
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2026-12-29T18:02:14.051583+00:00",
+      "finalized_at": "2026-12-30T05:56:23.686666+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 16,
-        "gemini-3.1-flash-lite:503": 2
+        "gemini-3.5-flash-lite:503": 10
       },
       "health": {
         "state": "healthy",
         "reasons": [],
-        "events_published_last_24h": 109,
-        "events_published_median_14d": 142.0,
-        "new_reviews": 847,
+        "events_published_last_24h": 95,
+        "events_published_median_14d": 136.5,
+        "new_reviews": 1008,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -377,31 +371,39 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 29 Dec, 19:00 Paris: Recent high-impact security developments include a deadly Islamist militant ambush resulting in twelve soldier fatalities in the Lake Chad region of Cameroon, an attack in northern Benin killing fifteen soldiers, and a significant counter-terrorism operation in Iraq where security forces detained 135 individuals.",
+      "overview": "As of 30 Dec, 06:54 Paris: Operationally significant developments during the reporting period include a deadly suicide bombing in Pakistan, a major military counter-terrorism sweep in Iraq resulting in numerous detentions, and a severe militant assault on soldiers in Cameroon. These incidents underscore ongoing severe insurgent activity across multiple regions.",
       "developments": [
         {
-          "event_id": "53a06f31c566c281",
+          "event_id": "e08df15580aeeecb",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Cameroon says 12 soldiers killed in Islamist militant ambush in Lake Chad region",
-          "detail": "Cameroonian authorities report that 12 soldiers were killed in an ambush carried out by Islamist militants in the Lake Chad region.",
-          "location": "Cameroon"
-        },
-        {
-          "event_id": "6ecf4333f1a79433",
-          "severity": "CRITICAL",
-          "category": "Attacks",
-          "headline": "15 soldiers killed in jihadist attack in northern Benin",
-          "detail": "A jihadist attack in northern Benin resulted in the deaths of 15 soldiers.",
-          "location": "Northern Benin, Benin"
+          "headline": "Suicide bombing in northwest Pakistan: At least 27 dead",
+          "detail": "A suicide bombing during funeral services in northwest Pakistan killed at least 27 people.",
+          "location": "Pakistan"
         },
         {
           "event_id": "c5753ac8cc75d046",
           "severity": "HIGH",
           "category": "Counter Terrorism Action",
           "headline": "Iraq detains 135 people in nationwide counter-terrorism operations against Islamic State",
-          "detail": "Iraqi security forces have detained 135 individuals across the country during counter-terrorism operations targeting Islamic State.",
+          "detail": "Iraqi security forces detained 135 individuals across the country during counter-terrorism operations targeting Islamic State.",
           "location": "Iraq"
+        },
+        {
+          "event_id": "53a06f31c566c281",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Cameroon: Twelve soldiers killed in ISWAP attack in northern country",
+          "detail": "Twelve military personnel were killed in a terrorist attack carried out by ISWAP in northern Cameroon.",
+          "location": "Cameroon"
+        },
+        {
+          "event_id": "5f43df00e98e02ba",
+          "severity": "HIGH",
+          "category": "Attacks",
+          "headline": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+          "detail": "Two women were killed and 24 people were injured by falling debris from a missile launched by Houthis and intercepted over Riyadh, Saudi Arabia.",
+          "location": "Saudi Arabia, Riyadh"
         },
         {
           "event_id": "fe38bd1bd716800e",
@@ -409,31 +411,23 @@
           "category": "Chemicals and Explosives",
           "headline": "Berlin-Wedding explosive cache seizure",
           "detail": "Berlin police seized 43 spherical bombs and approximately 132 kilograms of explosives from the apartment of a 23-year-old man in Berlin-Wedding.",
-          "location": "Berlin, Germany"
+          "location": "Germany, Berlin"
         },
         {
-          "event_id": "32118262b2051bd1",
+          "event_id": "80fa7ad7759c164b",
           "severity": "HIGH",
-          "category": "Chemicals and Explosives",
-          "headline": "Punjab police foil targeted attack plot in Amritsar and arrest five suspects",
-          "detail": "Punjab police thwarted a targeted attack plot in Amritsar and arrested five suspects with external links, seizing explosive materials.",
-          "location": "Amritsar, India"
-        },
-        {
-          "event_id": "36dec6e176deb074",
-          "severity": "HIGH",
-          "category": "Weapons",
-          "headline": "Large weapons seizure in Dakoro, Niger",
-          "detail": "Security forces in Niger discovered 17 assault weapons and over 7,200 rounds of ammunition in Dakoro.",
-          "location": "Dakoro, Niger"
+          "category": "Attacks",
+          "headline": "SBU thwarts assassination plot in Poltava",
+          "detail": "The SBU foiled an assassination attempt against a district official in the Poltava region, allegedly planned by Russian special services.",
+          "location": "Ukraine, Poltava Oblast"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2026-12-29T18:00:38.808789+00:00",
+      "generated_at": "2026-12-30T05:54:58.360137+00:00",
       "candidate_events": 80,
-      "top_hash": "b14f494e205fb91da7ec1b22997cdb3c4c27d0201d1ad5c980abc589f662f89a",
+      "top_hash": "51873fe32ebfafa715cd8776ae4a6d83c09d79cd8d26d8650b14c6e5ac11df7c",
       "top_event_count": 10,
       "reused": false
     },
@@ -711,10 +705,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 89,
-      "corroboration_hold_listed_outlet": 15,
-      "already_reviewed_articles": 2337,
-      "duplicate_input_articles": 8974
+      "corroboration_hold_same_minute_burst": 102,
+      "corroboration_hold_listed_outlet": 11,
+      "already_reviewed_articles": 2241,
+      "duplicate_input_articles": 9055
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -796,8 +790,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2026-12-29T18:00:51.794528+00:00",
-    "number_of_events": 13382,
+    "last_updated": "2026-12-30T05:55:08.934004+00:00",
+    "number_of_events": 13421,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -810,23 +804,23 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 18,
       "ai_for_every_event": true,
-      "cached_events": 13333,
-      "ai_processed_this_run": 49,
-      "ai_pending_at_start": 49,
-      "city": 4894,
-      "region": 4116,
-      "country_capital": 3642,
-      "unlocated": 730,
-      "mapped_total": 12652,
-      "high_confidence": 11490,
-      "medium_confidence": 1265,
-      "low_confidence": 627,
+      "cached_events": 13371,
+      "ai_processed_this_run": 50,
+      "ai_pending_at_start": 50,
+      "city": 4910,
+      "region": 4121,
+      "country_capital": 3656,
+      "unlocated": 734,
+      "mapped_total": 12687,
+      "high_confidence": 11525,
+      "medium_confidence": 1268,
+      "low_confidence": 628,
       "methods": {
-        "ai_country_capital": 3641,
-        "ai_region_coordinates": 4113,
-        "unresolved_city_no_capital_fallback": 463,
-        "ai_city_geonames": 4769,
-        "ai_unlocated": 232,
+        "ai_country_capital": 3655,
+        "ai_city_geonames": 4785,
+        "ai_unlocated": 235,
+        "ai_region_coordinates": 4118,
+        "unresolved_city_no_capital_fallback": 464,
         "source_name_geonames_correction": 26,
         "ai_city_coordinates": 94,
         "reviewed_unsupported_point_withdrawn": 16,
