@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
   "status": "partial",
-  "run_started_at": "2026-12-30T05:19:07.065752+00:00",
-  "last_attempt_at": "2026-12-30T05:19:07.065752+00:00",
-  "published_at": "2026-12-30T05:55:08.934004+00:00",
+  "run_started_at": "2026-12-30T11:18:52.025578+00:00",
+  "last_attempt_at": "2026-12-30T11:18:52.025578+00:00",
+  "published_at": "2026-12-30T11:53:37.237671+00:00",
   "recent": {
-    "candidates": 3493,
-    "reviewed": 3493,
-    "cached": 2485,
-    "new_reviews": 1008,
+    "candidates": 3498,
+    "reviewed": 3498,
+    "cached": 2683,
+    "new_reviews": 815,
     "official_auto_accepted": 0,
-    "retained": 178,
-    "rejected": 3315,
+    "retained": 180,
+    "rejected": 3318,
     "pending": 0,
     "status": "complete",
-    "calls": 35,
-    "primary_calls": 26,
-    "overflow_calls": 9,
+    "calls": 29,
+    "primary_calls": 21,
+    "overflow_calls": 8,
     "reasons": [],
-    "window_start": "2026-12-27T05:19:07.065752+00:00",
-    "window_end": "2026-12-30T05:19:07.065752+00:00"
+    "window_start": "2026-12-27T11:18:52.025578+00:00",
+    "window_end": "2026-12-30T11:18:52.025578+00:00"
   },
   "backlog": {
-    "candidates": 653,
-    "reviewed": 653,
-    "cached": 627,
-    "new_reviews": 26,
+    "candidates": 618,
+    "reviewed": 618,
+    "cached": 598,
+    "new_reviews": 20,
     "official_auto_accepted": 0,
-    "retained": 1,
-    "rejected": 652,
+    "retained": 2,
+    "rejected": 616,
     "pending": 0,
     "status": "complete",
     "calls": 2,
@@ -55,8 +55,8 @@
     "google": {
       "retry_waves": 0,
       "successful": 1220,
-      "empty_feeds": 538,
-      "throttled": 15,
+      "empty_feeds": 527,
+      "throttled": 18,
       "deduplicated_urls": 288
     },
     "gdelt": {},
@@ -68,9 +68,9 @@
     "geolocation_review_required"
   ],
   "queue_filter": {
-    "expired": 7670,
-    "retired": 459,
-    "cancelled_history": 449,
+    "expired": 7719,
+    "retired": 450,
+    "cancelled_history": 438,
     "duplicates": 0,
     "from_queue": {
       "expired": 0,
@@ -83,15 +83,15 @@
     "primary": {
       "per_run": 100,
       "per_day": 300,
-      "used_this_run": 27,
-      "used_today": 76
+      "used_this_run": 22,
+      "used_today": 22
     },
     "overflow": {
       "model": "gemini-3.1-flash-lite",
       "per_run": 65,
       "per_day": 195,
-      "used_this_run": 10,
-      "used_today": 46
+      "used_this_run": 9,
+      "used_today": 9
     },
     "historical_calls_per_run": 20,
     "historical_calls_used": 2,
@@ -100,48 +100,48 @@
   "geolocation": {
     "status": "complete",
     "pending": 0,
-    "located": 12687,
+    "located": 12723,
     "unlocated": 734,
     "completed_unlocated": 734,
     "outcome": "success",
-    "processed_this_run": 50,
+    "processed_this_run": 54,
     "review_required": 498
   },
   "categories": [
     {
       "category": "Radiological/Nuclear",
-      "last_attempt_at": "2026-12-29T15:28:42.975204+00:00",
+      "last_attempt_at": "2026-12-30T09:28:47.628763+00:00",
       "status": "partial",
-      "reviewed": 24,
-      "pending": 498,
-      "candidates": 522,
-      "recent_pending": 205,
-      "backlog_pending": 293,
+      "reviewed": 135,
+      "pending": 437,
+      "candidates": 572,
+      "recent_pending": 218,
+      "backlog_pending": 219,
       "undated_pending": 0,
       "source_discovery": {
         "planned_queries": 50,
-        "attempted_queries": 46,
-        "searched_queries": 46,
+        "attempted_queries": 50,
+        "searched_queries": 50,
         "failed_queries": 0,
-        "pending_queries": 4,
-        "complete": false,
-        "stop_code": "queue_capacity_reached"
+        "pending_queries": 0,
+        "complete": true,
+        "stop_code": ""
       },
       "stop_code": "budget_reached"
     }
   ],
-  "finalized_at": "2026-12-30T05:56:23.686666+00:00",
+  "finalized_at": "2026-12-30T11:54:53.589204+00:00",
   "collect_outcome": "success",
   "geolocate_outcome": "success",
   "temporary_failures": {
-    "gemini-3.5-flash-lite:503": 10
+    "gemini-3.5-flash-lite:503": 9
   },
   "health": {
     "state": "healthy",
     "reasons": [],
-    "events_published_last_24h": 95,
-    "events_published_median_14d": 136.5,
-    "new_reviews": 1008,
+    "events_published_last_24h": 105,
+    "events_published_median_14d": 145.0,
+    "new_reviews": 815,
     "recent_pending": 0,
     "review_share": 1.0,
     "thresholds": {
