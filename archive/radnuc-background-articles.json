@@ -3,8 +3,845 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2026-12-29T15:28:42.975204+00:00",
+ "updated_at": "2026-12-30T09:28:47.628763+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-b61cbe7b84866ed7",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVlJBWWMwQmdTWXV5Y08zTXBwVUxyYkJMTk16VGZfR0lTTzk5dUhUNXY3c2w4QWFnVkhOQjZHVHBId245U0Z2VTc0Znoyc3BiRzc0dGpXM1hKbUZTX3dhdERqU0JqWmUzZUh3MmhnempSVVdEUzR3b0RIMEw3Sk9PTjBhaTVJUF9QRUNxUFdWbGtRNVE?oc=5",
+   "title": "AtkinsRéalis: One Candu export build would add $8.6 billion in Canada",
+   "summary": "AtkinsRéalis estimates that a single export project for a Candu nuclear reactor would generate $8.6 billion in economic value for Canada. The projection highlights the potential scale of domestic economic benefits associated with the nuclear industry supply chain.",
+   "original_title": "AtkinsRéalis: One Candu export build would add $8.6 billion in Canada",
+   "original_language": "en",
+   "source": "Energynews.pro",
+   "published": "2026-12-30T09:20:33+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report pertains to the economic impact and development of the civilian nuclear industry supply chain."
+  },
+  {
+   "id": "radnuc-background-f67dfacf8996abe5",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RjSkZCb1BfSUFKRmhkUG5jSFRybUptWkh6aEtPWWdUb1lFREF6aS1ZZmRYRF83VUgxZXktM3Zabi05NzJHeVJDTUplN2lIeU5WWjNodnM1N1hEemtTN0M0QXZiOThaSnlycjF5RnJWY2xyVk92eXNXdVJaWUJhbUdqTTM3NWFHSGxkaHZWUDZXd2dySGZVbg?oc=5",
+   "title": "AtkinsRéalis: Exported Candu project would yield US$ 8.6 billion for Canada",
+   "summary": "AtkinsRéalis stated that the export of Candu nuclear reactor technology would generate approximately US$ 8.6 billion for the Canadian economy. This figure highlights the economic potential of the company's nuclear supply chain and international project development.",
+   "original_title": "AtkinsRéalis: obra Candu exportada renderia US$ 8,6 bilhões ao Canadá",
+   "original_language": "pt",
+   "source": "Energynews.pro",
+   "published": "2026-12-30T09:20:33+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a relevant update regarding the civilian nuclear industry supply chain and commercial project development."
+  },
+  {
+   "id": "radnuc-background-5a2bf3b3bd8e8bf3",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yRkl6ZjFPd29sVC0wVDZrV2RLbHRENnpqVEdhdVJSRlVieU5CNjVMcVRCeG5zUXFqdmNJMVdhaHN0NjZHUHFtLV9Pb00?oc=5",
+   "title": "China achieves breakthrough in 'artificial sun' technology",
+   "summary": "China has reportedly achieved a technical breakthrough regarding its experimental fusion reactor project, commonly referred to as an 'artificial sun'. This development marks a continuation of ongoing civilian research into fusion energy technology.",
+   "original_title": "الصين تحقق اختراقا في تقنية \"الشمس الاصطناعية\"",
+   "original_language": "ar",
+   "source": "شبكة فلسطين للأنباء - شفا",
+   "published": "2026-12-30T09:09:51+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report highlights a dated development in fusion energy technology, which is a recognized scientific and technological advancement within the nuclear industry."
+  },
+  {
+   "id": "radnuc-background-d8fa0825c51dfb8e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1o1ZkR5Yzc1bEpGUXAtX29SdWlHTDJyQlJxTE5wRVkzZURYN1l2YkFUXzNUWUFxbDFaSllHWWs0Yk5XdmxJazZENjBRNUQwNXdKRGhEY1Y0RHhoRHpYck9qQUkyZ1U5OTlhWnFscks3Y3dMMWtMZkhpbWtseFg2WHlYQzBQTUlWN2JXSTZKeFhrTXFwbGw4?oc=5",
+   "title": "Turkish engineers begin duty at Mersin Akkuyu",
+   "summary": "Turkish engineers have officially commenced their duties at the Akkuyu nuclear power plant construction site. This marks a new phase in the staffing and operational preparation of the facility.",
+   "original_title": "Mersin Akkuyu’da Türk mühendisler göreve başladı",
+   "original_language": "tr",
+   "source": "İmece Gazetesi",
+   "published": "2026-12-30T09:06:00+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a development in the operation and construction phase of a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-9cfc037e5cc0789e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWkU4N08zd0swN0F3eXVlM1pXYlRJdGZkQ0JKWlFTam1sWElnZERrYzdBR1lrdFhZMHV5aGpaVHFVUWlqclk2bTgzQ0lqa0RWRnNTTTIwQUpITDA3N0hDQmZqWVM2WTg3eS1TcDFOVXg0RUU3SWpQVVl3a2tlWlh2blgyQVR2ZEM4djQtVnRZV0l1QXBIMzFvRFd3?oc=5",
+   "title": "Critical announcement for Akkuyu NPP: First electricity to be fed to the grid within 4 months",
+   "summary": "Officials have announced that the Akkuyu Nuclear Power Plant is expected to begin supplying electricity to the national grid within four months. This update concerns the progression of the facility towards operational status.",
+   "original_title": "Akkuyu NGS için kritik açıklama: İlk elektrik 4 ay içinde şebekeye verilecek",
+   "original_language": "tr",
+   "source": "DonanımHaber",
+   "published": "2026-12-30T08:39:00+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This reports on the commissioning and operational timeline of a civilian nuclear energy project."
+  },
+  {
+   "id": "radnuc-background-1820735d8c970899",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUN5Wlk2aTdwb0IwY2RCRXZPLUVyTzJady1KaGJxVVpkR3cxREFpSjlWa21iMTNmX0lmcDNPbFBCbEctdTdoYlFLTWVJTUozSFJUa2s3aE1FRUo0YzVvNktnc2Y1Y3U3T3Y3ZmlIQ2xzdTI1aV9Na0MxSmZzSkNIWWlMSDN1VTdSZ3VmTE0zRlozelFWOGFsbjZ5MGg?oc=5",
+   "title": "The brain of the Akkuyu NPP is entrusted to Turkish engineers",
+   "summary": "Turkish engineers have officially taken up roles in the main control room of the Akkuyu Nuclear Power Plant. This development marks a transition in the operational staffing of the facility.",
+   "original_title": "Akkuyu NGS'nin beyni Türk mühendislere emanet",
+   "original_language": "tr",
+   "source": "Uzmanpara",
+   "published": "2026-12-30T07:28:39+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear facility operations and workforce."
+  },
+  {
+   "id": "radnuc-background-bd18abad68dc1fc0",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOU05bVlSQ200Z0pibTQ0MkFNa1BKU3FCcUVXdXZYVEUxV2w0bl9rcGM5TFllMkM1SFlzd3Rqb3JkektYNXJENnRLSXdEa0lhc1dSVFNmcElhNkpwUl9HR0FoQWQ0MHBSNjhGc2ZScDFEM2VsdDR3akdjVFdHWUpXaVZzYlVWMXpRbVdGRzRKWGxuZE0t?oc=5",
+   "title": "Turkish engineers have started duty in the Akkuyu NPP Main Control Room",
+   "summary": "Turkish engineers have commenced duties at the Akkuyu Nuclear Power Plant's main control room. This marks a new phase in the plant's operational capacity.",
+   "original_title": "Akkuyu NGS Ana Kontrol Odası’nda Türk mühendisler göreve başladı",
+   "original_language": "tr",
+   "source": "Yeşil Afşin Gazetesi",
+   "published": "2026-12-30T07:21:47+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to civilian nuclear facility operations."
+  },
+  {
+   "id": "radnuc-background-25aa532a01e4180b",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVlRVbGlXU2d4cDl3TTROTno5TzU2MkFvdU9RVEVDOVBPdUNhakdqbzU2VnV3TjRSalNoZGdjODJjeThoMFc0SEpxUWhEYzdOZk9HYXJTX1pKS25VdmNTbTBoX0QxR0RsS0F2UW9odFNzdmxfSXk0QlBFMXV2aHhDSGxrU1JvMU9sdmhVZ1JqeDcwVGFTRmFsSGx3ZnVLN2JrclNma29OdFFWRFBhMkpxTExSQjFPanhhZkE?oc=5",
+   "title": "Global Uranium and Enrichment (ASX:GUE): What Tallahassee Could Mean for US Fuel",
+   "summary": "The article discusses the potential implications of policy or site developments in Tallahassee for the United States nuclear fuel supply chain. This report pertains to the commercial nuclear industry's fuel procurement and regulatory environment.",
+   "original_title": "Global Uranium and Enrichment (ASX:GUE): What Tallahassee Could Mean for US Fuel",
+   "original_language": "en",
+   "source": "Kalkine Media",
+   "published": "2026-12-30T06:45:00+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The report focuses on nuclear fuel supply chain developments."
+  },
+  {
+   "id": "radnuc-background-45bf1d908586690e",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFBTYnNOeVdXYlFiUE9fblpMemZFN0E3azlzRWtYaUJQYnYzeUpEZmhUcmQ2bDVmVXE2UHB0bml0NXdoU3FfZ2owLVpJR2RwUDNnQXZSTkc4SWtKbDZfcUV4ZUlrb3lvOE9Kbk0zdjA5MGViN25jTUkxaFNXRXBPbW43TVQ?oc=5",
+   "title": "New scientific success in China's 'artificial sun' studies",
+   "summary": "China has announced a new scientific achievement in its fusion energy research, referred to as the 'artificial sun'. This development represents progress in fusion technology.",
+   "original_title": "Çin'in 'yapay güneş' çalışmalarında yeni bilimsel başarı",
+   "original_language": "tr",
+   "source": "CGTN Türk",
+   "published": "2026-12-30T06:06:00+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report covers a scientific and technological advancement in fusion energy, which is eligible under the science_and_technology topic."
+  },
+  {
+   "id": "radnuc-background-9813b7ea3c4d41bd",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR213UXQzeEtzNVVMNmVpUVg5Vmg5ZTVtSzF1SWxEMnIzYTZCeHMwSHpZUDJIdkxTS3kyOVpKeXBZc0NPUUtkaENEdzVnU2MxeHNRWkI5dDJWdUMyVm90Nk93RzFvdE5BNHd4NnI2c1BWbEFtY2lIQmJKQlkwd0JLdUotTHVEakYwankxdW1Rek5Kckd2Qm5yNWF4bGN5X0pFdGNSVkFoaDI3VUd2UUE?oc=5",
+   "title": "Cauldron Energy (ASX:CXU) Lifts Yanrey Uranium Resource to 74.1 Million Pounds",
+   "summary": "Cauldron Energy has increased the reported uranium resource estimate for its Yanrey project to 74.1 million pounds. This represents an update to the upstream sector of the civilian nuclear supply chain.",
+   "original_title": "Cauldron Energy (ASX:CXU) Lifts Yanrey Uranium Resource to 74.1 Million Pounds",
+   "original_language": "en",
+   "source": "Kalkine",
+   "published": "2026-12-30T05:32:00+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate development regarding uranium mining and the nuclear fuel supply chain."
+  },
+  {
+   "id": "radnuc-background-01f021ea41fea9fb",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45Q01JZUxCZ0pTUlJCejFQRlZkSHZIU2JNeU5qYjVDQUR3RzE0RDluWGFOaDZpWHhFTmxDZ1FEZFVDc1lkYzlzTDJQOWJ3QWNIa2ZMNDA4RVp1T0IwWUdkWTZ2OXpXM0M4NDhVdkpQWUo?oc=5",
+   "title": "The National Institute for Radiological Protection of the Chinese Center for Disease Control and Prevention has successfully passed the initial on-site CNAS laboratory accreditation review",
+   "summary": "The Radiation Safety Institute of the Chinese Center for Disease Control and Prevention successfully completed its initial on-site assessment for China National Accreditation Service (CNAS) laboratory certification. This accreditation process ensures the facility meets standardized technical and quality management requirements for radiological work.",
+   "original_title": "中国疾控中心辐射安全所顺利通过CNAS 实验室认可初次现场评审",
+   "original_language": "zh",
+   "source": "中国疾病预防控制中心",
+   "published": "2026-12-30T04:54:54+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate background development regarding the regulatory compliance and laboratory accreditation of a radiological safety institution."
+  },
+  {
+   "id": "radnuc-background-4a944d5efa415149",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZXV1R1EyUW1vd281blFfUmpKSllhcGc5dUliWjNYbUlSNmxXcl9lb0FFLThQcjdZSHlxektuRGswUDN3Qnh6eHdwb1FfMW9kVTR3NkgxdVZvdElKNFQ0UWVhQVJvWEUxWTY5QkMxenpvUjVsdURRclpXaGtVM2c1ZWhZTjBaTnE3YnFHLU5UUzhtaXRVX3dIZQ?oc=5",
+   "title": "Indonesia Sees No Safety Issue in Russian Nuclear Project So Far",
+   "summary": "Indonesian authorities have reported no safety concerns regarding the preliminary evaluation of a proposed Russian nuclear project. The project remains in the early assessment stages.",
+   "original_title": "Indonesia Sees No Safety Issue in Russian Nuclear Project So Far",
+   "original_language": "en",
+   "source": "Jakarta Globe",
+   "published": "2026-12-30T04:03:00+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to regulatory oversight of a civilian nuclear project."
+  },
+  {
+   "id": "radnuc-background-1b1f0ba51c657375",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0ySER0S0tSQW1rMmF5M19iMVRyYmU0SzJsM25Vc1c5S3g4ZEFQeFhtSlNwbFQ0N1A1emkzc0Y1NDVTSGcydUJ4Sw?oc=5",
+   "title": "Public Witnesses Dengue Spraying Without Prior Announcement; Deadly Avalanche in Indian-Administered Kashmir; Naju City, South Korea, Invests 1.48 Trillion Won to Build Artificial Sun",
+   "summary": "Naju City in South Korea has announced an investment of 1.48 trillion won for the development of an artificial sun project, referring to fusion energy research. This initiative is part of broader technological efforts in the region.",
+   "original_title": "民眾目擊登革熱噴藥未事前公告、印屬喀什米爾山區嚴重雪崩13亡、韓國羅州市砸1.48兆韓元蓋人造太陽",
+   "original_language": "zh-Hant",
+   "source": "環境資訊中心",
+   "published": "2026-12-30T04:00:38+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Covers fusion/nuclear technology research development."
+  },
+  {
+   "id": "radnuc-background-a5758b37382deddf",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYUFPQkQxLW1BaTVLU3MwVU1YSnI0eXRfRVBpSHozci1CZ1NONkFmLTJTRVl0QWhCTnR5S3gyZGdTSDZURjVxX1c2Y1c5cDR5YUY4dHoySjRKTjhWeldNYWhabUg4T25NWGhwclV0LWhlWlZvcHlxcDlGMDRGQndoUzFhRWV0WldjaWZ1cnZMMXAwZGNwLUYxY1BxTDJFRGg4Y1N4SVdWZFlzbXhVdnNKNUVRVEpzOGdBNERRSFBCb3h2djlWeG1SUFdwTkR2bjE1VFNFMXZ4TmJZNWJyMlR2UXBPcHpqeE1MRVdqOWRYSXc?oc=5",
+   "title": "BAPETEN Gives Positive Preliminary Assessment, Rosatom's Floating Nuclear Power Plant Project in Halmahera Enters Important Stage",
+   "summary": "BAPETEN, the Indonesian nuclear regulatory body, has issued a positive preliminary assessment for Rosatom's floating nuclear power plant project. The project is advancing into a new regulatory stage.",
+   "original_title": "BAPETEN Beri Penilaian Awal Positif, Proyek PLTN Terapung Rosatom di Halmahera Masuki Tahap Penting",
+   "original_language": "id",
+   "source": "Harian Bogor Raya",
+   "published": "2026-12-30T03:52:00+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to regulatory oversight of a civilian nuclear industry project."
+  },
+  {
+   "id": "radnuc-background-a72ea9934cb534d9",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zbVFad29LTmpCWXo1WHVsdVQyNjBUcUJiLVlmanJHWEZyWWMtY01iM3NNcVM1WDlubktuM3JhcHZ0bU5VM3BvQ2RkM2tORjRaTDVjZU02ZDFuSklaNUhSRVI3bU4?oc=5",
+   "title": "[Opinion/Commentary] Are high-level radioactive waste disposal sites really facilities to be avoided at all costs?",
+   "summary": "This commentary addresses the social and regulatory aspects of siting high-level radioactive waste disposal facilities. It discusses the public perception and necessity of long-term waste management infrastructure.",
+   "original_title": "[观点评论] 高放射性废物处置场真的是避之不及的设施吗？",
+   "original_language": "zh",
+   "source": "아시아경제",
+   "published": "2026-12-30T01:28:07+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Addresses nuclear waste management and public perception of facility siting."
+  },
+  {
+   "id": "radnuc-background-5eee273dee896a3d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZzl6aUYtejM0Ykkyclo4UERVOWRTRlFlMkNQMldpSE5ZaDZXdV9Mck9vb1A3b1pTelVIejkwUjZnNENwcWdMcXV2WDYwWmlacTR2QkY5TEF0dWlSOEFhLV9wMnItM0U1emJXOG53OC15SVZuaUtUZ1BtRWhGYWxlQ2diS0ZCUXpsQkJWMGgtZEpWWHlRTF8wUjNfOVZWQzBRZnBxV0ZXUmEwUnVjZjlfOE0takpZRUVVLW5lQ0hJMnhZdFNza1dNaHlWczdMTV92VUE?oc=5",
+   "title": "Andrews expecting to reintroduce legislation on short-term rentals, nuclear energy, data centers in 2027",
+   "summary": "A legislative representative plans to reintroduce nuclear energy-related legislation in 2027. The proposal is part of a broader regulatory agenda for the upcoming term.",
+   "original_title": "Andrews expecting to reintroduce legislation on short-term rentals, nuclear energy, data centers in 2027",
+   "original_language": "en",
+   "source": "Moody on the Market",
+   "published": "2026-12-30T01:04:43+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Relates to upcoming civilian nuclear energy policy and legislation."
+  },
+  {
+   "id": "radnuc-background-6fc87520b780aad0",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIN2VQVG0wQUFjVzQwRHI4OXIxRGU3X0RnVXFDQ0d6R1NJN1gycHlpTjFCZkN5TE5hZ2hkTEdCSjE0dGVmU1NyQUlGVkRlVERmZndvc3FnekktQlM4YVBwMnRuN1Q?oc=5",
+   "title": "China's plasma device advances material testing for \"artificial sun\"",
+   "summary": "A Chinese plasma device has achieved advancements in testing materials for nuclear fusion applications. This development contributes to research for future fusion energy technology.",
+   "original_title": "China's plasma device advances material testing for \"artificial sun\"",
+   "original_language": "en",
+   "source": "People's Daily Online",
+   "published": "2026-12-30T00:54:00+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Technological advancement in fusion research."
+  },
+  {
+   "id": "radnuc-background-66fc5a4dc7221cb5",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SVFM0bEJmMXdhZ1pEVVpJV2RWYTZFWkFtVjNCZ1M3XzJmU0N6dXRONlhQc0R4b2hSODA3S2ZpRlQ1ZmRqTWMxbXRwNEFlei1mMGc?oc=5",
+   "title": "\"Smelting Preparation and Performance Evaluation of ODS Low-Activation Steel for Nuclear Fusion\" - Professor Mao Xiaodong, National Key Laboratory of Key Materials for Nuclear Power, Shanghai University",
+   "summary": "Professor Mao Xiaodong presented research on the production and performance evaluation of ODS low-activation steel designed for nuclear fusion reactors. This work focuses on material durability in extreme nuclear environments.",
+   "original_title": "《核聚变用ODS低活化钢的熔炼制备与性能评价》——上海大学核电关键材料全国重点实验室教授毛小东",
+   "original_language": "zh",
+   "source": "深圳核博会",
+   "published": "2026-12-30T00:37:00+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Scientific development in nuclear materials science."
+  },
+  {
+   "id": "radnuc-background-cf410310ba4e5687",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbF92bENfZGd1NkRvSll4dmZvUVRaMUpPUUNMN0M1Wi1OTDZjc19KSzNDU3RuTmxDUnVkYTFZTVdUeHZGUzEzUFhUX2xHV0ZKZVZ6NWhVZWVwc0hrdjQ5Z2dIM0N5LUkxMkRKc1RHSV95ZlgyU2N5ejItYnJiek9vNlF3VGxwMGlrZmkxYVVaOC0tSkRkT2JFT3JTMUZkUnBXczFwY2d0QUo?oc=5",
+   "title": "\"Nova No. 1\" Nuclear Fusion Device Ignited in Shanghai",
+   "summary": "The \"Nova No. 1\" nuclear fusion facility has been successfully brought into operation in Shanghai. This represents a new development in fusion research and technology.",
+   "original_title": "“诺瓦一号”核聚变装置在沪点亮",
+   "original_language": "zh",
+   "source": "上观",
+   "published": "2026-12-29T23:22:45+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: The event documents a new technological advancement in the civilian fusion sector."
+  },
+  {
+   "id": "radnuc-background-1d33725d5ac950ea",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjhSZjduUFdORW9PMkJsOVpJZ3dmbjRPeGN0SFJDMWppVmIyX1cybks5UVN2OE9oVUFnaXRqSkpQSUhYYkVIQjJoMEcwa0piYnlXSlowdnZDYV9DTnRNM2hQR3BOa3pGOVc2aW9KZ1NhVWVXY2JpeDEzclRfVVVBZDdTZm1FMnM3TXJIaFY2NXpXa3I0U0dkTUc4UmNuU2RwN3pUYg?oc=5",
+   "title": "Hanoi eyes nuclear power to propel industrial growth",
+   "summary": "Vietnam is exploring the development of nuclear power to support its industrial growth. This reflects a national policy interest in civilian nuclear energy.",
+   "original_title": "Hanoi eyes nuclear power to propel industrial growth",
+   "original_language": "en",
+   "source": "KLSE Screener",
+   "published": "2026-12-29T23:14:01+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Acceptance: Relates to national policy and potential regulation of civilian nuclear energy."
+  },
+  {
+   "id": "radnuc-background-95a378ca7aa1cfc1",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ0FpN05FLVVCNkh5MHFfdEtoeVloYTlGZVh3OGt6bUoyWkR1SG5ubnFmRE5MMlAxSHNmb2lSX2NPWDdmak9zdW1PWXBtOEJWaEhHZERPVkhtTVByby1WZWZCQUpiaFlwRzNweFFCVW9hVVVHYmNpZHI1Q1RxcU5pZFY3Q1JiclR1RTg2TkNUS1lsWWZybG90QmJyS2JjcHNxSmNHWGlVX2w3SzdOU1YtSnZZMUE4Zk1RT21kT3hWUXVFLUxqY2dv?oc=5",
+   "title": "LIS Technologies (NASDAQ:LIS) Gets a Regulatory Shortcut for Its Laser Uranium Enrichment",
+   "summary": "LIS Technologies has received a regulatory approval shortcut for its laser-based uranium enrichment technology. This development pertains to licensing processes in the nuclear fuel supply chain.",
+   "original_title": "LIS Technologies (NASDAQ:LIS) Gets a Regulatory Shortcut for Its Laser Uranium Enrichment",
+   "original_language": "en",
+   "source": "Kalkine Media",
+   "published": "2026-12-29T23:00:00+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Acceptance: Regulatory development in the nuclear fuel supply chain."
+  },
+  {
+   "id": "radnuc-background-1a9f0a4120f84454",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdjBYU25hSEJ2R2c3WlZvYWdQcVlGZVl6bnNaUE53dnpKbzQySVU1RDB3OEpHdXdZLXJFMlJJdkduc3RoQjBWZUNJallKSm4xVWppQXFOeGF1YUFZQXE2TTRjSFBmbU02THJyTER3a1BlWjYwblpSdnIyRjR5eE9NdmRtWm1HeF9hbFRrTFdrQkxuNTg?oc=5",
+   "title": "GAIN Taps 4 Firms for First FY 2027 Nuclear Energy Vouchers",
+   "summary": "The Gateway for Accelerated Innovation in Nuclear (GAIN) has selected four companies for fiscal year 2027 nuclear energy vouchers. These vouchers support innovation and supply chain development within the civilian nuclear sector.",
+   "original_title": "GAIN Taps 4 Firms for First FY 2027 Nuclear Energy Vouchers",
+   "original_language": "en",
+   "source": "ExecutiveGov",
+   "published": "2026-12-29T21:50:51+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Acceptance: Development in the civilian nuclear industry supply chain/innovation support."
+  },
+  {
+   "id": "radnuc-background-51baf01e50d23e36",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01ZTVDbHJ0blRkMTBUQi00dmhEMC10X1cwd2Rzb2Z6VnZENHh2anB6MWJRVFhoTnZ0LTBnZGhKTmo4aEVxVWtwTzVPNE5MN2ZrLVBvUw?oc=5",
+   "title": "U.S. Targets Fourfold Nuclear Expansion for AI Power Demand, South Korea's Post-Coal Power Options",
+   "summary": "The U.S. is aiming for a significant expansion in nuclear capacity to meet the growing power demands of AI infrastructure. South Korea is also evaluating nuclear energy as part of its transition away from coal.",
+   "original_title": "U.S. Targets Fourfold Nuclear Expansion for AI Power Demand, South Korea's Post-Coal Power Options",
+   "original_language": "en",
+   "source": "뉴스1",
+   "published": "2026-12-29T21:43:07+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Acceptance: National nuclear industry policy and energy planning."
+  },
+  {
+   "id": "radnuc-background-f701de46aa40f86c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEdxSmp0S3RBejB6RE8zNi10TWJzUnlYWlF1YzRaRHBXVWYzWUZQbjdCUC1UNms5anJ6RkMwaWkyNDhKRWl1Nnh4el9NQnlOZGNkZjc1SFBrb0RxR2JDWTlvOHZkYzNjdWIzT0M1djlZVEdPNFJFNWJsVHhTX3pYQmQtZ3ZjX3ppMDlwSlVPS2FjZC1oaTVkNmhheHg?oc=5",
+   "title": "The first country to license alpha radiation technology for the treatment of pancreatic cancer.",
+   "summary": "A country has granted the first regulatory license for alpha radiation technology used in pancreatic cancer treatment. This marks a development in the regulation of radiological medical technology.",
+   "original_title": "अग्नाशय कैंसर के उपचार के लिए अल्फा विकिरण प्रौद्योगिकी को लाइसेंस देने वाला पहला देश।",
+   "original_language": "hi",
+   "source": "Vietnam.vn",
+   "published": "2026-12-29T21:27:40+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Acceptance: Regulatory approval for radiological technology."
+  },
+  {
+   "id": "radnuc-background-874b3ac3814755da",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VZUZFTEIzbGFablJOWkdiRDU3X3dEZlJZNnFrUDNCeGJjVjJULTVPTGVOcXExb0VmVnJaaW5RVGh4VTNqc3lJMmd5d3BGMzJBOFRnM2RtSENFWEU?oc=5",
+   "title": "Daily Mail | Nuclear Fusion Breakthrough: Artificial Sun Reactor Sustains Stable Plasma Ring for 3 Hours",
+   "summary": "Researchers have achieved a nuclear fusion milestone by sustaining a stable plasma ring within an artificial sun reactor for a duration of three hours. This development represents a significant advancement in the quest for stable fusion energy.",
+   "original_title": "《每日邮报》| 核聚变突破：人造太阳反应堆持续产生稳定等离子体环长达3小时",
+   "original_language": "zh",
+   "source": "风闻",
+   "published": "2026-12-29T21:05:28+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details a technological advancement in nuclear fusion, which falls under the science_and_technology topic."
+  },
+  {
+   "id": "radnuc-background-ffed8e718def2449",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SNEs2Z3NyOUpmZnZFeDNhelhIVkRGM3J3bzgyMFZ4WHZuTnJuZ1l6VmlrNjUtb1JjVmlnWkZzc0lDa0lX?oc=5",
+   "title": "Head of Nuclear Power Plants Authority participates in Egypt Energy Conference 2027; future of nuclear energy and diversifying electricity mix on the discussion table",
+   "summary": "The head of the Nuclear Power Plants Authority is participating in the Egypt Energy 2027 conference to discuss the future of nuclear energy and the diversification of the national electricity mix. The event serves as a platform for official consultation on nuclear industry developments.",
+   "original_title": "رئيس هيئة المحطات النووية يشارك في مؤتمر مصر للطاقة 2027.. ومستقبل الطاقة النووية وتنويع مزيج الكهرباء على طاولة المناقشات",
+   "original_language": "ar",
+   "source": "جريدة باور نيوز الاخبارية",
+   "published": "2026-12-29T20:11:55+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report covers a conference session addressing nuclear power development, falling under safety_security_meetings."
+  },
+  {
+   "id": "radnuc-background-bc2ceaa59b2e3aca",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUndMaHJLMmJVeEhnbXpHZHU5T0JmUUQ1SHFDYUJDVmdPNi1UNm8xR2s4YlRQRS1pT0J1bDhCUkZZMzVjVERYQWM2TGJ4NjJ3Y1pVcUtSUzM2NUtvb3RFVkxfTUNudVF4bHBFa2dZaEZ0ZENhdG9rNDNVWXgtLUxfd2pyUmplSl94bmdNN3dPTHBOLW9sYzR6aFN3bU1mU2dacUtQeWNkVQ?oc=5",
+   "title": "Khanh Hoa promotes information and communication efforts regarding nuclear power development",
+   "summary": "The Khanh Hoa province is increasing its public outreach and communication efforts regarding the development of nuclear power. This initiative is aimed at fostering public understanding and regulatory engagement on the subject.",
+   "original_title": "Khánh Hòa đẩy mạnh công tác thông tin, truyền thông về phát triển điện hạt nhân",
+   "original_language": "vi",
+   "source": "Vietnam.vn",
+   "published": "2026-12-29T18:47:05+00:00",
+   "collected_at": "2026-12-30T09:28:47.628763+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report pertains to public policy and communication strategies regarding the nuclear industry, which fits under regulation_and_licensing."
+  },
   {
    "id": "radnuc-background-f8e0a474d4f05f2a",
    "kind": "radnuc_background",
@@ -287,37 +1124,6 @@
    "ai_relevance_reason": "RadNuc background only: Pertains to new regulatory policy for civilian nuclear liability."
   },
   {
-   "id": "radnuc-background-954fefc253ad8a10",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxX1NCbVdFaDdfU2NsYWFxTlZCNmlwUXk3TWhCcU1ENjI5OTJheGZWejJmRFZmZ1E3R1p0ZWNCTlNpblZIbzR0LVZZWDR3R0ZhblZUMlVwX0FLdEQ2X2VpZ1Vn?oc=5",
-   "title": "China's major testing device for 'artificial sun' achieves new breakthrough",
-   "summary": "China has reported a significant technological advancement in its 'artificial sun' fusion testing device. This represents a milestone in nuclear fusion energy research.",
-   "original_title": "China’s major testing device for ‘artificial sun’ achieves new breakthrough",
-   "original_language": "en",
-   "source": "Global Times",
-   "published": "2026-12-29T09:00:00+00:00",
-   "collected_at": "2026-12-29T09:38:31.848662+00:00",
-   "background_topics": [
-    "science_and_technology"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: Technological advance in nuclear fusion."
-  },
-  {
    "id": "radnuc-background-ab4c42c9e82aa09f",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -502,37 +1308,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This is a legitimate industry supply chain development for a civilian nuclear facility."
-  },
-  {
-   "id": "radnuc-background-708bc7923db1226c",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZm5nT2pGQUkteENMaUt6M3dYSWhFYjBkQTJJV19YU0VPQUZCQjlfRmh0WDZLa1pOeW1PSDRnYlVQOUduTjBkQjkxaFBiWlNZTTJVRUlZTk85dzVOVURjeVNVV2FSZkN6QzZSaE5PZW1uQXh2aVYxaFlQS1BVSXlNTXNsTlFld09qXzlmbjNkSlR5am9ZUTRtSDBtYTQ?oc=5",
-   "title": "First country to license alpha radiation technology for the treatment of pancreatic cancer.",
-   "summary": "The country has issued the first license for the use of alpha radiation technology in treating pancreatic cancer. This regulatory milestone marks a development in civilian radiological medical applications.",
-   "original_title": "অগ্ন্যাশয়ের ক্যান্সারের চিকিৎসার জন্য আলফা বিকিরণ প্রযুক্তির লাইসেন্স প্রদানকারী প্রথম দেশ।",
-   "original_language": "bn",
-   "source": "Vietnam.vn",
-   "published": "2026-12-29T06:24:12+00:00",
-   "collected_at": "2026-12-29T09:38:31.848662+00:00",
-   "background_topics": [
-    "regulation_and_licensing"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This is a record of a national regulatory licensing development for a radiological medical technology."
   },
   {
    "id": "radnuc-background-da8ccd993465705c",
@@ -1683,37 +2458,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: Relevant scientific and technological advancement in radiopharmacy."
-  },
-  {
-   "id": "radnuc-background-2ff9ca43e7b37a16",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0lHU0JScmJGdWdUN201UGJDdkxXTUlZdnBOeS1zZm5XVEQxaDF2OFJvbEt0RW9VdzQzaDlpWjUzMFNubHZLY3M2d1lJQi1QOU8ta3pZZ3U2a1drRG9uSkhGQUNqRFJUVFhkM2NfTDExWklZMGs0ZjdDQUdLeVFhT1JtbTVXdDh0aW1GUzJ5WG9ITW1WSWFYVw?oc=5",
-   "title": "When will the first electricity be supplied to the grid at Akkuyu?",
-   "summary": "Industry reports are discussing the timeline for grid synchronization of the first unit at the Akkuyu Nuclear Power Plant. The facility is currently transitioning through its initial start-up phases.",
-   "original_title": "Akkuyu’da ilk elektrik ne zaman şebekeye verilecek?",
-   "original_language": "tr",
-   "source": "Sanayi Gazetesi",
-   "published": "2026-12-28T14:11:13+00:00",
-   "collected_at": "2026-12-28T15:28:46.167176+00:00",
-   "background_topics": [
-    "industry_supply_chain"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: This is a developmental update regarding the industrial commissioning timeline of the Akkuyu facility."
   },
   {
    "id": "radnuc-background-f7993862090ddd9d",
