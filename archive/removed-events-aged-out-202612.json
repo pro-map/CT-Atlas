@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-30T11:53:12.349693+00:00",
+  "removed_at": "2026-12-30T17:54:37.765004+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -28529,6 +28529,754 @@
           "published": "2026-09-01T05:57:17+00:00",
           "source": "Ships & Ports",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVURnaVd2cnV5U0g0MWZ0eWI3UDhpcXNvZERWN0swWUI1UUxTQjNveXhpRkx0WThOOThqWEJ3cVEzWjhhakdVY2tGeW80bjAxY2NPeHh5SWpNd0VJcTV1R3B5X1ZnMXNxWXVHSnotdFRGeWpTWXVRbnhJYzhwdXV3Qko1cmJ4OGtp?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "00c19c2cd716ca49",
+      "incident_id": "inc-5cc283fa339ea2b0",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY1o0akJxTFJkRktKX2Zid1ZYUXlELWFrTnVSWHBacmdpTzNwMkFBTzRHcW81REJxS3RxZ2VGdGZHZkUwZ3B6TFV3bWl3b0J0eExraUV2bXp1LTFWT1BmRmU5MmxHZmhXRkxsNFk2dGhfZU9DM0xFd2xseEVZbVlac2NSZmxsZm5kd2lSZXZBTlFKdEtFMHgtWDE2N2FXVmdhSURNRA?oc=5",
+      "title": "Arms dealer arrested in Berlin in connection with Stade murders",
+      "summary": "Police in Berlin arrested an alleged arms dealer linked to the Stade murder investigation.",
+      "original_title": "Stader Morde: Waffenverkäufer in Haft – Festnahme in Berlin",
+      "original_language": "de",
+      "source": "Tageblatt",
+      "published": "2026-09-01T16:22:58+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete arrest of an illicit arms dealer tied to a serious violent crime investigation.",
+      "related_articles": [
+        {
+          "title": "Stader Morde: Waffenverkäufer in Haft – Festnahme in Berlin",
+          "original_title": "Stader Morde: Waffenverkäufer in Haft – Festnahme in Berlin",
+          "original_language": "de",
+          "summary": "Stader Morde: Waffenverkäufer in Haft – Festnahme in Berlin Kreiszeitung Wesermarsch",
+          "published": "2026-09-01T18:45:59+00:00",
+          "source": "Kreiszeitung Wesermarsch",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSXpVNkQteVZfeDRrOXZFR1dzdi1CMm0yMzB5UzBBWGxzbVlyRmNOMEhRNlVldFhjNnB0NjZjYXBpOGRwMUdMNUZKTDE0ZUZHazhIVXFEU0xXQlZ6WS03dE44MEJFb2xMMjhWR0JyTFhQUWZ2U3RaMUpLR1owY3BacHN0N0FmSnVtZGxEWWc0bUt0SmRrdjBnR05iNk5id0wyQWhvN2RuOVpIVkQzWEFkX0xiWWdWMzg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "945b504af15010b5",
+      "incident_id": "inc-a8770d422b1262b4",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0MWZrQXNLRk1udFFxbkVPRE5zaVI2ZHBsbHEzelQwWjZxdVJaaUQ5aDVBeXJ1UUpUYzJwY1JLd1RYZHkwVUh3QjZqR3M4MlNSNUZuSDg2bFlhUms?oc=5",
+      "title": "Shin Bet carries out targeted arrest operation in Gaza",
+      "summary": "The Israel Security Agency released footage documenting a targeted counter-terrorism arrest operation carried out in Gaza.",
+      "original_title": "שב\"כ ביצע את המעצר בלב עזה: תיעוד מהמבצע",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-09-01T15:55:06+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete security forces counter-terrorism operation and arrest.",
+      "related_articles": []
+    },
+    {
+      "id": "9f71d00bc41494cf",
+      "incident_id": "inc-8b32c2541e2a7f24",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHcwLV9IY1hsbV9QVmVUS2lWR2daN1UyT1NvZmFnUjhPckl0V3ZicHFmVk9oQ0hqTmpxNWdpOV9ZMHZXTlZiSUtZbDBKTGtNYXFrOXg2NGhwcTJfNldnT3N3c1RDbWJTVkdpUVhRSXYyYmhzWmVMSUI0eFB5dUpZUDhBeHNqTW5YTUtfNFVqXzNTV2VVelhmNEp6VVFpN2RJZE04dGdsckVwUG9NUjFidHhEZkd2MlRVQzhXSGtFbVdxU3ZDSjRGSVV1c1ZaTGdU?oc=5",
+      "title": "Security personnel killed in Balochistan Customs House attack and counter-operations",
+      "summary": "Six personnel were killed in an attack on the Balochistan Customs House, while security forces killed 21 militants across the province in ensuing operations.",
+      "original_title": "6 personnel martyred in Balochistan Customs House attack, 21 terrorists killed across province: ISPR",
+      "original_language": "ur",
+      "source": "tribune.com.pk",
+      "published": "2026-09-01T15:13:38+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "region": "Balochistan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Militant attack on government facility followed by counter-terrorism security operations resulting in militant casualties.",
+      "related_articles": []
+    },
+    {
+      "id": "51940fcb7981cebb",
+      "incident_id": "inc-4fc18016b4f1ce80",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnptZHhYcTJTaThmT1BFcXVxaEtSeUFzaVF4MnlBYXFIZTRqeThKXzRKeGk1N2ZvU2JxNVZQXzdtMzhyUE02Y29RaGpSWklZQkZHTGVMaXJiVnE5c1ZOOWRMM181QTRGSjZGYWNTdE92dkQ4UWYtMklJa0YyTGdxbXl5MS12TzF0UlRCNGlyNkJKSFVFSHlteFRwT1VId1N2YWNoeWFkZVRnNVpNS0FiVVF0WjhIc2N6YUJGdWVmRDJubjR5N2xsTFB5UW9tbUg5QUE?oc=5",
+      "title": "Colombia car bomb explosion leaves one dead and 11 injured",
+      "summary": "A car bomb explosion in Colombia resulted in one fatality and 11 injuries, triggering a formal investigation.",
+      "original_title": "Colombie : l'explosion d'une voiture piégée fait un mort et 11 blessés",
+      "original_language": "fr",
+      "source": "France 24",
+      "published": "2026-09-01T14:28:06+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Colombia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete car bomb terrorist attack with fatalities and injuries.",
+      "related_articles": [
+        {
+          "title": "Car bomb explosion on Colombia-Venezuela border leaves at least one dead",
+          "original_title": "Al menos un muerto por un carrobomba en la frontera de Colombia con Venezuela",
+          "original_language": "es",
+          "summary": "A car bomb explosion on the border between Colombia and Venezuela left at least one person dead and multiple injured.",
+          "published": "2026-09-01T16:46:04+00:00",
+          "source": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTmVnTW1MNklTTThrM2dPWktkbmowQnJzdEdzaTR3LTBoWF9faFdKZll0REpFUE80aVY0bDluakJHQ0s5X2s1SlZaRnZkZ002aG5XeFBBTWRwZmZPalV5aXo5RVJQZzkwYUZ6QjZIWktfNHg5aHY3MzdyNk5FQ2NnRDl1Ty14Ny15WjRzTGs0SU81Nk9PV3EzV3lBbXNXN1VpbFFSZ2FpLXdHNnYtMzJqY1llS1RaamQtME5Rc280dTI2NzhsSU9FZ9IB3AFBVV95cUxQVDFlcDNJb1UweXVYSUZlN2RneW5JWWNxYU1WdmNETGZEekg3VlRFTDVnRHB5eXhBYktmSjk5TDlhRUZkY2lEMkdJekVpeEcwN3lXQ2RJNVJmNDg5VnVxaVNMWjk3LTZJQzN6SEQ5bUpidUZLXzdHb2xWT3dyaU10WWtRX0ptWmxoeVloRllFVkhKSFNYYW5CamFWZHotd1NMZGRfOHNJNFdiYVBBaldXVU5ObGhqeVh6c1pMbC1fc2d2cXk4ODdaVVNxQUVkUDFCV25OWHJodktQcG8x?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8e48447501fe3cec",
+      "incident_id": "inc-4571e53c6557b360",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sVTV5SHVTU29wUXc3N19iVkc0d3BseTdiSmRhSXgwaDhtTUJXZVE3a2lpd1lJLXhSTE9QeEFIVVlYQThyVi1POTRPcTAxemVBRWc?oc=5",
+      "title": "12 terrorists killed in security operation in Balochistan Pakistan",
+      "summary": "Pakistani security forces killed 12 terrorists during a security operation in the Balochistan province.",
+      "original_title": "مقتل 12 إرهابيا في عملية أمنية بإقليم بلوشستان جنوب غربي باكستان",
+      "original_language": "ar",
+      "source": "بوابة دار المعارف",
+      "published": "2026-09-01T14:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "region": "Balochistan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete counter-terrorism military operation resulting in militant casualties.",
+      "related_articles": [
+        {
+          "title": "الجيش الباكستاني يقضي على 12 إرهابياً في عملية أمنية ببلوشستان",
+          "original_title": "الجيش الباكستاني يقضي على 12 إرهابياً في عملية أمنية ببلوشستان",
+          "original_language": "ar",
+          "summary": "الجيش الباكستاني يقضي على 12 إرهابياً في عملية أمنية ببلوشستان صحيفة سبق الإلكترونية",
+          "published": "2026-09-04T15:00:00+00:00",
+          "source": "صحيفة سبق الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpLXlrWVlxeVBnY0hvekM4NExzelB6a05sMkU5OTZVa1FTWVdwUjF6QUhidjNRVDN5eVIxN0tQdm1WcTkzR0RR?oc=5"
+        },
+        {
+          "title": "الجيش الباكستاني يقضي على 12 إرهابياً في عملية أمنية ببلوشستان",
+          "original_title": "الجيش الباكستاني يقضي على 12 إرهابياً في عملية أمنية ببلوشستان",
+          "original_language": "ar",
+          "summary": "الجيش الباكستاني يقضي على 12 إرهابياً في عملية أمنية ببلوشستان صحيفة الحدث",
+          "published": "2026-09-04T17:36:22+00:00",
+          "source": "صحيفة الحدث",
+          "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxOVU1PeS1IU0ppMy1PV1lqOUJPX2JrcWFtMHFKT2lIanBqZkN4V1oteXZ4SFJKTG96NEtCTW5sdWp4dWZTVG1WUVZ2ei00aFFEb3dORnQ5bjB1ZElwTTFCS2xERjhKdWMyYXctVnV1RVZabWYwRW1KVnZvejZlTV9yUGNDczNDcnlRZVROOXVWVzBXMDJlY2o1LUJ2V2NMLUFIbHphMFNkYjVxak1qTjdRZWtOTkVZY2hCYV9LTGtrN1JkakZVXzA1dFpkeFlBRzY0SFV5SjViLXBNNWZRaVBnX3QyTklqY0doenA3ajM1dVJhTU1FZFNtVFhzNldpZndoeXFZYi1XV2ladVoxcnJjN2VtUGp6OVZ4QkFuTnBrVm1taGRnd3dEdkVYM2ZjaG1PMGFZVUxNMVdyZEtmOVFKaWRZUWdkWFEzZGJFOGVzV2h5MHZ3RFdPWWxmZE5Hb0F2amtreDZMRjMta2hyQWczSDRnNk15bkFJMkdsNjBfUWFsdDZ0Nk4xeTFQbUZjNGYyZElTajkxS2ozWkk2MWR4X3ZDUWlOMGRtY2F1NWFnQ1hkSG5MV0Y4YTN5NUF4TjZMSlBUY2Q0ckVxandNZGpXNWJPbTM0ZlIyeS1ERzNGZFlTSU05UW11MVRrYndjYzZMX09GQ0VYWmdYdU5IM18xaUVEZ3FudWpZSnc?oc=5"
+        },
+        {
+          "title": "48 terrorists killed in IBOs across Balochistan over 72 hours: ISPR",
+          "original_title": "48 terrorists killed in IBOs across Balochistan over 72 hours: ISPR",
+          "original_language": "en",
+          "summary": "According to the military's media wing ISPR, 48 terrorists were killed in intelligence-based operations across Balochistan over a 72-hour period.",
+          "published": "2026-09-04T15:00:15+00:00",
+          "source": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZU1PX0c3d01wNGFrMl9yVE52ME5KMnotdkhNS0tiU3o4VGpVeUpFYktlZU9FTFBJRFI5T3UtTlFZOXdFQnA5aU5vMUtZRHU3cUJtby1kZUYyTk1kamI4UTh6UHQyaVN6SV9Ma1FKaWJIVUhMX196UmowemJvQnZsYVcxbTBXMWhpR2UzSXdoaS1RQQ?oc=5"
+        },
+        {
+          "title": "Pakistan and Mali: Dozens killed in military operations in Balochistan and Kidal",
+          "original_title": "باكستان ومالي.. عشرات القتلى بعمليات عسكرية في «بلوشستان وكيدال»",
+          "original_language": "ar",
+          "summary": "Dozens of casualties are reported following counter-insurgency and military operations in Balochistan, Pakistan, and Kidal, Mali.",
+          "published": "2026-09-04T15:20:48+00:00",
+          "source": "عين ليبيا",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQNjJHZ3BKY1NFcmpVNk5FZVVWLTZxNWpRR1pqSHlRSTYySE5NVjhvU2psN3g3blFCY2lLYnpudnJOSi0wOFRZRXZSYmF1d29GR2JjR0FlZ2laSFhPOUZBOWM2Yk1RQVhsU1czeHFXb3VEcUtFQjF4VGRDTHFmYTlmdzVUT056emJTdVU3QnE5NkpkdW1oNmZoVUQ5ZHVTRk04OENXc1FqYkE2ODlBaHhvUG9RX0xNUVMxTV9hTWZyLXpyRWdldm9TOWxUU1BwWE5uaFctaGtfSWNxMGRwSm1IQi1ndUZqY1RYVGFnbTJYSXVOUXVsbXlxZHhQelltOXAteDVPWnE3aVFRejk4QW5SVWJqQlQ5c3d4cTl1b0E2ZEFHODRhWkFGT0pwSVpWendMRVB6VFNEQS1EWFlsZ1JwVjFEMGhqZw?oc=5"
+        },
+        {
+          "title": "Five militants killed in Balochistan, Pakistan",
+          "original_title": "باكستان: مقتل خمسة إرهابيين في بلوشستان",
+          "original_language": "ar",
+          "summary": "Security operations in Pakistan's Balochistan province resulted in the death of five militants/terrorists.",
+          "published": "2026-09-06T15:54:35+00:00",
+          "source": "alghad.tv",
+          "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNblQxSmkxWmQ0dFo0OHd1NDFVazdFV0pTamNoVXM0a0FDYm1Jclo3RllQLTRFN3dHODF5OUg4MzdVZGlNYklTZFlMRDJhRjM0SVFkVHdZc0ZuNmFnck9pVzV1ZHJGdWs3TUM3b21GZWVqTkJDS3E3aTg4bWdZdE5BejBBMUNiNkY0VjZDMzZIY1VVMDhaMlMwanBBTjhjWmZXZWNzd1dXYmE5bWVVRm9TZjZWWlU0aG9BNTlRMHRaS2R5XzVPYjJ0cmJvcXpGSUZjTUVsZ2dORzZmUC1oR3FNMXJUUGtBT1dXeHA5S2dMRlp5YWhTZHlucU5nRmVmREdJQzJ2MDNGVTF3NV92VkxFYWVEYjZhMVpBLXVfbWtiTl9FcjRCY1J5M3AwVWhWa1Q3RXR6Ym9VLUVhbE9qX0VCQW52bkFvNGNpZG5tanI3YXNkZG1FOHRBTEFQaTBfcVVzZXM0YzF0WTNjVWJYWkt4MHlGY01sRkN3Wlk4dXI5US1lTDZ2cjRzSTVKV051NGkyQi1PQUR5R01PaEhZX2dDaG5uelJwbmpt?oc=5"
+        },
+        {
+          "title": "Security forces kill 21 terrorists in separate Balochistan shootouts",
+          "original_title": "Security forces kill 21 terrorists in separate Balochistan shootouts",
+          "original_language": "en",
+          "summary": "Pakistani security forces killed 21 terrorists during separate counter-terrorism operations and shootouts in Balochistan.",
+          "published": "2026-09-01T14:00:00+00:00",
+          "source": "geo.tv",
+          "url": "https://www.geo.tv/latest/680152-security-forces-kill-21-terrorists-in-separate-balochistan-shootouts"
+        },
+        {
+          "title": "36 terrorists killed in Balochistan operations: ISPR",
+          "original_title": "36 terrorists killed in Balochistan operations : ISPR",
+          "original_language": "en",
+          "summary": "According to the ISPR, security forces killed 36 terrorists during operations in Balochistan.",
+          "published": "2026-09-04T16:15:00+00:00",
+          "source": "en.dailypakistan.com.pk",
+          "url": "https://en.dailypakistan.com.pk/04-Sep-2026/security-forces-kill-12-terrorists-in-balochistan-operation-ispr"
+        },
+        {
+          "title": "48 terrorists killed in Balochistan IBOs",
+          "original_title": "48 terrorists killed in Balochistan IBOs",
+          "original_language": "en",
+          "summary": "Intelligence-based operations in Balochistan resulted in 48 terrorists killed.",
+          "published": "2026-09-04T22:45:00+00:00",
+          "source": "tribune.com.pk",
+          "url": "https://tribune.com.pk/story/2627556/48-terrorists-killed-in-balochistan-ibos"
+        }
+      ]
+    },
+    {
+      "id": "9eb36eb8ed6d8aec",
+      "incident_id": "inc-28b00dc7a0b3e2ec",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DRDVGdnJURDFFVzc3M2k2OTZ2YldCQW5aMHlQUFB5eHJfSW5ZMjMxUjJ3TjQyRVVROWNDUzVoVllwZzkySW9pR3lvdU1OdkF2VWdqb3Bn0gFWQVVfeXFMTkNENUZ2clREMUVXNzczaTY5NnZiV0JBbloweVBQUHl4cl9JblkyMzFSMndONDJFVVE5Y0NTNWhWWXBnOTJJb2lHeW91TU52QXZVZ2pvcGc?oc=5",
+      "title": "21 militants killed and six security personnel killed in clashes in Balochistan",
+      "summary": "Security forces killed 21 militants during counter-terrorism operations in Balochistan, while six security personnel were killed in the clashes and related attacks.",
+      "original_title": "21 terrorists killed, six officials martyred in Balochistan: ISPR",
+      "original_language": "en",
+      "source": "Business Recorder",
+      "published": "2026-09-01T13:41:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "region": "Balochistan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports on concrete counter-terrorism operations and clashes in Pakistan resulting in casualties.",
+      "related_articles": [
+        {
+          "title": "6 personnel martyred in Balochistan Customs House attack, 21 terrorists killed across province: ISPR",
+          "original_title": "6 personnel martyred in Balochistan Customs House attack, 21 terrorists killed across province: ISPR",
+          "original_language": "ur",
+          "summary": "6 personnel martyred in Balochistan Customs House attack, 21 terrorists killed across province: ISPR The Express Tribune",
+          "published": "2026-09-01T15:13:38+00:00",
+          "source": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHcwLV9IY1hsbV9QVmVUS2lWR2daN1UyT1NvZmFnUjhPckl0V3ZicHFmVk9oQ0hqTmpxNWdpOV9ZMHZXTlZiSUtZbDBKTGtNYXFrOXg2NGhwcTJfNldnT3N3c1RDbWJTVkdpUVhRSXYyYmhzWmVMSUI0eFB5dUpZUDhBeHNqTW5YTUtfNFVqXzNTV2VVelhmNEp6VVFpN2RJZE04dGdsckVwUG9NUjFidHhEZkd2MlRVQzhXSGtFbVdxU3ZDSjRGSVV1c1ZaTGdU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ebc1b770e1497b6b",
+      "incident_id": "inc-855ef2b2a3749954",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHlVNnFBNXpoTzlteXVhR0xhcWpJYU1WUDBvaVRrNGprbUR1emV6bFl4VUtpXzM4eVdWbGRBSFREN2w2TDVDYkVOV2Rkdmp1MjVMaWxhOVpLZS1uajFLLUlYbnkxU2xVclI0RTVrUWNId3JUWjBiUHcySWFYWDBXMlpfc2RyaG1JVjYwLTVmYmQwNm1hRDdhNEh4c0ZZRzI2R2d1MUJoalVjLTJtZ1dLMW93?oc=5",
+      "title": "Explosion of ammunition-laden vehicle in Idlib kills 5",
+      "summary": "An explosion involving a vehicle loaded with munitions in the Idlib province of Syria resulted in the deaths of 5 people.",
+      "original_title": "Suriye'nin İdlib ilinde mühimmat yüklü aracın patlaması sonucu 5 kişi öldü",
+      "original_language": "tr",
+      "source": "aa.com.tr",
+      "published": "2026-09-01T13:20:17+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Syria",
+      "region": "Idlib",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete bombing/munition explosion incident resulting in multiple fatalities.",
+      "related_articles": []
+    },
+    {
+      "id": "328ed54d528b5adb",
+      "incident_id": "inc-34f4c40959ca1eed",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IT1BhaVhYcDI2MHhDOC01bGk1WUNtN3BVcTJ6bmJOdXhEbk5wZHVPRFF4MXVUUW5xNTZOZTZXby14YTE1d1JQVWxtNFFsYjVNQk16RGlMRWpUMFh4TE5fZ0xhQU5WcE9kTjI2UzAwYw?oc=5",
+      "title": "German police launch terrorism investigation following sabotage acts at thermal power plant",
+      "summary": "German police have initiated a formal terrorism investigation following sabotage acts directed at a thermal power plant in Brandenburg.",
+      "original_title": "Видео. Немецкая полиция начала расследование по делу о терроризме после двух актов саботажа на ТЭЦ",
+      "original_language": "ru",
+      "source": "Euronews.com",
+      "published": "2026-09-01T12:48:37+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTEMPTED_ATTACK",
+      "country": "Germany",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete sabotage/attack attempt on critical energy infrastructure with explosive devices.",
+      "related_articles": [
+        {
+          "title": "Vorfall in Kraftwerksnähe: Leag geht bei Sprengvorrichtung von Anschlag aus",
+          "original_title": "Vorfall in Kraftwerksnähe: Leag geht bei Sprengvorrichtung von Anschlag aus",
+          "original_language": "de",
+          "summary": "Vorfall in Kraftwerksnähe: Leag geht bei Sprengvorrichtung von Anschlag aus Nordbayerischer Kurier",
+          "published": "2026-09-01T12:50:50+00:00",
+          "source": "Nordbayerischer Kurier",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd2VRZENBOS1ManYyWVdyeldDOVduYm1iVUJqRjVIdkJCTFdsbkgxWmhaZ3h2ZUx2eW1pVldrb1pkWmRXdmJuTXhUZ0sweTNqa3UyMVVJeDJUWHJWeVlfaXRIcVhJR0VfaENibHhsLV9TVlV0NHZMNjItZ0NRb3BKWldJc3lqdk9sTlhBSHB1QTFyemcwSGlVZlgyZ21kdm5rRHg4VnFNZkZZSHdZWEdLQmxiTEZHd1hUY083SkRTVzZ3YUNGU0RTd285TW9JeE5LSXVtSjRYazg1RUtodnc0?oc=5"
+        },
+        {
+          "title": "German police launch terrorism investigation following sabotage acts at thermal power plant",
+          "original_title": "Видео. Немецкая полиция начала расследование по делу о терроризме после двух актов саботажа на ТЭЦ",
+          "original_language": "ru",
+          "summary": "German police have initiated a formal terrorism investigation following sabotage acts directed at a thermal power plant in Brandenburg.",
+          "published": "2026-09-01T16:42:10+00:00",
+          "source": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IT1BhaVhYcDI2MHhDOC01bGk1WUNtN3BVcTJ6bmJOdXhEbk5wZHVPRFF4MXVUUW5xNTZOZTZXby14YTE1d1JQVWxtNFFsYjVNQk16RGlMRWpUMFh4TE5fZ0xhQU5WcE9kTjI2UzAwYw?oc=5"
+        },
+        {
+          "title": "German police investigate sabotage in Brandenburg under terrorism statute",
+          "original_title": "Полиция Германии расследует диверсию в Бранденбурге по статье о терроризме",
+          "original_language": "ru",
+          "summary": "German police are investigating an act of sabotage in Brandenburg under terrorism-related charges.",
+          "published": "2026-09-02T13:33:00+00:00",
+          "source": "Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zbWdVclZ5dmpNMEdmZWgxTkZUc3pDUWU3dkJrMDVReHR6RjlMd1hoOVRLLUdvRUZpLTM5cG9mekVjb2xzU0tZT0pwSnNjMG04dFVmRVVPX09pRDVpR09qSXNLRTjSAXBBVV95cUxQTDFPTXliMHBBQlZMalBDeFVvdUpzQnNxZTN2Y0toa05LYndlWC1HUUFMZEItMDNXS1pNWEhOb3Nwdk54cmZpV0V5RkwzNmFpbU1Tb3d2eGlMM3h6S0lJUHBRM1l4WXY3WFZLcnRDT0Ex?oc=5"
+        },
+        {
+          "title": "Incident near power plant: Leag suspects explosive device was an attack",
+          "original_title": "Vorfall in Kraftwerksnähe: Leag geht bei Sprengvorrichtung von Anschlag aus",
+          "original_language": "de",
+          "summary": "Energy company Leag and German authorities suspect an act of sabotage after an explosive device was discovered near a power plant facility in Brandenburg.",
+          "published": "2026-09-01T12:48:37+00:00",
+          "source": "tagesspiegel.de",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSGNIZmFoX1JrYVJzVk1qN3A2eFRRN28zT3ptSHM2Z3RzbFdMN25GUzVHQlUzQUptQXBJQVZIYkNUMV9hSUtFYWM4NVpTY3o4OGxCaEVXVnUtcTByT3NEUFJhVW1oS25ybFdJdktYVUtMUWNXamlDZFlVd1ZfblZSalR2Ung?oc=5"
+        },
+        {
+          "title": "Sabotage at Bergheim Substation in North Rhine-Westphalia",
+          "original_title": "Bergheim in NRW: Herbert Reul spricht von Anfangsverdacht der »verfassungsfeindlichen Sabotage« an Umspannwerk",
+          "original_language": "de",
+          "summary": "North Rhine-Westphalia Interior Minister Herbert Reul confirmed initial suspicion of anti-constitutional sabotage at a power substation in Bergheim.",
+          "published": "2026-09-02T07:14:01+00:00",
+          "source": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQci13MWNfUEV4YnRZS1pNdGo0ZFNlWGliN202RTVvZkZBNE4za19nVmtRemZfTzFDa2MwS09LbHYxNlFWbnlkN2FfcERISWlzeGhDOXhQcWhSQWRHemhybnlQc05NakhBWUZlYmpXVzFJaVJmZTh5V2c5MjRzQmhta3FOX0N6V2FYOG1nd3ZUeUJGUFV0MlRISDYyYTFlRlNwa01mVjR1SWppRFB1NVFZSGRyMkpoWVRmSXBWNDF0bHgxc19oaGg0NC00YV9PcFg2ZEY4eTJ1LWhEWk1RQkdCSmQyUnJqM2I2bmF6MmdCd2lWRjRDMG16YTQyVEU1U2ZjU3l2VkJGVUZsdHhrcFAzdFdiTQ?oc=5"
+        },
+        {
+          "title": "Sabotage at the Bergheim substation",
+          "original_title": "Sabotage am Umspannwerk Bergheim | Video",
+          "original_language": "de",
+          "summary": "Reports on an act of sabotage at the Bergheim electricity substation.",
+          "published": "2026-09-02T07:14:01+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdG1FZkp1V1ZHeUlhMUhZUnlaZURsNldmLVdjdUk1LTh1b3RjQVl6MGFfdUVtRjhUYU4wLVFnS2RQOV9TYkVBNS1CbTF3b2tKNHotaEZQckVUNlNXMVdwYzIzMVJYQW1zVWR5NXU2Z1VvUk5rRjNFWDR6UmtyN1FpYkxpODBTQ2VTeDkzMW5UdDRadVVDT0tzbDYwR0RyTTFxcVZzNVlxY05OUGJ6Nlg4eTU0OA?oc=5"
+        },
+        {
+          "title": "Substation in NRW: Authorities classify power outage as attack, seeing parallels to Jänschwalde",
+          "original_title": "Umspannwerk in NRW: Behörden sprechen von „Anschlag“ – Ermittler sehen Parallelen zu Vorfall in Jänschwalde",
+          "original_language": "de",
+          "summary": "German authorities classify a substation outage in North Rhine-Westphalia as a deliberate sabotage attack, noting operational parallels to previous incidents.",
+          "published": "2026-09-02T10:00:00+00:00",
+          "source": "WELT",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdFdINkxpa2F2c2JJLXBvc0xxQk9ETlFnX2JEbW9GRW5zZ1NKMWE0SjZTU1JpMEx5cm1NckRzOHpqMFFxei1wYkpiOTd0dm1Zd2RCVVIxc2V1UnJGS1hhX0JVRTJ1U3RDOTI0Rk56bTBrbWN5T1FiTW0yQUpmZDl6YW9NWERKQ09kaEdIZk5qUWc0a0FNN3UwWHpNMGhxUVRoN21YOHF6QllXTFplSDRxa0p4bkM0TU15S2lsdVdFc3piLUNGQ2tncmNVWGhJQmotbEtwWU9OWFZ1X2RGVzVCQWpINUg0RXlSeFp3S0ZoR2ZnM2loLWpwM3ZxN2VBR3NtRFlzREtXOXpqZjEyV1E?oc=5"
+        },
+        {
+          "title": "NRW: Possible attack on substation near Cologne - Sabotage investigation",
+          "original_title": "NRW: Möglicher Anschlag auf Umspannwerk bei Köln - Politik - SZ.de",
+          "original_language": "de",
+          "summary": "German authorities in North Rhine-Westphalia are investigating a suspected sabotage attack on a power substation near Cologne.",
+          "published": "2026-09-02T10:00:00+00:00",
+          "source": "SZ.de",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGljRTExS2V0VWRLWFVhd2xOSzNnUWlDV2xnZDd0bFhiTTZFcjdSZlM0em1pU3pBUHhuM05BSkZZbmVkdDRaeUJLVWx5RHp1TEE2ZGlCeVRSQnljdS1QeXRHbDljcXEtWmE2X2hkclV5VWxUNkJnX1hjcXFkM3BUbHRoZ0wtTVEyYUJKSQ?oc=5"
+        },
+        {
+          "title": "Explosive device discovered: Terrorism investigation after energy facility attack in Brandenburg",
+          "original_title": "Sprengvorrichtung entdeckt: Terrorermittlung nach Anschlag auf Energieanlage in Brandenburg",
+          "original_language": "de",
+          "summary": "Following an attack on an energy facility in Brandenburg where an explosive device was discovered, German authorities have opened a formal terrorism investigation.",
+          "published": "2026-09-02T10:22:00+00:00",
+          "source": "TAG24",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdmtoc1pod2xWMmRwdEpKVzRjTEMyajlHb0Qzd1hFclpsN3kyZzRwTzdjQUlPcjhMeF8tRzM4cnNjRUxtOHlZcUJKbkhFVzNHbEh0bDE5T0l5V29MVThIX21PY08wOERhWURTaWlmNmRrWVpyYnpOUGNDbWhLUW96UVFuUk8wR0ZXNE5ETWkzS1FYS2hPTW8yWjF1VmxHWnhCd3d5MDJjRWxOODRJRTQ0aFkxY3I3cnlqZFhacnRiQm9tUlZfbnU1Rmxudw?oc=5"
+        },
+        {
+          "title": "Explosive attack on power plant: Police investigate terrorism",
+          "original_title": "Sprengstoff-Anschlag auf Kraftwerk: Polizei ermittelt wegen Terror",
+          "original_language": "de",
+          "summary": "Police are investigating a potential terrorist motive following an explosive attack on a power plant.",
+          "published": "2026-09-02T12:07:49+00:00",
+          "source": "Kurier",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTXJBTVlCTm1HM1NjZW1oaDNmV2VOVTVGbU9pMUhWTzN1T19BS0NRQlpydWJZeDU5MkppeEM3M3NfMmQzVVNTWjVHNm5IYm9WcUxSdXVHY21wbEcyM3dzcXhxVlV2c1cybmo0MFRXZElVSXVaZEFqaU1Yc294aGtJLXdral9SOENzYzJ0TzRfdXBvRW50RWVYdEJxT2VwLWdY?oc=5"
+        },
+        {
+          "title": "Two attacks on the power grid in NRW and Brandenburg in one day",
+          "original_title": "NRW und Brandenburg: Zwei Anschläge auf das Stromnetz an einem Tag - Politik - SZ.de",
+          "original_language": "de",
+          "summary": "Authorities are investigating two coordinated attacks on power grid infrastructure in North Rhine-Westphalia and Brandenburg occurring on the same day.",
+          "published": "2026-09-02T12:38:00+00:00",
+          "source": "SZ.de",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmVTbnRSdmxHa3hCWm5QVll2Rk9mcUxuMk9aRk5SbUlqUk9oY3RsTGh0Vy04LUl1SUZHYl9BN3h0YjdMZlN5ZG14MjB0dDZnVXU3NG9GdWgybjlhUDUwZUdvYlo5Vmw4UVFwbEZmSEZMdTI3X0RGS1hxUUtXU2NtUVNMdzRwQ2Utd0syckNJcFZDZw?oc=5"
+        },
+        {
+          "title": "Attacks in Brandenburg and NRW: Association demands backup system for emergencies in power grid",
+          "original_title": "Angriffe in Brandenburg und NRW: Verband fordert »Backup-System für Notfälle« im Stromnetz",
+          "original_language": "de",
+          "summary": "Following attacks on the power grid in Brandenburg and North Rhine-Westphalia, an industry association is demanding emergency backup systems.",
+          "published": "2026-09-03T06:18:00+00:00",
+          "source": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQlZFS0FOOWgzRW0xWFRIWTExaDU3QUdrNVlmMldCTWFEUjQxdGtxY0paMFVCdU5wZEpud0RLQmZoam9zeVk1bmhGN0xkdXFMUDloTjZ4c0JVOU5rZHFKTlRZUklwRkgtOThhVE83c3B4RUNiR1BUUU9Lcy1HWlFyU3BXYkFGUHRfRk9GcWR2VVZEeDJQNXFPYUxvSThmLW02VkEtODJIeEhCcC0wMFgxOU9Mcll0X2ZGRHpIcFZJRUpKeHNHWUREZ282MkgxZ1Z3VVBlcndnVjVGVmxVZ3dnU2FsRWpPVmhudnRjUHQ5Y0owUE9zWW1IRDZYX1kyVmJiME55d0g2YjJoWFo3Tnc?oc=5"
+        },
+        {
+          "title": "Home-built rockets and explosives: Attack targets Brandenburg's largest power plant",
+          "original_title": "Selbstgebaute Raketen und Sprengsätze: Anschlag trifft Brandenburgs grösstes Kraftwerk",
+          "original_language": "de",
+          "summary": "An attack utilizing improvised rockets and explosive devices hit Brandenburg's largest power plant.",
+          "published": "2026-09-02T12:47:06+00:00",
+          "source": "weltwoche.ch",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEVZR0ptT0FBLU92MDg1NDFENDhtYXpQTkVLMXZvUUEyLTY2RTNOSHI1OXFHVEtNSGJLR1VmTlgtWHI0VmVCY25vZTI0d1k5M3p0VW93WnpKNV9pbDk4QTZVbU85ajA5N0tOUnRUUHNiclNEX3VKUEhzemoyakZFd3pIeFFIUWQwNVZEM3VDajJXeGc4YTBhRkJtWGtrSVc2TVlVQU5nRXZ2TzNMc0hCZlA1bGZxZw?oc=5"
+        },
+        {
+          "title": "Investigators confirm North Rhine-Westphalia power grid disruption was intentional strike",
+          "original_title": "Stromnetz-Attacke in NRW war laut Ermittlern Anschlag",
+          "original_language": "de",
+          "summary": "Investigators have confirmed that the disruption to the power grid in North Rhine-Westphalia was a deliberate sabotage attack.",
+          "published": "2026-09-01T14:34:00+00:00",
+          "source": "STERN.de",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXZYRDFTOGFQZG9TM2R3aHlienNfaFJ3Tjh4VGF0R25nenJBMUpkY2ZIaXpYVHp4S0NZYWNqZlZwZEhrSFZrcUlwZDdYX015U0tYSDBvQTQ3M0ZkWEs3S2hnTWJiY3NuTVd1VXlLRko5aDlmcG9VOGs1NWtoQ3pYdjlYWGo1cS1CaW5PSm9hOERGQ2dUQkdnMDZGemlNOUcwM1hNckloV1l1UUZH?oc=5"
+        },
+        {
+          "title": "Suspected attack on NRW electrical substation: 4,200 MW taken off the grid",
+          "original_title": "Mutmaßlicher Anschlag an NRW-Umspannwerk: 4.200 MW vom Netz",
+          "original_language": "de",
+          "summary": "A suspected sabotage attack on an electrical substation in North Rhine-Westphalia disconnected 4,200 megawatts from the power grid.",
+          "published": "2026-09-02T05:26:00+00:00",
+          "source": "energate messenger",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcGVodUdOQWNNMTl6c29fbWdGd0VpZ1FJY2VDSlFoM2RwUHdmMmRsM0hvUnJPT1hMd0dCaGdYSU1XZXh1QWpleXRmTW9faXNtLXNCTEtFVE1HVDc3eG1sSEJXUGNrMm9BWm1OREZGak1MNzV6R2FxZWQxSHJ1Sk4yU0hkZ0xYVlVLaUoyMGxFQUUxdUJaUWVSNTFuREJzWE5ncjdpMHl5UUg?oc=5"
+        },
+        {
+          "title": "Attack on NRW substation: 4,200 MW off the grid",
+          "original_title": "Anschlag an NRW-Umspannwerk: 4.200 MW vom Netz",
+          "original_language": "de",
+          "summary": "An attack on an electrical substation in North Rhine-Westphalia knocked 4,200 megawatts off the grid.",
+          "published": "2026-09-02T13:33:00+00:00",
+          "source": "energate messenger",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUdRVWJ2dlNwTkFFc0pQNzNOYmdoUDQ2dE1sVlFTakIwdS1DR1RMNWFEbVBvTnhpMXdqb0JGWjJHdTZxb2U4V21BQUxfZkRYY2d1UTBpc19BSDVFc3NJRng5d1JUNi1HcTdGU3J0VWhEaGRkMTdtSDZWMGZqcE9sNXVYQ2o3QXVrU1lfa25ZM2lhd21LV0E?oc=5"
+        },
+        {
+          "title": "Sabotage attack in NRW?: Unknown intruders break into Wesel substation",
+          "original_title": "Sabotage-Anschlag in NRW?: Unbekannte dringen ins Umspannwerk Wesel ein",
+          "original_language": "de",
+          "summary": "Unknown individuals broke into an electrical substation in Wesel, prompting investigations into a possible sabotage attack.",
+          "published": "2026-09-07T05:40:57+00:00",
+          "source": "BILD",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdXhDNzhyM19xbDBrelFSUmRvcU02YTVLMERZX3hwaWd5cVRZemJzQkJ1M0l3QlNpNEtyR0dodmstZGdreFZFVk1ELU9CakhvSndJc3pYNVNuWExoSkRoLTBBVWk5YS1GOU80MTNNemIwN3RlR0lwbk1vUURmQThSZC1rZkxvNm5VcXE5SzFuZEFiTHM0Ny00T2djaElURkFzMFFsS2hpTWpXVlhZLWdWNzNnNzJoV0oyODAxS0l1aXBwUFlj?oc=5"
+        },
+        {
+          "title": "Flashes and explosions near Cologne trigger security response",
+          "original_title": "Alarm in Deutschland - Nächster Anschlag? Blitze und Explosionen bei Köln",
+          "original_language": "de",
+          "summary": "Flashes and explosions near an electrical substation close to Cologne triggered a major security response and concerns over sabotage.",
+          "published": "2026-09-02T05:27:00+00:00",
+          "source": "Kronen Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1hRGR2TGU5cG5KcWlSOGpoaUI2Wm5SS0RDZUxzcndXd180bkFQTVExYm0tWERlazdaamI2RWtxVGdQZw?oc=5"
+        },
+        {
+          "title": "Sabotage suspected after attacks knock out five power plant units in Brandenburg and near Cologne",
+          "original_title": "Erst Brandenburg, jetzt bei Köln: Nach Anschlag fallen fünf Kraftwerkblöcke aus – Polizei spricht von Sabotage",
+          "original_language": "de",
+          "summary": "Following earlier incidents in Brandenburg, additional power plant blocks near Cologne have gone offline due to suspected sabotage attacks.",
+          "published": "2026-09-03T02:46:00+00:00",
+          "source": "Merkur",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQemd1Ri1LRGZEa3RzYUFMRUI2UnloTWJvODhlQVh4dlJJSWs2bS1HSzhtdEg2YTZkbDliSWxFcTZGTXZjRW9tdm5UV3lYWjFvZDkwUTlfdFRWVFVPdFNvY0NWdXZYZnBLWTA3ZFZ6bXk0SXNKUW9obXhLZFp3MThqX0VZamJGQUxLU2lORHR0bklCQ3JWVmFIdGR6d2xsdlRwMFZhemJDZzk3Y2RVZGg3dEtrbnI?oc=5"
+        },
+        {
+          "title": "Police Operation Due to Suspicious Objects at Dormagen Substation",
+          "original_title": "Neuer Anschlag geplant? Polizeieinsatz wegen verdächtiger Gegenstände an Umspannwerk in Dormagen",
+          "original_language": "de",
+          "summary": "German police deployed to an electrical substation in Dormagen following the discovery of suspicious items, triggering a planned attack investigation.",
+          "published": "2026-09-03T21:58:00+00:00",
+          "source": "Tagesspiegel",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdUdKdVJBNk5EcVE5WDVPLXpPcW95ZVFUOFRsczl0WURzWWNjOGRhZ3k2VG9ZYW9za0I2dlVzU1NBS3dieFBmV0pDa0pWOE5Bc2pXM0ZDTVFtb0RzOVNnNXRwcGxuQ3lYLXh6aS1OVnhjTHJhcFpRQm1XVDNoTWNyOWd3bFRRMThYT0phbVZwM2UyVEdpLWZ6UWlkOTFkQzRtc2ViNUMySmthcWpiV0NZaUItYmF4d0ZnOEpOcXp3NWhxWmFfUTRkaW12blVzNVptcmp3OXI2eHUzUThZZ0tN?oc=5"
+        },
+        {
+          "title": "Substation Saboteur Explains Motive and Confesses in Germany",
+          "original_title": "\"Die ham da nix mit zu tun\": Umspannwerk-Bekenner erklärt Motiv und nennt Adresse",
+          "original_language": "de",
+          "summary": "An individual who claimed responsibility for an attack on an electrical substation has confessed and provided details.",
+          "published": "2026-09-04T09:11:25+00:00",
+          "source": "t-online.de",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWnRBWUkyX3ZJT3VVM3EzQnByYVJ3UmRFSTN2OWZ0OG1vLXY3M3pvRlRaaW8tSk9oRlZCd0Z6cUlVYjMyam0ydldlWnRVRDl2a2FQTG5IN0VOeEtpdFlCX1JxX0xRY1NhSEJXWDgzaEtlSmhWWm1uclB1c1FhakNVNUdDcmFGa2VudlBQYjRib0FScHVVajVsRWR6Mk5ScHVOamNWaXNLV1pyVVJEazRrX2xOMWlHM2c3OXRPVmhLWDlQUzA4SjEwQmJYU1ZGWmhwbHkydG11d0pJZjdrV3NGR1NWZXI?oc=5"
+        },
+        {
+          "title": "Suspect confesses to attacks on power supply",
+          "original_title": "Kommentare - Tatverdächtiger bekennt sich zu Anschlägen auf Stromversorgung",
+          "original_language": "de",
+          "summary": "A suspect has confessed to carrying out attacks targeting electricity infrastructure.",
+          "published": "2026-09-04T10:44:13+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbjRlM0tLc0I5MHhobkdwMXJJdTRfTEhzYWI4QlpyQ1JNSkNnQlhhSUd5QllkMWJNem9zN2J0VWVLLVNRM3d2QjBERGl1UlZGRlR1SUp6RlBnWTFCT2FsVE43SFFqa0paaFFYNERWUDE4TzN3Y2dzMkVLajdhZFFXOHU2TXg0UEVhUzNqNkw2R3BVd2w5bklwa0hMSlBtNl83eEk4?oc=5"
+        },
+        {
+          "title": "Power grid sabotage: Police evaluating letter of responsibility after power line attack",
+          "original_title": "Anschlag auf Stromleitungen - Stromnetz-Sabotage: Polizei wertet Bekennerschreiben aus - Panorama - SZ.de",
+          "original_language": "de",
+          "summary": "Following an attack on power lines and power grid sabotage in Germany, police are analyzing a letter of responsibility (confession letter).",
+          "published": "2026-09-04T14:12:52+00:00",
+          "source": "SZ.de",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUks4TldNaV9PMGpOWDd6anpiRGdoRHNhSV9lVkI2TFFRaEthWjM2bE10bV80Mk5jaUpZcTJ3cUpTOUMzZUxrU2w5Yk8tN2t5aGJFa3FHZWwzMDhTVG5hQjR4M1UyTWxGeklmUFppXzhadUxzcXY3eVMxRzdJSkhZLUoxWk9fV3EtSmk0NUtsZEZ1eFJyVWZ3RGFaZEQwZ0ZvTTl1amUwb3FZY3YzS0pNem0wbS03V1E5NFRqOWJCaWtZRU9pRXRrZXFMYkprLUJWbG9XakhHOVVMdkVieUNRQk53NzJzVHFNSHNXZ1IzSGxZbFM0VzlPNGIzSENQRFU?oc=5"
+        },
+        {
+          "title": "Substation attacks: 'I am the one who caused short circuits'",
+          "original_title": "Angriffe auf Umspannwerke: »Ich bin der, der Kurzschlüsse verursacht hat«",
+          "original_language": "de",
+          "summary": "Investigations continue into sabotage attacks on power substations in Germany, with suspects claiming responsibility for causing short circuits.",
+          "published": "2026-09-04T15:48:35+00:00",
+          "source": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS05SWEZ4bGdsaEZwM0NKa2ZTdGxiMzdrLTdfaUZBbHFNT08wdUt0Y3dQS3ROaFJtcEtYa054eGtaWnlkM1hCeG1FcE1VRWpWR1dRa2xoVVljV3ltN1RsaUFwdGp1d3hRQ09DZFZwanMyb2E1M0kwTURIZ0laWDkwYW9sVTZXOFJ5dG5YeHZYR0dDXzBsd3V1Ync4YWpZVTR2?oc=5"
+        },
+        {
+          "title": "Substation attacks: Raid conducted on suspect",
+          "original_title": "Angriffe auf Umspannwerke: Durchsuchung bei Tatverdächtigem",
+          "original_language": "de",
+          "summary": "German law enforcement conducted raids on a suspect linked to recent attacks and sabotage against power substations.",
+          "published": "2026-09-04T15:51:00+00:00",
+          "source": "ZDFheute",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLV9JalBFZTlZOVFKMW9NZ0tlODR6c0ZwNEppdlFjeFNtRVRFbGpKYzFZLVZCcXk0cE5XalVwOUpTWWZ4bEJFMnV4Z01qV0VBVVVfOENLb1c3NkVZeHF1RklfMDRiY0QzUTlGTFhYSG82Z3VUMUJ3LVZpOTV4RjhkcF9CdmR1Z3V5czFMc0k3aXloTlFGcVFGSmkyTUpHWl9tZEZWLXFR?oc=5"
+        },
+        {
+          "title": "Power Line Attacks: Explosive devices discovered in power grid attacks",
+          "original_title": "Anschläge auf Stromleitungen: Angriffe aufs Stromnetz: „Sprengvorrichtungen“ entdeckt",
+          "original_language": "de",
+          "summary": "Explosive devices have been discovered during attacks on power lines and the power grid.",
+          "published": "2026-09-04T18:40:44+00:00",
+          "source": "STERN.de",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSUxpb1k5VEw3bFg0eEhjR1FKYkRkMU1XWHVoVFF4aDNuTENyMGt2d2VDaFBrLUxISHhYZF9XM0tWS1lwODFicllpajhYQW83YzJ5VTdFVnU4OWJOTEpmTHktX0lZMm0tMkN3YndaSVR5cjdNMkI2RC1uY295SWlVLWttUTh5elNBS043SEt1SmI5MWwyZldiWTZiVUdINzJNOWlSQi1sZ3lYb3Z5bEtCZDRFazNVSG5iZkNqdm1Ta1FnSmtySS1kdnl2Nkc2elUzRWdkeXNSTUI2UVp1NHpzMTk4dnNiUExBVUhOOVJrYll5YTZ3?oc=5"
+        },
+        {
+          "title": "Power Grid Attacks: Police Pursue Suspect – Explosive Devices Also in Saxony",
+          "original_title": "Anschläge auf Stromnetz: Polizei verfolgt Verdächtigen – Sprengsätze auch in Sachsen",
+          "original_language": "de",
+          "summary": "German police are hunting a suspect following attacks on the electricity grid, with explosive devices also found in Saxony.",
+          "published": "2026-09-04T20:29:00+00:00",
+          "source": "MDR.de",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalVGcjhaVFF1Mk9GTVRvMi1QZHljekVKOWNRWWo1QWtKb1ZkZ3N1blFjOTdVYWVUUnYzR0ZWbkNNNW8yM1c0ZnppNlRzYVpRRGZLaXM2Y242akg4dm1aMkQ1RXkzY2lrY0dfV0FxQ3phQkpMcG04czM2ME5lLU92UnpjaTdlbHlOZ3J6MmRqRXdqQjhWd3pyS0FLZHlZX0JYck5mVGxDQ1ppQ09FX2FWelcybElfaXdqNmVmM29B?oc=5"
+        },
+        {
+          "title": "Substation attacks: Police continue search for suspect",
+          "original_title": "Anschläge auf Umspannwerke: Polizei fahndet weiter nach Verdächtigem",
+          "original_language": "de",
+          "summary": "German police are continuing their manhunt for a suspect following attacks on electrical substations.",
+          "published": "2026-09-05T12:42:30+00:00",
+          "source": "STERN.de",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdWRhTHVxVVVYUXhKejRMV0xNRmhCUzJRS2NLbFdFcFhVV0FlemIxSEMxUnZ4ZzQ0MUYxeFV0ZEJHRnZYTV93U0JETEN3VFZ4M0haTG5LZkcyc1g3VHJ6dmRlSktPTnRvNFcyc05sc2pmSW1Gc0E4Vnk2WWtydWdFZWtVTHVqZmVvUzU0RzBnQ2NoYWFjbElzV2MybEZ4dFR6RzNlMEVRU2tuU3YzNDE4?oc=5"
+        },
+        {
+          "title": "Power line attacks: Police find twelve explosive devices on power lines in Saxony",
+          "original_title": "Anschläge auf Stromleitungen: Polizei findet zwölf Sprengsätze an Stromtrassen in Sachsen",
+          "original_language": "de",
+          "summary": "German police discovered twelve explosive devices attached to power transmission lines in Saxony following attacks on infrastructure.",
+          "published": "2026-09-05T13:26:55+00:00",
+          "source": "STERN.de",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONExsSEtVOWhBa0ZYcURQblZWTEJwcDczQnNtOGprcU90dnBPVmU3TF8tUUdFeGJvZlVyVUhWNkoxcTNrczljNU5LMTItT0JnYjJEZENVMlNvTlEtclZRYXB6TThfN2dINGozRUZIRThMbjJVZjlvcy0tMkg0cGJyLWthN2dhLWl3QlQ0OXBlU0hScl9mOHRhZXk5NlJoSjJ3S1JrSUJLanEyNmQ2a2xYelM2aGEzUUk3ZmFrTlZIN2hvLXdSdm5SOG1YdTk1R0xaQUZsX0cxaHZJeHVVUlloYmp6dC1lVjktanpfWGx4NTBRaC1HeUQ2NE4tSF8?oc=5"
+        },
+        {
+          "title": "Police continue search for sabotage suspect – twelve explosive devices found on power lines in Saxony",
+          "original_title": "Polizei fahndet weiter nach Sabotage-Verdächtigem – zwölf Sprengsätze an Stromtrassen in Sachsen gefunden",
+          "original_language": "de",
+          "summary": "German police are hunting a sabotage suspect after twelve explosive devices were discovered attached to power lines in Saxony.",
+          "published": "2026-09-05T13:53:42+00:00",
+          "source": "RND.de",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdGJKQ0hoRGpDRVluS0d5S0h6RTlMbmU0UklrdmR3S25DQ3pTdUx0YTJwRDNBVHlHSHpYdG4wWTNRMWdoa1hLRkZRUGJ4WXpQQkxDMk1zMGlEOVM3MDNIcmQ1QVdSblljTnJ5a0Vhd1JCNDNiRnR1czV3eDY5MXphejRzN3hweDg0aHQtejJFM2p3SHBhZnVsaWpTSWtteXdyaXJ5UlpUVWdIb3kzUmY5SjFSMHVHNHcyeS00ZUljTE1iV0FwcEh2T1dlNGVMQTh4VUJlOHJNaVhuZW9MZmZJZl9pTFBzaDR3aTJR?oc=5"
+        },
+        {
+          "title": "Suspected power grid saboteur at large: New clue in Saxony",
+          "original_title": "Mutmaßlicher Stromnetz-Saboteur flüchtig: Neue Spur in Sachsen",
+          "original_language": "de",
+          "summary": "German law enforcement has a new lead and is searching for a fugitive suspect believed to be involved in power grid sabotage in Saxony.",
+          "published": "2026-09-05T15:27:00+00:00",
+          "source": "MDR.de",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRlU1Y3d5bEZmM3ppWlFSeklacUNpWXN0N2M2Ry1NY2FGWWJnS0JwaG1SWjJpd1g3RmhtUTh0eWVTYWlRTXdLdGh0YlRabXZjNVVCbzJZLW0zM3dyYWJCSVRndmVTRnUxQ2c2VUszMW9Zd0gzRlhWQTYzeWJOY3gyc2czSGdUNVp4ZWFrV2YyUHQyMDlrZlNFZlZYcmFOcmI1akZsbERRUDBpNFMzTUJKaE1xSjVjV3ZaVDYza0taT0lCM2hZbHowV2VySTlDMjYxeXdaSA?oc=5"
+        },
+        {
+          "title": "Attack near Schleife and Lohsa: Investigators find explosive devices, manhunt underway",
+          "original_title": "Anschlag bei Schleife und Lohsa: Ermittler finden Sprengvorrichtungen, Fahndung läuft",
+          "original_language": "de",
+          "summary": "Following an attack near Schleife and Lohsa in Germany, investigators discovered explosive devices and launched a manhunt for suspects.",
+          "published": "2026-09-05T15:29:00+00:00",
+          "source": "Lausitzer Rundschau",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdzRJLUh5X0tMNXJvVW5oMmZTUWljSnluQUQzM0JadlNLSS11eGk3OXluUzBLTkl0cWFTOUFodWlHMWlQcGpRMS1yaU1lbmJTek1oTFJ4ZTJHNzZOUkxVRWVTVldvU3RJcnExWGxOOUI0Q0lFR2RZWXdBNzdIS2tiLWxYdmVYZnVTVkZBTEozel9ELW1YamFqTDhGSTRxeHpfVlQ3NXE3alIxNVhvMHF5b1BRWkhEdnI0MWtOcnIwQk56c00tTllBYmpYTEQtQjJqdktR?oc=5"
+        },
+        {
+          "title": "Wanted Photos Released for 'Electricity Terrorist'",
+          "original_title": "Gesucht!: Mit diesen Fotos suchen sie nach dem Strom-Terroristen",
+          "original_language": "de",
+          "summary": "German police have released photos as part of a public manhunt for a suspect involved in attacks on power infrastructure.",
+          "published": "2026-09-05T17:13:56+00:00",
+          "source": "BILD",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU2tHSm43TWo1YXRSdk5QSDhkV0xWTWRiUTRCa05HeENVVDlWeV9GZWhicjQ0YjZndlRLVDIyQm5OZk41UkVwQV9remd1SllzaXQzeHQwS2Y4MVdURDQ3NkRxVGxjSVdrNXU4ejZBMThlSWZEeE9BSmVydmM3Z0hZeTB0c2RIWjNkX0xiNE9zaHhqRGVEby0xTEtycjRnTHljSEFhU0d5djQ5aEJ6TVkyYXJEcFkzLUh0Q2Zvc1VVVzl3RHZDOE9ZR3RDSXJqdw?oc=5"
+        },
+        {
+          "title": "Next sabotage attempt in Saxony? Police operation at substation north of Bautzen",
+          "original_title": "Nächster Sabotage-Versuch in Sachsen? Polizeieinsatz an Umspannwerk nördlich von Bautzen",
+          "original_language": "de",
+          "summary": "Law enforcement deployed to a power substation north of Bautzen in Saxony following indications of a potential sabotage attempt.",
+          "published": "2026-09-04T16:08:58+00:00",
+          "source": "Sächsische Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdDFHX2ItbTJuaGRCMGpGNkVhc2JHbWthM1BnLWwwT0wzclZ5RG9qMmJGVmdKRk1WRUtFS3M0c0UxVzJHODdtNzVPdTI0T1V1a1BQelpUZm9Dd0ZYSUZ5eDg0RVVUSzhiaWZxT09zbUhPbEhqRkdFQlN0Y3l4OEFFakpJenRXeGppd251XzJpaGIyMkVEVTV4UnQxV01rR3JGSFd0am5rOVAxMzh3bVFvWm5laklNTnVqT3VpWTVvdzhQaDVBaVNtVTRLX05oUmdkMWVYNEhVM29wNFo3Z2pOTFQtNm3SAYACQVVfeXFMTUVrOE1xdlM5SElfVm5pamt2bURXYjVSMjI1amw1U0xwLVV1bW9pUzlMZTJvVGxlY1lEc3diOHVBWDVmVno2RnFZYmVTbTNPSWxFV1VJcmpUd1Vta0FOYi1yakljMF9IbVpyME1SOU5NdW9vOExYRGJ6anoxMWVhWXU2a2F2LXFjZWF5a3ZWUnlKSlVqQTlqdVRrWE9zSzJCZGE3VEdZVUlpS2d2dXRQVFVRVHFRZEloLWZMREdKR0Vrd1NkaTNlc2EtcmtSa0tTcVpuekRDWmFjcldjY1V4TklTQjFSMmtfc3ktN3oyN2w5Q1hNdXhzeWRVeVdydllDNg?oc=5"
+        },
+        {
+          "title": "Sabotage alarm: Explosive devices discovered in Saxony",
+          "original_title": "Wieder Sabotage-Alarm: Sprengvorrichtungen in Sachsen entdeckt!",
+          "original_language": "de",
+          "summary": "Authorities discovered explosive devices in Saxony, triggering a renewed sabotage alert.",
+          "published": "2026-09-05T10:01:59+00:00",
+          "source": "BILD",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUdPTkNtbUFmTGV6ZEZGTDlXdldsVzFHNXJ4blB4M1Y5NUF2M29FNW82ZE0wbk5FQy1RbjgyUUJKbm9tc2Z1R1AwVXlWMnRtQzdCbTdycWFpXzQyVEJVMDVMQ0tsbU9lVklaM2ZGdV9MZWFnSnEyTk9jNWV1V0w0cWk0YTZ1VXpVVDA4Zmt0RnV4eTZpUkp6Ri1XLVNaNHhPWk1HWFljeVBvMG1jVnFub28xeXpIWWMyYkYyVU5wbVk?oc=5"
+        },
+        {
+          "title": "Police find nine more homemade explosive devices in Saxony amid infrastructure sabotage acts",
+          "original_title": "Sabotageakte an Infrastruktur: Polizei findet in Sachsen neun weitere selbst gebaute Sprengvorrichtungen",
+          "original_language": "de",
+          "summary": "German police investigating infrastructure sabotage acts have recovered nine additional homemade explosive devices in Saxony.",
+          "published": "2026-09-07T09:49:00+00:00",
+          "source": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcUIzM21RbXlMWlo3TDNRTkVGVldBeWZWWDZzSDk5aDB4clVydHFzdlBlTG9kMWlLR3FZZmZMZHZrRmdwaWk5SFVad3hJSWJxZU03QXpWd1JuOWM5UXQ0WnRqcS13Tnp1a2VsaWcxbmQxcy1rVk02YlNhbk1mQWswSUtZMWdMNVE5VDRVUVBmV1R6RWx6NEVXT1plQUUwNVZ1ZDFiM09wQUF1b2t0SWllenIzckp2S1hyVFhnQnJtd3gwaDZyNjNqV1RHYkNGbnFEb3IzejNKbTVmNHgyQ3FLUWxB?oc=5"
+        },
+        {
+          "title": "Sabotage suspicion in Saxony: Explosive devices discovered near Weißwasser",
+          "original_title": "Anschlag bei Weißwasser: Sabotageverdacht in Sachsen, Sprengvorrichtungen entdeckt",
+          "original_language": "de",
+          "summary": "Explosive devices were discovered near Weißwasser in Saxony, triggering a sabotage investigation.",
+          "published": "2026-09-04T16:49:26+00:00",
+          "source": "Lausitzer Rundschau",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRTlBYTBodWl3VW1PeGxYNDZsYndDbWw1cHFNOXJuTHk1OXJDQ2w3UzB5MDc4UXBXckZkQlhDdGtKelVWTldobkloc2c5TDZGanBwM29ZZDFxeXpZNm5aUDhYUE45R09PMC0yWTBoVW1HekFGMWM3UXBCNzBiZmZJclJYTzRWWDV5TnZwTVo2UWotOGViVDVMQm02YzlLRGdSeXNOMm10ZVNkVUg2MFMwRmJZOFozRWd4QzlfNDVGeDRsR2dmWTUwQ1BJLUkxZVBhSkRUVEpPTQ?oc=5"
+        },
+        {
+          "title": "Police operation near Schleife following attack on power lines near Jänschwalde",
+          "original_title": "Nach Anschlag auf Stromleitungen bei Jänschwalde: Polizeieinsatz bei Schleife",
+          "original_language": "de",
+          "summary": "A large-scale police operation is underway near Schleife following an attack targeting power lines near Jänschwalde.",
+          "published": "2026-09-04T17:27:00+00:00",
+          "source": "MDR.de",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdHdMXzBSVlVFYkIxazZWcFFiNHlqRDVnVmVHUGpqNmRmN0NJNWhpZDJqRnFsajBXWTBxRXFiNTY4RDVMSnlJWmMwZXZFTHZBM1NldzBvQURMcWtnNVA1ZDNOdU5MUVdfbnRHRHZtdHBsYlNkUnlxT3g1RTc2b0hvRGNhbzYzTHVhRDRuWUFoNk50SW15eVlYQk5YU0Y3WEpMeHRKS0RLNWpWZV92UVRzZmh6S2dXTXZCLWYwMlpKVUU1N2JrR1VONnNLUnZ4ck1RMFYxQlBPNzlIT0lWV1Bz?oc=5"
+        },
+        {
+          "title": "Explosive devices discovered on power lines in Saxony",
+          "original_title": "„Sprengvorrichtungen“ auch in Sachsen entdeckt",
+          "original_language": "de",
+          "summary": "Following sabotage incidents, explosive devices and suspicious materials have been discovered in Saxony, triggering police operations.",
+          "published": "2026-09-04T18:13:49+00:00",
+          "source": "STERN.de",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTy1XcXhPT01odjlBSTNvajVtcEZZc0NuVGljMFljVHNNdXlabmNhWkNJbnA0NEJvemh3eFFkSUVwcy1oWEdBNzYwLUJKeEFjekVPaENVMVlyQWctV3JEU3V3aDZ4TFYxVjE0bkhaUkViampFajNYbHhqNkliNk9Gd1pJTk80R2JBVTN0ajc4TFRRQm0zcE1wX1ByczJFVS13T2x4SHpKTTR5aTNJUzZlREVYcGd4NDhTUmx3ZXZ3N3V5UDQ2TTYySl84M21QWWJ5TjRELWtDUk1vNlc5NFpLMUxCYU1sXzBZ?oc=5"
+        },
+        {
+          "title": "Police find twelve explosive devices on power lines, suspecting connection with finds in NRW and Brandenburg",
+          "original_title": "Polizei findet zwölf Sprengsätze an Stromleitungen – Zusammenhang mit Fund in NRW und Brandenburg vermutet",
+          "original_language": "de",
+          "summary": "German police discovered twelve explosive devices attached to power lines and are investigating potential links to similar discoveries in North Rhine-Westphalia and Brandenburg.",
+          "published": "2026-09-05T22:06:11+00:00",
+          "source": "Deutschlandfunk",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYXlrSld0NTVwNFhZUkRmdG94cW5LOFRVWUUyVWtZS3hiRFRfU0F5VmxDRGtaa2hYMXhjd0FKRTRxV0NGZEV3WjI4eWJIS0o0X1FYWWlDMDNwUTZTMXg1TVNfcmdIRkxCR1hDenVLY1VHTER2T3FNaWJRdmh3RzlQWFdIeXJhc0pLRlBXT1FVZjRJZU1WZndPcGUwVUt0MWh2ajNfUjNKWWU5RXFuX0VjYXREYjlVWExDcV8yTHZTSk1OcVZmdHFOVElVTGJVYkVMQTZHa294VQ?oc=5"
+        },
+        {
+          "title": "21 explosive devices found on power pylons in Saxony: What is known so far",
+          "original_title": "21 Sprengvorrichtungen an Stromtrassen in Sachsen gefunden: Das ist bisher bekannt",
+          "original_language": "de",
+          "summary": "Authorities in Saxony have recovered 21 explosive or incendiary devices attached to power transmission lines, triggering an active security investigation.",
+          "published": "2026-09-07T09:34:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWEVWVEkwOC1Fa1lMUnUzNFpRYjhDQUFXM1AzRm0tc1JLUVFodjZyOEJJZmxEUWdaLUtKaURLNXpLdmdPdzRFbVpKT04xcjRlUEg3eW1jc3JiWXVKZHV1a0U4dmhYNVNzM0pwaDR6bWNhbDJUd0d5VjNkOG5TRGt3eDZMWlhDZmJPZHE2X2JkVlN6WjFDcmVKQjdhZDhnMFlRNFVzaFBaNTE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a210367da44be257",
+      "incident_id": "inc-71d01efd8c34e517",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMGJUZzBmc0NVV0wxMk1PSlhQU3NZWXc1TFZMd0U1bF9QcEpOR0RoN0dHZ3RLZkVPUktMamRfaUhseS15VTBvb3ZMcUFYN3ZyUWl5RDh5R01fSEFOV0hPNUNTY0RIQVpqQUpMVFNSZWRZUlAxQVhkVTZpeng3eFdzbW44d9IBgwFBVV95cUxOQ3NkbkM0VGl0Ukc2cXJGM2lRQ2hkUDhvSDlIckY2TXBscUk3YmEtLXZDWlRBd1Zlcy10Wng0YmdrWDloNS1qM2RkV3pUam9lWkZWU3BqdmpuWXJEa01YYXkzUWFEakx1Z1c0V04wYzNSSWgtODV6cjhtYWZmMWtXZW5zSQ?oc=5",
+      "title": "Bombing against FARC dissidents leaves 20 guerrillas dead",
+      "summary": "A military bombing operation targeting FARC dissidents resulted in the deaths of 20 guerrillas.",
+      "original_title": "De la Espriella ordena el bombardeo más letal en años contra las disidencias de las FARC, que deja 20 guerrilleros muertos",
+      "original_language": "es",
+      "source": "El Mundo",
+      "published": "2026-09-01T12:32:41+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "FARC dissidents",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Colombia",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a specific military airstrike operation against a dissident armed group.",
+      "related_articles": []
+    },
+    {
+      "id": "168ac573bdf798ee",
+      "incident_id": "inc-4f1415a595aeb787",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hS2RDRWhuWTFrTHZ2YzVhM1ZDdGVMUzA4UnBSMDZvcjhESlNyX2ZpM1VWcEdmSnZIN1dIcXhMalBMVmh3Ump4ZkNBM2piQQ?oc=5",
+      "title": "Wave of false bomb threats sweeps Russian regions",
+      "summary": "A wave of hoax bomb threats (false mining reports) has hit several regions across Russia.",
+      "original_title": "В регионах России прошла волна лжеминирований",
+      "original_language": "ru",
+      "source": "kommersant.ru",
+      "published": "2026-09-01T12:30:35+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "Russia",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Operational reporting on a coordinated wave of bomb threats impacting critical infrastructure and public institutions.",
+      "related_articles": []
+    },
+    {
+      "id": "0f39b92e01454b59",
+      "incident_id": "inc-da4093882643975d",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYkVSLVZsWjU5R1J5YzBBa21uMXRURjlmLXhVOWJwSEN1WVdrVG1jUzFPTnloc2pTVHJuaGdTalpPTS1KQ1MyalhZU1V5TWp0WGQ0RkxyeWFJVmRpM0VxSUxLanFzY3o2OGkwYWp2ZlMxeXlpOFByRF9QTHFMMmJFTkxlTEI2THN3MTRSdHJqclRENkU4OXpN0gGaAUFVX3lxTE93R0psZXJ0QkplazQ3VzN3U1B1dUZ3Q2JWdTBsS0diMXZOaHpxa1hGVWFhTC0wc1BOZVJiWkZZNlh3anJQcXpKVmJzdW5xZjZJQUZmbzQ0NEh3RG4zMkJJanZ6V3VTU0ltSXp0R0ZUbUpXWWVhYTVaeU1UcG5jcW1JTWxjMEc0OTRLTnZHNXlEWEJaR0ExVTVuVmc?oc=5",
+      "title": "Foreign national arrested in Ulyanovsk for terrorist financing",
+      "summary": "Law enforcement authorities in Ulyanovsk arrested a foreign national on criminal charges of financing terrorism.",
+      "original_title": "В Ульяновске арестовали иностранца за финансирование терроризма",
+      "original_language": "ru",
+      "source": "73online.ru",
+      "published": "2026-09-01T12:19:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a concrete arrest and counter-terrorism financing operation by security forces.",
+      "related_articles": [
+        {
+          "title": "Regional FSB detains a foreigner for financing terrorism",
+          "original_title": "УФСБ задержало иностранца за финансирование терроризма",
+          "original_language": "ru",
+          "summary": "The Russian Federal Security Service (FSB) detained a foreign national accused of financing terrorism.",
+          "published": "2026-09-05T20:44:23+00:00",
+          "source": "tatar73.ru",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBycXhIS09WanpqV0NreTU5X2gxOFZabzBoZGpBQl9idy1HbGRxUU5fc3dETVNsZEdJLTBxaUtVTXIzSmhhcndQb1Q3OWE4Zw?oc=5"
+        },
+        {
+          "title": "FSB detains Ulyanovsk resident for transferring money to terrorists",
+          "original_title": "УФСБ задержало жителя Ульяновска за перевод денег террористам",
+          "original_language": "ru",
+          "summary": "The Russian Federal Security Service (FSB) detained a resident of Ulyanovsk on suspicion of transferring funds to terrorists.",
+          "published": "2026-09-01T12:28:51+00:00",
+          "source": "Улпресса - все новости Ульяновска",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVNESEpnVHZTQlotREMtUnA3YkJ1ZUFNNnhOOEt0LTMzcGhUTzBVa2h2bXh0bzZXLXZPRVZQa2UwbjZaY0p0UXZqZlJXTUVVVllBVnFkY29BalBOY3lPVWZlUDluU1NfY29taFdDV3k2V3dDR0pSSjFKc3lqOTNVdnhCSEN1bU9Cc0FON1FIbXJRZ281T05mRlZZY0VHLXPSAacBQVVfeXFMTWVkQmNQemJoRGU4RFFHa2JrZ3NkcWxWalE5ZUJ1b0oxem43RlR3cmpreFRYTGd4c2o0WlcxSXU1N3hSeE1JVzNkREgxZWZsUlY4ZlJITmtUUWZxX3FDcTY1Rk91QzZEdzZrOUpxYWN4ZTBFYlQ4eTE1MlVaeUdMekJQU3NoNmtTTDd2QnlwTkxKSl9nV0VrS3A0N09mcXpuUm9TcmV3LU0?oc=5"
+        },
+        {
+          "title": "Man detained in Ulyanovsk on suspicion of terrorism",
+          "original_title": "В Ульяновске задержали мужчину по подозрению в терроризме",
+          "original_language": "ru",
+          "summary": "Law enforcement in Ulyanovsk have detained a man on suspicion of involvement in terrorism.",
+          "published": "2026-09-03T06:04:57+00:00",
+          "source": "ulianovsk.top24.news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzNBbTRtUGFHakJFd3J5OGFWMUZYWlMtdGhVeENicDhrNHRHOFlsSmdkcDRWLUdmSV9aaDQxX0M3eE9WZGlIVkhTdlI5N1FheEJ1TGJXNVRXalpYRlFJMzhENWtqZi11U3lqVHhLRExoc2xCTU9pRldmb1BpVy1UcGJZSkhyUU5kRC1KQnBvNWZKd1lOXzdCZ0lpdGVFUEhiVlhF?oc=5"
         }
       ]
     }
