@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-31T05:54:59.574552+00:00",
+  "removed_at": "2026-12-31T11:51:11.493221+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -29760,6 +29760,1581 @@
           "published": "2026-09-03T23:43:47+00:00",
           "source": "Eurasia Review",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUZPWkRzS2x6UVBPWFhJaUdTNlZHQzBEUjlLZTQzVmhqaUpCY0JELWVUdmc3ZmhwRnJfV1BOUjMweGFZZVp4THVPVjdvYkxETV9HUF9YSTZsakh3Y1VBdElERWRySm1uUUlzbW10Y3pGd1RHN2ZsV2VieER5UmdNbnBfMElrUjFFQ1o1ZlRjVUpqdlEtZ09JRV9zMzRfUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6c62df7aadb967fe",
+      "incident_id": "inc-8d33fe1202e5f972",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT3JRZ0xaNGJ5a1V5dy15Zko3eC1PLWxEQ25sbDY4a2FUellvZDladm9wTWdxd1d3VGQzTE4yNnE3emowRHNacnBGWGZOT3MwR2t3OWx3d0szYnNiTEVRcmJ2ZHVuQ251eHV0bmtkWG9SX1pDTTlRWVloazlwcXhQekdZXzZzR1hpb3VmbDdfQ1I4MFBFQzRRaXo3bGFzY0taQjVrd21DQkNwYWtTZXBLOGJ2M2FRUnhhd05xR1BjZDloMEVI?oc=5",
+      "title": "At least 43 dead in a week in attacks attributed to ADF in Mambasa",
+      "summary": "Civil society reports at least 43 deaths over the span of a week resulting from attacks attributed to the Allied Democratic Forces (ADF) in Mambasa.",
+      "original_title": "Au moins 43 morts en une semaine dans des attaques attribuées aux ADF à Mambasa (Société civile)",
+      "original_language": "fr",
+      "source": "Radio Okapi |",
+      "published": "2026-09-02T11:47:47+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ADF",
+      "primary_event_type": "ATTACK",
+      "country": "Democratic Republic of the Congo",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Multiple lethal attacks perpetrated by the designated militant group ADF.",
+      "related_articles": [
+        {
+          "title": "44 civilians killed in attacks by Islamic State-linked jihadists",
+          "original_title": "Asesinados 44 civiles en ataques de yihadistas de un grupo próximo al Estado Islámico en zonas diezmadas por...",
+          "original_language": "es",
+          "summary": "Forty-four civilians have been killed in attacks carried out by jihadists belonging to a group close to the Islamic State in the DRC.",
+          "published": "2026-09-03T13:16:05+00:00",
+          "source": "gaceta.es",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYnNtdktxVWx3U3FKMjEydkdDcWRiNjZTMG9Ob1NtbmNqNVZoX3dHRkU2cjdxU2tycmVOR01GTkVaMHl5NHpfNEkzaHV4blQya0c4ZVhHRjdPd25SdzJidjBYM3ZJa0l5cHZsX05qb185TjFFbkZSNWtWUHE1ZFJVVFZXSEhCcWxPUnJ3a1VzbFp2QjN6NURXWDkwWmx2Yzg2NHpXNnVpTWFPUVBhZkh2Z1VWOHdBU2ZLWFZpd2h6RXFjUGRtam5LYmlvcXdiQ2VaZ1ZReVB2RUtiR0tzSmlBUFJlcmhUTUdUMjc4QUdTTnNxUmMzRnd4c2tFZURadjlI0gGGAkFVX3lxTFB0WWZUWlZzUGR0Q29kS3l1eGlrLWNaaUJhWnIwclNZcGtXX3cyc1lvX1NOMFJRemRhTVVxNmtVbS1nczZDWkxRdVFKRUdsdElnQzI3eVowRnNxVU5xTmVJTS1pTk8zQ09JVTVBRW1yT1l1MEl5SVVWbzByZUNYUW10d3QySVdfUUpkMnhBWjhJZ2FUdENENE1FWTh6NW4xbThXd3dNQ0JESm9XV3dhUjhMQld6Rmg0WVp4SXRmN1loZHFpT0RZeFBHcExUa2MxQ0U2ZUU4QzNPN09qaWhVb25WVU41RzRzWnBkWktncG5aN20xT3lSazQtd21NYWE4cVNKSHhFOEE?oc=5"
+        },
+        {
+          "title": "44 civilians killed in attacks by IS-linked group in DRC",
+          "original_title": "Mueren 44 civiles en ataques de un grupo ligado al EI en zonas afectadas por ébola en RDC",
+          "original_language": "es",
+          "summary": "Civilians numbering 44 were killed in attacks carried out by an Islamic State-linked group in Ebola-affected areas of the Democratic Republic of Congo.",
+          "published": "2026-09-03T13:26:58+00:00",
+          "source": "Cadena Láser",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1FON05rR3BwWU13ZnlmMzRGUjhUdDE5c3V6N3lQcm5lRUY3RkFtajdDTUJNd3RtNE56T0h3eVNFdzlCVE9LSkdoMFdPb1lhdHZZUkJFSWozX2E5LWRWelhVTWxCdFBSa19wRUhVcXNoUUI2bXZkR0twM2NJUGdYc1RsZVJjZ1FuQjB3VG1QQ3IzRnZTVlQ3UzBFUHBmbjY1eW1XSktGZ1hpUXdvcDVZYmV5b2xxNUdyQWU3ZFlpcw?oc=5"
+        },
+        {
+          "title": "44 civilians killed in attacks by IS-linked group in Ebola-affected areas of DRC",
+          "original_title": "Mueren 44 civiles en ataques de un grupo ligado al EI en zonas afectadas por ébola en RDC",
+          "original_language": "es",
+          "summary": "A militant group affiliated with the Islamic State killed 44 civilians in eastern Democratic Republic of the Congo.",
+          "published": "2026-09-03T13:16:05+00:00",
+          "source": "abc.com.py",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQklzMENFblZMRTRVMXg2a0JLcFlPQUVUWnJUOXZKLU1faUdFbTBPTWIyNC1mVVJ4bTRBYUJWUkIxS1BxLWV0RFo2QVVqOV9CNjhOSWNFUV82d2dmcFR6Ri1BZTJUWUR0MTktQjlla2R2R2VkOHg4aDl5NEZfVGxvb0JsdW53SjhMcVNEdmV2MTVyTkY2NllCcXpFOHRKOXNRSndGNl9YM29ITGducGI0WkUxNFExY0ZjSEVGMFVlX0dXS0c5b0YtOHdLVkJwVjNkN241TVhwMVdFamdwZ2JBcUxHdVBCa3I5dW8w0gHrAUFVX3lxTFBCSXMwQ0VuVkxFNFUxeDZrQktwWU9BRVRaclQ5dkotTV9pR0VtME9NYjI0LWZVUnhtNEFhQlZSQjFLUHEtZXREWjZBVWo5X0I2OE5JY0VRXzZ3Z2ZwVHpGLUFlMlRZRHQxOS1COWVrZHZHZWQ4eDhoOXk0Rl9UbG9vQmx1bndKOExxU0R2ZXYxNXJORjY2WUJxekU4dEo5c1FKd0Y2X1gzb0hMZ25wYjRaRTE0UTFjRmNIRUYwVWVfR1dLRzlvRi04d0tWQnBWM2Q3bjVNWHAxV0VqZ3BnYkFxTEd1UEJrcjl1bzA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "42236af2d4e52079",
+      "incident_id": "inc-34f4c40959ca1eed",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3d4dnByTU1qZ1RWVS0yQ29mUGdickRPSk8zNWg2X3B3Ulp0MjVWZUJMWWZJVzg4QjZQNkt2SVhuanNITGxlTTJpQjQ1bzQ0YXlFQmlxUEVMaEI5emgzSWNNU0g4eDkzT1lXZFIwcUdKS21GdXVacGF0WDdWSFNGZ3N5MU81TDhiajVReC1SdnR2UDBzVFgtNUFaQnJldXZwRzNIZGZ5ZHcxdVFod1g5M2R3WnF6Nm9DWFhWeC01QWw?oc=5",
+      "title": "Brandenburg power grid attack: Perpetrators used delayed-action detonators",
+      "summary": "Investigators revealed that the perpetrators of the power grid attack in Brandenburg utilized delayed-action detonators.",
+      "original_title": "Strom-Anschlag Brandenburg: Täter setzten auf Zeitzünder",
+      "original_language": "de",
+      "source": "BILD",
+      "published": "2026-09-02T11:02:57+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons",
+        "Arrests",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Germany",
+      "region": "Brandenburg",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Technical forensic findings regarding the explosive devices used in a sabotage attack.",
+      "related_articles": [
+        {
+          "title": "Investigators find launching devices after substation attack in Bergheim",
+          "original_title": "Ermittler finden Abschussvorrichtungen nach Anschlag auf Umspannwerk in Bergheim",
+          "original_language": "de",
+          "summary": "Following an attack on an electrical substation in Bergheim, investigators discovered launching devices at the scene.",
+          "published": "2026-09-02T12:36:29+00:00",
+          "source": "AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbTZ4V3lmNURRNno1UzVOei1VTXdVUnpHRWNFUHhWMG9Kdmt4d0V4YUVwWEhTRmpHVEF3U2U1eDhzd1VWak5mVjR1NzF3REZadWZQVWlSbW50QU9YcEpGX3N1aV9HSWxEdlFyMjYyN3NqWnRSY216MTVJYjVYdVlhTllOSFo3Q3hxRElMNXR1OG1zSGZoOGM3bGdBaklOTnE4ZkhjNDNac1dYc2hDMTlMZGpzVGtJcl9MVEE?oc=5"
+        },
+        {
+          "title": "Investigators Find Launch Devices in Brandenburg and Cologne Attacks Nearly Identical",
+          "original_title": "Anschläge in Brandenburg und Köln: Abschussvorrichtungen fast identisch!",
+          "original_language": "de",
+          "summary": "Investigators found that the launch devices used in recent attacks in Brandenburg and Cologne are nearly identical, pointing to a connected plot.",
+          "published": "2026-09-02T13:05:40+00:00",
+          "source": "BILD",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWHpmb2VoWUhDREM2LXdNRjhOY0ZQdlBRYUZ1V0t5OFBRU3d5VkYyNkV6TTR4T2xFVmQxSXAxUGhLY1hfMDB3UTA0N05MdGZhNkQ5c1FVZlhMbUtEYmkwSEtpLUJ1V2J3YXRuNERfWnE0Mll5TkZ5azZpb2U2S3dNTnllU09YUnJscVBvN0hFTzN6WURjSWVibDlMTTVCVG93N0wxZFR6UVhnT2laWEx6THFFV1RiTUlRZnU0dHZESmF3OTBGcUU3VVgwOXR3Zw?oc=5"
+        },
+        {
+          "title": "Power Grid Sabotage: Explosives Found on Suspect in Germany",
+          "original_title": "Anschlag auf Stromleitungen: Stromnetz-Sabotage: Sprengstoff bei Verdächtigem gefunden",
+          "original_language": "de",
+          "summary": "German police and media report an investigation into power grid sabotage after explosives were discovered in connection with a suspect.",
+          "published": "2026-09-03T14:00:00+00:00",
+          "source": "Tagesspiegel",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN1VqRW0zTWFSbEM3cTZNSlN0VE9yVm4zc0RPd2tDSFFTM0Q2WmpDMGFWSDA5aGFIQzlpX1BCN0hvNjdNMl9pQ0tReUhiUUxiZ3ZVcGRDR1ZoSnpoS1ZudV9wZGlkRmRJWnNpQjJ0QzM2eEF4TjF3aTJpUERzOXRmSmdLTEN5Smc?oc=5"
+        },
+        {
+          "title": "Police storm truck of sabotage suspect in Germany",
+          "original_title": "Polizei stürmt Lastwagen von Sabotage-Verdächtigem – Mann jetzt wohl zu Fuß auf der Flucht",
+          "original_language": "de",
+          "summary": "German police have stormed the truck of a sabotage suspect, who is now reportedly on the run on foot.",
+          "published": "2026-09-04T17:55:17+00:00",
+          "source": "RND.de",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdGJKQ0hoRGpDRVluS0d5S0h6RTlMbmU0UklrdmR3S25DQ3pTdUx0YTJwRDNBVHlHSHpYdG4wWTNRMWdoa1hLRkZRUGJ4WXpQQkxDMk1zMGlEOVM3MDNIcmQ1QVdSblljTnJ5a0Vhd1JCNDNiRnR1czV3eDY5MXphejRzN3hweDg0aHQtejJFM2p3SHBhZnVsaWpTSWtteXdyaXJ5UlpUVWdIb3kzUmY5SjFSMHVHNHcyeS00ZUljTE1iV0FwcEh2T1dlNGVMQTh4VUJlOHJNaVhuZW9MZmZJZl9pTFBzaDR3aTJR?oc=5"
+        },
+        {
+          "title": "Power grid attacks in Germany: Explosive devices discovered",
+          "original_title": "Anschläge auf Stromleitungen: Angriffe aufs Stromnetz: „Sprengvorrichtungen“ entdeckt",
+          "original_language": "de",
+          "summary": "German authorities discovered explosive devices following attacks and sabotage targeting power lines.",
+          "published": "2026-09-04T18:40:44+00:00",
+          "source": "STERN.de",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSUxpb1k5VEw3bFg0eEhjR1FKYkRkMU1XWHVoVFF4aDNuTENyMGt2d2VDaFBrLUxISHhYZF9XM0tWS1lwODFicllpajhYQW83YzJ5VTdFVnU4OWJOTEpmTHktX0lZMm0tMkN3YndaSVR5cjdNMkI2RC1uY295SWlVLWttUTh5elNBS043SEt1SmI5MWwyZldiWTZiVUdINzJNOWlSQi1sZ3lYb3Z5bEtCZDRFazNVSG5iZkNqdm1Ta1FnSmtySS1kdnl2Nkc2elUzRWdkeXNSTUI2UVp1NHpzMTk4dnNiUExBVUhOOVJrYll5YTZ3?oc=5"
+        },
+        {
+          "title": "Attacks on power grid: Police pursue suspect – Explosive devices also found in Saxony",
+          "original_title": "Anschläge auf Stromnetz: Polizei verfolgt Verdächtigen – Sprengsätze auch in Sachsen",
+          "original_language": "de",
+          "summary": "German police are actively hunting a suspect following attacks on the electricity grid and the discovery of explosive devices in Saxony.",
+          "published": "2026-09-04T20:29:00+00:00",
+          "source": "MDR.de",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalVGcjhaVFF1Mk9GTVRvMi1QZHljekVKOWNRWWo1QWtKb1ZkZ3N1blFjOTdVYWVUUnYzR0ZWbkNNNW8yM1c0ZnppNlRzYVpRRGZLaXM2Y242akg4dm1aMkQ1RXkzY2lrY0dfV0FxQ3phQkpMcG04czM2ME5lLU92UnpjaTdlbHlOZ3J6MmRqRXdqQjhWd3pyS0FLZHlZX0JYck5mVGxDQ1ppQ09FX2FWelcybElfaXdqNmVmM29B?oc=5"
+        },
+        {
+          "title": "Confidential BKA paper reveals Germany is a massive target for espionage and sabotage",
+          "original_title": "Vertrauliches BKA-Papier enthüllt: Deutschland ist massives Ziel von Spionage und Sabotage",
+          "original_language": "de",
+          "summary": "A confidential paper from Germany's Federal Criminal Police Office (BKA) indicates that the country faces severe threats from foreign espionage and sabotage.",
+          "published": "2026-09-03T14:00:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZEdGOWVEdktWLTJwRjF2TXFyX0Z5OEhrRkF5cEtIM2JfcTBlTnFnR1hVTEFIbXJkWUJUbUlLX19HNWt1M3hpVUFrcFJRZW1HcS1sdDh3cjVobGw3UjljUXJ3dE1hNV9QSGZ2aUpubXJOOUtsWW9xQmh2X1htRGVRZDc1TkdqVkk?oc=5"
+        },
+        {
+          "title": "Police confirm receipt of confession letter following attack in Jänschwalde",
+          "original_title": "Anschlag in Jänschwalde: Polizei bestätigt Eingang von Bekennerschreiben",
+          "original_language": "de",
+          "summary": "Police confirm they have received a confession or claim-of-responsibility letter following an attack in Jänschwalde.",
+          "published": "2026-09-03T16:32:42+00:00",
+          "source": "lr-online.de",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2VPd21rMTBCZjdtZEtsV1RTYlluMzdDMEJob2UxTUpIaGdodFpIYVIyTDh0WEtzbHpkUmRWeUhKN2FWckNzOUxYalVBODFNYWREVjNJSGxlUXhRRkE5MnlxQWZqQXloSFhPOVZLR1Z2NVZCVlVIblRwUXZ5WDFfZGNsU01zd1ZFQUtUTUk2Q0VlRnI0VHgzMEhUcmRoX2l2dFd2LWxmemVzd05yY0pmU2tYckl2blRvRW9wdExjNUtySFViSG4w?oc=5"
+        },
+        {
+          "title": "Authorities investigate attack near Jänschwalde",
+          "original_title": "Anschlag bei Jänschwalde: Russland oder linke Anarchie? Die Spurensuche beginnt",
+          "original_language": "de",
+          "summary": "Authorities have begun investigating an attack near Jänschwalde, examining potential motives ranging from Russian involvement to left-wing extremism.",
+          "published": "2026-09-03T16:58:52+00:00",
+          "source": "Lausitzer Rundschau",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeTJyVHhKSDZ3djBUdEMxRXB1UmtCUXJvZ3ItbzdHSk5Xa293S1JjUlpGSEgyXzcyVUpHbVFRUU1HcWJaTFl1RGwySHNFU3lTUEd5YlR2TVR1LUxrMWhzTTFzQVVlOGJLMEJCMjdMdHAtTDJYQ0kzUlFtazA4WS1IR2tZTmhOck9XS3Fad0hTck44X0k0bXRmS0lJMDhqZW9xRC1VUUJCb2I3eTJyb3EtYkU3U1NPZ2ZoUXg2dWtENXU4Z2ZKd2ZHZTFMUkRIMWU4aVZWQnloZllCQQ?oc=5"
+        },
+        {
+          "title": "Attack near Jänschwalde: Is the police hunting the right person?",
+          "original_title": "Anschlag bei Jänschwalde: Jagt die Polizei den Richtigen?",
+          "original_language": "de",
+          "summary": "Police investigations continue regarding a sabotage attack on infrastructure near Jänschwalde.",
+          "published": "2026-09-04T14:53:20+00:00",
+          "source": "Lausitzer Rundschau",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVGJBNzJyZ1VyV05lQ01kVHhydXh6eXV1MVhrSkwyYXdXZDlfUDN1a1NabDF0MFFqRlJkVEZiNkdnaFZHeV9UZ2dyTWZVWHpuVnVma1p4Ujl4dkZ6MVVuMFBKWlhPTmYwWXV2aUZudkFJNld0ZmhqcGQ3UFRsOU9RX285MGNqMHdNZHRJbWVHQTRNWmlKNUxoekoxVEJxMmdRRmVadzRncFBrVnE1N3lGbg?oc=5"
+        },
+        {
+          "title": "Police searched Hambacher Forst after substation sabotage",
+          "original_title": "Liveticker zur Umspannwerk-Sabotage: Polizei hatte ergebnislos den Hambacher Forst durchsucht",
+          "original_language": "de",
+          "summary": "Police conducted an unsuccessful search in the Hambacher Forst following a substation sabotage incident.",
+          "published": "2026-09-03T19:49:24+00:00",
+          "source": "wdr.de",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40blNFVktNNXlldU1JSGl4NFA2dEdoQ0FSYWJxQ0tYTng0LXJkR1NGWWVOb3VsZDVnQ2FEU3Z1Q2tOVHhTdnF4SDFUZ0FEcjE5cUVvZXZvSnJFMkpEYjBOSWdzV2lfcV95TG5kMHUxSmFmVkgxWHc?oc=5"
+        },
+        {
+          "title": "Police Investigate Confession Letters Following Power Supply Attacks in NRW",
+          "original_title": "Nach Angriffen auf Stromversorgung - Zwei Bekennerschreiben aus NRW beschäftigen die Polizei",
+          "original_language": "de",
+          "summary": "German police are investigating two confession letters received following attacks on the electrical power supply in North Rhine-Westphalia.",
+          "published": "2026-09-03T20:09:06+00:00",
+          "source": "WDR",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVF2NWl4eFh4VXNFc1MtTUVUWUV0aUVhUTJfNUpaOFVscE9NSWRZNE5nOHM3a3BKN3IyTDVhZjNEWEJyLThSWEFPaURnLTg4a3RQQkM5d1pNZmpvSVpYRlk1emJxVnZrbVRZOXpRNWJ5OU1QZTZidE1lZ09hejcwTW5mTWhaUEpITFBv?oc=5"
+        },
+        {
+          "title": "Authorities Investigate Suspected Sabotage Attempt at Dormagen Substation",
+          "original_title": "NRW: Sabotage-Versuch an Umspannwerk in Dormagen",
+          "original_language": "de",
+          "summary": "German authorities are investigating a suspected sabotage attempt involving a launch device at an electrical substation in Dormagen.",
+          "published": "2026-09-04T01:27:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdjcwdWFvczdBSVIzN1VZUXFaMmlUd1dFSUl1Y3picThpa3M0c3R4YUxfNzBPWWpPakFXM3RyUWJlV19wa1RwcW12WVJ2RGFVMkZzR1VySC1Rd1JhcTdXVnpiODJqZ0tUeFdDTGRVNUx6S0g0SXZRLS10ZDZWdDg2MXRzVEh1SHd2LWE5MFVFWVI0TXBYQm9jUTVscnBQMk5wRGFrOW1JUnBKNS1LYlh1eWVKdnRnWTlHVjNlaGppblRJZEZLYUNLbU5pNjc0SzEtY2V0Nk5vcDB3U1JHUWhNTl9yemU2S1BCblpQSQ?oc=5"
+        },
+        {
+          "title": "Launch device found at electrical substation: Sabotage attempt in Dormagen",
+          "original_title": "Abschussvorrichtung an Umspannwerk: Sabotage-Versuch Dormagen",
+          "original_language": "de",
+          "summary": "Authorities investigating a sabotage attempt at an electrical substation in Dormagen discovered a launch device on site.",
+          "published": "2026-09-04T05:35:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV3RIYUhtd2JPdlJwamVLX3VJbXg1SFZQaWJZSnFoRDRrNU1kY3p2QUxvcG1fTkZIUWxfdWJqQmd2eTBaaUIyZ2xmamI4NllpZ3JEdFRRVjUtMXdwdVY2OV8yVU1HTjRVcldTSmd3SmdHNnpJcFI2ZEJpYTJ4ekhqY2ZudTU5Rm1pQ0NnZWc3a01wU3MzVjJPeEtBQQ?oc=5"
+        },
+        {
+          "title": "Police Investigate Sabotage at Electrical Substation",
+          "original_title": "Verdächtiger Fund am Umspannwerk: Polizei prüft Sabotage",
+          "original_language": "de",
+          "summary": "German police are investigating suspicious findings and a confession letter at an electrical substation to determine if sabotage occurred.",
+          "published": "2026-09-04T04:55:16+00:00",
+          "source": "MOPO",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXFkVXdBaFg2SnFGOGp4SXhUMUNZU2ZIZm9KM2tPdS0xdnUtSHFWcVplUWRYdTN6cWJnVEtINEhoaDQzQWFRSENtTkRXR3hfdlk3enVLaG96SjFUaEw4TGFlNWRmNGp5UmZOS2t5Y19HTzJfWFV2VHc0eUJ2N0ZiQnRDaUtvMWtpUEdxbWIxLUlFQWQtMXQxWk00ZklPby1iNVN3YVFqM0l3SGtMYUE?oc=5"
+        },
+        {
+          "title": "Suspected attack on the Amprion substation: What grid frequency and electricity prices show",
+          "original_title": "Mutmaßlicher Anschlag auf das Amprion-Umspannwerk: Was Netzfrequenz und Strompreise zeigen",
+          "original_language": "de",
+          "summary": "An analysis of grid frequency and electricity prices following a suspected sabotage attack on the Amprion substation.",
+          "published": "2026-09-04T07:09:00+00:00",
+          "source": "pv magazine Deutschland",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN3lUNlJFel9TRVpqaWZmc29hOHlVSy1MaHFYSUt4ZDItX19IYzFsOS1EYjh2NlF2WGRhMHVyNHlIdjI4bWlyMXU0RUFKcW1ZZElFeEFsZEU2MkxDZXBBQzd1UWxiQnJYdV9zeDVrUE05ZlBSR2tvS1hocmtQNWxDWlA3Y3JBanZOVWRiX2xTR1QyQnpHdWpwVTl6b2Z3VWdmcW50M2RDakFfckVNZ0xHZzZ1bUtkNWRZajJOVk9EM1JfV1YySGVQbg?oc=5"
+        },
+        {
+          "title": "Sabotage at substation in Dormagen: Police receive letter of confession",
+          "original_title": "Sabotage an Umspannwerk in Dormagen: Polizei liegt Bekennerschreiben vor - Politik - SZ.de",
+          "original_language": "de",
+          "summary": "Police are investigating a sabotage incident at an electrical substation in Dormagen, Germany, and have received a letter of confession.",
+          "published": "2026-09-04T06:50:53+00:00",
+          "source": "SZ.de",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM3NKMlBwTXFqaWVRc1dqSFVscGRRck9qak9vUXhhQlNZTTdDRVJJbU1WUlJzQUdBb0QzXzVabjJYOEhOd3o2S2pFWkRWUS1uNlQxOGlKMC1HcEUwTXUtT3FQV3ZpRlF0S0YzdVA0OHkzMkQwWDVIUFZ5SzlseE9LbDlWU1k5a1Y5Q25KTDkxNFJzT0t2TENXODBBMkMzQQ?oc=5"
+        },
+        {
+          "title": "Power Supply Sabotage Attack in North Rhine-Westphalia: Police Evaluating Confession Letter",
+          "original_title": "Anschlag auf Stromversorgung in NRW: Polizei hat Verdacht – Bekennerschreiben",
+          "original_language": "de",
+          "summary": "Police are investigating a sabotage attack on the power supply in North Rhine-Westphalia after a confession letter was found.",
+          "published": "2026-09-04T12:02:01+00:00",
+          "source": "koeln.t-online.de",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTV9DRk9GLS1qb2p5dEh5emlVeElOSUFyUl9leG5SUkZFNlE2czB2cDlLa2ZZak9MYUg5cWdVSm4tcU9FV1BUdFcwVktlSEVkZnVFTDdhQkh0YUlQelZnR2ZRbnNHaEdzNEJhaTQ0MjhkQTQxejM0R2tTY25MWTNFNGtOZzBzSmZxQXhwR0I5WWN1WTdLeWNTUzdBSUpNZENkSXBLZG5fM0NjbUY5ZTZZ?oc=5"
+        },
+        {
+          "title": "Attacks on power supply: Who is the suspect Daniel V. from Gevelsberg?",
+          "original_title": "Anschläge auf Stromversorgung: Wer ist der verdächtige Gevelsberger Daniel V.?",
+          "original_language": "de",
+          "summary": "German media investigates the background of Daniel V. from Gevelsberg, who is suspected of carrying out attacks on the electricity supply infrastructure.",
+          "published": "2026-09-04T15:18:46+00:00",
+          "source": "Westfalenpost",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaXhVMHlTWXF3WFhscHFURm12MzNLNXMzSExjQ1BKbmswMWJWOUc3ODdiMFVLNVdHR3ZacnJ6VXQxTXo4UXdKRlZ3cFhORDRma3JOSjItem1PMzFMd2pubGJqX1RrM3hrcXhuTXA4Z3V3V043RlRmMEZZZlZjMFhoQmNZbk8xbnlHbUNPeXU2aWVLZHpfR0ZhdUo5U3RNX0JsVnZCYzRhSjk3UHNkS0pqZkx4dzROVW9LUDFtR3RYWXo4YnlsS0tNd2xYdGNUN1NoeHB4NXp2MzZpZURsS3c2T0hjMlhfX0k?oc=5"
+        },
+        {
+          "title": "Suspicion of sabotage near Bautzen",
+          "original_title": "VIDEO: Sabotageverdacht in der Nähe von Bautzen (00:30 Min)",
+          "original_language": "de",
+          "summary": "Authorities are investigating suspected sabotage near Bautzen.",
+          "published": "2026-09-04T18:51:15+00:00",
+          "source": "MDR.de",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ1JfdGY5bWYwNEtOcGp3d2JTX2trVER2WjRSYTRLTDVMdk1ILTEzYzNDdjZFZm5JLVJzZG1GZ2dYUkYxV3VBRHBhNVkwNVg0WWNUWjJiYkhWY2UxM2hqYzltNk9aaXFiMENSano2ZlRneTNhbkZONFlwUjU3RWJETTlfYVg3Y1hNVnhlX216WDFMTFNkTjJ6emZLc1Z3WlFweTZj?oc=5"
+        },
+        {
+          "title": "Suspected drone stash of Leipzig attackers discovered in Merseburg",
+          "original_title": "Mutmaßliches Drohnen-Versteck der Attentäter von Leipzig in Merseburg entdeckt",
+          "original_language": "de",
+          "summary": "Investigators in Merseburg have uncovered a suspected drone hideout linked to the perpetrators of the Leipzig attack.",
+          "published": "2026-09-03T19:18:00+00:00",
+          "source": "MDR.de",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMk9YaWh2UkdCUDM2Y1NXRTRwU1NmTEdSWjItLXhCSjF2WmxJdFFmMVFranc3NlRwbGFGRUxCX1NYV3JYWUY3Tjd6QzVUSDBuZkE0eG5IZnlsbm5yYlhYNkV6eWtqWUZ2VXkxLTdLR1JESzdYYnFpNjJIRm5oNlU0Q0FDS2hDeHV3VVQybWtpbGFDeTBaME03bWFPaUxEeUYzVUtld2RMV29fRFVDUC1HWmR3Qk1JWWRrUHc?oc=5"
+        },
+        {
+          "title": "Substation attacks: Is this the man behind the assaults on electrical infrastructure?",
+          "original_title": "(S+) Anschläge auf Umspannwerke: Ist das der Mann hinter den Angriffen auf die Strominfrastruktur?",
+          "original_language": "de",
+          "summary": "Investigative report examining a suspect behind a series of infrastructure attacks targeting electrical substations.",
+          "published": "2026-09-04T13:25:00+00:00",
+          "source": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNmNIX0d0ZDZFSGdzZVNKX0NLNFVTbGx1ZEMxTVh3R2Z0TlFMRlZRWGl3eEhWMUNROUtqMUxXWHB4T2xGOXN0dFJVNFpQSW1wbnhfeGQwdklMeUpMOG1LUWtlc1lZYUtqSXlBbEExY0Nvd1hhLWtYVl9lMUloNFhZZWVITWNPRF9hUjZ2YmdObWRuWVNwWVJnMkZxVEJNWU12N0F4ZE0xWF9jN1R5Qy10dnlUNzRGazdfcE5tUFN4LTRDZjdiRTVhWWdzQXpuYXFnS3pkaHhmNFpCMlNwOUhOekJn?oc=5"
+        },
+        {
+          "title": "Substation attacks: Residential search during suspect manhunt",
+          "original_title": "Anschläge auf Umspannwerke: Bei Fahndung nach Verdächtigem Wohnhaus durchsucht",
+          "original_language": "de",
+          "summary": "Following attacks on electrical substations, police searched a residential building as part of an intensive manhunt for a suspect.",
+          "published": "2026-09-04T13:45:54+00:00",
+          "source": "STERN.de",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3JOWG1JbUVtTHpMcWpsTi02YmZ5TmdEMXVPcWxmanI5M1VlUTRkNF80M3dhZmxQNWpjY21tZG1zdDV6YkYtTjZMLVd3TkNnZUhDeVltVWtWLXR0Ykx2ODUtUGtBZjRNNS02dEVpZ1lvaVQyNGRmWnN1MjdILWZsS0I1UGtZemlEdFVlUzFpV3FJM0VGb1dfRjZlUC1iRW1Md0JZQlNkWEk2VlpzQWNPUnlqeElIYmdOM3RlNQ?oc=5"
+        },
+        {
+          "title": "Anschläge auf Umspannwerke: Polizei fahndet unter Hochdruck nach Verdächtigem",
+          "original_title": "Anschläge auf Umspannwerke: Polizei fahndet unter Hochdruck nach Verdächtigem",
+          "original_language": "de",
+          "summary": "Anschläge auf Umspannwerke: Polizei fahndet unter Hochdruck nach Verdächtigem STERN.de",
+          "published": "2026-09-04T17:04:52+00:00",
+          "source": "STERN.de",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbHU3ZnQ5cU95NGQ5RkhOUlFrRDVzSXI4ODNKUWRaU3lUbVZFdEFMRi1FX0V3RHUwMTc4MnFrU295Q1R0cm1TeHVfQkRhelVPa0hzVUMxakwwWWZ6Y0Nzay1TV2dwWE5TNjRjMjBlcWc3QnFldGRWTmxRbzVkUFNEZF9JR0JkN08xTlVfbXlxaHgwSXpPdG1RS0NIREYzb1BvZEJoWFZMajZTQW12VFh1bG5uYmdEWWxDdU5r?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4eaafbd03998e7ce",
+      "incident_id": "inc-92e9f6e5b41edc24",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnVGcWJUT2REYXBTRGlJQ0hhajlLNHdDR20yRVRBM0hhc1VQWGUwdXI4WUdUSFdoTFQtSGFnT2RkR1ExTi1VOWx2VkRzUFJvZG4tdkgzUks3YU81WlVjRDVLSEw5el85cHIwNzRWYml0NGZteTBZZ3dyRGpIMDR6aUp3LXZ1Q2Nja1JOU1k1Und5ZnJqOXp2QnU4ZkctYUdBUG9hZ0U5NWdkZUtfdzdqVnlieEdodUQyY0pv?oc=5",
+      "title": "Security forces repel Boko Haram attack on Borno APC politician's convoy",
+      "summary": "Nigerian security forces successfully repelled an attack by Boko Haram targeting a politician's convoy in Borno State.",
+      "original_title": "Security Forces Repel Boko Haram Attack On Borno APC Governorship Candidate’s Convoy",
+      "original_language": "en",
+      "source": "Sahara Reporters",
+      "published": "2026-09-02T10:57:09+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "Boko Haram",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Borno State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Active counter-terrorism operation where security forces successfully engaged and repelled a Boko Haram attack.",
+      "related_articles": [
+        {
+          "title": "Rocket launcher seized in his possession: Boko Haram member surrenders in Nigeria",
+          "original_title": "ضبط قاذفة صواريخ بحوزته.. استسلام عنصر من \"بوكو حرام\" في نيجيريا",
+          "original_language": "ar",
+          "summary": "A Boko Haram militant surrendered to authorities in Nigeria while in possession of a rocket launcher.",
+          "published": "2026-09-03T07:02:34+00:00",
+          "source": "إرم نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBobEtIamZfckpGY0xtR0pITml6QUFYVE1ocG80bHl4dThqdjE0UEhabUF1TnNMQzN0T1RSQ1l4NGM4N0xQeXplQ3A5NzNaS3pJTHhGMk1R?oc=5"
+        },
+        {
+          "title": "DSS seizes 676 guns and over 330,000 ammunition in Nigeria",
+          "original_title": "We’ve seized 676 guns, over 330, 000 ammunition – DG DSS",
+          "original_language": "en",
+          "summary": "Nigeria's Department of State Services (DSS) announced the seizure of 676 firearms and over 330,000 rounds of ammunition.",
+          "published": "2026-09-03T08:38:59+00:00",
+          "source": "Daily Trust",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObXRvMkRHSE10Sm03eGR2ckdXa21IdmJ1N1N2SVVyeDFBckZmVUx3VFc2M2dWcVoyMFpPUWtoa1hSUnN3RTZPU214MVJpbnZjZmdfV0dKWXpPcGNCSnR5Y29qVGFobEppV01xU3VnN0hXb1FTT0tRUjluQS1iWlNlMw?oc=5"
+        },
+        {
+          "title": "Student kidnappings and school closures: Boko Haram prepares new wave of attacks in Nigeria",
+          "original_title": "خطف طلبة وإغلاق مدارس.. \"بوكو حرام\" تعدّ موجة هجمات جديدة في نيجيريا",
+          "original_language": "ar",
+          "summary": "Reports indicate that Boko Haram is planning a new wave of attacks in Nigeria involving student kidnappings and school closures.",
+          "published": "2026-09-04T05:40:30+00:00",
+          "source": "إرم نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DQ0t3UE1uSTFrbm11cjAxUTFKWUdkTnEyTV9pQlN0RVJjcXFxejBGeEt0R2dQLUxnWV80TFR1MVpqSFRmZ2RkdjJ1Qk5KazdIa1dUWURR?oc=5"
+        },
+        {
+          "title": "Student kidnappings and school closures raise concerns of renewed insurgency in Nigeria",
+          "original_title": "خطف الطلاب وإغلاق 57 مدرسة.. هل تستعد نيجيريا لموجة تمرد جديدة؟",
+          "original_language": "ar",
+          "summary": "Recent mass abductions of students and school closures across parts of Nigeria prompt analysis on a potential new wave of militant insurgency.",
+          "published": "2026-09-04T07:41:51+00:00",
+          "source": "نيوز رووم",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBNNFR5eWQtMWtVS29KdTJTd0xtMmJHb3BFQ091ejRiOW11MmpyUklsa0V2djIwNkh2cFpQOGh3eU9ISnAtbmNj?oc=5"
+        },
+        {
+          "title": "Security forces repel Boko Haram attack on Borno APC politician's convoy",
+          "original_title": "Security Forces Repel Boko Haram Attack On Borno APC Governorship Candidate’s Convoy",
+          "original_language": "en",
+          "summary": "Nigerian security forces successfully repelled a Boko Haram attack targeting the convoy of a Borno State APC governorship candidate.",
+          "published": "2026-09-03T06:58:51+00:00",
+          "source": "Sahara Reporters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnVGcWJUT2REYXBTRGlJQ0hhajlLNHdDR20yRVRBM0hhc1VQWGUwdXI4WUdUSFdoTFQtSGFnT2RkR1ExTi1VOWx2VkRzUFJvZG4tdkgzUks3YU81WlVjRDVLSEw5el85cHIwNzRWYml0NGZteTBZZ3dyRGpIMDR6aUp3LXZ1Q2Nja1JOU1k1Und5ZnJqOXp2QnU4ZkctYUdBUG9hZ0U5NWdkZUtfdzdqVnlieEdodUQyY0pv?oc=5"
+        },
+        {
+          "title": "Nigeria: Weapons and ammunition seized from Boko Haram",
+          "original_title": "Nigéria : armes et munitions saisies à Boko Haram",
+          "original_language": "fr",
+          "summary": "Nigerian security forces have seized weapons and ammunition belonging to Boko Haram.",
+          "published": "2026-09-02T10:57:09+00:00",
+          "source": "APAnews - Agence de Presse Africaine",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSTJxWWFzdlVJdm5BZnhNcHdUOFVKZFFQam5LaXdQc2RGdTZwcTNKVmwyQlNzOFc5cmtmTThNUGJ3NXMyTzN5UGl5RHNBWDJUTTEwc29qaV8zWDh6dDB5ZVZsQTB4SnZadEJIa2RFU0hqd3ROWlBCRG52SHV3RWQySEhB?oc=5"
+        },
+        {
+          "title": "Security operatives repel terrorist attack on Borno APC governorship candidate's convoy",
+          "original_title": "Security Operatives repel terrorists’ attack on Borno APC guber candidate Gubio’s convoy",
+          "original_language": "en",
+          "summary": "Security operatives successfully repelled an attack by suspected terrorists targeting the convoy of the Borno APC governorship candidate, Gubio.",
+          "published": "2026-09-04T09:00:19+00:00",
+          "source": "businessday.ng",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVHg1ZDFBek1nMFVkWUNLRmN2T0lQUFg4dzJ1b0RHWTJWejd6aFZtd2FFZWhtdGFSa3B5VGplc281bHVieExZOEpVZW9XbzZDbGVESFpxbTdBS1dURG43aWxqaGMzRUxvUkNWaWRDZTVoUUZ1LXZwbjc2blRvMkQyUXlBcEVXQTZRQ3RYejhDaFNxTTRXTm1FNV82TFlQMXRnZWFWMHJ5NHVXVjIyN21XSmZDbWtpLWdVbjl6TXViNkE?oc=5"
+        },
+        {
+          "title": "APC Governorship Candidate Gubio Escapes Boko Haram Ambush",
+          "original_title": "APC Gov Candidate Gubio Escapes Boko Haram Ambush",
+          "original_language": "en",
+          "summary": "An APC governorship candidate, Gubio, successfully escaped an ambush by Boko Haram militants in Nigeria.",
+          "published": "2026-09-04T09:48:16+00:00",
+          "source": "THISAGE",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RYlpCbXNGLTlYZWxXbVpUTmFJS05EQjNNcXhYelBkWERWNlpEek1ESzRrNjNHLWt5aGQxUjk4aTJNVXRyY2hPemNWVXRDS1RsaDE2b2JSX0swRkRVR2FmVTZObktualJXY29GX0Ffa1daQ0cxcjRzMGtIMVRNZw?oc=5"
+        },
+        {
+          "title": "Nigerian Troops Recover Items Following Foiled Attack in Kukawa",
+          "original_title": "Troops recover motorcycle, blood-stained clothing after failed terrorist attack in Kukawa",
+          "original_language": "en",
+          "summary": "Nigerian military troops recovered a motorcycle, clothing, and terrorist bodies following a foiled attack by Boko Haram or ISWAP in Kukawa.",
+          "published": "2026-09-02T18:32:32+00:00",
+          "source": "zagazola.org",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHdjMmtuMTI0SHpoa2diUkM0WGRQc3E3TU45VXBVWHNRNGJBVDU3WXZJTlFiRlRVRnlaanpnR2MtVHI4eGF4R3BiR1Q1cDN1MlhxZUMtMVVIZ200c1hGaklCd1hWQzdOWGcwOXpKSFF2OWdRZm82REpiN3VVWWJPYUVhN3p0Vk9vOTFkM1dWUE03NXFnWHZsTkdxVEtzWTRIeDRwRnFrcEhtTnlNSUhldFhXSXM3TGdoc0VMcGZzU1o1QTBSbG1oLTA3TFVMQQ?oc=5"
+        },
+        {
+          "title": "Troops Recover Items and Bodies After Failed Boko Haram/ISWAP Attack in Borno",
+          "original_title": "Troops Recover More Boko Haram/ISWAP Items after Failed Attack in Borno",
+          "original_language": "en",
+          "summary": "Nigerian troops recovered items and bodies belonging to Boko Haram and ISWAP fighters following a failed attack in Borno state.",
+          "published": "2026-09-04T12:00:09+00:00",
+          "source": "thisdaylive.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajdmV25sQzZldmNNYTA5WnZZTS1ycmowTTlQVUdESXdGU2lrdGNFUHBHYTFLYnRvdktCYWVHbk9Dc3pQcmp0QzZFcUdSTjFMaVlEODFuYlZiN043ODZUZy1uejBwNmd2S2t4cmd2a0V5Y01BMW12S3oyOHJsQUJRY1ZPTkplX0xMVnRnNlFRblVaWm9SdHVOQUVLbU53aGJJdUh5eWNvQzV1cjVRV3pwQQ?oc=5"
+        },
+        {
+          "title": "Hadin Kai: Troops Recover Nine Terrorist Bodies After Failed Kukawa Attack",
+          "original_title": "Hadin Kai: Troops Recover Nine Terrorist Bodies After Failed Kukawa Attack",
+          "original_language": "en",
+          "summary": "Nigerian military troops operating under Operation Hadin Kai recovered the bodies of nine terrorists following a failed attack in Kukawa.",
+          "published": "2026-09-03T20:13:25+00:00",
+          "source": "PRNigeria News",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vS1o5UDRBS0dwRDBURlRpNl9GSW9wbU1PN19DRXlTVzJ6d05TcHBrdldLUU1XLWRlTm5GSGlfR285YklHR2V1eDV1dmtuVnljNkcxSkpWUlRvWlJ4MnNjUEkwdEdCWjYzdzJqZDdFVmlXZw?oc=5"
+        },
+        {
+          "title": "Troops Recover Bodies of 5 Boko Haram/ISWAP Terrorists and Rifle in Borno",
+          "original_title": "Troops Recover Bodies Of 5 Boko Haram/ISWAP Terrorists, Riffle In Borno",
+          "original_language": "en",
+          "summary": "Nigerian troops recovered the bodies of five Boko Haram/ISWAP terrorists and a rifle during an operation in Borno State.",
+          "published": "2026-09-07T18:41:13+00:00",
+          "source": "The Trumpet Newspaper Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZExpQ1o1dTR0NzJ2OXlvSG9fR1BQQ2Nnd1lrNWw4SXVfSnctalJFa3JkODY3SnBnUTVSYWJra01sWERMWURCQlM5VkdWQ3VWRndyNG5xbGhqQmJmV1hSVlFtZGpoNFNHSFBmWDR6VDBrcjg4SHUwbENmN05jalZWYVRUdTJaTDZ3MlF6ZFp5dVBMS0RwYTdZXw?oc=5"
+        },
+        {
+          "title": "Boko Haram bomb targets APC candidate convoy in Borno",
+          "original_title": "Explosion as Boko Haram targets Convoy of APC Gov’ship Candidate in Borno",
+          "original_language": "en",
+          "summary": "An explosion occurred targeting the convoy of an APC gubernatorial candidate in Borno, attributed to Boko Haram.",
+          "published": "2026-09-04T07:00:00+00:00",
+          "source": "Daily Trust",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU3FxMnAxY2ZwSnRYUmFOLTZDX3Q0bkNONTRYeTVLRXJpVUxndjZGYmk1TTJOMkRpSlhkUXdxbGxJaGRaZkFjNFRySTdjaEM4VnhkcTQxS0E5QjNPaDFIcEdDUmlWZ2NzZWZHUFNZd1BMOGk2TDltZ2dyZ2Vfc2pnbGNwb2hYYVducW1xeFNRWHJ2U2VjX2NtanhndkdUczBVWGt3VTEzQUw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "473773e7eab7839a",
+      "incident_id": "inc-e209565974f3327a",
+      "url": "https://news.google.com/rss/articles/CBMitgVBVV95cUxObjhUNkFDU04tS1JVLUlqQlR6OTBUNENMOEpLTGI3QXc4R0JhbVJjejJmUUY2d09XY0gyaml4ejRrRURXZ1dDYnZ3LWJCNUZER0JLZzVod3JFbUhobzhPVzRWZWRNODFfZGZfS2Qwbmxac0hpdWVuWUZtNEh6R0R1WGZyRGxGbU5oVDNGUmxaVWR4NzJlaVhYaXdueHltOFg3MktoYzRZUjBrTk5xd2JuSjZKYUxkYjNUYU05NHR3NFZBS3hWaDNrRU14WVJWVGlENVF5dDR1TDJlVWgtTXJLM0RKYmhsUnMzZWFoYVJZdUZkZnpON3h3YXl1LWdmVmtVTWpGRlVyMmpXc0pIY2JyZ0wzOEhmTjR5dVNpTVdXOERleUxWOU1kMm13ZDVNZEpnWjRVWXlmZFV3ZF92LVltSDhMcjN6TTZ6RTdLWGF4d00tOXdwM2ZvSThUbF9tNVVaV2J3Y0U0STczZVlqZzh3anExaVFvYnRRWnRIVHJ2ZlVKVFFNc0s0ZWVYMEFPWXNYVHl5Z2kwdXd4LVp0TnhJNUx1R3llVndMMmZDckxldy0wNmxzOGRaLTd1UTBKM2tUNUVRMzBLR2M3WW9sNGxuRW9OdkI1UkdUa1R4U05pX0NGNG9ybEp5Sl9OZDlaay1jckF0ak5KZWszSEJIZFZjclVfbUpZZ2o3cllndkpxbE1ZaWpkTzFJWnlGZWVYXzZnUk0yZVE1Y2xDWkFSMnpMUDFoMnhmc2M1U2pRd0dPSWVMVWdfNlk2bmZMX0xINEJON0luZ3ljLTdrcEh5bEZ3S3ZBMm52MkJrTm8xYTliYjJqWHptSU5rMHFrMEp2NTktUTVQZnk0ZUxuN2VBMTEwZzFaeWI1LVNtU0JRYTRuUmxNWFBtY2pVNTc3dUo2NHd5OU0tNDFn?oc=5",
+      "title": "EU describes Leipzig airport drone incident as a state-backed terrorist act",
+      "summary": "The European Union has characterized a drone incident at Leipzig Airport as an act of state-sponsored terrorism.",
+      "original_title": "الاتحاد الأوروبي يصف حادثة مسيّرة مطار لايبزيع بـ\"عمل إرهابي تدعمه دولة\"",
+      "original_language": "ar",
+      "source": "مونت كارلو الدولية",
+      "published": "2026-09-02T10:54:11+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "Germany",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Reports formal European Union political/official characterization of a security incident.",
+      "related_articles": []
+    },
+    {
+      "id": "84b2603b2671415c",
+      "incident_id": "inc-c835d8fc78c67400",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVRlQmJaQmtBaDk1S0hWT1UwX0oyejlTeThZZzI4TFFfMUpQeWxVNC04S1VNWE5CR240N01nSlRoN3NRa0tuYWVxMmNUWm9IQmJJcTEtRFlFZnVTODhyTU05WTNhQ3VnSnU2MTV4b3dfdnRhSEtoZ1BndDVESkZ0VktkQ1FjYlg5QnNlYndzTTlIVkVxNDFxaHd5UjFBdnM0UnY0?oc=5",
+      "title": "Two ISWAP Fighters Surrender to Nigerian Army in Borno",
+      "summary": "Two ISWAP terrorists surrendered to the Nigerian Army in Borno State, handing over AK-47 rifles.",
+      "original_title": "Two ISWAP Fighters Surrender To Nigerian Army, Hand Over AK-47 Rifles In Borno",
+      "original_language": "en",
+      "source": "Daily Report Nigeria",
+      "published": "2026-09-02T10:46:52+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Weapons",
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "ARREST",
+      "country": "Nigeria",
+      "region": "Borno State",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Operational surrender/apprehension of members of a designated terrorist organization (ISWAP) with weapons handover.",
+      "related_articles": [
+        {
+          "title": "‘Two ISWAP terrorists’ surrender to troops in Borno",
+          "original_title": "‘Two ISWAP terrorists’ surrender to troops in Borno",
+          "original_language": "en",
+          "summary": "‘Two ISWAP terrorists’ surrender to troops in Borno TheCable",
+          "published": "2026-09-02T10:57:00+00:00",
+          "source": "TheCable",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wcGp1Ymh3NWtuUXhNNlBRSzlMMktBNmw2NWFzdzZBVGM1MjZTZVpiNTBYTGJZck1tQnVwLVE5dU9GVFlfYWpkdGFWU0V0ak5JcElrV21uRURiemJXUF9EN1NaSHAwM0Vrd2lpaGd6M184U1h2YnRwY1FDa0VxMkE?oc=5"
+        },
+        {
+          "title": "25 family members of terrorists surrender to troops in Borno",
+          "original_title": "‘25 family members of terrorists’ surrender to troops in Borno",
+          "original_language": "en",
+          "summary": "Twenty-five family members of suspected terrorists (Boko Haram/ISWAP) have surrendered to military troops in Borno State, alongside the arrest of a logistics supplier.",
+          "published": "2026-09-07T07:32:00+00:00",
+          "source": "TheCable",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeGdsRC1WTTRXSU1NRmVEbWk2dzVxVGRleXNaSTM2a05wWXozSTUtRXhSRmxaMDZqcGEzYlp3ak1zTlk5SDEyRW9TeHRyM0pwYk40N2VORlFwREpxSXYtdXc1RVJDR2dkWWdDLVJ2YVM1NkZyN3FJQUNoanhxdldNdWtudWtIallwelZFaTln?oc=5"
+        },
+        {
+          "title": "25 Boko Haram and ISWAP family members surrender to troops in Borno",
+          "original_title": "25 Boko Haram, ISWAP Family Members Surrender to Troops in Borno",
+          "original_language": "en",
+          "summary": "Twenty-five family members of Boko Haram and ISWAP fighters have surrendered to military troops in Borno State.",
+          "published": "2026-09-07T11:12:28+00:00",
+          "source": "Real Broadcasting Network",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0lsd29DT05ZUTJIdThubl9kTWhKUnRIeldmN2F0V3BRbXI5czl5cEtTNmxIMDhaMXFaZnV4aUZOc29mWkZTOE52ZDNkaEVmMjNHLTMtNHpYTHo4RXlyOGgyYVJjRFR6ZnlDY3B1S0RpREhSTUx5YmVNRmpRTWdjWk9HRW9FQ2ZnRUJSTmNOU1NZNzgyUmxManQxYw?oc=5"
+        },
+        {
+          "title": "Troops arrest two suspected Boko Haram and ISWAP logistics suppliers in Borno",
+          "original_title": "Troops arrest two suspected Boko Haram, ISWAP logistics suppliers, recover motorcycle parts in Borno",
+          "original_language": "en",
+          "summary": "Nigerian military troops arrested two suspected Boko Haram and ISWAP logistics suppliers and recovered motorcycle parts in Borno State.",
+          "published": "2026-09-08T21:16:13+00:00",
+          "source": "zagazola.org",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWS1yS3ViUXdLWDZrWXNKczRFaVVKd0VYY1Bob2lObTVEODFESGVCY0Jpb2Z0ODc2Rmd4X3MzUG9zNUtMTFltMUZzV0tOUnZFY2dzSWRWTEZpX2VCRExJSmVkb19jUEl3alFOYk9rLUxOVm53RW4zeVZNS0p6aEhFdXd2VUU3TS1zUzFYZUNOaVVycHdhR01pZDVnZ1dVQ0c4bjFIOFVXTXpmaFpQM2FWdFdobngzTDRUaFlqc2JhMnBqUlZtdzNXTlNyVGZGaUZHWFhyMjMtTE5PTHM?oc=5"
+        },
+        {
+          "title": "25 ISWAP family members surrender in Borno, Nigeria",
+          "original_title": "25 ISWAP family members surrender to troops in Borno",
+          "original_language": "en",
+          "summary": "Twenty-five individuals linked to ISWAP surrendered to government troops in Borno state.",
+          "published": "2026-09-06T07:00:00+00:00",
+          "source": "zagazola.org",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR1lfR0t6VmttbVJWekEyR3VJVjFGdTNRMDBkbUdQTDMxakJWRVY1M3VnancxX3RqVWhIcHFXT3VoZW82UVdPdXFlVjZoUjNfZXZrb1hVNW54ZDVLOGNYR0lCQTlXMWpqVDJSSFR2NkRlMF85QjFUTGVoWnRpMk12YUh4NndDeFhhLVlYUFA5WmVXZmc4cDVQT2gtYTg4QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e864434637b6a06e",
+      "incident_id": "inc-4808e07181a7ccf2",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRHhVeDh1M3FIbWQ5WjVsbENlOXkxdENQR3l3ZV92a3M3ZWlkREppaVQtVUE0QmtZTmdrNS1lcXJ5RVpRZ1dxXzEweFFJNmx6QUxsNlhIdWpyYmRKMnY1ZWQ5SlNQdVA1MUZpVjF1NVVOdzgwTnk4ZlBlT01IYllpd0FKOTg?oc=5",
+      "title": "Two targeted eliminations reported in Gaza City",
+      "summary": "Reports indicate two targeted strikes resulting in eliminations within Gaza City.",
+      "original_title": "Deux éliminations ciblées à Gaza-ville",
+      "original_language": "fr",
+      "source": "IsraJ",
+      "published": "2026-09-02T10:43:13+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports concrete targeted strike operations resulting in militant eliminations.",
+      "related_articles": []
+    },
+    {
+      "id": "68bad58df4194c21",
+      "incident_id": "inc-4ac73009c8ee6a2c",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wS2xWUzhuNUxUQ2V4MHJYVlBUNC04dS02V1Z1U2NrTlhPdllpSXl3R3VCSi1vd0RCUlNZa04zSmRERjJqV1JET0ZJc2hZOEdzbVU2bnpQZmRFbHZLUW84cWp3?oc=5",
+      "title": "Cobra Special Forces Arrest Suspect After Firearm Threat in Spielberg",
+      "summary": "Austrian Cobra special forces arrested a suspect in Spielberg following a firearm threat directed at police.",
+      "original_title": "Cobra-Festnahme nach Drohung mit Schusswaffe in Spielberg",
+      "original_language": "de",
+      "source": "regionaljournal.at",
+      "published": "2026-09-02T10:40:34+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Austria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete security operation and arrest of an armed suspect by special forces.",
+      "related_articles": [
+        {
+          "title": "Spielberg, Bez. Murtal: Revolver auf Polizisten gerichtet - Cobra-Festnahme nach Drohung mit ...",
+          "original_title": "Spielberg, Bez. Murtal: Revolver auf Polizisten gerichtet - Cobra-Festnahme nach Drohung mit ...",
+          "original_language": "de",
+          "summary": "Spielberg, Bez. Murtal: Revolver auf Polizisten gerichtet - Cobra-Festnahme nach Drohung mit ... Regionews.at",
+          "published": "2026-09-02T16:16:00+00:00",
+          "source": "Regionews.at",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUndVaTR5cDVNeFY2MUJheXp2RFR1X0laTDZUdlJvU3gxLVF4TjZtWFhJTHcxN1M3b1pBZjhJRXdObEpUbzZwcEhjOFh0aW91OWJidFRaM0hEeGhyc0NfbHIwMzVuVFQwMHNBbXlLQ0xuYWx5bnZmeDJ1YmZWZ2hNa2xWeFU2WXBOOXRiT1k5V0pyYkFnUDdzdGVfZXg1YkRhSnJzbkFuQWVhYUJtc1l5S1NDdHl5VHFwMjUzZ0V30gHCAUFVX3lxTE9FVWlfNi1SX3Nfb0pyR0VVZXFnZFRvWDVhOUljSEM4Z2pFbjlwUUc1dWJLaXVVZjFvRGFWSG50UnowRVhOcHFsWjVORUQ0T2w4NE50LV9BRmJpNElyRUh4NzBkN1FhNGpkSUVVeHRkU1FVVy1wYkFjNUp4YnYxa1FkWlJFM2stNDAxbWhBaGtWWUNmT2pQdG5pY0t2a2FMbHBRRXJKOUpKa1loRmpraGZ6SEozT1NQYnAxVjlwZ1M2UDV3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "438d55815736f265",
+      "incident_id": "inc-99faebbbb5a8e582",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdlFXZXpweThxVnhIeEl6QWtETVlaTUpaZC1Kb0lLSWJFa1gtMlVDdUd6MmtKQzNFR0VVM2FwOHA2Q0FjNkkzNDFJQ2hldE8yYTdiSlZRdmtjekg4RHU4bjhuQmRjZkJVNU13WlF1WUFFQzhwNTlyc0pGVnRiTE16WHhSall1MkYyLXZmMVkzOHFfSXZ6eFRNQTJwSnF0RmN6UnpXaE0tSl9LdWNqY0NpdnFMTl82SE95ZHYzd1gxeGE?oc=5",
+      "title": "Bandiagara Region: Youth make alarm cry over resurgence of terrorist attacks",
+      "summary": "Youth in the Bandiagara region of Mali have issued an urgent plea regarding a sharp increase in militant and terrorist attacks affecting the area.",
+      "original_title": "Région de Bandiagara : un cri d’alarme de la jeunesse face à la recrudescence des attaques terroristes",
+      "original_language": "fr",
+      "source": "malijet.com",
+      "published": "2026-09-02T10:38:04+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Mali",
+      "region": "Bandiagara Region",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Reports on an ongoing security crisis involving insurgent/terrorist attacks in Mali, meeting the non-state armed actor threshold.",
+      "related_articles": []
+    },
+    {
+      "id": "2388c63bc9076269",
+      "incident_id": "inc-998f3e4fb242cd0d",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5udDVwNVFubDNMckNVbGFyV2dBRGFPU0o4WXA3UGd2YVFlQ2RoZHFnSGQtTXY0LW5LTDFid29tMzFucnFsVlJr?oc=5",
+      "title": "Kurgan FSB Detains Man Justifying Terrorist Acts",
+      "summary": "The FSB in Kurgan detained a local man for publicly justifying terrorist attacks involving drones and missiles.",
+      "original_title": "Курганская ФСБ задержала мужчину, который оправдывал теракты Украины с помощью БПЛА и ракет",
+      "original_language": "ru",
+      "source": "URA.RU",
+      "published": "2026-09-02T10:35:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete security arrest by the FSB for justifying terrorism.",
+      "related_articles": []
+    },
+    {
+      "id": "e54eb467d948d6c2",
+      "incident_id": "inc-b1ac47008d9e6691",
+      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQZHBxUVQ4bWRyZFR0MHVHN2thanh3aF9Ldng2Q0M3T215NkRteUJaV0lwQ1gtek9adkhPejE0bjRSakdUcEMzVDRnYTUzNTdrRDZ1Yko3eGRSUmFVZ0drc1pCUGZJeUJCbXhmM2hPa2JnOU9JeU5fMERaajgzZ052UUY1NVBhRnJJdkpDQ1N5TTNvcy1TUFBFZXdXMTdmYjFSdnhjdG14SlB5YUVqOHVockk5VTNqclFLYXFuZDhqTDBuZVhIUm5nNmQyTFZtc1Zpa1U5a0Rhd0ZSbXhxSS1XUHRKYl9mZHJDU01MYzJiSWpaVTVkaU9tUDFtS1pRd0VxTkFMd0plT2E2M2FVeEJfSmhHeHltdHFic29wdTlRVU0zVFpmTmxob0FrcldHLUxVQlNqNFE4LTBZeXRjWEE0RjdOZjNBUkhSY2g5V2NwczN5Q2hRczJHSlJtNVQ5anNJNWp1dHlERGJhRjJEdFdmMnIzOXNhR0NRMk9mczRPUDBvSU9FUlUzRjhxLV8xazl1R0p2cU1fWm5POXJQMzR6MklMenhNUEZIY2ZycUhwaklUOWRvMmtITGRScw?oc=5",
+      "title": "UAE Dismantles Terrorist Cell Planning to Destabilize State Security",
+      "summary": "Security authorities in the United Arab Emirates dismantled a terrorist cell that was plotting to undermine state security.",
+      "original_title": "الإمارات.. تفكيك تنظيم إرهابي خطط لزعزعة أمن الدولة",
+      "original_language": "ar",
+      "source": "آخر خبر",
+      "published": "2026-09-02T09:49:10+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "United Arab Emirates",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete counter-terrorism operation dismantling a terrorist cell.",
+      "related_articles": []
+    },
+    {
+      "id": "313827be5d5bd0f8",
+      "incident_id": "inc-071bfa761efe1ca5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rUE1GOS1Cb2duNDVsMmlRVFhPenRfSXM1aHVMY01kVDdDUGt3N2ZOUkZ3Rm1EUlBfV3pGa2pKQ25CdlV0Q3dpZ2pwT0JVYU1Ib3otSGg3YmFjaE9I?oc=5",
+      "title": "Niger: At Least 17 Terrorists Neutralized During Military Operations",
+      "summary": "Military forces in Niger neutralized at least 17 terrorists during ongoing security operations.",
+      "original_title": "Niger : au moins 17 terroristes neutralisés lors d’opérations militaires",
+      "original_language": "fr",
+      "source": "medi1news.com",
+      "published": "2026-09-02T09:42:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Niger",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete military counter-terrorism operation neutralizing militants.",
+      "related_articles": [
+        {
+          "title": "Niger security operations result in 17 terrorists killed and 14 IEDs dismantled",
+          "original_title": "النيجر.. مقتل 17 إرهابيا وتفكيك 14 عبوة ناسفة خلال النصف الثاني من غشت",
+          "original_language": "ar",
+          "summary": "Security operations in Niger resulted in the killing of 17 terrorists and the dismantling of 14 improvised explosive devices during the second half of August.",
+          "published": "2026-09-02T15:09:50+00:00",
+          "source": "24saa.com",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPbkNEaVlhRkFsYmxSSmIxVl9WTTZJVEhfNzlNbi1NWEx2WlVTU2I1MGxjZ2NVRnV2cFVxaGJ6bXAyS1VfdTFycU9IRDVfcDBuNlpXNlZLX2MzUnktbkxueGxxY01GR0VYSEFTUWJlVzJCM29KNGt1MWt4SHMtay1DU2pDd3c0NmpTSWJzZWVnbHdRMlBhY0lXR3ZHcGpzaVgwM1ZKTVF5QXEwSE95WmtNWnR4UE4tU05GbGNpMnA2TU1EbjVOckdWNTVfeVBRUjJmT3JpcHdRTW81anlZZDk0emkzYkUzWUdfZmVaMmR1OUdhajB5MGlpQXdhYWxHWTI1eHJWanpWNncxOXhzQlotY2JlSFNlcWozckhKZjNvZnFDd1VsTUJSN1drak41eHVKekJ5dWNtd0czZXJr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "361bd91fb201d029",
+      "incident_id": "inc-7270a9c6effe36f6",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15V0JtVmF6Z3dPbE5ndmdTczlnVzZCMHpLSGpsXzU4dkZZeFJVeE1lcnRyZGVNZEtrb1haRHB0c0dSS0EzRkVwbms4Z3BxTVBFdUU3TFlMb3B3UlZESm1NZzdSNkYxM1dlM2c?oc=5",
+      "title": "FBI Infiltrates Hamas Financial Network and Seizes Funds",
+      "summary": "The FBI infiltrated a Hamas financial network, exposing thousands of donors and seizing hundreds of thousands of dollars.",
+      "original_title": "ה-FBI חדר לרשת של חמאס: אלפי תורמים נחשפו ומאות אלפי דולר הוחרמו",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-09-02T09:41:02+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Terrorist Financing"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "FINANCING",
+      "country": "United States",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete counter-terrorism financing operation against Hamas by the FBI.",
+      "related_articles": []
+    },
+    {
+      "id": "0ef3e1bf50c2fa96",
+      "incident_id": "inc-0bc6d783a7995bba",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWHNaOVliUE9sN3g2RlBETy1xV0ROLUxoVUhCZWFaNS1VLUtFVmVzZ29kaGtaRnVhT0tQNG04bjhxN0hfR0tkalhBS2g1dGszYmdyR0gzNGpjaDNXTml0YkV5R1RoUmpkREJUN2NsQ3lFT1ZiZndRWHEwV0VmMkVVYktiNXpQN1RjbURzNlc2eXVzbEp5RW5oWWdFWlJhUjlwbjI5eU50TU1oS2trVWt1WFZYbzBHVk5ZTEw0aUhZeEpIN09IcDhUOXZzM01HYVHSAdQBQVVfeXFMTjE0U3R1c1lKRWVVcEs1X2J5Ny1pa3NTd21jU3JaZm1BLTFkZktJODVyOFpKb3dTdzl4R0FSY3VBNG1ESzFleHFocUw1cloyQjJmR2VESDdHT3ZVVW9LWXA0ZXlEbkVXVTF6TVQ3SUd2d2s2SXBlejFaYTJnTE5Ub1p6N2MwcXhoTGxfMlgyOFNFTDBDVjRNSjJSb0Q4ajRoRVRyQzh5eEZmeS1JSWpONDlVY2VWZzZETjd1Rk9SeW1rbkJKaThJMEE3UGVfNnF5RDdhbWI?oc=5",
+      "title": "Shootout in Kyiv: SBU states attack occurred while thwarting a terrorist plot; Budanov responds",
+      "summary": "The Security Service of Ukraine (SBU) stated that a shootout in Kyiv occurred during an operation to thwart a terrorist attack, prompting comments from intelligence chief Kyrylo Budanov.",
+      "original_title": "Стрельба в Киеве: СБУ заявила о нападении во время срыва теракта Буданов среагировал",
+      "original_language": "ru",
+      "source": "news.liga.net",
+      "published": "2026-09-02T09:22:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Ukraine",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Russian-language follow-up reporting on the SBU counter-terrorism shootout in Kyiv.",
+      "related_articles": []
+    },
+    {
+      "id": "894c71a0987d8bef",
+      "incident_id": "inc-8632c54b5b2b9de0",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPTzVCcndJSGhWLVg4WGxjdjcwRTZMOXVJUVdtLVI3UkdvWVJJWjVQRWZIRGV1VjV1OC1pZTloMnN3cnBldXg3bFJYUWp2NFNBcVVVZ2ZJVnBDekJMWGVLTlB0bUNDZy1walplM05sWWRCMWdZN0lXdGZIYzE5RlVVMzZsUlFaTWc2eU00Ul9fOFpIZFhMZF9fVjQ4UFJQY2pQUjFHXzdrZXNQdkFKaFY5Z2FDNU5sVnU5OFNCbGc3cDFmRjdNWjF1M1E3NlNuVlgzLUppdE0xZTF6aWVPaXdQei1ob1ktR01Fa09SU1NZMHJ1dXpSbDBNdGZqQlNQakhXNGNrYTd1UElHZEd6U3BkbHFUQXpKUlM1c0ZZc2JJbjZuTV84VlpHMEc3cDJLTG0ya1hFYkVGS2VHVzVzNXBHZzFMOHo3V2YyZFBn?oc=5",
+      "title": "Galilee resident saved money and trained to fight, planned to join ISIS",
+      "summary": "A resident of the Galilee in Israel was uncovered planning to join ISIS, having saved funds and undergone physical training.",
+      "original_title": "חסך כסף והתאמן להילחם: תושב הגליל תכנן להצטרף לדעאש",
+      "original_language": "he",
+      "source": "סרוגים",
+      "published": "2026-09-02T09:00:23+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ARREST",
+      "country": "Israel",
+      "region": "Galilee",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete investigation and exposure of an individual plotting to join the terrorist organization ISIS.",
+      "related_articles": [
+        {
+          "title": "Galilee resident saved money and trained to fight, planned to join ISIS",
+          "original_title": "חסך כסף והתאמן להילחם: תושב הגליל תכנן להצטרף לדעאש",
+          "original_language": "he",
+          "summary": "Shin Bet and police arrested a resident of the Galilee who saved money, trained physically, and planned to join ISIS.",
+          "published": "2026-09-02T09:00:23+00:00",
+          "source": "srugim.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPR1NCblJPNVJ4MmlnUU51WmQ5YUlXZTlXUHZQLWJGQllyYkdZaWd3YmEtRDFBZWFCSlZrYlQ5RFZVcDVXYTRlS25lVldGU20xYXh4dEZ2Y29HdzIwdXlSVVRHTHVvaVJFa1ZUaXkxXzhiYVZ0dkJHWVdGbEl0eFphVDAxcURQNkh0bWIxMTJiakRBbUs2ajMzbHFyampGOW1YQlJhZjFoQnVJajVCbE5yYjRkYWRoa0c4a1lzV2poY2cwZlU4WWw1RUk3TURaX2N4VGd5X3FGT1duUzB1ODB5SERzb0tFRHhOejBsazJpdXhtZ0VmZ0tiNW5VSkwzTHZ4dmhkZWxVNWx1d2ZtaFZLbktmLVBLMVpuVWFyOXNBMW5xTkFVaXlZcFktdlU0LVdpSnhsaC1yWDBVOEo4dGNGMmxGbENlMHZVV1E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c031e846f8d41b89",
+      "incident_id": "inc-50678557ac2ad91c",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95dHJ2RnE0eW9wbFdMZ2FzYzg4MkNvYXFaeF91SVpjVVpoaDRjbmtZaVdCUVdaMGg2T0dXLWNINXhZejV2Ym1CNVNOQQ?oc=5",
+      "title": "Car bombed in Sevastopol at the site of a previous terrorist attack",
+      "summary": "A car bombing occurred in Sevastopol at the exact location of a previous terrorist attack.",
+      "original_title": "В Севастополе взорван автомобиль на месте прошлого теракта",
+      "original_language": "ru",
+      "source": "newkuban.ru",
+      "published": "2026-09-02T08:58:45+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Ukraine",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete bomb attack incident reported in Sevastopol.",
+      "related_articles": []
+    },
+    {
+      "id": "26aedb7d5716d2dd",
+      "incident_id": "inc-8572eed3518b4b6e",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rR1B0elZaNmgzbnRGRWFoazV2MGRkaGJ3Y1BfUnZCa2ZxYW4zUzV3NWt0bUdNVFJLWi1VQUE1RUZVQndZMUgyVlFnX2RSNERUQndpTXpFRWpPVkFrSUVEc0ZLbVluMHhJdEN6dGFPS1FrbzdUNWpWSVZTaw?oc=5",
+      "title": "Tagesschau in 100 seconds covering heavy clashes in Mali between JNIM and ISGS",
+      "summary": "News broadcast reporting on heavy clashes resulting in numerous casualties between JNIM and ISGS militants in Mali.",
+      "original_title": "tagesschau in 100 Sekunden",
+      "original_language": "de",
+      "source": "tagesschau.de",
+      "published": "2026-09-02T08:50:51+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "JNIM",
+      "primary_event_type": "ATTACK",
+      "country": "Mali",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete violent clashes between designated terrorist organizations (JNIM and ISGS) resulting in mass casualties.",
+      "related_articles": [
+        {
+          "title": "مالي: مقتل نحو 100 مقاتل في اشتباكات عنيفة بين “نصرة الإسلام” و”داعش الساحل”",
+          "original_title": "مالي: مقتل نحو 100 مقاتل في اشتباكات عنيفة بين “نصرة الإسلام” و”داعش الساحل”",
+          "original_language": "ar",
+          "summary": "مالي: مقتل نحو 100 مقاتل في اشتباكات عنيفة بين “نصرة الإسلام” و”داعش الساحل” المنشر الإخباري",
+          "published": "2026-09-02T09:16:51+00:00",
+          "source": "المنشر الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPMVpPXzFVbFRsWG5kdEJpbWczU3Q0RS1rN0NHNERqS0dsYVB1bUlDc2poUWVUamFyZFM3WGlIRmcwbThWeHpncWdPOG5Ra3o5c3Y5dFJoMWdNZW5ESW02Y0FzZmwyS2dYX3FYZUVPUGRia29xbE52SlA0c0s2Y3hua2VxNWViRlN0ZnpfTE1GM0h6bVZnZUhCWHp0b2hTQ2lKQWZWYktBakhPM2lHZXFMVW5wUVByMEVfc015U1lPZUZRYy1NcThBX0xfNE4xLVVaRXVJd21qVmtuQVlrYWZPVUhKN2VfMklxS21vYW1wMngyTWl6b1pwMVRqdzFlS1BEeFZOQ0s2ek05UEgzQmZoeWNSY292YVgyTVYtZXNCbW5wcDVQMXRfS2hKdDh1eTBEU2x4UmF1YXYtV0V3RmstQUJHc2VYNmEzcmx4M2RFTQ?oc=5"
+        },
+        {
+          "title": "- tagesschau.de",
+          "original_title": "- tagesschau.de",
+          "original_language": "de",
+          "summary": "tagesschau.de",
+          "published": "2026-09-02T11:13:35+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbFJXN2prR3JXdzFhMG5KdTJNY0RBNGh5aXJSZEx1enpob0xRLWY5d3RZclczVUpTU2RNX1dpT3pVaFhBRjkya3RNYlpFQTNwQXRwUGEtd01tOVdnbERQZGk3WHVDZDYzRmRscnpGOG1QQkhJaXFBVDBKVlJ4YVlrLWNCbWRiblNoc3JOdDNueTFSajB1MDZ2QTEyeFBzOGpvSTRPZjZEQjBpUkx2dlhWblEtWXE?oc=5"
+        },
+        {
+          "title": "- tagesschau.de",
+          "original_title": "- tagesschau.de",
+          "original_language": "de",
+          "summary": "tagesschau.de",
+          "published": "2026-09-02T11:13:35+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0NDNjJIZkV0STNJWll6LV9mQVk2ZTFtWVZIaUZ0UXdWaEM2MFlPTXdnbW5IR1FuQ3dXSmNpMmJvQy1fazJIT3RUaTJtdl9fTDlUczEwd2o5NlZGZU93RmV1a1FuNVFwNEV5U1lrVTdEclFMNXdjMk9ORG1PRkJCR0RpTHltUnk5azkxcDJGbXpjZ1IxZ2RlaFVwUmRqR3NLbzZYajBHUy02aXRmYkFfY3JaZEE?oc=5"
+        },
+        {
+          "title": "- tagesschau.de",
+          "original_title": "- tagesschau.de",
+          "original_language": "de",
+          "summary": "tagesschau.de",
+          "published": "2026-09-02T12:42:58+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRGxrWWx4SVUtalRMZUNWTlctcUQzUnFrQW94V0FQbDh0WVpwV2lfTjJoNnFBV1V3NEcwRFlpN0lhMWZJZ0NpbmFISVhuUGNEdTFsT0VsdlJxNjhEQWlkak1IZ2tRRk5UM2NlelNJWTJMSlI1NEtNNWNWejFiSU1Ub0EwQjlHYVFBaVJJTUZrdWdFazVpMmRkX0pQMm1ocElCV2hoNzIxc0NmSlppdU11aEltM09qRXI3MzE3QlpPOUYtTnktMjNydnJOZXJYWGNJdVpDbw?oc=5"
+        },
+        {
+          "title": "'Usa hanno colpito 100 obiettivi, anche due petroliere iraniane'",
+          "original_title": "'Usa hanno colpito 100 obiettivi, anche due petroliere iraniane'",
+          "original_language": "it",
+          "summary": "'Usa hanno colpito 100 obiettivi, anche due petroliere iraniane' ANSA",
+          "published": "2026-09-02T12:45:00+00:00",
+          "source": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeVJXRmNHNWJpYjNyQmEtaE5lOE85Wm0wMVFnc0JFYW5jc20yMFI3TWVSQlMtTTB6ZHBVWVVCZ1lDZEZmak94YWFUSUpFWi00VjZwRmw3V0lwcmhnc1l1c0pGMUt4aWNvcUdZZHlvUlVlaVRkR3NGd0hRY0dpTmJtdlQzMnZvclYtdTBqR3R4UmM5ak0zRFZjZHlsZXlxVXFpS2JWMkU0ZU9iZTJrcmVya0pZV1l3ZG84QVdJUE8tZm52V19MOVJHTS04clpHZjNDRFVGTmRCRWNGQmpZVlo3YkRiSHROUGJNUVltVUFQdVE0OEV6M2FEZHIySXF6ekHSAYQCQVVfeXFMTzVtSEhKTnlXcDJYajBaZVBYQW4yaFNtcnB1UzF5VGxQSWZrTXFNTGw3cENGYklyRUxWRG9PNUtlMWVzNm1Bd3hyLUdJVGlSM2pKRXczaUljU2hlQTJpbUZ5Q3laanFqVThWVkxIUjhrS29uVzZQcjlpbDNTSU9tdlNRMGs1dzZwLUZuSUpfT3Bxdml2LUx0ekY3a1NvcWJ2U3hZUTg1cGFTLTh3MTM3ZndTcnZ4aF9na29SRXMxOTlRVTNJNGEwSGItdV81UTdyZHBNVU1QbUxWa2ZuSUVMZlBzY0sxcTBicUV3YVJOWlJNVEdkWnJtSUhXeG1RTTNTSG9pZDg?oc=5"
+        },
+        {
+          "title": "AES : Le Burkina Faso, le Mali et le Niger s'attellent à la création d'un ordre du mérite 100 % africain",
+          "original_title": "AES : Le Burkina Faso, le Mali et le Niger s'attellent à la création d'un ordre du mérite 100 % africain",
+          "original_language": "fr",
+          "summary": "AES : Le Burkina Faso, le Mali et le Niger s'attellent à la création d'un ordre du mérite 100 % africain malijet.com",
+          "published": "2026-09-02T13:32:16+00:00",
+          "source": "malijet.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUzJ6NEZaMG92a1J5RHoxNS1VcURRc1VWSVpfM01qWG9KVVl4TmMtamdxamZnMWF3cUo2b1htMTZEVjQ2NXFMeDBua25ZOWtSS2tvUEh2OXJRZDBudGgwaXpodEQ1aWxoUlh0azR4ZmJsejFQbWtJOFRNdzBnbDRWNWZOUGlicGZ4UmNuT3kxT3R3WlJYaHZNX0NRaHJPRktnOHFneVBkTzE?oc=5"
+        },
+        {
+          "title": "tagesschau in Einfacher Sprache",
+          "original_title": "tagesschau in Einfacher Sprache",
+          "original_language": "de",
+          "summary": "tagesschau in Einfacher Sprache tagesschau.de",
+          "published": "2026-09-02T16:14:01+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KTGdCTGJ6MzdJeHA3Sko5WHNaTndpMjM1NDQ3SzByaC0zSVZKYkpJNDJIMFM1OEpKUmF3LWtZaW5NV2tLVHpzcWhPNFFnQmExOC1zTVMwUDVxUU1jWThNZDhpVzhmUk85MUhTc1J0NHhJczZYU3hYTWxhYw?oc=5"
+        },
+        {
+          "title": "صادر 100 ألف دونم.. الاحتلال يشن حربا ممنهجة لتهويد الضفة",
+          "original_title": "صادر 100 ألف دونم.. الاحتلال يشن حربا ممنهجة لتهويد الضفة",
+          "original_language": "ar",
+          "summary": "صادر 100 ألف دونم.. الاحتلال يشن حربا ممنهجة لتهويد الضفة الجزيرة نت",
+          "published": "2026-09-02T20:59:33+00:00",
+          "source": "الجزيرة نت",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPell5Mm1CQ0x2aExnWFVZTmNVZmtLUnEwOW56NVZSUElTTXljUlRaaVlhb2NGNm9ON3QwWF9fOEhFenAyMnhfSk5RMFhUdVcwLUdQTldyWGxTaTZ5MW81eGFkZHFJaDFCc2pXcGE5ak0tckZLUE9SclhPTF9NM3o4RzV5RmFKZUd3VlRKSWQtNm1oNTRqMGRRTnNtZUFnRUlJZzdOaU9vcVJPcndrSmN2OGxIcnNKNXB2QktEdVNBbWZNd3RITlQ5bkwwcl9saXI2OTRWa2RZeVUyeGdyYmlMQTEtMmhHSEwxVWFuZ3dRTTR0QTVNTDhESkdQRFJPcC16aDVMYWM0QlIzR3ZLaHVZd2JBSDRUMFFKZ0RYWXdtbUNlTWtMVU5IQjFhNlhHT2ZqOThZ0gG4AkFVX3lxTE1jTFBJc1Y0Qm9DMnM0eXIwRU9IQUhHeDZKWkdFMzVsamNQVlVfM1lzY1lfZkxaZ3dfOHBxVU5FZ1VKRFkteW51NThlSjcwbFBYTWtXQ2Z2b0xhcnVjOG1Ndl96LURRTXNFUlNWZHE3d1FIZUhOa2dSRnozYmR4VU5Pc3pZS0lkelBqdkZjR1FuRkVZbHU4N1YyZ2NNT3RKWm9vcDNRYUMtWkkyYklQOVM1RXRfbE9tRTVFSjZQU0VHaDBBMWMwLWlpLUFrMnVQbDlOeWZBU0J1M0RDdHhJWlhrdGl3dWlhRUxUdjFWTnRtZUYwNmEzc0g3a2l3Nl95b05CVkltbW45d1BtWDJtdy1kSjdBQnl1VnJNSVNGMDZsZFprR3lFOWp0UVBUREJkQkFRNEY5WGdabQ?oc=5"
+        },
+        {
+          "title": "- tagesschau.de",
+          "original_title": "- tagesschau.de",
+          "original_language": "de",
+          "summary": "tagesschau.de",
+          "published": "2026-09-03T15:40:01+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU2lQdjJwS1MtcFY5WUFlZzI2TUVhbndiQU8xdXlSakVmQzJSdnNSRDhfZUM4WHB5VTRMYms1b1Nib1RzWkphYXdrVTM2WER0LTh4S3RwVHR2cjBYYnRPZEFzSUdndGJCMTdoUlg0ZTFQMlN1UjZDOHhKTF84QXdQSnNZb0N5emNfcW9MNkRSeU51bjk3NUM0eC1vWXh4LWdHTHd6aGc1WjZGU1dCYkIyUDlB?oc=5"
+        },
+        {
+          "title": "Volkswagen To Cut 100,000 Jobs By 2030",
+          "original_title": "Volkswagen To Cut 100,000 Jobs By 2030",
+          "original_language": "en",
+          "summary": "Volkswagen To Cut 100,000 Jobs By 2030 Channels Television",
+          "published": "2026-09-04T12:19:23+00:00",
+          "source": "Channels Television",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUkwbUhKVkEyUEVZZHRnRnBsRTdoTERqMVJWdnAxWTN3OVppbDQ3SlFFN0dLRVVzWExpZ2w1TjloeVo5OTdHTFJiZllSOEJ2cVUtVGJKMmhYMm5oUG1mX1NFQVRUXzZ6R2NlMkt3bXpjdUVkSlhCSzAtTEw2cUhXT1BB?oc=5"
+        },
+        {
+          "title": "- tagesschau.de",
+          "original_title": "- tagesschau.de",
+          "original_language": "de",
+          "summary": "tagesschau.de",
+          "published": "2026-09-04T15:58:44+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGZWWlVHT0VaTlF4RnR2ZUV2eWthb3MwZFpvVW5KUS1YTm16VUlMS1BRR1pGeC1nSVRoTmRseEwyeXN4aTJacDRoM2FuNjg3WldFcEJ5TXpwaWR2YS1OLUdvNnp3TFNRZ25VOENOTDdGWThBdDk3Mkp0WGFldjNkWWVJcWJDVjVjY0hJSUNjR3RMUTVTZ3pXWmJxaHFORjE2R3pWaFhfWk44eHpTSjdMTDlIX21hUzB4?oc=5"
+        },
+        {
+          "title": "US moves to help Mali, Niger and Burkina Faso fight insurgency",
+          "original_title": "US finally moves to help Mali, Niger and Burkina Faso fight their common enemy that Russia has struggled to defeat for five years",
+          "original_language": "en",
+          "summary": "The United States takes steps to assist Mali, Niger, and Burkina Faso in combating their shared security threat from militant groups.",
+          "published": "2026-09-02T19:00:02+00:00",
+          "source": "Business Insider Africa",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaTBMTGs1QXlqNnVuRm9BX3VXVGNFdVJiYzVpVHp1WXpIVTR6TmYwNDA3NGFNRWFBMDhIZnJsdHN1QTl0MzgxSzdqN0NqaFE3MkJxVm9jbjN6c1RDczg0a28tM3NMUE9oYzF3b0VtTWNrQnUzZW9yZlZpWXBWZUdtOXFXbWJfSmVLWmhqLThwWVZNQjF6LUN0MXdyeEJmSTJJaDBEdEJ2RUVVZHEyX1U4dFdTeUhSMlBTdmZVNU9abmRIMmUzTWlVUG5FUTNCRmtzRlVzOGhOUnk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b97fea761473671c",
+      "incident_id": "inc-197603238d4e1d92",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BYk5sbU5JS3NtcW1kbzZoY01QaGZ4bXJPSUs3emo1RWxtRFN3eTBoa3NLOWY4Z1U2Q09NSnhCX0lkbVhqTkRNZkw0UmQ1dDg?oc=5",
+      "title": "Houthi cell busted in Abyan before executing terrorist plot",
+      "summary": "Security forces in Abyan successfully apprehended a Houthi terrorist cell prior to the execution of a planned sabotage operation.",
+      "original_title": "ضبط خلية حوثية في أبين قبل تنفيذ مخطط إرهابي",
+      "original_language": "ar",
+      "source": "الساحل الغربي",
+      "published": "2026-09-02T08:33:30+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Yemen",
+      "region": "Abyan Governorate",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Successful counter-terrorism operation dismantling a militant cell plotting sabotage attacks.",
+      "related_articles": [
+        {
+          "title": "Security forces dismantle Houthi terrorist cell in Abyan planning sabotage",
+          "original_title": "ضبط خلية إرهابية تابعة للحوثيين في أبين كانت تخطط لأعمال تخريبية",
+          "original_language": "ar",
+          "summary": "Authorities in Abyan, Yemen, have seized a Houthi terrorist cell that was planning sabotage operations.",
+          "published": "2026-09-02T08:33:30+00:00",
+          "source": "صحافتك",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IWWUtT3d0WnZkUVhXSnJFWEtpaGFzYXJyMHdmT3JtNDUtRDg2TUNxQTI1a3cxdUdCQ0p6Q2ljSW1sX3c0d0pxNEFTUkZCNWs?oc=5"
+        },
+        {
+          "title": "Iran smuggles booby-trapped boat technologies to Houthis; terrorist cell dismantled in Abyan",
+          "original_title": "إيران تهرب للحوثيين تقنيات زوارق مفخخة.. وضبط خلية إرهابية في أبين",
+          "original_language": "ar",
+          "summary": "Security forces seized booby-trapped boat technologies smuggled by Iran to the Houthis and dismantled a terrorist cell in Abyan.",
+          "published": "2026-09-02T11:39:00+00:00",
+          "source": "عكاظ",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wMGlkTGQxRjVOVWpUZS1lcVNLeDFUdWtJdGNNZEZLanBnZjNEY3ctajBGOE5tUER4Q2xDc2JRWW1wQ2pHakZtTEtudm5lTHNHQUhaMThn0gFUQVVfeXFMTTFhMVE5TzNwZE44MkVWbDdhVFJBbkFBRzNBSHk3S0FOQTg5Mmt3NUJVYnZGNjFVT3pJbldHeUJhUlBZbEQzb0xCUHNlenNtbW5Xck1M?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7ec5046ab108ba16",
+      "incident_id": "inc-e137c23ea9591081",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTE1lRjZ6ZlNIZEU3aHFzS01HdDdldEdBV2ExbGNJWnBTMXJPbzhza3d1YTJ1c3RSMUg0MEF4SEZmOE5neGc4S1c4dF9oSTgzQzRDeUZPWGhOQlZnR2lwWHh1TjhhcUxzUWxKQkktMkIxNmxHUmN3R3M2ZExZcHlqYTBESWhhc2FVX1VlbmVsd0RDQ01XR1BWQ295MFpwQUpmbjNneC0xRzFVbkFVRnZlcTRjVGdhTFNqWDVSeFRCNGtSMlRWM2hjdFA4amNpNjBuUUFhZ29oUG9HTFdCOVh1NkhKVm5OcmgtSEI1NDFmbUU0WHgyaDFuVjh5Z1pMdEhXSENB?oc=5",
+      "title": "France tightens security for visit of Leo XIV amid jihadist threat",
+      "summary": "France is significantly increasing security measures during a high-profile papal visit due to concerns over potential jihadist terrorist threats.",
+      "original_title": "Francia blinda la visita de León XIV ante la amenaza yihadista",
+      "original_language": "es",
+      "source": "Iglesia Noticias",
+      "published": "2026-09-02T08:15:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "France",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Concrete high-level security posture adjustment and counter-terrorism measures in response to specific jihadist threat assessments.",
+      "related_articles": []
+    },
+    {
+      "id": "ffd67b9bf279e344",
+      "incident_id": "inc-2888532f65bf4a90",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQUdYak15cHk0SGFBejRueTF1Q2V4dFgxZGZJWnFoUVNTZXM3VGdYc1Q5NjVRMDk5RThId2dTTzctNFJjYmdsNEc5UFJoVlgxU3NsdHZud0NCSEVhVXZRUURrV1lucEhFc2lBQ3R3c3cwc0Fnd0NHQkVwWU9tV1ZTb0FhMnVfNXlvcVhvUl83YWFQZUR1MW4ybUp2cldxeEF4NlZ3a1FueWxwbmo0UWFOOF9pZVNUVDZkSkdZZFg4bTE2VldCRWNRRS1sRDdVMjJSaTdUNE83XzFXZw?oc=5",
+      "title": "Turkish Interior Minister: 22 red notice fugitives captured in Georgia, 11 extradited",
+      "summary": "The Turkish Interior Minister announced the capture of 22 individuals sought with Red Notices in Georgia, with 11 already extradited to Turkey.",
+      "original_title": "İçişleri Bakanı Çiftçi: Gürcistan'da kırmızı bültenle aranan 22 kişi yakalandı, 11'i Türkiye'ye iade edildi",
+      "original_language": "tr",
+      "source": "Anadolu Ajansı",
+      "published": "2026-09-02T08:08:49+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Georgia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports official operational arrests and extraditions of fugitives sought on international warrants.",
+      "related_articles": [
+        {
+          "title": "Turkish Interior Minister announces arrest of 22 Red Notice fugitives in Georgia",
+          "original_title": "İçişleri Bakanı Çiftçi: Gürcistan'da kırmızı bültenle aranan 22 kişi yakalandı, 11'i Türkiye'ye iade edildi",
+          "original_language": "tr",
+          "summary": "Turkish Interior Minister announced that 22 individuals sought via Red Notices were captured in Georgia, with 11 extradited to Turkey.",
+          "published": "2026-09-02T08:08:49+00:00",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSC05QUNPbGxlRjdJbEpFNHZHcTVPQk14bmdZcUE1WUFkek84aHJhVWlCQlVQWVZ2VGlVUXlrZ1JQekxpNHFKSzNKbTRkZS10d3RRQ014UVUwQmFKSGROMFVlOFFGTzh3S3psUFZ0RTRkWm12d0RyUUl2SE5DcEpVbFBENWFpdkdCYlJCdHF0OEt2LUFUOV9CUkZIRDBEeXdNaG1VMmFhUk1fQnNjX1Juc0JQWDJ2UEVsU0Z0Q0thSUk0YWl2NEMtdS1iTW9sMHlsWXh3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3a2a719e47ccb95e",
+      "incident_id": "inc-164270182b0c2345",
+      "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxNVFI1VEotc0J4S1EtX2VEbHV2czBUVjk4b0J2UVFOX3J4Wk9GVmtIdUtHWTlORUFsTHl2WE80UHJPUUJKY1NJZGNIMEdadHpOQy1jZ0J1U3piVUhGbjhJcXE4aEVWb1IzZjNvSWliMnEtaWpGTVB0NmRkRzRYVG05VFRqcWRoSl9pekVIMXhoX1ZFaGpPQVdzQ0Z4ZURqTGQxQlBlXzBxN3BncFVTcU9JLWxodXhTbHdLbWVuUE5QZkV6X3MwWlhGWGdRUk0tWEFoWEtIYlM1c3Q2c04ycGxhbWhLVmRXWW93cExpcXpYek8xSGV3NjVfaUdsanVKdHNwZUlPdzZldGtSSHpIZElQMjlUdzlPZnlHXzBBWVJxc3h5TTljcnFvMUdVSm51Y0FXTU1ZX1Y2Tk1sVHNTTGhqN2w0MV9wR2c0ZXNGYkRjVDJWMW1DVUF5bTBScWVhUE9sSUc0M3BpUDhUVFpKNllOdGpaVVNxeHQybUNTa0ZUbGV1bnp2a215d0h5V2ZVVmtjUUNvbWNfa3NTSjlQRXFGQU9BdGJiWE5HS3psTEQ1YzBYdXgyUEVQWU1TSVlJZjRuUXY3WjZIWXFKb2hmUjlmaEZUWHhIay15NndPU1VwcVlVMk5YVkxvZHB4SU1SX3p1MnhTcXZINGJGaDZ6Ml8wUUY5c0dNd21BS25kbkI3STN4Rk9WTEViOU9tenRpQQ?oc=5",
+      "title": "Arrest of a group possessing 'The Joker' device and 20 foreigners in Baghdad",
+      "summary": "Iraqi security forces arrested a group in Baghdad possessing a device referred to as 'The Joker' along with 20 foreign nationals.",
+      "original_title": "اعتقال مجموعة تمتلك \"الجوكر\" و20 اجنبيا في بغداد",
+      "original_language": "ar",
+      "source": "alsumaria.tv",
+      "published": "2026-09-02T07:33:23+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Iraq",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a security arrest operation in Baghdad involving foreign nationals and specialized equipment.",
+      "related_articles": []
+    },
+    {
+      "id": "63a525858064c862",
+      "incident_id": "inc-7297bcb9f1096540",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOeEYweVU2bzhjdDM5VGZWWTRUdjhBY0dVenRiV0lfSnhtdVRLQmxjVVhHOHdiMDBKamhvbWtONk1GZXptenIxamRwdHcycnk0TnJPLTZJNkgtUjVfNVhvMk5Yd0NkOTBfaDRJaUY4c0pvWkttUXhCdmxFaFBDTWpwMy1BcUtGUUdyNnZwZ0V5WG9tZnRfa0tOZkNHVDNlWHdQWkY1MTVMWC1TYUU4aDBMS3pYX3U5bjVwSnJlMUVUc0lmY1RYajRsNWdCeVpHaDZhY3BrWWM1NnY1bUdxb29oeUprbFFZTEZmRFFJRnlzXzF5aE4xLUpSVFFmZmV2cElxYmVqTEpTUkJOV01vR2pGV0thZ3FIY2E0SmlrWnVBTkFOV2pWdVdfeWNfZVY2WFVBSUpNX0FNZzItbGp5SkR0U2RodjgweG56N25XbUhfaUpDTW9EVnZES0Z30gHfAkFVX3lxTE54ZVhGVUxOOXlFRnl0TkZJblhXbkxTU21scVhYSlpHdmk5ZHVVMlV2ZnVDVmVGUl9uRGR2OHRadGk4QjhqZWNHelFLVEUyVU5wS1ZSVndBbm1vSVFZWTFOQktJaGlGWmtQb0dwZ3JVVWpoVnRBUlVNSXJxazF4Vl9yZDdqd2hmOHE3U2lkOUxCQjhMVk1JdFRGRU54cWFvZHl0X0NOOGtpWGxVN0RUWEJWUE5Db0d3d1hzOUItTzI2MkM4by1SUTRNYXRnQkFpZEhoeHg1SnQtVC1mMUNVck1sa2hyLU54cWIyelRVd29weGlxc0oyX3N2UHhIdmNGS21wemJORlA0aGxNNzQ2Wkx5SmRmTFZ6U0ItLVJ1OF9RYmhlaGd4dlVVemxmdzlpMngxSHpfczAwY01WYXhPUkJhR1FXWjBKU2hfTHJySWl2LVZpVVVTemNKZ0dGTzFLTQ?oc=5",
+      "title": "Yemeni military uncovers Red Sea arms smuggling network linked to IRGC",
+      "summary": "The Yemeni military announced the dismantling of an arms-smuggling network allegedly linked to Iran's Islamic Revolutionary Guard Corps intended to mine the Red Sea.",
+      "original_title": "الجيش اليمني يعلن عن شبكة تهريب مرتبطة بالحرس الثوري لتفخيخ البحر الأحمر",
+      "original_language": "ar",
+      "source": "الجزيرة نت",
+      "published": "2026-09-02T07:24:38+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons",
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Yemen",
+      "region": "Red Sea",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete security operation uncovering an illicit weapons smuggling and explosive-rigging network.",
+      "related_articles": [
+        {
+          "title": "Presidential Council and Government direct maximum readiness and dismantling of smuggling and terrorist financing networks",
+          "original_title": "\"الرئاسي\" والحكومة يوجهان برفع الجاهزية القصوى وتفكيك شبكات التهريب وتمويل الإرهاب",
+          "original_language": "ar",
+          "summary": "Yemeni leadership has issued directives to raise maximum security readiness and dismantle smuggling and terrorist financing networks.",
+          "published": "2026-09-02T14:25:27+00:00",
+          "source": "بلقيس نت",
+          "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxQdFdReDd2MHlxWEtKamtmNVpUWWhzVHVnM0dtSE93MTNuM1lUVjRSMzdZY3I4VTZld0VfUmtFUFhEYUhSM3N4U2Z5V3RET0dzX2JRVGZ3M1F4Y0pHcWhMZU90ZFAwR181Ti15U0hmazNtbkF2NS1QZFNLbGdleF9HdnpPM1Ewc3gwU1hScVBnZ29sVlNGWkpmbFhWRkhsQzl6Y2hKUGcyTE51OWpKb2NLWHdPanlHWjk0UEZMMzVzY3hYTTlXXzFIRFJWaVJNZmpqVE41VHZNYktDOGxEUUFOcS1HQmVWbE00Z3pQNXVBMHB1dGdUdE16Q1RtUHFTWVoyVEM0R2N6aTBrMDhyVTkzdWxRYUZuWUdwc3pibjZ6aGFZZ0FORC1iTjNObERpbW1Ca25xdW1SNHVPazJUemRvaGNsbmc1YTlpeklPTENBN1JEZHdfazlWbEhDcVk0U3M5VHZzeTY3WTdZNkVNeFJobXkxNjh2UEhkWXRrRklqNTR1UkR2Ukk0RDdxMThRdmhnUFRIa29vTUEyWENqMjhDZ1JtZ0pYNVVLTklzRXBTbmc1Q1o3eU1rOGJwcnc3dTVva3ZLTGR0czR0ZmFFemhLNnFCMGdNVDlrX0VLc0x3UzJOY2FhWktneUE4Z1VmYnBJNExRX3RBM3drUkJOeWFhNUYyS2hOQkxET0pqYUViSDhDZEw2a1A0NkFnY1ZlZktKWkwzV0tKbU5ibWEtelVtR2ZCVExBV1hIZk9jeGkyaEZzQzJQX3ZLdTZpc01NczNXMUJKVTlOZjZmSHNlN3kxSV9xX3A2cll4UkFFaTcxREh3eVRSM2p4RVdvSVBSTExQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7a14a5a6b225cfb8",
+      "incident_id": "inc-ef99c65ab261f8d9",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQa3dXaXJ1dW1lTy1mUHF6QzB5UjRpSXhMbjdoUG14dzZRY2tQRVluT09nRjVnX3JEYTl6eERXekdSdXVRMl9aVVRzcVF2YUFTd2tpWDYzOXRleExvVDNyRkhadXhqV0hwY20tQmtkSTdqZDEzak96cF9SWkgzWWhVTWNsdHpzOUZ1Tkc1R0ZFTkY5RWVMSG9KX2g4b0twNE1EUnFhQkNjMDZwMm9VeVZ6T0ZkRlRzSC1XUTZIaWh1YWJSZ0E5VGQ2NGwyN3EwTnJCU2trMlpHYXIxOTZabjN5ODlVdVNKYTJnbHFKa0U2d25jUmh5LTRiY2V2bko1b0XSAYQCQVVfeXFMT1YwVjR5dVc3aTY5UDBUSDIxS0JJQklhdDByUTVMems5Y0V6S1B5NEs2MGEwLXdzU2t2XzlqRVVlVnhPYUZoamU5RDFvdzIza0h0eDRUU1I5SUxZdWxYMkxOS0daM3NnUmhwYmsyLWNfbC1vZjZ0WEJyUV9BNlJ3NDlZVjBVdU1rckFNSVJ6ekRPS2daa1lhcGxhbjVqSHNyZ2haREZmWGZjYkRMd3FGcDVoRXhiQW5ndG5fU0Q5Z1lFUlFvREhJdDd0NWVaN0JuYzNYMjhQX1JmbGRZVU1jMUtLMWEwQk1sOXZOZ1NjZnJpMDZGbnNKZDVCclZva01MU0VhY1Y?oc=5",
+      "title": "Man stopped by police in Padua brandishes knife and shouts religious slogans",
+      "summary": "Italian police arrested a man in Padua who brandished a knife and shouted religious slogans during a security check.",
+      "original_title": "Fermato dalla polizia a Padova, reagisce con un coltello urlando 'Allah Akhbar'",
+      "original_language": "it",
+      "source": "ANSA",
+      "published": "2026-09-02T07:05:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Italy",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete attempted attack / knife threat with religious extremist indicators resulting in arrest.",
+      "related_articles": []
+    },
+    {
+      "id": "a4e1070510dfce1a",
+      "incident_id": "inc-68a20b9f46c16d65",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZWZ1NWNoTUlTakFEM3I2bjdibXR0UHVfcjBNdEhRUnA4Q0N5RzFTdWZiaExoZG5INmxlSDJTQlc0REl3a3U2Y0xHaHRBT2hDb1ViUGRCVnRvYTJIeF9uOUNyMGluVWh6TGgxMFBrT3VheVhQN1REdG9DMVBzM2JVRzdzVnlGQTdHNGl3dHlCSkJ1ZUJoeVJPam1NbHFQeE8zcW9YTktoWjJUU0l0ekROdGl5c1V6WU44?oc=5",
+      "title": "Malian Armed Forces strike terrorist logistics site in Modiakoy",
+      "summary": "The Malian Armed Forces (FAMa) conducted an airstrike against a terrorist logistics site in the Modiakoy sector during Operation Dougoukoloko.",
+      "original_title": "Opération Dougoukoloko : les FAMa frappent un site logistique terroriste dans le secteur de Modiakoy",
+      "original_language": "fr",
+      "source": "Bamada.net",
+      "published": "2026-09-02T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a specific military counter-terrorism airstrike destroying a terrorist logistics site.",
+      "related_articles": [
+        {
+          "title": "Malian Armed Forces (FAMa) neutralize terrorist logistics site and thwart supply run in Modiakoy",
+          "original_title": "Coup dur pour les terroristes : les FAMa neutralisent un site logistique et déjouent un ravitaillement à Modiakoy",
+          "original_language": "fr",
+          "summary": "The Malian Armed Forces (FAMa) successfully neutralized a terrorist logistics site and thwarted a supply operation in Modiakoy.",
+          "published": "2026-09-02T20:10:43+00:00",
+          "source": "malijet.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDlMdkNONHNVOFFXR1dEaklXdGQ3VEhWdGtwWGdoTkowek14OXh4eWZIRTRtTlltNXpRanR1ZWdLa0RnTmdlSXpQSWhYYXJsTWE1ZTNvTExqc3NoNjRNQVBablhKaHEtOHB4bDRQYzhLRE80N0wzMTRWNkd4SDM1M0xQNF96RVhiemQyRTlFcXczSER2TExUZ3ZjZEM5OTgwalp4MUEyQ3RzdjEyaTU0SFlQaGVLSTZjR0g4ZnM4OUZJQQ?oc=5"
+        },
+        {
+          "title": "Operation Dougoukoloko: Malian Armed Forces strike weapons caches east of Aguelhoc",
+          "original_title": "Opération Dougoukoloko : Coup de massue des FAMa contre des caches d'armes à l'est d'Aguelhoc",
+          "original_language": "fr",
+          "summary": "The Malian Armed Forces (FAMa) conducted an operation resulting in the seizure and destruction of weapon caches east of Aguelhoc.",
+          "published": "2026-09-04T15:54:43+00:00",
+          "source": "malijet.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa3lKQ0JjeWRwR01WNi1EQVNBTkI4d1ZIblpQUXJSNHFhX0JRMHlicFVmdVh2dlc5SHkwY2doZ3ZJZHZtUFVlZEdNcHNQY2xQdDRYOUh6dkVZWDRYTmJyMVpQMVN5aktmSnNVRXVJaWRXaUVPTFlWSFo3X0k0aTI5VjZOOXg0SG9NZU0zMjR3NlRkeXlQS051Sklfb2xoaUxUaUFwNTJaLXJERmZ6a29GdzY2VzRiM2FIdFczMlo0dnE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d9924ace5105ab25",
+      "incident_id": "inc-60d7ae674e8c413c",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yZEVHRzB0QWM2M3BHTTJKMFl1TUI3RlNCMEI3MWNpN2xEOU1jNkxoNW9CMlIyVXlsR0t3b2IzQXRNakk?oc=5",
+      "title": "Stabbing attack attempt at Damascus Gate in Jerusalem",
+      "summary": "An assailant attempted to stab a Border Police officer at the Damascus Gate in Jerusalem before being neutralized.",
+      "original_title": "פיגוע בשער שכם: מחבל הסתער עם סכין וניסה לדקור לוחם מג״ב",
+      "original_language": "he",
+      "source": "המחדש",
+      "published": "2026-09-02T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Israel",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete terrorist stabbing attack attempt against security forces.",
+      "related_articles": [
+        {
+          "title": "Gag order imposed on investigation of stabbing attack at Damascus Gate in Jerusalem",
+          "original_title": "צו איסור פרסום הוטל על חקירת פיגוע הדקירה בשער שכם בירושלים",
+          "original_language": "he",
+          "summary": "Israeli authorities have placed a gag order on the ongoing investigation into the stabbing attack at Damascus Gate in Jerusalem.",
+          "published": "2026-09-02T07:00:00+00:00",
+          "source": "C14",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55RU01SmpmSGJ1U2VQSkgweXRsNjhVdVIxQkNGa285Um8xUTVxVG9mSmNIWFlUa3VXbDFWVlo3ZmJfeGJiRlVMZHVYekwyUQ?oc=5"
+        },
+        {
+          "title": "Reports of bomber boat explosion in Sochi and attack foiled in Jerusalem",
+          "original_title": "רוסיה: \"מפקד טייסת המפציצים נורה בראשו\". תיעוד: סירה מתאבדת מתפוצצת בסוצ'י",
+          "original_language": "he",
+          "summary": "Reports note an exploding suicide boat in Sochi, Russia, alongside an attempted stabbing attack neutralized at the Damascus Gate in Jerusalem.",
+          "published": "2026-09-03T13:12:43+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wX2VUbmVlNUd5bUJFcExEQVE1cG1WajZ3czdHbGZyUWVtejc2Y25ScWNaRm5WVS1JYzBLNmNIT1R6enBacW5FYXVkdmVoQUM5eWxfWHFMSWlmdw?oc=5"
+        },
+        {
+          "title": "'צריך לדעת דבר אחד, יסתערו ויחסלו\": מחבל ניסה לדקור לוחמי מג\"ב בשער שכם וחוסל",
+          "original_title": "'צריך לדעת דבר אחד, יסתערו ויחסלו\": מחבל ניסה לדקור לוחמי מג\"ב בשער שכם וחוסל",
+          "original_language": "he",
+          "summary": "'צריך לדעת דבר אחד, יסתערו ויחסלו\": מחבל ניסה לדקור לוחמי מג\"ב בשער שכם וחוסל חרדים10",
+          "published": "2026-09-04T07:03:58+00:00",
+          "source": "חרדים10",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kMTF0RmlfdnBpT1dkX3N2MDgtRjdzZlFZdGRKUWlpUHFUbFI2d0pMVmVpTU9pdFNzTWZwcGU3T08tS1p0eDAw?oc=5"
+        },
+        {
+          "title": "הג'יהאד האיסלאמי: מחבל חוסל בפעילות מיליציה המסייעת לישראל",
+          "original_title": "הג'יהאד האיסלאמי: מחבל חוסל בפעילות מיליציה המסייעת לישראל",
+          "original_language": "he",
+          "summary": "הג'יהאד האיסלאמי: מחבל חוסל בפעילות מיליציה המסייעת לישראל israelhayom.co.il",
+          "published": "2026-09-04T08:38:56+00:00",
+          "source": "israelhayom.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBURkZramZEUHVkS2Z4amxnd2owYzlfNTREb2Y5U1hkbi0tdXVkUXBzdnQwYUJFRlhrcWthV0Z0U3dRZG5jSThhRkFtV3RMN0kxNGZEdjhMcWUwV2I4UFc1UnFiV0N6VVXSAW9BVV95cUxOa1BmQkJ1NGl5TG5lblhzR1hVOWg0cnBSV3E4dEo0SU9NMkM4UWt0dG8tM2N0bWk1Z2tVU0VCY2JrUE5OdUR2VUdaQ3Nxd0VRN0hnWUxpTF8xSDU0VkxvdldRM0JxMmlvai1kTk9JVDQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8c90acc3245bea0e",
+      "incident_id": "inc-60d7ae674e8c413c",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBULWtXb0x0RXlzLWQ0OWNycGRDZGF5R3BmUnFFRGxya1h5UDFUWm1waEpiLUpuUWpZZ0pQb0dhWklvZ0xkWTVxeTZFcE8ySzE5b1pFV3RVUUdneUN5ZnlHNG5NaHFWci1EcjdINk5Pbw?oc=5",
+      "title": "Palestinian assailant neutralized in attempted stabbing at Damascus Gate",
+      "summary": "Security forces neutralized an assailant during an attempted stabbing attack near the Damascus Gate in Jerusalem with no injuries reported.",
+      "original_title": "חוסל מחבל תושב ירושלים שניסה לדקור אזרחים בסמוך לשער שכם, אין נפגעים",
+      "original_language": "he",
+      "source": "i24NEWS",
+      "published": "2026-09-02T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Israel",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Follow-up reporting on the same concrete knife attack attempt at Damascus Gate.",
+      "related_articles": [
+        {
+          "title": "Terror Attack Attempt at Damascus Gate in Jerusalem, Attacker Neutralized",
+          "original_title": "ראשוני: ניסיון פיגוע בשער שכם בירושלים, המפגע נוטרל",
+          "original_language": "he",
+          "summary": "A terrorist attempted to carry out a stabbing attack against security forces at the Damascus Gate in Jerusalem and was neutralized.",
+          "published": "2026-09-04T01:07:18+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tWGNldlRldHZXNTJQSm9YUEFZZEVRd21TS0gwOXY4NmNtOUVWZ0tuTGdMZkl6Y3ZadU1HRUc2WU1zc3NhdjdfWTVuY1BkWGJIRVR2d0R5ZGR5Qjg?oc=5"
+        },
+        {
+          "title": "Terror Attack Attempt in Jerusalem: Terrorist Tries to Stab Border Police at Damascus Gate and is Neutralized",
+          "original_title": "ניסיון פיגוע בירושלים: מחבל ניסה לדקור לוחמי מג\"ב בשער שכם ונוטרל",
+          "original_language": "he",
+          "summary": "A terrorist attempted to stab Border Police officers at the Damascus Gate in Jerusalem and was neutralized.",
+          "published": "2026-09-04T01:15:00+00:00",
+          "source": "inn.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LaE5xc01Bc2VNYkd3azRTeXFjaXlxd2gtVHBzUURmcWNGMHNuS2RoVl9PakNod1o3UUduMTBMRV9IdU9ES3JOeg?oc=5"
+        },
+        {
+          "title": "Terrorist neutralized in attempted stabbing attack at Damascus Gate",
+          "original_title": "ניסיון פיגוע בשער שכם: מחבל ניסה לדקור לוחמי מג\"ב ונוטרל",
+          "original_language": "he",
+          "summary": "A terrorist attempted to stab Border Police officers at the Damascus Gate in Jerusalem and was neutralized.",
+          "published": "2026-09-04T03:23:46+00:00",
+          "source": "מעריב",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QbXV6dkZMWWo2ekdFV0V6V1NCSVdyRUN3aFl6X2dGa2w3SG5zSnVlQVRDM3d0Nm9RdzMyc0dUTERDUHZaeEtLZXFpSXNKci1hN0h2OXhyaGtvU19MN2xkaTg1aDU?oc=5"
+        },
+        {
+          "title": "Terrorist eliminated at Damascus Gate after attempted stabbing attack",
+          "original_title": "מחבל חוסל בשער שכם לאחר שניסה לבצע פיגוע דקירה",
+          "original_language": "he",
+          "summary": "A terrorist was eliminated at the Damascus Gate in Jerusalem following an attempted stabbing attack against security forces.",
+          "published": "2026-09-04T03:31:00+00:00",
+          "source": "בחדרי חרדים",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nT3lEMldNdTNxWWtsa1Q1SkZaSlAtSUtGZVhvWFBKQnZEZVhyVWlKeWx4QU9FZEYwMnlSYkNONzdmRm1ra0dpeFNISQ?oc=5"
+        },
+        {
+          "title": "New details on the terrorist attack attempt at Damascus Gate",
+          "original_title": "פרטים חדשים על ניסיון פיגוע הטרור בשער שכם",
+          "original_language": "he",
+          "summary": "Further operational details published regarding the recent terrorist attack attempt at the Damascus Gate in Jerusalem.",
+          "published": "2026-09-04T03:45:21+00:00",
+          "source": "מעריב",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jMFZJa1o4QTJELTVJRU1xcWFFYy0tallWbEFIWU9nRTV5ay1BYlRKZkpmRDl0emxEcUJhYll1cnVjVzBWWFBoYTFWMUUweVZTRTNCV2JYQ284dE9YNklhZGhEa3M?oc=5"
+        },
+        {
+          "title": "Palestinian assailant neutralized during attempted stabbing attack near Damascus Gate in Jerusalem",
+          "original_title": "חוסל מחבל תושב ירושלים שניסה לדקור אזרחים בסמוך לשער שכם, אין נפגעים",
+          "original_language": "he",
+          "summary": "An attempted stabbing attack occurred near the Damascus Gate in Jerusalem when an assailant tried to attack civilians and security forces. The attacker was neutralized by security forces and no injuries were reported.",
+          "published": "2026-09-04T05:17:55+00:00",
+          "source": "i24NEWS",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBULWtXb0x0RXlzLWQ0OWNycGRDZGF5R3BmUnFFRGxya1h5UDFUWm1waEpiLUpuUWpZZ0pQb0dhWklvZ0xkWTVxeTZFcE8ySzE5b1pFV3RVUUdneUN5ZnlHNG5NaHFWci1EcjdINk5Pbw?oc=5"
+        },
+        {
+          "title": "Gag order imposed on investigation into stabbing attack at Damascus Gate in Jerusalem",
+          "original_title": "צו איסור פרסום הוטל על חקירת פיגוע הדקירה בשער שכם בירושלים",
+          "original_language": "he",
+          "summary": "Israeli authorities have placed a strict gag order on the ongoing security investigation into a stabbing attack at Damascus Gate in Jerusalem.",
+          "published": "2026-09-02T07:00:00+00:00",
+          "source": "C14",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55RU01SmpmSGJ1U2VQSkgweXRsNjhVdVIxQkNGa285Um8xUTVxVG9mSmNIWFlUa3VXbDFWVlo3ZmJfeGJiRlVMZHVYekwyUQ?oc=5"
+        },
+        {
+          "title": "Stabbing attack attempt at Damascus Gate in Jerusalem: No casualties, attacker neutralized",
+          "original_title": "ניסיון פיגוע דקירה בשער שכם בירושלים: אין נפגעים, המחבל חוסל",
+          "original_language": "he",
+          "summary": "An attempted stabbing attack took place at Damascus Gate in Jerusalem. No casualties were reported and the assailant was neutralized.",
+          "published": "2026-09-04T05:23:00+00:00",
+          "source": "davar1.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tNE1uMmFmTV9aSnVNQnJwTjkyMTJHdnVLZmZSZS1lSjF3NGZ5ejZucWozb2pCSEpWVjNDYlJJemRFUVJ3c0cw?oc=5"
+        },
+        {
+          "title": "Stabbing attack attempt in Jerusalem: Terrorist attempted to stab Border Police officers at Damascus Gate and was neutralized",
+          "original_title": "פיגוע דקירה בבירה: מחבל ניסה לדקור לוחמי מג\"ב בשער שכם – ונוטרל",
+          "original_language": "he",
+          "summary": "A terrorist attempted to stab Border Police officers at the Damascus Gate in Jerusalem and was successfully neutralized without causing casualties.",
+          "published": "2026-09-04T05:24:33+00:00",
+          "source": "JDN",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94d2E3QlY1WTdvTU9PZS1vcUFYMHV2cEp3VVFMWTl4UGY0UmY0Y2ZHdzFKcGlNTTVEbEJRSmpMUFlYdklYRHNjN0djOA?oc=5"
+        },
+        {
+          "title": "Stabbing attack at Damascus Gate: Jewish person lightly injured, terrorist neutralized",
+          "original_title": "פיגוע דקירה בשער שכם: יהודי נפצע קל, המחבל חוסל",
+          "original_language": "he",
+          "summary": "A stabbing attack occurred at the Damascus Gate in Jerusalem, leaving a Jewish person lightly injured and the terrorist neutralized.",
+          "published": "2026-09-04T05:58:19+00:00",
+          "source": "אמס",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lRVBDNU5uZ1JLQnpjTDJnVW80YUkxRWNLY1A3eGctUlh3OFpWNXl5Zk1GaXBPa0dVbDBwTE1VTUNTbFRyX2ZQcV9VMkpvQQ?oc=5"
+        },
+        {
+          "title": "Stabbing attack thwarted at Damascus Gate: 33-year-old terrorist from East Jerusalem eliminated",
+          "original_title": "פיגוע דקירה סוכל בשער שכם: מחבל בן 33 ממזרח ירושלים חוסל",
+          "original_language": "he",
+          "summary": "A stabbing attack was thwarted at the Damascus Gate, resulting in the elimination of a 33-year-old terrorist from East Jerusalem.",
+          "published": "2026-09-04T06:23:56+00:00",
+          "source": "חדשות אפס שמונה",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPejJZZGhQRlpZZjVtZkstWHpVQk5FWEJGUjBIVmo0eDQ5YWNmR0k4aVdTTVBjbVNpMjNidnRwbU40b0VUYlBOVTl3Mks0c3RtWUZ5MU9GSnpSWEJaZjQxazA3RG5HWGVGN1NpQkJ3Yjk2d0N3b1pNS0Z2b3BEd2NrTExEbW04X0dhZm9YcFU3NjNxb3NnY2tYdHNSQTgyN21xMWlaQ3FMX2YyRXFwQUNBeGh5eEJmVFNoZGFYWTJWRGhUaFo4V1NTOVZOY1RGdGpEM3NYTVY0YjBPdlhYdEEwM0RlUjE2RlZPMkllcllfajJzbXZvTWhFVk9Bd0RqQzRkTU1KaXpkRUdnYXVfSUxEb2tyekR3d0hxSUNyMEgzUEZZUGJtSzhfYXdXTjlnRzVXNTBBLThfV0tlSU1mWDFpRHhR?oc=5"
+        },
+        {
+          "title": "Attempted attack at Damascus Gate: the terrorist shot dead",
+          "original_title": "Tentative d’attentat à la porte de Damas : le terroriste abattu",
+          "original_language": "fr",
+          "summary": "An attempted attack occurred at the Damascus Gate, resulting in the assailant being neutralized/killed by security forces.",
+          "published": "2026-09-04T08:15:00+00:00",
+          "source": "IsraJ",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUxSX0o4dnlYOU5ndGxOc1AyYV9FS2h6ZklxMmtYd0ozRjJINXNmUXdsUjhqcHczTy10LVg2VTV0blJCRnhKOEZSQ0lBa05wS1phNlM4RDQ5bE9PWkxSd3B6eUtjVnozZF9sNHVjcXJkdHFLaVdLV3dMNmlBQmstTUJlRGNqTkpSX29LODRZMzhEYXZLeHdCbkdvY2lIUVd0WXc?oc=5"
+        },
+        {
+          "title": "Jerusalem: Attempted knife attack near Damascus Gate, terrorist neutralized",
+          "original_title": "Jérusalem : tentative d’attaque au couteau près de la porte de Damas, le terroriste neutralisé",
+          "original_language": "fr",
+          "summary": "A knife attack was attempted near the Damascus Gate in Jerusalem, and the terrorist was neutralized.",
+          "published": "2026-09-04T06:07:00+00:00",
+          "source": "i24NEWS",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUGg3ckprMEdXbmFPNXVaXy1tcUx1ZzhwM2xPY0lHcFdMYW9MeTIwQkYyeDQ3MHhjYUdDVmRBMklfMUxGUEppYU1mR3NkVUNEODRuSnEwcFJrb20zdC1PMGkzWV9zTXdKQURlempyZnJXdS1Qc3ctaTlYZXBDNnBvM1hzUTZPbGhnQ054YXlUSTNGaXBPa2I3dlBLM2VLV09XZkJ6WS1DUlJ2YWNMX2puUTducHc1VHBUdF90Y3R0anZ4UHFUTHQzSUFFanpMT28?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9174b114d00d44e0",
+      "incident_id": "inc-328c2226ccb3c468",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBb1pCY29zWmw0cVg2VXR1eEVLQURKT05nOEI5bV9KVEVWei1Zd0x4Ym04b0FZVVpLa3o2NVFBV0ZXVk5HaFk4Y0QtcnRWUQ?oc=5",
+      "title": "Israeli security forces foil major terrorist attack in Samaria settlement",
+      "summary": "Israeli security forces successfully thwarted a severe planned terrorist attack in a newly established community in Samaria.",
+      "original_title": "ברגע האחרון: כוחותינו סיכלו פיגוע קשה ביישוב חדש בשומרון",
+      "original_language": "he",
+      "source": "C14",
+      "published": "2026-09-02T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "region": "Samaria",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete disrupted terrorist plot and security operation.",
+      "related_articles": []
+    },
+    {
+      "id": "d578b6d795204354",
+      "incident_id": "inc-4693ee88617ec092",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWnRhTnJ4MVB6Nm9sWTJXREIySjNiOHJlMXcwN2FNZTBiRXV0VTRkNllkaE1GNFEtb2RYd1M0c3NoNWZQZjJ4WHd4c090NjVGQ3M3T3otaVBhcTk3UndJVDNZbHJna0NpalNzdnFEcTMwUGFLN2VTOG02S1dSbHhpa0NOeUpHYWxZcHhjeWkwdjluZnVJa204OEhXWQ?oc=5",
+      "title": "Puntland orders security crackdown in Bari region",
+      "summary": "The President of Puntland has ordered a security crackdown in the Bari region to combat piracy and insurgent activities.",
+      "original_title": "Puntland President Orders Security Crackdown in Somalia’s Bari Region",
+      "original_language": "en",
+      "source": "Shabelle Media",
+      "published": "2026-09-02T07:00:00+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "region": "Bari region",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Operational order targeting piracy/militants.",
+      "related_articles": []
+    },
+    {
+      "id": "2f20b5d41f8713f8",
+      "incident_id": "inc-bbb9a91065536a3e",
+      "url": "https://ura.news/news/1053123560",
+      "title": "Khanty-Mansiysk resident detained in terrorist financing case",
+      "summary": "Law enforcement in Khanty-Mansiysk detained a local resident on charges related to financing terrorism.",
+      "original_title": "Жителя Ханты - Мансийска задержали по делу о финансировании терроризма",
+      "original_language": "ru",
+      "source": "ura.news",
+      "published": "2026-09-02T06:30:00+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports the concrete arrest and detention of a suspect for terrorist financing.",
+      "related_articles": [
+        {
+          "title": "В ЕС намерены усилить давление на соцсети из - за радикализации молодежи",
+          "original_title": "В ЕС намерены усилить давление на соцсети из - за радикализации молодежи",
+          "original_language": "ru",
+          "summary": "",
+          "published": "2026-09-05T11:30:00+00:00",
+          "source": "1news.az",
+          "url": "https://1news.az/news/20260905111046917-V-ES-namereny-usilit-davlenie-na-sotsseti-iz-za-radikalizatsii-molodezhi"
+        }
+      ]
+    },
+    {
+      "id": "c663090e36a5b659",
+      "incident_id": "inc-2fe30368ee36b20e",
+      "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxPVkx0ZExJT0NWeFh3SS15VTk1S3U2QWpYMDZwYlJ1YmJBbE1ISjJPRzBTLWljZXlYTjY2ZWpTYnVQakZzVWcyQXVYM1FSdDFsSXo4NG05NmtYamZtYVdLZGFRcHV6NTBZZ3c1aDlxSjlORkpFN01Od2VXNzZvV3Rvci1Hdi1xM0FOWHhTNzVVTWsxXzI4OTN1VEdYWkRFRVoxOUJ0OXBlaVlYdkJTUkRVS2hzSUdIYTNlQWQza19JeldtMXpnRXkxZU1rbS1ya0hQSUJlYm1tSEN4dy1tTk5mN2xsT3hhVDJKSWx3Vk1lMUNhbVJWd3M4U3BrWlJVM0hpamVSVGlnRThFQXlKS3RneWpkRkpMclhKWmNqTXJBRlBHYWN0Ukk0VTNJazVGRnFuZGpWOXBhWnR0bE4tcXdoR3dhZTBCMTRCcW5MdnNYMjNSLWM5X1VpWEpsS3NtR2RPX01YNW82SlV1XzlIVDFuZTZIMjFaZFhndGtfclY5a2pWSzlHLUZfcGhqazNBejVReHNCc0hDWmVJWGZ1ZUtWQVpZTUZqTDRIeE40Z3NpN3pHYkFtNUlxRVlUVFFIUUJfOERIR1lFQXQ3OTRxN0NFSUFLZnRYQlZjc0dIYkF5bzk4cGNtRzV4ejN2M2syMV9nRXdaT1o3Y0dSLXhXa25pRk9BaG5ITEFRbllwako4aG1zWWlqUFlLUG9vdE7SAZwEQVVfeXFMT1ZMdGRMSU9DVnhYd0kteVU5NUt1NkFqWDA2cGJSdWJiQWxNSEoyT0cwUy1pY2V5WE42NmVqU2J1UGpGc1VnMkF1WDNRUnQxbEl6ODRtOTZrWGpmbWFXS2RhUXB1ejUwWWd3NWg5cUo5TkZKRTdNTndlVzc2b1d0b3ItR3YtcTNBTlh4Uzc1VU1rMV8yODkzdVRHWFpERUVaMTlCdDlwZWlZWHZCU1JEVUtoc0lHSGEzZUFkM2tfSXpXbTF6Z0V5MWVNa20tcmtIUElCZWJtbUhDeHctbU5OZjdsbE94YVQySklsd1ZNZTFDYW1SVndzOFNwa1pSVTNIaWplUlRpZ0U4RUF5Skt0Z3lqZEZKTHJYSlpjak1yQUZQR2FjdFJJNFUzSWs1RkZxbmRqVjlwYVp0dGxOLXF3aEd3YWUwQjE0QnFuTHZzWDIzUi1jOV9VaVhKbEtzbUdkT19NWDVvNkpVdV85SFQxbmU2SDIxWmRYZ3RrX3JWOWtqVks5Ry1GX3BoamszQXo1UXhzQnNIQ1plSVhmdWVLVkFaWU1Gakw0SHhONGdzaTd6R2JBbTVJcUVZVFRRSFFCXzhESEdZRUF0Nzk0cTdDRUlBS2Z0WEJWY3NHSGJBeW85OHBjbUc1eHozdjNrMjFfZ0V3Wk9aN2NHUi14V2tuaUZPQWhuSExBUW5ZcGpKOGhtc1lpalBZS1Bvb3RO?oc=5",
+      "title": "Kuwait contains fire at residential complex targeted by drone",
+      "summary": "Kuwaiti authorities successfully contained a fire at a residential complex that was targeted by a drone strike.",
+      "original_title": "الكويت تسيطر على حريق في مجمع سكني استُهدف بمسيّرة إيرانية",
+      "original_language": "ar",
+      "source": "العربية",
+      "published": "2026-09-02T06:20:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Kuwait",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete drone attack on a residential area and resulting fire.",
+      "related_articles": [
+        {
+          "title": "Kuwait addresses fire at residential complex targeted by Iranian drone",
+          "original_title": "الكويت تسيطر على حريق في مجمع سكني استُهدف بمسيّرة إيرانية",
+          "original_language": "ar",
+          "summary": "Kuwaiti authorities contained a fire at a residential complex that was targeted by an Iranian drone.",
+          "published": "2026-09-02T06:20:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxPSXprVV80QkhVTXZIdWRKUUw2cS1udEx5Zkt2d1NNRVNwczFmcm9hT25mdi1PUm5CZ3RCc0ZlS2F0T1ViWnl0Z0RSSVRSZTh6N3FXUHpqQXB5ZGl5SzlsRzdacHZWUW9xZklYczdpRmtEZ19EeWxlZFE4enJVYnRSNW15Y2JWZjhBMVBmNTVHZUlDU1QwVGZaaGh5UlJyZVdPaEdwYnY2NzBQTXVoSkJDR28xeGpJbEpFM2k4ekdIWTFZMXNpU2RPaUh1WEVycEdBc2tSQzJjd0JiWTd1Zjd5VkJ2S3VQelptTUlzTEZHZVlnT3dkc21mc3FDSVZpMXlpRjRjU04xTEthSVRMeDZkVHRlR2lYOTl1V1FtVUdXVTlSdUhtRmhlb0JhTXgxWGE1MXc2Qko3cXdtaElJN0lDTjhaMS1RN0MxclBtaGpxRGIzWGtxMkVnX05ia2xiNnQ1Wm5saTZiazZsSmpvcFJkSTdUcHJiT21VVkpJX05VSXZWY3ZRM3JkZGJUYUxlM1UyRF9CWVdicWxqSDNId2I2R1pfem1KN21LZTdIZkFtM0NqUWR2Q09vZDZ3dHdhdDVPVm9BMFRjZjZMcHg4VUthUFlLYnFoVG9FcDhrd2VxbVJMa19kekM4MFdJR2FLeHU1aDd2Qk5KXzdLTDdOTW9UcngwT25hZkxfVlBIemFXR2E2d2RpT2dV0gGcBEFVX3lxTE9WTHRkTElPQ1Z4WHdJLXlVOTVLdTZBalgwNnBiUnViYkFsTUhKMk9HMFMtaWNleVhONjZlalNidVBqRnNVZzJBdVgzUVJ0MWxJejg0bTk2a1hqZm1hV0tkYVFwdXo1MFlndzVoOXFKOU5GSkU3TU53ZVc3Nm9XdG9yLUd2LXEzQU5YeFM3NVVNazFfMjg5M3VUR1haREVFWjE5QnQ5cGVpWVh2QlNSRFVLaHNJR0hhM2VBZDNrX0l6V20xemdFeTFlTWttLXJrSFBJQmVibW1IQ3h3LW1OTmY3bGxPeGFUMkpJbHdWTWUxQ2FtUlZ3czhTcGtaUlUzSGlqZVJUaWdFOEVBeUpLdGd5amRGSkxyWEpaY2pNckFGUEdhY3RSSTRVM0lrNUZGcW5kalY5cGFadHRsTi1xd2hHd2FlMEIxNEJxbkx2c1gyM1ItYzlfVWlYSmxLc21HZE9fTVg1bzZKVXVfOUhUMW5lNkgyMVpkWGd0a19yVjlralZLOUctRl9waGprM0F6NVF4c0JzSENaZUlYZnVlS1ZBWllNRmpMNEh4TjRnc2k3ekdiQW01SXFFWVRUUUhRQl84REhHWUVBdDc5NHE3Q0VJQUtmdFhCVmNzR0hiQXlvOThwY21HNXh6M3YzazIxX2dFd1pPWjdjR1IteFdrbmlGT0FobkhMQVFuWXBqSjhobXNZaWpQWUtQb290Tg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3e053f8247196524",
+      "incident_id": "inc-3881460138372d13",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQXBfN2Z0TEFFRy1vbmRFWlFmZUFwUC1vaFJaci1EazNrUXFMbHVRWElsdEFlTVhvejZJZFJqam11STEtYW92MEFhcXBucjRxcnNLVFFjVlI2MjFVb0N2Z1VGeEJyazRiMWpLQ1dleEtPZVB3V0NZX0k4c0NvcVlqb1lpdkhoUHFYYnpsTXRKYUlPVm5LMWtTc1NaYTZuT1VIRDJERTlYNVNDRm9Xbm1Qams0MTU4TGh0R0dwd2JhRFdqMWZJbE9oOEtYTm1rQmtRVnVRUnRvdkHSAd4BQVVfeXFMTlpSWl9oa1luV21HLTZpSWtPc3psSUIyV0dGSS1vRWJpZVFuSE1QVVRxQWRBWVZONXFpRThpTEhNRGFGbGVkYk1WTkl5SUtXNVJxSU5QaXUwSi1nUFlzUGl0UVpya3h2a3BMR0ZJbF81cldUS2RVX3lobUxrNHRXMi1XR0JSNnBHa255cXRkbW9FLWFHTGRpREVHX0RGdld3WGxReDRWOUxBelhmeU9OVFRvY0NBZDZmVXdFOUtPYkt1VjJQRV9YWHBuLWlsZmNhWWoyRlhBXzJWU1UxaFpR?oc=5",
+      "title": "Explosion reported at Augsburg central station in Germany",
+      "summary": "Reports emerge of an explosion resulting in injuries at the central railway station in Augsburg, Germany.",
+      "original_title": "Bild, esplosione alla stazione centrale di Augusta",
+      "original_language": "it",
+      "source": "ANSA",
+      "published": "2026-09-02T06:06:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Germany",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete explosion and violent attack incident at a major transit hub.",
+      "related_articles": [
+        {
+          "title": "Explosion leaves two injured at a train station in southern Germany",
+          "original_title": "Una explosión deja dos heridos en una estación de tren del sur de Alemania",
+          "original_language": "es",
+          "summary": "An explosion at a train station in southern Germany resulted in two injuries, prompting emergency responses.",
+          "published": "2026-09-02T06:21:12+00:00",
+          "source": "El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeGpZVmlIZGxnRUluU040c2duT2VyVkVoNjdSNXRua21xUXZPLXRZeUp2dGgwU0R3OWVSR3FWUW1pTjdLbmkxaktNZGgxaWt6dXFlNGgxWGJpNFpHMmdhUy1BZy1MaXZXUUlaYVBoMG11a1dZdkZwY2UwSjV5NUhQWjBzZ9IBgwFBVV95cUxOeGpZVmlIZGxnRUluU040c2duT2VyVkVoNjdSNXRua21xUXZPLXRZeUp2dGgwU0R3OWVSR3FWUW1pTjdLbmkxaktNZGgxaWt6dXFlNGgxWGJpNFpHMmdhUy1BZy1MaXZXUUlaYVBoMG11a1dZdkZwY2UwSjV5NUhQWjBzZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3d5db66ce747349a",
+      "incident_id": "inc-c55f702f749ff072",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkltTnBoc3NTU1pzUHNLcHVwbXZLUlRBalBfcVQxajJRU0dfNWhVdUVkanZxVFY4LXBJSEI3WGwzaXFCd05ORFIxZl9YZHBZNm1mcTFheS1JbW5IVTVOOTRRQnMzLUpWR205eFpSZVVaNFJfTUpIRkNkNURseWJsd0pXZjg0UHJXcUE?oc=5",
+      "title": "Gunmen abduct APC local government chairman in Kano State",
+      "summary": "Unidentified gunmen abducted an All Progressives Congress (APC) local government chairman in Kano State, Nigeria.",
+      "original_title": "Newspaper Headlines: Gunmen abduct APC LG chairman in Kano",
+      "original_language": "en",
+      "source": "TheCable",
+      "published": "2026-09-02T06:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Concrete armed abduction by militants/gunmen in Nigeria.",
+      "related_articles": []
+    },
+    {
+      "id": "be7e82c9ba9b8085",
+      "incident_id": "inc-2d4b348ef5e3cad2",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWHBvU1J3MXotOHVsbEpHYWl4Y2F1Z3hOUF94dnJIVVhna3FKSXd6Z0R1V2lEMnJkUVBHeG5nMVpOZkZDS3NtTEFUWm9DNnhiUmY0OFRicWg1dDl0QXNoYmJfYVMwSGxPQkdPeW1iX3VUR08ybVNVeWNiZTJsRWN5LU5pSUo3MkRxcmphN24zV0cxOUd5R1Z3TDJqWURZcWVTWmwzYlhLUlVKeUlkM09KdjdtRlMtVFRuNnpHN0F6MNIBvwFBVV95cUxOWHBvU1J3MXotOHVsbEpHYWl4Y2F1Z3hOUF94dnJIVVhna3FKSXd6Z0R1V2lEMnJkUVBHeG5nMVpOZkZDS3NtTEFUWm9DNnhiUmY0OFRicWg1dDl0QXNoYmJfYVMwSGxPQkdPeW1iX3VUR08ybVNVeWNiZTJsRWN5LU5pSUo3MkRxcmphN24zV0cxOUd5R1Z3TDJqWURZcWVTWmwzYlhLUlVKeUlkM09KdjdtRlMtVFRuNnpHN0F6MA?oc=5",
+      "title": "16-year-old with jihadist propaganda and bomb manuals placed in community care in Italy",
+      "summary": "An Italian 16-year-old possessing jihadist propaganda, fascist apology material, and bomb-making manuals was placed in a specialized youth community facility.",
+      "original_title": "Propaganda jihadista, apologia del fascismo e manuali per attentati: sedicenne collocato in comunità",
+      "original_language": "it",
+      "source": "la Repubblica",
+      "published": "2026-09-02T05:58:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI",
+        "Weapons",
+        "Chemicals and Explosives",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Italy",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "The article reports a concrete counter-terrorism measure and judicial placement of a minor possessing terrorist propaganda and bomb manuals.",
+      "related_articles": [
+        {
+          "title": "Propaganda jihadista e apologia del fascismo, 16enne collocato in comunità",
+          "original_title": "Propaganda jihadista e apologia del fascismo, 16enne collocato in comunità",
+          "original_language": "it",
+          "summary": "Propaganda jihadista e apologia del fascismo, 16enne collocato in comunità ANSA",
+          "published": "2026-09-02T07:34:33+00:00",
+          "source": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLWJ5S1lFWmFtWDd0bzZfa0MyakNwMlJZc0NhVE5WTko1Y1BRdzNxS0tuRnlmbXhUbEhMa09NMkt4TzNURFhxNzY1TVF5UExOaFRiYXR1OGlHNjROcXNieGhRVzFOQU9UaG05TFExbDVBbmoxb2pRNmJpT3BzMDFnbTBMcXRoeFpvTS1BYmM2ZDVhREJyR3NDSHE1blpzQUx5T0FLN3FmLVlRdFhlWjQzQnBaZ01kRllvVlZCMnBLUk1iNDVmOTg3ejhWdGNGV0lad002RUpwM3pnSEQwZkJiVXNnRTRGUW9lamJTV2lLaWpaeUJzV0tn0gH8AUFVX3lxTE1DSmJDWmdQSnVMM2M0Z29ZeERvWDdJMDZMTElZeVpqV0NsZk4tRUxMOUMxdVk0MzVWYTc5NnNxM3dzZjdtRG1hdVJfSEt6OUVwck5OeDdqTFF0UG5uMUYxVFJ1ZmlSTGwxVVZ6ZlRxbFVfeGtjRVQ5Z0QwNXloTVYxN3llT3EzWE1IVWJqbWpUVVg1RFFON2lTYV9RQXIxNWs5T0h5YTdvb09TcS04OHVUUVl5LVdieHNBMUk4OEtkS01SZC1lUG84dFY4aV9jVUNiUEFSbV8xN3phbUtjcl9yRDZaQllITVNsRXRiVFJTZ2lDMWVwWEZ2dl9FeQ?oc=5"
+        },
+        {
+          "title": "Monza: 16-year-old arrested for jihadist and racist radicalization",
+          "original_title": "Monza: Ein 16-Jähriger wurde wegen dschihadistischer und rassistischer Radikalisierung festgenommen.",
+          "original_language": "de",
+          "summary": "A 16-year-old youth was arrested in Monza on charges of jihadist and racist radicalization.",
+          "published": "2026-09-02T07:00:34+00:00",
+          "source": "Agenzia Nova",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNTJmZDd1LVd5SFRpSUotUUdLd1RoX05UMmhSYXh0LTI5SEVjQ282VGpyNWg1SC1PZ1JzZWg5YVNDSHg2c0tIOV9JOENxbHY3Y3N4MGI5WVA2dy16cEZXbUtzZngtcVJwTzNocjZ5UVhveHNyOEFpZWtJS1ltQkxjQ01Ta0pRRlBPemctdEJBZjlwVjB3blFSd3hJMl9PVFMzVWRCenNXMTNGcUo2eDBadW43aGU0LTFVbFFPUHl4emRCWWY3aHNlRmpJVWNYeklYY3NJMVB5SkdqVVcwUFVQLUZlNFJRVWlYdzBhcXoxbXZZT2VORDRLWmVpdm13WDNUa1c5UmdKV21aRWdqY2hmTnV6Q3pvZw?oc=5"
+        },
+        {
+          "title": "Monza: 16-year-old teenager arrested on charges of jihadist and racist radicalization",
+          "original_title": "Монца: 16-летний подросток арестован по обвинению в радикализации джихадистских и расистских взглядов.",
+          "original_language": "ru",
+          "summary": "A 16-year-old teenager has been arrested in Monza on charges related to jihadist and racist radicalization.",
+          "published": "2026-09-02T07:00:34+00:00",
+          "source": "Agenzia Nova",
+          "url": "https://news.google.com/rss/articles/CBMi8wdBVV95cUxPSEp5eWtQZmV0cERyMEdwZXdMd3hUZmZyRHkzZEhGWllPN2Vrc2Q4V0ZocW90VjhGVUJTRmxnMmNlOEI4YW5BWHVNMjhsc1UweHRJdlJkeWNmRlBRdlR3Rk5NYTlrVDd6SjhFVFV2ZjZGdHBDQ2NBZEthUmJuV3BMV0d4VkVhZTJrRy0yaUFNMkpUel93RXZYRWZFSnRZVlZtM3JHNDdIUUM4SmtHcjFtUzZKYm9maHVqVHJjOVIwVHBabnJ2RzZEdlE2VTJaTE92Z1V2N2xrMGhCN2otZDVtbVQxa2ZodEhlQ0stOG1EazNiVzk0SkwwdFVUSmJiSU5LZHNVd2M0dFFfQ0E5ZzdIMjU2RXJHLXBKQmcyZWhVUm9qTk9wSjhEamxFeXFEaTBYcnNsRGpPcGNJSUxmVEFObzRNam9IV3VkS19TS3NKRmZxaEZ6RjJ6U1RIWi1RM3huS3BJN2ZNaU1ONWU0SFNvVXB4WEZFTHN1dkJ3SmVEcGZQMnBtTnpDUHpoRDd1QTNGSVpSQXVvcV9pRDdsRy01by13aGRFOXFkRzJWWElQenJtVmNlMmlVTmZYeHgxXy12ZTNZeGFCT2lRQ2p2VGdGbG5ldkE5NTNQOXdmSkFfaEhjdi00V0RyRXRCSXk3azFZaDUtMUdaTTk5TDBtelBab3d0UEk5dkgwTFIyS2tXZVRtbDFwSS1CbDdOTzhvZC1paFNmWmNzTUxSVmZmQzgwbnRnVHJIOFJQTkpEalVBcTBOZEVMMTB0Q3hNVUhKSjFqY0FLLXpvZkdvaWxLU1pWZGRIY1FRcDIycWVUUXVQNnlYZWpxWGppTG5tSEpGNDlvMTA4d3RncWk2NHNKeTFPbE1NbzRBVm1ZZHhMbEpnNDZvUER3MEtsQzQ5QjBleUhiX25Wc3Fvd1FtUFI1ZDlzNXg1dXRfWEFvYlp6dmQxd1RreUd3clNTb2U0dHNMb2JKa2pUS2x0VkZBR2h4VzhoNm45WTU2a092MTFmclQ4X1B3RUVrV2xEdEZtY2lTcFc5Rmh5bkZIbEQ2eDFPdklxTGQtdFdrMmFHZl9ZQXQ1VU00YnI2UEp5NWhjM2hPUzEyZUJSbjRLYlZ5S2lueFkwVDFCV1hkakxaUFhvVzk2VkdXTkpxRlFsUnItUkJFc3VJLTEteVMteDFMckhWX3VIUXhZMDg1clZWLTEyUGU0OHZrQTh6b3BJNkxYd3V3QnE4amQxTFR4NUhpVnBMcGQ0cXVLODhaTkJON2FvMUdETHNZUHlNckZ0QzlaS19CX3lTWldQNjcyZjE4czlsd0NxdmZUQzViOWh4NVJaN1FwclloTk0?oc=5"
+        },
+        {
+          "title": "Praising jihad, precautionary measure issued for 16-year-old from Brianza",
+          "original_title": "Inneggiava alla jihad, misura cautelare per un 16enne brianzolo",
+          "original_language": "it",
+          "summary": "Italian authorities have issued a precautionary measure against a 16-year-old from Brianza for praising jihad online.",
+          "published": "2026-09-02T07:38:16+00:00",
+          "source": "AGI",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzJkTzVsRnNxZjNzSi1iT05XcDF2bjdMN2FIUWFYMTRFWUktcVpUcHVzalVpR1gwdnMtMlN3TF80SDhXVkJVS29NZVl5MGZRaG13NlJxRmV6ZTFSQ2NUT1htakFzeEVXSGFURGpIWDBUSV9yWENmQWtKVWNPeTYwUExiOGdMRFlXdV9WVHh1a9IBlAFBVV95cUxQM1l6enpzUUVWSm8xWmMtdFM4R3VBdHA3d0hVcG1TM0dKaWRabFBLajJNcnczdnFaZzZyQnRpOE1EY091c3QzbHJ4cjNnclZWLXpxNVJBemh2MW83MWlPekt5UTJ2Tmd4TEJTNnlqZVlNY2EtMDhXYUk0MTJpbTllUHh4TGcxeFNaOV8ydUJ0TzVXY2l0?oc=5"
+        },
+        {
+          "title": "16-year-old praising neo-Nazism and jihad placed in a care community in Italy",
+          "original_title": "Inneggiava a neonazismo e jihad, 16enne collocato in comunità",
+          "original_language": "it",
+          "summary": "An Italian 16-year-old who praised both neo-Nazism and jihad online has been placed in a residential youth community facility by authorities.",
+          "published": "2026-09-02T08:15:43+00:00",
+          "source": "news-24.it",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHBybTM5Y3YyendCVkhMUGhWcmlVX2g0aGN3bXp3UWl6aDRjd3dabzFrVnNCb1dUT0Q2cnRFdm9TVGRoUW9QLUlRdGk0RTVJZjJEMGJOMk42cElOVnpwODJSNEJBRW55clBDam9WMlNCWXlGcVhCbUQwVlFJMl9VcDhuNUEwOHRFVGtMSXVEcUs0OGpoTi1VUmNvTU5HMDNF?oc=5"
+        },
+        {
+          "title": "Monza: 16-year-old arrested for jihadist and neo-Nazi propaganda with a killing guide at home",
+          "original_title": "Monza: arrestato un 16enne per propaganda jihadista e nazifascista | In casa una guida su come uccidere",
+          "original_language": "it",
+          "summary": "A 16-year-old was arrested in Monza, Italy, for spreading jihadist and neo-Nazi propaganda, with investigators finding a manual on how to commit murders at his home.",
+          "published": "2026-09-02T10:32:35+00:00",
+          "source": "IlSussidiario.net",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSGRvckxHUGV2VVpfcTQyUTRsVTBzbnBCamtQejM1SWEzN1VJYXRFNFBvdzNaXzU3WWxxNUM4V3lFVHRZWHFiNXZkOTI1VnFiWk1DVU42RkVEQVFKN2E3WkJZNXYtWG56VTlZdWlZNWNYLWgyY2xrcFZUZHBWd1did2JETWVIV1p5RjVkd3ZYQXVudTBqb1o2NWI3b1U5alN6UzlDUV9pOHVza01LZEw4Y2tvbWFJaFlRNmtjelpXR3lHcGJ2YVhnUmpKMzd5aG1tbGl3TW5yZnM4Y2o20gHiAUFVX3lxTE5Xd0xIc0QzYTlwcExWMm1XVUJaeXpaTExaS1FLRVY2RVZLUU83VjZTXzI1Vzg2MklYYWJlM1FIWDhhRFd5akZ4S2hKdVhRcFpJRzdiQXJQOWxjME1lVEtyM1o1V0xncU9hVS0tYWtYbzNJdXpKZ0JBMlJqSTYzMFhhSUxIb05NVWkwTXJMTFZ4bm00UlE4TWlyZ0tINmxUSkJrMWVfMmpSVUtqUUNzX0M2a2VLVXNHUnpqMUVCMlBJM21IYmw5SzBNV05fV19iOC1YZUlVWkg1ZzRYTjRia25yQ0E?oc=5"
+        },
+        {
+          "title": "Monza: 16-Year-Old Arrested for Jihadist and Neo-Nazi Propaganda with Killing Guide",
+          "original_title": "Monza: arrestato un 16enne per propaganda jihadista e nazifascista | In casa una guida su come uccidere",
+          "original_language": "it",
+          "summary": "A 16-year-old was arrested in Monza for jihadist and neo-Nazi propaganda, possessing a home instruction guide on how to kill.",
+          "published": "2026-09-02T10:32:35+00:00",
+          "source": "IlSussidiario.net",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV3dMSHNEM2E5cHBMVjJtV1VCWnl6WkxMWktRS0VWNkVWS1FPN1Y2U18yNVc4NjJJWGFiZTNRSFg4YURXeWpGeEtoSnVYUXBaSUc3YkFyUDlsYzBNZVRLcjNaNVdMZ3FPYVUtLWFrWG8zSXV6SmdCQTJSakk2MzBYYUlMSG9OTVVpME1yTExWeG5tNFJROE1pcmdLSDZsVEpCazFlXzJqUlVLalFDc19DNmtlS1VzR1J6ajFFQjJQSTNtSGJsOUswTVdOX1dfYjgtWGVJVVpINWc0WE40YmtuckNB0gHiAUFVX3lxTE5Xd0xIc0QzYTlwcExWMm1XVUJaeXpaTExaS1FLRVY2RVZLUU83VjZTXzI1Vzg2MklYYWJlM1FIWDhhRFd5akZ4S2hKdVhRcFpJRzdiQXJQOWxjME1lVEtyM1o1V0xncU9hVS0tYWtYbzNJdXpKZ0JBMlJqSTYzMFhhSUxIb05NVWkwTXJMTFZ4bm00UlE4TWlyZ0tINmxUSkJrMWVfMmpSVUtqUUNzX0M2a2VLVXNHUnpqMUVCMlBJM21IYmw5SzBNV05fV19iOC1YZUlVWkg1ZzRYTjRia25yQ0E?oc=5"
+        },
+        {
+          "title": "Police Raid Home of 16-Year-Old Extremist in Italy",
+          "original_title": "Ha una fascia con la svastica e la \"Guida all'uccisione\": blitz della polizia in casa del sedicenne che studia da terrorista",
+          "original_language": "it",
+          "summary": "Italian police raided the home of a 16-year-old minor found with extremist materials and a killing guide, identifying him as a suspected terrorist.",
+          "published": "2026-09-02T08:05:00+00:00",
+          "source": "today.it",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNclRsYVp5M2k3clpMQnV6aXdsa3ZvSFM3dlJCNDRJby1rMVhtRTBwU21oM1BDVlYyMDhmbmVrWVlSWTFhN3c0TVdGSnZpZU0tMEZuWTFrYVFHOU1kLVBicXFrc3dLSGtBeEl0alNfWkVsU3Zvc05LWWxyc2dSVUM5R2locWE0YWtDS0lES2pmVmJmOU1TY096dEZBZGtIQdIBngFBVV95cUxPT0tMZ1AtT211UmZZcGxPUF9OaTJ0N3lpZ05WWmJFUU1DRGJnaUU0R2hLdDd5ZGtQUEI5ZHpxWXQ1ZXdlWDZ1cVctNHhwN1M0SnliU1Jjamw1Q05ubG1WVHlTb3B4X0QxeWZvSU1hSEpXd2FLZVlXOGVISjQzakh2THI2ZWhHLURicVZYeklNamZTZWtFaThDSjh6VUpoZw?oc=5"
         }
       ]
     }
