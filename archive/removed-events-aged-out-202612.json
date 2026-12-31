@@ -1,5 +1,5 @@
 {
-  "removed_at": "2026-12-30T17:54:37.765004+00:00",
+  "removed_at": "2026-12-31T05:54:59.574552+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -29277,6 +29277,489 @@
           "published": "2026-09-03T06:04:57+00:00",
           "source": "ulianovsk.top24.news",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzNBbTRtUGFHakJFd3J5OGFWMUZYWlMtdGhVeENicDhrNHRHOFlsSmdkcDRWLUdmSV9aaDQxX0M3eE9WZGlIVkhTdlI5N1FheEJ1TGJXNVRXalpYRlFJMzhENWtqZi11U3lqVHhLRExoc2xCTU9pRldmb1BpVy1UcGJZSkhyUU5kRC1KQnBvNWZKd1lOXzdCZ0lpdGVFUEhiVlhF?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "84fcbaa389922c81",
+      "incident_id": "inc-9e1af0cfa29b3354",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1UNjU4Z0l2VTR1MVVKdzByNDdQd3JNWWRzY2VzX1VTM29BcTBhSW55d2ZfLW5lWUgycHFmNGUzVnZnQVF6dnhieA?oc=5",
+      "title": "Hezbollah explosive drone intercepted, IDF strikes southern Lebanon in response",
+      "summary": "An explosive drone launched by Hezbollah was intercepted, and the IDF responded by striking militant and terror infrastructure targets in southern Lebanon.",
+      "original_title": "רחפן נפץ של חיזבאללה יורט, צה\"ל תקף בתגובה מטרות טרור",
+      "original_language": "he",
+      "source": "ערוץ 7",
+      "published": "2026-09-02T05:48:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "Hezbollah",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Israel",
+      "region": "Southern District",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete militant drone attack by Hezbollah followed by IDF counter-strikes.",
+      "related_articles": [
+        {
+          "title": "IDF: “Hezbollah launched 2 explosive drones at our forces, we attacked southern Lebanon in response”",
+          "original_title": "צה\"ל: \"חיזבאללה שיגר 2 רחפני נפץ לעבר כוחותינו, תקפנו בדרום לבנון בתגובה\"",
+          "original_language": "he",
+          "summary": "The Israel Defense Forces report that Hezbollah launched two explosive drones toward Israeli forces, prompting retaliatory strikes in southern Lebanon.",
+          "published": "2026-09-02T05:53:47+00:00",
+          "source": "ynet.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UY0Q1elhxa2pYLWRyYmU5VVhOZjU0Y1BuN2gwR0V0LVhQNTZoVDZUS0drQkQ5Tk1SR0h2UURzY1VEN010ekNsSG5sMWpjeTFsdnFMa3hxakFnMmdR?oc=5"
+        },
+        {
+          "title": "Hezbollah launched explosive drones at IDF force; terror infrastructures attacked in response",
+          "original_title": "חיזבאללה שיגר רחפני נפץ לעבר כוח צה\"ל; תשתיות טרור הותקפו בתגובה",
+          "original_language": "he",
+          "summary": "Hezbollah launched explosive drones at Israeli troops, prompting retaliatory airstrikes on terrorist infrastructure.",
+          "published": "2026-09-02T05:56:38+00:00",
+          "source": "jdn.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LSFFjU2p4dnRCZnlJVm1aUURtWkljMThQVDRKNG9VRnRfejlidXlTeFlCWml2YTB4WVk2RDVEQmplUEotWlcwMjhwQQ?oc=5"
+        },
+        {
+          "title": "Hezbollah launches explosive drones; IDF retaliates against terror infrastructure",
+          "original_title": "חיזבאללה שיגר רחפני נפץ; צה\"ל תקף בתגובה תשתיות טרור",
+          "original_language": "he",
+          "summary": "Hezbollah launched explosive drones, prompting the IDF to strike terrorist infrastructure in response.",
+          "published": "2026-09-02T07:09:30+00:00",
+          "source": "אפוק",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xUkppWXdWSDZzNzNTT1ZFa0luYnR5T1NKcGpXUDc3R243QmFXUUhWeVpGcEFGMjV3cVBoZENMNTdmZ0dLZ0ZaOA?oc=5"
+        },
+        {
+          "title": "Hezbollah launches explosive drones at Israeli forces, IDF responds with strikes on terror infrastructure",
+          "original_title": "הלילה שיגר חיזבאללה רחפני נפץ לעבר כוחותינו – צה”ל תקף בתגובה יעדי טרור • צפו שני רחפני נפץ שוגרו במהלך הלילה לעבר כוחות צה״ל ברכס עלי טאהר, אחד מהם יורט בירי הלוחמים ולכוחותינו אין נפגעים. בתגובה תקף צה״ל תשתיות טרור של חיזבאללה באזור נבטיה ששימשו לתכנון והכוונת מתווי ט",
+          "original_language": "he",
+          "summary": "Hezbollah launched explosive drones toward Israeli forces on the Ali Taher ridge, leading to an IDF counter-strike on Hezbollah terror infrastructure in the Nabatieh area.",
+          "published": "2026-09-03T00:15:16+00:00",
+          "source": "0404",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzS2R6b2tyR1NMWlVUa2ZyYk1STF90WThoaG5uQjNqZkR4elV5aVZreU9CZ3M1Vm93YnR3bEtzU09icG11bzRsNkVn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8d0c9835f6ff5aed",
+      "incident_id": "inc-0bc6d783a7995bba",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkFGUk05dTczcGNacjZHalRNM3Q5UjBQV3NZVmJOeTZmeWhhREZNNDlTX01DR3oxdU9HOUNBNGpQSnlZb0w3X2t4cmZSZldjcGp4WDNRRkJCbXZfamhIV2VFbXJmenliUjE3cVZ1ZWQwZmNKNGJDVFVYX3V0emt4S281VGJSRmItS2RCVjF6b3QxMzFoRFFpdVJLeUwxbHdkM0VWdDlhNWpTMWNLcTZzSThvSjNIWEI5bndaZWNLOEjSAcABQVVfeXFMTjAyd21MMm83Q1lSbEFEVDdnd2J4T0plVTlfOUFpVVIwWlhFajRpNE14U2l5TlhUY2JrTDZvd2Q4WnFqTVpvTlJuWWl2VUUyWWIzdElzd0k5UnVQcS1KZjN4bnZpT0dMU3JEendOSVFfUUhWYms4OVRTT1JaMmhOajlNZ1RiOVV1M2RSUnVFVWRDYjV4Ny1kVFVkWGRHazZiSTgzc2hka2M1dmlRN0h4ZkdHRVBnZWc2Yjd4d3NxZXBS?oc=5",
+      "title": "SBU: Terrorist Plot Against Russian Opposition Leader Prevented",
+      "summary": "Ukraine's Security Service (SBU) announced that a plot targeting a Russian opposition leader has been thwarted.",
+      "original_title": "СБУ: Предотвращен теракт против одного из глав оппозиции РФ",
+      "original_language": "ru",
+      "source": "DW.com",
+      "published": "2026-09-02T05:07:54+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons",
+        "Attacks",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "Ukraine",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete disruption of a security plot by intelligence services.",
+      "related_articles": [
+        {
+          "title": "SBU and HUR thwart FSB terrorist attack against Russian opposition leader",
+          "original_title": "SBU and HUR thwarted FSB terrorist attack against a leader of the Russian opposition",
+          "original_language": "en",
+          "summary": "The SBU and HUR prevented an FSB terrorist attack targeting a leader of the Russian opposition, specifically a deputy commander of the Russian Volunteer Corps.",
+          "published": "2026-09-02T05:10:08+00:00",
+          "source": "Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVVFvOXMwSEhRX1Nod1duRVZ6TzFhXzgzTGFBek5SX240MUdPOFdUbFFBWm5pTjZ6OW81bmFMV0xkMkdxTU5SMWJYdTJLRmRYb0lUQVFDT0xZbFoxcXpUWHNoNjczWFpSeFh5eE8yYVNHdHZSaW54MmlSWkJQT3luQW1VNzlOaWRMS01hVkw3SHdwUnlLM1ktLXJPQWxyUUQ1VGEwc2tXTHNlM1FiZ0530gGvAUFVX3lxTFBVUW85czBISFFfU2h3V25FVnpPMWFfODNMYUF6TlJfbjQxR084V1RsUUFabmlONno5bzVuYUxXTGQyR3FNTlIxYlh1MktGZFhvSVRBUUNPTFlsWjFxelRYc2g2NzNYWlJ4WHl4TzJhU0d0dlJpbngyaVJaQlBPeW5BbVU3OU5pZExLTWFWTDdId3BSeUszWS0tck9BbHJRRDVUYTBza1dMc2UzUWJnTnc?oc=5"
+        },
+        {
+          "title": "SBU and HUR prevented an FSB terrorist attack against a Russian opposition leader",
+          "original_title": "СБУ и ГУР предотвратили теракт фсб рф против лидера российской оппозиции",
+          "original_language": "ru",
+          "summary": "Ukraine's security services (SBU and HUR) report preventing a Russian FSB terrorist plot targeting a Russian opposition figure.",
+          "published": "2026-09-02T05:10:08+00:00",
+          "source": "unn.ua",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTnpLMWc5S3dkMlpLSllFUms1aVVkb0NfLXBFOU1uYXlYckFaZUpnbXVDS1I2NEdrbXFROHQ3R2FZZko4bHVjZVhTY3hHcm0xUGo1eEJCWG4tNFVJZmJtcHZFOURJcjdVOUZCcnl3a2FaSDk1NXNIYnJQamZ0RWRPNVJEMFZwVFc4Z1ZUR2tkQXJSbnNoalNpR0JiYkzSAZsBQVVfeXFMTk81aGZmR1J6T3JRdmlRa2N0dEx3d0IyUDBTeFF2a2d6bDlTaWxYenpQd0E3TkNEMkVvdVNTMzA5VEpoY2gtbGRkQWVPMXZTOG1RQXM0eVdXUlhoM3ludmpQQjFGSEFqMnIxcWt6dC1LQkltelhacDRlajVhQWh6VnNDbENFNF80Y1VKb1ZGUkpmWElLZUZGUkpzOW8?oc=5"
+        },
+        {
+          "title": "SBU claims prevention of FSB terrorist attack in Kyiv",
+          "original_title": "СБУ заявила о предотвращении теракта ФСБ, в соцсетях пишут о перестрелке спецслужбы с ГУР",
+          "original_language": "ru",
+          "summary": "Ukraine's SBU stated it prevented a terrorist attack allegedly prepared by the FSB, with social media reporting a shootout involving security forces.",
+          "published": "2026-09-02T05:27:00+00:00",
+          "source": "Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TWlA0dDlfSVhjVUhJajQ2ZGhkSW9VTFZBbTFlcTA0ZUZUemlCcm1nQUlRLTVBZWk0c3FhODQ1MjY5bktTNFp0bUZReGR5dGZxUnRtMDFRNXFiNmU2aFRGYjJjclrSAXBBVV95cUxQU2E0WTFRd19TeXh6V1dYZlNoSkYyZTdzRmo4Qnk1Rko3SjhhTEdkZGtmMnlqRE1DUlRrejQxamJKa052ejJLckZfR3pIRTdtODlydnhWWE51UXdNaU5VaVZLclJwQkU3SF9EbVBrRGJJ?oc=5"
+        },
+        {
+          "title": "SBU reports prevention of terrorist attack against Russian opposition figure",
+          "original_title": "СБУ сообщила, что предотвратила теракт против российского оппозиционера",
+          "original_language": "ru",
+          "summary": "Ukraine's Security Service (SBU) announced that it thwarted a planned terrorist attack targeting a Russian opposition figure.",
+          "published": "2026-09-02T06:16:47+00:00",
+          "source": "Новая газета Европа",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR2tfcnV4ZDhDdTFpZ0xidHBOWWNMMGdXVXl3d3dVSWlRUnFfSEFKVmtOUGh4cFhJaUdhY1pCT1oxQXFqZVRUSDR6M0VuX01HY0dIbjFDbDRNYnpSM3VqVDZ4a1kzaXRSVkFsSElIRnZHcU5vSjJDTlhGbF9fX3JJLUFCVlcxWmtBOHRWQUNkc0taMmF1bVBnREU1bTNzMHU5XzlEcDdYXzlITk5BYkhVbEt0SUdCSXdYME5nUzdlNUhBRnpSb3Rv0gHHAUFVX3lxTFBHa19ydXhkOEN1MWlnTGJ0cE5ZY0wwZ1dVeXd3d1VJaVFScV9IQUpWa05QaHhwWElpR2FjWkJPWjFBcWplVFRINHozRW5fTUdjR0huMUNsNE1ielIzdWpUNnhrWTNpdFJWQWxISUhGdkdxTm9KMkNOWEZsX19fckktQUJWVzFaa0E4dFZBQ2RzS1oyYXVtUGdERTVtM3MwdTlfOURwN1hfOUhOTkFiSFVsS3RJR0JJd1gwTmdTN2U1SEFGelJvdG8?oc=5"
+        },
+        {
+          "title": "SBU reports prevention of a 'terrorist attack' against a Russian opposition leader",
+          "original_title": "СБУ сообщила о предотвращении «теракта» против одного из лидеров российской оппозиции",
+          "original_language": "ru",
+          "summary": "The SBU announced the disruption of a planned attack targeting a prominent Russian opposition figure.",
+          "published": "2026-09-02T06:27:00+00:00",
+          "source": "Крым.Реалии",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZFl1NDRubTcyRHN3WnZkZEEtazZBdnhsZWhmMWtNdExpMjdFdjdYSXprN2E1aXFidjhpbFFIc3dlalhsNmFWNERCS29rcndhd3VLWEs5Zkt6dW1kc3EzZF9RZGJialhkdkIyMkJ6MEpFRy1EV3hGUTVyXzEydnVUeUlIM3UwRnNkak5RZ29rT01zbEJmNzJydGtoaURiS1ZpSm1F0gGjAUFVX3lxTFBkWXU0NG5tNzJEc3dadmRkQS1rNkF2eGxlaGYxa010TGkyN0V2N1hJems3YTVpcWJ2OGlsUUhzd2VqWGw2YVY0REJLb2tyd2F3dUtYSzlmS3p1bWRzcTNkX1FkYmJqWGR2QjIyQnowSkVHLURXeEZRNXJfMTJ2dVR5SUgzdTBGc2RqTlFnb2tPTXNsQmY3MnJ0a2hpRGJLVmlKbUU?oc=5"
+        },
+        {
+          "title": "Ukraine thwarted FSB attack targeting Russian opposition figure",
+          "original_title": "Ukrayna, Rus muhalif lidere yönelik FSB saldırısını önledi",
+          "original_language": "tr",
+          "summary": "Turkish news reports that Ukraine prevented an FSB-backed attack directed at a Russian opposition leader.",
+          "published": "2026-09-02T06:32:40+00:00",
+          "source": "qha.com.tr",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXNXWmJ3ZmNDS1J1X2hFSzgtNVRkQ0dOMmtOYU41clFTM0ZOaUUtZzQ0NWFJcmpVTHEtU1hISnpqLVVGOTJQekVjWWRlZVA4dEZ4SV8wdlk2ckpvSkx2cTBoaFVuaG9MU1RUdzhHZ1ZrajhTYWdDYzMyTGJYRWl1aDdNYW5MTVQyLU1iLXVFTS1nM1NZTmtIMmZQbw?oc=5"
+        },
+        {
+          "title": "SSU operatives attacked during investigation of FSB terrorist attack; suspects detained with injuries",
+          "original_title": "SSU operatives came under armed attack while conducting investigative activities in case of FSB terrorist attack: attackers have been detained, and there are injuries, - official reports",
+          "original_language": "en",
+          "summary": "Security Service of Ukraine (SSU) operatives came under armed attack while investigating an FSB-linked terrorist attack case; the attackers were detained with injuries.",
+          "published": "2026-09-02T09:36:00+00:00",
+          "source": "Цензор.НЕТ",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObDhNNkFzYnQ3QmpZdlR0amJqZWpRRGg5Y0tGdEpUOFplYmV2aEVuTmJMeGtIdFhIRkNMalhqRXBkZU85Yl9IUktGblFRUllvWlFZTFBsVFItaVl1a3ZpX0lodkFPM0FhRkVuZmtCRG9HWVJySDhWYll0bldOVElaRmFuemcxai1vcm1LTTFOT0xYMjQ?oc=5"
+        },
+        {
+          "title": "FSB planned terrorist attack against Russian opposition figure, SBU claims",
+          "original_title": "ФСБ планировала теракт против российского оппозиционера, утверждает СБУ",
+          "original_language": "ru",
+          "summary": "Ukraine's SBU alleges that the Russian FSB planned a terrorist attack targeting a Russian opposition figure.",
+          "published": "2026-09-02T09:55:51+00:00",
+          "source": "Активатика",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXZEbElMN2hwSUtOUWFPSlAyUGdQcDVOYWt4ZjlraXVmeHNfUmlOTWpWSmItODlORERkdnFkSzRCMWhvZ2Rka2M0SFpIbHhUUXIzeXF0NTNJY0o0M2lsUVQxVHgxVWpZVExLNjIxVG4zamcyOE1QVEsweVdRMXRTZ2VhMUJ2MGFTa25XVmVJOWYtcEhndFUtb0JFRE9mX0FqY2dJX3BsMldtSVlCVTdROTRTc21CS2VZdGNPeDVmTDU2TzFUR1BVcDdSYkFfalBPeTVqbEpSQQ?oc=5"
+        },
+        {
+          "title": "SBU: Terrorist plot against Russian opposition leader prevented",
+          "original_title": "СБУ: Предотвращен теракт против одного из глав оппозиции РФ",
+          "original_language": "ru",
+          "summary": "Ukraine's Security Service (SBU) stated that a terrorist attack targeting a leader of the Russian opposition has been thwarted.",
+          "published": "2026-09-02T12:33:34+00:00",
+          "source": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkFGUk05dTczcGNacjZHalRNM3Q5UjBQV3NZVmJOeTZmeWhhREZNNDlTX01DR3oxdU9HOUNBNGpQSnlZb0w3X2t4cmZSZldjcGp4WDNRRkJCbXZfamhIV2VFbXJmenliUjE3cVZ1ZWQwZmNKNGJDVFVYX3V0emt4S281VGJSRmItS2RCVjF6b3QxMzFoRFFpdVJLeUwxbHdkM0VWdDlhNWpTMWNLcTZzSThvSjNIWEI5bndaZWNLOEjSAcABQVVfeXFMTjAyd21MMm83Q1lSbEFEVDdnd2J4T0plVTlfOUFpVVIwWlhFajRpNE14U2l5TlhUY2JrTDZvd2Q4WnFqTVpvTlJuWWl2VUUyWWIzdElzd0k5UnVQcS1KZjN4bnZpT0dMU3JEendOSVFfUUhWYms4OVRTT1JaMmhOajlNZ1RiOVV1M2RSUnVFVWRDYjV4Ny1kVFVkWGRHazZiSTgzc2hka2M1dmlRN0h4ZkdHRVBnZWc2Yjd4d3NxZXBS?oc=5"
+        },
+        {
+          "title": "Security Service of Ukraine and HUR prevent Russian-planned terrorist attack against Russian opposition figure",
+          "original_title": "Security Service of Ukraine and Main Intelligence Directorate of the Ministry of Defense of Ukraine prevented a terrorist attack planned by the Russian Federation against a Russian opposition figure",
+          "original_language": "en",
+          "summary": "The Security Service of Ukraine and the Main Intelligence Directorate thwarted a terrorist attack planned by the Russian Federation targeting a Russian opposition figure.",
+          "published": "2026-09-02T05:09:00+00:00",
+          "source": "Судово-юридична газета",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU25ycHZVdnh4ZGlGc1ExMENhWC1iMlJ0SXA4UmhvNVM2SjRsbk1sLUxoM0xManVaeXpPNDRqSElKZ3BnT25sT2V4V3JUSUFEOHpoMmttQlhOUnZ6UHZuU1hveTFnV3BJeFR0ZmZrcDhSN0cyZ1VoT2pqMDcyYjBKcFRDVGdfb1BlaUZXS29ZN0hhWW9UcS03TzZIMGJIQmFYT2pwTUZ6MER1RjB1ZWRmS2ZaQ0hVbnZWeHY0?oc=5"
+        },
+        {
+          "title": "SBU: Terrorist attack against one of Russian opposition leaders prevented",
+          "original_title": "СБУ: Предотвращен теракт против одного из глав оппозиции РФ",
+          "original_language": "ru",
+          "summary": "Ukraine's SBU reports the thwarting of a planned terrorist attack targeting a prominent figure of the Russian opposition.",
+          "published": "2026-09-02T05:07:54+00:00",
+          "source": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMDJ3bUwybzdDWVJsQURUN2d3YnhPSmVVOV85QWlVUjBaWEVqNGk0TXhTaXlOWFRjYmtMNm93ZDhacWpNWm9OUm5ZaXZVRTJZYjN0SXN3STlSdVBxLUpmM3hudmlPR0xTckR6d05JUV9RSFZiazg5VFNPUloyaE5qOU1nVGI5VXUzZFJSdUVVZENiNXg3LWRUVWRYZEdrNmJJODNzaGRrYzV2aVE3SHhmR0dFUGdlZzZiN3h3c3FlcFLSAcABQVVfeXFMTjAyd21MMm83Q1lSbEFEVDdnd2J4T0plVTlfOUFpVVIwWlhFajRpNE14U2l5TlhUY2JrTDZvd2Q4WnFqTVpvTlJuWWl2VUUyWWIzdElzd0k5UnVQcS1KZjN4bnZpT0dMU3JEendOSVFfUUhWYms4OVRTT1JaMmhOajlNZ1RiOVV1M2RSUnVFVWRDYjV4Ny1kVFVkWGRHazZiSTgzc2hka2M1dmlRN0h4ZkdHRVBnZWc2Yjd4d3NxZXBS?oc=5"
+        },
+        {
+          "title": "SBU and DIU foil FSB terrorist attack targeting Russian opposition leader in Ukraine",
+          "original_title": "SBU and DIU prevented FSB terrorist attack against a leader of Russian opposition",
+          "original_language": "en",
+          "summary": "Ukraine's security services (SBU and DIU) prevented a planned FSB terrorist attack targeting a leader of the Russian opposition, detaining suspects.",
+          "published": "2026-09-02T05:10:08+00:00",
+          "source": "Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORWFaekZhdUk1UmliZDRyeE5sOUVSNzNGZHZyLTk0VUh0OVZocTNqVk45dE9ueHF1TmhPeHdOT3ItLUt2N0lwX0hPSEhXdFBIcHFqNkdIZXJtbWdCcEljWjRETGdGNm5CNkdUMHZhRU55d2oxdE14MUpuNzB2ZmZwRThDbEpNNURhdHlxX1VnUS0ydWtEdG9DdmZvbU5NMnZfX3otX3lTVXg1MGJlN1BJZtIBrwFBVV95cUxQVVFvOXMwSEhRX1Nod1duRVZ6TzFhXzgzTGFBek5SX240MUdPOFdUbFFBWm5pTjZ6OW81bmFMV0xkMkdxTU5SMWJYdTJLRmRYb0lUQVFDT0xZbFoxcXpUWHNoNjczWFpSeFh5eE8yYVNHdHZSaW54MmlSWkJQT3luQW1VNzlOaWRMS01hVkw3SHdwUnlLM1ktLXJPQWxyUUQ1VGEwc2tXTHNlM1FiZ053?oc=5"
+        },
+        {
+          "title": "Details revealed on failed FSB plot to assassinate Russian opposition figure in Kyiv",
+          "original_title": "Failed FSB terrorist attack in Kyiv — the name of the Russian opposition figure they wanted to kill has been revealed",
+          "original_language": "en",
+          "summary": "Details have emerged regarding a failed FSB-directed assassination plot in Kyiv targeting a Russian opposition figure.",
+          "published": "2026-09-02T06:38:15+00:00",
+          "source": "Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNcFkyZFNaWjAxbktPam5kUmYtWnZVeC1uSHdXRjhxSVBwaG5LaUpUazhJeFdpUHBPU1dQcV9kNWZFSEt0d2hvSTZtM25mTGZGQkJnTWFoWXRyZDRXdzNCbWNYay0tWkx2UGtQQnVyTmhVV2NmU19uTW9qNjBDYkNfZ3dha0MyMnNfdnRyVThFamJJN2ZpUi14c1k4LTBPdVpyUEdJb1RRaUZCQzlwd1RuWDJ0QU1tWDhaVm9yN3NOX1R6ekRIdjl5ejFyWUVGOFI0ZTBoVUN4dVktNWRNUzJhMWJJVHd2SjFiRzdaNThkaExKSGtjRDlIZHM1X2dVMTBveWo5bUFrRHhUbWpSVnNmWHdERdIBkgJBVV95cUxQODR1WVR4VmplMVViYUpSQXd3bUluQ0s4dl90dUpZdUJjWnBteTM3Rkt1dHZBNVhaNG9oR1pMQm12QlJ2Ym14NDhwbm43cER1V2xNSXlndllhZlQ3b213eUlrd1FUd3c1NFZWeWwzOEJkRDZzajVTRlFQUkFmOGxIOHBJSVlPRUtqY1d1N1VuVFVKS0pkNV95UVVMUUFGNGVVZGMxOTRzT2xpVmZjV19vSmV3ZlFjbGNKazZ4MXlyYTFyRnpkOW1OdXRYZ1BWZGlEYjlvNGNDcDVpRktZSHU1WlBXQk5zZ1pNbXFTLXg2RjJWUVBmUFdpYjFQb3hfS1k0dmhQXzRLSjVTUkkyLWZwODln?oc=5"
+        },
+        {
+          "title": "SBU and GUR prevent FSB terrorist attack against Russian opposition leader, detaining suspects",
+          "original_title": "SBU, GUR prevent FSB terrorist attack against Russian opposition leader",
+          "original_language": "en",
+          "summary": "Ukraine's security services (SBU and GUR) state they prevented a Russian FSB terrorist plot targeting a Russian opposition figure, resulting in detentions.",
+          "published": "2026-09-02T07:00:22+00:00",
+          "source": "Interfax-Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRTnF5WmFKTE9jMTd4VmE2THZYSkRSMFNRSXBuX3RnNW8zUm1kRzMtTFBDZG1obVZTbDM2SGVmbFV3V29JY1RfdXdGUFprRk1kek5Bb21mUGNsYWxLVEdZQWFB0gFnQVVfeXFMT2hZNVN0MHNNc3ZIWUVJYm1zbG9na1JWRDFIWlRVYm5CeDFqZVpyRHlVZDRkZUJ0MHE4UGhGYWRUdkNkdzVRZW1iclhJb0pJR0tIdEFPbW9DS0F0V3pkTjBMb0l2ai1tcw?oc=5"
+        },
+        {
+          "title": "Shooting in Kyiv during SBU operation to thwart terrorist plot against RDK officer; Budanov responds",
+          "original_title": "Shooting in Kyiv: SBU reports attack during operation to thwart terrorist plot against RDK officer; Budanov responds",
+          "original_language": "en",
+          "summary": "The SBU reported a shootout in Kyiv during a security operation aimed at neutralizing a planned terrorist plot targeting an RDK officer.",
+          "published": "2026-09-02T09:22:00+00:00",
+          "source": "LIGA.net",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWWUtWFhNWmc2RnEwWUhjLVJZdkhCeE1UV2hMLS1OekpscEMxT1ZCUC16aEstY25rdEZ4S2RXYWtZb0dCZkhrellVUzFoZjNBSndXd253VE1JU0hxWUw2V1NzNFBSaU9yM215TkNjdVpXUWpYZmVya0x2YlJEejdpZXZQcjlFSk1lZHlwb0xoR2FDTWJrOGh3THV6OTkyYjJCeXo0VlFvSUxYbG83RGx1SUlCUVVPTzRoSUxtekI4RUp3TUJUZEs0LVdlaDBfWFFaQ2RIY3lzeFdZa0YyNUpuQk9WQVlCSmPSAewBQVVfeXFMUFZkMklwVVY3U2xNc2Vlc1FGQVp3bndMc3R3WlpGbEs3N2ItX3ZMR2g4ZGJ6S0JTbU5tVEJTb3BNNHhSLWo3YmgxdldVUElUbjliV056eFRsZWJHQV85ei1Yd3RlZV9HVGw2dnlXdXpuRzJHSEo2R1p6V0h4aEtORXAyRjFDeU12RFJqeUsxZkVuSkdtV1BMRklhbEJtZzc3R1VCR0lkdjZwMFhsRzhNemd5ZW1OSUpKY1dNcC1xOUNOWWdwc3h0cXBDWlJCdi1LelhBeEdnMW5MNUpsUFNQVmNIR0dITktWc01IcEU?oc=5"
+        },
+        {
+          "title": "Russia planned terrorist attack against deputy commander of RDK, source says",
+          "original_title": "Russia was planning a terrorist attack against the deputy commander of the RDK, according to a source",
+          "original_language": "en",
+          "summary": "According to an intelligence source, Russian security services plotted a targeted terrorist attack against the deputy commander of the Russian Volunteer Corps (RDK).",
+          "published": "2026-09-02T06:29:46+00:00",
+          "source": "LIGA.net",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMl9OVmpwZlFmSU5LTTFFSTdWbDVHenZtQk9ON0R1cUo0eG5kQjlsekJ6R0RRVFVqblRJaHI1LXM3T1hRci0wSGVpRURMeXhIZHh3ZmlSMldPbXhwaG4tMGx1eDR3bGpkeWRPY21GZVgwVmRtQzhkTHJhbC1qU0Vremd4S2VwYk85dTVncmdZbDI2SHVnWkwteUdvT3BrdzVHekNobVVuMEF0RXYwQkVZWDhfM3BuRVczSTlXVEkyMmNMZE1qUVhLM1VJWVFTakXSAdQBQVVfeXFMTjVReEI4YXhUNTlWcE1acEN1Q0JvbEI4V3BBQ3hJQlpkc1luQU9yMEg0NGFHNk9FeWZ0RnhzcHpjMUwxQVdpTjlGRkYyWW0wQkdiS3RjSjhjSWozUWVQbFQ3MkJBazJTV1JMaE5CNXphSmFPV3hhZVkzUm5ZbTUtN3dLZlNyMGxGT25vVXpwZVptbkRHTUlIZm9fT2txczBCRW1DQUNWUTJiLW1wNEdBaFJtMks0ZUNPY0RIT28xM2EyalRnNGJqT0pQZF9PWVEtR2N4VkU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9cd361d4191ce98c",
+      "incident_id": "inc-77625ef39b4a5ae0",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNl9rU1ZQNEVLT2p4N1FzcmpCRndwMDhKQWg0UDVYUVNpRjNyYVV6QjBjZGU4UktfUG9NcklMY1ZrcTJGWFVEY3Y5dC1kZ08xdTRwUThEb21CNGNWU2tkRDRQYlY3U0pkdFlHb0dlemx6bjYyU1YzSk10REhfTVV5RkJnd3cxdnFlWHRBcTVLMGcyZGhBTnZERjJBTDFhbWhDSGNsT0g3aGt5ZXZ4b05ERHU5a2FwVEZJUlZsNjdNLURXN214VE8yUlNyVVZTT090LVpUdGlBaTUyZXPSAdsBQVVfeXFMTTZfa1NWUDRFS09qeDdRc3JqQkZ3cDA4SkFoNFA1WFFTaUYzcmFVekIwY2RlOFJLX1BvTXJJTGNWa3EyRlhVRGN2OXQtZGdPMXU0cFE4RG9tQjRjVlNrZEQ0UGJWN1NKZHRZR29HZXpsem42MlNWM0pNdERIX01VeUZCZ3d3MXZxZVh0QXE1SzBnMmRoQU52REYyQUwxYW1oQ0hjbE9IN2hreWV2eG9ORER1OWthcFRGSVJWbDY3TS1EVzdteFRPMlJTclVWU09PdC1aVHRpQWk1MmVz?oc=5",
+      "title": "Spanish police investigate over 10 individuals arriving in Ceuta for suspected jihadism",
+      "summary": "Spanish law enforcement is actively investigating more than 10 border crossers in Ceuta for suspected jihadism, citing online activity and criminal records.",
+      "original_title": "La Policía investiga a más de 10 invasores de Ceuta por yihadismo: \"Se mueven por internet y tienen antecedentes\"",
+      "original_language": "es",
+      "source": "El Español",
+      "published": "2026-09-02T04:30:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Spain",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports an active counter-terrorism police investigation into multiple suspects arriving with suspected jihadist links.",
+      "related_articles": [
+        {
+          "title": "Police in Spain investigate over 10 individuals arriving in Ceuta for suspected jihadism",
+          "original_title": "La Policía investiga a más de 10 invasores de Ceuta por yihadismo: \"Se mueven por internet y tienen antecedentes\"",
+          "original_language": "es",
+          "summary": "Spanish police are investigating more than ten individuals who entered Ceuta for suspected ties to jihadism, noting online radicalization indicators and prior criminal records.",
+          "published": "2026-09-02T04:30:00+00:00",
+          "source": "El Español",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUHh4S041Q3dyMVJoZXNDV0cwTzdaZlNhbWt6b0J1T1haZEpRUzF6WGtEdDdmN3MyS1ZPeW9oQU16TzM4QkVXS3A3NklMcUVFeHNnal9UTnVjRU5KX3h2Z2JIY2swUnJkWHE0OTVyZXBHZl9rcV9tbEJZdEFQTUNRUlg3cGNmZXc1TVMyOHRxV28wSHFkazJIT3FIOC1RX3dmSkhvYVZGQTluQmFINVp0Xy1Pbkd1d3M3ZDN6SjR3UWUxQmVWTXhJYUlWSm9BbEJ4Rm83QVJn0gHbAUFVX3lxTE02X2tTVlA0RUtPang3UXNyakJGd3AwOEpBaDRQNVhRU2lGM3JhVXpCMGNkZThSS19Qb01ySUxjVmtxMkZYVURjdjl0LWRnTzF1NHBROERvbUI0Y1ZTa2RENFBiVjdTSmR0WUdvR2V6bHpuNjJTVjNKTXRESF9NVXlGQmd3dzF2cWVYdEFxNUswZzJkaEFOdkRGMkFMMWFtaENIY2xPSDdoa3lldnhvTkREdTlrYXBURklSVmw2N00tRFc3bXhUTzJSU3JVVlNPT3QtWlR0aUFpNTJlcw?oc=5"
+        },
+        {
+          "title": "Convicted jihadist recruiters identified among individuals entering Ceuta",
+          "original_title": "Identifican a condenados por reclutar yihadistas entre las personas que entraron en Ceuta",
+          "original_language": "es",
+          "summary": "Authorities have identified convicted jihadist recruiters among individuals who recently entered Ceuta.",
+          "published": "2026-09-02T07:22:43+00:00",
+          "source": "La Veu Lliure",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWw1S1pPVE5lSzFqbERRVU9rWm41N1Q1NmJNVkJfa1U4SmtiTXc3MFRRV0s3WGVNMGlkZ011ZFNGS1JlcGtWenhQZzlWU3FncDg4TTBlRFhBR0FHV1JDRnh6Y0s0dXJVM2dibEFiNm05dzN2amo5dm9nX18tdDl1SEdvQUNZS042TGNQSzdVa3RMaVk?oc=5"
+        },
+        {
+          "title": "Convicted ISIS jihadist recruiters detected among illegal migrants in Ceuta",
+          "original_title": "Detectan entre los inmigrantes ilegales de Ceuta a condenados por reclutar yihadistas para Estado Islámico",
+          "original_language": "es",
+          "summary": "Gaceta reports that individuals previously convicted of recruiting jihadists for the Islamic State were detected among irregular migrants arriving in Ceuta.",
+          "published": "2026-09-02T08:05:44+00:00",
+          "source": "gaceta.es",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWXhRblhhVmZGMDl3QWxFU3dTdmcxY0tBakxHb0hjakc3akI1R1NoTnNfTUl3RFhmczljT2VfRXQxYzYtWTc0MVhqYmpURF9kamllMU1BcFZfNFVlS28tWjZLeWdXZVZOSkwwMDJqYVl6ZmNWbU1jYVpUQVBuNmxEWmNfbWUwOFQ0NURKUTFiTFFKeGF3akVHWjdKWm0xVFZTQ3Y1TnBYRnRpRG1HdllGTDdzSW1uc1N4RnpDeVNXU3VxV1NmbFJMRkNFRU1zZzkxMHB1N2hFMHk1NTd4bXZv0gHkAUFVX3lxTE9wenY4ZkIzTGp1TDAyVURpWjVNX1JSZlRWSjJ5MERsR2FSa3d6X2tDc2thZnRNRi16VGE5Z3pPVE1BUGUybUI0RTVQRVZaZF9wTl9QdkM1bWNoSnFoNHVDT2RRb0NkcTFBUHd2eGwwUWZSYXczeG9HbWZRb3JXWFlNUmpQaWtpM1N6NUlzVFZJdzd5ZmZIM0NiWHY5M0t6U3htbjFTNXMwQkxTbGFUZE00NWhLQ2hmbTdaNXg5WUk4V0ZFbm56UDB1NDItMzZ2YThYMlBjME9hSEtobG5uVmhrTk9aUw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "318d4c37dccf4ea9",
+      "incident_id": "inc-b00aa4931c90c73e",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQndWVm1DUno2N2VTd0dRazBwSlhtN251NU9kUDBoS0xlNzM3LTFRb19LeWlJTER1U3JDV0VCQXctckx6U29OZm0xNXpSdjFKNG5OdjhMdzVuanRqZ0pYTnVUNDVLb3NyY2pTQjdLczNybVJfbFdTSnJqcXBnNkRoVTdvSVFhazRXSmVGX2VXa0lUUV9ndDFjcFdWZ0s0WHFXYUlpYWoxenlSZ3M5Nkd5SFY2d0ZBNjNUT040bmxOR0pNY3BXYVplX2MyVnpVb0NheWQwRWVsSHd5Y0RfbDhKVjVVNzBRMzRSYV9WZA?oc=5",
+      "title": "Man arrested in Malartic for apology of terrorism in filmed video",
+      "summary": "A man in Malartic was placed in police custody and investigated for allegedly promoting terrorism in a filmed video.",
+      "original_title": "Un homme arrêté après avoir filmé une blague à Malartic : prolongation de sa garde à vue pour apologie du terrorisme",
+      "original_language": "fr",
+      "source": "Linfo.re",
+      "published": "2026-09-02T04:09:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "France",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Describes a concrete arrest and police custody for terrorism-related online content.",
+      "related_articles": []
+    },
+    {
+      "id": "55c335d4edd270ab",
+      "incident_id": "inc-3bd71593b273ffb2",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUdVYmgxTU5lWUZnMXdQTEVyOERURkZHZXkxZVRENVBMclVWc3RJWmFRbmo1TmpKTGdvcjdqQ055cUgydzFqenJOTnhKaTZfUDUwTjRybVFrWjRtcjhmWWRZR181NXExdko0QXFtUUQ4a2ZQTlhDTzFJN05rNzdDcko0cl9qaGFYSk5QSmd4VjdUMklp?oc=5",
+      "title": "Terrorists Cut Off My Husband’s Head, Shot Me, Borno Survivor Narrates",
+      "summary": "A survivor in Borno recounts a brutal terrorist attack in which her husband was killed and she was shot.",
+      "original_title": "Terrorists Cut Off My Husband’s Head, Shot Me, Borno Survivor Narrates",
+      "original_language": "en",
+      "source": "LEADERSHIP Newspapers",
+      "published": "2026-09-02T03:46:26+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "Borno",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "First-hand account of a concrete terrorist attack and casualty in Borno, Nigeria.",
+      "related_articles": []
+    },
+    {
+      "id": "082a67f2450b6117",
+      "incident_id": "inc-042866eb64f58ec2",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbWl2MG1aRlVrOVpLQ2g1SjBDc18tOXlWMGRqTW1OSUhaZ0FjdmFnZ0FDY0hZQ0pnYWhYWmlsckxGcmlRb3hTMVc0aGo2cUpBWUVkRVlRUzRxNC1sYUVnSlBIeVptOHozMHlVdTAtNVk3R19sSm9yLWt6RUw1RkMzSVlwUmktUVNiQVNrV0JHc1pKZVJQYmc?oc=5",
+      "title": "21 terrorists killed as troops crush string of attacks",
+      "summary": "Military forces successfully repelled a series of militant attacks, resulting in the deaths of 21 terrorists.",
+      "original_title": "21 terrorists killed as troops crush string of attacks",
+      "original_language": "en",
+      "source": "The Express Tribune",
+      "published": "2026-09-02T01:26:20+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Active counter-terrorism combat operation in which security forces successfully repelled attacks and neutralized 21 terrorists.",
+      "related_articles": []
+    },
+    {
+      "id": "175d5bc64c666887",
+      "incident_id": "inc-ca22205a2aa0d3d3",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxTWZaNVg3S1RQU1NkQlQ1UGtiRlVkbzlKVU9jYTRfZjktVXQ1Z2Fvd19oSEk3U1lPeVVSLXVFZy1pWjhEdldVRQ?oc=5",
+      "title": "Simultaneous Security Operations Against ISIS and Houthis",
+      "summary": "Security forces and military units carried out simultaneous counter-terrorism operations against ISIS and the Houthis.",
+      "original_title": "عمليات عسكرية وأمنية متزامنة ضد تنظيمي \"داعش والحوثي\" الإرهابيين (حصاد اليوم)",
+      "original_language": "ar",
+      "source": "الصحوة نت",
+      "published": "2026-09-01T21:05:50+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Yemen",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Concrete simultaneous counter-terrorism operations against terrorist groups.",
+      "related_articles": [
+        {
+          "title": "Simultaneous military and security operations against ISIS and Houthi groups",
+          "original_title": "عمليات عسكرية وأمنية متزامنة ضد تنظيمي \"داعش والحوثي\" الإرهابيين (حصاد اليوم)",
+          "original_language": "ar",
+          "summary": "Daily roundup details simultaneous military and security operations conducted against the terrorist organizations ISIS and the Houthis.",
+          "published": "2026-09-01T21:05:50+00:00",
+          "source": "الصحوة نت",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80ODZUUW9lSFhQaFJ1S2tkUXVtRnNCZWVIY20tMDJNODl1aDJjVHlxeTdReENULWhqMWdDbk1JUG1mWnczNUQ0RjZDS2NiUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2794bb91d1254d49",
+      "incident_id": "inc-4e15e5115637d447",
+      "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPZmx0NW1VdXZQRVk4Z3Njbkk2U2tHOXZrSmRkalBSSmZqY2h1WjRRUTNOa0ZfektNZDFMbWlyZHVXSWo1VlBDNUhTWkE0M3k0TXJ3QXl6SERZalNBVC1Pd3dBcFlaaU5CTTJyVHliMElDX3hFcS04WXF5SlZpV3JJVUs1X0txazhXSXZnNWJuLThMN1RMNkY0YTVSSjNKS2ZoV3RJVi1GM3EtbThhTktvajZzOHNzekZRb3BORS01MWo4cnVCZ2JRUnNZVkQ5YzZGTEZCVktHcC1ZUE5OQTFiOEt3YUhlRU50ZUc3NGt0aTNXQXZKX19uQ3Bnd2xpcWhoU0xkWEFmM254YU5yaDByVk5UN2wzdnhSRkpGRzRmdm1PTU9XM3JxZFZzSjJfTlM5NWM2aGtXV0VTMXU4dUhKRjRYZzRuYldvQTNTbzNCeVZCQlZ2VThpTm5EQU95VnNTNE1xZWYtclZDb3RVaFJGSTFGZnZfRURvSW9zQkNPYzVMSTNIUk50NlIteWQxZ3BWZTVzaWJRUXdxQk91bWFScjdrbmlJb0ZLZ25xMXJsSThZM05ITGpoX25ZaGZhend5eHI5QlVKaGp0N3lndVdtamVIdUJ1TFg3OVdnZzlhaFQ4bWdHTUJoaXBPendnanBjSWU0N2cyYTJNczBl0gGCBEFVX3lxTE1XemtCNlYyVXl2aHlMZkd5aWllX21oTHV5eFhaTzBwMk5KNjlZX1RFWGtWZUFLMUFlTkhmU1hremhJVEpRNkg1S0JxN3QwWnlBZlpZcXFuQndjcmdmUGI4R0FMVkZaTzNxbk9aRG9IRDRTSFc1YTdfdjBwbXAtdVFTLTdybDRLZFY3N3BxWFMzU1hiOFZlbmp3MENqQlJEamJFY1dORDVFakNiellXNDlpZVhjZ002UXRzeE5MZHJvc0VIWnM3T01DSDhYWFB3UTVmMl92dk1UYzl5NHFkY2hVV1J4TnVHTUozNXBjSG9fdTFUajFTQ1BzUXFpWUR0dGJzakluUkZvRXQzRGJicmw2aHZUcHFFd2h5S0s4cF9nT0tKUks5dW5Oamoxcm9fM2FWNzY3YUVYZW1COHAxbGl3SFpJTk1TS0NuUVlvWnpDLXB3TnhnUGdIeXBxT1Z1eTNXRTFSMUhYdTFGVW9ORXZfU2hKaVFzWTc1U1hlajQ1akRzYkM4SXdNSDVtU1Z4dnQ5Z3czT2JYMjhVNTEyU1FvVkZhR3VHcUhzTWFRT2NJVHZZUEEyRkN2Vmo5bHZPM2ZQX0FTOXNwa1k1bnlSWnAwRVVBaFFzd3pCOFNBYVBfSk5Xc0Q0VXN6RXZSZzYxX3lueUtRODNzMU95dmNXWnNaNUE?oc=5",
+      "title": "Smuggling cell uncovers Iranian shipments for developing Houthi 'suicide boats'",
+      "summary": "A dismantled smuggling cell has revealed Iranian arms shipments intended for developing suicide boats used by the Houthi movement.",
+      "original_title": "خلية تهريب تكشف شحنات إيرانية لتطوير \"زوارق انتحارية\" حوثية",
+      "original_language": "ar",
+      "source": "العربية",
+      "published": "2026-09-01T20:50:00+00:00",
+      "category": "Weapons",
+      "categories": [
+        "Weapons",
+        "Terrorist Financing"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Yemen",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete counter-terrorism operation dismantling a smuggling cell and seizing weapons components destined for the Houthis.",
+      "related_articles": []
+    },
+    {
+      "id": "1f376566a0062903",
+      "incident_id": "inc-0ad45c27750674ea",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YREgyRmJ0RThvUUNraEdwYUNabURGcGxfcmpwcFpoTGpld2JWNEN0dDZMVXJ4VkxIenJvRHBveUVwdGdHbzdjNEhpQXhwTEJDWVBnOWpBckhaMHpxOHpNUHBmZEs?oc=5",
+      "title": "Kurdistan Region Anti-Terrorism Unit: 10 bomb-laden drones shot down in Erbil airspace",
+      "summary": "The Kurdistan Region Anti-Terrorism Directorate announced that 10 explosive-laden drones were intercepted and shot down over Erbil airspace.",
+      "original_title": "Kürdistan Bölgesi Anti Terör Birimi: Erbil hava sahasında 10 bomba yüklü İHA düşürüldü",
+      "original_language": "tr",
+      "source": "Rudaw",
+      "published": "2026-09-01T19:20:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Iraq",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Counter-terrorism air defense operation shooting down multiple explosive-laden drones targeting Erbil.",
+      "related_articles": [
+        {
+          "title": "Kurdistan Counter-Terrorism: Coalition downs 10 booby-trapped drones over Erbil without losses",
+          "original_title": "مكافحة ارهاب كوردستان: التحالف يسقط 10 مسيّرات مفخخة في سماء أربيل دون خسائر",
+          "original_language": "ar",
+          "summary": "The Kurdistan Counter-Terrorism Directorate announced that the international coalition intercepted and downed 10 explosive drones over Erbil with no casualties.",
+          "published": "2026-09-01T19:20:00+00:00",
+          "source": "شفق نيوز",
+          "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxOWGlVZGo0NDBwUUhWb2s2V1dSNFY4dW9taWJyUXRzWTdjLWoyaGl3NVFVVHJodnI1aFRGRVhIc19KbFAtOXN2aTItYmpNb0x0bm03M1M4a0FXMl91cDRtY3RXbTRQT3hWMTJhc2g2WGVaaGtFbkJKYUZnZWRtUE4xOVVOYnFHZ2xnYXF6Ym94cG52MTlHell5RjNhZVg5STNlTkNCOVk0dVRrV0tTTWxGQjNXU2NSUDFDa1RuRldNWHNhRVBUbmtaRy1WdEt1amdGTFBRMDlrNVQ5cVZxVmM0MERZN0dtQU9RS1J3QjhmV1hqOWVIVC0zX3F5QUdNdDZDRG9EZW5TbnFEWVdnVTFhOFZWX05CT2M2SE1rMXlRU2QwazFJYnFZMk1FanEtMnUtZmZuY3ZuOGhIY0J3LWdJSkZveWswUXFXSVN6SUJWRzU2cnlKX3VnN01NOF8tSTFKWWd4eWFZTE1DUlpEQUVfVkpRLUs0cGdMMk5YY0tqb0M5TTNQM2szQjRQaEpzVWFrdl9fXzlfMlFXUkpWbWs0bjVQaVM1aHRaVkszdFZDQVVlaWNSQW4tM1NHUU9xb2pUUS15NkZRalpFOWtCbXpHdURlTnlMcGdnaS1fcDlKOG04X0dTNV9CMThnWU52TmVEc1labjJJQUpfYmZOS18yNm1NTXFxSEk0dWdfejY1RGo5R1hQQnJJMnJWcVB2NlAwV0hvUTR2SXZkVkFaTEgyZXZmUnR2TThPMlZ6bkZUNjV1U0tzT1ZrVlVIXzQwRHlyV0JWWGNmc1NrWGJncnpzdEVPRlJMT0xpRE45YTFGWHRBc0xwaEZVRWFqd2JaZzBTTkNCTld1MURNV2RvUHl3?oc=5"
+        },
+        {
+          "title": "Explosions in Erbil and security source confirms two drones shot down",
+          "original_title": "انفجارات في أربيل.. ومصدر أمني يؤكد إسقاط مسيرتين",
+          "original_language": "ar",
+          "summary": "Explosions were reported in Erbil, Iraq, with a security source confirming that two drones were intercepted and shot down.",
+          "published": "2026-09-02T04:07:00+00:00",
+          "source": "alarabiya.net",
+          "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPb19oYk9zcHVLUVExSGpPX1ozYjVhWC1hQ0x2WlJpQ3YwWE1mM3ZvZG40VGNMYXk0RDlKV0xwSHl1NHM1cm5QN3pCQUI2cjNzTjVHZnlhdlhKOWN3bUIzTWVuQlZYUmYyZ0tXZUVsLUk3bTFKcXVVNTBoWUZFeXNDNVZmVEItbEUzVHVwMEp2S01KMXgwbU9pS2pvRUZ1eUZfRTlTYUY2bG1iSHZFM01XQm1hZ3h6X2k1VVpCZEFicmlnUVlhNlYxSDMtYTBXX2hFemtQSVBCbzhuOC1RY0Uyb0lWRHlGQlBkLS1GVDQ5cjk3d0hVcGRMYnJYUVFFcDRDcl96ZzdabFgwaVZ5N0hPVGUwYU9rOW5TN0lnUHNNY3RrUHRvWXM5RzJXODFjcnNKSUMtYmk1UDVTOHFpT2g4djN4cTEyb08wX09JN204OF9taGhlNkJGYlM4NG9FUUpnblpCN25yMHY1TkdHWW5oVzRkeDJmcGtUUWV2TVEwTmgwSjgwMUtUY2p5d0xPMmJRSk5VYUJOVEpjcTlpSzF1enFhaEw0ZzZ0blVjd1RKcG1vSmRGbXpR0gG3A0FVX3lxTE9vX2hiT3NwdUtRUTFIak9fWjNiNWFYLWFDTHZaUmlDdjBYTWYzdm9kbjRUY0xheTREOUpXTHBIeXU0czVyblA3ekJBQjZyM3NONUdmeWF2WEo5Y3dtQjNNZW5CVlhSZjJnS1dlRWwtSTdtMUpxdVU1MGhZRkV5c0M1VmZUQi1sRTNUdXAwSnZLTUoxeDBtT2lLam9FRnV5Rl9FOVNhRjZsbWJIdkUzTVdCbWFneHpfaTVVWkJkQWJyaWdRWWE2VjFIMy1hMFdfaEV6a1BJUEJvOG44LVFjRTJvSVZEeUZCUGQtLUZUNDlyOTd3SFVwZExiclhRUUVwNENyX3pnN1psWDBpVnk3SE9UZTBhT2s5blM3SWdQc01jdGtQdG9ZczlHMlc4MWNyc0pJQy1iaTVQNVM4cWlPaDh2M3hxMTJvTzBfT0k3bTg4X21oaGU2QkZiUzg0b0VRSmduWkI3bnIwdjVOR0dZbmhXNGR4MmZwa1RRZXZNUTBOaDBKODAxS1Rjanl3TE8yYlFKTlVhQk5USmNxOWlLMXV6cWFoTDRnNnRuVWN3VEpwbW9KZEZtelE?oc=5"
+        },
+        {
+          "title": "Ten UAVs destroyed over Erbil by Kurdistan Anti-Terror",
+          "original_title": "Kürdistan Anti Terör: Sabaha karşı Erbil semalarında 10 İHA imha edildi",
+          "original_language": "tr",
+          "summary": "The Counter-Terrorism Group in the Kurdistan Region announced the interception and destruction of 10 drones over Erbil.",
+          "published": "2026-09-02T07:01:27+00:00",
+          "source": "Kurdistan24",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43Z2tWR19HTlh1NFk1cnBGeUFjUVR2b2NycHdKMThlak9RSkdJMnVkSXRUMVR4WTV4ZkxUZGJHc3pVN1IwcTBqOE9FZ2xIMEZGcXVBVTlB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "31a10bf78b0c10fc",
+      "incident_id": "inc-9a5b30cf3dec1ea3",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUFUtT0Z3a0Y5dFB3ZDhwTmhEaVlhZDVaaWZ0VVhvMldHUm9aQTBJamR3VzRFS3o4TG9qSGROc2x5bmhvQ0N3cHdFQ2k1OXU0QVFjNEtfSm5hWGpHR1dPNld3RzNLZmtyMFlTZXp0Q0dqSXVZUXI5YlV2SFRrdjVrNGF0WlItc1BWSnJSX2FmUTRUQlE3Tnc?oc=5",
+      "title": "Daesh intends to establish strongholds in Mozambique",
+      "summary": "Reports indicate that the Islamic State (Daesh) has intentions to establish operational strongholds within Mozambique.",
+      "original_title": "Daech a l’intention d’établir des bastions au Mozambique",
+      "original_language": "fr",
+      "source": "Africa Defense Forum",
+      "published": "2026-09-01T18:03:45+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "OTHER_CT",
+      "country": "Mozambique",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Operational intelligence report concerning ISIS expansion plans in Mozambique.",
+      "related_articles": [
+        {
+          "title": "Islamic State aims to establish strongholds in Mozambique",
+          "original_title": "Islamic State Aims To Establish Strongholds In Mozambique",
+          "original_language": "en",
+          "summary": "Analysis and reporting on Islamic State's strategic objectives to establish permanent strongholds and expand operations in Mozambique.",
+          "published": "2026-09-03T23:43:47+00:00",
+          "source": "Eurasia Review",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUZPWkRzS2x6UVBPWFhJaUdTNlZHQzBEUjlLZTQzVmhqaUpCY0JELWVUdmc3ZmhwRnJfV1BOUjMweGFZZVp4THVPVjdvYkxETV9HUF9YSTZsakh3Y1VBdElERWRySm1uUUlzbW10Y3pGd1RHN2ZsV2VieER5UmdNbnBfMElrUjFFQ1o1ZlRjVUpqdlEtZ09JRV9zMzRfUQ?oc=5"
         }
       ]
     }
