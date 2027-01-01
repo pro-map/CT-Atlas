@@ -1,5 +1,5 @@
 {
-  "removed_at": "2027-01-01T11:48:15.823257+00:00",
+  "removed_at": "2027-01-01T17:49:28.210678+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -1876,6 +1876,431 @@
       "region": "Western Coast",
       "ai_relevance_score": 80,
       "ai_relevance_reason": "Active military defense and counter-operation thwarting militant offensive movements and missile attacks.",
+      "related_articles": []
+    },
+    {
+      "id": "8f7183874aab0eaa",
+      "incident_id": "inc-a7ee6518d8029e59",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQNDhnSlVKQk1pWVNsd0NFRlVNM05lRDRUR2p4b29rRzVCYWgxbXZkelZQTUQ3Q1JGYXZqd0I3Qk1kWndHQlVYWXhhZXJ3WEI4MkZXUk13Y3RNYXZmSFFUZjRTaEozOFJZeFo1a0E4Y05abmkxeHQ2dG15eXliVXlVeUo5ZjV6bEhBZVZDOHhOdjloSnljcUZmdFpER1NCMmFxRUp3QkxBOWdHMUU1UXBjM3g1OU9sdFNsYW1naGZEcnd3Uk52R3hwXzFmRkxkaGFhMmNJTkpXbmhiLWpna0JpRDU1eVplbHpIeDBqeDVRdnF1ckMtWktqdkE3MUo2LURmcm0xanVGNnhPa0RZWWZVLUZmUW5vV3I2YVQ4ekVzM05pY1VDb1VEUndfcUw5UjYzdVVjQi13?oc=5",
+      "title": "Kata'ib Hezbollah warns coalition forces of decisive battle in Iraq",
+      "summary": "The Iraqi militia group Kata'ib Hezbollah has threatened coalition forces with a decisive battle if they fail to withdraw from Iraq.",
+      "original_title": "العراق: «النجباء» تتوعد قوات التحالف بـ«معركة حاسمة» حال عدم انسحابها",
+      "original_language": "ar",
+      "source": "القدس العربي",
+      "published": "2026-09-03T17:08:36+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Hezbollah",
+      "primary_event_type": "OTHER_CT",
+      "country": "Iraq",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Direct threat of armed attacks against coalition forces by a designated militant group.",
+      "related_articles": []
+    },
+    {
+      "id": "7aea783fa927e062",
+      "incident_id": "inc-63f8b325f00fd3f7",
+      "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxQdXpaTlRrb29FSjUteVF1aEZxSWRsX1dOeG5BVnRwR01MNmpLYjhuRVE2RDZ2VDJpUHRtMVJUX0h0d2VscmVQVFFLSnl6QlhjanpBN2pCMUVnSWNaaFowdkYyMnhXZVVsb0U1aGJEa0dnd2VUVGFIc1c4VURfSWt1d2V1dUtxcjh6elZxYXh1WE9BeVRDTW1OeFVhRk1TR2pYcjVoTzVDa19PT3VJa0ZZNUJTTlRwZHB2Qm5ZVjJFZjVqV3lHbVdydGVfQmNqNEtUWXZ0bUZBQUtWRWFzWmk2d1oyMDFtSjhvbFlUMy1KNDBKbUZHT29rVm04bHUyOGZLSFNWNUVtTkpxb05VLVVjM2VZZVRQREFrcm5xcThoXzg4Q3FVZzVTaEpwUk9PVVR6MThlSFB6TXNZbUdPRjhpSEk3TDBYQ2NTZ0lDTGtLSHBiZThlOFQxTU1JckYwbkJxZXJqSkc0ejBZM3dybDdlN1JFMjI3OHB1QVJJUnFJelY5TXFqb1ZFZXRwaUJDYWVnMUpHT2xIc3lPNkVhbTBseDMzNnQ0bDBHdXVnck05THJZcFFuajVQWENaYWw4cWhkZGhaMEpOcWhRTlRMRTJEc1VvamJzX0dRNzI1dWxZV3B4aFpuOHZoTDZJX1NPTmM3bVhUVmNGOVN3Wld2bU9pTWJLdEVuemhkcEFYZExoTk5UWkRhZXhnR1FsU2NtZzNXTUg4RF81cFdONkpxejBlaXg0Q2V5OFVSaGFRajFRcUp0M1dHdEF0YnlNdml3MXhYV2NPM1h2N3ZVMEVvTE9zZXlwSy1KQ1RHd19RNnJwZmVsN3FmWmJTZ3R1aDdBTE8wdW5abXJJSUx3Uk1zMjRQVnQ0ZjhmWkt6OWdrN3lqNHdIR3JSMTBVNjcyNWZLVHlnWWJEMzNvVDZ0TWl0US1nWTVR?oc=5",
+      "title": "Lebanese security forces dismantle security network linked to Hezbollah and Assad remnants",
+      "summary": "Lebanese security apparatuses are expanding their ongoing investigations involving a Hezbollah network and remnants of the Assad regime.",
+      "original_title": "الأجهزة اللبنانية تتوسع بتحقيقاتها مع شبكة «حزب الله» وفلول الأسد",
+      "original_language": "ar",
+      "source": "الشرق الأوسط",
+      "published": "2026-09-03T16:38:39+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Hezbollah",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Lebanon",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Counter-terrorism security operation dismantling a militant network.",
+      "related_articles": [
+        {
+          "title": "Lebanon dismantles a dangerous security network linked to Hezbollah and Assad remnants",
+          "original_title": "لبنان يفكك شبكة أمنية خطيرة تابعة لـ«حزب الله» وفلول الأسد",
+          "original_language": "ar",
+          "summary": "Lebanese security forces have dismantled a hazardous security network allegedly linked to Hezbollah and remnants of the Assad regime.",
+          "published": "2026-09-04T11:32:48+00:00",
+          "source": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxQWkRRaFZhcFRxc3MxX0loMFNBQzdTMEFjVWxNRWpFSl82TFRBMzlNbUU3T0lnNG91Y3FfVlNFaGVxZFBqLVh5OEZRQnAtY3h2ZUVNZGhSdHMxTkpZeWstMFV6d0UtQnRrYl84TS1sMFdQRlJwVzViRTdhcmNFUHJqTl9NYlhLRnVjYm5ieDFtZHdwVWJ0UWtBWHRjS2pUSHNsTFVjMHlBVXBqLXBMVWFFNWVVYUNlWVhScFRWOXMyYTlPWFFHSmphMFhaa3JIWXRma2VaT0x2WWg2QmZZWm5jNGNscGlfM0hhX2FuX1hTWDV3Tm9kRnFfUGxjeG5JVzBmSDA2WEVMb19GTzNOUTR2R081LTFHRTdJcnhQNjNSTHZrSnBOOXZrNWo5N1ZhZzZuZkxiSzBrRkExZkZyRzlQMjRYRnJDQzBsZFpCSXg5U25wbFd6a2FDaWVabzAwSFNXV2VUSVNsc0owd0UwNnFad3VIczBFNnZEbmZpNnk5b2VPaFN5cVA0X3I2T3dtVTFybjhxVGs1NGwtZkxiU0pOdEJqYlBHQkNFS0wtbklYdXA1Qkc3OVJsdUpLVGpsTXhNMDZFS3hkM0gwSVBfNWUtTDRsM3ZWOVlQT0phNW4zRUpEWU5TUHZ5RzZETDZqQ05HdWRwWERjTjZMT3BrTUhrUEswZWw4SDlxLVFTRHRMeUNmZDNxYllQY3RFVGJYVjV3bk9aRzF5b0RCZHRQcVhmQmhNVXgzd0tjbklaWFlOZDZabDJYSEhuTERZR1l4UkZrZXpLd0lmeVhzVE01YS0xOEFJWDd6aTBWX3F2UFVLWkdHZ28zb1hXMHlZbTJNSlR2X2NUNkxLelAxZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2669b8a6fee2685d",
+      "incident_id": "inc-2edef23dd94029e5",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EcV9zUTV5OUg3VmplbnFkNFJKVlhadlBFT0hVVm1TcVNUeHc5US10MWl1TkR4TUpNTXBfX1pHWFNvaHphT09oTDZRamhXQQ?oc=5",
+      "title": "Detained motorcyclist identified as a terrorist",
+      "summary": "A motorcyclist detained by law enforcement has been identified as a terrorist.",
+      "original_title": "Мотоциклист оказался террористом",
+      "original_language": "ru",
+      "source": "kommersant.ru",
+      "published": "2026-09-03T16:25:53+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Law enforcement apprehension and identification of a terrorist suspect.",
+      "related_articles": []
+    },
+    {
+      "id": "986b269f6f8889ea",
+      "incident_id": "inc-a84503d18355e114",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OUUhPTExHWU5Xc1BKZ3VTb0l4MHd5bERGNmNRY2hweXhWYkl4MnpOZEV2WTkzRVVsdXVCRW0yMUo0enVsUmtFUmlpeTZocFhWMTlabWpRLTFCN2JfSzg4?oc=5",
+      "title": "Al-Shabaab seizes control of visa and passport system in Somalia",
+      "summary": "Intelligence reports indicate that the Al-Shabaab militant group has seized control of the visa and passport issuance system in Somalia.",
+      "original_title": "\"إنتليجنس\": حركة \"الشباب\" تسيطر على نظام التأشيرات والجوازات في الصومال",
+      "original_language": "ar",
+      "source": "صحيفة الأيام عدن",
+      "published": "2026-09-03T16:10:37+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "OTHER_CT",
+      "country": "Somalia",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Major operational development involving a terrorist group taking control of state administrative infrastructure.",
+      "related_articles": [
+        {
+          "title": "U.S.-trained commandos target Al-Shabaab hideouts in southern Somalia",
+          "original_title": "U.S.-trained Commandos Target Al-Shabaab Hideouts in Southern Somalia",
+          "original_language": "en",
+          "summary": "U.S.-trained commandos conducted operations targeting Al-Shabaab hideouts in southern Somalia.",
+          "published": "2026-09-05T14:31:26+00:00",
+          "source": "Garowe Online",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSEpqTFY0elM1dWFBUE9VZmR2M2tNNW9RZXBneWh0OVMtbGRROEN1NjhiNzZ6anlEQmJhNV9hQ3A3cWlRWlo1eGJyY2ljY003em92b3E1Qnhod2FlRVMwM0NyM1JnLTRmdFZyX1VlaUNKSlFSNUplTEEtY0hJbzduaEpGLVV1WHAzY3NhdWFFLW1HSTFfdGNxemFLVkYxWk1VNlpUMlBfS0I2b1RoeW92SU5ZTQ?oc=5"
+        },
+        {
+          "title": "UN approves new AU force to take on Al-Shabaab in Somalia",
+          "original_title": "World: UN approves new AU force to take on Al-Shabaab in Som",
+          "original_language": "en",
+          "summary": "The United Nations has approved a new African Union military mission to combat Al-Shabaab militants in Somalia.",
+          "published": "2026-09-07T14:00:05+00:00",
+          "source": "NewVision.co.ug",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjI2OElycnFsNjNkMmVCMWhaZkhnS2NNeW1vXzI2UG01dHE5c1lDUjRPbDNKUGtfTjk2SjlyeUJranRjWDY4UDJTRm9mcldXVzc0UVpOdlJXZk1LcjJGaTdtaTdkeVZhOTF2TkVMT0w4SXFaQmItN2ZRWE9wM1FOUUdrQ20xdG5SLVJqR0VrTmw2eWE0YUIzWjE3OUxoUlpsRG1HTzRjNzc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "40556fe562ff967f",
+      "incident_id": "inc-d9ee18177b3ab49a",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR3lRd0dSV29EUE5KejNSSUYtSGVKU0lXNFdQdjZXZ25qS09xaXNxaGVuZ3BxWEFEVUFtSGU2cEdpRExLeVh6NV9xWkZIVm93LURzY2lpRmZONXNkQno2WW5nVG4wV1BtTUl5M3F3VndUeU5SRm9GTDNTYmZsN3pLandpUG03WnZ4TUZIRGpVaVVsTkhqYkRCbFIzZDl0ZUZ5ZE1jS25CUjR5Q2w0bWdSY2ZNOXVyRDM4VC1RWE9iRU9kbE9nbnJWV0FCTFp0RkFSeENFeDlTNHJUSUNKNjZsOWQ3Mjh4NUJsalYxeDJfWEl3ZjQ1eEhFNEF2QjFGSXo4RjNSdUgtNjBHZ2dsanlJeUtqRUQ2TktpS1hoZ0JxNlRVV2NrRTZ0ZURRR1lFR194aDEwWnhvLU81TkJnTVhkcDVhMHk3RlVjdjVOMDNDWlh5QllL0gHaAkFVX3lxTFBMczZWMW1TcTJBeEU4R3NaQ3FabERjRjVmWHJsXzN6WW9PekhXNm96Qk0wQmJ4dXREME00UVV5U1ZlaHlLX0ZPWUFIcXJqYUVNZjMtVE41VTIyWlg4YU81ZVdpSHdLWGFSejBXeDQ1amdGbnBUREczYWpFeHNwWkE2LUFtMFZTVzJ5dXJaQ2lmLTYxWUVqSTRnTC1oalBUSnI2cnhJYndJRVlmdGVsSUprMDJnSTFFTTNwZzM1U0ZIenJhdm1HdGtsbnJkVUlWcFZLQ0cxWEVTRUpLZHV0X0Z4UGNGQ2NaZGtYb0diNGd1a0pmdEhLZXNvMk5KUHVVYVZjSmVpQVItVVRUS3ZkelJkcWtQLWc5QVRRWmxZa25HNmNZbVFVdE43LXdEOFRuY1hWZlo0WTNmYzRoSnFRa2FrSXdjckhXRGdFX3BsZFA4em1HYldMVWZ0aVE?oc=5",
+      "title": "Intelligence and security forces arrest wanted terrorists in Kirkuk and Baghdad",
+      "summary": "Iraqi intelligence and security forces arrested multiple wanted terrorists under Article 4 of the Anti-Terrorism Law in Kirkuk, Babylon, and Abu Ghraib.",
+      "original_title": "4 نقاط صينية وبنية أمنية جديدة في الشرق الأوسط",
+      "original_language": "ar",
+      "source": "الجزيرة نت",
+      "published": "2026-09-03T15:25:29+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Iraq",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports multiple concrete operational counter-terrorism arrests under anti-terrorism legislation in Iraq.",
+      "related_articles": [
+        {
+          "title": "الاستخبارات والأمن تلقي القبض على إرهابيين مطلوبين وفق المادة 4 إرهاب في كركوك#",
+          "original_title": "الاستخبارات والأمن تلقي القبض على إرهابيين مطلوبين وفق المادة 4 إرهاب في كركوك#",
+          "original_language": "ar",
+          "summary": "الاستخبارات والأمن تلقي القبض على إرهابيين مطلوبين وفق المادة 4 إرهاب في كركوك# عراق اوبزيرفر",
+          "published": "2026-09-03T17:33:00+00:00",
+          "source": "عراق اوبزيرفر",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQdnBZQkZlcG81RVZmSEN3dllZNG40NE9uM3JBRWJzT1ZpVk1JYmRjaTczSVMxakxFUTllbml1eV9uVmlkVG9OX1hhMFEtQU1pTndrTWJPYlkwVERpVU91V0dJMFNwNHVZRGFpMi1ZZGtCaFVoVmw2Z0x6SXlDSXFRQXBlbDZhVjZ4dlZ5eHIweVpqVkFHbDJPam85bDdjSWFYVThnUHdEVmYzVFhGcVZYbEk0alA5MjNuaWt1cEdKYV9RZGhEbmtZcXYxZDlUa3FLc2FsUHM1NDdRcEhNajZYallxbVpNcXBXdFh4c3VNQlNWeHZMaWR5cmJDeGNxdFFGc3E3amxtU1lqemV3c1Z2TUhUZDFnM0ZCX1NrWjYzYmZkMEg0VEM1c3N5RHRSUEdJTjNuWlVYWFNEb2Q1YWctSE1SY3NnQQ?oc=5"
+        },
+        {
+          "title": "Babylon Intelligence and Security apprehends a dangerous terrorist wanted under Article 4 of the Anti-Terrorism Law",
+          "original_title": "“استخبارات وأمن بابل” تطيح بإرهابي خطير مطلوب وفق المادة الرابعة من قانون الإرهاب#",
+          "original_language": "ar",
+          "summary": "Security forces in Babylon province have arrested a dangerous terrorist wanted under anti-terrorism legislation.",
+          "published": "2026-09-04T15:37:18+00:00",
+          "source": "عراق اوبزيرفر",
+          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOSGlzUUVkR2thRG1CSkViNUhvVk1tUWJkdTczbmZ2SHVjWVdHVTIyUTVfT0tjT1FrWUNOMnVzNFMzZnhsNnlVZDhtSHhNeXlvTE5GcGJNajZBRDZYN1ZsMXc5YTdXZW5oemhXWmFMbUQ3ZExQTTF4OGh2VnhDbkhSaUd1N0dENGhyWlA3UGtoNHV6WHRFZ2pqeEdOT2VtRDJUVDUtalZVV1lKUVowVDF5WkFVT04tVk5QaGNTN2ZIUDRVTnkyQjNCZnFyZDdWdXpsT0Ficm1OOXA4dTFfOTVLY2VmcWlQdWN0bTByUW1uTGFrMVJ3TEpoOGlTNUQzaUFVY3NsVDV2TjZJbjN3a2FnVnFHOUNjR2J4aXB0ZHdmcWVEcmo5Q3ZEVUdDNEVUOHBfWWRYOXZXaTVnckFYeFE?oc=5"
+        },
+        {
+          "title": "Intelligence and security forces apprehend a dangerous terrorist in Abu Ghraib",
+          "original_title": "الاستخبارات والأمن تطيح بإرهابي خطير في أبي غريب",
+          "original_language": "ar",
+          "summary": "Iraqi security and intelligence forces successfully arrested a dangerous terrorist in the Abu Ghraib area.",
+          "published": "2026-09-04T19:50:27+00:00",
+          "source": "المعلومة",
+          "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPVzJ1RURoZWFKZVF5Rl84V1NlMlVPUlNndkVZX3RQU0NMTWlwYmhYSVhfajJyeUdxRkdybUZzT2VPMXVGRlQtcWVQZkR1clFYMF9wRktDQ3lZVHh1MnF6bFVtWGdKTlBkNXFaVTgyY1FUQ0JORF9RR09tSFU3d3F2R1EyTDJWYlE1eURwS1VIeHQ1UW9kdUdPMVNFUmcwWUZvRFZMV2oyRmFZYXVRb0xJNGgybDQxR0d3Rjd1bm13aUVjbEU1cV85cHR2dnBteWwwRmotZnVESXNXNjRYdERKMTk1eWZEN3hfZTZJRTZidWtfSTNhZkhnWkxqS1haRElBSFNpZ3pnMTczQjJwN3JtSVZBTzh4RktMdldKYVVHbkhqSTJhUG5oRDgtZDlfZUlwTVdVRzU5TTFMbk1zcGVXRTNrY3JaQ2lHVUVQUTd6SGJoRVFyYy1Vc2RkRUlqMDJPdFpraGo2U21xQTl2cWROemtqWnVvQ19qZzVRQWR0b216aXNRVHVKWm1HRk5HSTlScER3WTRtUGc5bXZjTHZRajEwQjg0NGM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b33a7fe0cd785ff2",
+      "incident_id": "inc-3c1c41b8ec29af6c",
+      "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxOcjkxYmNQRGJjb1l2RDJIRldTeGJ1LU8zSmFWbDhqUjJDSUQtRmwwRVQ4bW4yQXdVNVJnUlRDTGpzQ0plZmNsUi1MVU5Gb1hXVzZCV2w3WE53TTY2WEE0QS1qcElHODFkRE9aQnBjZjd5cVljYVJORHJmbVBNNFZuNklkdnB4d0F3TUg1Rml0Z0tuWlZ1NTRjWUd0R1JCci1RbGg4SS1vbmRsZjJWQWQwcXZQZ2tDSjU4MXFlX1RYM2tGUl9PRGtNRG85dzZWdHYzTGxPQmYtM2ZJYzIyWnlZMXc1dWptZkhOa3dNUlhBcUZRLWZXZnlWX0ZtTy1jNTE1anZJdTh4OHJTcWpGdkxRYk9MZVRkWkhuNTJrLTVxMTl6S0FkejNiT0lWbEU4UHZPbUxPR08wNkljUG1zMElXbWJjZklhcU5WeVAtWk9IMXNNZHZUZXVLMVVpYmkwZUdVVFVYdVpmTWhULTVLRW1CUGQ0Y1NqSHFhWE9tUmt2MzFYS0FXQjBTOXJ1eTdOckZKSktobVMxUHFGQ3JseEJ4Wkl6STRaX0RaWi1jRlljOGhUVDZfSlI2X204ZW9ZWXdjRklXWW9TMzJGdWdxODhESkZqRDVzRDQzMnpUZTdOaTRzTF9RdzI0LVlGdmlnTk01cTJKQ0dvTXpzNHN1dDZ1MjZwUdIBiARBVV95cUxQMV9xNUk0V1Z4SjJub2NISjhXcVN4T2pNMWJDMnZWN3hQOE1BRWE2d3hZbFJrN0FtS1lLV3ZNeWFINjNFUGhYV2Q3S1ZDdG1WTGtSM1BrMlQ0QWwxQ1o1ckhvWHNSczJrRWpucW1TR3RFaFh2YktHbjU3T3EzanROTkN0NDVXa2ZJUVFNNDhOSTNCa08yalFSR3BCeUMwUXVDX3F3aDdjRm52R3h6Uk01T3lnN0N6aHM5Zlg2dl9UUzhHZHpMT1M5VEl2TFBNQUJscTBQLTRvZktWUk01V0ZScHNhNFV5dlZkYkxFelhqV1k5OUdxYXoxRW1yZEpndGVpUVozdzN1ZW5KRVBaeGVna2xBYmIxbWJ2RTBtQTY0SjI2cDV3eUw1TnkyYnlVcnhFN3hqeEZSNURCZE5LWVNyRGQ4NUk5OVppcHgyWURGZ2kyUVRpLU9GNjMxOWN4bjdsOFlkYmF6bklQSmk0bFk4M0FzaG9zUW1fZFR4UTE0czlCSXBCdkZsVmFySE44MWlWeV9rNWlBdzJTampLOVpVREhoWHJncnNPdGdOX09ELTdzU3BhV0w2OVdUSkdSSTcxQ08zNTFadVY2LVhrT2ZsWEtoVkFUQVJsTjFRZmdpbTBrQmZkM25RZC1aTWFkd3JfdlFBNXVpNnVTcGY0NlpwejlOU0Rscnc1?oc=5",
+      "title": "Iranian IRGC arrests 7 members affiliated with Kurdish groups",
+      "summary": "The Iranian Islamic Revolutionary Guard Corps (IRGC) has arrested seven individuals allegedly affiliated with Kurdish armed groups.",
+      "original_title": "الحرس الثوري الإيراني يعتقل 7 عناصر تابعين لجماعات كردية",
+      "original_language": "ar",
+      "source": "Masrawy",
+      "published": "2026-09-03T15:20:28+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Iran",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Reports the operational arrest of individuals linked to opposition armed groups by security forces.",
+      "related_articles": []
+    },
+    {
+      "id": "9d49e13581a139de",
+      "incident_id": "inc-6769ceb67df93f0f",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGtpcFpSNDM5a2RDY3dEcm9HR19zVXlxLUF5SzJZVndyWXNfR3AxQkUxYnVYa3ZOaThSRVNtVEhBQ1UxbmFRNHktOS1aZVdSQS16RVYzbDVjR0NXYlFUZEVMVXNjOXpRWTJiMzlaeU5BMVdDSVNtbV9wN1otNE9oaFVsajhpUXZqc3JBR2dEUU05b0g3SGZR?oc=5",
+      "title": "Two ADF commanders killed in security operations in Beni",
+      "summary": "Security operations in Beni resulted in the killing of two commanders of the Allied Democratic Forces (ADF) militant group.",
+      "original_title": "Two ADF commanders killed in Beni",
+      "original_language": "en",
+      "source": "NewVision.co.ug",
+      "published": "2026-09-03T14:00:05+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ADF",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Democratic Republic of the Congo",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete counter-terrorism operation resulting in the killing of two ADF commanders.",
+      "related_articles": []
+    },
+    {
+      "id": "5073f430cc2da887",
+      "incident_id": "inc-7c0eaf43e22b4d5b",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWpVTFdGcmhOMW1MaWJRSjFFNGVEbkJiajRYWWZKUHpaV3RyZHJQbEpWZm9jRWZaUjdCem1QSzJkeGN6ZlRnNElMU0g1SzRRaE96dGVRT2Y2eHVyU3puUW52TEJuRktEZ21UQmxuU2JnTDByU2xtaVZqVjdGbWltNC1RZGJueVhCRkVEbmw2QldKNnZBdzFrTlZ6SDktazJWUkc2VXpPWQ?oc=5",
+      "title": "UPDF kills Somali ADF commander during Operation Shujaa",
+      "summary": "The Uganda Peoples' Defence Forces (UPDF) killed a Somali commander of the Allied Democratic Forces (ADF) under Operation Shujaa.",
+      "original_title": "OPERATION SHUJAA: UPDF kills Somali ADF commander",
+      "original_language": "en",
+      "source": "NewVision.co.ug",
+      "published": "2026-09-03T14:00:05+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ADF",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a specific counter-terrorism military operation against the ADF resulting in a commander's death.",
+      "related_articles": []
+    },
+    {
+      "id": "c10e7b0aa9d3c153",
+      "incident_id": "inc-6fb0df1ce7a61e61",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRHU3NXJicHVPeWlVcS1XQ0hlbWE0YUZGYkUtbm5DTHBkd1FzbHY0bUlWbl9mYVluU3dIcHJtaEx3TXRHdWRJb1A0S2pBUjJBTVJxZ1R3YUJTVTJxVGgxN3BzelNwUnh1RU9SYW9KOUxBYkE0cjRaZUFrNDBRZ1NzLS1RTFFXTEtYM3R5ME55dlE2UGFhUU5vLTMyTVYwRVdtMkhHemVBQWNkdmI2MkdBeEx3eWVhMEpRYzUwTU9laG5lUEFfUkdNakFhZkRYSXQtX1VWSDlSSTBua0xsSlNQd05JcHhpMzZqNUtqdDNvRURUSGJyRFNWeElJcU1XNEJFNTlCWUtn0gGLAkFVX3lxTFAxdHhZZnBkMGI1MXZ0aVNtNXhmQ0lpeW5qMktZclJVNjRsc2JzRDJuc3NoUnlPdkVxRkduTmFIZVVBdkJnU0toOC1xeEplM3I4b21lUnp1U0RmZVphWGVCdF95dGxnbEgxUUxsRUxTbTdaTmtzUnVLbF9xRXBDdnZNdFd4a1lwb1E3V0p4WFBqdklscGM3MWVCQThpZFc1OHVjMmdYczctUm9BcmhRdnpVTmdnMDlmN2VkQXE4dGxJOXY5OThoSl94dkhNWmhYZjBJMVhtU0ZjTDk1eVVlYWIyZmpuX2lkbGdpYmhQQXk1TDNPOGRXN3g5ZGFpTlZXZTF1TWxCWnZqbHltWQ?oc=5",
+      "title": "Israeli police arrest settler involved in Qusra attack",
+      "summary": "Israeli police have arrested a settler involved in a violent attack in the West Bank town of Qusra.",
+      "original_title": "La polizia israeliana arresta un colono coinvolto nell'attacco a Qusra",
+      "original_language": "it",
+      "source": "ANSA",
+      "published": "2026-09-03T13:11:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports the concrete operational arrest of a suspect involved in a violent extremist attack in the West Bank.",
+      "related_articles": []
+    },
+    {
+      "id": "b8c020d2d496e4f4",
+      "incident_id": "inc-fededecfa1062cdf",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSXZDRFFFdFVQQUtGNU5VeE4ydzdDcUJONndnT2NvTGVVcFhYRHNuMG9mVTlQU0JtNzVrS0pOczA5Mkg1NHd3YS1FRU8wLXlPQWJKOHhyRzRSYktEXzBJMFBaeC10d0VtYl9iN1Q5dmNkVnIxbEpaVUNnTGZiaXAyZGF4SFgwT09DNFp0RzZSUzFxMGg4MmdfMEZFQmZpelZEZVBqRE5TUERzY3MyRnkwdXpPVEx2bzJTY0owS1p2Znp4QQ?oc=5",
+      "title": "Attack in Souleye village, Segou region, Mali",
+      "summary": "An attack by unidentified armed individuals was reported in the village of Souleye, located in the Segou region of Mali.",
+      "original_title": "MALI: Kununasini, jatigɛwalekɛlaw binna Souleye dugu kan, Ségou mara la",
+      "original_language": "fr",
+      "source": "rfi.fr",
+      "published": "2026-09-03T12:38:13+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Mali",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Militant armed attack on a village in a high-threat insurgency region.",
+      "related_articles": []
+    },
+    {
+      "id": "7b861fe83b67262a",
+      "incident_id": "inc-a22080830325083d",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPXy1ManN1TFBzcXZiUDk5QXVFMmxGWElKU0E4UVZpNjl4clNqUlZ4cjQ5NEJqZmxGR25zS1FUeDVvMENRRTdHN2pkaE1kZ0JuX0JnQmp3Zld1cnd5YVJ0WnB3OGJydU9IS3BMeWE4cnFiRDJmZGN2eGVUMVpGaGdZRXRRemplVTZzQzVBb0hSdnd3Vmw4NUNRUDNCYWc3SjVkdGhnWnNVZFgxNWdRdno3LTBEVWZoWDFRWTFvZHpsanRpY2o5Y1R0RHQ4TGlrekU?oc=5",
+      "title": "Hessen: Concrete mixer set on fire in Rosbach – confession letter appears after fire",
+      "summary": "A concrete mixer was set ablaze in Rosbach, Germany, and a letter of confession/responsibility has emerged.",
+      "original_title": "Hessen: Betonmischer in Rosbach angezündet – Bekennerschreiben nach Brand aufgetaucht",
+      "original_language": "de",
+      "source": "tagesschau.de",
+      "published": "2026-09-03T12:29:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Germany",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Arson attack on industrial equipment with a politically motivated confession letter.",
+      "related_articles": [
+        {
+          "title": "Confession letter: Fire at concrete plant in Rosbach could be an arson attack",
+          "original_title": "Bekennerschreiben: Brand in Betonwerk in Rosbach könnte Anschlag gewesen sein",
+          "original_language": "de",
+          "summary": "Following a confession letter, authorities are investigating whether a fire at a concrete plant in Rosbach was an intentional attack.",
+          "published": "2026-09-03T14:50:02+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU3dQN3ZmQng3T011c3BoMFFoeUNwRWlPYjFCT1Zqd21mejBfcDcwZU05MnQycTNoMHRvbk9SNTM0SFlGYnpoQWJYUVNodFI4MkhzUVNxVHpIZzlIcmdGbHc4cE53Ym10NE9FN05mU2VzemNIcmJmcjAtRURzd3Y4aHhtT2JBa2xmRDRIcXZ2SFFVRjl1b0wzTnhZVEpqVnNheHFmbEc4ZzJpeWVfSmprZmVGMVJ6bXdhdTlBSG9FZlpfS2hiWkhwRm1ZOURSWndyUjVVZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ea223f35650e1c2a",
+      "incident_id": "inc-40e6b5dca87bc0da",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPdmczMTlsU0wxV1cyZGVoVWVKNnVSYTlMQkk0dWNZYi1qOEtPZFE1dnhCM2JKUTlTZTdDelZmY2pNQVhpYWp0NXVzdk1xZjNXSFpySl9lY3lYS3JfQXFfbmtXLXJ0N1N0cWhUQ1VyWU1oUDNBalF2SnA1ZWVPTzhXQy1KTjV0QjFXZWNyQmxhYkZpdEIyVUcwVDR3WE5DNThKcWIxN2Q3ZDNSbmZ4LWNicUF2czZVWDcySG1jT2hsVEdlNE1KZXhGaW8yQVlwbWRWRXZMbW95cVp3WklNYU93S2VsWFNhZjRVdGIta1RvcktBNGo4YWNfZ3JBR1l5ZmlISUhjRHhKY3BkeElDSUxhdDE3TUptMklTN2c2TmNCaXVwMHRiM1ZzdzYzMFhBRVpaeFFPTWpDY0ZwSkNIUzRHSE4tZmxCeFd5TWFibnMwZ1c?oc=5",
+      "title": "US lawmakers target al-Qaeda finances and Russian influence in Mali",
+      "summary": "The U.S. House of Representatives is targeting the financial networks of al-Qaeda and Russian influence in Mali through legislative and investigative measures.",
+      "original_title": "النواب الأمريكي يستهدف اقتصاد تنظيم “القاعدة” والنفوذ الروسي في مالي",
+      "original_language": "ar",
+      "source": "المنشر الإخباري",
+      "published": "2026-09-03T12:24:14+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing"
+      ],
+      "actor_group": "Al-Qaeda",
+      "primary_event_type": "FINANCING",
+      "country": "Mali",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete legislative and governmental financial targeting action against terrorist networks.",
+      "related_articles": []
+    },
+    {
+      "id": "4f34d047ba54a97a",
+      "incident_id": "inc-9e894717cc2a751e",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN0YyYlo5NE5CTHYyd1FwdE91S0w3ZnNMd1hyZHU0cGpLcW82QXp1UGs0ZU95eHhIdERvSThHSlFZTl9KbGgzWGJ6WjJMMFFtcG1QZmRJbmREM29oRUstWjNVYjBuQUNCZzN2OHB2c3dXODJhZlVPRm91SnAtVUZkM09SZ3FVcV9CM2lzaXJWSmRyMlQxT3dqVTMwSUROemkyUUZlbDBNVV9IdmgtNUlMX0lEMnJFYmhMOTlKUGVkWjZ3ckdyZEdiNGw3VzBVY2pGUkx1S2tfT2g2UzZXSlNzYnlaekpYcXVNbUkzNQ?oc=5",
+      "title": "JNIM launches attack near Léré in Mali",
+      "summary": "Jama'at Nasr al-Islam wal-Muslimin (JNIM) militants launched an armed attack near the town of Léré in Mali.",
+      "original_title": "MALI: San kelen kɔ JNIM jatigɛwekulu y'a ka gɛrɛntɛ wuli ka bɔ Lèrè dugu kan",
+      "original_language": "fr",
+      "source": "rfi.fr",
+      "published": "2026-09-03T12:22:32+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "JNIM",
+      "primary_event_type": "ATTACK",
+      "country": "Mali",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Terrorist attack by designated militant group JNIM.",
+      "related_articles": [
+        {
+          "title": "MALI: An ka Léré duguden dɔ ka seereya lamɛn JNIM ka gɛrɛntɛnw wulili kan ka bɔ yen",
+          "original_title": "MALI: An ka Léré duguden dɔ ka seereya lamɛn JNIM ka gɛrɛntɛnw wulili kan ka bɔ yen",
+          "original_language": "fr",
+          "summary": "MALI: An ka Léré duguden dɔ ka seereya lamɛn JNIM ka gɛrɛntɛnw wulili kan ka bɔ yen rfi.fr",
+          "published": "2026-09-04T14:14:26+00:00",
+          "source": "rfi.fr",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZWdNdXZLU3RkdFBKV2o0LVFXVXgxZWxkXzJFMUlPb3ppZmNTTkxqeXl1WDVuSVJDRi0zdldUdjFEcHV5WDcxVWFmWmlQVU1mNmw5UVh2aTV1ODdtUkxZOC1XRU1ZMUpkZVdDSmo1blBJZ3I5b282Z28yWlZBV25YekhSbHZ5UTktNy04MVNsQzI1b29mRW1RVUVRNjJfM3h6djlaQjhDMzl3aUdVY0NPRWZacFRKajM0eHpDalJCXzQ2TXlXaE53b0J1U2JZcGMtZnU5eWdOMV84VE5uWE1MaHpnVUtZUDNwa1pqR2ZGMjQ1MDJOcVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fba4e1c4318a8312",
+      "incident_id": "inc-e1d5d5004130f141",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSWxlSjI5T25GVVBWUzZaYnh1WkE5QnYxaFlSOHJDZFYtNm9lVlBYTzBUUDhNam5TeUxkU0o4b3R1ZEFQY1dTUk1ocnM3TE9NTk83R3Ewd3U1VVdjNVN2WWRGS1BwbXB4WURYU21Rb29OcVA0YnRpMVZiUlBLaHRwN1lOSmo2X2lReG9pVEtXRmhXSnh1X283Yk0tdDBiUVItQk00RlNaMNIBrAFBVV95cUxPbFRBTGdZV1lCSXJ2Q3UtN3NJNXFURm5nN2JkdFVOUUNVT0VjUDhkOTJ1c3MyRXB1TktJczhOT3pVMlRCZWhwVEo5V0dUNTNoMzJqa0FINXdPZ0kyZ1U1RlJPdkE5VEJyMjJXVlZnUFkxVkVxbmZwX1NkRzF4WUc3MFVTMFhUVXpnTkZlUENwLU9PelhXd0ZORHhIUjZ4NVhtUXVOdFN1TkRFa19U?oc=5",
+      "title": "Sokoto Police alert as bandits threaten fresh attack over N40m levy",
+      "summary": "Sokoto Police issued an alert after armed bandits threatened a fresh attack over a disputed 40 million naira levy.",
+      "original_title": "Sokoto Police alert as bandits threaten fresh attack over N40m levy",
+      "original_language": "en",
+      "source": "Vanguard News",
+      "published": "2026-09-03T12:04:28+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTEMPTED_ATTACK",
+      "country": "Nigeria",
+      "region": "Sokoto",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Security alert regarding imminent violent threat from armed bandits.",
+      "related_articles": [
+        {
+          "title": "Suspected bandits demand ₦40m levy from Sokoto community",
+          "original_title": "Suspected Bandits Demand ₦40m Levy From Residents As Insecurity Threatens Sokoto Community",
+          "original_language": "en",
+          "summary": "Suspected bandits have demanded a ₦40 million levy from residents of a community in Sokoto amidst rising security threats.",
+          "published": "2026-09-03T17:44:15+00:00",
+          "source": "Channels Television",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVy1qbkoxV0Q4ZmlNbXFpS1JCWG9sNDRsNTgzUFpRb0ZseEpEZExjSEpFcndWSmZKd0syTXNMYm5yVTFsYmh2UC16U2VRc1ZTVE9fdDQxbzRfN1h6SGFMRGFFbWpqQThSbmJmQXZEbHRTODJpMlk5ZE40UkN1X2tRY3pkaDF4TnFTMjhSbVBCSUpOWmZWeG5UOF9NampjUFFhYkVqY2FxaFVjM1V5SVZNR2JDNUdvWGlTX3NNVVVNdGF3Y3I2QTktT0tCWTExQ0V4M3p3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b39d2ef934d83084",
+      "incident_id": "inc-a0583e12a3bd2d57",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTTdxQUhwQkJGYkJXcFdkM0xVQlRfMkdhMmRBallHX1k4dVowXzJPMFBJX0hab2FmZmR3RXI5VnBtb0ZCTjB0S1dHYVE5WXJubHQtLWc4eFkwV1BWc2F0ZWRKUEN5c1h3ci1wSW9LTEt3X1FwVDdKREFDYS16dkxBTEV6VXd1cEsyYWpGZHZSX3lrMVczRWY1VlVHekRCRFh2bFQ5dzIzaHNKcjlGdHU0dHNtZjFjZEw1aUJLZzYxTHozQzJuSjRkb1M2ZWdkTHZRaDRPcA?oc=5",
+      "title": "20-year-old arrested in Salching over online glorification of mass casualty/amok acts",
+      "summary": "A 20-year-old individual was arrested in Salching, Germany, and is being investigated for glorifying mass casualty/amok attacks on social media.",
+      "original_title": "20‑Jähriger in Salching festgenommen – wegen Verherrlichung von Amoktaten in Sozialen Medien untersucht",
+      "original_language": "de",
+      "source": "Presse Augsburg",
+      "published": "2026-09-03T11:50:25+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports the operational arrest of a suspect for online radicalization/glorification of mass violence.",
+      "related_articles": []
+    },
+    {
+      "id": "e7289db8d54cf6e9",
+      "incident_id": "inc-22e8bd500f14825e",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa2pBUDl1NkhybU15RTZGc0NHb0ppd1h6YTRQMmoyeHFnWHlydlI1Nmw3VWhhV1ptd3BzdW5tVzZzOGNNUWRKYmt0TEktTGhXTjZxR0xuMmgtb0Jpeks0Mm5SN3hVVm53S2JKQ0FHOWZYb29YRkJ2UXNMZVdlNlM5MWRaSjg1akF3U3pUZWdYb0tkNUFFQWZkVmRMMHl5VG9UN1M4ZkRBMHFuMGdULTNyNW13ZW9TZXlWUHhkUWJjMNIB0wFBVV95cUxQTk5xSVRMSmkxVFluOXMzN2hCVkpIZGFUODBvLWZLc2FaSUxGeDIxMVh5UDNtRzV2aHVVUk0xd1BCRTNsTEZjQWJVdWh2a0NpZzc2SktUdlhETU12WHFpLThWZFVUTFlQZXJRbGR6S24yYUZwU2tMdE44YlVsR3h3Z0hfdHNkbHA2cGhPRVVYUnAxU3RpRW5yVFB5X1c5eHRHOVg0enFHajNTUWg3eVVEMUNibk85WGkyNnpJLTJwdDZzbnR4WVpYUlBodlExeEdEZXJB?oc=5",
+      "title": "Islamic State networks acknowledge death of spokesperson",
+      "summary": "Online propaganda channels and networks affiliated with the Islamic State have confirmed the death of their spokesperson.",
+      "original_title": "Redes del Estado Islámico reconocen la muerte de su portavoz",
+      "original_language": "es",
+      "source": "larazon.es",
+      "published": "2026-09-03T11:50:05+00:00",
+      "category": "Online / Cyber / AI",
+      "categories": [
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "OTHER_CT",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Reports on Islamic State online network messaging confirming a significant leadership death.",
       "related_articles": []
     }
   ]
