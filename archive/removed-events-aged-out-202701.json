@@ -1,0 +1,762 @@
+{
+  "removed_at": "2027-01-01T05:50:00.182066+00:00",
+  "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
+  "events": [
+    {
+      "id": "3236660fdcffcda7",
+      "incident_id": "inc-d3fc578dedc973a6",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EZ2JzUHZyZ0lXVm1YVFN2aUJQaXN4ZkxjU2FBR0owTnBpUWtVTjBOTTh4RlVSVm5IUnBVNnpUYmZZNjhxNE44cHh5dUJPX1NC?oc=5",
+      "title": "Popular Mobilization Forces Announce Death of Member in Terrorist Attack in Kirkuk",
+      "summary": "The Popular Mobilization Forces announced the death of one of its personnel in a terrorist attack in Kirkuk province.",
+      "original_title": "هيئة الحشد الشعبي تعلن استشهاد أحد منتسبيها بهجوم إرهابي في كركوك",
+      "original_language": "ar",
+      "source": "وكالة الانباء العراقية (واع)",
+      "published": "2026-09-03T05:49:22+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ATTACK",
+      "country": "Iraq",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Follow-up official announcement regarding the terrorist attack on the checkpoint in Kirkuk.",
+      "related_articles": [
+        {
+          "title": "Hashd al-Shaabi Announces Member Killed in Terrorist Attack in Kirkuk",
+          "original_title": "هيئة الحشد الشعبي تعلن استشهاد منتسب بهجوم إرهابي في كركوك",
+          "original_language": "ar",
+          "summary": "The Popular Mobilization Forces reported the martyrdom of a member in a terrorist attack in Kirkuk.",
+          "published": "2026-09-03T06:49:53+00:00",
+          "source": "تايتل نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5aTHYzV2V1UENoUV85MU02RWtsTWktclpHN0dWNXI0Qkxfc1gtbTBGZEdIZEN6RU1WeEpGQ3pLc2hjckNu?oc=5"
+        },
+        {
+          "title": "Hashd Announces Member Killed in Terrorist Attack in Kirkuk",
+          "original_title": "الحشد يعلن استشهاد منتسب بهجوم إرهابي في كركوك",
+          "original_language": "ar",
+          "summary": "The Popular Mobilization forces reported the martyrdom of a member in a terrorist attack in Kirkuk.",
+          "published": "2026-09-03T07:02:21+00:00",
+          "source": "المسلة الحدث كما حدث",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsUmZGZkV4eDRSU2xzby0xRi1JaHRIYm5rRk1IWTAwY0NiNlhZdm1IZXY4M19lZnhUWFo1Sm5VeWFtT3BId1R3bVJXNWVGUQ?oc=5"
+        },
+        {
+          "title": "Popular Mobilization Forces member martyred in terrorist attack in Kirkuk",
+          "original_title": "استشهاد عنصر من الحشد الشعبي بهجوم إرهابي في كركوك",
+          "original_language": "ar",
+          "summary": "A member of Iraq's Popular Mobilization Forces (Hashd al-Shaabi) was killed in a terrorist attack in Kirkuk.",
+          "published": "2026-09-03T08:00:21+00:00",
+          "source": "kalimaiq.com",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xV3VLZzkzSXJUVzNicENLNlVVT0NrZzZ4RnJmaTc0R2p5b1hpNko2Nk8wX04wZU4tcHhrdVZKMzF2OWx1Tm9KbWR5LXloMTFm?oc=5"
+        },
+        {
+          "title": "Terrorist attack targets a Popular Mobilization checkpoint in Kirkuk, resulting in one martyr and critical injury",
+          "original_title": "هجوم إرهابي يستهدف نقطة للحشد في كركوك.. شهيد وإصابة خطر",
+          "original_language": "ar",
+          "summary": "A terrorist attack targeted a security checkpoint in Kirkuk, leaving one dead and another critically wounded.",
+          "published": "2026-09-03T05:49:22+00:00",
+          "source": "المعلومة",
+          "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPdTRiVk43azdncHBNazFxbmowbkhnUVRQTmo3Qm9VY19mZWNPUGtqOEhnZ2RNVGlCQmQxY0lqaXR6SmVUdnVTeGl2dmlaa09DaFdISnNodnFtTTRBNEZmWEVpbndJRzVsNG5QVWJjYXRvZnpxNmtXdWdiRUNjbV91S1lpZndPd25LM3BvczJNaGhUTk95cXRJdG5UdTJ3VUcwajdUV3pqTDVnTW9kTjhnb0FqYU5qek83Ty05QnM4Ykt4Mk9Dek44NGg5SlJPcC1vLXRkVHVUeXFvaTd3WUV6VG0xU0lmNDd4TzNaVDFiV1c4bjZjYW8tSE9yMjNNTVpZZ2JWdGwwQTNwZi1KR25zM2I3c3I2Nm5BUWlwbkpZSlNWNF9DTWFlaG9odk1KTUVObDQzb2Etb1ZCaDNpNjIxbUVlN3lhLTFjTnh4VUV3blg2eldRSHZka3I2YUxZTXUyN0RTVGdPVXJMZmtkamFjYjlJbkVFVTdYWFpQU3BEalY5VG1PY0liZ3dzMzE0aU5sUnY0RmtESU4wME1fd0dVVmhpX3pxazdqZlNKR0lWSHBfaExuMi1kVnpwbWdCRk1adWRUbGNKd25fUQ?oc=5"
+        },
+        {
+          "title": "Popular Mobilization Forces announce death of member in terrorist attack in Kirkuk",
+          "original_title": "الحشد الشعبي يعلن استشهاد منتسب بهجوم إرهابي في كركوك",
+          "original_language": "ar",
+          "summary": "The Popular Mobilization Forces announced the martyrdom of one of its members in a terrorist attack in Kirkuk.",
+          "published": "2026-09-03T07:43:00+00:00",
+          "source": "video-agencyia.iq",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iMFJGZ1dEQzg5MlF4UmVIUDh5UkVpbWMyb19CcVQ5aDFHUGxqOVNqTHJDX2FfTjk4aXZZQzk4d09qRm0tdzk4XzJ2VGhuYmc?oc=5"
+        },
+        {
+          "title": "Popular Mobilization Forces announce the martyrdom of a member in a terrorist attack in Kirkuk",
+          "original_title": "هيئة الحشد الشعبي تعلن استشهاد منتسب بهجوم إرهابي في كركوك",
+          "original_language": "ar",
+          "summary": "Iraq's Popular Mobilization Forces announced that a member was killed in a terrorist attack in Kirkuk.",
+          "published": "2026-09-03T08:08:52+00:00",
+          "source": "الواجهة - المربد",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XdnAwSTVVN04tZmwwR3lFZllHYlR4eXBjWHNCVnJiQS1TZVRDNHRXVWlfaDVQUDRla0sxYlhSeTVDc2xLVjZUYjc2VmtCVi0w?oc=5"
+        },
+        {
+          "title": "Popular Mobilization Forces announce the arrest of a Daesh terrorist element in the Nineveh Plain",
+          "original_title": "الحشد الشعبي يعلن الاطاحة بأحد عناصر عصابات داعش الإرهابية في سهل نينوى",
+          "original_language": "ar",
+          "summary": "Iraq's Popular Mobilization Forces announced the capture of an Islamic State (Daesh) terrorist operative in the Nineveh Plain.",
+          "published": "2026-09-07T17:36:43+00:00",
+          "source": "وكالة الانباء العراقية (واع)",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HVHQzTEo3WWhWUTYzVXkxc3BjVWZvQWV5alNKWHhnMG8yeVFEdkhranhBdFgxdXUxaXpLV0k5c2JhS3o2dW12dWF4NzJtVEU4?oc=5"
+        },
+        {
+          "title": "Popular Mobilization Forces announce arrest of ISIS element in Nineveh Plain",
+          "original_title": "الحشد الشعبي يعلن الاطاحة بأحد عناصر داعش في سهل نينوى",
+          "original_language": "ar",
+          "summary": "Iraq's Popular Mobilization Forces announced the apprehension of an Islamic State (ISIS) member in the Nineveh Plain.",
+          "published": "2026-09-07T17:14:02+00:00",
+          "source": "قناة الرشيد الفضائية",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UQXBmZkM0SElxNnZYWnp6N01YU3ZHS1JSS2gyVmFZR2EyeEJMN19NS3dxZ05rSXI0ZTBUVDRycWVpaXdFazAwUlppOVFucXlialJUMi1PRjN4VllEWHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6f527478a9b6d2b0",
+      "incident_id": "inc-3e5130d0b51533dd",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSWdGS1lMMWlTUjBtR2x6Vm45S2xsdldrNWthN3B5QWx2eDJ2cVJxMnpULUJxa2JVQmxRVUswR3NsYXMySVJqMmFUOFpIaXJYV3NnaEJlN1lVb2E5aGlUVUUwQlc3WUtGbGljWHhCVGpRbnNjZUc3a3Y0Yk5zOFRuUXNacXFOUFZXc1hhd1F4ZkZfd3ZaOUVRVWRTVy0zLWxEMU1hNUdLQkRCMk9sY0FxOHRn?oc=5",
+      "title": "FSB Directorate for Chelyabinsk Oblast counters saboteurs and terrorists",
+      "summary": "The Russian Federal Security Service branch in Chelyabinsk Oblast reports on its ongoing counter-sabotage and counter-terrorism activities.",
+      "original_title": "УФСБ России по Челябинской области противостоит диверсантам и террористам",
+      "original_language": "ru",
+      "source": "Урал-пресс-информ",
+      "published": "2026-09-03T05:01:47+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Russia",
+      "region": "Chelyabinsk Oblast",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reporting on state counter-terrorism and counter-sabotage security operations.",
+      "related_articles": [
+        {
+          "title": "FSB Directorate for Chelyabinsk Region Counters Saboteurs and Terrorists",
+          "original_title": "УФСБ России по Челябинской области противостоит диверсантам и террористам",
+          "original_language": "ru",
+          "summary": "The Russian Federal Security Service (FSB) office in Chelyabinsk region reports ongoing operations countering saboteurs and terrorists.",
+          "published": "2026-09-03T09:30:00+00:00",
+          "source": "uralpress.ru",
+          "url": "https://uralpress.ru:443/news/ufsb-rossii-po-chelyabinskoy-oblasti-protivostoit-diversantam-i-terroristam-2026-09-03"
+        }
+      ]
+    },
+    {
+      "id": "babf08fe5a8e4fdb",
+      "incident_id": "inc-d3fc578dedc973a6",
+      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxPQUc0TW43WXItNXFXcEVPaEphR053c3h5aW1DWko4NXczVzdxQ1k2RzYyZEU4M3VOYlJyS3B5MG54WXFZVG12OWZXR2RCY043ZlhwMVFLTVVLM3NKWi1laUUxNTZPb0pydl9mZmh0OFd5ZzNNY2VnVkNiSHhhZ2xXay1oa0hualNYellVa0pMN3FaRnZYUWd1RnVPcHZ6a1lhVXhiMnotZS1oNzhMWWN0XzBJQzRxazl5NXh1QjloNjRYeFZ0b3NQR1ZrbUpRVy0wMGMwMF9jTmJvYkJ4ZV84dmtkS3VkVVZSUW5tcXdVUVBsLUdDYWdIRG50ZXIwLXdYTDJwMkk0X0dXbUppWWhFLU14NjRYd040NXpqSFVOV01yVXZVbUZrWDRMcUVfckVzdks1U255eVJITWV6NGNwTmU0VEJfZk5xZm9ZV1NHd0R0X1FYMG1fMXZkemoydlBlTWRXcmE5TzNnWHNVTmxHekx6eXdlNFRWQ2RvZkZaWFhpcmlzdDdQQXZ2OGwxU3JDbXcwUW5NQ3J6NGdaQ2N4OU5MdHAxMndwbjY2c2tQcFZmdC1wbVlWZ0FwMDhobGpJX1JyR2psZjJscUVSelU4ZFhrbG92bTlDNDVvZ1ZiTDA5YW5MdmhtNFdGNGhZZjFZSXc?oc=5",
+      "title": "Gunfire targets Popular Mobilization Forces checkpoint in Al-Tun Kupri, resulting in casualties",
+      "summary": "A shooting attack targeted a checkpoint of the Popular Mobilization Forces in Al-Tun Kupri, leaving casualties among the personnel.",
+      "original_title": "إطلاق نار يستهدف نقطة للحشد في التون كوبري.. مقتل وإصابة عنصرين (فيديو)",
+      "original_language": "ar",
+      "source": "شفق نيوز",
+      "published": "2026-09-03T04:45:51+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ATTACK",
+      "country": "Iraq",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Militant shooting attack targeting a security checkpoint.",
+      "related_articles": [
+        {
+          "title": "DAESH attack in Kirkuk: 1 Turkmen killed, 1 injured",
+          "original_title": "Kerkük'te DEAŞ Saldırısı: 1 Türkmen Şehit, 1 Yaralı",
+          "original_language": "tr",
+          "summary": "A DAESH terrorist attack targeting a checkpoint in Kirkuk resulted in one person killed and one injured.",
+          "published": "2026-09-03T05:49:22+00:00",
+          "source": "Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTFsSm5jU3BmWktvNWlFZVFBNjl1QkRrZEIyUGZZT2gtMUE0UU82cFJvMm1yWW0tcWJER05UcEdOOXNnUnRfNHItSFZVOG9hY0IyVXhxUDN4T285RmVDWEhjcnZZQkJWZWFnSHBUUkpZMzFHTUtKZUd1RGF1SmJmR0EycDZVczJPRUJ4blRXRdIBjAFBVV95cUxQOFlYSk9JOGxSMV9TZ1hNNHozc29NX0FOaDY0Wi15WkxiNUJDQTNqbTl6WmhzMC1WYkdRT1JLVmR2MDNnaWRSUlh3VklIbmtTeFdwYkF5Z0JWUFZOSWVEY1dOaC00cXA3dEtQQm1kSHhQaWpTandEUTFpS0FleTJQUl95Nk1tNlB0eGpUUw?oc=5"
+        },
+        {
+          "title": "DAESH attack in Kirkuk: 1 dead, 1 injured",
+          "original_title": "Kerkük’te DEAŞ saldırısı: 1 ölü, 1 yaralı",
+          "original_language": "tr",
+          "summary": "An attack carried out by DAESH in Kirkuk left one person dead and another injured.",
+          "published": "2026-09-03T09:56:25+00:00",
+          "source": "İLKHABER-Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT3RpNzVIUi04c2dUS0sxT0V6WDVOYm5TcHdnSWtSZTR5Q0NSOEJUTlluOUM1b2QwQ2pCbzVoVmRSZkR3ZGZFV3VySjhLamhqM19nRFdBNFdNQkgwR3U1Nk1GRTFpZzN3Q2stQWRUNUs0VmE4NksydnJ0cG43VDB6Tkl2eVh6NFdFQ3dkeG5wdU1LTENFZmg1SQ?oc=5"
+        },
+        {
+          "title": "Armed attack on a checkpoint in Kirkuk leaves one dead and one injured",
+          "original_title": "Kerkük'te kontrol noktasına silahlı saldırı: bir ölü, bir yaralı",
+          "original_language": "tr",
+          "summary": "An armed attack targeting a security checkpoint in Kirkuk resulted in one fatality and one injury.",
+          "published": "2026-09-03T10:08:11+00:00",
+          "source": "Aksiyon.com.TR",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONnlKRTZGaGl0OER1RVc4WURkUmhJM1oyR2dXcWVQSkVubjd3c3BvVWFCd1pTMFdoaml6WjhsTzlaS2Z4eF9kdXFGTHNVRlV5aGhUNjMwYkg0OGV5Y3hKVklrWlpXY1RNZnVlZzBfbmZ4Y1BlakpnUkRVeEh4YWJBU3lKSjN5MG0yLWstSXdjSDBOX3psUEJLNHBxWHPSAaIBQVVfeXFMTWN3a3YwTnprNkhXWHB1Nm5MYTlfLV9zZkkza2MzQnVOclFBeTZYbE9vSkZ6M1BzRXpUUHFoVXpmYlBuaEo5MldRTXZlc2lMREhkVmc2eUdXY2E4S1lYZEIzREI5QkxtaWhjY3FCOWUxWHNWT3BsVjB4OVJXM21saWlDdVcxWUtwQnJvM2dUVTZLYTNaZkNDdHFvby1wdEM0X0VR?oc=5"
+        },
+        {
+          "title": "ISIS Attack in Kirkuk: 1 Dead, 1 Injured",
+          "original_title": "Kerkük'te DEAŞ Saldırısı: 1 Ölü, 1 Yaralı",
+          "original_language": "tr",
+          "summary": "An armed attack attributed to ISIS targeted a checkpoint of the Turkmen Popular Mobilization Forces in Kirkuk, resulting in one death and one injury.",
+          "published": "2026-09-03T09:48:00+00:00",
+          "source": "Haberler",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1VmcWlaUEZqNHppMEl1ZW5CdGNfM3pRTmYxb1VkcUZ0bWJjS2g1X2FQT1VXUFIwTkg5NUJqbVI0ajVuVU1oSmxIOTVMX3RZeU9zQzcxMmVqWk8tWnhxeUh0TXdTaEE1U2h6VzZfcUZaTDNkRVFWelpzMV9kMktqQ3cyWW14NW42Zlp4VDBB0gGOAUFVX3lxTE1rVWZxaVpQRmo0emkwSXVlbkJ0Y18zelFOZjFvVWRxRnRtYmNLaDVfYVBPVVdQUjBOSDk1QmptUjRqNW5VTWhKbEg5NUxfdFl5T3NDNzEyZWpaTy1aeHF5SHRNd1NoQTVTaHpXNl9xRlpMM2RFUVZ6WnMxX2QyS2pDdzJZbXg1bjZmWnhUMEE?oc=5"
+        },
+        {
+          "title": "Terrorist attack targets a Popular Mobilization checkpoint in Kirkuk, resulting in one martyr and critical injury",
+          "original_title": "هجوم إرهابي يستهدف نقطة للحشد في كركوك.. شهيد وإصابة خطر",
+          "original_language": "ar",
+          "summary": "A terrorist attack targeted a security checkpoint in Kirkuk, leaving one dead and another critically wounded.",
+          "published": "2026-09-03T05:49:22+00:00",
+          "source": "المعلومة",
+          "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPdTRiVk43azdncHBNazFxbmowbkhnUVRQTmo3Qm9VY19mZWNPUGtqOEhnZ2RNVGlCQmQxY0lqaXR6SmVUdnVTeGl2dmlaa09DaFdISnNodnFtTTRBNEZmWEVpbndJRzVsNG5QVWJjYXRvZnpxNmtXdWdiRUNjbV91S1lpZndPd25LM3BvczJNaGhUTk95cXRJdG5UdTJ3VUcwajdUV3pqTDVnTW9kTjhnb0FqYU5qek83Ty05QnM4Ykt4Mk9Dek44NGg5SlJPcC1vLXRkVHVUeXFvaTd3WUV6VG0xU0lmNDd4TzNaVDFiV1c4bjZjYW8tSE9yMjNNTVpZZ2JWdGwwQTNwZi1KR25zM2I3c3I2Nm5BUWlwbkpZSlNWNF9DTWFlaG9odk1KTUVObDQzb2Etb1ZCaDNpNjIxbUVlN3lhLTFjTnh4VUV3blg2eldRSHZka3I2YUxZTXUyN0RTVGdPVXJMZmtkamFjYjlJbkVFVTdYWFpQU3BEalY5VG1PY0liZ3dzMzE0aU5sUnY0RmtESU4wME1fd0dVVmhpX3pxazdqZlNKR0lWSHBfaExuMi1kVnpwbWdCRk1adWRUbGNKd25fUQ?oc=5"
+        },
+        {
+          "title": "ISIS attack in Kirkuk: 1 dead, 1 injured",
+          "original_title": "Kerkük'te DEAŞ saldırısı: 1 ölü, 1 yaralı",
+          "original_language": "tr",
+          "summary": "An attack attributed to the ISIS terrorist organization in Kirkuk resulted in one death and one injury.",
+          "published": "2026-09-03T09:48:00+00:00",
+          "source": "Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRG01LWYwQnVCQ2kzYU1BR1o3azFrS0RBeW9MM3MxSGtuZ29uaGNNbUF5UHBTV2NVTHdORmJRZ0Q1bU9MV2RQcEFEVTdFWmRCR1o1eVpLODQwcG5mUGdaWHNoQk83U1ZRYnNJc0xKLWtvWGlZWGZvT3gyWUEzZ3pBb3p2YTMycEI3cHVnYW0xMVQzZ9IBjAFBVV95cUxQOFlYSk9JOGxSMV9TZ1hNNHozc29NX0FOaDY0Wi15WkxiNUJDQTNqbTl6WmhzMC1WYkdRT1JLVmR2MDNnaWRSUlh3VklIbmtTeFdwYkF5Z0JWUFZOSWVEY1dOaC00cXA3dEtQQm1kSHhQaWpTandEUTFpS0FleTJQUl95Nk1tNlB0eGpUUw?oc=5"
+        },
+        {
+          "title": "Security Deployment in Kirkuk Following Gunfire Targeting PMF Headquarters",
+          "original_title": "انتشار أمني بناحية بردي في محافظة كركوك للوصول إلى مطلقي النار على مقر للحشد",
+          "original_language": "ar",
+          "summary": "Security forces deployed in Kirkuk's Altun Kupri subdistrict to track down individuals who opened fire on a Popular Mobilization Forces (PMF) headquarters.",
+          "published": "2026-09-03T21:58:16+00:00",
+          "source": "rudawarabia.net",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zUXdxZVFGR1I4aDVHelhEVmVFalNjbVB2MllBTUZYSV9mZU5zSW42NzM0cm5pTHJjd2JNd0JFLV9jeEE1Yk4temk5ZGU4Z0JSNWFRZF9mVmUyNlJac2Uyc2JyeHlHUnJja0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "786959582e904746",
+      "incident_id": "inc-8d93dd1bfad079f5",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZDk2dGpJeVpoVHJqak1zUzJGYU1qVUdLMXNOaGJydGxVV3BQcjF5dDRtclh2OGVxSUNuRUNoMFdmdGJFQ25OWWNjM1IwZGpzZElGMGh2V1VKOUJYc08zdlN6djRoNXgtY0R6OFhZcXEzTnl0eHZBNVREZG5mMUpFbDBjNU9WdHNSZjFRTldEWW9yczFNUk1RcG5hX2I4U21nSHJ6aTdSZzlMaU1lOUZMMXU3V2p6SWpoOF9DVVZRQkNhQlFOdzh5bkx0dWhRZmZWeDVrREZvS05OcWNs?oc=5",
+      "title": "Palestinian communities in the West Bank face unprecedented violence",
+      "summary": "Palestinian communities in the West Bank face violence amid ongoing Israeli military operations targeting suspected terror cells and settler incidents.",
+      "original_title": "Les communautés palestiniennes de Cisjordanie face à une violence «sans précédent»",
+      "original_language": "fr",
+      "source": "rfi.fr",
+      "published": "2026-09-03T03:00:08+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "region": "West Bank",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Coverage of ongoing security operations and violence involving armed cells in the West Bank.",
+      "related_articles": [
+        {
+          "title": "Palestinian communities in the West Bank face unprecedented violence",
+          "original_title": "Les communautés palestiniennes de Cisjordanie face à une violence «sans précédent»",
+          "original_language": "fr",
+          "summary": "Palestinian communities in the West Bank face unprecedented violence, alongside ongoing Israeli military operations targeting suspected terror cells and warnings regarding settler violence.",
+          "published": "2026-09-03T03:00:08+00:00",
+          "source": "rfi.fr",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZDk2dGpJeVpoVHJqak1zUzJGYU1qVUdLMXNOaGJydGxVV3BQcjF5dDRtclh2OGVxSUNuRUNoMFdmdGJFQ25OWWNjM1IwZGpzZElGMGh2V1VKOUJYc08zdlN6djRoNXgtY0R6OFhZcXEzTnl0eHZBNVREZG5mMUpFbDBjNU9WdHNSZjFRTldEWW9yczFNUk1RcG5hX2I4U21nSHJ6aTdSZzlMaU1lOUZMMXU3V2p6SWpoOF9DVVZRQkNhQlFOdzh5bkx0dWhRZmZWeDVrREZvS05OcWNs?oc=5"
+        },
+        {
+          "title": "Israeli Army Alarmed by 'Jewish Terrorism' in the West Bank",
+          "original_title": "En Cisjordanie, l’armée israélienne s’alarme du « terrorisme juif » : « Une étincelle peut mettre le feu »",
+          "original_language": "fr",
+          "summary": "The Israeli army has expressed alarm over rising 'Jewish terrorism' in the West Bank, warning that a spark could ignite wider conflict.",
+          "published": "2026-09-04T12:02:36+00:00",
+          "source": "La Croix",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQam1HbklJTjVPdEJ1WjQ0dDNYdzlpNC1GaDNsTkhIb3ZPbXNiTjlqTlgtRmZLNm5ZLXNqSk5Yd1Z0cjMwcjNpLXJJV2tKeEdzM2tIblJmbVZnbm9MWlVMUWxnU2FyS19SbEw3Y211U0toTnFleEVOWnYyRlVjakpFcnl3bnd5LUkzVkhGSVF1WXkzQkludk16MVpQZzNkdHVsZlNjT0JaYmsxYTVBdjZSWnNNUmgxSzdEWTBTLTY3TGlDbDhOSk5KaUlJbHE0dGV5TlBqNFVCdjM3QQ?oc=5"
+        },
+        {
+          "title": "Israeli occupation reinforces forces in the West Bank amid fears of escalation",
+          "original_title": "الاحتلال يعزز قواته في الضفة خشية انفجار الأوضاع",
+          "original_language": "ar",
+          "summary": "Israeli forces are being reinforced across the West Bank due to growing security concerns and fears of violent escalation.",
+          "published": "2026-09-03T04:56:31+00:00",
+          "source": "العربي الجديد",
+          "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNRER4UjE4VS12Q0xhUVMtM0V4VjMwczJkNWZOWDRYTWxDUFIwQ243bkpjRURiVUlWaWFGdUNySUh1dDZNVjZQTEU2MzhtaC01WHd4aEt1YUtQSkFOY1NnTWVzWC1zVUJEa0dyQzdNa1dGT1hscXhTdzhsS3laZVp3MDFWeXZSSG4xcEpZdEhJMlZac19JZjhDQmFSQXF4Y0JzWWxzd0I4RnIwczBWYjc5aHQwdEhvSW4wVU1hVl80bnZUa3FZM3BuZ25GNS1IX0RuelNxNXZ5azFISUtyN0N3WVc3SGtzUF96VHFWQUZzWURUTC1KLVFMWkZKT1ZIN3JwYThobWxqMHdXSm8taEs0LURPakRTSVdjWFZKUjEwWTFXQ2FnS19DbHUteEZnbjNSVTV2QzhSU1VFUzRNU1M5UldQNTNyVkw1bmJoMWNpSThXQ0pvUy0xRzJhVlJ1ZzJ6ellJSFVXVjBoSE1JeHVoQUxtT3NoQTRkQUk5XzEyUWZGakxfc0p6RThXNlZUTzBJTUpHblJ6RzQzemQ2eXJkS1hB0gGiA0FVX3lxTE1ERHhSMThVLXZDTGFRUy0zRXhWMzBzMmQ1Zk5YNFhNbENQUjBDbjduSmNFRGJVSVZpYUZ1Q3JJSHV0Nk1WNlBMRTYzOG1oLTVYd3hoS3VhS1BKQU5jU2dNZXNYLXNVQkRrR3JDN01rV0ZPWGxxeFN3OGxLeVplWncwMVZ5dlJIbjFwSll0SEkyVlpzX0lmOENCYVJBcXhjQnNZbHN3QjhGcjBzMFZiNzlodDB0SG9JbjBVTWFWXzRudlRrcVkzcG5nbkY1LUhfRG56U3E1dnlrMUhJS3I3Q3dZVzdIa3NQX3pUcVZBRnNZRFRMLUotUUxaRkpPVkg3cnBhOGhtbGowd1dKby1oSzQtRE9qRFNJV2NYVkpSMTBZMVdDYWdLX0NsdS14RmduM1JVNXZDOFJTVUVTNE1TUzlSV1A1M3JWTDVuYmgxY2lJOFdDSm9TLTFHMmFWUnVnMnp6WUlIVVdWMGhITUl4dWhBTG1Pc2hBNGRBSTlfMTJRZkZqTF9zSnpFOFc2VlRPMElNSkduUnpHNDN6ZDZ5cmRLWEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e6103b7425c1dc0d",
+      "incident_id": "inc-34f4c40959ca1eed",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMDdMbFFQLWNYUjNzWDNDOExFcVZQN0l2dXlnV2kwMHp6d2VLWnFoUDY5SUhzaXd3M3QxajBiNnZfbGdvQUw2SXZINHo4dmpYUDB0NVd5cG9YdE9MU21fT0JJdFNhZ0Z2eFZrMk9UY3dUcWEtRWdPWXZZRnp2eVJnejJaNXZCWnJtd1J0TVZXVEVzVV9pYTkyaHUwSDRicTBpRzVpWDY0blQxN09YdTRqbWVrRk9tRVQxRVFYSVE3dEhMNU1TNWMyQnBjR0FqMG9FUE5oblY0OXV0bEh4OUZ6M2RMeDYxdWNMc1E?oc=5",
+      "title": "Substation attacks: What makes Germany's power grids so vulnerable",
+      "summary": "Analytical reporting following attacks on electrical substations highlighting vulnerabilities in German power transmission infrastructure.",
+      "original_title": "(S+) Anschläge auf Umspannwerke: Was Deutschlands Stromleitungen so verwundbar macht",
+      "original_language": "de",
+      "source": "spiegel.de",
+      "published": "2026-09-03T02:46:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Germany",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reporting following physical attacks and arson targeting critical energy infrastructure in Germany.",
+      "related_articles": [
+        {
+          "title": "Arson attack on German defense company: Two arrests made",
+          "original_title": "Brandattacke auf deutschen Rüstungskonzern: Zwei Festnahmen",
+          "original_language": "de",
+          "summary": "Following an arson attack on a German defense manufacturer, authorities have made two arrests.",
+          "published": "2026-09-03T13:08:31+00:00",
+          "source": "BILD",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOWlaYl9MOUk2OVVrR3JfOTN1MVdKa1ppSlZDc1dsREl0V244QURMOHZBeDVzRzh4R1NUcnQ5aDViNlBDR3l0bzFIaXA1NWF0ekIxNzJOWEp5aDVlZEtjY3pPdGVxRzA3azVuS0dBX3JmbEJsZWRYODdPUm1hdzZuNWViakhDVkU2Uzl6VFlxZFdTdlMtUXpDN3ZyU01RdWl5Mk9mZDdFVVFkVjduSjY5NUhxbjZrX0hVM1EweA?oc=5"
+        },
+        {
+          "title": "Germany: Office for the Protection of the Constitution warns of attacks on energy supply",
+          "original_title": "(S+) Deutschland: Verfassungsschutz warnt vor Anschlägen auf Energieversorgung",
+          "original_language": "de",
+          "summary": "Germany's domestic intelligence agency has issued warnings regarding potential sabotage or attacks targeting critical energy infrastructure.",
+          "published": "2026-09-03T17:57:00+00:00",
+          "source": "spiegel.de",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM1lkMFpFQUNqYlkzM1lwWUFFbE9YVDNPMzBpdWprbTY0aFM3OUJ1WDNhQ2t1X0xNcEs1UmVBOWJkVEpSVlZJckRVZUhNN2JwVlJnSEk4UTVlYVJUMDN1dWx5dHg1NHJ2bmRuanFEUy16eWZVN180c0Z1UHlwQm5GRXl3ZDRFNTk2VUYzX0p1c29oOENLRjN1ajUwempQcjlhZTJhMXRrZkxJeTBnNDhCQndfOHBhd0REUWF5dmlBWi1wZlZlR1UxaUdZS3VwcERqLTI1Uy1MaE5ySEtZMEttaFFBRlpLQQ?oc=5"
+        },
+        {
+          "title": "Office for the Protection of the Constitution reportedly warned LKA weeks ago about Russian attack on Munich defense company",
+          "original_title": "Verfassungsschutz warnte LKA wohl vor Wochen vor russischem Anschlag auf Münchner Rüstungsunternehmen",
+          "original_language": "de",
+          "summary": "German domestic intelligence reportedly warned the State Criminal Police Office weeks in advance about a planned Russian sabotage or attack targeting a defense company in Munich.",
+          "published": "2026-09-04T14:08:55+00:00",
+          "source": "Merkur",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWV83UHNsVXhkeXctWTNzNGh0MGdwb3N5Z0V6aG9WT3dhV3JQY09tUHczVDR1MmRKaHFieHVjd2tFSk81aFNtbG95bGVOUEFsOEF3VGdFTUh1QVhMWWhCbVA1QWNHTFhoMGs3RGhpM01oNTBXdWhSTDVPZWdHX2ItSnVZa1lPUXhTVnpoRXFFR2ZVWVBQYkhCWTlJa0tTMl9MZDVMTU1NeXRjelFsZkZFcnI2TmVjYk9uWHg0QmhlWk43VnB1QUMzLVVyMFJXdEZySE9DWHh3dERSRmhzZjFsQUNnQlFBbzVZSXRCWUN3?oc=5"
+        },
+        {
+          "title": "Preilack Substation Roads Closed Following Sabotage Attack",
+          "original_title": "Nach Sabotageanschlag weiter Straßen um das Umspannwerk Preilack gesperrt",
+          "original_language": "de",
+          "summary": "Roads surrounding the Preilack electrical substation remain cordoned off in the wake of a sabotage attack.",
+          "published": "2026-09-03T07:38:22+00:00",
+          "source": "Lausitzer Rundschau",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTF9kLWZ6VTRqa1U0RnlxdE9qMEtmNTVYQ1BueVhlRFJtMXhFR3VCelFvWjNmWXE3QjB1MkFkalQ0aXBudF9ENUlVNzJmeV9jSXpKQm5FQ3d6c3IzaDhGcjl1VVprRHVfVnFfcUxHSENoMHhIMXE1aXlacG1DcEZUeU9EUmRXNENJd0lYeHpDZzViRVVzakxjNXZBdjJUdXR5OHRSc2hCQVJDVk1MSVlKQnRWWXowWUgzUzhwRXI1SHdXYlpGbTFmMENhTGFrbjQ1LVlj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c565d07ddb96b607",
+      "incident_id": "inc-c0a641579435a817",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qdFF2cEtiNHBlVklsdWVZeXF3d3YtLWRTTk5aYUNUdjI5UG1kZERRa3c3aGRfVG1aeVhUQzYzNHdpZjd6ZXlKLUlEZWVDYi1vUlVRZkM3Z0w2VnRTRDd3MDAwOGMxSmZxeVN6TTFhR18?oc=5",
+      "title": "ISWAP terrorists massacre herders",
+      "summary": "ISWAP militants have carried out a massacre targeting herders in an ongoing terrorist campaign in Nigeria.",
+      "original_title": "ISWAP terrorists massacre herders",
+      "original_language": "en",
+      "source": "HumAngle",
+      "published": "2026-09-03T01:34:55+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "Yobe State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete violent attack by ISWAP against civilians.",
+      "related_articles": [
+        {
+          "title": "ISWAP terrorist neutralized in Yobe ambush by troops",
+          "original_title": "ISWAP suffers major blow as troops ambush, neutralise terrorist in Yobe",
+          "original_language": "en",
+          "summary": "Nigerian troops successfully ambushed and neutralized an ISWAP terrorist in Yobe State.",
+          "published": "2026-09-04T08:45:06+00:00",
+          "source": "Daily Post Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOandFNGVKUUhqSzk0RnU2bGJNM0IxdzJTb0gySExQZ2JnQkFDRkZseUVXVHNidmpJZFpHV2JWMGlxQzNjMlpwWXo1VDA5YWhCT3V0bUQ1UWpVUmlpd2ZjNmZqck1OdWFMWmtYYmlTVXdwWXlfMmVVVHBITjBxeFp2ZzVZR1hCT0RRMXdlUGZ1QUptY1NiQk5yZlNWQzYtY2I4MVB3TDBn?oc=5"
+        },
+        {
+          "title": "Borno APC candidate Gubio attacked by ISWAP as security forces repel ambush",
+          "original_title": "Borno APC candidate, Gubio attacked by ISWAP as security forces repel deadly ambush",
+          "original_language": "en",
+          "summary": "Islamic State West Africa Province (ISWAP) fighters attacked a Borno All Progressives Congress candidate, Gubio, while Nigerian security forces successfully repelled the deadly ambush.",
+          "published": "2026-09-04T12:35:59+00:00",
+          "source": "zagazola.org",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXE0bV93RUphU2hvLThpcjdtUFlqc3lOTXpzYkZaSXhXMGxPYVh2V1dKOGxVWVJKOGNuNldkejRnWmRkbXhJUmJxbk42MGtZblpxaEV6UFBoeUJIa3dJRUs1aHZLejVxZ2cyQ0d3RE1XbFQ4LXNGWDk5SEx5aG8yS1ZVcTlWT2swcVc1anQ1OVNzWVZELXZXczQtZzVNV0hVZWdzNDJDZlk3SzE5TDlSNU1mSi0wLU1ubDRUYWVRaG04TGpocXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "354727fb3acc0564",
+      "incident_id": "inc-27bb077d90217e76",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53SHZIX2RZRnhzWExHMjVJSk1ENTdIenBaSVYzaWR0cTZjenFiX3V0Sm5VSXlhMDdLNTRWSkxKZ0NSRmhyOV90WmZFMVF3UmI5aUhR?oc=5",
+      "title": "Putin thanks the US for intelligence assistance in thwarting a terrorist attack in St. Petersburg",
+      "summary": "Russian President Vladimir Putin expressed gratitude to the United States for intelligence sharing that helped prevent a planned terrorist attack in St. Petersburg.",
+      "original_title": "بوتين يشكر أمريكا لمساعدتها بمنع وقوع هجوم إرهابي في سانت بطرسبرغ",
+      "original_language": "ar",
+      "source": "شبكة تواصل الإخبارية",
+      "published": "2026-09-03T01:25:23+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Russia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Official disclosure of a successfully disrupted terrorist attack plot and international intelligence cooperation.",
+      "related_articles": []
+    },
+    {
+      "id": "b3e95a87a74f3ab3",
+      "incident_id": "inc-98424cd39cfee042",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQNFlLS2NVYlRuRGFPY0w1Nkx2dWxGaEtRTThfQnd6YUNEa1hoUmhsT0VTeXlqQS14dVNhb1hVVWZReFNxSEVvMnJOc2E5c1BwelJJeENGNzFUTzNxdXh3dDRPUWQ2TmZSTGRkREV0WHNuRUtzWDZNWENnNkxKcUNkdlI5NzdrcU1kWldOLTc2UHhkNWVrUG1ZVl8teTZFbzVrZ2RDNldFb3M1X0VyVEJvdjVObWc1TF9hTlFtZzNVNUd3UDhtbUZIX2l3LXc0eUc5Y3d2aE5kWVRmUmlERXJwN0NDbm9rNmRSZ3EyUDM1cUtsYUUtT3Rwc002T25kaWlFZ3AtVTVrcGJFMmt4TEwtatIBlgJBVV95cUxPdjN5ZzcwTW8tajBZRzRZQzF5RnAycFBiT1dKRWR5b1pHNmFjR29sSlpoZ01WbnBLN0ZWYWJwWmN6R0VPc09Nd0c3VElIaG9wNWVBa3pTbFprQ0V4akhyT3JHa1VCNnVqTnlvRlZsSjd3ZG5YRjFrandOVzdRdkdtUWxFLXhGVzhfSzdjdUg0S0FSSkFEMkthZXNUdFlVOV9vcWtIamZYWnozM29RTmtlTXlIQzBpZ2JOOVpWb3kwbUROaURTaS14Q0JhMHduOTVXWXFKNTJJWkwzaUhJMlplTms2QXBJcXZmSnVpQUhZenRuNjk3c3hqdVBNZmV1aUd2Nmd1QWpUdzJNQVJnSVZ2TXd4UDFFQQ?oc=5",
+      "title": "US confirms consular assistance to citizen detained in India for terrorist conspiracy",
+      "summary": "The United States confirmed it is providing consular assistance to an American citizen detained in India on suspicion of involvement in a terrorist conspiracy.",
+      "original_title": "Les États-Unis confirment qu'ils fournissent une assistance consulaire à un citoyen détenu en Inde pour une présumée conspiration terroriste.",
+      "original_language": "fr",
+      "source": "Demócrata",
+      "published": "2026-09-03T01:22:39+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "India",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports consular confirmation of an American citizen detained in India on terrorism-related conspiracy charges.",
+      "related_articles": [
+        {
+          "title": "US provides consular assistance to citizen detained in India for alleged terrorist conspiracy",
+          "original_title": "Les États-Unis confirment qu'ils fournissent une assistance consulaire à un citoyen détenu en Inde pour une présumée conspiration terroriste.",
+          "original_language": "fr",
+          "summary": "The United States confirms consular access for an American citizen arrested in India over suspected involvement in a terrorist conspiracy.",
+          "published": "2026-09-03T01:22:39+00:00",
+          "source": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdjN5ZzcwTW8tajBZRzRZQzF5RnAycFBiT1dKRWR5b1pHNmFjR29sSlpoZ01WbnBLN0ZWYWJwWmN6R0VPc09Nd0c3VElIaG9wNWVBa3pTbFprQ0V4akhyT3JHa1VCNnVqTnlvRlZsSjd3ZG5YRjFrandOVzdRdkdtUWxFLXhGVzhfSzdjdUg0S0FSSkFEMkthZXNUdFlVOV9vcWtIamZYWnozM29RTmtlTXlIQzBpZ2JOOVpWb3kwbUROaURTaS14Q0JhMHduOTVXWXFKNTJJWkwzaUhJMlplTms2QXBJcXZmSnVpQUhZenRuNjk3c3hqdVBNZmV1aUd2Nmd1QWpUdzJNQVJnSVZ2TXd4UDFFQdIBlgJBVV95cUxPdjN5ZzcwTW8tajBZRzRZQzF5RnAycFBiT1dKRWR5b1pHNmFjR29sSlpoZ01WbnBLN0ZWYWJwWmN6R0VPc09Nd0c3VElIaG9wNWVBa3pTbFprQ0V4akhyT3JHa1VCNnVqTnlvRlZsSjd3ZG5YRjFrandOVzdRdkdtUWxFLXhGVzhfSzdjdUg0S0FSSkFEMkthZXNUdFlVOV9vcWtIamZYWnozM29RTmtlTXlIQzBpZ2JOOVpWb3kwbUROaURTaS14Q0JhMHduOTVXWXFKNTJJWkwzaUhJMlplTms2QXBJcXZmSnVpQUhZenRuNjk3c3hqdVBNZmV1aUd2Nmd1QWpUdzJNQVJnSVZ2TXd4UDFFQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "caa95991d313ba9c",
+      "incident_id": "inc-49a78359f33913e7",
+      "url": "https://dunyanews.tv/en/Pakistan/971012-four-khawarij-terrorists-killed-in-peshawar",
+      "title": "Four Khawarij terrorists killed in Peshawar",
+      "summary": "Security forces killed four militants in a counter-terrorism operation in Peshawar.",
+      "original_title": "Four Khawarij terrorists killed in Peshawar",
+      "original_language": "en",
+      "source": "dunyanews.tv",
+      "published": "2026-09-03T00:30:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete counter-terrorism operation resulting in militants killed in a firefight.",
+      "related_articles": []
+    },
+    {
+      "id": "2060d6b909f9814b",
+      "incident_id": "inc-1b940375798aa6e9",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NMTBleTY0SWlnQVFLRkJzUmkyb09CbUNQWU5fUEJtNTdFSGk5d1hycmFSM3R0LVhoVVlTcG5jU2h1MmtyX1BFaFlhWVlVZ0ZjV1JfNV81WVpvQQ?oc=5",
+      "title": "IDF Eliminates Terrorist Who Crossed the Yellow Line in Northern Gaza Strip",
+      "summary": "The Israel Defense Forces eliminated a militant who approached forces after crossing the demarcated line in the northern Gaza Strip.",
+      "original_title": "צה\"ל חיסל מחבל שחצה את הקו בצהוב בצפון רצועת עזה",
+      "original_language": "he",
+      "source": "ynet",
+      "published": "2026-09-03T00:15:08+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Israel",
+      "region": "Northern Gaza Strip",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete combat engagement and elimination of a threatening militant by security forces.",
+      "related_articles": [
+        {
+          "title": "Crossed the Yellow Line and Approached Forces: Terrorist Eliminated in Northern Gaza",
+          "original_title": "חצה את הקו הצהוב והתקרב לכוחות: מחבל חוסל בצפון הרצועה",
+          "original_language": "he",
+          "summary": "Israeli forces killed a terrorist who crossed the yellow line and approached military personnel in the northern Gaza Strip.",
+          "published": "2026-09-03T08:19:39+00:00",
+          "source": "מעריב",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DZldoS0tIWnhYVmtJVERtekpaNnRWOXZqV3JIUXV4Z0hySjFHNUNhRVg5MjhGeUxVbUh0MHhXbW1mM29pcm5vcnB4WEF5NDlfWFZsUk0xek5EbXNfR0VLRUNneHc?oc=5"
+        },
+        {
+          "title": "IDF: Terrorist who crossed the yellow line and threatened forces was eliminated",
+          "original_title": "צה\"ל: חוסל מחבל שחצה את הקו הצהוב ואיים על הכוחות",
+          "original_language": "he",
+          "summary": "The Israel Defense Forces announced that troops killed a terrorist who crossed the boundary line and posed a threat to soldiers.",
+          "published": "2026-09-03T08:35:00+00:00",
+          "source": "davar1.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BWE5sRERnTXR4WHZyQ2VKOC1Ed1M3QkdTbWs0QlVLY3VCSFZOOVBYU3pOYmM2WE5iTTRVQUtXZExTX3RiTnFZ?oc=5"
+        },
+        {
+          "title": "IDF destroys underground terror infrastructure in the northern Gaza Strip",
+          "original_title": "תשתיות של שנים נמחקים ברגע כוחותינו השמידו תוואי תת-קרקעי נוסף בצפון הרצועה - צפו כוחותינו ממשיכים לפעול בצפון רצועת עזה לאיתור, טיהור והשמדת תשתיות טרור שנותרו בשטח. במסגרת הפעילות המבצעית של החטיבה הצפונית, הפועלת תחת פיקוד אוגדה 99, ובשיתוף לוחמי יחידת יהל”ם, הוש",
+          "original_language": "he",
+          "summary": "Israeli forces, including Division 99 and the Yahalom engineering unit, uncovered and demolished additional underground terror tunnels in northern Gaza.",
+          "published": "2026-09-03T00:15:08+00:00",
+          "source": "חדשות 04",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjZFhfN3k3bEZoZVhNVkZGcS1fZ0J4bHowd2xxLWZFOGV2R0dBWV93WF91bVdZbnBwRXZ2QXJTazc2eDE1VmxFNVdB?oc=5"
+        },
+        {
+          "title": "Crossed the yellow line and approached forces: Terrorist eliminated in the northern Gaza Strip",
+          "original_title": "חצה את הקו הצהוב והתקרב לכוחות: מחבל חוסל בצפון הרצועה",
+          "original_language": "he",
+          "summary": "IDF forces eliminated an armed operative/terrorist who crossed lines and approached troops in the northern Gaza Strip.",
+          "published": "2026-09-03T09:19:40+00:00",
+          "source": "JDN",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oUlp5UE9jWXdsUFlJZXdtaGxZdE1uTzNhSEZlcVhQTjBOb2VvVGRtWUhuVS1WZlY5ZGVSbUZvOHJFU2l0a2I0RTkyaUFPRDA?oc=5"
+        },
+        {
+          "title": "Terrorist killed after crossing 'Yellow Line' in northern Gaza",
+          "original_title": "Un terroriste tué après avoir franchi la « Ligne jaune » dans le nord de Gaza",
+          "original_language": "fr",
+          "summary": "The Israeli army killed a terrorist who crossed the yellow line in the northern Gaza Strip.",
+          "published": "2026-09-03T08:30:22+00:00",
+          "source": "The Times of Israël",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjVVUXRJUU9TS1ZIVmVqN21BSW9IR0xQTjI0dUlWSGlKMlpnMG1veHdoVHV6Q3NWS0dQdUNOVzNLZTlPR1FfZl9jMDF0SjRkbXBPTFpibWhYS1ZLWl95Q05FT19WbklfbEJhVFVSLVNpMDJyX0FPQnRpR0RBMGlHbzJUSVo0Ni1wZjlXWkVJWVBra1R2VjF6cmI2ZUlscnpPMnJ3UWlzVExlVEZUeWJqZk1fYUZycG02eDJj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "94348b4e3961ee46",
+      "incident_id": "inc-497e2861c6dd9bf9",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmQyUkRockVOY01xSm10WDJFRDFjZkRqR0hIQTdGaXh3eGRjRkx5ejc1S2laOHYwRDROUVlDT1dPZHpDMW4tdnZaZzhuYzNLMTJEVHltYUdFcEh2Nm0ydnBLUXRNRUtST2J6ZVJUSGY4b3N3YWd5YXNfLTZxODU1OHh0cTJqOC1BWDdZX0MwVF8yVnVnZTV4V05QaG9ZMkEwMmsybld1Z3TSAa4BQVVfeXFMT3Y2LTFpVmFnUmtILUpUdm12YnQ3M3pWa0t6RFMyWEFHVGJGQVRrVGlfZk9GbkZRUFV1R3k0WWliYWlJU0NWLWc4dDU3SFlrSUozMDdvbFlfRXF6MlUyMEJadjNrTjctMWZUa0M5cVh0aW1MQVRRNm1FSHVFNmlPSUthOFNtYTdXT0I4MmJ4empZZkxOS3hDVmZfc2I2OGp6bkt2bTQyMGEyckhQRUVR?oc=5",
+      "title": "Ranucci attack perpetrators: 'We found the bomb under the statue of the Saint'",
+      "summary": "Statements from the perpetrators of the Ranucci attack detailing where they recovered the explosive device.",
+      "original_title": "Attentato Ranucci, gli esecutori: “Trovammo la bomba sotto la statua del Santo”",
+      "original_language": "it",
+      "source": "roma.repubblica.it",
+      "published": "2026-09-02T23:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Italy",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Investigative updates and perpetrator confessions regarding a bombing attack.",
+      "related_articles": []
+    },
+    {
+      "id": "c44af00a4ac3cde2",
+      "incident_id": "inc-113e89e635f5856f",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPalgxUk5NTUt1WF93a3pNVC10Ung5Z0N1ZmxRdk1CZWJIeGpLLW1VbmdNWHdpZUduNFltcFk3cVpCM0VabnhES1FiZ1NDVVVrNzlBME55QzctRmNnVnY1ajR5WE5xZFhqSTFEcjc3WkJhWnRtN3pwQVJzX1VTTTlNaEJKSHh5aWp6UzNZZGl6dkhCcG93bFN5dUI1dzNiS3o4bzZ6c3B5TElFYTd0NHFyWGJfY2xDZUlkdEp2TWtWQVpfZG1zYUxlZ0JCSHgxai1GUGlCdERB?oc=5",
+      "title": "AfD in Bad Kreuznach: Nine injured after liquid attack on party booth",
+      "summary": "Nine people were injured following a chemical/liquid attack on an AfD political party booth in Bad Kreuznach.",
+      "original_title": "AfD in Bad Kreuznach: Neun Verletzte nach Flüssigkeitsangriff auf Parteistand",
+      "original_language": "de",
+      "source": "Spiegel",
+      "published": "2026-09-02T21:03:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Germany",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete violent politically motivated attack causing multiple injuries.",
+      "related_articles": []
+    },
+    {
+      "id": "bbfe7151098edc4e",
+      "incident_id": "inc-e9a2768ab654731d",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQLTJvNjBZUF9CRzE5bENwOUt0X19nX3hoTS1zTmlHQ2gtOU9tNkVnVDRNR3F3bHFVTTRzQ3JrZWt6cl9uS19INjliOWpjNVI5S3VDdEVHT25ZWFNHSVRZMWhTOHA2QlJHa2VmT0N0VXJ0ZjhwSUVXWFFDWWhXVmh5TWFqSEV3eEtXUDU2TzBjdkM1R0cxOTlMYTF6bG5kNVRTZ2pyVTk1ZjlTOHlxM2VSWWExZG5nQlBHZFE5VktGZTd6enhqTFJpQkZPaF80WXdKaGFRbjdYRmhYc2oyNUt0SnhVcVhvOEZqOEpLQnpuNGtnYURESy1mX19GWWNKMGZXY3R1QXo5QzhVQlF4dm90WHNXTnVRWjdHZHZUb2ZEZ2VzNEUxUmE5VVJMaGVGYk1UdGxjYmJCcnlYb3c5dG5j?oc=5",
+      "title": "Yemeni Army Airstrikes Target Houthi Militias in Al-Dhale",
+      "summary": "The Yemeni army announced airstrikes targeting Houthi militia gatherings in Al-Dhale province.",
+      "original_title": "اليمن.. الجيش يعلن تنفيذ ضربات جوية على تجمعات حوثية بالضالع",
+      "original_language": "ar",
+      "source": "القدس العربي",
+      "published": "2026-09-02T20:46:57+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Yemen",
+      "region": "Al-Dhale",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Military airstrikes by government forces against Houthi militant positions in Yemen.",
+      "related_articles": [
+        {
+          "title": "Yemeni army warplanes bomb Houthi positions for first time since July",
+          "original_title": "Yemen ordusuna ait savaş uçakları temmuzdan bu yana ilk kez Husilerin mevzilerini bombaladı",
+          "original_language": "tr",
+          "summary": "Yemeni military aircraft carried out airstrikes against Houthi positions for the first time since July.",
+          "published": "2026-09-04T22:42:34+00:00",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQklOWWxpeXY2Y0F0ejcxZFZIaENNVDBjNkNERDJvcTBlV2VldWwxQ2JqTTVCVkFzMDY2aFkwT2pYQUhPQzlyTXdmS0dMRnBnUFZjbmdEWkliNFlFWDZscmhoaUVTQ2JXQ0JVSUMzNGJlWDJ5RnM2R2JmR1NzNkpVb3ZhVEpNY0tJa1l6UnZhSlBfOF9COVExQWh0OGFaeGV4OS1jcE9UakdqUUpBR0NBZTA4ZWE3U05nWG94bTE0M3Q3ZGE0bHVrYlR3?oc=5"
+        },
+        {
+          "title": "Houthi missile attack on Al-Khokha and Yemeni army downs drones",
+          "original_title": "هجوم حوثي بـ13 صاروخا على المخا.. والجيش اليمني يسقط مسيرات",
+          "original_language": "ar",
+          "summary": "The Houthis launched a 13-missile attack on Al-Khokha while the Yemeni army intercepted and downed drones.",
+          "published": "2026-09-04T08:04:08+00:00",
+          "source": "NOW الشرق",
+          "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxOOXNRUzJ3QXZ3ZGdleUFSbzAwY2c0ODV0NFhTVmRwU0ZvY1pNd0hwNklVdTlYMjNPWWhIYU52X1BBX2o0WFBYOUswUm9PRkJZWVU4dGppX1Blb2pVay1GV2RoSGtxOWtybEU3R196UThwZjZ1Mm0yRjFzaXNOcDNGLTNrTVlzVU05c3BUdXVjSC1oNktQdEt2UDlHRkY2UjJBNDVMczJaTlVLN3NsdDFFUHY5dXZSZ2g2RThLYVFYUlQ0WWR4cGZfeTFNWUd4cnpINkZnSVloa01TaUdVQ2pMemdlU3V0dkpMUEw1eGxPa2dHTEM2NERsd0pZbGF4bmFEaEZlQzR4cWhuc3lLY3NBLUNqbzNLYjRkcFJSUFhlclh1dGNUdkl0Q3VhLWVpWVlXbm01M1lmM0hRLUsybDlRR0FXQWp3Q3FEYnM3QWJyWWNLNEJBRXNyZUdHWXA5LWtXLVh4cjZpX2VaQkMyclluNV9NWUdSMl9tOTJfcllqaGZaQmlnNzN1YXZPMTlkVDJFRlVPVkc4RE9qSDdDMDJmem1kamFUc0QwRmhsMENfbldLNWxqSkhJVlMzMEw4V0JMeUlJMDlB?oc=5"
+        },
+        {
+          "title": "Airstrikes target Houthi positions west of Taiz",
+          "original_title": "مصادر يمنية: غارات جوية تستهدف مواقع الحوثيين غربي تعز",
+          "original_language": "ar",
+          "summary": "Yemeni sources report airstrikes targeting Houthi militia positions west of Taiz.",
+          "published": "2026-09-05T06:03:21+00:00",
+          "source": "skynewsarabia.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOYTZQTm9VcmxsX3N6RWFjYUZRaEpWRE5xaW5Ra1BZem1haFVzQ2V3RXVBc2h2S1EwR0x2dEZNbzlRWDdKdHcxQ2hRWWNZS1pfS1VubThQdTJ2T1J4Mjg0cTh0RUFxS3BhT0IzUEUwUmx2Y1ktX2FaNTM3QlUzOGJsVkZfYXlKV1NabkV2eXBRSGIyUjZVTkFJeWNVc0JIbUZQUTdTbnR4cVdQZHZBTjNfeXpjX281SExaLTRCbUo2bVJfNU9veEwzbVdobE8zSFp1WDVNYk5GaEhfV0lnbUQ0S2dXNkZrZzlHaTZlWF83UWpFTXlWYk1QVGhxYVRwdnA0aExFMzUyUWoxb25CMnpibGE3blluMVBDdHNEQzl4bzltMDVreVhMXzhMbHk1Smczc1dwd2JVT0FfS01YZmc0VzdlOWZ6enJaRDEyalRFR1luQkV0Nl9UVk8wR3lyWDZhZWlxclZmeEJZdDVzM3UyQkVEZEpKQ3NsQlFUSW5MWl9MMUtXcFdRcDlEWUlFUWFBTE9YWjRodGxSSDc3bW84VGp5Q0hqZHl2SVBRQmw2SzBsMk84WlMtLVRsLUFEWEhrVHdaOHVFU3VGYnZ4T3JYRGNn0gHXA0FVX3lxTE1XUGhaM3hocldjVVJlM1YtQU9DWlFEek5Zanc1eHJ2dFpBYW1MN3gyV3FOUTJ4NFM4S3RWYXhPYVRqbVFmUW8yT29UUms3d0M3RFl4WVBxcXJSMmhkYWhnS0YyekJZUEF6QnpwT3Jqa19qUE45b3NEWWJwcUFlSm1XcFBhczRzbTZZN0FPazBocUpBMTlkc0o3SXgyMlF6RFVvYlRzWVhqYVdtSkw3bDFPTjhtZnZUMWVXNm05aV9ub3lkVjI4WmJsLVVIeGNSVGxIdnNBNjJ3dWhEX0ZhX3lqNEtBeml1a3ExMmpvN2xkU2NMWk4tNmdYWU5pWXdxN042U3E0anQ3ME9ydk5CUEdBa0JIS2ZkY2RwM0VnbTczRm0tX0JSSnh3Ql9XNS1ZeU1rMHdLbWNYR2tQXzlMMXpQSzRUcWlJTWRXZUxGUXNwSjV2ZWpCNDk2S3czbHo1TElWckM2TGRaSm5CXy1jWnFPUWxrdTY1Z2FxanNrbi1XMWRoWkxCdGN3X3dyb3JLaG5QbURiSE1tZnU3cVd2VDRCcEEyNUtrc1R3LU0tWkliZHdMQkZDdjFONVpvWGhKUUVBVFd6Nk52VGdxZy1MYVZxN0hBVzNwcw?oc=5"
+        },
+        {
+          "title": "Yemen: 16 Houthi members killed in clashes with government forces",
+          "original_title": "اليمن.. 16 قتيلا من جماعة الحوثي بمواجهات مع القوات الحكومية",
+          "original_language": "ar",
+          "summary": "Clashes between Yemeni government forces and Houthi fighters resulted in 16 deaths among the Houthi group.",
+          "published": "2026-09-03T14:03:00+00:00",
+          "source": "سكاي نيوز عربية",
+          "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNRE85SVlkakxiX1VURGtiNE9wbFRHQzE2ZktTRWMtUVBldWxMTHc5WEZaa1p5ckRiYXhzQjZfb3RkX1ZITGxraUhlNUhHbHBmUHF6X1ZrT0p4Q0JsSjd6ZjNwbWxidFd3S1BUeGx1WVRwRExQNjZJUzI5a29aenJWVkZid1M5NVZrN3ZSd21ObTFHYnlzYVZRNllKdklYbmNpdWtfTmcxZXpMLS0zVVQ4Ylk0UUVUTjZJRjhpQzhEU1BBczFBUjBnS1puR1ZEd2xMZUNHdzRWeGdFdkpLN290MEZUaVpJdGtYUUhQdXFIWG5MdExELW1UUG5Sc3dJZDRSTnJSa1I1a0FBUldqT0NwdTZUTXFYak12dGFFazRDdkpheHZEWnhpZF83ODhEN1BDRUYzdHA0Z3pVMjBESHNmaDdxbUdqUEpjbjg5aFZiMElZVUExVUNianJ6c1NhWUxJbGNnbWdWVFd0bnBsZmtBS09KNDZGdG4zbGxuN1VxYUM4LUwzelRpREYwb0FTOWkzZDV2NXpKaVJYVHlET2tOeVlGRmw1amhnRXdZcmd0WUdPOEFPUzZvOVVGWF9KNmg3LU5j0gHIA0FVX3lxTE43OEhLU1J2RDdSc25oS1Y2R2tRZm9uRjFZTmFLVjcxU3Y4ZGY5OHdTWVNWaDVjWVNoSmdCdU9Hbm9wbVIybGs2dlNyZ0JjcE1HREcySkx5UjYwazZuYkxUdW1QZnJnWGFEQURJdzhVaXFkMktlR0RmdzZBNFNVYVVFRG1LLXdTLWZieDUzZU5ZaFJza3g5SmJIa0NUMTBHLUJSSW55WnNuSzNSYTNBZkJ2NmlORlhyVHFJWWZpU1hBLUN4Y2dBNE9hcmN2Z2phMThrNDJES2FZQUhhT0JCd2Utc1I0cFFJN0gtWWxEMUwwa0NLdENOem1PQmk2cnhaOWgyYVJ2UWd1U3N4YktBX3ZWMHpyRzBxTWN2NVBzVWNoV1BMTzVydk5ROU9mUUx6eGYwSTE3QnFHaHp3Z3NveGwyZjc0amRPUjc4Z0d5OW5tVENQR1VOdHRhbjRaVnJmSXpFRFZOa2plSHBTWDhndjh0VU5lOUpCeVBSemdHZ0tCQUlLUHZQdVl1SFEwVGVNMV9iMk1KaHdRN0Q4alNzUk02ZG56azdaN0xPeXpaaVd0d0tnTEVPQVpfVmpFOWl2SGhocUdaenBYQw?oc=5"
+        },
+        {
+          "title": "Heavy Houthi losses in western Yemen battles: dozens killed and wounded",
+          "original_title": "خسائر حوثية ثقيلة بمعارك غرب اليمن.. عشرات القتلى والجرحى تفوق طاقة المستشفيات",
+          "original_language": "ar",
+          "summary": "Reports of heavy casualties among Houthi forces following armed clashes in western Yemen.",
+          "published": "2026-09-05T01:13:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxNcThPQ2ItbFl1ZC11TVdNY3poYm1TVVVna1J0VmpJcTJUU2RzNkF5ZFdZeFZFTTliZ1RjTnpZUlh3c2N5bU55TkdULXB4UkVKRXhTeWk3Zlp3Vk5WYVluRGRzbzBVVVRKcnZ3Y3JqUnE2NGNNZEJoNjlMVUJ4QXhhaFlQR3BVME1IMjdJZFZTMVB3UDRYQzNmc1JZUllab0ZQa3Vqbk4zUkdCcU1kS1hBbjY3bFhSdDc1Nko4Z3VocXJRX1gxUVlOLTljN2Nkb0NQbHdsRExoWEJDOGljeW45Vnl3c01YX3NMcXZTLTNTUHRjel9Bck15eHkyREFCajRzZ3ZLd21qaWYyN21xVzdrTmNhQ3drb1VJUmFPcXJVeWpfRnBScjRwMkoyT3F1QnV1cmxZNl9QalBaR3RydmxFeWRSMW9xYlR4VVk3dk5rVmNrcVFYc25wbWdBcUlLRjltOFJMZVp1WVd1d2VUYlBDYTdRUE83dTFtdDN0bEZHWURsVXZTc2ttclJUYXRrWFkxVGxCTnRrQ3ZHNzNwYldGakt1SmowREVaUThsTXVlcUoweHEtaFBxZFN2QXFJYmxMMVZUTXlBZ1g2MVE3ckRlakZULXY2NlIxQjhsNTVWc2VOcElMNThvSGJxa2R6UlZjeEZIV1pFMmdSbXpGV1Q5YnUxOUpTUWZzSmNvUWFkLTdNaW90eWlwbmF0UXNQUTh3M2pzMDhrVkNNNkpVVUVMZExhRnBkalZDVEdiRm5ta0RiT3NIeFEyU2JJY2w3Q0ZJeGJ0dUh5MXVhQXlFNjdfZF9qbngyR0t3clhVc2NKbDV0QXk2VnFlWVczbnNXR3NZ0gGGBUFVX3lxTE56Z2NubDRSV1Y1dGwyejY5VWowTFhlOFRvRUxLejhmc1djZ3JaclI4ZWxrTjVjdk9hcnpjVGpXOEloRVR5anFoTHFFVGZyWFVEV3Q0NXFwTVJ3UlVXNnkxajFsTHhaZTBDYnowYmlyOFR4R1J3WXUtb1kyVW9mZmhKOFNfY0tuSTU3bmtib3lsMTZkeTdDSm55Y1ltMWU3Q2FXWGg0R1EyR25VTnRGRnI4SmdTdEpqdlNoY3QwcVdsT0Z4UERJUlp5TmNVeU9BSjFzOXlXakhzaVVsWVptNE95ZG44VEJxaUF3ZVROZFVfR0Rsb1diMW5YQlN5SUpsLTMxUTFrV18zTUpQQ0lkNjJZOEo2c2JGTWRJbGl5WWRuOVdHNWU1eEZVVmNiNXd4SWcyMGFlcXlBWHFYcFlfcG82c0VXNmNfbHVheThsUEZlZjRHLUlRVnNXTFQ4OEtNWklfM3ZsUlUxSnZzUUVzQWdPdDB5d1o3YkV4U0swcTd0aFBTX1NUUWI5LXp4YjJMUEZzcDh4dzZ0TU55dkFlWThELVJOekxsOHA1VTNlTDFpRVlyOUlIUWJCYjVGdlNLSkJTTVFIWXI2YUpnbUR3VTlwNmF4aFhBRFJPcGU4cjJYcld0VkRyMUZlY1NVVDJpdVBrVGJNQ2M0bVJTZjNsQlFKUk1SeVltQW90dVd6MThtTVBaRWIwc3pOQlJsLURVejl1NGZLVVNvSENzVElzUVYybEEwRXkybE9qbTdNQUUtRlVPYlBjek5wS3RiczFXeFBKclhWZkpZQkRPeDVJWGNBLXAyVkdwQkFwY1RCT0hmWHVzZTBvek13TEJtVWEyVzlISkRUT1E?oc=5"
+        },
+        {
+          "title": "Yemeni Forces: We retook positions and thwarted a Houthi infiltration in Taiz",
+          "original_title": "القوات اليمنية: استعدنا مواقع وأفشلنا تسللاً حوثياً في تعز",
+          "original_language": "ar",
+          "summary": "Yemeni government forces announced that they regained positions and successfully thwarted an armed infiltration attempt by Houthi forces in Taiz.",
+          "published": "2026-09-06T20:33:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOeEFtT1gyU2FoRjVMOTVmclRWTFVMU1l5dUNvV1FBNlMwemdZSEZiT01VQzVXck42SlJEMWdnWVlhemtNT1pyNWRuNFhTYTZuQ2dqSnBNdkFmV2s0QzFkengydWVCYmM2dGZSZWJRRUhWQWNlamhvQnJXckcwTjlIWlRzR3pvdDZqUDRTQWtfNk9WanhDeXJBTTVXLTBua282WmRETEFZVkh6ZXZCN1BkWXpvUmV2SEtoX1ZMVVpBaWZUQm5PS0NCZE5FY2hTSi1aQkpMSnlqZkowVTVadjI4T2l3eW9ZZHRQSEVSSnhkNXdSY1phMnVDczV0ZWg2eGQ2LWVvcUVVV0hlZ2NfUk5JRTZKRE8waDBiNkt4aFFTR0JZaDhTeWVaM2sxTDllSWZ2SUlNajhNZUV4LS16NTdmclRSMW5RTFhmcUlPbUI1SG5USmNvQzJZOVdTVnVIWmJIQzZSMTNJeXNpYXJackg1VjEzU05hcG9WRFZzbnFVczdmcTItWWtNX1gyYmFVZTdzYnBvS29tNGJSekJJX21EckRpRER6SXFWOEZ3QU9ZOUUzcGZKU0hLMEJGak1BRDVIWk9SU3RrOEMwbzFEUkxvRVRGUmltcGdJNkh6Z3hrbU5PY3hoM0dYek1nZmZlU19MaGfSAfIDQVVfeXFMTnhBbU9YMlNhaEY1TDk1ZnJUVkxVTFNZeXVDb1dRQTZTMHpnWUhGYk9NVUM1V3JONkpSRDFnZ1lZYXprTU9acjVkbjRYU2E2bkNnakpwTXZBZldrNEMxZHp4MnVlQmJjNnRmUmViUUVIVkFjZWpob0JyV3JHME45SFpUc0d6b3Q2alA0U0FrXzZPVmp4Q3lyQU01Vy0wbmtvNlpkRExBWVZIemV2QjdQZFl6b1JldkhLaF9WTFVaQWlmVEJuT0tDQmRORWNoU0otWkJKTEp5amZKMFU1WnYyOE9pd3lvWWR0UEhFUkp4ZDV3UmNaYTJ1Q3M1dGVoNnhkNi1lb3FFVVdIZWdjX1JOSUU2SkRPMGgwYjZLeGhRU0dCWWg4U3llWjNrMUw5ZUlmdklJTWo4TWVFeC0tejU3ZnJUUjFuUUxYZnFJT21CNUhuVEpjb0MyWTlXU1Z1SFpiSEM2UjEzSXlzaWFyWnJINVYxM1NOYXBvVkRWc25xVXM3ZnEyLVlrTV9YMmJhVWU3c2Jwb0tvbTRiUnpCSV9tRHJEaUREeklxVjhGd0FPWTlFM3BmSlNISzBCRmpNQUQ1SFpPUlN0azhDMG8xRFJMb0VURlJpbXBnSTZIemd4a21OT2N4aDNHWHpNZ2ZmZVNfTGhn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "15e47503a4da03a1",
+      "incident_id": "inc-89412f19c49899cd",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYzlMY2ZiTHdRSmZTMFk0SFpKdDJDaFdHbkJGelFFUDBVcFliRWlnUXdrd0RKbHRaY3hNZ2RlZWhqX2xDc3pXUTlLSDVOaDV5WGNGN3hnNVNvTjROV1A2SjJhRU8tbDlsX2tBTEY3SzVhOTd3NHc3X0pkaF8tUzh6d2w4QlV0WWJUWTFPZlRsU1JaZzBobUhENlVKT2xEd9IBowFBVV95cUxNbkRsSFVwWDZMdHZvSGRtRVJIV2lRQXI1RGlpcEtHa3ZDRTJ4YTk1TklLZ3RVU0JSQVRCSHhUREZFVl9hYVZfbUdmeGVVb285ejBzVnl1R1RIejRrUXNmRVlOcFM2X0k0LThiOVFoNEdWNTU5WEI0a21ZTk9oLWZ2WGZtRlZOWE1Fcmxic3E5a3JDQ29iSFFDZzZoc2U0WHBBUnBF?oc=5",
+      "title": "Nigerian troops raid terrorist hideout and arrest five suspects in Taraba",
+      "summary": "Nigerian troops raided a terrorist hideout and successfully arrested five suspects in Taraba State.",
+      "original_title": "Troops raid terrorist hideout, arrest five suspects in Taraba",
+      "original_language": "en",
+      "source": "Vanguard News",
+      "published": "2026-09-02T19:58:50+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Taraba State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a combat raid on a terrorist hideout and arrests.",
+      "related_articles": [
+        {
+          "title": "Troops rescue abducted wife of retired general, arrest two suspects",
+          "original_title": "Troops Rescue Abducted Wife Of Retired General, Arrest Two Suspects",
+          "original_language": "en",
+          "summary": "Nigerian troops successfully rescued the abducted wife of a retired general and arrested two suspects involved in the kidnapping.",
+          "published": "2026-09-02T19:58:50+00:00",
+          "source": "Channels Television",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS3M2aHB6elE0NHRtWDk0eS1qa0pOSjhzSV9qSWRLTlBiZVdUTE9NX045Q2VEMDl2aXEtc0NtVDBKZGhBeHpuQ21xemtPeEx2bDRrZEIzWVh2QjBNTVVpWFliZGM4Q25Ha1pvUzl1S0poZFRzVmNGS2hmUkdxbXdUckt3YVlNZjI5Ny1OUXNoWEpIaVhQY01vVWc4SEFIbkFJS3hGdk9lUGk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "417864748ed49b0d",
+      "incident_id": "inc-789b187e2d118e1e",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhUVliNGVYR29yM1gwTGp0STJobHlNWDRyenBjWDNtX1htdGRjdmd6YWlTVlBZVjYxcXBDSmFTUWI0bFc5aUh1LXFIbWg1RXFw?oc=5",
+      "title": "Houthi Drone Targets Residential Village in Muris",
+      "summary": "A Houthi drone strike targeted a residential village in the Muris area.",
+      "original_title": "طائرة مسيّرة حوثية تستهدف قرية سكنية في مريس",
+      "original_language": "ar",
+      "source": "www.sabanew.net",
+      "published": "2026-09-02T19:39:52+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "ATTACK",
+      "country": "Yemen",
+      "region": "Muris",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Drone attack by Houthi militants against a civilian area.",
+      "related_articles": [
+        {
+          "title": "International report: Houthi attacks on Mocha port worsen food crisis in Yemen",
+          "original_title": "تقرير دولي: هجمات الحوثي على ميناء المخا تفاقم أزمة الغذاء في اليمن",
+          "original_language": "ar",
+          "summary": "An international report highlights how Houthi attacks targeting the port of Mocha are exacerbating the food security crisis in Yemen.",
+          "published": "2026-09-03T08:03:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxNbnJtSWhBUUhxZUtoc2tfNENGQkxjTV96b1k2Y2xrTXR1WHNVQWV2d2V0V19qOWUyWUpZaUNWb0FZUjBYVGxRMzdSOHhqcWZTUzM0d2xIRFItZmxiRW5jX1VYUFl6Vm9lSER6c0tLOFN2QWhwd0dwZVZHQnM1TUk3QzJOQ2RrQTBMaUl2SEhhVVA0WFFkaS1YbGtXaVJsRG1YeWdjUmxxdnpFMDlSdHdIR1RsUi1hUkFHclAyVFNqZXZvVExIWHl1bjZrd2VRYmNqTWREVXpoZG4yUEFkQ3I3NG45QlBMdU9zRE04Tmh6V2RVd3hEbDJzTTVxTmU3M3BMT3hqUjlZMkxra0JLaW1xYUZzenZPSXBtY0lPdkhjOEt5dFFLM0dwSmxYR0swaE1lNHVlckNrOGRjLTF3RXlCb2tUNXp1Q0stWDZaVFBLTXhtNUE3OFhJblpkSTFNdHFhRU53VDZhcnZ2UUhKeWZZenV2bEgxc1pwekZ4bUg0TnZ4aFZ5UkxoSENpXzdHblNydDBMZkpZcTA0OFdBZV8teDlOSTRLY3lqRWQxOE5xUDJiLU1Ram50UUJpRms2UUUxVzZTbVplTDF4S2xOajNFWFRFQUYwVkc2UmVVc1p0MzFGdUNMSG5Yb0lfbC1jUTZOQlI0VnVKMW5ucjBWLUJrS1dQWjhqaXhEbkc4UzlSU2VuR1RUaktqM2h2eVo5M0wxcmxobzMxNTZZV2FubVhkZk5CTm1sd9IBtgRBVV95cUxNbnJtSWhBUUhxZUtoc2tfNENGQkxjTV96b1k2Y2xrTXR1WHNVQWV2d2V0V19qOWUyWUpZaUNWb0FZUjBYVGxRMzdSOHhqcWZTUzM0d2xIRFItZmxiRW5jX1VYUFl6Vm9lSER6c0tLOFN2QWhwd0dwZVZHQnM1TUk3QzJOQ2RrQTBMaUl2SEhhVVA0WFFkaS1YbGtXaVJsRG1YeWdjUmxxdnpFMDlSdHdIR1RsUi1hUkFHclAyVFNqZXZvVExIWHl1bjZrd2VRYmNqTWREVXpoZG4yUEFkQ3I3NG45QlBMdU9zRE04Tmh6V2RVd3hEbDJzTTVxTmU3M3BMT3hqUjlZMkxra0JLaW1xYUZzenZPSXBtY0lPdkhjOEt5dFFLM0dwSmxYR0swaE1lNHVlckNrOGRjLTF3RXlCb2tUNXp1Q0stWDZaVFBLTXhtNUE3OFhJblpkSTFNdHFhRU53VDZhcnZ2UUhKeWZZenV2bEgxc1pwekZ4bUg0TnZ4aFZ5UkxoSENpXzdHblNydDBMZkpZcTA0OFdBZV8teDlOSTRLY3lqRWQxOE5xUDJiLU1Ram50UUJpRms2UUUxVzZTbVplTDF4S2xOajNFWFRFQUYwVkc2UmVVc1p0MzFGdUNMSG5Yb0lfbC1jUTZOQlI0VnVKMW5ucjBWLUJrS1dQWjhqaXhEbkc4UzlSU2VuR1RUaktqM2h2eVo5M0wxcmxobzMxNTZZV2FubVhkZk5CTm1sdw?oc=5"
+        },
+        {
+          "title": "Houthi missile attack on Al-Khokha and Yemeni army downs drones",
+          "original_title": "هجوم حوثي بـ13 صاروخا على المخا.. والجيش اليمني يسقط مسيرات",
+          "original_language": "ar",
+          "summary": "The Houthis launched a 13-missile attack on Al-Khokha while the Yemeni army intercepted and downed drones.",
+          "published": "2026-09-04T08:04:08+00:00",
+          "source": "NOW الشرق",
+          "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxOOXNRUzJ3QXZ3ZGdleUFSbzAwY2c0ODV0NFhTVmRwU0ZvY1pNd0hwNklVdTlYMjNPWWhIYU52X1BBX2o0WFBYOUswUm9PRkJZWVU4dGppX1Blb2pVay1GV2RoSGtxOWtybEU3R196UThwZjZ1Mm0yRjFzaXNOcDNGLTNrTVlzVU05c3BUdXVjSC1oNktQdEt2UDlHRkY2UjJBNDVMczJaTlVLN3NsdDFFUHY5dXZSZ2g2RThLYVFYUlQ0WWR4cGZfeTFNWUd4cnpINkZnSVloa01TaUdVQ2pMemdlU3V0dkpMUEw1eGxPa2dHTEM2NERsd0pZbGF4bmFEaEZlQzR4cWhuc3lLY3NBLUNqbzNLYjRkcFJSUFhlclh1dGNUdkl0Q3VhLWVpWVlXbm01M1lmM0hRLUsybDlRR0FXQWp3Q3FEYnM3QWJyWWNLNEJBRXNyZUdHWXA5LWtXLVh4cjZpX2VaQkMyclluNV9NWUdSMl9tOTJfcllqaGZaQmlnNzN1YXZPMTlkVDJFRlVPVkc4RE9qSDdDMDJmem1kamFUc0QwRmhsMENfbldLNWxqSkhJVlMzMEw4V0JMeUlJMDlB?oc=5"
+        },
+        {
+          "title": "Yemeni forces continue targeting Houthi positions and warehouses",
+          "original_title": "القوات اليمنية تواصل استهداف مواقع ومخازن الحوثي",
+          "original_language": "ar",
+          "summary": "Yemeni forces continue conducting military operations and strikes targeting Houthi militant positions and weapons depots.",
+          "published": "2026-09-05T04:03:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQZ2RubG52a2t2VWhmbTNSZlBTOEdqTzRsVTkwLThDU1I3Yi16dkRIdWFDb0x1M3pzQUd5SjRya3VpMHJHbjkwQkozNkpXdHBMTGUzTVBpeC1DS29uWEhsU0dISll4NmlLUS1uSk0teVFMTU5KUE5GZnowTjFQbk1lZUdBempxcXo3NU5ieV81U3QxcHZBR0pQZUl1S1U1MDYtRUNvU2N2eVBSQlEyTTd5Y3hNU0ZCMW5oRkozWmdRODVucEdwTGlEaS1HVUlGME9Bdm5GbnFwX1Vnc0J2UGpFMnA0M3dUVVBQclRNWFFidzhMeGNyNldTM19TS295djI0dFFpUUhDZng4SWhXSy1NcW9tMFNRb2JaZ2sxZlBLaHdpSHl2a1VsaWVuTEZfWmYzdkVDcFhzWkVZVFFLUTViSGZJbTh2bEttUnpISnJWSlF0NXdabjJnVHhYeTRPQmk5eGhUN0xsazYzLXY2TDNRZDg2dWdfcHJJUFNmMVdQc180VXdseVpSbWtOVHZZMzg30gGWA0FVX3lxTE5wcF9vOGt3QWVTelRHblFrUjl3TEhwa1VoYnl5V2JJQm5YcnlsUVFRcUZZUFM5Y3BDVnI3aHNXM29nV0EwU19PdVVSX045cU5Vc3RxLWVLaTBqM1FZRlJoZ2VmRmhtN1hNb2hIeW5ROXdRLWl0UWprTDF1QlNPQV9ZbXVJRGZLMXBlQTVObExzekVPNm53dHY5TUtKVVAzOTAtV29paVJaSmJ6YURZYkJBUFpWTUN6eXRYdUJ6ZWsxR05mZXJ5YUxTNHlxVlNBUFB1cVJ6aHVlYnNlX1NNNmpzOVNYOTZxampSZ0tzdllQOGxJTXRYRUhaSE1oQzNtVm5qOXdoY1BCN3pKVU5jcUNaeElENWcyWFAyTnk2RzJBdk5wYmFmOGNjOVFVQWZSXzVJZWZOZlVyODQ2cWJPTF96NXRxVlRUMEljWXhTeGZLNDM4WnExRGVzM2Y5TUxLOFJPbUtsUmNSTG42UTVYT3hjVHQ1NC1LaGYtWTdfQVd4QWdlZEtDWEY3bmlzUjFiLWRlVHVua1E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f5aad243738cd17b",
+      "incident_id": "inc-1cd3b86d5a850680",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxONXhTcmNtcFVxY2dfb3V1SE84WHBTcWtUQU9oTlN1RE5nM2g5VVNGTXRWb1QyNlNqX24ySFRfMnkzNTFBbHFabEJBU2Nvb05LRnFWZlFtU2hwaDJwaXNyZGJRMWlwOXdzb2Nna2VLbFo2TDVaREtoTVlDQWphRGVDUjZ5b29COTQ4VjhKM2s1bXM5NG53OGUzd1pnSU5NMTUxS09Xd1BGLU1POXhSbkVaU01KU2xrc2hwU1BhOTZ3elcwcFpqVk9RX1JoWWpLLWRjT2RSYlI1Wnl3Rmh1cDVTU0VCMmtVUUQyQ2F0c2F1NHFpM0lnUlpxZ3N2Tzk5czd3ZFQ3NS1KclRFN01FTmJvY3JUMFphd0UxWU1GS1U0NVBvaE5nZnk0V3dKWEtrSFdhellqUEtRcXlNZXZwU0dHRWRHR1lEWnIw?oc=5",
+      "title": "Lebanon Arrests Former Syrian Officer in Network Planning Attacks",
+      "summary": "Lebanese authorities have arrested a former Syrian military officer linked to a network planning attacks in the coastal region.",
+      "original_title": "لبنان يوقف ضابطا سوريا سابقا ضمن شبكة كانت تخطط لهجمات في الساحل",
+      "original_language": "ar",
+      "source": "القدس العربي",
+      "published": "2026-09-02T19:31:27+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Lebanon",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Arrest of a suspect involved in a terrorist cell planning attacks.",
+      "related_articles": []
+    },
+    {
+      "id": "052a874bc8180071",
+      "incident_id": "inc-4b406ee5719fdc4d",
+      "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPcjRlSzRHcHRabzVKMGp0bUl3YVg3UHYwVXdpVWJJeUtmajVOMF9RWGVyWFN4R0JxSkFSWG1MakdFT1NLUHdiWWROSks4TmtmSHFLSHIwbWlWc210akVBejhaOHE2T284dzBvOTZoYjhoaTFvcGIwNWlFYjBfdGFQa3dyYUVUY1VhNmh5S1Jmc2hSajF1NDlNYlVSaDVhXzhuak0xMVJ3dXQ2bXVPSmtnUS1BanJwdTNYdUVWS1R4bVVMcnlDRFNNMVc1Q2gxb2dOZ2FWUDdIN0xnRGNMaXFIRlFVWi1OdWp3dUNGcHl0Q3ZzWU9KdEJHSGVEM1lPWm1BSDFiWFFad1JzX3FQRXgtQUsxX3BlaW9XSFJ4Z1JiSkVXU3NqQTlqWUtwdHJDMDdPblU5NVA2Sm5DaXF6MC1GbHRFQVViMGw2b2xRNDBscTdGQUpLWmRLSV9WeUxfMHVOd2pHN3c3M0RPVnRzZ2NPM2hDWWZhYVBDcnRpZl9ydGl5XzZNRndUT1FPTzFyaVl0M0VmR2duSDlKT09Pa3lOWjV1YXJyemhLMjByR0Z2SXc1bzdLS1l3NlRJcnNTYXVzcDNMZW04U21XQ0lkVzVtV21iemlnVkV0bkk5YkdsYi13bDJHVW13M29HTmVIT1VoU3JoWGJlVVJHRFpmLTJUVXlCd2UwNnBLMjg0V0RaQVZTMEFScXdtY1p5UWFhZlpnMXZSY2VBaWctb0dNSUxYdXhaZkM1Q25MR18wQm9GQ0dHV0tWMmFxWUlvLUtlVFlncjRoS1ZEQXJCNEswd2xKc0VTazJzdEJS?oc=5",
+      "title": "Security authorities uncover terrorist cell financing ISIS in Syria",
+      "summary": "Security authorities uncovered a terrorist cell led by an incarcerated Lebanese individual actively raising funds to finance ISIS operations in Syria.",
+      "original_title": "خليَّة يقودها سجين لبناني تنشط لتمويل «داعش» في سوريا",
+      "original_language": "ar",
+      "source": "الشرق الأوسط",
+      "published": "2026-09-02T18:35:48+00:00",
+      "category": "Terrorist Financing",
+      "categories": [
+        "Terrorist Financing",
+        "Arrests",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ARREST",
+      "country": "Syria",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Reports a concrete counter-terrorism operation uncovering a terror financing cell and arrests.",
+      "related_articles": []
+    }
+  ]
+}
