@@ -1,5 +1,5 @@
 {
-  "removed_at": "2027-01-01T05:50:00.182066+00:00",
+  "removed_at": "2027-01-01T11:48:15.823257+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -756,6 +756,1126 @@
       "country": "Syria",
       "ai_relevance_score": 90,
       "ai_relevance_reason": "Reports a concrete counter-terrorism operation uncovering a terror financing cell and arrests.",
+      "related_articles": []
+    },
+    {
+      "id": "e725918d029cc497",
+      "incident_id": "inc-ce4cf09740055b56",
+      "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQczg3MEw4WU1UWGVuWHVYMmJWQkp0M3RVX0lsVnlhX2o0eVNxVUdGazJIanJFLU9iOS1DN2s4RGpZWExDeGFIeTduTzFPaVBBcm1RWXVjUjg2R0c0dlNJelhTdk9LbTBMLXhScWE3dVJzQUJmYkRMc21Kdk1PWGhEcVlxQXdEam4wcGRrZmEtYzhndkctNk04Vm5kbjZVX2ZweDZLNHA1WDJnYVR3QjItdnphNDJnWTd1SXN3Q2g4YXhtUTE1TXZTWENmZ3JMb3JRVXBac3BQTzRZZEE3LUx0T0ZmTU1uVzRlQnk2TXNVdUpVZkEtQVRreUdjRkd0X3NhMHJNYnVwN1RWOWZaME9WTjZpS1VJSU5IdVNKZ2Zmd0Q2Y2JyNXkxSGxWc3AtUDNVV1FXb3JPc3VmZUZwdjBzQ3lrSGxLS3FPUmF5eGpmTE1fRGg1UHNjQkpNUnM4SS01VlJSMHBtM2JQbDFGRXoxR2FyZ2hMeGktSnRTMVFMUmY1Qk5TUDRXZkU1eWxTS056RjhCdk8yYjdqS0RJdUFPOUpWbUdYb1BaaW1OdEo0NnB3aHBUUU5rRk5rVTlKNkd6VHUxZ051UXpSUkY2MUwydklnR01jMzBLZnVvZXhMQWFjVWs?oc=5",
+      "title": "Prominent ISIS operative arrested in western Baghdad",
+      "summary": "Iraqi security forces arrested a prominent ISIS operative upon his return from Erbil to western Baghdad.",
+      "original_title": "الإطاحة بداعشي بارز فور عودته من أربيل إلى مناطق غرب بغداد",
+      "original_language": "ar",
+      "source": "المعلومة",
+      "published": "2026-09-03T11:11:36+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ARREST",
+      "country": "Iraq",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports the concrete arrest of a prominent ISIS operative by Iraqi security forces.",
+      "related_articles": []
+    },
+    {
+      "id": "0c2a6faa589abaa2",
+      "incident_id": "inc-460c4a421830b40c",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ld2tSeEdmOXJ4RkZWNUt3YzJkYkxmcjB2RV9abGt1aWNjMkRObU9LNHVJREFkSGdnX3Y2ZWhrNWw1bk1oLWJIYzN3aXFLUnNBUzhlRHdEejVteUNKdmxBN2FZRFRjS0ZOZFAwWXRGRQ?oc=5",
+      "title": "Released terror operative from Shalit deal arrested in Ma'ale Adumim",
+      "summary": "A terrorist operative who was previously released in the Shalit prisoner exchange has been arrested in Ma'ale Adumim.",
+      "original_title": "פרסום ראשון: פעיל טרור ששוחרר בעסקת שליט נעצר במעלה אדומים | לי עייש",
+      "original_language": "he",
+      "source": "i24NEWS",
+      "published": "2026-09-03T11:00:13+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Israel",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports the arrest of a terrorist operative in Ma'ale Adumim.",
+      "related_articles": []
+    },
+    {
+      "id": "31bb0f204c60d4b8",
+      "incident_id": "inc-9f1fd3e00422e9f2",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVdsY2ZpM0tnU2VGbThGOVM3SHlVdGxIeXhyazQ0bl84UmkzTDdTRnh0VDhQbVFIZi1lYnp4YVZqcnhRaV9KbWFTem9pbDA4MDRIUlVxRlFzaFF6eHhHc2Z2SVV0OEx4aWUyNUtrdm1mb2VNNUl3WW0zeFhxSHdSTk9sMlR0VUlJbHhwZ0dISVY0emUyajI4?oc=5",
+      "title": "Nigerian armed forces liberate over 700 kidnapped people",
+      "summary": "The Nigerian military successfully freed over 700 abducted individuals during operations conducted over the past two months.",
+      "original_title": "Le forze armate nigeriane hanno liberato oltre 700 persone rapite negli ultimi due mesi",
+      "original_language": "it",
+      "source": "Rivista Africa",
+      "published": "2026-09-03T10:23:20+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports concrete military operations resulting in hostage rescue from armed groups.",
+      "related_articles": [
+        {
+          "title": "Troops rescue six kidnapped victims in Kebbi",
+          "original_title": "Troops rescue six kidnapped victims in Kebbi",
+          "original_language": "en",
+          "summary": "Nigerian military troops successfully rescued six individuals who had been abducted by armed groups in Kebbi State.",
+          "published": "2026-09-03T10:23:20+00:00",
+          "source": "Vanguard News",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTNHU1lOdFBFZzR4SjFtMEpvdTJZZVQ1QXRjLXp1TlpzU09na1IwZEwyVE1OWHVnVkxOb2pqa2RJY0NIeGxqN3BUU1JkU0ZoSUlqRHUzN1R0dlktZ3VWWkJvWkdNTnp0NmNEOUdkVzNEQTh4bTNYZFNVeFJsS1pWTEx3YlNTRnV20gGOAUFVX3lxTE1keC1lRVJLWTFBaWQ4Vy04NmVUUEFaSEhhbkhvSWhnN1VHd3dLei1oR0pXZDRoMnlSMURuakRXNkRTT3BXdVRCMjJCVU5VSVBPYllpbkM5ZkVkOWlFUlAtNGY0YTAwZHRkU0doWElETGQ1MkNwY3FPUmFHMmZZdlFOZE0xZ3Z3NVdJYkY2Ymc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dbee2de7a6765c6f",
+      "incident_id": "inc-fbd2a0e4dae3389e",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWTVoSFVENy1kUVI4Nnh0WVphUXZxbjdBSEdxMm1QenE0b1pqbnlWdjdfRWQ4cDdCLVc5eU1UWC1IWGdEMjdDUGsxbks2ek5iLVlyTy1YSTdaaXN1Vy04YV9maWZTZ1hTeC1yWnNQWHBvLUJUUmNvWHN4UWEzM3hlX1RYWXpWSWhLSnlqeXlDT3BfOUxxeURIRTZ3R3hDM1RDYTJiS0VvNHFGU01TWmFmQnRRcEY?oc=5",
+      "title": "Turkish MoD announces three more PKK terrorists surrendered",
+      "summary": "The Turkish Ministry of National Defense announced that three additional PKK terrorists surrendered over the past week.",
+      "original_title": "MSB: Geride bıraktığımız hafta içerisinde 3 PKK'lı terörist daha teslim oldu",
+      "original_language": "tr",
+      "source": "Anadolu Ajansı",
+      "published": "2026-09-03T10:02:09+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "PKK",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Turkey",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports operational surrenders of PKK members resulting from ongoing pressure.",
+      "related_articles": []
+    },
+    {
+      "id": "d54eb5cdf4ea8244",
+      "incident_id": "inc-63c28aa793ec33c8",
+      "url": "https://tribune.com.pk/story/2627209/security-forces-kill-15-terrorists-trying-to-infiltrate-from-afghanistan-ispr",
+      "title": "15 terrorists killed as security forces thwart infiltration attempt from Afghanistan: ISPR",
+      "summary": "Pakistani security forces thwarted an infiltration attempt from Afghanistan, killing 15 terrorists.",
+      "original_title": "15 terrorists killed as security forces thwart infiltration attempt from Afghanistan : ISPR",
+      "original_language": "en",
+      "source": "tribune.com.pk",
+      "published": "2026-09-03T09:15:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Major military counter-terrorism operation resulting in the killing of infiltrating militants.",
+      "related_articles": [
+        {
+          "title": "Pakistani military neutralizes 15 militants in Khyber Pakhtunkhwa",
+          "original_title": "Pakistan ordusu: Hayber Pahtunhva'da 15 militan etkisiz hale getirildi",
+          "original_language": "tr",
+          "summary": "The Pakistani military announced that 15 militants were neutralized during security operations in the Khyber Pakhtunkhwa province.",
+          "published": "2026-09-03T12:02:54+00:00",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUZteXlNbkltMk1uODBCSnBmY0FtSEN1MG4ySTJNLUhQS050OEVpUmdCYngxMlY5ZFFZRllRclBkT1IxQTEwWGZDcTVWN0E5R3ZMNTJualdXbVplMUJsUnUta0hGS2ktdmpubGpKVF9VU0F1TFFxQ284cmRaU1YwQUh0enVOVXVoQlpUdk56LWMyUkcyLUtsbzYwenFMSi1McG1RZjlB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f18c40722b616c50",
+      "incident_id": "inc-7f08d6983d19edf1",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTERUdGszbUw1OGYzZWJlUTJRT0lwaGZQVnlLRjFKTzRyRm9Wb2hTZlBDU1NMTWFST2JKNTlxSzVRVGpkSHZnSWFRZll6ajl1cjREb2plOEw2ZmpWRm9QcWlRUFV5TWRkeHhGYndORE5kam9lM2xIbF81STJxaVk2RHBUTnRnbGRYSnlyUlhDaHZ3cmJjZllIQzFld0ZkYlV3UEdlYlVyU2w3SEFuemhaYXJtNjZwWXI5bTRhQUcwTVk5akctbjRSa1hQNDVVZlJRTUZ2ZUhJa1BpOEpuR3R3ZGEyTQ?oc=5",
+      "title": "Attack on defense company: ordnance disposal robot at the attack site",
+      "summary": "Following an attack on a defense company, an ordnance disposal robot was deployed to the scene.",
+      "original_title": "Angriff auf Rüstungsunternehmen: Kampfmittelroboter am Anschlagsort",
+      "original_language": "de",
+      "source": "BILD",
+      "published": "2026-09-03T09:08:02+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Germany",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Active police and bomb squad deployment following an attack on a defense facility.",
+      "related_articles": [
+        {
+          "title": "Investigations continue following attacks on Munich companies",
+          "original_title": "Anschlag auf Münchner Firmen: Drei Anschläge, zwei Verdächtige, viele Fragen",
+          "original_language": "de",
+          "summary": "Investigations continue following a series of attacks on Munich companies involving two suspects.",
+          "published": "2026-09-03T17:10:00+00:00",
+          "source": "taz.de",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NcTNOVHJ2RWY1NlBFLVF2akxWLTFJLW9HOXpmRWx2MnlYMk5ESmUzTjhvN0xuclJVWGQwM2ZfZk51ckpXZkhfVEp6eDM1Y1NvQ3Jsa3ZXVW9nbm1Pd1VRSzA4Y1M?oc=5"
+        },
+        {
+          "title": "Attack on defense company points to Russian trail",
+          "original_title": "Anschlag auf Rüstungsfirma: Spur nach Russland! Behörden wussten lange Bescheid",
+          "original_language": "de",
+          "summary": "Authorities investigating an attack on a defense company have identified a trail leading to Russia, with officials reportedly aware for some time.",
+          "published": "2026-09-04T13:37:59+00:00",
+          "source": "BILD",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeE1IWFpNRVdCRHNvRHNFM3AwaDZqNkdkTTM3bmpRWURQLTVDbUdMUGJUU0ZOb2lDWjRhWDd4T2czcGtoQ2UzZjBIZExQZThUakNQY0tfb1F0S1NKTWZ6YXlGb2xBMHpkUHM3cHJ2clVsbmdNUXRmSlBoLW5FYlR6VVBGbnlxcFhFLVlqQzlMdldXUEswVmw1WDZIUmdld19BM0RqekswTl80OEJleGNqN3JIYTZCOEFNc1h3WnFVYnFWMnNNRGJ0NFFIcXhMMllFNUQ5eUxFTk52Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ad68345b7c3c9169",
+      "incident_id": "inc-a423a5452aebe1c0",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVXprMDBzY0RiR3NlV250UnU2UG1BdEpEcVdaLW5ma000NloyR3p3QVViTHRDS1kxamFsUWFJMWFkeVFFUjIxNUsyeVhlekE1Y1h6Q1AxTF9ha0M5WVBsSDZlRFNvUEFGdWtrX2JDelAtMVdCYWJMOXdzN2V1SExxZzY1anJCbHdVMTREaGs1NmZNWFJ5a1JNNUxOak9WQmt6cUdqX0hYLXBreV9HMkEzcS1tMFQ1eFlGTmdFeEtTTURLajFmQ1o0WFNn0gHmAUFVX3lxTE9yNjVCNXR2WG9oYjVHd01FSUQ3YzNJZVBLSllMcUtCNFhWM085SmxHR3ViOXhFd1BvLUVjNFRKbDcybmRjU0lZVDlGYUJJVklqX1NCUWhucFBSRU9OM1hNQTdqRzg4YlN5MnN2QnY3QU51cFIwb0lFWDVndnhNczdSOUR0bXExYkFNX0tWc0lwNVhvNlpaQnVyZjNvdVVFR2Q5a3hYeWxLYXIxY3JycUd6UThxVUtHRi1lbWQ0c2JzcmhNMUhGZnphb2VHSmZuVWV1eWF0bkYzeUlPYUczVFpsVmdpQUx3?oc=5",
+      "title": "Natural gas facility in Großenkneten scouted by agents for a potential attack?",
+      "summary": "Authorities are investigating whether agents scouted a natural gas facility in Großenkneten to plan a potential attack.",
+      "original_title": "Erdgas-Anlage in Großenkneten von Agenten für Anschlag ausgespäht?",
+      "original_language": "de",
+      "source": "HAZ",
+      "published": "2026-09-03T09:05:05+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTEMPTED_ATTACK",
+      "country": "Germany",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Active security investigation into suspected scouting and planning of an attack on critical energy infrastructure.",
+      "related_articles": []
+    },
+    {
+      "id": "5c6b1c6cdeb7ad9e",
+      "incident_id": "inc-d903917f3187e44c",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQW9hcjlodktNN01tRE5sbm9ta3N1SE11TXZKRHoxdm9nejc5dnNmMFpvaG1HQXVBSS1iODZaWDdvb0FPdmpiUjlrZlk2U0M3MExJRTBwd2J2bVBBbnFvbUl4OEZDbzJMSWVXQ3pKSHAydVptZ29rRmFYU1Q3akxqVlZueTBPeUQ4Vkh3TUdlcENxT09jeGlpNGU3a051Ml9fdi1YNU1fcVVQSWpMenFHb2tlSzQ1Z2lodDgzX2JvYmI3bFlQQ3RGcWRB?oc=5",
+      "title": "Danish Police Intelligence announces Russia is preparing sabotage against certain companies",
+      "summary": "The Danish Intelligence Service has announced that Russia is preparing acts of sabotage targeting specific companies.",
+      "original_title": "Danimarka Polis İstihbaratı, Rusya'nın bazı şirketlere sabotaj hazırlığında olduğunu açıkladı",
+      "original_language": "tr",
+      "source": "Anadolu Ajansı",
+      "published": "2026-09-03T08:45:32+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "Denmark",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Official intelligence agency threat warning regarding impending acts of sabotage against domestic targets.",
+      "related_articles": [
+        {
+          "title": "Danish Police Intelligence: Russia is preparing sabotage operations against certain companies",
+          "original_title": "Danimarka Polis İstihbaratı, Rusya'nın bazı şirketlere sabotaj hazırlığında olduğunu açıkladı",
+          "original_language": "tr",
+          "summary": "The Danish Police Intelligence Service stated that Russia is preparing sabotage operations targeting specific companies.",
+          "published": "2026-09-03T08:45:32+00:00",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMXM3S0g3RXZuckd3ZW5LY2xJQmh6UVB5NEcxVW5Dd0dIbnhHMHUxeFRRc09oM2R2TF9qcW1FS1dfRGdZMGptRHdUdEZaMHB1R0ZraEVub2pWYWJGUk9RU2M1QzVadWowSmVFUk9DU00zcUd1aEtCUFhoWWlUNFFaaFB5WDRaSFJOVloxcmJqNUw3RWxwMjF2WElmcVItc3hYUEJPOVhDMjhjTjBwQ2wwTE45a3NYWWNTZE54RUFPLUNuOFNM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a15d69a86e4bb82d",
+      "incident_id": "inc-34fc45cfefae023f",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaExhRmFuQjFqekdoS0FUb3RlVldvT0JHXzljSnd1bk16b3FTRDVvNmJwU2M4YkFheFZQa215SGNRMnItRXFBa0dNbFV3RENmaWVWUi1NbVdjTEpJNzZjMDNHSVVLNzJfeDctS0U2WXMyUlpfVHM5MjdCRmxRMUpCMXJQWVdHdzBmbk1MNnN2RnVhNl82N3BnRWl3cW9NeTl4bkl2VG1jZFNIVmhfSU1ZWWI0UDdGZk9MVUtwU0RUMnY1TE5V0gHEAUFVX3lxTE5KR195WUxIYWh6X2lOTUtxMVZObnZhZTVTT292TFdSLWM0ZWFIY3J5dTRzWHVMWjF5SEJZSmJBRjVTalhmbUM4V3FzVGFJNy1XMmVUV2ktYkl1aEpjY3VQZ2N2aF9tZzlneVNMc3JIOXQ1Sk9DczNKdEJFLVJULWdGTmZxWm5tODktdHJFWVlPajJRMnFaR3NKaGlKVERLYnBtMk96b0xCUFJQeldzNW9VV2N2b0JmNXNja01FdDQ5dG1EZVQ?oc=5",
+      "title": "Arson at Construction Site in Bavaria Investigated for Terrorism",
+      "summary": "Following an arson incident at a construction site in Bavaria, German police are investigating potential terrorist motives.",
+      "original_title": "Поджог на стройке: полиция Баварии не исключает теракт",
+      "original_language": "ru",
+      "source": "DW.com",
+      "published": "2026-09-03T08:35:03+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTEMPTED_ATTACK",
+      "country": "Germany",
+      "region": "Bavaria",
+      "ai_relevance_score": 65,
+      "ai_relevance_reason": "Active police investigation into a suspected terrorist arson incident at a construction site.",
+      "related_articles": []
+    },
+    {
+      "id": "587a285742ef58a2",
+      "incident_id": "inc-d93a2b4070a0f9ea",
+      "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxOdlNyWmlJamptVUpPTTYyazRpcVBWY0FiUlNHYTIwRW5UYWRCQjBBNjE3QWRTOEhKanBUMVlTTTB3Q1BocnhZaUJZZjU1SkRYbk0xeTlYNXhhRVYyZ3JFbjQyOWVQSG1fWDY3Ny1uSEE5VHRKSkxERGFzU3NjSlhOaHZWaXZtMkRKSDBWNGhaeUlPTHUtVHd2NkVRWklkR2d5NzBqMjRGTkhRcVhoQ09rbTQxbXNrakpwYUVIaWlIV215X2RzT3luSm1LVy1pNFFWa2NSRlM1dlkyUmJkMDRRSHF0OHhjRHlYMDg4YmRsQ2VYYWtrVjEwVWJiclFHOG4xVVF1Um5CblJGeE9WR0pjRFV5ZF80WHlsbFRka21JZ29VQXJoMnlvX2hUR1NHUzVGMWUzd3kwMTV5Snl0N0dyTXJkQi1TZVFqN2F4SVJ1R2tkNWVSUVZ5WU0waVZMM3BwNXpMRGVMYTZKNk5TYzQyaFNvVkNVU201d283MmNNNHFVd1FYV1hsbkZvelhpNmZRVVNyaktBX3d0VHdLNDZrWkgzSkhyWXgwOTVaSjFjc0hmQXZ0YjFjaVRsUzJCUXFuODN1TTBtMzZGSUI2Mld5OWJDOHRpem9CZWFaMy1OUWQ3NXdYOFd5ejNTY2hLRGFuZkJYVEw3OGVfRmZLOWRtZ2pYakZKc2ZNVVUycElUSUVwTWRCaDJnSDdUOEdkbHFIcGJ2UDFKVXFOUmphREpwcGtBWm9ZcDhOTlBQU0V5NlZwczkyTllPRnV6Q3FaYXlVS0pnbVRBWFAxLWpFWUdnODJZWnZlT0g3TF8zYdIB8gRBVV95cUxPUXoxUjgwMmszMmtIQWRrc01jOWhDUVU4ZVZkemd4bmJpVVJ0X2p5bWtjMUNWWUxTNk54Zm5uRkNZR1E4RFF6Q3RwY091Q0haVkJUUjlUYnI2QnMwQkNlaVE0UDZQeDE1Wk92RVhKWmM3cGpGSHJueTY2Vzc1NkNKSGdhMV9ZVHRGXzE5VTdOQUhhOW81QU9rUDlYb2gyUm5nSmNPQnBKbE9hYm1qbkFkT2l3OUZ1R0VDc1NLaHVUdFdsSEpWNFdPYmR4SmkzM1l5NkNtSTBwR1dyZFBkQXhPal9yS2RpVkNPeUViSktXMFhBV2R0WF9kV2psckhHNjVCSVRGZVNCaFVBZEhXZTgyZmVZakU3eGJNajVseGVid2JIUlRuckJ0T1NWV29IcU9MVGRDVFEtNzhrbzVqREY5dkVkU3JwMkxPaHozVTdKS0d1RHMtT1BJQkZ3c2dyUm85NjBmbDVOcWFOMXh4aDdMN1pnb0hZdmpmczFJeDd4WWZqei1xQW90Uk85VHhuVVBLQjNvbTFzREIxNlNVUlZMbndrNWR1eHgyRkNmbzBpLW9ldV9JbjVZZWI5cGpvRTc2YVVPMHJkTFFKeFdGbEV1SWFKaUlmRGJYeGxpVmo4UUZvSGZrb185dGRURnE3LUU2Unk2Z3E1aGdFQWduMDRzR0hfTG9WcjhLQkVCUzhybVdZRUhmdW5ZM0ZQZjg1UVFGRnc4MVhHNjA5T1F1UmF0NXNLZVhFSTJibVNFTkR0TXNuZjBKUVd6eUg2dkdFcFF6c0JLcXQ1dEh5bHc4cUV2RXpES2FKblRjTU8tYXU3ZUxKdw?oc=5",
+      "title": "Russian Security Foils Plot to Blow Up Military Medical Facility in Crimea",
+      "summary": "Russian security services uncovered and thwarted a terrorist plot targeting a military medical facility in Crimea.",
+      "original_title": "إحباط مخطط لتفجير منشأة طبية عسكرية في القرم.. الأمن الروسي يكشف التفاصيل",
+      "original_language": "ar",
+      "source": "Masrawy",
+      "published": "2026-09-03T08:29:24+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons",
+        "Attacks",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "Ukraine",
+      "region": "Crimea",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Disrupted terrorist plot and security service action against an attack targeting a military medical facility.",
+      "related_articles": [
+        {
+          "title": "Russia announces thwarting of terrorist plot in Crimea and arrest of suspect cooperating with Kiev",
+          "original_title": "روسيا تعلن إحباط مخطط إرهابي في القرم واعتقال متهم بالتعاون مع كييف",
+          "original_language": "ar",
+          "summary": "Russian authorities announced the disruption of a terrorist plot in Crimea and the arrest of a suspect linked to Ukrainian intelligence.",
+          "published": "2026-09-03T13:03:13+00:00",
+          "source": "algomhor.com",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1xa0cybTZPeWEwcVRVendLRFA5MUNnR0R4akQ4bEJScm5fOU9KY2lNTDVhSUZxSFJvYmcwR3ZoNl96NFNtN2c?oc=5"
+        },
+        {
+          "title": "Defendant in preparation for terrorist attack at Russian Defense Ministry medical facility arrested",
+          "original_title": "Арестован фигурант дела о приготовлении к теракту в медучреждении Минобороны РФ",
+          "original_language": "ru",
+          "summary": "A suspect involved in preparing a terrorist attack at a Russian Defense Ministry medical facility has been formally arrested.",
+          "published": "2026-09-03T08:52:09+00:00",
+          "source": "rapsinews.ru",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fQnRpX0xxbDNHellTTGFJTDN3aW5yNTdMcnhNOWVYeXdESmZ2UTVkR3EwdWFySU10MGZRS2x1ell6V0tHVFRMczlLYWZ5SU41UmlrcFRmWW5EZUFXNXdMUlduaUpRQWdYcDZZMW5DWQ?oc=5"
+        },
+        {
+          "title": "Russia detains a Crimean resident on allegations of preparing a terrorist attack",
+          "original_title": "Rusya, bir Kırımlıyı terör saldırısı hazırlığında bulunduğu iddiasıyla alıkoydu!",
+          "original_language": "tr",
+          "summary": "Russian security services detained a resident of Crimea on allegations of plotting and preparing a terrorist attack.",
+          "published": "2026-09-03T11:22:31+00:00",
+          "source": "QHA - Kırım Haber Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWVNzX1RCTkpneGFDS2RLLXNWVE9YNjdYMUVITGR2bzhTXzcwVkxBVldsMFM2TFdzQ1FnbTdkWjNLYVl3RS1acW5EekRZTnZaV2JrQWJKMmxLYkpfMHkxamkybjFuVW9oQ0JsUmd1bXJZNjU2LW0yNmRGLTJjVmFpWlItRGhpdzNZTE9GREdJN0pmbXhhOWJ3MVJQU0tmWEJvdzNqVElKWFhPaFZFYXhtbUtIcWI?oc=5"
+        },
+        {
+          "title": "Motorcyclist turns out to be a terrorist",
+          "original_title": "Мотоциклист оказался террористом",
+          "original_language": "ru",
+          "summary": "Law enforcement in Russia identified a detained motorcyclist as being involved in terrorism.",
+          "published": "2026-09-03T16:25:53+00:00",
+          "source": "kommersant.ru",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EcV9zUTV5OUg3VmplbnFkNFJKVlhadlBFT0hVVm1TcVNUeHc5US10MWl1TkR4TUpNTXBfX1pHWFNvaHphT09oTDZRamhXQQ?oc=5"
+        },
+        {
+          "title": "Sevastopol schoolboy to stand trial for participating in a terrorist organization",
+          "original_title": "Севастопольского школьника будут судить за участие в террористической организации",
+          "original_language": "ru",
+          "summary": "A high school student in Sevastopol is facing trial for alleged participation in a terrorist organization.",
+          "published": "2026-09-04T14:06:08+00:00",
+          "source": "kommersant.ru",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45Tm5DVWNmSl9GR0x3dWVVTEJOMVh4MTVTcjI2UEYyVkxtMnc4YTZYdkpQVmwtcHd3VXd4M3EtUXRpYWNRMTVESEtxZkZZUQ?oc=5"
+        },
+        {
+          "title": "Anapa resident to stand trial for attempting to join terrorist organization and high treason",
+          "original_title": "Анапчанина будут судить за попытку вступить в террористическую организацию и госизмену",
+          "original_language": "ru",
+          "summary": "A resident of Anapa is facing prosecution and trial for attempting to join a terrorist organization and committing high treason.",
+          "published": "2026-09-04T06:31:04+00:00",
+          "source": "kommersant.ru",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13X01Ba1JyUVBnbFVpaVNTc195ZXBFTkx1a0tXSlhSNlMwN0I1VDg0MTdRZGl6c0p3RlpmTXo4ZTFiS0FEa1VRZkQ4blFYQQ?oc=5"
+        },
+        {
+          "title": "Anapa resident planning to join terrorists faces trial",
+          "original_title": "Планировавшего примкнуть к террористам жителя Анапы ждет суд",
+          "original_language": "ru",
+          "summary": "A resident of Anapa who planned to join terrorist organizations will stand trial.",
+          "published": "2026-09-04T06:58:00+00:00",
+          "source": "Кубань 24",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0dldG1VemJkcTduem5NaWQ0R1I1Y1EtMFNHOEZWQURnTGd3ZXZPalNVd1BzUzFhbVo1OExyWGFZRFZqakFFU3FGTnpMNlE5eEVndV9oSXYtemFkbnlWWXJaLXlSRTlZSE9fZ1BrQm12Q2FtZE9HY0JfNjdCUUl1dFJXc3JobkpDZFJJT2V5dWE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fa7ef2231c9af363",
+      "incident_id": "inc-11d117c3759d6f7b",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGpIclYzc1dHQ0ZkZUxVWnl4OWswMTY2ME1KN2R4blc5NTFxb0hMSE1DM3EwQU1kdnZKVXB1eGRIaXJjR0tHS3NTSzhfVTRxRkozdV9LWGZfaHNWZUVaWE5oLVNjV3QyZEFmcGczM19ZSmcwRTEwTUhocmp4TTFMNElRYXEwZUVmZUs4M0ZSNlNRbjFmaXBQY2NTTkI5Um8yRE85ZWJsWE8zNkhrWjVlWNIBtgFBVV95cUxOUl9RejExS05abm95cnFQbXJicXQxYTlneWFTclBmdHNjMUprWlU0T0pmcWlfT3JhLW0zWG9nRmVHcUxfTG1VbWc3bzJ5U2xSUE1sNGt2SU1EeHBmM3h1VVpIeGtiMGJwUFFVVUJodEdWS0ZQVnMwdnlzUUt4UV90VTdpSDdHX1VJVUp5eGlqcm9vSEdtclpxazNYTzJKNDFidXVud25zSkxOUjU1bTA4RkFndHdjUQ?oc=5",
+      "title": "Somalia Repels Armed Assault on Baidoa",
+      "summary": "Somali security forces successfully repelled an armed assault on Baidoa launched by militias and Al-Shabaab.",
+      "original_title": "Somalia repels armed assault on Baidoa amid regional political tensions",
+      "original_language": "en",
+      "source": "Al Jazeera",
+      "published": "2026-09-03T08:27:55+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Active counter-terrorism combat operation involving Al-Shabaab and militias attacking Baidoa and being repelled by Somali forces.",
+      "related_articles": [
+        {
+          "title": "Somali army repels attacks by armed militants loyal to ousted governor on a key city",
+          "original_title": "الجيش الصومالي يصد هجمات مسلحين موالين لحاكم مخلوع على مدينة رئيسية",
+          "original_language": "ar",
+          "summary": "The Somali military successfully repelled attacks launched by armed militants loyal to an ousted governor against a major city.",
+          "published": "2026-09-03T16:56:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxNX1ktbllYZ1RxX2JjV1JtcnpYbzBCZkNCOWlzbjAxYmJkVVJCRVVBZHFsdjJkVDZ5VE5CWmpaLUthS2RxYk55eVV0MmZWbFRSYzlnMkJteC11OWZ5VVNOVjU1TmVoZFlmaFUwYUJIUHh5R29yR3FWdmkxajl0SXZPMlNhMV9scmducVQ0Y3pYZm9nWk5teDFRN3lQVHN5Z0dyeTZSbHhBSk05Q1pyeGZiQmtkNUVVeXRseXFXWkk3WVFYcUVaSTJzRm96QVFOUXhYclJpV2JZUlRoZ0ZrTmxHNnczajRHd0RIdzN0Z2JpSk1sNWJWNFpHSWM5R3lVbkI3cG8yQW03aWtTTHpjMDFobXctMEE4bC14bnJhSEVaNlQ3bGRYeXByNU1VZ0ZIdkFTd2FCUk50UXNDZmlXZWtlZ2RCNkpZeTNsOXE1OWc2X2Zha0I5cnZYNmZtTERoWndVYlZNYWJnVVB2QVlmTGN4Zl9uY3JTWjFmVjN5b2tvYlpTemlveTRONkxvR3lUaUJPdDFYQUxwVFhvZEdVTkhKckoxYjhmNnhrUVBpMnNQOEgwNWw4TGxYNXd2M0xrTjBaX1AzSEVLeXFKT0NveDZLUkdKZk5XM3YydGREVzc3WXJyTVBmMGNiMXhRbl9QeXN0QUFjbDljbTRqOHJUcXZDMk5iN0VEb3MtdzQxZmZVTm1rRlZYUHZ3cDRlZFlLLURxNHJ5bk9KQmZNUWlUVzZoa2Z5TW5INVFZa1lSSdIBvARBVV95cUxNX1ktbllYZ1RxX2JjV1JtcnpYbzBCZkNCOWlzbjAxYmJkVVJCRVVBZHFsdjJkVDZ5VE5CWmpaLUthS2RxYk55eVV0MmZWbFRSYzlnMkJteC11OWZ5VVNOVjU1TmVoZFlmaFUwYUJIUHh5R29yR3FWdmkxajl0SXZPMlNhMV9scmducVQ0Y3pYZm9nWk5teDFRN3lQVHN5Z0dyeTZSbHhBSk05Q1pyeGZiQmtkNUVVeXRseXFXWkk3WVFYcUVaSTJzRm96QVFOUXhYclJpV2JZUlRoZ0ZrTmxHNnczajRHd0RIdzN0Z2JpSk1sNWJWNFpHSWM5R3lVbkI3cG8yQW03aWtTTHpjMDFobXctMEE4bC14bnJhSEVaNlQ3bGRYeXByNU1VZ0ZIdkFTd2FCUk50UXNDZmlXZWtlZ2RCNkpZeTNsOXE1OWc2X2Zha0I5cnZYNmZtTERoWndVYlZNYWJnVVB2QVlmTGN4Zl9uY3JTWjFmVjN5b2tvYlpTemlveTRONkxvR3lUaUJPdDFYQUxwVFhvZEdVTkhKckoxYjhmNnhrUVBpMnNQOEgwNWw4TGxYNXd2M0xrTjBaX1AzSEVLeXFKT0NveDZLUkdKZk5XM3YydGREVzc3WXJyTVBmMGNiMXhRbl9QeXN0QUFjbDljbTRqOHJUcXZDMk5iN0VEb3MtdzQxZmZVTm1rRlZYUHZ3cDRlZFlLLURxNHJ5bk9KQmZNUWlUVzZoa2Z5TW5INVFZa1lSSQ?oc=5"
+        },
+        {
+          "title": "Somalia repels armed assault on Baidoa",
+          "original_title": "Somalia repels armed assault on Baidoa amid regional political tensions",
+          "original_language": "en",
+          "summary": "Somali security forces successfully repelled an armed assault on the city of Baidoa launched by militias and Al-Shabaab amid regional political tensions.",
+          "published": "2026-09-03T08:27:55+00:00",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGpIclYzc1dHQ0ZkZUxVWnl4OWswMTY2ME1KN2R4blc5NTFxb0hMSE1DM3EwQU1kdnZKVXB1eGRIaXJjR0tHS3NTSzhfVTRxRkozdV9LWGZfaHNWZUVaWE5oLVNjV3QyZEFmcGczM19ZSmcwRTEwTUhocmp4TTFMNElRYXEwZUVmZUs4M0ZSNlNRbjFmaXBQY2NTTkI5Um8yRE85ZWJsWE8zNkhrWjVlWNIBtgFBVV95cUxOUl9RejExS05abm95cnFQbXJicXQxYTlneWFTclBmdHNjMUprWlU0T0pmcWlfT3JhLW0zWG9nRmVHcUxfTG1VbWc3bzJ5U2xSUE1sNGt2SU1EeHBmM3h1VVpIeGtiMGJwUFFVVUJodEdWS0ZQVnMwdnlzUUt4UV90VTdpSDdHX1VJVUp5eGlqcm9vSEdtclpxazNYTzJKNDFidXVud25zSkxOUjU1bTA4RkFndHdjUQ?oc=5"
+        },
+        {
+          "title": "Somali army repels attacks by armed groups loyal to ousted governor on key city",
+          "original_title": "الجيش الصومالي يصد هجمات مسلحين موالين لحاكم مخلوع على مدينة رئيسية",
+          "original_language": "ar",
+          "summary": "The Somali military successfully repelled attacks launched by armed militants loyal to an ousted governor against a major city.",
+          "published": "2026-09-03T16:56:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPOW9renU0Sm11RXZyWUpXMXdwU3owSTh2TkNjbDFzVEFEYmZhUGktM3FMU1ZyLVVCdGxxZjI4ck1rb3NJeF94TmtiOGl6ZXJzQWh5R1NRbTV1aFRoRFFyLUhWOThfYnNaZlp1WmpWWkxFcEt3ZjBxNEt5RW1JVU5POTVyQmU3ajBDbEZ1SEVGOVdYWXRTTXpJLWZTV3pkSXY4dDhCTG81Uk9FYnFvVk9xN0V3ekJ5dDRnM1Y5aFNVVkQyTnVGbGR6d041Z1R0MVlvQ1BUaWRjdGFYX3JWQkpXSkpEUDY2bzlobEtuOEF0TzRTT2dQM1ZId0p3X2tvVXhHcjUyUDVGVERZRjBEVW1vZUhjWlhSa0ZWekRrRFZEZzFROXFfT1dPakxfODBPRkY3M3N4WkJQQmFTRXJvdTQtMDMxTnhRdHRocFJRV2NfcTBTY2lpZ2FrM1NhMFdXOGlfX1drcHFzaV9FaGc4V0dLOVJxTFl6R0YwdDJyMTlCSmFPa21LeXZ6bmtNOTZJODdjNkFQTEJsS2lSTXhEbGVsSGx6S2VLX0E1UkZzMmZhZFBoVXJScGRXdkxxY0NCbEdXcmtoOUhkcTh4Q2VFaDREVXVVUGkxc1ZrUGs3cmRMbE82c3FKY0lFRktUcGx5Y3BrbFo0TjcyX3VsSGJLSjlPMGdMdlFNYmM1RnZPTlQ5YjBSZEpwNFdrX1QxUjRNbzlFbGc1QjFjemI0NGZHQXM1YXZhQXU0MW_SAbwEQVVfeXFMTV9ZLW5ZWGdUcV9iY1dSbXJ6WG8wQmZDQjlpc24wMWJiZFVSQkVVQWRxbHYyZFQ2eVROQlpqWi1LYUtkcWJOeXlVdDJmVmxUUmM5ZzJCbXgtdTlmeVVTTlY1NU5laGRZZmhVMGFCSFB4eUdvckdxVnZpMWo5dEl2TzJTYTFfbHJnbnFUNGN6WGZvZ1pObXgxUTd5UFRzeWdHcnk2Umx4QUpNOUNacnhmYkJrZDVFVXl0bHlxV1pJN1lRWHFFWkkyc0ZvekFRTlF4WHJSaVdiWVJUaGdGa05sRzZ3M2o0R3dESHczdGdiaUpNbDViVjRaR0ljOUd5VW5CN3BvMkFtN2lrU0x6YzAxaG13LTBBOGwteG5yYUhFWjZUN2xkWHlwcjVNVWdGSHZBU3dhQlJOdFFzQ2ZpV2VrZWdkQjZKWXkzbDlxNTlnNl9mYWtCOXJ2WDZmbUxEaFp3VWJWTWFiZ1VQdkFZZkxjeGZfbmNyU1oxZlYzeW9rb2JaU3ppb3k0TjZMb0d5VGlCT3QxWEFMcFRYb2RHVU5ISnJKMWI4ZjZ4a1FQaTJzUDhIMDVsOExsWDV3djNMa04wWl9QM0hFS3lxSk9Db3g2S1JHSmZOVzN2MnRkRFc3N1lyck1QZjBjYjF4UW5fUHlzdEFBY2w5Y200ajhyVHF2QzJOYjdFRG9zLXc0MWZmVU5ta0ZWWFB2d3A0ZWRZSy1EcTRyeW5PSkJmTVFpVFc2aGtmeU1uSDVRWWtZUkk?oc=5"
+        },
+        {
+          "title": "Somali forces 'decisively defeat' Al-Shabaab-linked militias - authorities",
+          "original_title": "Somali forces 'decisively defeat' Al-Shabaab-linked militias - authorities",
+          "original_language": "en",
+          "summary": "Somali authorities report that security forces have decisively defeated militias linked to Al-Shabaab.",
+          "published": "2026-09-04T12:17:00+00:00",
+          "source": "bignewsnetwork.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHJUYmN2NlZuRTdKcVRoUk1iR3F0a29DSnN3NkIxaU84NkFlT0dyQlZVeEp5b2l4UkNDU0g1WGR6bGR2a3RKQ3ZQVy1zbmw1eW5mN05oVjRWMWc2LTdtMGFxWVJkLVN5dWVXN2YzamlBSld2TFdUSlRPWU90RHJMaE9POWI0Qm5qWktJSWFtU1pPUFJiRHVLZVVfZW1ueEFvY2gwcC1OcUg3c3BMdHV3bTJHejJvUFk?oc=5"
+        },
+        {
+          "title": "Somalia: Over 40 terrorists neutralized in the country's southwest",
+          "original_title": "Somalie: plus de 40 terroristes neutralisés dans le sud-ouest du pays",
+          "original_language": "fr",
+          "summary": "Somali security forces successfully neutralized over 40 Al-Shabaab terrorists during military operations in the southwest of the country.",
+          "published": "2026-09-04T17:37:07+00:00",
+          "source": "AL24 News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTF4c2NXS21GbmVlRU1MT3BOSDBzLXotN3hXV1k2dUtiYlEweC0yMThScGtNQzJHVU9TdUdJd0J2QzdGOVdEdFp4RUdyeUhqZE5fRlZDbFl6UmJsZ1laM3lKSzBzek9rX1A2ZlJweFNod0E4RzV3amZlMTRhdzJNOUoyVFFMdzFSWHVLdk5jOHlyWFRTeDdV?oc=5"
+        },
+        {
+          "title": "Somali army repels militant attack on Baidoa",
+          "original_title": "Somali army says it repelled attack on Baidoa — Al Jazeera English",
+          "original_language": "en",
+          "summary": "The Somali military stated that it successfully repelled an armed attack in Baidoa.",
+          "published": "2026-09-03T13:57:39+00:00",
+          "source": "UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQREtzVS1XbXgzdDVia0gyLWxGcjQ3cHVkZWJBdHJsendLV2daeVlyYlpGcERSTlh5cEY2NGtHRV9UcHhKTHpETk9rUDExaTJKcUpxWm5mRVRMRUUtaXY4LV9UamFJVFNlWWNUdDc5ZDZ4N1FreHRDa1dzM01qX1RBY3U3YWhxSllpVVhWMWNlVmVsVGRKSVNIbnhOY2RPU2VPQ1Bj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "900ee85fad2ea71e",
+      "incident_id": "inc-d3902c6e520b9819",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFhqSDFwTEJFTUdJRUJaNDdad1RPbFdkY1ViR2diU0lqVFlIY2ZweThETjJUbDIyNGJ0a18yMTctOG1ERFhUQ3lMa090SG5IWF9mcjAtNTVWc1ZvQ3dWcEtLY3F5NEFpV2RDdW5DWTU3c2FMTXFEWUdWZmtIN0loVi1BdTNUcThETnpCMWhxaUtva2JhdFN4MHU5VkZGU1M3bXNhZjdWRGVJYlJRLXI5THdaY3k2eFdMcEc4RWpIVzhjb2k1SEwya21sUG9Jdw?oc=5",
+      "title": "Fuel Returns to Bamako After Jihadist Blockade",
+      "summary": "Fuel supplies are returning to Bamako following a year-long blockade and embargo imposed by jihadist groups in Mali.",
+      "original_title": "Mali : Après un an d'embargo jihadiste, le carburant revient à Bamako",
+      "original_language": "fr",
+      "source": "koaci.com",
+      "published": "2026-09-03T07:49:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "Mali",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Operational update regarding the easing of a militant-imposed economic embargo affecting supply lines.",
+      "related_articles": []
+    },
+    {
+      "id": "40302e9133909332",
+      "incident_id": "inc-11d117c3759d6f7b",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSENRWENScUktaU5NeGg2REdPelRWLUhmcll3Vk5XWmtOSDhXQjlYcHFWOVFpQTdMcGFrX1kzVjZKNkQzOFdBVDFlakdicHhSdVhmMHFaV29EQnFaVXRnQkZKdEFzMGVDOTlJOTBScHczakw0dktZVlRhTklZNnMxSnVzMzBfYlhBREJWR3MyaG9BRFlLeXhoemY1dGUzR0NjR2dKQVZB?oc=5",
+      "title": "Conflicting Reports on Baidoa Seizure and Government Repulsion",
+      "summary": "Forces loyal to Laftagareen claim to have seized Baidoa, while the government reports that the attack was successfully repelled.",
+      "original_title": "Laftagareen Forces Claim to Seize Baidoa as Government Says Attack Repelled",
+      "original_language": "en",
+      "source": "ftlsomalia.com",
+      "published": "2026-09-03T07:33:42+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Combat engagement and competing territorial claims surrounding an armed attack on Baidoa.",
+      "related_articles": []
+    },
+    {
+      "id": "2b1a4a849d299d5e",
+      "incident_id": "inc-13a9270f5fb6df63",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObXRvMkRHSE10Sm03eGR2ckdXa21IdmJ1N1N2SVVyeDFBckZmVUx3VFc2M2dWcVoyMFpPUWtoa1hSUnN3RTZPU214MVJpbnZjZmdfV0dKWXpPcGNCSnR5Y29qVGFobEppV01xU3VnN0hXb1FTT0tRUjluQS1iWlNlMw?oc=5",
+      "title": "Nigerian DSS seizes 676 guns and over 330,000 rounds of ammunition",
+      "summary": "Nigeria's Department of State Services (DSS) announced the seizure of 676 firearms and over 330,000 rounds of ammunition in security operations.",
+      "original_title": "We’ve seized 676 guns, over 330, 000 ammunition – DG DSS",
+      "original_language": "en",
+      "source": "Daily Trust",
+      "published": "2026-09-03T07:30:00+00:00",
+      "category": "Weapons",
+      "categories": [
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "WEAPONS",
+      "country": "Nigeria",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete major operational weapons and ammunition seizure by state security services.",
+      "related_articles": [
+        {
+          "title": "Nigeria: We have seized 676 guns, over 330,000 rounds of ammunition - DSS DG",
+          "original_title": "Nigeria : Weve Seized 676 Guns , Over 330 , 000 Rounds of Ammunition - DSS DG",
+          "original_language": "en",
+          "summary": "The Director General of Nigeria's DSS announced the seizure of hundreds of weapons and hundreds of thousands of rounds of ammunition.",
+          "published": "2026-09-03T07:30:00+00:00",
+          "source": "allafrica.com",
+          "url": "https://allafrica.com/stories/202609030077.html"
+        }
+      ]
+    },
+    {
+      "id": "f8a8597da155243d",
+      "incident_id": "inc-d93a2b4070a0f9ea",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWw5OVlDOTR1WlEwZTJCVmd6UWtoUllTeTNLWjJSUDFvWFIyWTRmcmVXN29GZm5mVXBObHlyRjRLRTV4NDFoVUNSVXp5MlgxNC04eGhsdzh3UHZHQUlQMVVLT0hlMnZvVjVNVmVra3hLZUtEd1UxZ1QzSnFncENaM212ZTMyTTNFVU1DdzNOTXZqMEE0VE43Ri1fTHI2S2JZektIdTc1QS0?oc=5",
+      "title": "FSB Detains Russian National in Crimea Preparing Simferopol Attack",
+      "summary": "The FSB announced the detention of a Russian citizen in Crimea who was preparing a terrorist attack in Simferopol.",
+      "original_title": "ФСБ: в Крыму задержан россиянин, готовивший теракт в Симферополе",
+      "original_language": "ru",
+      "source": "Общественная служба новостей",
+      "published": "2026-09-03T07:03:04+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Arrest of a suspect by the FSB for preparing a terrorist attack in Simferopol.",
+      "related_articles": [
+        {
+          "title": "FSB detains Kyiv agent preparing terrorist attack at Simferopol military hospital",
+          "original_title": "ФСБ задержала агента Киева, готовившего теракта в военном госпитале Симферополя",
+          "original_language": "ru",
+          "summary": "The Russian FSB detained an agent linked to Kyiv who was preparing a terrorist attack at a military hospital in Simferopol.",
+          "published": "2026-09-03T07:25:26+00:00",
+          "source": "Ведомости",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQjhIWHlnajNSU3ZYdk8teHZVTzFZUnFaenM4R0FQMGNZd1Z1Z3RXa2pIVGZpZ1RiTXByQ054Q1RRLXd0YWVFcHRxWUFuYVRuWklrM1BPSzIwS0pCa2s5N2pCSXJxOWgxRm5Jam44Z09oVkQ1S3IweEgxN0tYbllpaWQxM1dkbmxnTVE?oc=5"
+        },
+        {
+          "title": "Russian citizen detained in Crimea for preparing terrorist attack and high treason",
+          "original_title": "В Крыму задержан россиянин за подготовку теракта и госизмену",
+          "original_language": "ru",
+          "summary": "Security forces in Crimea arrested a Russian national on charges of preparing a terrorist attack and committing high treason.",
+          "published": "2026-09-03T07:48:36+00:00",
+          "source": "yugrf.ru",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMEs0T3BGcElUcHFINngzNVRXMnFmWWpLM0x0NlhjeWZpaDNXeGZTaDM3SDdBRjZJRHpEN0FSaG5jV2xIMUhJR3Jfbkh5eUxwLXVYTlVRYV9fdHlSd0lmMGpsSTZybnREWEs1Q3ZCR3RFX29WeW1GLUJfZWNwd1RRN0hSYUozenI0cjQyY0Zn?oc=5"
+        },
+        {
+          "title": "FSB foils terrorist attack preparation at a military hospital in Simferopol",
+          "original_title": "ФСБ пресекла подготовку теракта в военной больнице Симферополя",
+          "original_language": "ru",
+          "summary": "Russia's Federal Security Service (FSB) stated it thwarted a planned terrorist attack at a military hospital in Simferopol.",
+          "published": "2026-09-03T08:34:27+00:00",
+          "source": "stv92",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EXzU2NEwzWjNjb1lSZkR0TTRTc29KcXZ5bXlvcWsxUE00ZGJIbXhySDNaMWJxVm1VOWItNjFWbDFTV0tHZmhzaA?oc=5"
+        },
+        {
+          "title": "FSB arrests man for planning terrorist attack at Simferopol hospital",
+          "original_title": "The FSB announced the arrest of a man for planning a terrorist attack at a hospital in Simferopol",
+          "original_language": "en",
+          "summary": "Russia's FSB announced the arrest of an individual who was planning a terrorist attack at a hospital in Simferopol.",
+          "published": "2026-09-03T10:00:36+00:00",
+          "source": "UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTjNWaTQ1eHNzRDZNUklZOWk3Y3VXclZQLUNQZFJ2Tk9iVlAxd1BDQ2E3Z0hWdUNDWkdKWlZ3M3MtUzZWVmcwU01JQW84Y2JBVURjTmEwaEd4aTFJb3ZBUXZfWGFLTjVoVzhRQlZQMEg3RHBLRzlrQTF2em1jVTJGMXRPbW5nbFFVOU9RRk5pTmJ6bVVEYW1LazRPZTZsM3VsS1Q0VmZrVW9NblFWQjRBaXB3?oc=5"
+        },
+        {
+          "title": "Citizen arrested in Crimea for high treason and planning a terrorist act",
+          "original_title": "روسيا.. اعتقال مواطن في القرم بتهمة الخيانة العظمى والتخطيط لتنفيذ عمل إرهابي بتوجيهات من كييف",
+          "original_language": "ar",
+          "summary": "Russian authorities arrested a citizen in Crimea on charges of high treason and planning a terrorist act directed by Kyiv.",
+          "published": "2026-09-03T08:20:19+00:00",
+          "source": "صحيفة أحوال الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5USzhwZDlQSWFGQ1VPUDJGWFdKT3oyY2hsYnBGMkpxYi1CZHlsUi1BNDg4MHZSWTEtNU5YOE9lVElPNl9CNW8w?oc=5"
+        },
+        {
+          "title": "Preparation of a terrorist attack in Simferopol hospital shows extreme cynicism",
+          "original_title": "Подготовка теракта в симферопольском госпитале свидетельствует о крайней степени цинизма врага.",
+          "original_language": "ru",
+          "summary": "Law enforcement or officials comment on the thwarted or prepared terrorist attack targeting a hospital in Simferopol.",
+          "published": "2026-09-07T13:14:01+00:00",
+          "source": "radiosputnik-crimea.ru",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmaG4ySjlIVWVud212YzhXUmJSLUlJY01TbWsyZGo5cmMxMDY2enVVWjY0SEV5Ump1eHNBVzJPWGxQYmJwN1dxb3BUNlFVeV9zTFpkcVN3V0g0bi1WOUJwbFNnR0xCQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ae0151f0034c7bc7",
+      "incident_id": "inc-8e698855fdda344a",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY3ViUzM0QUdLY3RjS0pBckFFdDR3OF9JLUdOVGltakZqakhPeHhHQWdyUTdpUXFwbEF3QUJncjA0VE1GdlVuSjhDekxCODJrZ210WlNmWURTSUtETmFoelJJMmZ2SmFEVGNnRG9UQTdlOVRtSVlnb051T2FxdlFZQy1RX2EzNzVYa0ZlZnF2czAwUEdrMURfdmItZFNDS1Axd2RFNGw0UHlpQnFTb09FWFdUa0hoazZUZ2hwQXBhVQ?oc=5",
+      "title": "JNIM and ISGS clash violently near the Burkinabe border",
+      "summary": "Fierce clashes have broken out in the Sahel region near the Burkina Faso border between Jama'at Nusrat al-Islam al-Muslimin (JNIM) and Islamic State in the Greater Sahara (ISGS).",
+      "original_title": "Escalade meurtrière au Sahel : Le JNIM et l'EIS s'affrontent violemment près de la frontière burkinabè",
+      "original_language": "fr",
+      "source": "malijet.com",
+      "published": "2026-09-03T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "JNIM",
+      "primary_event_type": "ATTACK",
+      "country": "Burkina Faso",
+      "region": "Sahel",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Direct violent conflict between two prominent designated terrorist organisations (JNIM and ISGS).",
+      "related_articles": []
+    },
+    {
+      "id": "234d9e5f615f3e7a",
+      "incident_id": "inc-5c2c7328c09be98c",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmNhdXBvcUcyOC1VSlJjSG1DeEpnZVphSlQ4MVRNcFNGdlpFOXBFQ2cxaFRCSkI3aHFIdDFKSUFieVJobXJQU0VpM1RoZzBwaXBOZ0lTendoN1R3b2JwbHJUcHUyWDBrVk9oQ01WOHNPRjZrS2I3bzNCa1lRbE8ySTRDaDlxM01YbmxRTjJSN2MxelcxYzlzVUU0SHFQaTZaTWJpSVJiUmtLaW1zUG5UdWpOYnhjdXNfQUdVNjdmZERuRlBxYmx5TWcyRFIxM25JLVE?oc=5",
+      "title": "South West State forces report 40 al-Shabab militants killed in Baidoa",
+      "summary": "Regional forces in Somalia's South West State reported killing 40 al-Shabab militants during an operation and repelled attack in Baidoa.",
+      "original_title": "South West State claims 40 al-Shabab militants killed in an attack in Baidoa town",
+      "original_language": "en",
+      "source": "Hiiraan Online",
+      "published": "2026-09-03T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "Al-Shabaab",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Concrete counter-terrorism engagement and military operation against Al-Shabaab.",
+      "related_articles": [
+        {
+          "title": "South West State forces repel Al-Shabaab attack in Baidoa",
+          "original_title": "South West State Says Forces Repelled Al-Shabaab Attack on Baidoa",
+          "original_language": "en",
+          "summary": "Regional security forces successfully repelled an attempted attack by Al-Shabaab militants on the city of Baidoa, Somalia.",
+          "published": "2026-09-03T07:00:00+00:00",
+          "source": "Shabelle Media",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVDZDMzYtdVJxNlVhR1dVWFg4MjktcmZneTg2bmN4TXlremJTb3UxMG1YcXFmWFpsT2ZkUU9iaTVhY3lvSFJnczJ3Ni15VUh5OWVqNWJISG1JcEFlWVdZYWpkeHl5ajMzT0docjdBUlppUlRjeXVuQlYzb1V6bUEzVmlSb29hcHp4S25odmtZVHF3aTVwRzVr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1d3d53927ff56fc0",
+      "incident_id": "inc-d7054c2f2681053b",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnlmTXphV1dsZmVkTFpRLUlUcVVSYnFkQjBXZk14Y0dwUnhvTnh2UTZrcFlsYngwcVpkSE9aTkZtVWtwQld3NDlpaEdDR2FkbDM0cDJSdXN6UC1zVVQ2UnlQUjdDcGtGWVJ0Y21STzNjd0hFQVUzckVLUlZIZHgzMmFvTzBXa0NSVUFaeFF5VE5BRXJjVlY3RzJGWXRZRENFNnBoTFNEMVk1Ul96UHRpT1BlM2o?oc=5",
+      "title": "FAMa and Africa Corps conduct counter-terrorism operation against logistics networks",
+      "summary": "The Malian Armed Forces (FAMa) and the Russian Africa Corps conducted a joint operation targeting the logistics infrastructure of terrorist groups in Mali.",
+      "original_title": "Les FAMa et l’Africa Corps ont frappé la logistique des terroristes",
+      "original_language": "fr",
+      "source": "maliweb",
+      "published": "2026-09-03T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports a concrete, dated military counter-terrorism operation.",
+      "related_articles": []
+    },
+    {
+      "id": "8cef477ec6e22ee6",
+      "incident_id": "inc-4f7103544db2203f",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeXJlTUc1d2FtZ3FES253d2JaZUh1S3VnbE5GdmxXX1pEYy1ZalhWekNoSGhGcm5xTl82dTh2a0JoWHNFdFptZXFrMUMxYmY3TkxmZEhoR0xzVUlGT3oxUUxORWh6My1oOTdwUFItUUtJOXlxVFB4YkVpQUVsdkxEYVA3UERCeWk5LV9HMTI1U2tkNEJLc1VFUWhKLWpCaGJ4dHJaLUtSZ05YcUZGQ3o4VzAxQmQyel9JZXc?oc=5",
+      "title": "Sud-Kivu: M23 rebels neutralized during military operations",
+      "summary": "Approximately twenty M23 rebels were neutralized in Sud-Kivu, DR Congo, during operations to retake Masango.",
+      "original_title": "Sud-Kivu: une vingtaine de rebelles de l'AFC/M23 neutralisés à la reprise de Masango et ses environs",
+      "original_language": "fr",
+      "source": "Actualite.cd",
+      "published": "2026-09-03T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "M23",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Democratic Republic of the Congo",
+      "region": "South Kivu",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Concrete military operation against a militant group.",
+      "related_articles": []
+    },
+    {
+      "id": "0fc85b1dd6d63ba5",
+      "incident_id": "inc-e242a916d15aead3",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZQUxZcm56aFRUdnZjclNBODNxVlp6cTVBOVNSQ1h0NnE1S0daVXBJSVRqWnFXTXNCMWUzOWpQSDNJdWdENVc4WjVjbVB2SDJOd0hwQUNhQmFoYVVzVFFhVTdlWjh1STlKWE5YZC1pNnJGRlZQUUJNNkt3OHEzYWc?oc=5",
+      "title": "Terrorist surrenders with RPG launcher and bomb in Borno",
+      "summary": "A terrorist surrendered to security forces in Borno State, handing over an RPG launcher and an explosive device.",
+      "original_title": "Terrorist Surrender With RPG Launcher, Bomb In Borno",
+      "original_language": "en",
+      "source": "LEADERSHIP Newspapers",
+      "published": "2026-09-03T06:58:51+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Nigeria",
+      "region": "Borno",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports the surrender of a terrorist along with an RPG launcher and explosive device to security forces.",
+      "related_articles": []
+    },
+    {
+      "id": "b3dd2b6ab2f88966",
+      "incident_id": "inc-7f08d6983d19edf1",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzRtY2dlU3BjeVJBNURqSkR6bFR5M0swckpCcDYyLVNGN2FiRmVsZGZOTWdoWkE4OEFEVWFPUHI0bUhJeGJoTjNPWUdKWl9OQ0FGdnNQRHlNSFFSdVNRWnVieXJyX2o0SkFyRElfZ2QtZk9NRGNOOEhudThFbVdmcnB0cnAtcTJPb0pLSGw0NzZUeG1Jb3pnZ1BuWk5STWdHVTFLWWVZT2g0eXpPNVhwOXkzaUZRTzEwSmszTlkzOA?oc=5",
+      "title": "Incendiary Devices Thrown in Munich Defense Company Arson Attack",
+      "summary": "Incendiary devices were thrown in Munich in a suspected attack on a defense company, prompting police investigations and two arrests.",
+      "original_title": "Brandattacke in München: Anschlag auf Rüstungsfirma vermutet – Brandsätze geworfen",
+      "original_language": "de",
+      "source": "RTL.de",
+      "published": "2026-09-03T06:57:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Arrests",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Arrests and investigation following a suspected terrorist arson attack using incendiary devices against a defense firm.",
+      "related_articles": [
+        {
+          "title": "Munich arson attack: Investigators suspect attempted attack on defense firm",
+          "original_title": "Brandattacke München: Ermittler vermuten Anschlagversuch auf Rüstungsfirma",
+          "original_language": "de",
+          "summary": "Investigators in Munich are treating a recent arson incident as a suspected attempted attack on a defense company.",
+          "published": "2026-09-03T07:39:41+00:00",
+          "source": "SRF",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaUVXS1dkdzVYZlBCRXVLQUN3MUZVdWd3V2FjSms0eF82eVBTNXFVdVZFb3FhekxmRjBQb1hzR1g3OWtNSEU4T1VVOUdHLXRobDJRbk9uRTdGS3pobWdNemVqSFR2UkY0eVhrX2s0MC1oNkEyLUNxMno3cTViVGNZb2RzbEhsaWtEbjBQTENibktuNGlETUxxTjcxSl9UMEJodkV2b1VMNHY0NThfb19ldUR4emNTTk1ZMnpCZzZ3djNOTndPQ0NWbk1YQQ?oc=5"
+        },
+        {
+          "title": "Arson attack in Munich: Attack on defense company suspected – incendiary devices thrown",
+          "original_title": "Brandattacke in München: Anschlag auf Rüstungsfirma vermutet – Brandsätze geworfen",
+          "original_language": "de",
+          "summary": "Incendiary devices were thrown in Munich in a suspected attack on a defense company, prompting a police investigation.",
+          "published": "2026-09-03T07:41:10+00:00",
+          "source": "RTL.de",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzRtY2dlU3BjeVJBNURqSkR6bFR5M0swckpCcDYyLVNGN2FiRmVsZGZOTWdoWkE4OEFEVWFPUHI0bUhJeGJoTjNPWUdKWl9OQ0FGdnNQRHlNSFFSdVNRWnVieXJyX2o0SkFyRElfZ2QtZk9NRGNOOEhudThFbVdmcnB0cnAtcTJPb0pLSGw0NzZUeG1Jb3pnZ1BuWk5STWdHVTFLWWVZT2g0eXpPNVhwOXkzaUZRTzEwSmszTlkzOA?oc=5"
+        },
+        {
+          "title": "Incendiary Device in Munich: State Criminal Police Office Suspects Attack on Defense Company – Two Arrested",
+          "original_title": "Brandsatz in München: LKA vermutet Anschlag auf Rüstungsfirma – zwei Personen festgenommen",
+          "original_language": "de",
+          "summary": "Following an incendiary device incident in Munich, the State Criminal Police Office suspects an attack targeting a defense company and has arrested two individuals.",
+          "published": "2026-09-03T06:57:00+00:00",
+          "source": "Merkur",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUnZxc3Jzc1lxUE96a050UkhvRkpDaWlvc05HSWV5S0U1RGVscnZMV1d2YmZDd0xyLWtoU2ZnOEZfUW96NG4wMy1uU1NiX01MRjM4Mzg4ZzdZQk84RnVTeThJVGRYcUplSFk1NjJzaDZYNXZJckhvNlY5OVJOM3AyLXN6NlZSX1VsaXoycDFabV9pTDhmSmJtMVpMOUNxZk9TelhMZnlvZ2hUeFRZZjBfSFpITExzMlFvZF90ME1pd2NjWW9La2FFaHpfWWhQQXJSX1E1d0gtaENnZWVL?oc=5"
+        },
+        {
+          "title": "Munich: Bavaria LKA investigates possible attack on defense company",
+          "original_title": "München: LKA Bayern ermittelt wegen möglichem Anschlag auf Rüstungsunternehmen",
+          "original_language": "de",
+          "summary": "The Bavarian State Criminal Police Office (LKA) has taken over the investigation into a possible attack on a defense contractor in Munich.",
+          "published": "2026-09-03T07:57:32+00:00",
+          "source": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMWJQTFh5aXJ1aDdaTHA2SnZ5SnFIRkd6bmc2Zl9wR0F6Q0NSMm9ndVhYRW4yelF2VWNvaWE1eWNVa0pLLWdGQXBVMWNQOE9HNWFKNV9jR1JnbnF5YTlOSDFPOHdaclRRTW1qMFZDd0VTSmZYbGU4ZU1yc3JGU0Q2a1JDTUtjWE94UnY0a1JVa2Z4bWpodmFwT1FUTm1Rc0NPZGVETEpoa3FPU05mUHpDSVVsZFByeElsRmM0?oc=5"
+        },
+        {
+          "title": "Attack on defense company in Munich - 2 suspects arrested",
+          "original_title": "Anschlag auf Rüstungsunternehmen in München - 2 Verdächtige festgenommen",
+          "original_language": "de",
+          "summary": "Two suspects have been arrested following an attack on a defense company in Munich.",
+          "published": "2026-09-03T08:22:51+00:00",
+          "source": "Yahoo Nachrichten",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUkU0cEV5ZGl4UVhVNlZzWmsyaUhtVkdVeHZ0dzNpVW44TEN1c0dFQ05GV2w2T3pkcmpSMHB1d1NkbTNNeTE2VkZTZVYtSFhZcG9uZWVlRlJldjNtSWs3NW9YWXBOXzZudWRRS3MyYXB6b1hOTHpHUjdTZ2pWaFlZVkh6cW9MUXlfdXpZWjJZdFZIektWUHVQa2FORlBOeXI1QkpRamwtQnllNnR1eUlXY3pVbw?oc=5"
+        },
+        {
+          "title": "Arson attack on construction site in Munich: LKA suspects attack attempt on defense company",
+          "original_title": "Brandattacke auf Baustelle in München: LKA vermutet Anschlagsversuch auf Rüstungsunternehmen",
+          "original_language": "de",
+          "summary": "The Bavarian State Criminal Police Office (LKA) is investigating an arson attack on a construction site in Munich as an attempted strike against a defense contractor.",
+          "published": "2026-09-03T06:57:00+00:00",
+          "source": "Frankfurter Rundschau",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmFxMFhpb1F6M3NTWHRpZWd4ZS1TdVcxNkFaR0U3dkN2M2tremJ6YVJNVUVnVGFXbW56WDRiMHhEem0xaGZFSllYYjM1QVIyVU5IOFpFWko5S0IwZlFHdVp5NlJkb3dSMEtKdE14TWY2ajNGbnhhV2llVmlNTWlyZlFSRXc5VlpXejVwNEIzZTVTeFhNbXE3cF9nLV9uTDBWUzN5OVNR?oc=5"
+        },
+        {
+          "title": "Attack on defense corporation - Police robot disarms incendiary devices after Munich attack",
+          "original_title": "Angriff auf Rüstungskonzern - Polizei-Roboter entschärft Brandsätze nach München-Anschlag",
+          "original_language": "de",
+          "summary": "Following an attack on a defense company in Munich, police robots were deployed to defuse incendiary devices.",
+          "published": "2026-09-03T08:37:31+00:00",
+          "source": "Yahoo Nachrichten",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTTRnbzIzWnVvMU1kR3VySlVnV2Q0RlJ6OE9qU05WMEdrVzllbVZhUk8xTi1wUDU0RlFFQnhtS1J4dnFQRXlLTnZPT2IyQXkzR04zX3VZaERzYkdIOHBYbkEwN1JOekxSbkc0NG5QbmRGcld2Z1V6ajJSaWFtZzQtLWZMZWppZjdrSXVYbmRGUzJQMmQxcmhwN2NBVWtaR00?oc=5"
+        },
+        {
+          "title": "Suspected attack on corporation in Munich – two Bulgarians under suspicion",
+          "original_title": "Mutmasslicher Anschlag auf Konzern in München – zwei Bulgaren unter Verdacht",
+          "original_language": "de",
+          "summary": "Two Bulgarian nationals are under suspicion following a suspected attack plot against a corporate facility in Munich.",
+          "published": "2026-09-03T10:59:07+00:00",
+          "source": "Watson",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb0ktUEwwZGRkczVyWXAzWlhPVVdSUXRPTFlWOGNZc0hDMmhQWm1DQUJveEo3NDZXWlNkZzkyRnhCY1pTT0tKZG5Jc0NYUzAwVVdzdnNvNXQ4cV80bm4zbmxLM2JTSndkRmwtVVZiVFlOUHpfdmk1dGtsSTlQRmF1QURsMjl2eW5lcjRNb3VHRDdHejBPZ3BfUXBYamc4LUNTSW1WME10Z0EtRGFRY1dNazhGbWpkdUpqWE44?oc=5"
+        },
+        {
+          "title": "Arson attack against defense company in Munich with political motive",
+          "original_title": "Brandattacke in München: Anschlag gegen Rüstungsunternehmen – Motiv war politisch",
+          "original_language": "de",
+          "summary": "An arson attack targeting a defense contractor in Munich has been confirmed to have a political motivation.",
+          "published": "2026-09-03T13:14:00+00:00",
+          "source": "RP Online",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNlFiQ2dBR1VaNUpqdWxmWThYSlZyWUFjUnI5c3Byb0FzSmtJdVpZNWNNSlA1Z2JJYTc2a1JiVllzYTNXOTZNNjMzbG11cllleklwUlhvTlN5Yko2RU5COHJxT0VlbUI3QTdwVUxackxtb2RhRm94Ul9RZERMTGpSZUZSSDhxSWdSUGZrYU9PMUhvWGRzeURVUzBJMHp5eGN2ZGdROUp5QjNfUHRHQVoya3RJbUVVU2R6RlZZ?oc=5"
+        },
+        {
+          "title": "Office for the Protection of the Constitution reportedly warned LKA weeks ago about Russian attack on Munich defense company",
+          "original_title": "Verfassungsschutz warnte LKA wohl vor Wochen vor russischem Anschlag auf Münchner Rüstungsunternehmen",
+          "original_language": "de",
+          "summary": "German domestic intelligence reportedly warned the State Criminal Police Office weeks in advance about a planned Russian sabotage or attack targeting a defense company in Munich.",
+          "published": "2026-09-04T14:08:55+00:00",
+          "source": "Merkur",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWV83UHNsVXhkeXctWTNzNGh0MGdwb3N5Z0V6aG9WT3dhV3JQY09tUHczVDR1MmRKaHFieHVjd2tFSk81aFNtbG95bGVOUEFsOEF3VGdFTUh1QVhMWWhCbVA1QWNHTFhoMGs3RGhpM01oNTBXdWhSTDVPZWdHX2ItSnVZa1lPUXhTVnpoRXFFR2ZVWVBQYkhCWTlJa0tTMl9MZDVMTU1NeXRjelFsZkZFcnI2TmVjYk9uWHg0QmhlWk43VnB1QUMzLVVyMFJXdEZySE9DWHh3dERSRmhzZjFsQUNnQlFBbzVZSXRCWUN3?oc=5"
+        },
+        {
+          "title": "Arson Attack on Defense Company in Bavaria Results in Arrests",
+          "original_title": "Anschlag vermutet: - Brandangriff in Bayern auf Rüstungsunternehmen",
+          "original_language": "de",
+          "summary": "Authorities suspect an attempted attack following an arson incident targeting a defense company in Bavaria, leading to two arrests.",
+          "published": "2026-09-03T07:32:00+00:00",
+          "source": "Kronen Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DS0pvWldySEtRWjBvN2dQQlFUYlUzQkNBZTFPamRhdzVDX2FyOFJlNmthZFNXUTVLQ3UzZi1USUNrZw?oc=5"
+        },
+        {
+          "title": "Arson attack on German defense company: Two arrests made",
+          "original_title": "Brandattacke auf deutschen Rüstungskonzern: Zwei Festnahmen",
+          "original_language": "de",
+          "summary": "Following an arson attack on a German defense manufacturer, authorities have made two arrests.",
+          "published": "2026-09-03T13:08:31+00:00",
+          "source": "BILD",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOWlaYl9MOUk2OVVrR3JfOTN1MVdKa1ppSlZDc1dsREl0V244QURMOHZBeDVzRzh4R1NUcnQ5aDViNlBDR3l0bzFIaXA1NWF0ekIxNzJOWEp5aDVlZEtjY3pPdGVxRzA3azVuS0dBX3JmbEJsZWRYODdPUm1hdzZuNWViakhDVkU2Uzl6VFlxZFdTdlMtUXpDN3ZyU01RdWl5Mk9mZDdFVVFkVjduSjY5NUhxbjZrX0hVM1EweA?oc=5"
+        },
+        {
+          "title": "Munich: Third arrest made in Motorworld Freimann arson case",
+          "original_title": "München: Dritte Festnahme im Fall Motorworld Freimann",
+          "original_language": "de",
+          "summary": "Police in Munich have made a third arrest and placed suspects in pre-trial detention following an arson attack at Motorworld Freimann.",
+          "published": "2026-09-03T12:04:18+00:00",
+          "source": "sueddeutsche.de",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUtzckR0VW1IVGdmNFFzTEIwdzJyOEhvV2ZLSnJ3M2JRR3dUNVhXd2UyaDBFUFFPUF9SZXJPRFVKS0pHbXhuVnhoRVN3TlBFdUtrTm9Lb0Fxc2xMYUlrWTM5ZEJCZTFDWVAxZUtUaXpDMEFvMndBeVJtWWw0SHhqUXVTWnhDYnlRZmpZNjg0NVhLRUI5aTg4NkNTUQ?oc=5"
+        },
+        {
+          "title": "Munich: Arrest warrants issued for two suspects following arson attack",
+          "original_title": "München: Haftbefehle gegen zwei Tatverdächtige nach Brandanschlag erlassen",
+          "original_language": "de",
+          "summary": "Judicial authorities in Munich have issued arrest warrants and placed two suspects in custody following an arson attack.",
+          "published": "2026-09-04T12:56:00+00:00",
+          "source": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOUJkMm85TG9oZ2x2M1R3aDgtZnNBYlBCM1I5SGNQWjF4c3ZZamQ3QVRFMGxJbXp5TDJzRjN4ZVRHSlVGNnp6d1FVanlQOGRhOGREUlJPNVJtcVUzOExJaUxpV2IzZmFrZTJOLVdtSF9qWTk4eEpqb3libUFrXzdQS3I3Z0dsb21ud25naDJsUGJTRmtESk9lRkdXbV8tNVVMUGtRUjRfUGM1aUY2Q2lrTUlsVUZSdjRFQXlWdWQwOFNsSlBQNFkyWFNTN1Y0b1NqZExZME8zMGpvcWpXak03bEZfb3NtQ21M?oc=5"
+        },
+        {
+          "title": "München: Zwei Tatverdächtige nach Brandanschlag in Untersuchungshaft",
+          "original_title": "München: Zwei Tatverdächtige nach Brandanschlag in Untersuchungshaft",
+          "original_language": "de",
+          "summary": "München: Zwei Tatverdächtige nach Brandanschlag in Untersuchungshaft tagesschau.de",
+          "published": "2026-09-04T12:59:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjlJOG9iRm1IYnNsdEV3LVVsTjFBZWVrT0FiMVFzMWE5T3MwUjc5VG9IQXNPTXN3RVVzcjFPOTJ4bEktY1R1Ny1saUVjRjBOY0F6QmgyLWs3cjhRZDZGaHpxYWt6WWdkSmc3VkpvYUxiUnJpU2xJUTNFWkQ5UEIxNkp5Y3pmMFd4T1FiOGRWVmZCelpMYy1MQ044YnZZZw?oc=5"
+        },
+        {
+          "title": "Two suspects in pre-trial detention following Munich arson attack",
+          "original_title": "Zwei Verdächtige nach Brandanschlag in München in U-Haft",
+          "original_language": "de",
+          "summary": "Two individuals suspected of involvement in an arson attack in Munich have been remanded in custody.",
+          "published": "2026-09-04T12:58:43+00:00",
+          "source": "SZ.de",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTTZ2REJINnBjNlJ3TUtLQXhSTkJYSFY2QktGQnpRNXRRbmtMdnlPY2dJWkthZFh5V0UxVFZzamhVM3dld0QwN3hzeHliRUk4Smx4bjdZLS0tT2tpa2Q4cjhFcmF1U0tla19CeVRfYWV4b1Y2aHdqc3JVZUJOdzB6YnFXZUcwMXRjNlE2d3RMc0ltbzNKS3lTVUszblE5NlZkS0J2eHlZanFfQWNWMm1BYTRNXzZsR2cxM1Y2UlpxQ2JBTGFWWVdOY2hqY0pWVHpTREwwTWJLWmNlUm93MzNrVnRoMTVYQm1YclY4NTV0M0w5LWg4LXow?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f9beb619651baa20",
+      "incident_id": "inc-7f08d6983d19edf1",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOUV4UWFod3lMSlFickdmVXlpcU96d0Z1Z1FaYk15Sk9zbW5LRy1zdXJzdnZxaWYwRkMtLXgzQnE3ejNNVndlMWtqVDJfSFVRLUc4Y2JhNlFxX3lPeGhSc2FfRUE4LWR1bU9uZWY4YXBPT2s4WFdEbjRwMkk1cldGVi1acTVSLWZXQldaQVBpNmpxelp3eWcyQ09GWThtRlRSRUx1UWZQMnR5d1lnRjNCbS1NbEVrQQ?oc=5",
+      "title": "Two suspects arrested following attempted attack on defense company in Munich",
+      "summary": "Following an attempted attack using incendiary devices on defense companies in Munich, German authorities have arrested two suspects who were remanded in custody.",
+      "original_title": "Anschlag auf Rüstungsunternehmen in München - 2 Verdächtige festgenommen",
+      "original_language": "de",
+      "source": "Euronews.com",
+      "published": "2026-09-03T06:56:15+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests",
+        "Weapons",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Germany",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Reports a concrete attempted attack with incendiary devices and subsequent arrests and remand hearings.",
+      "related_articles": [
+        {
+          "title": "Attack on defense company in Munich - 2 suspects arrested",
+          "original_title": "Anschlag auf Rüstungsunternehmen in München - 2 Verdächtige festgenommen",
+          "original_language": "de",
+          "summary": "Following an attempted attack on defense companies in Munich, German authorities have arrested two suspects.",
+          "published": "2026-09-03T06:56:15+00:00",
+          "source": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOUV4UWFod3lMSlFickdmVXlpcU96d0Z1Z1FaYk15Sk9zbW5LRy1zdXJzdnZxaWYwRkMtLXgzQnE3ejNNVndlMWtqVDJfSFVRLUc4Y2JhNlFxX3lPeGhSc2FfRUE4LWR1bU9uZWY4YXBPT2s4WFdEbjRwMkk1cldGVi1acTVSLWZXQldaQVBpNmpxelp3eWcyQ09GWThtRlRSRUx1UWZQMnR5d1lnRjNCbS1NbEVrQQ?oc=5"
+        },
+        {
+          "title": "Lang on attack in Bavaria: Incendiary devices in Munich could have targeted two companies",
+          "original_title": "Lang zu Anschlag in Bayern: Brandsätze in München könnten zwei Firmen gegolten haben",
+          "original_language": "de",
+          "summary": "German authorities report that incendiary devices found in Munich may have targeted two specific companies.",
+          "published": "2026-09-03T10:00:02+00:00",
+          "source": "n-tv.de",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcFVaX1JNMnBoR1lnOElKd3VCVF9oQXJLVTBISERHN2lxcXBSbWlONzk4T3A2bkFpODg3YlhvaXdrZzJwTmYxQ3B0RU1JNjZieU56WTd2UV9BeXFDd0g2dFBJRTQxZkRlbUJ6T1VpcFVHbEhRcWJBdml1OGowa3U5bHlfVjZ6Y2hkMmdZYUNLWGN0X0pPMWJKRzVSRThOM1ppYS1KN01XNjNseElWUWlUUThtYTktVXZvcGdnYw?oc=5"
+        },
+        {
+          "title": "Attack on defense company: Suspects remanded in custody",
+          "original_title": "Anschlag auf Rüstungsfirma: Verdächtige in U-Haft",
+          "original_language": "de",
+          "summary": "Suspects linked to an attack on a defense company in Germany have been placed in pre-trial detention.",
+          "published": "2026-09-04T07:55:20+00:00",
+          "source": "t-online – München",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkJGMGhwZmtQNy10RzhXOWt5OHpKYmQzNUV5OVl6TkxvWDNwb0ZNdTkwV2VfWGlNVEg0NmNBWnN4ODZmMldZWlotakVKaXRkOVAtUGNSWHRCWVJMZERVeVlkZlNlVUdFQmdyWUdlVFNUS3pHZHdrbmNjYzBiVGJSRHdsZTZ5ck1xRjFQTzBoLVVoUnNkbnJ5aU5XbEZWNUJRVk9CSG1ua2NONWFIbGZMcEhyMHFqcEx4M2k5eXFiZGI?oc=5"
+        },
+        {
+          "title": "Arson attack in Munich shows strong hybrid background",
+          "original_title": "Brandanschlag in München - Starke Hinweise auf hybriden Hintergrund",
+          "original_language": "de",
+          "summary": "Authorities report strong indications of a hybrid or sabotage background following an arson attack in Munich.",
+          "published": "2026-09-03T17:46:00+00:00",
+          "source": "tagesschau.de",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelV5anNmaVB2UUp2RENJa1RvM0FfWmNwN1ktcjltQnRLYVVXeTB0S1I3cXlOU24za244WEVYeThWQkVFYkRsOWdVcTh5VExPeFJETWo0aHBRdk83NVVIUmRYSklOeklFYWl2VjVHZENiU3RJUm5pc2VFVjFfaWs4S2I3WXJIUXVmem5fWmxYOUZfWlc2eFJyell6anVmTC01eXNGYm5sc0lvcXJT?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "95275acabfff0ba3",
+      "incident_id": "inc-d93a2b4070a0f9ea",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15aGgyNGZIMThEak5fVGdzLUgxM0ZLdjhzdGlBTVhaT0FzOVB4eTRzWkg3NVFnSllvYjBSb0dCaDltblI5Y2ZGQXFsUWR2a2vSAUtBVV95cUxPQ0wtQ291MFVSZVNuSVJqcThQYnFweFAyS0lZY2hRblN6SjVIME5SeW5hZlpteTlwMHpHSi1mNEZsbFRkYkhYZTVWYlk?oc=5",
+      "title": "FSB Reports Disruption of Terrorist Attack at Crimean Ministry of Defense Facility",
+      "summary": "Russia's FSB announced the prevention of a planned terrorist attack at a Russian Ministry of Defense medical facility in Crimea.",
+      "original_title": "ФСБ сообщила о предотвращении теракта в медучреждении Минобороны в Крыму",
+      "original_language": "ru",
+      "source": "Интерфакс",
+      "published": "2026-09-03T06:51:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "DISRUPTED_PLOT",
+      "country": "Russia",
+      "region": "Crimea",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Official FSB reporting detailing the prevention of a terrorist attack plot at a military medical facility.",
+      "related_articles": [
+        {
+          "title": "Suspect Detained in Crimea for Preparing Terrorist Attack at Ministry of Defense Medical Facility",
+          "original_title": "В Крыму задержан подозреваемый в подготовке теракта в медучреждении Минобороны",
+          "original_language": "ru",
+          "summary": "Law enforcement in Crimea detained a suspect accused of preparing a terrorist attack targeting a military medical facility.",
+          "published": "2026-09-03T06:54:39+00:00",
+          "source": "kommersant.ru",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wdUpvV2ZoYzAtQndERHNUQmJUcGdZd1VndTVkY0Y1d2NXVzZ1R1BadzliQllURHVMUl9hSVBaOF9OTVBoUExjX3VBTnA1UQ?oc=5"
+        },
+        {
+          "title": "Suspect Detained in Crimea for Preparing Attack at Ministry of Defense Medical Facility on HUR Instructions",
+          "original_title": "В Крыму задержали готовившего теракт в медучреждении Минобороны по заданию ГУР",
+          "original_language": "ru",
+          "summary": "Authorities detained a suspect in Crimea who allegedly prepared a terrorist attack at a military medical facility on instructions from Ukrainian military intelligence (HUR).",
+          "published": "2026-09-03T07:08:50+00:00",
+          "source": "kommersant.ru",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrVjhLWDhwekNSNm1PNEpGeGJoSHVCbDBSUzZQNWppNHFxNjJQbUUwMUI3TXRyTE40RWxTN1VyMjZkSkV5a1NCOFJMeEFwZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d649dd2d36f0ad40",
+      "incident_id": "inc-3620bcb9458405d0",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1bjRfLXNSYm92SkdkSUM5Ym5CcDQ3aVphXzEyQXB0LVh6WGlLV2ZDbkRnNzI2VFVaRkE1UHdDdENCRGJGX3EydnNwck1WeXVERjc2ZEtFZUVEVnF1NWNjc2JZZktSOGJTOXFZUw?oc=5",
+      "title": "Islamic State Sahel Province Ambushes JNIM Position in Mali",
+      "summary": "Clashes broke out in Mali as the Islamic State's Sahel Province reportedly ambushed a JNIM position around Ndaki near the Burkina Faso border.",
+      "original_title": "🇲🇱🇧🇫 Two of the world's deadliest jihadist groups are now busy killing each other in Mali. Islamic State's Sahel Province reportedly ambushed a JNIM position around Ndaki, near the Burkina Faso border, kicking off fresh clashes. JNIM, al-Qaeda's affiliate in t",
+      "original_language": "en",
+      "source": "x.com",
+      "published": "2026-09-03T06:40:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ISGS",
+      "primary_event_type": "ATTACK",
+      "country": "Mali",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Active militant clash and ambush between rival terrorist groups (ISGS and JNIM) in Mali.",
+      "related_articles": []
+    },
+    {
+      "id": "06e8d1116d7a471e",
+      "incident_id": "inc-8291e07ff4ecd725",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS09uOVFkeWVSOVUzMjcwV0dEbzk5ZmFRa2lud182UmVDQVpXbVVwSG95aDJhYlpiT0hLeVl4MzU3UFcxNENpejdnVTYyR1hTcUhIZEE4Vlp1WkNjSjNrb19zUnFad0RHNVp5SU5sVXVhQzJyVkRLaGxGZWtzYlZ4WW12U0xvdk82VDRwaTZ6NFpyMTh6a3hTVmRWb0o1TXIwLWFyNjBkWm5TZ1E?oc=5",
+      "title": "Investigation Into ISWAP's Secret AI Units in Northern Nigeria",
+      "summary": "An investigative look into the utilization and development of secret AI units by ISWAP in northern Nigeria.",
+      "original_title": "Au cœur des unités secrètes d'IA de l'ISWAP dans le nord du Nigéria",
+      "original_language": "fr",
+      "source": "TechCabal",
+      "published": "2026-09-03T06:39:04+00:00",
+      "category": "Online / Cyber / AI",
+      "categories": [
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "ONLINE_CYBER_AI",
+      "country": "Nigeria",
+      "region": "Northern Nigeria",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Investigative reporting on terrorist group utilization of emerging technology and AI.",
+      "related_articles": [
+        {
+          "title": "Inside ISWAP’s secret AI units in Northern Nigeria",
+          "original_title": "Inside ISWAP’s secret AI units in Northern Nigeria",
+          "original_language": "en",
+          "summary": "An investigative report examining the use and development of artificial intelligence capabilities by ISWAP in Northern Nigeria.",
+          "published": "2026-09-03T09:22:07+00:00",
+          "source": "TechCabal",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSXVWTzRXMThvTnRfX0dXVkZseXh1VHVIR2x4UXNkakUwU21sUDNOMVZuZmxVd0Nhb3Z4YTNoQ1hHMXNzeDRUWVRZNzF5M2thLVY1Q1VTZkRqaWJwQjV6TWpIYWdwSFV3Umx4LU56TXZmTzgzNlFPQnA4ak9mU3lqYzRzdnZNQVk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ba4d9f7c4be7fe2f",
+      "incident_id": "inc-822b3188f23ca48f",
+      "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxNQmMzNXE1aTM1b2k4R21zY0s0cDIzMWZiUXVQTXBIVnFZNEYxd251WEVMSmYzZ3VRYXlBRmpTS09SeXVhcG5sUW9KZ0dRVldzSGUwZThIMDV4N3REYldhQTl2cU5VRU1jUHJkQ0lvcVNmY2dvMmRub285Xzh3Y2dkWC1YSkRBc3BVclhQaE05SHpEaHVJOTZPakFrb3htMTlodmZlQlRUT0FxXzVVZE4taV9LZm5oQnFuR2dSY0hhWUlpelBnMVE2REF6TlZIdlVZNEZoblhteTFMOUR3QW9QWk1laF9MbmFGNWJ5M29KX2c2OFRVNzIwRVJNZW1JZzFFWmJrMmtxWEt4VVBVT1lsNHhPODdYZlNWbm1qMkplUFU3UlZPcE5wakFXNEhpdUh5VlF5ekRmejFoM1dGNjhIMU4wMHRVenJpWkNRWktDRHlVajQ1dFZ6R3liZ0hTbFFDSjVOZ2xqNVB3SnI4WkpjTjRLZmpkMlZvS1FseWFjUkxjYjFLVG9sbUthT1o2XzE5YUhfRTF3a2ZVWWNLdnJxQXd3VlNuZ1pwRGhMa2k2TkQzUGViUjg4WkZBS29IdWVMbkZSaXZucTA1X0E3QUFETlIwdERIbHBKU0ZOQS1lRThwdVNsaUliSGw0cTJTUFltSWtCOEdrYmRoR0ZVaW5YMGtKTGVkUnVxSEtQVG9rM1BaeklQZWc5UGRiZ0hoMmpVMm5ONmFIZHNiYk10N2NTNtIBtgRBVV95cUxNbnJtSWhBUUhxZUtoc2tfNENGQkxjTV96b1k2Y2xrTXR1WHNVQWV2d2V0V19qOWUyWUpZaUNWb0FZUjBYVGxRMzdSOHhqcWZTUzM0d2xIRFItZmxiRW5jX1VYUFl6Vm9lSER6c0tLOFN2QWhwd0dwZVZHQnM1TUk3QzJOQ2RrQTBMaUl2SEhhVVA0WFFkaS1YbGtXaVJsRG1YeWdjUmxxdnpFMDlSdHdIR1RsUi1hUkFHclAyVFNqZXZvVExIWHl1bjZrd2VRYmNqTWREVXpoZG4yUEFkQ3I3NG45QlBMdU9zRE04Tmh6V2RVd3hEbDJzTTVxTmU3M3BMT3hqUjlZMkxra0JLaW1xYUZzenZPSXBtY0lPdkhjOEt5dFFLM0dwSmxYR0swaE1lNHVlckNrOGRjLTF3RXlCb2tUNXp1Q0stWDZaVFBLTXhtNUE3OFhJblpkSTFNdHFhRU53VDZhcnZ2UUhKeWZZenV2bEgxc1pwekZ4bUg0TnZ4aFZ5UkxoSENpXzdHblNydDBMZkpZcTA0OFdBZV8teDlOSTRLY3lqRWQxOE5xUDJiLU1Ram50UUJpRms2UUUxVzZTbVplTDF4S2xOajNFWFRFQUYwVkc2UmVVc1p0MzFGdUNMSG5Yb0lfbC1jUTZOQlI0VnVKMW5ucjBWLUJrS1dQWjhqaXhEbkc4UzlSU2VuR1RUaktqM2h2eVo5M0wxcmxobzMxNTZZV2FubVhkZk5CTm1sdw?oc=5",
+      "title": "International Report Links Houthi Attacks on Al-Mukha Port to Food Crisis",
+      "summary": "An international report states that Houthi attacks on the port of Al-Mukha and surrounding civilian infrastructure are worsening the food crisis in Yemen.",
+      "original_title": "تقرير دولي: هجمات الحوثي على ميناء المخا تفاقم أزمة الغذاء في اليمن",
+      "original_language": "ar",
+      "source": "العربية",
+      "published": "2026-09-03T06:33:32+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Maritime Piracy"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "ATTACK",
+      "country": "Yemen",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Militant attacks by the Houthis impacting port facilities and shipping lanes, relevant to maritime security and terrorist violence.",
+      "related_articles": [
+        {
+          "title": "International report: Houthi attacks on Mokha port worsen food crisis in Yemen",
+          "original_title": "تقرير دولي: هجمات الحوثي على ميناء المخا تفاقم أزمة الغذاء في اليمن",
+          "original_language": "ar",
+          "summary": "An international report highlights that Houthi attacks on the port of Mokha are exacerbating the food crisis in Yemen.",
+          "published": "2026-09-03T08:03:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxNbnJtSWhBUUhxZUtoc2tfNENGQkxjTV96b1k2Y2xrTXR1WHNVQWV2d2V0V19qOWUyWUpZaUNWb0FZUjBYVGxRMzdSOHhqcWZTUzM0d2xIRFItZmxiRW5jX1VYUFl6Vm9lSER6c0tLOFN2QWhwd0dwZVZHQnM1TUk3QzJOQ2RrQTBMaUl2SEhhVVA0WFFkaS1YbGtXaVJsRG1YeWdjUmxxdnpFMDlSdHdIR1RsUi1hUkFHclAyVFNqZXZvVExIWHl1bjZrd2VRYmNqTWREVXpoZG4yUEFkQ3I3NG45QlBMdU9zRE04Tmh6V2RVd3hEbDJzTTVxTmU3M3BMT3hqUjlZMkxra0JLaW1xYUZzenZPSXBtY0lPdkhjOEt5dFFLM0dwSmxYR0swaE1lNHVlckNrOGRjLTF3RXlCb2tUNXp1Q0stWDZaVFBLTXhtNUE3OFhJblpkSTFNdHFhRU53VDZhcnZ2UUhKeWZZenV2bEgxc1pwekZ4bUg0TnZ4aFZ5UkxoSENpXzdHblNydDBMZkpZcTA0OFdBZV8teDlOSTRLY3lqRWQxOE5xUDJiLU1Ram50UUJpRms2UUUxVzZTbVplTDF4S2xOajNFWFRFQUYwVkc2UmVVc1p0MzFGdUNMSG5Yb0lfbC1jUTZOQlI0VnVKMW5ucjBWLUJrS1dQWjhqaXhEbkc4UzlSU2VuR1RUaktqM2h2eVo5M0wxcmxobzMxNTZZV2FubVhkZk5CTm1sd9IBtgRBVV95cUxNbnJtSWhBUUhxZUtoc2tfNENGQkxjTV96b1k2Y2xrTXR1WHNVQWV2d2V0V19qOWUyWUpZaUNWb0FZUjBYVGxRMzdSOHhqcWZTUzM0d2xIRFItZmxiRW5jX1VYUFl6Vm9lSER6c0tLOFN2QWhwd0dwZVZHQnM1TUk3QzJOQ2RrQTBMaUl2SEhhVVA0WFFkaS1YbGtXaVJsRG1YeWdjUmxxdnpFMDlSdHdIR1RsUi1hUkFHclAyVFNqZXZvVExIWHl1bjZrd2VRYmNqTWREVXpoZG4yUEFkQ3I3NG45QlBMdU9zRE04Tmh6V2RVd3hEbDJzTTVxTmU3M3BMT3hqUjlZMkxra0JLaW1xYUZzenZPSXBtY0lPdkhjOEt5dFFLM0dwSmxYR0swaE1lNHVlckNrOGRjLTF3RXlCb2tUNXp1Q0stWDZaVFBLTXhtNUE3OFhJblpkSTFNdHFhRU53VDZhcnZ2UUhKeWZZenV2bEgxc1pwekZ4bUg0TnZ4aFZ5UkxoSENpXzdHblNydDBMZkpZcTA0OFdBZV8teDlOSTRLY3lqRWQxOE5xUDJiLU1Ram50UUJpRms2UUUxVzZTbVplTDF4S2xOajNFWFRFQUYwVkc2UmVVc1p0MzFGdUNMSG5Yb0lfbC1jUTZOQlI0VnVKMW5ucjBWLUJrS1dQWjhqaXhEbkc4UzlSU2VuR1RUaktqM2h2eVo5M0wxcmxobzMxNTZZV2FubVhkZk5CTm1sdw?oc=5"
+        },
+        {
+          "title": "Yemen: Houthis target Western Coast districts and clashes west of Taiz",
+          "original_title": "اليمن.. الحوثيون يستهدفون مديريات الساحل الغربي واشتباكات غربي تعز",
+          "original_language": "ar",
+          "summary": "Houthi forces launched attacks on districts in Yemen's Western Coast, leading to clashes west of Taiz.",
+          "published": "2026-09-03T06:33:32+00:00",
+          "source": "الجزيرة نت",
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPWG5kbEVqMWdzQ0s0ZERXbEQwSXFuZkJzakI3Z09sekpvcXNGbHJFbmN6Q1hFVDlIQnJneDhocU5kd0N6TEZnbjRGR3liNVZNRXNWUzJ5R1ZsVURmbENPeGh5UU9yX3NSUUU0Qm15eE9aZmdFNXhiWll3cVJjc1RnM2RJaEhBMDUwaWFYa0pxalA5ZE9mQXRiSDBFWEJ1ZTYwdWFpbTZ0bXRheFd6dXNJWFFKdmpISnduX1cteDNaUjJzTFI4RzJLc2RnWjB5MURVR2J1VEhwd3RVNWtUeC1uNHd4LVVGNjlqYW1tWTV6YmRLeEw4My1GSHAyekFWUHpJMlJvVzhGUjIxVWRfSWJXUld2Wm4yeTM1Tk5zbXNyTDFweUVXWGdvbjk1SHNlNVlQY1dHbTNRUGlGUTRFM0RfVUhLdEdlSjNDb0F4Tnp5ZlVzMEty0gHUAkFVX3lxTE9YbmRsRWoxZ3NDSzRkRFdsRDBJcW5mQnNqQjdnT2x6Sm9xc0ZsckVuY3pDWEVUOUhCcmd4OGhxTmR3Q3pMRmduNEZHeWI1Vk1Fc1ZTMnlHVmxVRGZsQ094aHlRT3Jfc1JRRTRCbXl4T1pmZ0U1eGJaWXdxUmNzVGczZEloSEEwNTBpYVhrSnFqUDlkT2ZBdGJIMEVYQnVlNjB1YWltNnRtdGF4V3p1c0lYUUp2akhKd25fVy14M1pSMnNMUjhHMktzZGdaMHkxRFVHYnVUSHB3dFU1a1R4LW40d3gtVUY2OWphbW1ZNXpiZEt4TDgzLUZIcDJ6QVZQekkyUm9XOEZSMjFVZF9JYldSV3ZabjJ5MzVOTnNtc3JMMXB5RVdYZ29uOTVIc2U1WVBjV0dtM1FQaUZRNEUzRF9VSEt0R2VKM0NvQXhOenlmVXMwS3I?oc=5"
+        },
+        {
+          "title": "Houthi militia targets a restaurant at Al-Mukha junction with a ballistic missile, causing civilian casualties",
+          "original_title": "مليشيات الحوثي تستهدف مطعماً في مفرق المخا بصاروخ باليستي وسقوط ضحايا مدنيين",
+          "original_language": "ar",
+          "summary": "A ballistic missile launched by Houthi militias struck a restaurant in the Al-Mukha junction area, resulting in dead and wounded civilians.",
+          "published": "2026-09-04T12:50:01+00:00",
+          "source": "www.sabanew.net",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DaUk5TjRNckFPNi1qb05hdUN2cTkwLW8xS1hxRFdRaTl1WldySFRMY3AzTGRVVk9iOE5qaHhacklGMlROcnlLTXYxWQ?oc=5"
+        },
+        {
+          "title": "주민 displacement following Houthi shelling west of Taiz, Yemen",
+          "original_title": "نزوح سكان قرى ومخيمات إثر قصف حوثي غربي تعز باليمن",
+          "original_language": "ar",
+          "summary": "Civilians flee villages and camps following shelling by Houthi forces in western Taiz.",
+          "published": "2026-09-03T15:11:00+00:00",
+          "source": "dostor.org",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBDZE9Ral9HTjNteHJrSlJKY25YLTBfYlhlUk9uSFB2OU5tak1GSmYtWGlOWU1zc3FBdUg5X3dlNmlaZXd5?oc=5"
+        },
+        {
+          "title": "Houthi militias target restaurant in Mafraq Al-Mokha with ballistic missile, causing civilian casualties",
+          "original_title": "مليشيات الحوثي تستهدف مطعماً في مفرق المخا بصاروخ باليستي وسقوط ضحايا مدنيين",
+          "original_language": "ar",
+          "summary": "Houthi militia launched a ballistic missile attack targeting a restaurant in Mafraq Al-Mokha, resulting in civilian casualties.",
+          "published": "2026-09-04T12:50:01+00:00",
+          "source": "sabanew.net",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hNHQyN3lWQnI3WDh1MzA3bXNpSUlmNVAySTEyUXd5Wm04SHUxRFFaa3RxXzNjSUdsVkV1cV9CUHFXZjJPRVNGYk92TmY2dzZy?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4e49127d2cec7b53",
+      "incident_id": "inc-e66201a9e248d389",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONXRRbEpmY1RQUmc5UVIwd0lDWlZ5cTl1bnc4UDBsOGJ5amhCOWVzeGVTQm84UFhVSVFMQVNla3J0OGVYTjZKRnkxM2FPd0c0T2ZEN3NYLURYb3pVWHhYRWZwMWpuc1JGeHoxckVVU1dpOTBsSlRMMjN3ZXdaMzE5S2RHVFloak1tNWJqYXRZTktUQnVsY0VhQXF1RGhHelFMalJFSUM3bjZwQmRwcW5fZWpfRkN4aF9lVzI4?oc=5",
+      "title": "Analytical Report on ISIS Post-Caliphate Online Threat in Europe",
+      "summary": "An analytical report discussing how the threat from ISIS continues to target Europe through online networks despite the loss of territory.",
+      "original_title": "ISIS, la guerra senza califfato: la minaccia arriva ancora in Europa attraverso la rete",
+      "original_language": "it",
+      "source": "Cremona Sera",
+      "published": "2026-09-03T06:32:05+00:00",
+      "category": "Online / Cyber / AI",
+      "categories": [
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "ONLINE_CYBER_AI",
+      "country": "Italy",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Analytical threat assessment concerning terrorist online recruitment and network propagation in Europe.",
+      "related_articles": []
+    },
+    {
+      "id": "3da1cf631c8cac9b",
+      "incident_id": "inc-6913e23109e8e910",
+      "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxQOGdiUWtvcmpoa0VlcUhtb3RWNy1ZZWJwdGJUbEdYamQxUUJ3dEMzUUs3NW9BSjhJLWVSYlZranViLUlWQ1d4TmFPZ0tKT0NENGR4MWVxaWpwM1RIRXBUeWxnMmxPVEctMC1faXBtQm9mNDNETWluYi13eFVxWmtBMGhZdDFaQzM3UWpzNUY2THMySkc5VjdsZXdXYXhiRkJFMVVNQkUycVV4Q0Fvb0JfbGFqM1ZIR2dvTXVlSjJQemR3Q0lZVmNnQnJVcEsyQkI2NG5fcTB0ZGEtNmJYdUFCakZjVlo0dnFKS2o0aHB2VmVWakFLS3dCNW1hNTFkWWh0LVFzcFc2eDJZelZqdVJfZ3lsNE1nclFXZHZXS2VoV2ItQk1mbHIyQ3ZLcEdnLXN3LUhXcTJ4NFZoY2RNWnRPMi1NY0tTZTd3TEhyZGwzNmQxYU5tSVpDUGRiNDlrRWVERm1ldzlubEpuekFiLU1XSGM5ZGZicEI3Y2ZNWWdJSlJyVTZ4RHVoSWtkNnFDakdnU1ZBYVdsbHNlUlp5bHRYTWlkYlJiMl85NVdreFFMcXBKNzZzUEVteGhHVW9jWHY0LV9ReExTaWhyOG5DNWU2eEw5dUgydHByVFNRbFhLTEl0MzRhOXNNMnB1WHdDTGZIUmpPeTVjX19MWHJVSVZtV0p6cWoxS2w0c0pUNTRudzAwV0hqZFAxTGpFQ1ctNEJldUVRY1p3bzZHdTk1Z2NHOVhjejVmTExjbVk4Wk5Hc2Exb0E1dGfSAcYEQVVfeXFMUDhnYlFrb3JqaGtFZXFIbW90VjctWWVicHRiVGxHWGpkMVFCd3RDM1FLNzVvQUo4SS1lUmJWa2p1Yi1JVkNXeE5hT2dLSk9DRDRkeDFlcWlqcDNUSEVwVHlsZzJsT1RHLTAtX2lwbUJvZjQzRE1pbmItd3hVcVprQTBoWXQxWkMzN1FqczVGNkxzMkpHOVY3bGV3V2F4YkZCRTFVTUJFMnFVeENBb29CX2xhajNWSEdnb011ZUoyUHpkd0NJWVZjZ0JyVXBLMkJCNjRuX3EwdGRhLTZiWHVBQmpGY1ZaNHZxSktqNGhwdlZlVmpBS0t3QjVtYTUxZFlodC1Rc3BXNngyWXpWanVSX2d5bDRNZ3JRV2R2V0tlaFdiLUJNZmxyMkN2S3BHZy1zdy1IV3EyeDRWaGNkTVp0TzItTWNLU2U3d0xIcmRsMzZkMWFObUlaQ1BkYjQ5a0VlREZtZXc5bmxKbnpBYi1NV0hjOWRmYnBCN2NmTVlnSUpSclU2eER1aElrZDZxQ2pHZ1NWQWFXbGxzZVJaeWx0WE1pZGJSYjJfOTVXa3hRTHFwSjc2c1BFbXhoR1VvY1h2NC1fUXhMU2locjhuQzVlNnhMOXVIMnRwclRTUWxYS0xJdDM0YTlzTTJwdVh3Q0xmSFJqT3k1Y19fTFhyVUlWbVdKenFqMUtsNHNKVDU0bncwMFdIamRQMUxqRUNXLTRCZXVFUWNad282R3U5NWdjRzlYY3o1ZkxMY21ZOFpOR3NhMW9BNXRn?oc=5",
+      "title": "Houthi Movements Towards Western Coast Thwarted Amid Shelling",
+      "summary": "Forces thwarted Houthi military movements towards the Western Coast amidst intensive missile shelling.",
+      "original_title": "بالتزامن مع قصف صاروخي مكثف.. إفشال تحركات حوثية باتجاه الساحل الغربي",
+      "original_language": "ar",
+      "source": "العربية",
+      "published": "2026-09-03T06:26:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Yemen",
+      "region": "Western Coast",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Active military defense and counter-operation thwarting militant offensive movements and missile attacks.",
       "related_articles": []
     }
   ]
