@@ -2,7 +2,7 @@
   "format": "ct-atlas-events-store/1",
   "partition": "month",
   "authority": "store",
-  "events_sha256": "0f114781fb3d56b406a21d7c9409ac4ffb9fce7ad62cd7ad31abf14d7d8a7286",
+  "events_sha256": "67003d7f9062911255e3078112bc91202afa085367c6747d9d31dedcdee2c3e4",
   "top_level_keys": [
     "project",
     "database_type",
@@ -41,14 +41,14 @@
   ],
   "months": {
     "2027-01": {
-      "events": 69,
-      "bytes": 370112,
-      "sha256": "bf9ee0bb4df7987a94528a08bf2f5e5eff463d61f3b73aabd9f7bd4ea4f8a3c4"
+      "events": 107,
+      "bytes": 536739,
+      "sha256": "fd035bd928a7d438506d09822ac45735ee0922bd1fb2450fdf63bbe2f4954343"
     },
     "2026-12": {
-      "events": 4485,
-      "bytes": 28531530,
-      "sha256": "1ef1009f73a9f73eea2a30dcdf7a6aaea985e0889d76f547d5d64032b04a5a68"
+      "events": 4495,
+      "bytes": 28601070,
+      "sha256": "1136d5b310bc06c82691ad8fb29a5c118a4d0de95652a41caca2918d71429b15"
     },
     "2026-11": {
       "events": 4157,
@@ -61,9 +61,9 @@
       "sha256": "e5344b6f095c36f2f7c9eceb2485b8e74d028dd8dc9d230b2c5d304e1d83b42c"
     },
     "2026-09": {
-      "events": 1347,
-      "bytes": 7672247,
-      "sha256": "65b294b6084aa1f34feffcdf8d810de0786a8881641acf60828d52a4d3333f05"
+      "events": 1320,
+      "bytes": 7544002,
+      "sha256": "6c0ddc161a7fb538dbfe605fd1bffa6b12f73a7dfcade6236c54dbe33e6682af"
     }
   },
   "metadata": {
@@ -220,38 +220,38 @@
     "collection_status": {
       "schema_version": 2,
       "status": "partial",
-      "run_started_at": "2027-01-02T05:19:09.949161+00:00",
-      "last_attempt_at": "2027-01-02T05:19:09.949161+00:00",
-      "published_at": "2027-01-02T05:56:23.858217+00:00",
+      "run_started_at": "2027-01-02T11:18:55.675069+00:00",
+      "last_attempt_at": "2027-01-02T11:18:55.675069+00:00",
+      "published_at": "2027-01-02T11:51:56.365945+00:00",
       "recent": {
-        "candidates": 3631,
-        "reviewed": 3631,
-        "cached": 2212,
-        "new_reviews": 1419,
+        "candidates": 3588,
+        "reviewed": 3588,
+        "cached": 2667,
+        "new_reviews": 921,
         "official_auto_accepted": 0,
-        "retained": 247,
-        "rejected": 3384,
+        "retained": 136,
+        "rejected": 3452,
         "pending": 0,
         "status": "complete",
-        "calls": 44,
-        "primary_calls": 38,
-        "overflow_calls": 6,
+        "calls": 27,
+        "primary_calls": 24,
+        "overflow_calls": 3,
         "reasons": [],
-        "window_start": "2026-12-30T05:19:09.949161+00:00",
-        "window_end": "2027-01-02T05:19:09.949161+00:00"
+        "window_start": "2026-12-30T11:18:55.675069+00:00",
+        "window_end": "2027-01-02T11:18:55.675069+00:00"
       },
       "backlog": {
-        "candidates": 594,
-        "reviewed": 594,
-        "cached": 553,
-        "new_reviews": 41,
+        "candidates": 597,
+        "reviewed": 597,
+        "cached": 575,
+        "new_reviews": 22,
         "official_auto_accepted": 0,
-        "retained": 9,
-        "rejected": 585,
+        "retained": 3,
+        "rejected": 594,
         "pending": 0,
         "status": "complete",
-        "calls": 2,
-        "primary_calls": 2,
+        "calls": 1,
+        "primary_calls": 1,
         "overflow_calls": 0,
         "reasons": []
       },
@@ -274,8 +274,8 @@
         "google": {
           "retry_waves": 0,
           "successful": 1219,
-          "empty_feeds": 512,
-          "throttled": 5,
+          "empty_feeds": 497,
+          "throttled": 12,
           "deduplicated_urls": 288,
           "failed": 1
         },
@@ -289,8 +289,8 @@
         "geolocation_review_required"
       ],
       "queue_filter": {
-        "expired": 7927,
-        "retired": 492,
+        "expired": 7926,
+        "retired": 557,
         "cancelled_history": 430,
         "duplicates": 0,
         "from_queue": {
@@ -304,67 +304,65 @@
         "primary": {
           "per_run": 100,
           "per_day": 300,
-          "used_this_run": 40,
-          "used_today": 72
+          "used_this_run": 25,
+          "used_today": 25
         },
         "overflow": {
           "model": "gemini-3.1-flash-lite",
           "per_run": 65,
           "per_day": 195,
-          "used_this_run": 6,
-          "used_today": 7
+          "used_this_run": 3,
+          "used_today": 3
         },
         "historical_calls_per_run": 20,
-        "historical_calls_used": 2,
+        "historical_calls_used": 1,
         "maintenance_calls_per_run": 2
       },
       "geolocation": {
         "status": "complete",
         "pending": 0,
-        "located": 12930,
-        "unlocated": 754,
-        "completed_unlocated": 754,
+        "located": 12949,
+        "unlocated": 756,
+        "completed_unlocated": 756,
         "outcome": "success",
-        "processed_this_run": 45,
-        "review_required": 513
+        "processed_this_run": 50,
+        "review_required": 516
       },
       "categories": [
         {
           "category": "Radiological/Nuclear",
-          "last_attempt_at": "2027-01-01T15:28:52.037986+00:00",
+          "last_attempt_at": "2027-01-02T09:28:44.187060+00:00",
           "status": "partial",
-          "reviewed": 144,
-          "pending": 497,
-          "candidates": 641,
-          "recent_pending": 86,
-          "backlog_pending": 411,
+          "reviewed": 151,
+          "pending": 496,
+          "candidates": 647,
+          "recent_pending": 80,
+          "backlog_pending": 416,
           "undated_pending": 0,
           "source_discovery": {
             "planned_queries": 50,
-            "attempted_queries": 48,
-            "searched_queries": 48,
+            "attempted_queries": 50,
+            "searched_queries": 50,
             "failed_queries": 0,
-            "pending_queries": 2,
-            "complete": false,
-            "stop_code": "queue_capacity_reached"
+            "pending_queries": 0,
+            "complete": true,
+            "stop_code": ""
           },
           "stop_code": "budget_reached"
         }
       ],
-      "finalized_at": "2027-01-02T05:57:36.099201+00:00",
+      "finalized_at": "2027-01-02T11:53:11.967709+00:00",
       "collect_outcome": "success",
       "geolocate_outcome": "success",
       "temporary_failures": {
-        "gemini-3.5-flash-lite:503": 6
+        "gemini-3.5-flash-lite:503": 3
       },
       "health": {
-        "state": "degraded",
-        "reasons": [
-          "few_events_published"
-        ],
-        "events_published_last_24h": 58,
-        "events_published_median_14d": 131.5,
-        "new_reviews": 1419,
+        "state": "healthy",
+        "reasons": [],
+        "events_published_last_24h": 77,
+        "events_published_median_14d": 142.5,
+        "new_reviews": 921,
         "recent_pending": 0,
         "review_share": 1.0,
         "thresholds": {
@@ -380,63 +378,63 @@
     "collector": "Google News RSS multilingual + expanded Arabic/Africa and maritime/CBRN sources + Gemini selection/translation",
     "relevance_filter": "Deterministic CT candidate filter + Gemini semantic final selection",
     "trend_summary": {
-      "overview": "As of 02 Jan, 06:56 Paris: Recent high-impact developments include a severe terrorist attack in Mogadishu, Somalia, where the death toll reached 53 victims. In Pakistan, heavy militant clashes and checkpoint assaults in regions such as Balochistan and Khyber resulted in the deaths of 18 soldiers and dozens of militants. Meanwhile, Colombian military operations and airstrikes targeting armed dissident groups and drug traffickers in regions like La Guajira and Meta led to significant casualties.",
+      "overview": "As of 02 Jan, 12:51 Paris: Recent high-impact developments include a military offensive in Colombia resulting in 31 fatalities, an eighteen-soldier casualty clash in southwestern Pakistan, and a joint security forces operation in Gopalganj, Bangladesh, that left six militants dead.",
       "developments": [
         {
-          "event_id": "a2f35e216126ed61",
+          "event_id": "3a3412c1a39dc794",
           "severity": "CRITICAL",
           "category": "Attacks",
-          "headline": "Death Toll in Mogadishu Terrorist Attack Rises to 53",
-          "detail": "The death toll resulting from a major terrorist attack in Mogadishu, Somalia, has risen to 53 victims.",
-          "location": "Somalia, Mogadishu"
+          "headline": "Casualties rise in Colombian military operation",
+          "detail": "The death toll from a military offensive in Colombia has risen to 31.",
+          "location": "Colombia"
         },
         {
           "event_id": "193bb0f12378fb62",
           "severity": "CRITICAL",
           "category": "Attacks",
           "headline": "Pakistan: 18 soldiers killed in clashes in the southwest of the country",
-          "detail": "Eighteen soldiers were killed during intense armed clashes with militants in southwestern Pakistan.",
+          "detail": "Eighteen soldiers were killed during clashes with militants in southwestern Pakistan.",
           "location": "Pakistan"
         },
         {
-          "event_id": "75bb85b668b499c2",
+          "event_id": "f883b7c58a88656d",
           "severity": "HIGH",
           "category": "Counter Terrorism Action",
-          "headline": "Government airstrike in La Guajira kills 29 members of Conquistadores de la Sierra",
-          "detail": "A military airstrike in La Guajira, Colombia, carried out against the Autodefensas Conquistadoras de la Sierra Nevada, resulted in 29 fatalities.",
-          "location": "Colombia, La Guajira"
+          "headline": "Joint forces operation in Gopalganj leaves 6 militants dead and 20 injured",
+          "detail": "A joint security forces operation in Gopalganj resulted in the death of six militants and twenty injuries.",
+          "location": "Gopālganj, Bangladesh"
         },
         {
           "event_id": "a79cb00ef0113dd4",
           "severity": "HIGH",
           "category": "Counter Terrorism Action",
           "headline": "Syria thwarts a 'terrorist plot' targeting New Year celebrations in Tartus",
-          "detail": "Syrian security forces successfully thwarted an active terrorist plot aimed at disrupting New Year's celebrations in Tartus.",
-          "location": "Syria, Ţarţūs"
+          "detail": "Syrian security forces thwarted a terrorist plot targeting New Year's celebrations in Tartus.",
+          "location": "Ţarţūs, Syria"
         },
         {
           "event_id": "d5a8ef4f23459d81",
           "severity": "HIGH",
           "category": "Arrests",
           "headline": "Tren de Aragua financial chief arrested in Cúcuta",
-          "detail": "Law enforcement authorities in Cúcuta, Colombia, captured alias Cárdenas, the alleged financial head of the Tren de Aragua criminal network who was wanted by the United States.",
-          "location": "Colombia, Cúcuta"
+          "detail": "Authorities captured alias Cárdenas, the alleged financial head of Tren de Aragua wanted by the US, in Cúcuta.",
+          "location": "Cúcuta, Colombia"
         },
         {
           "event_id": "6c50a05721bcab52",
-          "severity": "SIGNIFICANT",
+          "severity": "HIGH",
           "category": "Maritime Piracy",
           "headline": "Suspected pirates seize fishing dhow off Durdura",
-          "detail": "Suspected pirates boarded and seized a fishing dhow off the coast of Durdura in the Puntland region of Somalia.",
-          "location": "Somalia, Puntland"
+          "detail": "Suspected pirates have seized a fishing dhow off the coast of Durdura in Puntland.",
+          "location": "Puntland, Somalia"
         }
       ],
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "window_hours": 24,
-      "generated_at": "2027-01-02T05:56:17.504056+00:00",
+      "generated_at": "2027-01-02T11:51:50.388466+00:00",
       "candidate_events": 80,
-      "top_hash": "a220c8f2e0d2fc00b3ba02f65234c71fd5f0495946d1b28fcbee778f7c4ad281",
+      "top_hash": "7b0c46a2adbc5e784d525b9e57acc32e8884b3f080fcf7b5759f517b0a08c044",
       "top_event_count": 10,
       "reused": false
     },
@@ -714,10 +712,10 @@
       "Swahili": []
     },
     "incremental_collection_stats": {
-      "corroboration_hold_same_minute_burst": 105,
-      "corroboration_hold_listed_outlet": 27,
-      "already_reviewed_articles": 2560,
-      "duplicate_input_articles": 9522
+      "corroboration_hold_same_minute_burst": 112,
+      "corroboration_hold_listed_outlet": 26,
+      "already_reviewed_articles": 2716,
+      "duplicate_input_articles": 9959
     },
     "last_planned_query_count": 1220,
     "specialist_coverage": {
@@ -799,8 +797,8 @@
       "Europol",
       "UK Government / Counter-Terrorism"
     ],
-    "last_updated": "2027-01-02T05:56:23.858217+00:00",
-    "number_of_events": 13684,
+    "last_updated": "2027-01-02T11:51:56.365945+00:00",
+    "number_of_events": 13705,
     "geolocation": {
       "method": "Gemini AI-first semantic geolocation",
       "version": "gemini-ai-first-v5.3-source-faithful",
@@ -813,25 +811,25 @@
       "rescue_policy": "one_automatic_rescue_then_freeze_if_billing_verified",
       "rescue_unlocated_final": 16,
       "ai_for_every_event": true,
-      "cached_events": 13639,
-      "ai_processed_this_run": 45,
-      "ai_pending_at_start": 45,
-      "city": 5015,
-      "region": 4173,
-      "country_capital": 3742,
-      "unlocated": 754,
-      "mapped_total": 12930,
-      "high_confidence": 11745,
-      "medium_confidence": 1292,
-      "low_confidence": 647,
+      "cached_events": 13655,
+      "ai_processed_this_run": 50,
+      "ai_pending_at_start": 50,
+      "city": 5028,
+      "region": 4172,
+      "country_capital": 3749,
+      "unlocated": 756,
+      "mapped_total": 12949,
+      "high_confidence": 11761,
+      "medium_confidence": 1295,
+      "low_confidence": 649,
       "methods": {
-        "ai_region_coordinates": 4170,
-        "ai_country_capital": 3741,
-        "ai_city_geonames": 4895,
-        "unresolved_city_no_capital_fallback": 482,
-        "ai_unlocated": 242,
+        "ai_city_geonames": 4909,
+        "ai_country_capital": 3748,
+        "ai_region_coordinates": 4169,
+        "unresolved_city_no_capital_fallback": 485,
+        "ai_unlocated": 241,
         "source_name_geonames_correction": 26,
-        "ai_city_coordinates": 89,
+        "ai_city_coordinates": 88,
         "reviewed_unsupported_point_withdrawn": 13,
         "ai_unlocated_final": 16,
         "source_verified_region": 3,

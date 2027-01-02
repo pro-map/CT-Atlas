@@ -1,5 +1,5 @@
 {
-  "removed_at": "2027-01-02T05:55:49.889580+00:00",
+  "removed_at": "2027-01-02T11:51:34.820164+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -3214,6 +3214,1063 @@
       "region": "Anbar",
       "ai_relevance_score": 80,
       "ai_relevance_reason": "Counter-terrorism operation resulting in the seizure of terrorist weapons caches.",
+      "related_articles": []
+    },
+    {
+      "id": "3854ff2589c70e4c",
+      "incident_id": "inc-bca71fa9a303b9a4",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4UlVLN3RBM1B4YU94U0tKdE1CSGl0a3lzazUyX0E4cG9qU0ZQQlFfN2ktYjdRM0VpSHdWMGFvdHpFT1U2TjBqMDQzQm52Y3cxV2xlMTVsY0FVNGVteHNNUUQ1NDluZmkyZnNLU0JDMzFOMnBDVUE?oc=5",
+      "title": "Failed Borno Attack Leaves Five Terrorists Dead",
+      "summary": "Security forces successfully repelled a terrorist attack in Borno State, resulting in the deaths of five terrorists.",
+      "original_title": "Failed Borno Attack Leaves Five Terrorists Dead",
+      "original_language": "en",
+      "source": "Voice of Nigeria",
+      "published": "2026-09-04T11:31:44+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "Boko Haram",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Borno State",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Security forces successfully countering an attempted terrorist attack and neutralizing five terrorists.",
+      "related_articles": []
+    },
+    {
+      "id": "ed6b6d9e848aa618",
+      "incident_id": "inc-ddc90ac72ee66586",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHFQTWw2YlRqejhWX1IzVjFnN20ydnRlQ0o5V3BpRkFRWGN2WnlzZUkxemxtYkJFUUpIUlBzS1h1WGNILXdVaFhqNTViY1RUNWE0cFJIRVRfaE53elVTN3d3NTc1Z05TWE93ZDJjVlo5QlR2Zkx0V3FldTgxMW9KaDh2TzJJS05xanlsaDBPbnhpM0llRTdqWGpOUW9LU3RKX2h5M3dOMVYzYkk?oc=5",
+      "title": "Former Somali prisons chief wounded in Dolow air strike",
+      "summary": "A former Somali prisons chief was wounded in an airstrike in Dolow, with regional authorities blaming Turkey.",
+      "original_title": "Former Somali Prisons Chief Wounded in Dolow Air Strike, South West Blames Turkey",
+      "original_language": "en",
+      "source": "Shabelle Media Network",
+      "published": "2026-09-04T11:20:56+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports on a concrete airstrike and resulting casualties in Dolow.",
+      "related_articles": []
+    },
+    {
+      "id": "efe5916ec21c9ace",
+      "incident_id": "inc-99883d21d04f3d64",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQblNOUHpWakphQUlkUWNVOGNmbkUtcWF2T096SXVDRVlRLUR2bnY0dFQzMkR2N3A1OUhuNUpkcGM0SVAyanNnZ2FQTi1zemEzTVNBMThUUTRJVEtXeE4xQ09KVjBDcEZNWTJ6VGFIcXZ1b2VSR0pMd3ctM1M2Q1VGQUtyZmxpbnlnZ2l2bzUwdWFtMTQ0ZnBHa3k2NUdNSENIdFhiX0w0bnJ1TG_SAbABQVVfeXFMTjd4TG8ydUZoMDRUWWVhd2dDeGx0UlpYUVpiNlI1X1ptQ1JvNTdWcHcxaW0tTmViYzVEY1pLS052QzlfbG5FT1RtdHZuMmxBd1o3dTF0V01kTGZ6bHBYRW81eVA2aXhycDdQS2ZOOFg3RGlvNjA1bV8xTjBXdFNlRllOWW1vaUtISEtIaE82bW0teU8xTXpuT0doVUtUcEJSUjFzdTBmWGI3UVh2eXpGdDU?oc=5",
+      "title": "Young couple accused of preparing terrorist attack arrested in Kemerovo",
+      "summary": "Law enforcement in Kemerovo arrested a young couple on charges of preparing a terrorist attack.",
+      "original_title": "В Кемерове молодую пару обвинили в подготовке теракта и арестовали",
+      "original_language": "ru",
+      "source": "gazeta@a42",
+      "published": "2026-09-04T10:37:51+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Russia",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports on the concrete arrest of suspects plotting a terrorist attack.",
+      "related_articles": [
+        {
+          "title": "Criminal couple remanded in custody for preparing terrorist act",
+          "original_title": "Криминальную пару взяли под стражу за подготовку теракта",
+          "original_language": "ru",
+          "summary": "A couple has been taken into custody on criminal charges of preparing a terrorist act in Russia.",
+          "published": "2026-09-07T06:51:21+00:00",
+          "source": "НК-ТВ",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1tYWU1U0tELTA5QnY3dFBuWC1tM21oTlo1QTd6WEZNY1ZQLUFJc2FuWTVETktMeWFUWl9WSGlLdFRGbFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d93c2a8886bb53d1",
+      "incident_id": "inc-1ba65afa5da8fbe6",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQzNybS1TMzFfVjAxRF91d0dibWNmMWhjaW45R3dScWM3dUVlNTI2MU92cFZBNm1yM2hhVDRQUU1kOW1Ia0VDOFZqZ0x1M3VhWFFxQktMeDNhOXJHNUdIQ1h6RHktRHhla1AxOTF4b2wyaV95X01yX2psRnpYNWIzcGs5ekdYbVZvT1FSTTkxaV8xWl93N0RzWlVoQmtqZHl4MHdrLWpuRWFDci1ZRUE?oc=5",
+      "title": "Americans Evacuated After Insurgent Attack on African Hunting Lodge",
+      "summary": "American nationals were evacuated following an armed insurgent attack on a hunting camp in Mozambique.",
+      "original_title": "Americans evacuated after suspected insurgents attack African hunting lodge",
+      "original_language": "en",
+      "source": "The Independent",
+      "published": "2026-09-04T10:05:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Mozambique",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete armed insurgent attack on a camp resulting in evacuations.",
+      "related_articles": [
+        {
+          "title": "Mozambican Rebels Take South African Mechanic Hostage",
+          "original_title": "Mozambican rebels take South African mechanic hostage",
+          "original_language": "en",
+          "summary": "Insurgents/militants in Mozambique have abducted a South African mechanic and other civilians during an attack on a lodge.",
+          "published": "2026-09-07T05:45:09+00:00",
+          "source": "TimesLIVE",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObm5NTHVTVW5pQ3FodEIzZi1pUlVBcmg5NTFSc2E5OFhhakFCMHVpVVJMWDNLZFBmUEJQb3BCQl9jcEFKS1lVbVVGdjhtMWxISW5OQUhaTVI2WExlOGxabUFBanBXeno3NU15T1lqUXp6dmRzZm9HZzk5cThTV1RzWmdnZjZoRnBwaUZmS2VMeFZVaTZWa3BPWWEzZVNyVXZwYXlUZDhwSHloZTJxNHVnZUhtR2ZUZw?oc=5"
+        },
+        {
+          "title": "Militants take South African mechanic hostage in Mozambique — TimesLIVE",
+          "original_title": "Militants take South African mechanic hostage in Mozambique — TimesLIVE",
+          "original_language": "en",
+          "summary": "Militants take South African mechanic hostage in Mozambique — TimesLIVE UA.NEWS",
+          "published": "2026-09-07T05:57:00+00:00",
+          "source": "UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVlhmVnM3RDQ4SHRESElJblIyWUh5Y1A5S2VTQUpwbHczeF85VWtaWW5TVnhQSC1QOXlPbXIyVElPVGUzTkt3aUhjdWl6NHY5R29YRlBielZMdHF3eW9IR3pYSW5uX0E1ajQ0MVlmUmVXSnhudDUtRHJzR1NEWDFXMkhhb2VXSlJHWU12UEhXV2czTFpGV0JwOXBR?oc=5"
+        },
+        {
+          "title": "Five South Africans worked at a lodge overrun by Mozambique insurgents",
+          "original_title": "Five South Africans worked at a lodge overrun by Mozambique insurgents",
+          "original_language": "en",
+          "summary": "Five South Africans were working at a safari lodge in Mozambique that was overrun by Islamist insurgents.",
+          "published": "2026-09-07T11:24:45+00:00",
+          "source": "TimesLIVE",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUhkSGFZMDRjelRuMVJRSjlQTm5VdDI1X1A3MTNXWlJhV1RGRFMySDdtSE1xd3UwSW95WTNONnRhMk5HRzBHaWxTTnFBakpmaUM0dHdoVG0tY3FEQzI5QWUzWjZ5dTZvaXBudGtCejVjRnJtU3FaQ2t4NVAtR3F0aFVqZ01wdS01UzlHVGpCTF9FMFRnb2FZakoydHVISjI1YUdneFU0Y2VkelJzQjZuMTFvMi1yalR0MkNybGdBT2RvM3kxR24w?oc=5"
+        },
+        {
+          "title": "Hostage crisis unfolds with South African among civilians taken in Mozambique",
+          "original_title": "Hostage crisis unfolds: South African among civilians taken in Mozambique",
+          "original_language": "en",
+          "summary": "A hostage crisis has unfolded in Mozambique involving civilians taken captive, including a South African national.",
+          "published": "2026-09-07T11:51:22+00:00",
+          "source": "briefly.co.za",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmFSTkU4c09LOUI2VnJtSVdhb25mSlB2Q3BXSHNqQVNXX09MU0huVE5QUFhISjVWTmtyczh0VG1QS01OZy1mZ2RNWVk4MUJyTTdCZW9lTmVDMFZjZHQzY09oQm4wMzV3Nk9Nby1lY2p6a1VCSFBZWFgxbDNYenZUMmVVUHBFVEdQRk4zWVVrSEZfcVJHczNaa21hOUJ1R054dTE3bE9pRmx0VHM?oc=5"
+        },
+        {
+          "title": "South African taken hostage by terrorist group",
+          "original_title": "South African taken hostage by terrorist group right next door",
+          "original_language": "en",
+          "summary": "A South African national has been taken hostage by a terrorist group in a neighboring country.",
+          "published": "2026-09-08T15:02:55+00:00",
+          "source": "newsday.co.za",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc2V0bXRsSW9pdUlDQmdUb3hhZklNNUZQRGZyQkNacWhybXlzVmZEM0w0a3F6VWxxbkM0LWd6Q2pXcFRyUnRnQVVtdGx6cVRBaU12TXpqZkxLeEVJdDRiMjdsWmZKZGpudFI1MzdUaF9JMXVGc1FYazM3a0NFeFltQks1eUY0TmV6RjFzX2NWVWFaZTNGWkRobXMxZ2NqRHVIbGxrM0VGSG4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c635693863397dc7",
+      "incident_id": "inc-3891099b9c967b8a",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RZFFDbnlySWZWcTNPeHVOUzdLbG9FNGROTzhVeklRRlZqYUVYOU9oTTIwNzRVTV9NTGpZUmtNdDJnWDZGR1hncnR2dlN3TEE?oc=5",
+      "title": "Military demolishes terrorist infrastructure in eastern Khan Yunis",
+      "summary": "Reports indicate military engineering forces conducted controlled demolitions of terrorist infrastructure in eastern Khan Yunis.",
+      "original_title": "דיווח ערבי: הצבא ביצע פיצוץ תשתיות טרור במזרח חאן יונס",
+      "original_language": "he",
+      "source": "JDN",
+      "published": "2026-09-04T09:51:56+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Palestinian Territory",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports on engineering operations destroying terrorist infrastructure.",
+      "related_articles": [
+        {
+          "title": "Attempted operation to capture terrorist in Khan Yunis results in operative's elimination",
+          "original_title": "דיווח ערבי: ניסיון חטיפה של מחבל בלב חאן יונס השתבש והוא חוסל",
+          "original_language": "he",
+          "summary": "According to Arab reports, an attempted operation to capture a terrorist in the heart of Khan Yunis went awry and the operative was killed.",
+          "published": "2026-09-04T11:36:06+00:00",
+          "source": "JDN",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZRHdRTk43MWJFdzgxcHBWYWtXaHFKc2ZvdVVyVGxnd0ItZUYtanUyYW5xeTBMZS1rU3hodEpPVV9qeV9aQXhZQ3BZOA?oc=5"
+        },
+        {
+          "title": "Militant eliminated and several injured in drone strike in Khan Yunis",
+          "original_title": "חדשות 04 - דיווחים בעזה: חוסל מחבל ומספר פצועים בתקיפת כטב\"ם בח'אן יונס | צפו",
+          "original_language": "he",
+          "summary": "Reports from Gaza indicate a militant was killed and several others wounded in a drone strike in Khan Yunis.",
+          "published": "2026-09-04T15:13:16+00:00",
+          "source": "0404",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9WVVdMNlZocTgxcWp2UGpXSElLWU82ZUtxRjdGT0pLWVQ4aG9oVDJaeW5yOFZzck4wOXFhT1lhbzV1NjQ5QmNSZExn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4649f3bd5c876f12",
+      "incident_id": "inc-1a01b05466ed2357",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYkp6ZEwxSkxuUU5XVlZDVE1VWDM5SHEtUFJIS2ZFTmV2dUJjZXBzbGdsdG1senh2eUFSN1ZKYjV4LVlqeDYwYXN1LWF0V2FZeFphQ1pMcFFFd1gtNEV1ZWV2YmNDYS1XOGowNS1tTGctb29Mb2RPRlREUGdrV0psS09PQ3ZDanh3Rmp0bVl3TlJFclduS0lsdTF6Mml4RXBqTEFleEhVaWpOUQ?oc=5",
+      "title": "Security Forces Foil Terrorist Attack in Bhag, Kachhi District",
+      "summary": "Pakistani security forces successfully foiled a terrorist attack in the Bhag area of Kachhi district.",
+      "original_title": "Security forces foil cowardly terrorist attack in Bhag, Kachhi district",
+      "original_language": "en",
+      "source": "RADIO PAKISTAN",
+      "published": "2026-09-04T09:42:35+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete counter-terrorism security operation thwarting a terrorist attack.",
+      "related_articles": [
+        {
+          "title": "Security forces foil terrorist attack in Bhag, Kachhi district",
+          "original_title": "Security forces foil cowardly terrorist attack in Bhag, Kachhi district",
+          "original_language": "en",
+          "summary": "Pakistani security forces successfully thwarted a terrorist attack in the Bhag area of Kachhi district.",
+          "published": "2026-09-04T09:42:35+00:00",
+          "source": "RADIO PAKISTAN",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZnRCVktGTlN1cl8wSTd0Y0IyVkVqQTNtTEZhQ1pFc3cwOG9aVGN3c3J5Qzd4RkpjTG1RMGFpbXpLY1RNRy10ZlhXcy05V1pSNExPT0lrODI4dmZtdGQ0b05VWllIN3VPNUdTZEg5RFhydnBvMGVRSmJKVm04aUMyMTBpSlJOb3MyVDF1NXpYMzc1cWNZZGpEYS03T0tybnVJZVdYZA?oc=5"
+        },
+        {
+          "title": "Pakistan forces thwart Bhag attack",
+          "original_title": "Pakistan forces thwart Bhag attack",
+          "original_language": "en",
+          "summary": "Pakistani security forces successfully thwarted an attack in Bhag, neutralizing threats.",
+          "published": "2026-09-04T15:15:00+00:00",
+          "source": "news.az",
+          "url": "https://news.az/news/pakistan-forces-thwart-bhag-attack"
+        }
+      ]
+    },
+    {
+      "id": "70ec073372d04f51",
+      "incident_id": "inc-3602d4cc548b521b",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkczlpZFNqNDdtT0I2YVFwNnl4OGIwLTlITmpsRHZOWnM0dUs1dXhoc1U3ZFlYc0dsUGd1QVF2aHBOcV9KMnVaaXc3MGNiVHJuc3dFRHd3RnpERlRHa29Rc0hieXRhSDFZbXo0S1lWWQ?oc=5",
+      "title": "Duvdevan Fighters Arrest Terrorist Cell Planning Attack",
+      "summary": "Israeli Duvdevan commando fighters arrested a terrorist cell that was planning to carry out an attack.",
+      "original_title": "לוחמי דובדבן עצרו חוליית מחבלים שתכננה לבצע פיגוע",
+      "original_language": "he",
+      "source": "i24NEWS",
+      "published": "2026-09-04T09:34:49+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Israel",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Additional follow-up reporting on the same Duvdevan commando arrest operation.",
+      "related_articles": [
+        {
+          "title": "IDF Duvdevan Unit Arrests Terrorist Cell Planning Attack",
+          "original_title": "האסון נמנע: דובדבן עצרה חוליית מחבלים שתכננה פיגוע",
+          "original_language": "he",
+          "summary": "The Israeli military's Duvdevan unit successfully thwarted an impending attack by arresting a terrorist cell.",
+          "published": "2026-09-04T10:27:03+00:00",
+          "source": "אמס",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5faHlka0VLaEVNb2s1ZnZaeC1Ld29DbkVSMnZNalZpRzlQa24wQVhHX29QX3RQMnlzLXpBd29Ub3BpdmVPeHp6R1FYeXRlQQ?oc=5"
+        },
+        {
+          "title": "Duvdevan Fighters Arrest Terrorist Cell Planning Attack in Under Ten Minutes",
+          "original_title": "בתוך פחות מעשר דקות: לוחמי דובדבן עצרו חוליית מחבלים שתכננה פיגוע",
+          "original_language": "he",
+          "summary": "Israeli Duvdevan commando unit apprehended a terrorist cell planning an attack during a rapid operation lasting less than ten minutes.",
+          "published": "2026-09-04T12:11:28+00:00",
+          "source": "JDN",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lZEN5cDNTTnR1Z21kemZPc1hjV0hsajF3NUxUT3VZU0lucGl2a2hyRGF6NzFHRWdKbDdkaWdHaHdmdHRSSV9DUEpSZw?oc=5"
+        },
+        {
+          "title": "Duvdevan fighters and Shin Bet arrest 5 terrorists planning an attack",
+          "original_title": "לוחמי 'דובדבן' פעלו בהכוונת שב\"כ: תוך פחות מ-10 דקות עצרו 5 מחבלים שתכננו פיגוע",
+          "original_language": "he",
+          "summary": "Directed by Shin Bet intelligence, Duvdevan fighters arrested 5 terrorists within 10 minutes who were planning an attack.",
+          "published": "2026-09-04T10:33:51+00:00",
+          "source": "חרדים10",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZWlNTXzNRVGxhdm5HTXZ6blA5MnZITVk5X3NXU0JoeWliUWZTUFVQLWlwRjhCbjNjdklscDk1LU5ZMjZrZDVV?oc=5"
+        },
+        {
+          "title": "IDF Arrests Five Terrorists Preparing an Attack in Qabatiya",
+          "original_title": "Judée-Samarie : Tsahal Arrête Cinq Terroristes Qui Préparaient Un Attentat",
+          "original_language": "fr",
+          "summary": "The Israeli Defense Forces arrested five terrorists in the Qabatiya region who were preparing an attack.",
+          "published": "2026-09-04T09:36:00+00:00",
+          "source": "i24NEWS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWdpZDRKUHJtUy1TNjU0ZHVTeTg5c1NKVVl2Y1J4U09FTDlWd21yeGNoYmxDMzczSmZPQzZ3cGF2TGltOXA0RksxbkZ3ZjItSFVyWHozZ2tlanZsMnp6dWYtTktxeFJFWmVaMkwtOGNZX2RETmlXa3FPbzJLRzd2SmJjekk1bU4xbU1xeXNldkN1QzZxYTh4dFpOdnBBdTcwVEJ1T3BjS0hGdjhzWWFKMG55QUV2dw?oc=5"
+        },
+        {
+          "title": "IDF foils imminent terror attack, arrests five-man cell",
+          "original_title": "IDF foils imminent terror attack, arrests five-man cell",
+          "original_language": "en",
+          "summary": "Israeli security forces foiled an imminent terrorist attack by arresting a five-man terror cell in the West Bank.",
+          "published": "2026-09-04T09:38:00+00:00",
+          "source": "Israel National News",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBudGd4anJjMHo5OExkUXNTZ1N4dFF1RXRGUmtwMGhhTk5CYjNmQ0k0VG5BdmE1Z3hEb055dUU2UG9TRDd0bS1rUTlZWWp1ekZGUVFzWUduNGF6QQ?oc=5"
+        },
+        {
+          "title": "Special operation in Qabatiya: IDF force arrests five terrorists planning an attack",
+          "original_title": "במבצע מיוחד בקבאטיה: כוח צה\"ל עצר חמישה מחבלים שתכננו לבצע פיגוע",
+          "original_language": "he",
+          "summary": "During a special operation in Qabatiya, Israeli forces arrested five terrorists who were planning an attack.",
+          "published": "2026-09-04T09:54:05+00:00",
+          "source": "היום",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OOXFYRFAwNHJINDJyaWxiTTlOSHh6ZENjdFNyajA2RURIdll4Wms5Uzg2cXIxQVFFNkNZbjE5Yzc3dEZHaXJHVktMTXFrY3pBVC1XWklBM1F1WG1KNkhnQS1UNXU0SnNwNlFj0gFzQVVfeXFMT0xIcHFzWnA4WVFaOWRDSjJpbHJWbng5VEQyM0cxMEZNMmJoQVlNek9ZeEF3bFI0cTZRZ0Z6QmEydVVFblM0TWl1Ny1KMFFjR3BVamdOUHRvR1M4NVB4WmQ1dWpZMVM4bUVnX1NaeXBJbW5sWQ?oc=5"
+        },
+        {
+          "title": "IDF captures five Palestinians from the West Bank planning a terrorist attack",
+          "original_title": "Tsahal a capturé cinq Palestiniens de Cisjordanie qui préparaient un attentat terroriste",
+          "original_language": "fr",
+          "summary": "The Israeli military apprehended five Palestinians in the West Bank who were in the process of planning a terrorist attack.",
+          "published": "2026-09-04T10:04:05+00:00",
+          "source": "The Times of Israël",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcjhseFY0UXF0aEVvNThzaFBBNW43U3hXNTQ4QzlQbkZUVEhTS0k0bVkxTnZ0UTliZ3hDOUQ2Zk1sYUJqaXdSdGFtQUJSMGNuM052QWZWWkNNbGE4NHJVMHRGWWtXQTl2aFppUGF6eTUtTENfTDhMTy13V0lRYk1QTk9Qc2VJdzhURkhMSEp1Sk9oN215bWt5TFBFMENjWWl1LUVfY2dPVGJZX0VHWVI0dzlQZ2JBc0kzUjZ0MmdSN2VxZktxeUdrbEl5cnQ0Zw?oc=5"
+        },
+        {
+          "title": "IDF: Five terrorists planning an attack arrested in Qabatiya",
+          "original_title": "צה\"ל: חמישה מחבלים שתכננו פיגוע נעצרו בקבאטיה",
+          "original_language": "he",
+          "summary": "The Israel Defense Forces announced the arrest of five individuals who were planning an attack in Qabatiya.",
+          "published": "2026-09-04T10:11:13+00:00",
+          "source": "היום",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hVjVNRUd6RFRRLUNGT2JZb1k5NDkwLXozQ0NWRmRNRldibGtvdmRrZFoyX0k4bVRSU1NUdDFRVWtRNmxNTE5MeUdPaVhTUExxU1BERmFzQVFZY3B0WTF5S3NoUVZ0STRJdGJna291b9IBb0FVX3lxTE9hVjVNRUd6RFRRLUNGT2JZb1k5NDkwLXozQ0NWRmRNRldibGtvdmRrZFoyX0k4bVRSU1NUdDFRVWtRNmxNTE5MeUdPaVhTUExxU1BERmFzQVFZY3B0WTF5S3NoUVZ0STRJdGJna291bw?oc=5"
+        },
+        {
+          "title": "IDF: Five terrorists arrested in Samaria planning an attack",
+          "original_title": "צה\"ל: נעצרו חמישה מחבלים בשומרון שתכננו לבצע פיגוע",
+          "original_language": "he",
+          "summary": "The Israel Defense Forces announced the arrest of five terrorists in Samaria who planned to carry out an attack.",
+          "published": "2026-09-04T09:36:00+00:00",
+          "source": "וואלה חדשות",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzemxpV29sb3JaM05VNmptVmZFdG5UdFJwQ1VHUVdId3BEaFdQUHBnTnhvNElHUnlsdlFHQUtZS2gtbXBsN2ZmQjZNVkpDdw?oc=5"
+        },
+        {
+          "title": "Near Jenin: IDF arrests five terrorists preparing an attack",
+          "original_title": "Près de Jénine : Tsahal vient d’arrêter cinq terroristes qui préparaient un attentat",
+          "original_language": "fr",
+          "summary": "The Israeli Defense Forces arrested five individuals near Jenin who were in the process of preparing an attack.",
+          "published": "2026-09-04T15:43:01+00:00",
+          "source": "IsraJ",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUlVtZENYTEF4RExUQlNhLVpDcFRMSTRRV1Nvbi10VDRnZGdmSE43QW1xSDRpc2EwVnhUUVNVYkxyTmJuWDQ1a0VmaUg5TjVLSXNHWEVmZ081VkpuVnV4ZGdfNWlsRGxSU3BGaDk3ZnZCT1dQMHhlWV9DMWNWOEQxMEdXdUt4Z3NBUEhmVkFwcnltQ1FnN1F4Q2NMOWd1QzBpQjdsYmZQby15VnJlRlhsZ0RZaHRQVmo1bFpQaS1R?oc=5"
+        },
+        {
+          "title": "The terrorist attack in Samaria: IDF launches manhunt for the terrorist",
+          "original_title": "הפיגוע בשומרון: צה\"ל פתח במרדף אחר המחבל",
+          "original_language": "he",
+          "summary": "The Israel Defense Forces have launched a manhunt following a terrorist attack in the Samaria region.",
+          "published": "2026-09-07T08:01:39+00:00",
+          "source": "YNET",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DbDBrQ0VLMnZYSGVUN1pXUXowTW9HTFVFWHpJcDU4UXZUV1g1WVdMWTBHSlozZWk5R3JaaGN1SDkyc2IxQ2JZd2huSXR3ZWJST3g4eGRneHJwdjA3?oc=5"
+        },
+        {
+          "title": "IDF: Forces neutralize terrorist in Aqraba village who attempted attack",
+          "original_title": "צה\"ל: הכוחות חיסלו מחבל בכפר עקרבה שניסה לבצע פיגוע",
+          "original_language": "he",
+          "summary": "Israeli forces killed a terrorist in the village of Aqraba who attempted to carry out an attack.",
+          "published": "2026-09-08T08:01:00+00:00",
+          "source": "וואלה חדשות",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4a3ZGczItcFdqSEJoM0p0cVZBaWJGV2RTSlFhRVMxaGkyZ1JGc1FrelNuMHBkSVZ2LWpScTJXUnk2MWViRkd6cjMzYnV4QQ?oc=5"
+        },
+        {
+          "title": "IDF forces eliminate terrorist attempting attack in Aqrabah village",
+          "original_title": "כוחות צה\"ל חיסלו בכפר עקרבה מחבל שניסה לבצע פיגוע נגד כוחו..",
+          "original_language": "he",
+          "summary": "Israeli forces killed a Palestinian militant/terrorist in the village of Aqrabah who attempted to carry out an attack against troops.",
+          "published": "2026-09-08T08:52:41+00:00",
+          "source": "kikar.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJR3d4RmZWU0NUQzYzS1l6OUFpMjVMbmNrNXNKbTRCbkRNdEFLczIwT0p4OXY2OFVtVkJqTUFnUE03QndNZ0k1UFdla054aUE5aHc?oc=5"
+        },
+        {
+          "title": "IDF: Security forces arrested an operative in the central West Bank planning an imminent shooting attack",
+          "original_title": "צה\"ל: כוחות הביטחון עצרו במרכז הגדה גורם שתכנן לבצע פיגוע ירי בטווח הזמן המיידי",
+          "original_language": "he",
+          "summary": "Israeli security forces arrested a suspect in the central West Bank who was planning an immediate shooting attack.",
+          "published": "2026-09-11T00:22:51+00:00",
+          "source": "zman.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IeTZ2NHZxbDlFeVNoRm1scF95X0NrdmNQcGt3MERWMGE2OEtJVGxsLU96djJGZmJnRUhtVjh5dnVPb3lIRTBNMVhkYw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cff9a4c2840b2a42",
+      "incident_id": "inc-9b9123b81c9d195c",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOdzQzdjFMcUFYR3MtYzFiWGNSS0NacTctNUswX1RvcDFuOE1EUXgwenRUQ3ZGZVBpbGZiVF8xakZUd3U4SGZhR3U2aHFMT2RINk5GQ2MySnNHVGZuME1PaktyVUFBcnZfOFJXY3EyVzFmVEdNYkJQdWEtdXV5QzdpVktfUUM1YWlvWDg5N2RZVTRpVVBDRzh0eEJHMlloLVA0ZTJ2SWJzbFRKRmZrOHZsZHpkUXVVRU5yOW4tcDJYbmhfeEdfX3hBX2VQR0xNRndRdVBYLUdrRFAwVUtJVzk4MVZEZzRWZ2VXaTNUUkFSTmFSN0szZUN2QUNtZzlQUzZZN01OSnI2OXBpRk42YlA2dkVFaERzbFJoWl85MGlPSnRmajZuRkFVR29LSlJiQlNSNGo4clpSVmVmTzFpN2NwTHYwOGJiQQ?oc=5",
+      "title": "Security Operation in Rural Damascus Results in Arrest of Former Loyalist Faction Leader",
+      "summary": "A security operation in the Rural Damascus countryside led to the arrest of a former commander belonging to factions loyal to the ousted regime.",
+      "original_title": "عملية أمــنــيــة في ريف دمشق تنتهي بإلقاء القــبــض على قيادي سابق في فصائل موالية للنظام المخلوع",
+      "original_language": "ar",
+      "source": "syriahr.com",
+      "published": "2026-09-04T09:27:21+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Syria",
+      "region": "Rural Damascus",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Concrete security operation resulting in the arrest of a militia/regime loyalist faction leader in Syria.",
+      "related_articles": []
+    },
+    {
+      "id": "1f06d1b32f393647",
+      "incident_id": "inc-92e9f6e5b41edc24",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS0JocTFvb3pMVHN0YV9VY2Q3QURrT3NqODY3cXNsY3hZdjhBV2FxdV9LRXQ1ckJlU25tSE05dVVqVnQtUWREaDNWSE9MaWFOdUlMV19RNVBDczNNQ2ZpT25FR3hNTnp0VTVVMkF1cW1GRDNOVjVFMFRPZHZ2aUJVN3FQZXdfTmI5dGE0ZnBlMzhnM1FTV2xRWF93?oc=5",
+      "title": "APC Governorship Candidate Escapes Terrorist Attack in Borno State",
+      "summary": "An All Progressives Congress (APC) governorship candidate survived a terrorist attack in Borno State, Nigeria.",
+      "original_title": "APC Governorship Candidate Escapes Terrorist Attack in Borno State",
+      "original_language": "en",
+      "source": "Head Topics",
+      "published": "2026-09-04T09:00:19+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "Borno State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Additional reporting on the terrorist ambush against the APC governorship candidate convoy in Borno State.",
+      "related_articles": [
+        {
+          "title": "Security operatives repel terrorist attack on Borno APC governorship candidate's convoy",
+          "original_title": "Security Operatives repel terrorists’ attack on Borno APC guber candidate Gubio’s convoy",
+          "original_language": "en",
+          "summary": "Security operatives successfully repelled a terrorist attack involving IEDs and RPGs targeting the convoy of the Borno APC governorship candidate Gubio.",
+          "published": "2026-09-04T09:00:19+00:00",
+          "source": "Business News Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVHg1ZDFBek1nMFVkWUNLRmN2T0lQUFg4dzJ1b0RHWTJWejd6aFZtd2FFZWhtdGFSa3B5VGplc281bHVieExZOEpVZW9XbzZDbGVESFpxbTdBS1dURG43aWxqaGMzRUxvUkNWaWRDZTVoUUZ1LXZwbjc2blRvMkQyUXlBcEVXQTZRQ3RYejhDaFNxTTRXTm1FNV82TFlQMXRnZWFWMHJ5NHVXVjIyN21XSmZDbWtpLWdVbjl6TXViNkE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "60a82b5cd8296adb",
+      "incident_id": "inc-490e45ca24275936",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazBZbE1MMXlVNlJhaUNpZWpjV1Frcmx2Nkk1UzRKckx4b1kwQjdGck93b1JPbzdyanBLdnFtZV9IN1hzTkRMTy1DM1hWdEJWQzdPWEdFaExEQy1lcFFnY0xyckJsbTZ3TnRYTDVVOFZJdGZ1eFplY3UxVEZObndmN3l2MGVNdUYxSG5sRHdfUFZPRWhRdUxXcEtoaF9QZWZ6RW1GTFV6WVU?oc=5",
+      "title": "UN report exposes transnational illicit networks fueling Sudan war through Puntland",
+      "summary": "A United Nations report details transnational illicit networks operating through Puntland, involving maritime and criminal syndicates, to fuel the ongoing conflict in Sudan.",
+      "original_title": "UN Report Exposes Transnational Networks Fuelling Sudan’s War Through Puntland",
+      "original_language": "en",
+      "source": "FTL Somalia",
+      "published": "2026-09-04T08:56:25+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy",
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "FINANCING",
+      "country": "Somalia",
+      "region": "Puntland",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports on concrete findings from a UN investigation regarding illicit transnational financing and maritime smuggling networks.",
+      "related_articles": []
+    },
+    {
+      "id": "35cb870e597db5e4",
+      "incident_id": "inc-e209565974f3327a",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOclNXaG9LUmlIbk9fUXhDU0JpNi1KTzFWdm5HdkxVb3ZVZXZsOFpqMEpLTHhuNWVtUVVTa2dCWXJhdVpUQ2FOcXhNbmVlZkJmU1JGNVE2d21nQXhySHMwSHlPOGd1RTlVWmx4dEVBOVMwcUw0dGFac1h3ZFk4aEpxeXR5WVQ1MHlMMGtNeWN5amRZOEdXdmU3a0hPelFSRFZqMnZXcHlJZXQ0aGw1Ul96TGp0MkJnWDEwTjhZUVNhUUFnMFVJdVRoT2ZDeFRvMkFzMlN4aUE3T0Q?oc=5",
+      "title": "Hamburg Interior Senator warns of Russian threat following Leipzig thwarted attack",
+      "summary": "Following a thwarted terrorist attack in Leipzig, Hamburg's Interior Senator Grote has warned of ongoing security threats posed by Russia.",
+      "original_title": "Nach vereiteltem Anschlag in Leipzig: Hamburgs Innensenator Grote warnt vor Bedrohung durch Russland",
+      "original_language": "de",
+      "source": "abendblatt.de",
+      "published": "2026-09-04T08:50:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "Germany",
+      "ai_relevance_score": 60,
+      "ai_relevance_reason": "Provides official commentary and security threat assessments following a thwarted terrorist attack.",
+      "related_articles": []
+    },
+    {
+      "id": "db483efa9a8110fe",
+      "incident_id": "inc-197e9ac864691ef4",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOandFNGVKUUhqSzk0RnU2bGJNM0IxdzJTb0gySExQZ2JnQkFDRkZseUVXVHNidmpJZFpHV2JWMGlxQzNjMlpwWXo1VDA5YWhCT3V0bUQ1UWpVUmlpd2ZjNmZqck1OdWFMWmtYYmlTVXdwWXlfMmVVVHBITjBxeFp2ZzVZR1hCT0RRMXdlUGZ1QUptY1NiQk5yZlNWQzYtY2I4MVB3TDBn?oc=5",
+      "title": "Nigerian troops ambush and neutralize ISWAP terrorist in Yobe",
+      "summary": "Nigerian troops successfully ambushed and neutralized an ISWAP terrorist in Yobe State.",
+      "original_title": "ISWAP suffers major blow as troops ambush, neutralise terrorist in Yobe",
+      "original_language": "en",
+      "source": "Daily Post Nigeria",
+      "published": "2026-09-04T08:45:06+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Yobe State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete counter-terrorism military ambush resulting in the neutralization of an ISWAP operative.",
+      "related_articles": []
+    },
+    {
+      "id": "1540a35f0b592616",
+      "incident_id": "inc-505cbc4ea85d7d16",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT0VyM082NVlON1FLdGZDN3ptRkI5MGQ2enhDRndVNDdYM0pNVmZfclFaeC1rNzhhd05lOTBmOWNWaUNwZW4xT3lrSGNIRU9oc0ZjazAxeHBUMHBRS2FIZjIwQ1Z1ZnUxWUYzdHdvbFZYMGxfa1lsNGczTmJFNE90d3ZUMVF0SVI2UlRoU2s5N29KMXVJSzJuSER1RG93SVNJaUx1dXFHUmtBd2dSWXlyZEpPODVYdUU?oc=5",
+      "title": "Detention order issued for Oya Lale Arslan over terrorist organization propaganda",
+      "summary": "A detention order and subsequent arrest have been issued against YouTube broadcaster Oya Lale Arslan on charges of making terrorist propaganda.",
+      "original_title": "Oya Lale Arslan hakkında terör örgütü propagandası suçlamasıyla gözaltı kararı!",
+      "original_language": "tr",
+      "source": "Yirmidort.tv",
+      "published": "2026-09-04T08:44:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Turkey",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports the concrete detention of a media personality on charges of terrorist propaganda and digital material seizure.",
+      "related_articles": [
+        {
+          "title": "Oya Lale Arslan gözaltına alındı! Terör örgütü propagandası...",
+          "original_title": "Oya Lale Arslan gözaltına alındı! Terör örgütü propagandası...",
+          "original_language": "tr",
+          "summary": "Oya Lale Arslan gözaltına alındı! Terör örgütü propagandası... Yeni Akit Gazetesi",
+          "published": "2026-09-04T08:46:57+00:00",
+          "source": "Yeni Akit Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcldEcklSQWJLTmNsZjJnQTM4ckpRR1I3XzBJSU51Z3lHUjVkRk5vVkZOblZUTjRCMGhDWnhzaExEaU9MdzVBNEdxTUxraHUwXy04Vjk2NTRqVmkxVWhHYVU5bFNGSVYxQldYRm9uOFNpRmkyU2Z2cUFXZ3lkbXpWSWlVUHVYMmhvN2UzdVRIMlRTS2oteDZmOEREMUVDWDJkdDJqY09zSkHSAaQBQVVfeXFMUDB3QXhEM0diVzctWDNWTXlJakxNLUtsdlhjOHhLRlZVQ3lnNkctd0RXdTh1RkxDalA3Q0pvYXRSbm1jQzEyZ3BnUE1SbXJhaEVHSHA3QmxnWHpldVpKdXBDVmtJZXZ3U0RwcFJvckxHMjgtTkVWNEU3em9KbVRqOUg5V0NQVTd4My1PQk5nRjViYjFqdWlRZ1ZpN21qVVNSZklUZG8?oc=5"
+        },
+        {
+          "title": "Detention order issued for Oya Lale Arslan over terrorist organization propaganda",
+          "original_title": "Oya Lale Arslan hakkında terör örgütü propagandası suçlamasıyla gözaltı kararı!",
+          "original_language": "tr",
+          "summary": "A detention order and subsequent arrest have been issued against YouTube broadcaster Oya Lale Arslan on charges of making terrorist propaganda.",
+          "published": "2026-09-04T08:44:00+00:00",
+          "source": "Yirmidort.tv",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT0VyM082NVlON1FLdGZDN3ptRkI5MGQ2enhDRndVNDdYM0pNVmZfclFaeC1rNzhhd05lOTBmOWNWaUNwZW4xT3lrSGNIRU9oc0ZjazAxeHBUMHBRS2FIZjIwQ1Z1ZnUxWUYzdHdvbFZYMGxfa1lsNGczTmJFNE90d3ZUMVF0SVI2UlRoU2s5N29KMXVJSzJuSER1RG93SVNJaUx1dXFHUmtBd2dSWXlyZEpPODVYdUU?oc=5"
+        },
+        {
+          "title": "Journalist Oya Lale Arslan detained in terror and disinformation investigation",
+          "original_title": "Gazeteci Oya Lale Arslan Hakkında Terör ve Dezenformasyon Soruşturması: Gözaltına Alındı",
+          "original_language": "tr",
+          "summary": "Journalist Oya Lale Arslan has been detained as part of an investigation concerning terrorism propaganda and disinformation.",
+          "published": "2026-09-04T08:44:00+00:00",
+          "source": "Gerçek Gündem",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdWp4NXhjNnRCQjRjbHJlSmRjeFpKbGc3MmZ1VEZwRTBXeGdMMlk4N3B3WFV0VUFjMmI5MGFBQkg2bWxzR1g4blRQYngxZkEySl9qTnliUVdBazAxdzc1ekRMZHBUNTkxbWZBWFVlY3huQjMtOUhHeGo0ek9rVGU4NU52ZGtBbjFqV0xnM0xJSl9ZRGZvbkxZbWg3azZnbUw0el9MOHVraUc2TlBua3VwczFUeGJ6OWNxUWRyYWwxdDlQRHVnZzZrYm1n0gHPAUFVX3lxTE5jcGpJWnBTaldSOVI5RUI3Y2ZDUG5GeDI1S3RnQnFiQUZ3NExuS3dzMkFwNFk4NEllNzlicEJERlBIYVNhZDlpNDRGZ25OS2NLMkl2ZFlrdk95dDV6MzRtVVA5MmJCTzkyVVYwUjNQZThCZzV0bkpzWE41TTUwS1RzYnhlLWExWDBFakdrdHUwTE9lb25hZGRBdXVfNzE5cWRXMjBqMTJha3Zrdm9MS0h0UWpETDlTeWJQSlZoeFZkM3lpNEZmSnZFODZWR0c0MA?oc=5"
+        },
+        {
+          "title": "Oya Lale Arslan detained during ongoing investigation, digital materials seized",
+          "original_title": "Oya Lale Arslan yürütülen soruşturma kapsamında gözaltına alındı, dijital materyallere el konuldu",
+          "original_language": "tr",
+          "summary": "Oya Lale Arslan was detained as part of an active judicial investigation, with authorities seizing digital equipment.",
+          "published": "2026-09-04T08:48:57+00:00",
+          "source": "Takvim",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY2FzVURGTXVULVBCRHktX19lTjdnMG85emxQeEVLMEJCSHRoaERyV0gzdHdVbGJOQWczUnRrdkhsT2dUQ2Z2TGgyaFJzNHV0NWFWaFg0TEdQNDRaQ2FwZkw4eXVWR0oxZHpGeTVrZVl6MERTZFBtNkM0c2dBYjdiWDJGSTNOQ2dtd1pDV0wyd0ZDUkpzcUJEOU9Gczhjdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c279c064d29b1485",
+      "incident_id": "inc-932aa0c8b19db105",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFppRmdzODRaZTg1d3U3UHZKWUpBN0diN1hZcVVNbHRDTC1uLVFiYWpNVjZXcGtOVWNITUFBYXNuRnliclhGcDF2UkNxNTVWZ1RFdW1zdng2UHgwTkNwbFNXRno1VTdPTzZYTUtxVGVWOFJ2dnk3c2JSRnVTMGJnWkhXUmZCZjl6WGxGcQ?oc=5",
+      "title": "Detention of Former Official in Charge of Chemical Warehouses in Latakia",
+      "summary": "Security authorities detained a former official responsible for chemical weapons storage facilities in Latakia, Syria.",
+      "original_title": "توقيف مسؤول سابق عن مستودعات غاز السارين في اللاذقية | تأكد",
+      "original_language": "ar",
+      "source": "verify-sy.com",
+      "published": "2026-09-04T08:12:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Syria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Concrete security detention of a former official tied to chemical weapons infrastructure.",
+      "related_articles": [
+        {
+          "title": "Report reveals location of alleged nuclear fuel facility in Syria",
+          "original_title": "أخطر من موقع \"الكبر\".. تقرير يكشف مكان منشأة الوقود النووي في سوريا | صور | تلفزيون سوريا",
+          "original_language": "ar",
+          "summary": "A investigative report revealed the location of a suspected nuclear fuel facility in Syria.",
+          "published": "2026-09-05T02:05:48+00:00",
+          "source": "syria.tv",
+          "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPUWJUUFpnTVA5Q1JxZnRWVmR5X01xYjJweGtBakFTRmVlOVhEZ05tbzJRLU9xcXowVVlKUkF4aUx4UFQzc2p6TDc4aVlISmdRNFpoYXBva3NtZmxhUlhoQ25TREpMRUdVZDJOSWh6WGRCbDYyOGwtUWFNNDl5LXZBbmxLMnF0cFU3bzVDa285cmRzSHJNQ2dhc0dGNXBjalA3MTl3eHBUb2FuWmVlZS1QendBQ1NmM2JMczQ3c0hQVmhYYUNid05RWnhNd09jNkhrRmhic1NWem81b1FkMjROR1pEZWpDNEFYa1BBMllSTFJhVDc0YmxDa1pFMUlSWTAyTlNVNWRaN0RKajR6NnRLZFd3UjBJX2Y1dTRaOUFSZ3lhQkxNLUprbndnSURHakRHTnhzWUttR1E4TUhXM2hnZHhIUmx4RlFHV0lhQTVtVVdKMEszWFJTWllpcWdnYVM4Ui0tMks0QWtuWV9oMEQxRmVQaVIwcUpNZWxuUXFaMm81Qk9EMUFPLWtqcGZ3T2E5WlFqbmp3cGhfUldib04yMXVSY3lSSENWVFQwd1dtVnV3dUZwNHJsSkdhcXV6U2x4dXI5cU5kTjhYZVlyN3N2bHc5bm56YWxqdGg1MkpHY2tWZGI2RXRfOTA2aXRYbGYzUFJ0UmtPUnBvblFUV1pmUXpzbF9IUdIBhgRBVV95cUxPUWJUUFpnTVA5Q1JxZnRWVmR5X01xYjJweGtBakFTRmVlOVhEZ05tbzJRLU9xcXowVVlKUkF4aUx4UFQzc2p6TDc4aVlISmdRNFpoYXBva3NtZmxhUlhoQ25TREpMRUdVZDJOSWh6WGRCbDYyOGwtUWFNNDl5LXZBbmxLMnF0cFU3bzVDa285cmRzSHJNQ2dhc0dGNXBjalA3MTl3eHBUb2FuWmVlZS1QendBQ1NmM2JMczQ3c0hQVmhYYUNid05RWnhNd09jNkhrRmhic1NWem81b1FkMjROR1pEZWpDNEFYa1BBMllSTFJhVDc0YmxDa1pFMUlSWTAyTlNVNWRaN0RKajR6NnRLZFd3UjBJX2Y1dTRaOUFSZ3lhQkxNLUprbndnSURHakRHTnhzWUttR1E4TUhXM2hnZHhIUmx4RlFHV0lhQTVtVVdKMEszWFJTWllpcWdnYVM4Ui0tMks0QWtuWV9oMEQxRmVQaVIwcUpNZWxuUXFaMm81Qk9EMUFPLWtqcGZ3T2E5WlFqbmp3cGhfUldib04yMXVSY3lSSENWVFQwd1dtVnV3dUZwNHJsSkdhcXV6U2x4dXI5cU5kTjhYZVlyN3N2bHc5bm56YWxqdGg1MkpHY2tWZGI2RXRfOTA2aXRYbGYzUFJ0UmtPUnBvblFUV1pmUXpzbF9IUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2fe8416fdf0ca557",
+      "incident_id": "inc-121601b2b262f452",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRmRISTMxYUtuNWkwTTF4SG1JSnBLUUZhcU9Ha0dsTUs4dEFVaVZhY09CMnpHaVZFTzBIamVoU09CSnUwUzhQTVlfbVkzcFBrVFNYc1BOV3hxZFVndVc1VE1JZXV2MC1CQTJHa215bjVHSW1ucGx6MHh5TEJCOXNfcHJsM3N3V28?oc=5",
+      "title": "Three Injured in Explosive Device Blast Targeting Bus in Damascus",
+      "summary": "An improvised explosive device detonated on a bus in the Al-Wuroud neighborhood of Damascus, resulting in three injuries.",
+      "original_title": "ثلاثة جرحى جراء انفجار عبوة ناسفة بحافلة في حي الورود | تأكد",
+      "original_language": "ar",
+      "source": "verify-sy.com",
+      "published": "2026-09-04T08:11:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks",
+        "Counter Terrorism Action",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Syria",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Concrete bombing attack using an improvised explosive device against a bus.",
+      "related_articles": [
+        {
+          "title": "IED Explosion Targets Internal Security Forces Bus Near Damascus",
+          "original_title": "جرحى بانفجار عبوة ناسفة في حافلة لقوى الأمن الداخلي قرب دمشق",
+          "original_language": "ar",
+          "summary": "Several people were wounded following the detonation of an improvised explosive device targeting an Internal Security Forces bus near Damascus.",
+          "published": "2026-09-06T17:09:13+00:00",
+          "source": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxPM2w4Wm1odzZmd1p4cUJoTXl0LXVpM21sYXRMLUZHSVYtNFN2VmRFbHNwbTZhSGItLURNRmZXZlk0Mzk0ZGY5dkU0alp4QnJ4dkxia0J4aXcyQldYVUhjQlNmai1GSDV4V1ZJdUhTX1dNR2VzQXFYSmxSU0Rua0E3OVpzX004QVVEYVlJTGg3RjB1SnVYMEg3VDBTZzZROXhIY3h6emtwMXY2MVFnSE9MQnIxcmpUYlBrcHNMSjV4dTZUTW40ZV92YmhMM25lanVhRnZuRFBKaEdoMmRKVEFnbVBsUDBWTnd0V3pCQWNIbm5Gd1ZrVXNneGh0N3hDTnlGV3Zrd2prdlZId1RodUljZmV5ZTAzaU5VTHhocGJVR25ncWI4TEVNd3o2VG9vTTBKcnJLVWxlajNNY3d0U2hTOVNRekVSTHFCUHByYWZTTnFwSkFEekJ3OXJnTG1ob2VPbHdoMVJnZUgzOXpBX3gyVUt5SWU5SmRQNXB6Mk8xV3VseWNtTS1tS0NER2xodkIyVWVHbXVKNmFKUUw4blAtRmxsT2NwV3RLS1NEY1ozc0NVUmhzbXU0aHAtOW1zcVRWSTdkVk93bmVpTXRlRVNBNUZTYnhHLTNhbTVqeHdSdmNINlNsQ3EtcjRLRkVGaF9UZVROV3BRRE45bzJlcDNNMWc4WkM5OWsxdGRRZmdldGxncU8yUlIxR3Ywb0VwYlVLUHhFSU5aRnhpcVBzOVJkZDIxcVpnTkRyamVVTlZRMks?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d628106fef2d2a01",
+      "incident_id": "inc-1a01b05466ed2357",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVNCMldDNlE2SVpWRk9YMThuMFJhci1pbTdIWEJrZ0ctNUlDcGFYTmc2N2FuUFdfYmJGS3ZCb0pSWWcwMmp5SGpNM3pjYTBpdW1CUjc1bDYtUU4tMUlqeFQ1Z20tRlVPN2NsM0w5aDA0NEF1b3UtZk5SdkxvYVpBaXFVRE1LNmpTLVB1VG9nRFR1MUdDUjZEem9VMFJsd9IBngFBVV95cUxOOVNCMldDNlE2SVpWRk9YMThuMFJhci1pbTdIWEJrZ0ctNUlDcGFYTmc2N2FuUFdfYmJGS3ZCb0pSWWcwMmp5SGpNM3pjYTBpdW1CUjc1bDYtUU4tMUlqeFQ1Z20tRlVPN2NsM0w5aDA0NEF1b3UtZk5SdkxvYVpBaXFVRE1LNmpTLVB1VG9nRFR1MUdDUjZEem9VMFJsdw?oc=5",
+      "title": "Police in Balochistan Thwart Terror Attack, 3 Terrorists Killed",
+      "summary": "Police in Bhag, Balochistan, successfully thwarted a terrorist attack, resulting in the killing of three terrorists.",
+      "original_title": "Balochistan: Police Thwart Terror Attack in Bhag, 3 Terrorists Killed",
+      "original_language": "en",
+      "source": "Balochistan Pulse",
+      "published": "2026-09-04T08:00:05+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Pakistan",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Detailed follow-up reporting on the successful police counter-terrorism operation in Balochistan.",
+      "related_articles": []
+    },
+    {
+      "id": "fb15738db8fd5388",
+      "incident_id": "inc-ba489844eee7ba16",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ0tMY3IwaGJuNTJXenBJeEQtTERZeW9pV19XX3RYRGdGSnFONXZDVW1KSm5iamNRS2F0aFVOM3JKUF9TQ05OQkgzREtvakdrSlYyYkE1LTBHUkRUaUVtcHp0M0xFWC1MQmVwNDVfUU5LamtMTWNPaTdfcEw0V2ppQ28tUjU5QkM2WEsycDBUeTl1MmdyUERETnZkbEFPZDgwZVVFRjdXTFFuSGxPVHJreXI4ZXRpS0RaTlBndWY4RkJ5ZW1fTzg1NFNqX2g1TmZn?oc=5",
+      "title": "Dozens of Terrorists Killed as Boko Haram and ISWAP Clash in Sambisa Forest",
+      "summary": "Dozens of fighters were killed after rival Boko Haram and ISWAP terrorist groups engaged in violent clashes in Nigeria's Sambisa Forest.",
+      "original_title": "EXCLUSIVE: Dozens of terrorists killed as Boko Haram, ISWAP fighters clash in Sambisa Forest",
+      "original_language": "en",
+      "source": "zagazola.org",
+      "published": "2026-09-04T07:33:39+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "ISWAP",
+      "primary_event_type": "ATTACK",
+      "country": "Nigeria",
+      "region": "Sambisa Forest",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Active internal conflict and clashes between designated terrorist organizations Boko Haram and ISWAP.",
+      "related_articles": [
+        {
+          "title": "Many Terrorists Dead As Boko Haram & ISWAP Attack Themselves In Sambisa Forest",
+          "original_title": "Many Terrorists Dead As Boko Haram & ISWAP Attack Themselves In Sambisa Forest",
+          "original_language": "en",
+          "summary": "Clashes between Boko Haram and ISWAP factions in the Sambisa Forest resulted in numerous casualties among the fighters.",
+          "published": "2026-09-05T13:30:48+00:00",
+          "source": "Igbere Tv News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0dscG9DNzN0Z0l4M2xrS1MtR2dHX1RlMFJmbzhpNzBCTFNNZlo4eVVrcjlYU1F3MUxVY0duREtpN21BQTVsRnFoeUNOeGw4cjJTM0laLUZZR09XWjdPNnU3eXkxdzhHS2o3dUtfaWZJWUZPLUFIQ2RlTUpjVV9LaUhaV1JvckVTZUprNHJtYm12R3RfeDNmRg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7566889577c7c661",
+      "incident_id": "inc-6d719a8a42c6437c",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3lMdzduUUJ1UndJQnRwQlFBT09qdi10enVseUdEY0tLT0JiX3RGZlhzX0RzUnNHYm1CYU96WmVKd3puc19Dcy1YRExIRTh6THl3bFoyS0I2eldXamJ1Y21Bb2M2Z05GUTkwa2p0eFdCN0E5XzEzall1V3BGOXRQdG5qMTlISzdNYUpySExlbW5LZw?oc=5",
+      "title": "Joint Maritime Information Center update on maritime security",
+      "summary": "The Joint Maritime Information Center released an update to its advisory note covering maritime security incidents.",
+      "original_title": "Joint Maritime Information Center Update 088 to JMIC Advisory Note: 01 March – 23 August 2026",
+      "original_language": "en",
+      "source": "UKMTO",
+      "published": "2026-09-04T07:13:38+00:00",
+      "category": "Maritime Piracy",
+      "categories": [
+        "Maritime Piracy"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "PIRACY",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "This is an official maritime security update covering attacks on shipping in the Red Sea and Gulf of Aden corridor.",
+      "related_articles": [
+        {
+          "title": "Joint Maritime Information Center Update 094 to JMIC Advisory Note: 01 March – 06 September 2026",
+          "original_title": "Joint Maritime Information Center Update 094 to JMIC Advisory Note: 01 March – 06 September 2026",
+          "original_language": "en",
+          "summary": "Joint Maritime Information Center Update 094 to JMIC Advisory Note: 01 March – 06 September 2026 UKMTO",
+          "published": "2026-09-05T07:00:00+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdFVGZW1kU1ByUTNPakZ6QmRINS1jdk1ZV2djN2tjV0pOWWxVcnVmYWx1RC0tS2JtOW94X3pYclF2bUFtOXlRTTR2RUNWLWxBTzRCMnRHU1BzamVicXZXQ1ZKVlVZS3YxQzl6WmVGTXduTUpoSUpoZnNfb1pKWWlBa1BEOWRkbi1iWFRKdEdvYXJReXUybXRFdEEySDB6V0ZZaUZxNExMX05uMEdkWmVIMUpSLVBwRk9hd1ZJcElsTXhtdmN6bG1J?oc=5"
+        },
+        {
+          "title": "Joint Maritime Information Center Update 095 to JMIC Advisory Note: 01 March – 10 September 2026",
+          "original_title": "Joint Maritime Information Center Update 095 to JMIC Advisory Note: 01 March – 10 September 2026",
+          "original_language": "en",
+          "summary": "Joint Maritime Information Center Update 095 to JMIC Advisory Note: 01 March – 10 September 2026 UKMTO",
+          "published": "2026-09-10T07:00:00+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbUVqckJvWW9hbHl4QmNwYU1qNHl4ems1MlBPYnVVdmloZzZRYVBnZlNKcUtLcXNBczNyZjhlWHJvanFmX00wLTFzakV6RW9fOGp3dVJqMV9QbTctM19NM2dvanQ5Q2dDVnJhTzBoWXFOSjYxbmlBamlNUGc1ZkNIdU9EOFVXd3hqNGdoanFZOVlXZEJxYUE?oc=5"
+        },
+        {
+          "title": "Joint Maritime Information Center Update to Advisory Note",
+          "original_title": "Joint Maritime Information Center Update 094 to JMIC Advisory Note: 01 March – 06 September 2026",
+          "original_language": "en",
+          "summary": "The Joint Maritime Information Center issues an update to its advisory note covering maritime security incidents.",
+          "published": "2026-09-05T07:00:00+00:00",
+          "source": "UKMTO",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmdsN2Z6R19NcW9BYkduN1dCQzl0R0lvV0lqRjZoMGdDNnd2UDFSX25RS1lqNmx5UmxpenFYUDlkeXU2Wm84NDJoN2VsclEwNWZGcWkyczdLTGE0TnVLcXdNQ0FuRHE3NDZmQXZjRm5rbGhBSHVDaE5oMWc3M0QwdlEyLXhkTFg5clg3QlR0V1ExcTVDa1E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4ba2c549c189eba1",
+      "incident_id": "inc-c46ebd39c9b8a7fb",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFJiU2JXMVM4SVJCQUFQSkFkcTdVOGotSzBkRzg4Wkx5UXpXek4yMDdXUm1IMXlPYWQtVjM3THkyS2VKclRtX3NqRlVhdlJBdW53WjdJMm0ycGNKYmtWQkZkVVpjTFB5WXV6S1B2TTZpQnZYWks5Z0hUTVBjZ1N6bHViUkhCa0VlUmZyUTNibURjSjJfQkFULURaWElHS3NSMEJLU0lRZw?oc=5",
+      "title": "Detained terrorist accomplice conducts radical propaganda among cellmates in Khakassia",
+      "summary": "A detained accomplice of terrorists in Khakassia has started conducting radical propaganda among his fellow inmates.",
+      "original_title": "Попав за решётку в Хакасии, пособник террористов начал агитировать сокамерников",
+      "original_language": "ru",
+      "source": "tvrts.ru",
+      "published": "2026-09-04T07:07:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "OTHER_CT",
+      "country": "Russia",
+      "region": "Khakassia",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports on radicalization and terrorist propaganda activities inside a detention facility.",
+      "related_articles": []
+    },
+    {
+      "id": "e7ac53499cac1aa3",
+      "incident_id": "inc-92f81503308ca0aa",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNRmJzejFCbXR1Q1BCdXdERURaYVRFbFd1RzZycUJmVk9EcUxNV1N2TkRzdk5XYXpCR1JzLTl2aGxna3pSNi0tZkQzcHFrTGhmVXFJdEt2MmRFOF9BM2FlaDd6Y0h2UEgzZFEyNE9NT056U0ZlSVpqNHVjS0NOUVV3dTBDdjJramxCeVNWZENkRU9JcUktem1FVmNxeGNqbk8tQkF5Z253UnVQeFVDSngwWUdJYy1RZjJhY1FiZmZqaC1ZUFJQWm5WWDZwYUdCdWx0aXJaMlZqRlA2dE5DcEFZMEZXeExscHVxTGtyd1RhNVp6aE9FTXZQUVJrMmxUbmFVdmU2VG5PODFYM0FsMkFKX2tVUm16M3Y1NTN4dU9VMGx1b0JFcjc4WXB1bDhjQdIBrgJBVV95cUxNRmJzejFCbXR1Q1BCdXdERURaYVRFbFd1RzZycUJmVk9EcUxNV1N2TkRzdk5XYXpCR1JzLTl2aGxna3pSNi0tZkQzcHFrTGhmVXFJdEt2MmRFOF9BM2FlaDd6Y0h2UEgzZFEyNE9NT056U0ZlSVpqNHVjS0NOUVV3dTBDdjJramxCeVNWZENkRU9JcUktem1FVmNxeGNqbk8tQkF5Z253UnVQeFVDSngwWUdJYy1RZjJhY1FiZmZqaC1ZUFJQWm5WWDZwYUdCdWx0aXJaMlZqRlA2dE5DcEFZMEZXeExscHVxTGtyd1RhNVp6aE9FTXZQUVJrMmxUbmFVdmU2VG5PODFYM0FsMkFKX2tVUm16M3Y1NTN4dU9VMGx1b0JFcjc4WXB1bDhjQQ?oc=5",
+      "title": "Saraya al-Quds reports clashes with infiltrating forces in southern Gaza",
+      "summary": "Palestinian Islamic Jihad's military wing (Saraya al-Quds) reported engaging in armed clashes with infiltrating forces in Al-Qarara, southern Gaza.",
+      "original_title": "عاجل | سرايا القدس: اشتبكنا مع قوة متوغلة من المليشيات العميلة بالقرارة جنوب القطاع أثناء محاولتها خطف أحد ...",
+      "original_language": "ar",
+      "source": "aljazeera.net",
+      "published": "2026-09-04T07:01:59+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "Palestinian Islamic Jihad",
+      "primary_event_type": "ATTACK",
+      "country": "Palestinian Territory",
+      "region": "Gaza Strip",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports ongoing armed clashes involving militant groups in southern Gaza.",
+      "related_articles": []
+    },
+    {
+      "id": "23d143c156f5bd38",
+      "incident_id": "inc-e5794b08c358e125",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU3ZQWkxSMlphRTFhd2kxa1pCNVA4cktVclJqcldrU1VlR3ZKYlNPaFVlcjRNNVhuR0kwUnE2eGRwV0diZzlZUEd6VnlsU1hFeUhxV0JXVk9jY2lFUm4yWDA1dVRFOEsyS1h4dHVwTjNBMFlkUHk1clM4S241dHBPQ3dySDg3bm10aGNBdEZ2T0VzWmZtMmF3dUVsTW7SAaIBQVVfeXFMT2pGdl9NOWdocEdTaHdlSW1nY0xaZm5CcnVMbzd6THBPNlNhekNiNldHVlU4ZkFsbzhrUDBjSU5yVEZPMEl0LWIwVzUwUU4xVC1jWHhjVGh2cnE1aVFLa1UtVTBzYnpYZ29TRnV6ai1iQ1BvTmczMlRqNFg1MGpQaUpWZkNNc1FieFdEY0R2ZnIxTUJnbWZfZUFxOXRCOC1waFdB?oc=5",
+      "title": "Nigerian military troops rescue kidnapping victims without casualties among terrorists",
+      "summary": "Details emerge on how military troops successfully rescued captives from terrorists without causing casualties among the terrorists, according to Musa.",
+      "original_title": "How troops rescued captives without killing terrorists — Musa",
+      "original_language": "en",
+      "source": "Vanguard News",
+      "published": "2026-09-04T07:01:41+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a successful military rescue operation freeing kidnapped victims from terrorists.",
+      "related_articles": [
+        {
+          "title": "Soldiers Rescue Three Kidnap Victims in Katsina",
+          "original_title": "Soldiers Rescue Three Kidnap Victims in Katsina",
+          "original_language": "en",
+          "summary": "Nigerian military forces successfully rescued three kidnap victims in Katsina State.",
+          "published": "2026-09-04T10:46:02+00:00",
+          "source": "Punch Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFMTBUOXpLcHJBd3hsNEVjSEFQaFpsemZ3Y0hkU2RCYmpuUEZ5SmZObE02RTZHTTRLRldxcks4NW1KTkk3UDNkekVWU3p1akl6SjhRQjM3NGQwam9iTG1uOGtMMGFkNk12VUtFQ1YySkViTGphaU1j?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7e3e0a296a5fc358",
+      "incident_id": "inc-1ba65afa5da8fbe6",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTjB3R3ItOUhiVzVwSEtiYzdKVGlEOURiNFFKRjZOcnF6VUhISGhVeVhmejMwZkdZSzM1T3Jnck9HRkhFcDZJMEJwVkVPaVJ3S2RNbExQOFgwZmxtY2pacnJfVWZBeXMwdTQwZEQ5dGQxRF92aGdocFN3RXNWM2NLbllBUW1iSEUyVldkMm9WUWVSeWNNOXh4WXVWQWdWdXVtcjVRTVNQMlhQNl9ialNV0gG0AUFVX3lxTFBFMW83WmFxWEhObnpwdnJlR0tWcUxFQVZvOVdGaFpMQUUwVE5EMmc5NVR6NHpWUlBqTnN2UVRXZEwzNEc2UVpKZjhzNlFIdWVZWGdLWmtVQ25wRm5PYWtvNlNBZ2VJMGx1MW5oM21UelFvbWtpbW5Ic3l5UXNxcDRXeTB3aFo1b01ZTUNSdWQ5aGJBejNiOXNKSUpfMWQ3YTdjcy1Jd0RoVm4yQjRfUEtuWkQ1Yw?oc=5",
+      "title": "South African Among Workers Abducted in Insurgent Attack on Mozambique Hunting Camp",
+      "summary": "A South African citizen was among 11 workers abducted following an armed insurgent attack on a hunting camp in Mozambique.",
+      "original_title": "South African among workers abducted after attack on hunting camp in Mozambique",
+      "original_language": "en",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-09-04T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Mozambique",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Detailed follow-up coverage on the insurgent attack and worker abductions in Mozambique.",
+      "related_articles": [
+        {
+          "title": "Americans evacuated after hunting camp burned in Mozambique insurgent attack",
+          "original_title": "Americans evacuated after hunting camp burned in Mozambique insurgent attack",
+          "original_language": "en",
+          "summary": "Americans evacuated after hunting camp burned in Mozambique insurgent attack The Independent",
+          "published": "2026-09-04T12:56:00+00:00",
+          "source": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkQ0bDNsUDBzbWxuQnAtR3d0cjNWQXAyeXd3dG1ZOG5PSDVEb202VWJDTjBmd1RvSnJRVU94VmNMZGY1amVHcXR4WXBRenc1eGlvU1dra3k0T1AyaXBwSDVWc056aDdXTDROSzZ6TlZUaktkbUFPX1ZaczBvX1Q4YW5sRS1zQVFIM1JEU0pzZUktRVNOUldwWGpkV2RvbFBqRFZRWg?oc=5"
+        },
+        {
+          "title": "Americans evacuated after suspected insurgents attack Mozambique wildlife reserve camp",
+          "original_title": "Americans evacuated after suspected insurgents attack Mozambique wildlife reserve camp",
+          "original_language": "en",
+          "summary": "Americans evacuated after suspected insurgents attack Mozambique wildlife reserve camp The Jerusalem Post",
+          "published": "2026-09-04T13:19:21+00:00",
+          "source": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UeFlXSFlacGdrNHlqRjdQRUhVcC1GY1k1SXJsZTBGUi1ldUgyaGNoR3JrZldlRXA4MGFSQ0lrLS1mbjBmVG1kRlUwUVUxWThkREhibW42WDY3M3cxZmM0?oc=5"
+        },
+        {
+          "title": "Three Americans Evacuated After Insurgent Attack on Carlos Queiroz's Camp in Mozambique",
+          "original_title": "Three Americans Evacuated After Insurgent Attack on Carlos Queiroz's Camp in Mozambique",
+          "original_language": "en",
+          "summary": "Three Americans Evacuated After Insurgent Attack on Carlos Queiroz's Camp in Mozambique صوت الإمارات",
+          "published": "2026-09-04T18:30:26+00:00",
+          "source": "صوت الإمارات",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOVV5ZjFLZlQyVzFteXpGQVBhMHZmYlF4TXhCckRFUVh2X29WOXRGY3Y2RWFpRzBsYTNYOThaSjZhWjJKMzFSbkdZclVmSWtjOUE0WjB1RjFpZnFhUDJobDF6QXpKTzdNOWxNOWVrczRRSkg3Wi1ISTZ2cm92ZHpycnh2TURqWGJmNTZLY3R3bzV5WkVOcWtiSWNhVUZiM2R1aFlWYTdmRGRHWTYtcDNnYlFFN0tFOW9IcWQ5dXFrMkFyTWFhcUo2RHlUT3JuSEx4bzVQeQ?oc=5"
+        },
+        {
+          "title": "Mozambique: Insurgents attack safari camp linked to coach",
+          "original_title": "Mozambique: Insurgents attack safari camp linked to Portuguese-Mozambican football coach — Lusa report",
+          "original_language": "en",
+          "summary": "Insurgents operating in Mozambique attacked a safari camp linked to a Portuguese-Mozambican football coach.",
+          "published": "2026-09-04T09:49:43+00:00",
+          "source": "CLUB OF MOZAMBIQUE",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTDBFRG4zVVNMSVdoQ1R2cUNpbFhtWWZQQTBJOFYxVF95bnNzVGZNS1NEQldKM3pNZWhKUWk5ZW82UFBYVnVwUkxKOFcwT3IxYjU0VkpITkpWYVY1VHdBSmtZVGJlQ3U3Y3FXekJSY1VOTkwzSmpvLWFEaVdtQ1BlRFVoYzZaUVduYnlfaWpCZ2tKeWNDVU45U1JCTWVKck1FdzY3YmRnMEVpajVON1Q4aFo0Rm82Qk01bmw1aGUtYTdYU2NnZmJfdk1XR2x3dEk?oc=5"
+        },
+        {
+          "title": "Americans Evacuated from Mozambique Wildlife Camp After Insurgent Attack",
+          "original_title": "Americans Evacuated from Mozambique Wildlife Camp After Insurgent Attack",
+          "original_language": "en",
+          "summary": "American nationals were evacuated from a wildlife camp in Mozambique following an attack by Islamist insurgents in the region.",
+          "published": "2026-09-07T15:43:14+00:00",
+          "source": "breitbart.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkV1ODNhanZ0N2lYalVTRkh5OUFHdWZwQ1hSQWl2R1hwLWNpeEdWSmhGdS1xRWlRNnR1YVd1X3NTVnBDMGNZcHdaSmRmTUhvYVBKZWtON1BTb25QRTN4U3Q3V2pUYlo4eExoM18zUEdQUTNHUy1OYXVMeGdVaEZxZjlCbHk5bEFUbzJXaVlldGN0YjJsYVoyc1VJWFlseVVjSDFMRk92emgyQ3Q1RE5URGdUX0JNUFNOZHRLTldTUHcwa1pXRkt30gHMAUFVX3lxTE1HVk5HS2o0cHFtT0kyb3hlaHZEaWlyNHRMMm5idjNmY291a0Q0UnlOZWJjVHZoclNuU0pna1NhVmZDQ09kbk5WMXp6cVFZVVM4bWREcVcxczZXa2FVTWhTQmRtZ3R0S1lGTGhXWjFDUjdUWjlCSUJPYlRWanN3VTJ0Wnd5bk9ZTUszTjlyVDJjWThjcEpUbEZmMFVYdDFveEdsMlB2bDBmb04yOV82X3JYdGN4aU9XcFpMZXpSdTd0UldEcVdJcHNnRkFiYQ?oc=5"
+        },
+        {
+          "title": "Americans evacuated after wildlife camp attack in Mozambique",
+          "original_title": "Americans evacuated after Mozambique wildlife camp attack, source says",
+          "original_language": "en",
+          "summary": "Three Americans were evacuated following a suspected insurgent attack on a wildlife reserve camp in Mozambique.",
+          "published": "2026-09-04T09:29:30+00:00",
+          "source": "Devdiscourse",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGdxckJPRjQ5bXZVR0tSLVVZY2MxRHJQUmUzY1RXYjNaWUtJeUJtZFZvMzBHY2lfbTZvNTdzX3Z6ZHh3OG5ZZjJNX0pmSEd0VkpEOGFyQlRkM0hvQnBQV3VNVDJUdmVSRTlFellEWTItLWhXQkZESkNzN3Bla2doVzhKV000UEpPNmMwSzFFNTRNOFh5SDVJcHlsVElLSVVRNjJBNU50SC1WOFViODlHai05c1YzMEdCb3o3YURYbWw2ZGFUVXpN0gHMAUFVX3lxTE80dFhlbXZzVjhFbEppMEFHWTc1OTJFWTAwcm8yYlVoYzhkcmtheWtYNXdZVDNncFo0dzZtcWhPQ3B3YUxwUTNoZFJiTWN2RG9RdmpicDFncXJVd3JYbkx4Qy1VYjdlOEZiZlBYUnp5V2hXdTQxTlg2c183aVNUTzBkWWNxeXBWY2ZLOXd1Vk1MT2txOVJOeC01aXhtZF9aVGdLSW01bDUzSzNkX1BKdmw3ZC1rcG1YV2lXb2c1Qy1ONHI0enBwSHJjNzhVbg?oc=5"
+        },
+        {
+          "title": "South African among workers abducted in insurgent attack on Mozambique hunting camp",
+          "original_title": "South African among workers abducted after attack on hunting camp in Mozambique",
+          "original_language": "en",
+          "summary": "A South African citizen was among 11 workers abducted following an armed insurgent attack on a hunting camp in Mozambique.",
+          "published": "2026-09-07T17:29:00+00:00",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTjB3R3ItOUhiVzVwSEtiYzdKVGlEOURiNFFKRjZOcnF6VUhISGhVeVhmejMwZkdZSzM1T3Jnck9HRkhFcDZJMEJwVkVPaVJ3S2RNbExQOFgwZmxtY2pacnJfVWZBeXMwdTQwZEQ5dGQxRF92aGdocFN3RXNWM2NLbllBUW1iSEUyVldkMm9WUWVSeWNNOXh4WXVWQWdWdXVtcjVRTVNQMlhQNl9ialNV0gG0AUFVX3lxTFBFMW83WmFxWEhObnpwdnJlR0tWcUxFQVZvOVdGaFpMQUUwVE5EMmc5NVR6NHpWUlBqTnN2UVRXZEwzNEc2UVpKZjhzNlFIdWVZWGdLWmtVQ25wRm5PYWtvNlNBZ2VJMGx1MW5oM21UelFvbWtpbW5Ic3l5UXNxcDRXeTB3aFo1b01ZTUNSdWQ5aGJBejNiOXNKSUpfMWQ3YTdjcy1Jd0RoVm4yQjRfUEtuWkQ1Yw?oc=5"
+        },
+        {
+          "title": "South African man abducted in insurgent attack on Mozambique hunting camp",
+          "original_title": "A South African man is among several abducted as insurgents attack a Mozambique hunting camp",
+          "original_language": "en",
+          "summary": "Several individuals, including a South African man, were abducted during an insurgent attack on a hunting camp in Mozambique.",
+          "published": "2026-09-07T17:29:00+00:00",
+          "source": "KING5.com",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSFpheVFSWTM0cUp4NHdjNW1XRU41aHZ3UjNudEt5SHMxb05Oczl0WFoxVUpqY2xMeDhrX0NqQVplQTIzd2FRSTJ4YUxvTmpSNnB1c2QyNzdtcWktUHFyZVJ1YUZ1Z3VzaWxUMG9UbmZlZFd4WkxtX3BWY3J4SXpNWXItNG8ybldSVmVneGJWTk5aQXowNmMtbEFuMTJpLWNTdEJlbklCUC0zS0pybVhhUi1XS1FMUVVfbERfakZyaWx6Y3JxUEluT3VPVGNGSU55WUxicE5BNHhqTTBwZ1AwcHlFUzN2bThGWVpCYklqdzBRNUx5RjJzZjdSbUxLN0tKVFVpenh4cldhWUNsN2xHM0NYLWN2enozUE1V?oc=5"
+        },
+        {
+          "title": "Islamic State insurgents destroy Carlos Queiroz's safari camp in Mozambique and take hostages",
+          "original_title": "Islamic State Insurgents Destroy Carlos Queiroz's Safari Camp in Mozambique, Taking Hostages",
+          "original_language": "en",
+          "summary": "Militants linked to the Islamic State attacked and destroyed a safari camp owned by Carlos Queiroz in Mozambique, taking hostages.",
+          "published": "2026-09-10T10:11:36+00:00",
+          "source": "streamlinefeed.co.ke",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR0SXJILU5ZdXJUOXJKcDVOUk9ONVdHQ2ZnX091ekRHS0RrSEg1Wjk1VHJGLVZfWWY5aVpadFI2MmJScnNqNElWb2JENm5LaDV1ZUswaC11Njd6a3FyU1Fqd1B0N2h5MXlRcDg3dExUb2N2OTRScHNVVlhvUjl4RXJHbWFMQ2U2cE1PZ25BM3l3VF9nTlJIa0VWMkNQeTNfUHpDdVpQVQ?oc=5"
+        },
+        {
+          "title": "South African mechanic among missing in Mozambique hunting lodge attack",
+          "original_title": "South African mechanic among 11 people missing after Mozambique hunting lodge attack — Watch",
+          "original_language": "en",
+          "summary": "Eleven people are missing, including a South African mechanic, following an armed attack by suspected insurgents on a hunting lodge in Mozambique.",
+          "published": "2026-09-09T07:27:43+00:00",
+          "source": "CLUB OF MOZAMBIQUE",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNXzJNOTJUTlBhblQzdHM2M0VfYVdEUEh3bEF0UkZQOUVyX0V0a3Y0X2lRZVFJdnF0RzRBTkdXdlhEZng5eEtLM3FSelEteVFOVEJ5Tm9YcjV6cGhVYkJGbllWVGl3ektvbDNrXzNyWUZ5ZnNfS2ZXR0FweFdGa0FEY0JyQ0JCQ2dsYU9mVWRrbGJuc0pkU3VNQ1JmVEZTZDFsUHNXc25QMFpMT1JnWWNrZUNBeGdsOUZUYjQtMUpyTlM5emc?oc=5"
+        },
+        {
+          "title": "Islamic State Attacks Christian Tourist Centers in Mozambique",
+          "original_title": "El Estado Islámico ataca \"centros turísticos\" cristianos en Mozambique",
+          "original_language": "es",
+          "summary": "The Islamic State claimed attacks targeting Christian tourist centers in Cabo Delgado, Mozambique.",
+          "published": "2026-09-10T13:40:16+00:00",
+          "source": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeDBENkxOVWtmMDk3c28wRnN4cWlENndnT3FibVM2TTZFNnh6MW9sLVF3Z2MyczZCQVh6MFh4dzBkR0hVVktoZm52dnZvci1LN3lPeFhka3c4am1BMmxXdTdBT1dDa2VJejFCME1wU3NIMXNLdlozWTlwYXJfMmZrNE92TnBpbEloM2MxdnVsR3dXZHlqRXVsLU1zSkFsS3d3VWFPNnhkU0VtUlpDa2hjUnhQeTRrQm90Mm9NYzBVaGh2OWNNSnBjZGdoSy1kcFd6U21n0gHnAUFVX3lxTE10SmttdU9iT2dwUG9vWUhEUXpxQ3BVTGN2R3A1SGFFUHZsWFM1NVBCSkU0dUZkYUo0VjZjaHIxc2FJWVBJSHc2UTFPYmNMaWNybGNvYTA5M0xCN1JGb0NNbU1YZlk0a1dUa29obXJGcnBJcFM2cVZtUVdCOU8xZ2RJVG9xQU8ySTJvRFYxdXMzemRvaVdiME0zTDVRS2VSWVppMWhQRWxVTDdZR2V4TFNHS04tdEl5V3NBZG5BWF9TVndOTDFCeHFpV2dCUmxzdXZ2SDFUTVQ2R2dFNG4xaFpMczliQ3pUTQ?oc=5"
+        },
+        {
+          "title": "Islamic State-linked attack in northern Mozambique displaces thousands",
+          "original_title": "Islamic state linked attack in northern Mozambique displaces thousands",
+          "original_language": "en",
+          "summary": "An attack attributed to Islamic State-linked militants in northern Mozambique has displaced thousands of civilians.",
+          "published": "2026-09-11T12:27:54+00:00",
+          "source": "Channel Africa",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbzhMVmlLUnJzZlRuc1ZETVNsMjZvTDdqNERnbGVGSjFldFItTUgzUXB5RkwzRmlRQlo0b09kY3dCX0VVOF9LMk5KNmdwOU9zclhKTnZPTnh5SHA0Sm5yN0VkMkpGS1ZMSTNFNnlKcDJKbVM0QTVWSUNhbno1WVVIVXViYndxczJ3NVdScUR6RlhVNkRLTUNwREVNN2QyR1ZOUHUyeW9kY3ZKUGtDVUVodUZjWkN1RVpNSy1CSHJrbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "16115f760fe12d78",
+      "incident_id": "inc-8c597324737e949a",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV0VtaEE2M25mZk1RVmF5ZXUxUFVnb3lPZGVJbkVraGFQOVhDTjlYZ0JGSVNzUmJzRnBKRGJCMkZHZEhjS3ZKNEtzblZaSnUzTzc5NjJvYWVMV0pfZlVoLXdIRFNyalVPUHJFM2hNMTFpdWlvOXVpdzhaajRWYV9qRWM1dVQ3WmotVGNxVFhreWZPS2NpWGx3a1dKc2NQSnVWY2hSV19XZ19yU2hLQTN2blN3TkY3MzVOSWRGZU4tVC1hZTg3MDdrM0cyWVdqNjhhZDdWV0tydE10bENHcHY5U1IxTzdKRlpmQ09ranlR?oc=5",
+      "title": "Explosive attack in Ojocaliente, Zacatecas, tied to cartel violence",
+      "summary": "An explosive attack in Ojocaliente, Zacatecas, has been linked by authorities to an ongoing conflict between the Sinaloa Cartel and the CJNG.",
+      "original_title": "Ataque con explosivos en Ojocaliente, Zacatecas, apunta a disputa entre cártel de Sinaloa y 'CJNG': Harfuch",
+      "original_language": "es",
+      "source": "La Jornada",
+      "published": "2026-09-04T07:00:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Sinaloa Cartel",
+      "primary_event_type": "ATTACK",
+      "country": "Mexico",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Reports a concrete explosive attack linked to named non-state armed groups.",
+      "related_articles": []
+    },
+    {
+      "id": "5d8c1d5b769040bd",
+      "incident_id": "inc-5c60325435aa1d10",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0pVU0hrLWVyTmpWTkFhbGEyNkJubkFzSmN0a2NZM1BCZC1BS01Uc0RxY24tTFZyNjItaTdycW5RamhZTUFTS05DTEpKQUNFdEhnVURlejVneDMzQ0w0WGlpSW5JQUJmUGc4dHlvdExQT3QwYTJsYXJJTlVDazNEajVEbjFabkFTRjVrOUFmQ1hYRVlRb2dUaW85UGNoalh0cE5OTXpyNA?oc=5",
+      "title": "US strikes target Islamic State positions in Cal Miskaad mountains in Somalia",
+      "summary": "US airstrikes target Islamic State positions in the Cal Miskaad mountains of Somalia.",
+      "original_title": "US Strikes Target Islamic State Positions in Cal Miskaad Mountains in Somalia",
+      "original_language": "en",
+      "source": "Shabelle Media Network",
+      "published": "2026-09-04T07:00:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Somalia",
+      "region": "Cal Miskaad mountains",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "This reports on a concrete counter-terrorism airstrike operation against a terrorist group.",
+      "related_articles": []
+    },
+    {
+      "id": "72742adefb67673b",
+      "incident_id": "inc-7f21027b8e464af1",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS1FDU3RmSmoyb2pxRXdYRVdqSWtVbjJzRGFCSnVVT29CZEhqQ2FrOUFmSkRtcW93WklxYmxMcEhQdWZEX3lHb19VendYT0xXeFA0TXVIek0teC1uRFRWb09DejJPR1AxLURIeENqNzVhTGtZM2M2SmZaZUZ4TkZRQktSODZTYXRSanFwczdLOWhSemlOWTFETURVVnE5SmExdmg3V01adHRUQk9DSHNHMmxVSHZjWWIyVXc?oc=5",
+      "title": "10 suspects linked to FETÖ member Burkay Karatepe detained",
+      "summary": "Ten suspects connected to FETÖ fugitive Burkay Karatepe have been detained by security forces in Turkey.",
+      "original_title": "FETÖ'cü Burkay Karatepe ile irtibatı olan 10 şüpheli gözaltına alındı",
+      "original_language": "tr",
+      "source": "TRT Haber",
+      "published": "2026-09-04T06:38:00+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "Turkey",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports the operational detention of 10 suspects linked to terrorist financing and support for a FETÖ fugitive.",
+      "related_articles": [
+        {
+          "title": "10 suspects providing financial support to Karatepe from FETÖ assassination team captured",
+          "original_title": "FETÖ'nün suikast timinde yer alan Karatepe'ye maddi destek sağlayan 10 şüpheli yakalandı",
+          "original_language": "tr",
+          "summary": "Ten suspects accused of providing financial and logistical support to fugitive FETÖ operative Karatepe have been arrested.",
+          "published": "2026-09-04T06:56:30+00:00",
+          "source": "aa.com.tr",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZlRObUdjSmpVb1BJVVlXamNCNGNFeUZRZkN2Y2VxcHZkNF9tU3NQZjJaS2ZlVUpoYk5QeEVQTGJSbF81VmI2LWppWU5SS0hObTNIR2VBNjkzRGpzWm1vX2JaMk5lakhqdkRhNnVCS3ZiSV95NmlnWXVwX2JBdFdVOW9UaUxHQ1d6a0h2VC1CZFNWZGctSWhVNGs3V0hhM0ZvRGR6VVV2WUl5YXBfRzFOV09zVjI3N1JUeGZ2YWZSUG5xU0Yy?oc=5"
+        },
+        {
+          "title": "9 FETÖ suspects attempting to flee abroad caught on boat",
+          "original_title": "Yurt dışına kaçmaya çalışan 9 FETÖ şüphelisi teknede yakalandı",
+          "original_language": "tr",
+          "summary": "Turkish security forces apprehended nine suspects linked to the FETÖ terror group on a boat while attempting to flee abroad.",
+          "published": "2026-09-07T06:11:00+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPenZlbk9xLUV3VUlUMUcxSFhMM0k1emUzMEJpalFJNXBxUjlMakRyS002ZERpRkptR05OM0VWUE5mUVJiNEhGcmw3TXp0a0ZXaEFWbjRmeWI0T1B3WlJ3eko5UzhUUlM4YUpVQzBKdFdIejBzNlhMWE5UNmFzNXRHY3EtZVRvODhrT3ZzOUo5ckNwdDJUR3FDb0hLNlBWVHpTdUVuWXJ4MW91OV9DbGRtNXVodw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8d010ba6b42c73cc",
+      "incident_id": "inc-f0e0a0266de3dcc9",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNVdnX0Vra05ON3lVcm4xV2kzSnJER2lpU2dGT0FIYmhabEhZWWY4VnlnLTQ3Q1VZZFVNdE1Qc1NPbm43ZXhZcUNNNHZKVi1xa0dyNnBsSlpEZ01ZS0d2b3hPZ3R1MGdGN3AwZWlTV05Fak1WVVA4azh2VG5GamUwZ2VIYjBKbDg5UUE?oc=5",
+      "title": "Syrian Interior Ministry reports individual killed by IED explosion",
+      "summary": "The Syrian Interior Ministry reports the death of an individual due to an improvised explosive device (IED) explosion.",
+      "original_title": "الداخلية: مقتل شخص بانفجار عبوة ناسفة | تأكد",
+      "original_language": "ar",
+      "source": "verify-sy.com",
+      "published": "2026-09-04T06:31:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons",
+        "Chemicals and Explosives"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Syria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a fatal explosive device incident in Syria.",
+      "related_articles": []
+    },
+    {
+      "id": "13aaa0b972397c93",
+      "incident_id": "inc-dfa85354ded80170",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWJ1cFhzZDhZdHBMUFpSSGN3dm1mc0VlQTBIekpEdXNQMVQ3VE5qdGtFTlBYdkppUklCcm5HdG05OVRKX1ZpQ29XYXEtNzhHM1dlWTBlNGxSRVVVMkdPSWxpOTNVdnhJRXNPcEo4RE1xQVRFb3VfalFqRlZSeVhrajBLNDlQdTlwZHRyQzlYNFRhODBQaWs1MlZLNmZwenlx?oc=5",
+      "title": "Nigerian troops rescue six kidnapped victims during offensive operations in North West",
+      "summary": "Nigerian troops continued offensive operations against terrorists in the North West, successfully rescuing six kidnapped victims.",
+      "original_title": "Troops Sustain Onslaught On Terrorists, Rescue 6 Kidnap Victims In North West",
+      "original_language": "en",
+      "source": "LEADERSHIP Newspapers",
+      "published": "2026-09-04T06:07:28+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "North West",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports offensive military counter-terrorism operations and hostage rescue in Nigeria.",
       "related_articles": []
     }
   ]
