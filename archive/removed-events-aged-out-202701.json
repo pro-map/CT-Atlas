@@ -1,5 +1,5 @@
 {
-  "removed_at": "2027-01-01T17:49:28.210678+00:00",
+  "removed_at": "2027-01-02T05:55:49.889580+00:00",
   "reason": "Aged out of the map's 120-day retention; kept for the background archive.",
   "events": [
     {
@@ -2301,6 +2301,919 @@
       "primary_event_type": "OTHER_CT",
       "ai_relevance_score": 65,
       "ai_relevance_reason": "Reports on Islamic State online network messaging confirming a significant leadership death.",
+      "related_articles": []
+    },
+    {
+      "id": "a46dfd4d48ddb072",
+      "incident_id": "inc-1e3f90f422d90df4",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9LU2hpVkRPaVNXVzRnT0VhTlVuRFptMG4yR0dTdW1GbVdvRTN1SE85VlFDM01kY29pZkZXVWRkYnFQdm8?oc=5",
+      "title": "Moroccan security services thwart terrorist plot and arrest ISIS-loyal extremist in Mdiq",
+      "summary": "Moroccan security services thwarted a terrorist plot and arrested an extremist loyal to ISIS in Mdiq.",
+      "original_title": "بالبلدي: المضيق.. إحباط مخطط إرهابي وتوقيف متشدد موالٍ لـ”داعش”",
+      "original_language": "ar",
+      "source": "بالبلدي",
+      "published": "2026-09-04T03:50:32+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Morocco",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a successful counter-terrorism raid and arrest of an ISIS-affiliated extremist, thwarting a plot.",
+      "related_articles": []
+    },
+    {
+      "id": "15894897124352de",
+      "incident_id": "inc-3602d4cc548b521b",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rZTNHVVhGTTdNaXdSM0FBdXRPRFRJaWhmdFJVQWRwRXpDZDR3dFdRSzVKdV9OMjRTWTIwS3JJUnB0RmVwZmFmaDVFQzNENTV0am9mQ2tiYWhucEdLdVU0Wmw3Zm8?oc=5",
+      "title": "Security forces thwart stabbing attack and arrest suspects in Jerusalem Old City",
+      "summary": "A terrorist got off a motorcycle and attacked security fighters in a stabbing attack in the Old City of Jerusalem, leading to arrests.",
+      "original_title": "ירד מהאופנוע והתנפל על הלוחמים: פיגוע דקירה בעיר העתיקה בירושלים",
+      "original_language": "he",
+      "source": "מעריב",
+      "published": "2026-09-04T02:38:07+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Arrests",
+        "Attacks"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Israel",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Reports an actual terrorist stabbing attack followed by operational security responses and arrests.",
+      "related_articles": [
+        {
+          "title": "Attempted stabbing attack in Jerusalem's Old City neutralized",
+          "original_title": "מחבל ניסה לדקור לוחמים בעיר העתיקה בירושלים וחוסל",
+          "original_language": "he",
+          "summary": "A terrorist attempted to stab security forces in the Old City of Jerusalem and was neutralized/killed.",
+          "published": "2026-09-04T02:38:07+00:00",
+          "source": "C14",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SVjZwQ1lJWkVwVk82dHNGeFM5N3VkbFR3OUtzTm50X2pIdTEwbGxldXBDeThhOGVOU2JsaUhOS1dWQUd3YXdaQzgyTXVkZw?oc=5"
+        },
+        {
+          "title": "Fighters thwart a murderous attack: Five terrorists arrested",
+          "original_title": "הלוחמים סיכלו פיגוע רצחני: חמישה מחבלים נעצרו",
+          "original_language": "he",
+          "summary": "Security forces thwarted a planned attack by arresting five suspects in a counter-terrorism operation.",
+          "published": "2026-09-04T10:15:00+00:00",
+          "source": "בחדרי חרדים",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43YjNDeHVnM0wwaUp1cnU0a0JKQ3Y1WFdMSkYwQlJ4aWgtYnhJX1ZOeHQtbnBIamJmTGhRN0U1OTNOeGNsSWdteEFwQQ?oc=5"
+        },
+        {
+          "title": "Terrorist Attack Thwarted: Security Forces Arrest Five Terrorists",
+          "original_title": "חדשות 04 - סוכל פיגוע: כוחותינו עצרו חמישה מחבלים שתכננו לפגוע באזרחים",
+          "original_language": "he",
+          "summary": "Israeli security forces successfully thwarted a planned attack and arrested five terrorists intending to harm civilians.",
+          "published": "2026-09-04T12:09:16+00:00",
+          "source": "0404",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5uQkE0azBNNFFmcy1MemJHN3dWLTZ1emVXUzlZQk15aGxYcV9IX1BsZV9YdUJpa2c2RXA4MnhfWG1DTDEtSUIwci1R?oc=5"
+        },
+        {
+          "title": "Israeli Police Shoot and Kill Palestinian Following Stabbing Attempt in Jerusalem",
+          "original_title": "İsrail polisi işgal altındaki Doğu Kudüs'te bir Filistinliyi öldürdü",
+          "original_language": "tr",
+          "summary": "Israeli police shot and killed a Palestinian individual in occupied East Jerusalem after an attempted knife attack.",
+          "published": "2026-09-04T05:33:54+00:00",
+          "source": "aa.com.tr",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR3JCRHhTVDBDRnZnblpocTB3eUZ3bDY1MFNhbllKQndtZlczMW4tblhDbEFkcm5EeElSRzdqT1hoblgtV1pYTUh1R1NmTXFvTXNpcHltNXhmalN1ZjdjaTI4azlxSXltNzdQV1VuLTlvTm5nOUtnbThhbjQxOHEzZ3hmRmhMY05jN0NBcXNWampSeFpYMG9xb0NvYllUbE5TSTNz?oc=5"
+        },
+        {
+          "title": "Israeli police kill Palestinian who attempted knife attack in Jerusalem",
+          "original_title": "الشرطة الإسرائيلية تقتل فلسطينيا حاول تنفيذ هجوم بسكين في القدس",
+          "original_language": "ar",
+          "summary": "Israeli police shot and killed a Palestinian individual who attempted to carry out a stabbing attack in Jerusalem.",
+          "published": "2026-09-04T09:17:00+00:00",
+          "source": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxOdzh5ZGp2bXh6RENkZS1Ea295QnJCR1dlOTFORlNCUk5HelVwMXNzdHBFRlktZXJZUXJibEpSU2tBVzdkM09hOXF0eFZsdjBOREZmUGhPM2FNem92ZmdyNmFCUElRV09vYjM0bjFwdXBBRDFWX2FsMVZNLVBBUWdVRGxOZUpkaWpoMjlYTkp6X3M4SFY1b3dmb3M4Z1gzSWN2cHpvaGsxcENQQ2UxYWJVRzRJUGllX2ZqUkI5NzFwVy05UjZSNjNKLTBjV2tvSWJQWUJzWWJ3QjhHWHljWE9mcHVnVVg3TU9uZXBxb2lzZ0pEdXE3ZEd3bHEtOW13NTF3anRZZGlzc2JvUHF3M2ExYXl2ekNBRnNTSUp0V08tT2NFekpCS2o5NEFJZmtwQkRTN2NFbDZTRkIzM1h4UHZfWUJ6U0N2blpRUnFGTWk1NGhVUHJxUm1kcko4cnlmeXZKS09VM1BhcVBxTnZxckJxTlMxWEVfbVZqMEo2SnllWjd2OFJJMS1xZFJZa3JlQlctTFhVU2t4bmMtWTRfOFFHaVF2VGtpUTBZZGRaUGNDRHVfckFBTmRLR0ZzUHVFMmxOTzhrQmM5dk8yM3V2V2lCTVZJeC1FSDlVbTBvR2FQbU1yeG10WlIwOC1PX0hUdGc1OVZ1TEJUM1ZzZ0Q0YnNWbUFXQWF6eWozMEM0QXd5c04wU0EwS216dU9kcXRSbXZZMUpn0gGjBEFVX3lxTE53OHlkanZteHpEQ2RlLURrb3lCckJHV2U5MU5GU0JSTkd6VXAxc3N0cEVGWS1lcllRcmJsSlJTa0FXN2QzT2E5cXR4Vmx2ME5ERmZQaE8zYU16b3ZmZ3I2YUJQSVFXT29iMzRuMXB1cEFEMVZfYWwxVk0tUEFRZ1VEbE5lSmRpamgyOVhOSnpfczhIVjVvd2ZvczhnWDNJY3Zwem9oazFwQ1BDZTFhYlVHNElQaWVfZmpSQjk3MXBXLTlSNlI2M0otMGNXa29JYlBZQnNZYndCOEdYeWNYT2ZwdWdVWDdNT25lcHFvaXNnSkR1cTdkR3dscS05bXc1MXdqdFlkaXNzYm9QcXczYTFheXZ6Q0FGc1NJSnRXTy1PY0V6SkJLajk0QUlma3BCRFM3Y0VsNlNGQjMzWHhQdl9ZQnpTQ3ZuWlFScUZNaTU0aFVQcnFSbWRySjhyeWZ5dkpLT1UzUGFxUHFOdnFyQnFOUzFYRV9tVmowSjZKeWVaN3Y4UkkxLXFkUllrcmVCVy1MWFVTa3huYy1ZNF84UUdpUXZUa2lRMFlkZFpQY0NEdV9yQUFOZEtHRnNQdUUybE5POGtCYzl2TzIzdXZXaUJNVkl4LUVIOVVtMG9HYVBtTXJ4bXRaUjA4LU9fSFR0ZzU5VnVMQlQzVnNnRDRic1ZtQVdBYXp5ajMwQzRBd3lzTjBTQTBLbXp1T2RxdFJtdlkxSmc?oc=5"
+        },
+        {
+          "title": "IDF Duvdevan Unit Arrests Five Terrorists in Samaria",
+          "original_title": "יחידת דובדבן עצרה חמישה מחבלים בשומרון שתכננו לבצע פיגוע",
+          "original_language": "he",
+          "summary": "The IDF Duvdevan undercover unit arrested five Palestinian terrorists in Samaria who were planning to carry out an imminent attack.",
+          "published": "2026-09-04T10:59:32+00:00",
+          "source": "וואלה חדשות",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1c2VndnZkemstYmVnZVhVdE5HYW1KeTFETzBnZDZIQ0I5Vzdwc2l0QUhvTjlNNHh2M20zZU95ODJQaG5XWnc5OFFaTjkyT2s?oc=5"
+        },
+        {
+          "title": "IDF Spokesperson: Duvdevan unit fighters arrested a terrorist planning a shooting attack",
+          "original_title": "דובר צה\"ל: לוחמי יחידת דובדבן עצרו מחבל שתכנן לבצע פיגוע ירי",
+          "original_language": "he",
+          "summary": "The IDF Spokesperson announced that Duvdevan unit soldiers apprehended a terrorist planning a shooting attack.",
+          "published": "2026-09-10T16:52:28+00:00",
+          "source": "maariv.co.il",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qMHFJMzJTSG5jcEoxbnZ6VUJSOEtyUWIzbjVjSUlDRUhLZzhTaWVfeTQ5NExGWno1aldKM3BPRF96Q0hYMXBmSGU0endRWHJ6WWVjSUlreF9RdXU4Sy1MSGpmX0o?oc=5"
+        },
+        {
+          "title": "Five terrorists planning an attack arrested in the Jenin area",
+          "original_title": "5 מחבלים שתכננו לבצע פיגוע נעצרו באזור ג'נין",
+          "original_language": "he",
+          "summary": "Security forces arrested a cell of five terrorists who were planning imminent attacks in the West Bank/Jenin area.",
+          "published": "2026-09-04T09:34:49+00:00",
+          "source": "ynet",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VTnd4ZWxVUjVSYnJfenhXZWJFaVdadmFZaFRjeGg3MXQ4SW13X0hQWXQ3ZVlKOXp2Y0N6ZkpnV1Z5TVR0LXZabkpNcEprNDJWamV6aUN5eXlkZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f935b98d92a002c7",
+      "incident_id": "inc-c4ef7887294abef4",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuX1JqanhkaFRmTUlxT0JlOUozWkN5WE5rUldkRHJ1X1c3UUFBVVlTdVNEaFYxR19vU3p2Mm12OHNqX3prRXdZaGViaUpIUQ?oc=5",
+      "title": "Oil depot catches fire following drone strike in Sochi and Sirius",
+      "summary": "An oil depot caught fire as a result of a drone strike in Sochi and Sirius.",
+      "original_title": "При ударе беспилотников по Сочи и Сириусу загорелась нефтебаза",
+      "original_language": "ru",
+      "source": "kommersant.ru",
+      "published": "2026-09-04T01:59:42+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Russia",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a drone strike attack causing a fire at an oil facility.",
+      "related_articles": []
+    },
+    {
+      "id": "0b946b775e3fa37a",
+      "incident_id": "inc-2c76e5eef0aac64a",
+      "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxQcGdycmNjSkFwaHJya1V6NjdqbFBaNTlIanZULWljSmlXeEQyemNPUlFKZEEtYlk2NFNmRW44ZmlQelQyZjdHR3lGVDZSY1pZZEVPbHBSb3RvRDVWVzl6T0pIMlMyQTBVRnA4T21tRk1CTUs0NHdpWUlsT0FpSU1yX004cy14OWZKNTA5VEF6OGpuTjFkZTlOLUhiWXBOYnhFaGF1MmdZdjAxcklqRnZudnV1eWhVd0d5VEg5dy1Ob0d4dnFiVU1nRjBWY0twbkluTDY4b3hTWlV3eE9qaXQ0dlgtT0tuazJpRnhlMU5jeDZVQ25jMjU5dXZBQ0dFRDZfd29OZ0daMml3M3Byek50LUJ4LTBZNkFVQW1rc2RHUkk2MmtxSWhVR1k2eWp4azJxYkxtaGo3SHlPbWFkQmpsalBEVkFpVkRGbVNuVTlrbEZlMlZiWGl5TlZkRVExbEEtMVBGbWJIRnNJeDIxZzRmY1g1SDl0WjVMUVJNbkNqdG5BNUc1T2o2LXFvaUtndF9SZTZ2d1FXSFMwdGhLSDZhTlVEMUYzMnhUaTQ4V2FDLUp2S043RmJ0QWNkaHZKN2pLbTVlTVE2Q3Nfd252bkdWNS1jVDRoVmRWeWM3N1JtUWtad3BraFBOSXFrM2FjOW5zcDNEMVpHSjA5aDZIVjd6aTJrZm9sOVdwRkRUQkg4S21UZE5YNDA0X1dtVXR0LW9HbjhsN2tvQkhjbHhqYUd2QmhpcGZtQVRjNnQtNEMxcUMtQXRkRm5JdVljM1czbDdveExxeWk4WVJBVDEy0gHcBEFVX3lxTFBwZ3JyY2NKQXBocnJrVXo2N2psUFo1OUhqdlQtaWNKaVd4RDJ6Y09SUUpkQS1iWTY0U2ZFbjhmaVB6VDJmN0dHeUZUNlJjWllkRU9scFJvdG9ENVZXOXpPSkgyUzJBMFVGcDhPbW1GTUJNSzQ0d2lZSWxPQWlJTXJfTThzLXg5Zko1MDlUQXo4am5OMWRlOU4tSGJZcE5ieEVoYXUyZ1l2MDFySWpGdm52dXV5aFV3R3lUSDl3LU5vR3h2cWJVTWdGMFZjS3BuSW5MNjhveFNaVXd4T2ppdDR2WC1PS25rMmlGeGUxTmN4NlVDbmMyNTl1dkFDR0VENl93b05nR1oyaXczcHJ6TnQtQngtMFk2QVVBbWtzZEdSSTYya3FJaFVHWTZ5anhrMnFiTG1oajdIeU9tYWRCamxqUERWQWlWREZtU25VOWtsRmUyVmJYaXlOVmRFUTFsQS0xUEZtYkhGc0l4MjFnNGZjWDVIOXRaNUxRUk1uQ2p0bkE1RzVPajYtcW9pS2d0X1JlNnZ3UVdIUzB0aEtINmFOVUQxRjMyeFRpNDhXYUMtSnZLTjdGYnRBY2Rodko3akttNWVNUTZDc193bnZuR1Y1LWNUNGhWZFZ5Yzc3Um1Ra1p3cGtoUE5JcWszYWM5bnNwM0QxWkdKMDloNkhWN3ppMmtmb2w5V3BGRFRCSDhLbVRkTlg0MDRfV21VdHQtb0duOGw3a29CSGNseGphR3ZCaGlwZm1BVGM2dC00QzFxQy1BdGRGbkl1WWMzVzNsN294THF5aThZUkFUMTI?oc=5",
+      "title": "Atif Hunaidi abducted by armed men in As-Suwayda",
+      "summary": "Armed men abducted Atif Hunaidi in As-Suwayda following his criticism of Al-Hajri's statements regarding Israel.",
+      "original_title": "بعد انتقاده تصريحات الهجري بشأن إسرائيل.. مسلحون يختطفون عاطف هنيدي في السويداء | تلفزيون سوريا",
+      "original_language": "ar",
+      "source": "syria.tv",
+      "published": "2026-09-04T00:57:53+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ATTACK",
+      "country": "Syria",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports a concrete politically motivated abduction by armed individuals.",
+      "related_articles": []
+    },
+    {
+      "id": "47b1be693c384d6c",
+      "incident_id": "inc-ccb7fd144634f563",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkZEcC1vNm5xSjEtSzJEMDRCTHBLSW5mNEJISlJHWDloaHJpSTA2d1d6R2V5aENCT1I2YUlYSzFmZlNzLWttSnU4aWlZc1VfYWdIWmR1bGprZjNidEVpZ2lxRGlQd3NyYVF2RExWcWJpdmdKZ2JUTENfRHJTV0t3ZkRYRTFRVy11cWc?oc=5",
+      "title": "Nine killed during Oyo kidnap victims' rescue operation",
+      "summary": "The Director-General of Nigeria's Department of State Services reports that nine individuals were killed during an operation to rescue kidnap victims in Oyo State.",
+      "original_title": "Nine killed during Oyo kidnap victims’ rescue operation – DSS DG",
+      "original_language": "en",
+      "source": "Punch Newspapers",
+      "published": "2026-09-04T00:51:22+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Nigeria",
+      "region": "Oyo State",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports casualties resulting from a concrete counter-terrorism hostage rescue operation.",
+      "related_articles": [
+        {
+          "title": "Nine killed in Oyo kidnap victims’ rescue operation — DSS DG",
+          "original_title": "Nine killed in Oyo kidnap victims’ rescue operation — DSS DG",
+          "original_language": "en",
+          "summary": "Nine killed in Oyo kidnap victims’ rescue operation — DSS DG Vanguard News",
+          "published": "2026-09-04T06:26:59+00:00",
+          "source": "Vanguard News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkxjRFlLOGdKUHhGRFRFQzk4ejI5ZlIwdXo1ekhXbm5hQXdHTVYydUZ5OThTd2lGREg0UG9SdWZFaHVMUWdoaEMxR0FGbXYxXzJ2SEl6YXJYSFo0NHBlVjd3ekViZU4yZS1mVk1NbXpYcm5iTVpXSlNIZlAwMUJYNWRUeGZpa0t0ajlBcDlIekV5b1JHZnJsMmRB0gGfAUFVX3lxTFBYMFJ3Q2dfaHJ4ZmFpQVZtb1JnRDlzMGliNWJWWUZoS2FPNnVpU0kySTltR1A3aEUwYnpiWUxtblFBaXZxMnFRREY0Uk14SjBDSHNqOEg2WEVpcVlZQ2o5X2ZPZmY1dmtveU5JRmFocFhjcHROTTY4aXdKTmt3Vm5QaGlVcDAtV1AxMFJ0NmxzTGpSVGw4VWU0aVpHY1Vpdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c100bbbf46b5d291",
+      "incident_id": "inc-07deefef9a13f93a",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaUZEYXdxNzhjOEhTVzBtSmNZVWlNYXNSNGJ6dzJfcEE0WlFnTmpaMU5UWmxSbjBSUnpKc3QyUS1NRUtTdkNtUTBQR3F1aUZubW9FZndlaXJGZTVwb0pXdHlpNDktb2dpa3JPMVZlNWxfczl2cVcyanFVSmxmRkVFWHMtc1NkcDBKRkpjTnpzNDBtb2dodWY1OHgxamdQcmg2Mi1fWWg0cXhodWNINXBpd1hKc042REtYMVo3YUZ6dUNPZXFRUy1fT0I3STVUSFoyWkd6dWxTN2hTeG96cE9vWk5OeWoyem41WmhuRUhfWGpYOUl0dkZHdlBQMWFaX2s?oc=5",
+      "title": "Middle school student arrested in northern France after making a TikTok threat about a terrorist attack",
+      "summary": "A 13-year-old student in northern France was arrested by authorities after posting a TikTok video making a fake terrorist attack threat.",
+      "original_title": "Collégien interpellé dans le Nord après une 'blague' d'attentat sur TikTok",
+      "original_language": "fr",
+      "source": "La Provence",
+      "published": "2026-09-03T23:14:16+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Online / Cyber / AI"
+      ],
+      "actor_group": "",
+      "primary_event_type": "ARREST",
+      "country": "France",
+      "region": "Hauts-de-France",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Reports the operational arrest of a student for online terrorist threats/apology of terrorism on TikTok.",
+      "related_articles": [
+        {
+          "title": "Middle school student arrested in northern France after making terrorist attack threat on TikTok as a 'joke'",
+          "original_title": "Il menace sur TikTok de commettre un attentat pour « blaguer », un collégien interpellé en pleine nuit dans le Nord",
+          "original_language": "fr",
+          "summary": "A 13-year-old middle school student was arrested in the middle of the night in northern France after posting a video on TikTok threatening to commit a terrorist attack allegedly as a joke.",
+          "published": "2026-09-04T17:49:50+00:00",
+          "source": "Ouest-France",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPMjJsWWdZSm52S2ZvXzNkU3lMMXl6a2ZvNElvSXp0c2pPUHVaMVk2NjEwSFc5WGtUY3JlWHNVZ2JYVTF2a3BvcUpEYVpkOWkxWW9SU29mbDVITHFnYmpXV3dxLVVYVFlHUjZJdko1TTNGUjhTTF81QVROLTQzblZIODlhWHBtSTRkN21oNFlZRlRoSU9QQ2dtbkVrWjBnQWxNejhuRzRSaXhDMGEzckJpU2hYY1UzOEhyZExtS3BvU1BMMHNYNXJhSjlSQ3dKcWJvamtvTmFpcUJWYURDbnBmam5BR1FrUFB1cmd0S0pWSE4wdlZTbENyWVREYXJiaXl3ekhmZ2RYa0EtNWRtMnpzdUNOV00xSXhHYVVkWEVOTUlOUQ?oc=5"
+        },
+        {
+          "title": "Nord: 13-year-old middle school student arrested for making TikTok terrorist threat 'to amuse classmates'",
+          "original_title": "Nord. Menace d'attentat sur TikTok « pour amuser ses camarades » : un collégien de 13 ans interpellé",
+          "original_language": "fr",
+          "summary": "A 13-year-old student in Nord was arrested after making a bomb/terrorist threat on TikTok.",
+          "published": "2026-09-03T23:14:16+00:00",
+          "source": "Le Dauphiné Libéré",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOVNnbldMQ25wdkNENTc0Nm5wWllZbU5hMmhMdkNIQTB0cHQxd20ydEdqeDlqbmw0OFBrWEF1UDdYbXdYQlNBaWo0MXNYNFByTWtaWDVhN21hSmFlMy1fd3VMZ01zUkNQYUhQeDRJX3ZhZC1UWUI1dkNnbDVzOHpTYU9OUXd6NXZoZ2hKUXNpN3VYY0tYcHo1ckpoX01HVXJENlFVcThjdDBBMy1XWVRHRmNYVWFRbmtPV3N1a2RKcFExWVFTeUFTRHNUanFuSG9TT2F2dTB0SF9LLVZOTHNfVA?oc=5"
+        },
+        {
+          "title": "Nord: A middle school student announces an attack in a TikTok video and is arrested for apology of terrorism",
+          "original_title": "Nord : un collégien annonce un attentat dans une vidéo TikTok, il est interpellé pour apologie du terrorisme",
+          "original_language": "fr",
+          "summary": "A middle school student in the Nord department was arrested after posting a TikTok video announcing a terrorist attack, facing charges of apology for terrorism.",
+          "published": "2026-09-05T10:48:15+00:00",
+          "source": "CNews",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb0VjUWNfYWl5QTh1N2lGVzMzZWlWbUhCOXVGdGxmNkFLU1gzUkpyRWxQb3hlVWZ0OVJXYnBJTlc0bFN4ZUhZMmVybm01VVdBQ0lIVlE5U09qdldIUWV6QnpwZjZxRF9QZ3Z3clVFcXVGRGJIYnlhbklFaGNMWWhQeVhFYS1acE5FTDgxR0Vmdm1hVWwzVGJkQVFQVFFzVFZzbEdxNHd0aDA4QkM3NS1qN9IBtgFBVV95cUxQanJjZFV0bmFxV19VZmFmUUtSMl91VENQQU9FbnZuR1U0U282YVBEcm1GR3A1aDVwQmdmVWxqYnQ1bW83MkY4cUh1R0pZWDJYbGtTTW5Sclh2ZzJ5dHVLdkwwd3htZDF2bktWNGNDTGExcGdSMUtCSldEZzJUbnc1UmM4dlRtQk9HOVVLa2lXV1dIVjM0ay10Sjg1anBoMjVoVklKb1M1VklzX0I2S3pHYnV3OWYtUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e77c20646cc5c136",
+      "incident_id": "inc-32cc117a18a33751",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YUU1qVDgxcXNqQS1MekRjMTNXTld6VEdKZDBXdzZQNlNLczRlQXZNNmVmOVZ0ekxKbkE4WDY2aElOSmEyZ1d4aExSMTh1cjQ?oc=5",
+      "title": "Security Forces in Aden Arrest Houthi-Trained Cells",
+      "summary": "Security forces in Aden have arrested terrorist cells that received training from the Houthi movement to conduct attacks.",
+      "original_title": "عدن.. ضبط خلايا تلقت تدريبات حوثية لتنفيذ أعمال إرهابية",
+      "original_language": "ar",
+      "source": "الساحل الغربي",
+      "published": "2026-09-03T21:16:54+00:00",
+      "category": "Arrests",
+      "categories": [
+        "Arrests",
+        "Counter Terrorism Action",
+        "Terrorist Financing"
+      ],
+      "actor_group": "Houthis",
+      "primary_event_type": "ARREST",
+      "country": "Yemen",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Counter-terrorism arrests of militant cells linked to the Houthis.",
+      "related_articles": [
+        {
+          "title": "Aden security forces dismantle Houthi terrorist cell and thwart sabotage plots",
+          "original_title": "الأخبارية | أمن عدن يفكك خلية إرهابية تابعة للحوثيين ويحبط مخططات تخريبية واسعة",
+          "original_language": "ar",
+          "summary": "Security forces in Aden successfully dismantled a Houthi-affiliated terrorist cell and thwarted extensive sabotage plots.",
+          "published": "2026-09-04T07:11:18+00:00",
+          "source": "عين عدن",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGVW1PMW44dFFEUDF0S2JBXzhjeWVUZ0dCYk5oaC1yN1Q5RDBrWWhpeDMwVElhLWZrLUcwMENCeG03cndodWJqZExsTnNfMVBDdGtRLQ?oc=5"
+        },
+        {
+          "title": "Aden police arrest terrorist cell funded with Saudi Riyals",
+          "original_title": "رواتب بالريال السعودي وغسل أدمغة.. مفاجآت صادمة في اعترافات خلية إرهابية بيد شرطة عدن",
+          "original_language": "ar",
+          "summary": "Police forces in Aden arrested members of a terrorist cell and uncovered financing operations utilizing Saudi Riyals.",
+          "published": "2026-09-04T21:07:25+00:00",
+          "source": "المشهد اليمني",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsN3lsaDR1RW5OTU5Rd1FLb1NqQlhJd0VWZHVSZlMxZnYxS3hsR1lpcEdBZHVqLWhYd01GY1RKMVg0WFRqbi1IS2VQb2VSdDN4XzFhWXB6WUFwZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "135781becca35e9f",
+      "incident_id": "inc-ee1ddb89fc1b9187",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNak9KM3I0MURJTTBiRm45OFUtQVlpMTd0cHlyWHMzTEhQaGlBaWVRenVrUEZ4REJyOGtDOWd1eXJUWXZNS2pzUHZwTk1TU25xdmlydy1DdXRiNWk2T2lmbHE4azJjWWdwZ3JCVUgteE1JVlI1VF9TeXloT2pLSWY0dkFtanRuY1ZjYVhpVHpFTE5INko1RkF0VnltZ1HSAZwBQVVfeXFMTWpPSjNyNDFESU0wYkZuOThVLUFZaTE3dHB5clhzM0xIUGhpQWllUXp1a1BGeERCcjhrQzlndXlyVFl2TUtqc1B2cE5NU1NucXZpcnctQ3V0YjVpNk9pZmxxOGsyY1lncGdyQlVILXhNSVZSNVRfU3l5aE9qS0lmNHZBbWp0bmNWY2FYaVR6RUxOSDZKNUZBdFZ5bWdR?oc=5",
+      "title": "Terrorist Preparing Attack in Turkey Eliminated in Istanbul",
+      "summary": "Turkish security forces eliminated an ISIS-linked terrorist in Istanbul who was actively preparing an attack.",
+      "original_title": "В Стамбуле ликвидирован террорист, готовивший теракт в Турции",
+      "original_language": "ru",
+      "source": "Report.az",
+      "published": "2026-09-03T21:02:16+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks",
+        "Weapons"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Turkey",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Counter-terrorism operation resulting in the elimination of an active terror suspect.",
+      "related_articles": [
+        {
+          "title": "Terrorist preparing attack in Turkey eliminated in Istanbul",
+          "original_title": "В Стамбуле ликвидирован террорист, готовивший теракт в Турции",
+          "original_language": "ru",
+          "summary": "Turkish security forces eliminated a terrorist in Istanbul who was actively preparing an attack in the country.",
+          "published": "2026-09-03T21:15:16+00:00",
+          "source": "Report.az",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNak9KM3I0MURJTTBiRm45OFUtQVlpMTd0cHlyWHMzTEhQaGlBaWVRenVrUEZ4REJyOGtDOWd1eXJUWXZNS2pzUHZwTk1TU25xdmlydy1DdXRiNWk2T2lmbHE4azJjWWdwZ3JCVUgteE1JVlI1VF9TeXloT2pLSWY0dkFtanRuY1ZjYVhpVHpFTE5INko1RkF0VnltZ1HSAZwBQVVfeXFMTWpPSjNyNDFESU0wYkZuOThVLUFZaTE3dHB5clhzM0xIUGhpQWllUXp1a1BGeERCcjhrQzlndXlyVFl2TUtqc1B2cE5NU1NucXZpcnctQ3V0YjVpNk9pZmxxOGsyY1lncGdyQlVILXhNSVZSNVRfU3l5aE9qS0lmNHZBbWp0bmNWY2FYaVR6RUxOSDZKNUZBdFZ5bWdR?oc=5"
+        },
+        {
+          "title": "Footage captures shootout between police and terrorism suspect in Sultanbeyli",
+          "original_title": "Sultanbeyli'de terör saldırısı hazırlığındaki şahsın polisle çatışması kameraya yansıdı",
+          "original_language": "tr",
+          "summary": "Security camera footage captures a violent clash between Turkish police and a suspect preparing a terrorist attack in Sultanbeyli, Istanbul.",
+          "published": "2026-09-03T21:02:16+00:00",
+          "source": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOREphOXNYS2NqMGpZLVBqRmFaMjJfMHNGTzRyWUYyTjBUcUVwblhNbUNSU0p2amFlc1F1a3pod05DUG94SmZ3SnJ6X2ZUQVZjT0VqeUtVTnVqVnd4MFpTTnhUSUp3cU9OQWNZWkxybzltOVJybnRQUVhEeFhFS0FVRzZLT19IWDlZMmJoXzNuX2NQYXhVeGZCNmhRTGN2UVczMjNXMVpOTldZaXNrel94aXVKaDNBQWQ4R2pwblpYOFFFLVhWU3pJS2YzamdvZw?oc=5"
+        },
+        {
+          "title": "ISIS militant suspected of preparing a terrorist attack eliminated in Istanbul",
+          "original_title": "В Стамбуле ликвидировали боевика ИГ *, подозреваемого в подготовке теракта",
+          "original_language": "ru",
+          "summary": "Turkish authorities neutralized an ISIS militant in Istanbul who was suspected of planning a terrorist attack.",
+          "published": "2026-09-04T01:15:00+00:00",
+          "source": "life.ru",
+          "url": "https://life.ru/p/v-stambule-likvidirovali-boevika-ig-podozrevaemogo-v-podgotovke-terakta"
+        },
+        {
+          "title": "Terrorist Neutralized and Items Found in Istanbul Police Shootout",
+          "original_title": "Polisle çatışmıştı! Öldürülen teröristin evinden bakın ne çıktı",
+          "original_language": "tr",
+          "summary": "Turkish police clashed with a terrorist in Istanbul who opened fire during an operation, resulting in the suspect being neutralized and items recovered from the residence.",
+          "published": "2026-09-04T07:49:11+00:00",
+          "source": "Yeni Akit Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmpISEJxVjJnNWRsRFd0MXNsWEpEZkZRU2RqRVVjblU5bnVWdmxxQjBaVFpzSTJ1R0gwNW5OdXFfTHN1bm4yMHFXejF5X1IwMW96N01uYzNzVU9uSnVwRE52SXJfNTUwbmFWMXZBUnJwYUJ4N3JlTE5DNG8zTXVJLXU4M2tmN2diLVYyMERpeGRVR0FLalRuV0lxRS1EZW9ON29KZmNwYkRVSUtpRHfSAaoBQVVfeXFMTzRIcnAwUXVsZTdiaG5hdWhXLVViV05FdW5STTN1UFdiUHZraFBFZi1pZklCdDJYMEhMWWdwS1pfQkNIZnk3cHBnVjNxU0JjZHhlSXNDWUFFZ3R0OEMxcG1SX0UxXzg4azRkVndqWXlxUmpLNHJ4TENBZTNBQUJGRmUwdm1tcDhSczg4bTBZbV9pSy1lV1BoSFl6NHFSRnFETl9KdzlPR0pKeGc?oc=5"
+        },
+        {
+          "title": "Terrorist Clashing with Police in Sultanbeyli Killed",
+          "original_title": "Sultanbeyli’de polisle çatışan terörist öldürüldü: O anlar kameralarda",
+          "original_language": "tr",
+          "summary": "A terrorist who engaged in an armed clash with police forces in Istanbul's Sultanbeyli district has been killed.",
+          "published": "2026-09-04T08:58:00+00:00",
+          "source": "kayserihaber.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtRGxoMmlPdFE4LUwwOTBzam1zU1kwTUd0UFZCSXdIX054TFFYcVpVd3QyMnlKS3F2SkVjb2tFUEJISGhBUmpHNWVfc0gwb3ZsdE4yVzQzemVIMmo4S1M1RU1JblRfbkQ0UW5BMXhtVUpZQUo3U2xXcTlwSnc?oc=5"
+        },
+        {
+          "title": "Terrorist attack plot thwarted in Istanbul security operation",
+          "original_title": "Son dakika: İstanbul’daki terör saldırısı planı engellendi!",
+          "original_language": "tr",
+          "summary": "Authorities successfully thwarted a planned terrorist attack in Istanbul during a security operation.",
+          "published": "2026-09-04T08:14:40+00:00",
+          "source": "Yeni Asır",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLThSSzJKTUQzTGhaTlFGejNPNS1zcXpWQmthcS1nLTJiWHBORVRKN3F3Y2JwQ01WWXhzUzl2U3hQNkY1YkR3WHJGWDVGdHlDbmNVT3N4cVhKSDhmZVBrWEUwY3hKVlEtTjQ1c1FZbUlRd2paT2Q1Y0tCWGhKWjBfWmNHOTNsVEs0UnU2ejFhdG52TUt1c0Jrb2o1aTljUDFOVXQxOA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fca8a05126f54db4",
+      "incident_id": "inc-ee1ddb89fc1b9187",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tQnFXNWVlY3YydW1UUWQ3QVhUc1VFUGxOcGp2OE1BWU9oMWRKRVlDMFdKWENmUTBKNVZZZ3lHdGRZUmp6alkzNHVEdXo5MWpORUc3b1ZGUWFPWnBKY25ScExzVjJVcEh2SlV6OW5lZ9IBdEFVX3lxTE9VYUFaOEM5SGdfUG4ySjJTOUdYWjlJNjhkM3ozcnZUNV82WFRnb2xTZkZGWllmNl9NeDEwQzctNlRoUnhYaHh0bXVqclh6QjYtX1hkWUNjZ1M2ZTdHWmpZSHUxTW5GbzJtSVZNY3VFSjhhX3h3?oc=5",
+      "title": "Daesh Operation in Sultanbeyli Results in Clash and Casualties",
+      "summary": "An operation against Daesh in Istanbul's Sultanbeyli district resulted in injuries and casualties following an armed clash with police.",
+      "original_title": "Sultanbeyli'de DEAŞ Operasyonu: 1 Yaralı",
+      "original_language": "tr",
+      "source": "HaberTS",
+      "published": "2026-09-03T20:23:00+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Attacks",
+        "Weapons",
+        "Arrests"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Turkey",
+      "ai_relevance_score": 90,
+      "ai_relevance_reason": "Counter-terrorism operation against Daesh.",
+      "related_articles": [
+        {
+          "title": "Bloody plot thwarted in Istanbul: Daesh suspect killed in operation",
+          "original_title": "İstanbul’da kanlı eylem önlendi: DEAŞ’lı şüpheli operasyonda öldürüldü",
+          "original_language": "tr",
+          "summary": "Turkish security forces neutralized a Daesh terrorist suspect in an Istanbul operation, successfully preventing a planned attack.",
+          "published": "2026-09-03T21:11:34+00:00",
+          "source": "Yeni Asır",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkpNTmFZMWdmbVBIdVoyTm1kYnY3aXQ2d0w3VF9XdjNFaEdheW9kVlNPV3I4bVBlazkyNzROcTF5N2R4OUEyMlMtc0ZzSnlkWGtXNXRreVBzRF93Y1BLX20xYnAyRnBMb3cyamhUTVV5VUk0d2hMTkVZeGc4MVpDV0cza3BnZDJ1QUJkeFdVNGtaaEtaY0xIT0swcThpZm9iNmR0a2RGNC1sOFktMHBrU05GMA?oc=5"
+        },
+        {
+          "title": "Clash Erupts During Daesh Operation in Istanbul",
+          "original_title": "İstanbul’da DEAŞ operasyonunda çatışma çıktı",
+          "original_language": "tr",
+          "summary": "A shootout occurred between security forces and suspects during a Daesh counter-terrorism raid in Istanbul.",
+          "published": "2026-09-03T21:22:00+00:00",
+          "source": "Manşet Haber",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFFsbEJUSHRSWVIyd3lPNmVHbkdzLTN4bUJMR05TakdqLUtZSW1MbnpUbWlMSkVMVG1TZy1mQzd1RHlMN1N0VlVOTjJycG8tNGNCWG9lTEx4aGVWMXhwUllUYUpldlVOV0xUM1hXcXgzQ0dzMEdPdWhpZV9oQXBBekRFU21uZ1Mwb0xNbmJidTdKSm1oTDRUVHgyd1hGaE1JLVdtZ05ESk1OeXFiWm5uZ2RiQko5am8?oc=5"
+        },
+        {
+          "title": "Daesh Operation in Sultanbeyli: Suspect Clashes with Police",
+          "original_title": "Sultanbeyli'de DEAŞ operasyonu: Şüpheli polisle çatıştı",
+          "original_language": "tr",
+          "summary": "During a Daesh counter-terrorism operation in Istanbul's Sultanbeyli district, a suspect exchanged gunfire with police.",
+          "published": "2026-09-03T21:35:29+00:00",
+          "source": "Bursada Bugün",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZE1SSnJtci1tcUFwSlRUbUQwNElhOGo3NDVtQ1d5TnF0RnJxQzV2bUxBeWFkdmFCWW80cFV5YTJmMXRFYjdHU2QwNFRFWkV0ZldzSHA1WkpPdDB3VXVQbVJ0bGNWeGV0Z25nazFNbVF6Z3dlU3NNS3BzOUg3Z0ljS2tjZ05nS091V1l1d2VwRTl1aWc2RFh1ZThmWEtkbGRmWGVUatIBpwFBVV95cUxPVEhtdmVxdUxTTDZKRlZQYjJWUTlkV25CbWpsV25nOWI5em1qQmljUDhfNjBqaVJLSTNzUmFaeVNHOFhQZ19WaUR2ZFgyb1h3b1l0aFJOb213MDFCMksxNlN3aFV2R2pmc0E2MTFnMm9FTVZCQ00wYU13MXZQRHFkTzB5TWRSQUtKenh1Nmo1ZDExZHVHSGFwQ3RiaGZvZnRIT0JDemZ5MA?oc=5"
+        },
+        {
+          "title": "Daesh Operation in Sultanbeyli: 1 Injured",
+          "original_title": "Sultanbeyli'de DEAŞ Operasyonu: 1 Yaralı",
+          "original_language": "tr",
+          "summary": "An operation against Daesh in Istanbul's Sultanbeyli district resulted in one person being injured following a clash.",
+          "published": "2026-09-03T21:50:00+00:00",
+          "source": "HaberTS",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tQnFXNWVlY3YydW1UUWQ3QVhUc1VFUGxOcGp2OE1BWU9oMWRKRVlDMFdKWENmUTBKNVZZZ3lHdGRZUmp6alkzNHVEdXo5MWpORUc3b1ZGUWFPWnBKY25ScExzVjJVcEh2SlV6OW5lZ9IBdEFVX3lxTE9VYUFaOEM5SGdfUG4ySjJTOUdYWjlJNjhkM3ozcnZUNV82WFRnb2xTZkZGWllmNl9NeDEwQzctNlRoUnhYaHh0bXVqclh6QjYtX1hkWUNjZ1M2ZTdHWmpZSHUxTW5GbzJtSVZNY3VFSjhhX3h3?oc=5"
+        },
+        {
+          "title": "Clash with IS/Daesh suspect in Istanbul leaves one civilian injured",
+          "original_title": "İstanbul'da DEAŞ şüphelisiyle çatışma: 1 vatandaş yaralandı - Asayiş - Görsel",
+          "original_language": "tr",
+          "summary": "A counter-terrorism operation against a Daesh suspect in Istanbul resulted in an armed clash and one civilian injury.",
+          "published": "2026-09-03T21:06:32+00:00",
+          "source": "Elazığ Hakimiyet Haber",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcFgtZnYxTXBTc1ZEdGlMT3VpNWVLenNUOElrQ2NJRFh2Z1k5b0FvOUhINlVIdllYTjY5T0FLNWRNejdUV0JXdnVnb29pYXVpakVZMmpzbWotUGdUSkhFdHgzTjBhNmZvOXBSRjByRHVsSXNpb3FIY18zZ1RRYmlUTzF6NFB0Zi1feWZkWEl4aEswYzA5bFdLdm5QaE56Y09fT204QTJR?oc=5"
+        },
+        {
+          "title": "Turkish Security Forces Neutralize Daesh Suspect in Istanbul",
+          "original_title": "قوات الأمن التركية تحيّد مشتبهاً بالانتماء إلى تنظيم \"داعش\" الإرهابي بعد إطلاقه النار عليها بإسطنبول",
+          "original_language": "ar",
+          "summary": "Turkish security forces neutralized a terrorism suspect linked to Daesh after the individual opened fire on police in Istanbul.",
+          "published": "2026-09-03T21:50:24+00:00",
+          "source": "TRT عربي",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wa2NhdXdQRWM4ajRmMnhrSkNTN2ltM1YwNkd4TzhLQzRTUFdWLVRHMXd2VEVONTNGUmc5U3dFUzlfV3hoYTFMbEFQQVZock9jdzBKNjBrTGg?oc=5"
+        },
+        {
+          "title": "Daesh Operation by MIT and Police Leads to Clash",
+          "original_title": "MİT ve polisten DEAŞ operasyonu! Çatışma çıktı",
+          "original_language": "tr",
+          "summary": "Turkey's National Intelligence Organization (MIT) and police conducted a Daesh operation resulting in a firefight.",
+          "published": "2026-09-03T21:57:35+00:00",
+          "source": "Haber Dairesi",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNemJSSi1vUVBWTXk5b245LWJacjd5dmpYS3BaZnJfemd5N2V6azI4NnhiNF9HbkVnSWZhQzFQYmNYbHJTaEdDWjJOTDh0clRNNW9mdy14a1FZMERIQWF5T2h5NWlZa1ZiYnY1S0tHbnA2bmRQMmQ3WmY2bVdMMlRlaVJnSFlPZTNudUNERFZCQdIBnwFBVV95cUxQMnBlN0pfSkFmQVE3aUphWEdEbzJ4Rk5DaTdZU1ZlbnVZY3MxOUVuWW5QS0xVeFFIQ1AtVndhMU9SdF81eF9rVWxVb2dZQUd5SkRQeUtsWTQxTWRZYVFyajVTVG4tSV91cE8tUmpXZkdpY0lPVXVoYld4YTNVejhleEp2RGNTcThrdUdTWlJ3YTJ1RFdHLWQ4LTZmVXJvRUU?oc=5"
+        },
+        {
+          "title": "Turkish Security Thwarts Attack Plot in Istanbul",
+          "original_title": "الأمن التركي يحبط مخطط هجوم في إسطنبول: تحييد مشتبه به مرتبط بداعش فتح النار على الشرطة في سلطان بيلي",
+          "original_language": "ar",
+          "summary": "Turkish security forces neutralized a Daesh-linked suspect who opened fire on police in Sultanbeyli, thwarting an attack plot.",
+          "published": "2026-09-03T22:13:09+00:00",
+          "source": "newturkpost.com",
+          "url": "https://news.google.com/rss/articles/CBMi9AVBVV95cUxQV2FINmVHdl9VMk15YjRZeEdJeU00Zl9tbUM5WUFLanAtYTJ3TmZTcHplRHprVnNkbkt5ZTVLaG1SMHBTa1pyMlZ6NEE5ejE4S0R5R2paUzRTTS10OG0tdF9jNUhhSDU5RXpEQlBWVWFNblJEdmdKQk9QYlpucjh0UHFyWmxQNjRNYUlKV1JOQ082aTNHTUF5RDJMcEt6b2xpUTV6MlNBMkktVjdFUW9sS1ZsQXdwMDFtdjJNOGZldDZpSmEzOUFNOWFHR3FWZjg2ckVUN2g5VnUzS1Z6V1FBbl9Ld1ZzS29WUDJtWEhLcFdrU3ZRZFdfNVIxZHNZcEJHTkZmbU1OWEJ4cDlCUkp5MDhNdHhaOUhRSUpFeVlkanVXMW1UWF84NGFjNzJYTnRYZ1JtVmtWWUFwOURUazlldHdxSzg2SU1jWnlaQVUtUmkzUTRiYWtEaU9wbEdqWUc4bUY0WnJEc2RORXNqVnF1N1djYy1lTW93ZFBoSUFNNDlTazRiblMwR2lUZE5FbUd6U3RUS0xKT3RFSkQzNGJPcHRndmxuTWhuU2luOGF2TVE5MTh2SnhMcW9uU19JTXNSOUExVG9sYmJHWkQ2dnhHTjlWT3FQcFZ0ZGtBRFJobGpUVG9hVkF0T3p3R3hlTzg2b2NISmt5eXNkREVHbDN1Tm1iRExoYjcwSC0tQV9ZWUdLRFlOeGszMXpjcS1FWmotNmFHaFhCWFZ5LWpCNHN2WlV0X1RBRUhJLU1jTmNBS3daRmtJYlBGcUZFaFMxUnotZEJ0VXpZdlk4a0RMem9tekl3SHVFNmtWSkRuNWtuUnI2dWRsUUxFUXVVcml1NEJhZzJDWTdieVJlbGFvelNucEZIa2dZSEh5WDBsakFOaHIxOC15TmpvMW9TLVRLMHNLai1ZQ2tvZXFUbVV6Yk9PanJOWlVOaG9XSU1VR280RVU1dGo2azZHak5TSF94dGlzWDBiLUhlMEwyalBmSHRhanBpbUc?oc=5"
+        },
+        {
+          "title": "Bloody Attack Prevented in Istanbul Sultanbeyli: ISIS Suspect Opening Fire Shot",
+          "original_title": "İstanbul Sultanbeyli'de Kanlı Saldırı Önlendi: Ateş Açan DEAŞ'lı Vuruldu",
+          "original_language": "tr",
+          "summary": "Security forces prevented a planned terrorist attack in Istanbul's Sultanbeyli district, neutralizing an ISIS-linked suspect who opened fire.",
+          "published": "2026-09-03T22:34:43+00:00",
+          "source": "medyahaber.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd24za3k1TmJrdnNnV0o0NlFXM1NxbGt5SUxENmpVOG9TcXd1ZDRDemx4WkZ3M3QwdEw2OWxmVms0ZnN0cmh6OTIxU2V6WDRpZzJXLUJHVmtXdm9LOW9kVEZVR1RLbTZYaUJ4MjBtMmQzSjNxMG9yekxQMElFQVN1cW9Cb2NWLXRlby1PdXEtRW1DVXZDTDYtdnVrR0Nsck1YMGV4VG9fYkswYmZnZkE?oc=5"
+        },
+        {
+          "title": "Suspect Wanted on ISIS-Linked Terrorism Charges Neutralized in Istanbul Operation",
+          "original_title": "İstanbul'da DEAŞ bağlantılı terör şüphesiyle aranan kişi operasyonda etkisiz hale getirildi",
+          "original_language": "tr",
+          "summary": "A suspect sought under terrorism charges for links to ISIS was neutralized during a police operation in Istanbul.",
+          "published": "2026-09-03T22:50:00+00:00",
+          "source": "Yeni Ankara",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZzU1V1F4Nk1EbHdvZDlYYXpLOVNjcXE5b3l6Y01yWUoxZzZiRDZ0SHEwQ2Exdk9pZklZZFVJU21hdWZQaDVHMzhzVTZ3TE93MTUzTksteHFyMFlJcHhxMUtiUDV5dzRRZmpFSnp0ZHFMTlVJSUZKS0h5N2dwbWtIWThlRkFCZ2lWZ1RDczFMSXJvN3haN0tHcHJBemd0NmdDaE05S0p3UjlQR2UybUgzYV9Ccm9fVjJPSUxBS1NfSVZrOFdUUXdDVUFqdk9TWTTSAdQBQVVfeXFMTmcyYmg1TjNoUE1ocnkzcGRKeVM0SW94T3VLenVGZjRwTVFIMXVuVEFEeHc3TG1EWU5Xcy02NTRQTjU5N24zNVBIdHJCTXpiZ3RFSm8zZXJFMTdZZVFEQmNQVmNUTk0tY29DVnJJSnFfZmt4RW9HZHNBWk0xM1B5QWpNSXRUdHh6YndibnBtMVBDd2I2OUlORHpHaG9scjJ0UHdiM2s1VHQyTXlCS2hOeFFwUXpvU1cwMW8yTzhhQkFpc091LTVzR3ZQdFhmSDZ1VjZVTEo?oc=5"
+        },
+        {
+          "title": "Turkish Police Neutralize an Element Linked to 'ISIS' in Istanbul",
+          "original_title": "الشرطة التركية تحيد عنصرا مرتبطا بـ\"داعش\" في اسطنبول (فيديو)",
+          "original_language": "ar",
+          "summary": "Turkish security forces neutralized an individual linked to the ISIS terrorist organization during an operation in Istanbul.",
+          "published": "2026-09-03T22:52:30+00:00",
+          "source": "صحيفة أحوال الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBZSjJWZ1NlNXpPakFBMkJJd3pGZDVIRWVRSlpkS2dua2pYWVlpWHY4ZmZTVk94eVU1amdhQk5rTWdpY0dyYXU0?oc=5"
+        },
+        {
+          "title": "Clash erupts in Sultanbeyli: DAESH terrorist preparing attack neutralized",
+          "original_title": "Sultanbeyli’de çatışma çıktı: Eylem hazırlığındaki DEAŞ’lı terörist etkisiz hâle getirildi",
+          "original_language": "tr",
+          "summary": "A DAESH terrorist who was preparing an attack was neutralized following a clash with security forces in Sultanbeyli.",
+          "published": "2026-09-03T21:09:57+00:00",
+          "source": "haberton.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSy1DVTNsdHphNWk4ZUphaWEyNzFkeFVfY2p5cDFQRVRtUnRzZ2pUcDV3OTR1WG03X29xWUdUdnRsWVA5WUttd1NaNVVVbnNXZHlPS1ZwR2UwaUdQUUZMU2s2WkNpMzJkNjhVZUNrTm42c01SclNucW1pemx1dTUwY0ViS2tMZTNDRHRiZURRTThuUlo2R2RVT0tFNVRQNnF1UWJMRmREeDhXZ3UxWHc?oc=5"
+        },
+        {
+          "title": "Footage shows the moment a DAESH suspect is neutralized in a counter-terrorism operation in Sultanbeyli",
+          "original_title": "Sultanbeyli'deki terör operasyonunda DEAŞ'lı şüphelinin etkisiz hale getirildiği anlar kamerada",
+          "original_language": "tr",
+          "summary": "Video footage captures the neutralization of a DAESH suspect during a counter-terrorism raid in Sultanbeyli.",
+          "published": "2026-09-04T07:43:00+00:00",
+          "source": "Avrupa Gazete",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa2NqSGZ2RG1zOW80cXBaQzZYUXNMX0locUMxOXVZY3lhemZnb3JIUTVUT1o1MWtHbVg2cnNLeGJ1cXhxQ2M1VHRjb09rOEJIQkJRNGRiQUhNa0VpcktuM1d2YVVKeFdwVU5MNUw4NHF1dzhNOXNacF9hWnBVRU5xcno2eVJZbHRxUjJwaUZmYmlLMG4xdE9UOVZ1YS1iS2NZcEJfNHNsT3ZPQlhtNVhYN3AyVmZrTGpXck96Mzk2N0Jhdno3OFRN?oc=5"
+        },
+        {
+          "title": "Citizen injured in DAESH operation in Istanbul Sultanbeyli dies in hospital",
+          "original_title": "İstanbul Sultanbeyli'deki DEAŞ operasyonunda yaralanan vatandaş hastanede öldü",
+          "original_language": "tr",
+          "summary": "A civilian who sustained injuries during the counter-terrorism operation against DAESH in Istanbul's Sultanbeyli district has passed away in the hospital.",
+          "published": "2026-09-04T06:49:21+00:00",
+          "source": "Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzRvQ0RjUHJGTUJ4WGc4S01waXJoTWx0QWhTRmFSc1puUmNObU5RVFhzNlZvR2QtVHZzSnpuTEp3d0w4RnNFaElYLVd6RDk1bWFLX3BYRUt3TWxoNU1EQVNyWHdSWHhSUkYxYU4xWlVab3hkUF9naTkxbmItX01YLVh0a3AxTG8yQU02Z1BoaHZrcnQ0ZFc4Y2NvdG7SAZwBQVVfeXFMT180b0NEY1ByRk1CeFhnOEtNcGlyaE1sdEFoU0ZhUnNablJjTm1OUVRYczZWb0dkLVR2c0p6bkxKd3dMOEZzRWhJWC1XekQ5NW1hS19wWEVLd01saDVNREFTclh3Ulh4UlJGMWFOMVpVWm94ZFBfZ2k5MW5iLV9NWC1YdGtwMUxvMkFNNmdQaGh2a3J0NGRXOGNjb3Ru?oc=5"
+        },
+        {
+          "title": "ISIL operation in Sultanbeyli: 21-year-old suspect killed, bystander injured",
+          "original_title": "Son Dakika | Sultanbeyli'de IŞİD operasyonu: 21 yaşındaki şüpheli öldü, bir vatandaş yaralandı",
+          "original_language": "tr",
+          "summary": "An anti-terror operation against an ISIL cell in Sultanbeyli, Istanbul, resulted in the death of a 21-year-old suspect and the injury of a civilian.",
+          "published": "2026-09-03T20:57:00+00:00",
+          "source": "Halk TV",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVZfOThLQ1QtNFoyQ0xZbmJfMEVRTkozcmE3VngtelpLbkRObjFaMUJDeHZ3TERNUHFTc1dkQzZlTFRtVjdOTkNTdTNkcTFIV2xKaTZPUUtyb0c5Vm5GMm9zWjJPaG91N09KazFyR0NkbGF0V00yUTJEMEhMVFVXdTI5clRUcGl3YmtzY0NVNkxWVW4xck5YUVRCWE1uV0JCRFZFMkJFeHE?oc=5"
+        },
+        {
+          "title": "ISIS Suspect Neutralized in Istanbul Operation After Firing on Police",
+          "original_title": "DEAŞ operasyonunda polise saldırı",
+          "original_language": "tr",
+          "summary": "During a counter-terrorism operation against an ISIS suspect in Istanbul's Sultanbeyli district, the suspect opened fire on police, resulting in a shootout where the suspect was neutralized.",
+          "published": "2026-09-03T20:23:00+00:00",
+          "source": "Habertürk",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUx2NWQ2eUVoUXNObnN5OVB5bUhOazUwNzlrbFVkek5nUWJoeTNyamFQWG1McVZCSE5YaDBuVkxDcWk4TDhGbkNnMlJSSjJ3SWdmc3hYMzlWVTV2Sm1qMG4xSzhWUmo1MjZaM1BSYjFyanRxekprWGJSeUtOTTlhQ29oRVk0enRaS1VLNGhB?oc=5"
+        },
+        {
+          "title": "Sultanbeyli'de DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi",
+          "original_title": "Sultanbeyli'de DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi",
+          "original_language": "tr",
+          "summary": "Sultanbeyli'de DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi Bursa Saati",
+          "published": "2026-09-03T20:40:41+00:00",
+          "source": "Bursa Saati",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTXhqNV9vV2hYZmNIeFBLSkM3VVgweEQta3h4alNqTXl6VnFNOTRsYjZDYU5Ob3lTTUQ0UkNFX3dlS0NpbGxpTWpNd29oUEZtcG9QT3hSYkR0dDg4Qmw3dnYwZ3JzaHVLX2dJRXI1alRJV2dLMlhDUHkwd3FKY25mNWZSR2xMTldaMTJDdm43TEhCWVFDczBPZ09sY082bkpyZzRNWWR5UHo5RGJ4U3lPOEphSGvSAbQBQVVfeXFMTU14ajVfb1doWGZjSHhQS0pDN1VYMHhELWt4eGpTak15elZxTTk0bGI2Q2FOTm95U01ENFJDRV93ZUtDaWxsaU1qTXdvaFBGbXBvUE94UmJEdHQ4OEJsN3Z2MGdyc2h1S19nSUVyNWpUSVdnSzJYQ1B5MHdxSmNuZjVmUkdsTE5XWjEyQ3ZuN0xIQllRQ3MwT2dPbGNPNm5Kcmc0TVlkeVB6OURieFN5TzhKYUhr?oc=5"
+        },
+        {
+          "title": "Sultanbeyli'de terör operasyonu! Bir şüpheli etkisiz hale getirildi | Yerel Haberler",
+          "original_title": "Sultanbeyli'de terör operasyonu! Bir şüpheli etkisiz hale getirildi | Yerel Haberler",
+          "original_language": "tr",
+          "summary": "Sultanbeyli'de terör operasyonu! Bir şüpheli etkisiz hale getirildi | Yerel Haberler GZT",
+          "published": "2026-09-03T20:41:23+00:00",
+          "source": "GZT",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVnRYT1l3RGZUWF9XX3JfS1hZYVVmR0doSUpKRllwQVBJam1lUncxQzhOcVlKUV9fMkNBQW03OFdzZGhRQnZPRGhyT2d3X2hDdm55ZkVXeTdIdVExY0VYbjg0bDlVTDB6T1JvcXRlNEJpUUZtbE1kUENQVHNzeVRYeDZPdS1yalRmcmdKS0ZHVVRzaWYxQ2VwaGxGUVY0Zkc1Y1E?oc=5"
+        },
+        {
+          "title": "DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi",
+          "original_title": "DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi",
+          "original_language": "tr",
+          "summary": "DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi memurlar.net",
+          "published": "2026-09-03T20:44:00+00:00",
+          "source": "memurlar.net",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1pmOHc1a1hWVjlpRGxMb0Rid1FNTkl4MGxmOVI3dlZob3YzbExPTUpUMXVPZEdSNTBjNGhfZWdQQ1JwZU92THJPRzhZX3Z0WjFOcnNNMGxtbUExdXRpNklfQlluZWh4b0V4N01xWEtxUjdmcUxSa0tKd25CbTI5Q0dNWGw5X2VLRUc1ejVCOWFCWHRxNTZ0UmFwWWdWVWJTZUNXeWpKbXFZLW01cGl3SGxLQkk5V1XSAbcBQVVfeXFMTk9aZjh3NWtYVlY5aURsTG9EYndRTU5JeDBsZjlSN3ZWaG92M2xMT01KVDF1T2RHUjUwYzRoX2VnUENScGVPdkxyT0c4WV92dFoxTnJzTTBsbW1BMXV0aTZJX0JZbmVoeG9FeDdNcVhLcVI3ZnFMUmtLSnduQm0yOUNHTVhsOV9lS0VHNXo1QjlhQlh0cTU2dFJhcFlnVlViU2VDV3lqSm1xWS1tNXBpd0hsS0JJOVdV?oc=5"
+        },
+        {
+          "title": "Sultanbeyli'de DEAŞ Operasyonu: Saldırı Planlayan Şüpheli Etkisiz Hale Getirildi",
+          "original_title": "Sultanbeyli'de DEAŞ Operasyonu: Saldırı Planlayan Şüpheli Etkisiz Hale Getirildi",
+          "original_language": "tr",
+          "summary": "Sultanbeyli'de DEAŞ Operasyonu: Saldırı Planlayan Şüpheli Etkisiz Hale Getirildi Haberler",
+          "published": "2026-09-03T20:45:16+00:00",
+          "source": "Haberler",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaDRqSVFUQ0xHLXlFczdnMlpBUHZtWEZLTFBiUTFmcy1ubHNKd01DaV8tdXh4b18tSXdVNjF3d05BRWpkX205UV9KZzExaUhyWGQ1bElYZ1cweFU0dWJMUTBOdzRwZjJzZHBWM2p1eVBteHk2dk00WVNZd05YYmRkQUV5eFFDS0hOclZMaElTU3BKMjdSVjNPNDJPcl92THRs0gGcAUFVX3lxTE80Y3dJZzMtVWlTMEZoNE1aVXlTRnBERDVCd0gtTjhkaEp3bmpENjlPSVl3X0I2X3QtZFY1V2ZCQkxTTlk4Wm9YN2kwYnU3VW1heXZ5WUhmUkVnMm1iUUFrTUxOaDJqQW53MEJRY196Y1pkcl9oRjZGdkQweVFQMEtnYmJtQy1BZ19Bel9KRUZtV1FtRHR3LVhWNms3dQ?oc=5"
+        },
+        {
+          "title": "Sultanbeyli'de DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi",
+          "original_title": "Sultanbeyli'de DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi",
+          "original_language": "tr",
+          "summary": "Sultanbeyli'de DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi Hürriyet",
+          "published": "2026-09-03T20:46:00+00:00",
+          "source": "Hürriyet",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblZqT0RobFA1blRiejVIc3A5SWxnZ2doeXJBQUNSWXpERnUzcE5ub1RzN1lHVUp4WFNNYlJMcEVmdVBEMFJaaDdvaDRIQU42dG53bHNXNzdZMElMT2JtMno1V2dzLXVDZl9mWUxDd1Jhb2VodFJjWmtDbDBtYXJIYThiX1ZMNDFYdDJOYjNmMXJzWlNHcWE1cVRITVEtYm4wNmo5TDktcEtNXzkwV0d1TlYzTEJFU1hPZ011UUc3aV9IQQ?oc=5"
+        },
+        {
+          "title": "Sultanbeyli'de DEAŞ operasyonu: Polise ateş açan terörist etkisiz hale getirildi, 1 kişi yaralandı",
+          "original_title": "Sultanbeyli'de DEAŞ operasyonu: Polise ateş açan terörist etkisiz hale getirildi, 1 kişi yaralandı",
+          "original_language": "tr",
+          "summary": "Sultanbeyli'de DEAŞ operasyonu: Polise ateş açan terörist etkisiz hale getirildi, 1 kişi yaralandı Takvim",
+          "published": "2026-09-03T20:46:25+00:00",
+          "source": "Takvim",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZnVSYTVRb1lGek9FN3NNSHpRMHU5M0hTS1ZZaG4wXzlGUVFBdnVKcjE3ai1IM0ZhXzZFQ2g4bWh3Sy11NEJxYXdqUmUxRnhjU19oNkdHVGRzVS1XcDhEelp3R2kwSkN6TUpCNi1aV0ZXOXg4WE5GME83VXB2YUl5NUxSc2MyQUxndUhrSENteGNJU2lRbFF5VUU3LUY5Z3NFNnBZZEhCaUVjdDEtWUFWMTZ3?oc=5"
+        },
+        {
+          "title": "Sultanbeyli’de DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi - İSTANBUL",
+          "original_title": "Sultanbeyli’de DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi - İSTANBUL",
+          "original_language": "tr",
+          "summary": "Sultanbeyli’de DEAŞ operasyonunda polise ateş açan şüpheli etkisiz hale getirildi - İSTANBUL Mersin Haber",
+          "published": "2026-09-03T20:47:23+00:00",
+          "source": "Mersin Haber",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40djZGdjNDTHBQMks1Q2lwSTZBc3JRN3VTbmhIZUZpVTRMZUgxaXNYV2JfRnRrQXFqWU1KSVhJNnR0N0E2dXJhbHBrcFgxXzBCY1dOdHAyRdIBV0FVX3lxTE40djZGdjNDTHBQMks1Q2lwSTZBc3JRN3VTbmhIZUZpVTRMZUgxaXNYV2JfRnRrQXFqWU1KSVhJNnR0N0E2dXJhbHBrcFgxXzBCY1dOdHAyRQ?oc=5"
+        },
+        {
+          "title": "İstanbul'da DEAŞ operasyonu! Polise ateş açan terörist etkisiz hale getirildi",
+          "original_title": "İstanbul'da DEAŞ operasyonu! Polise ateş açan terörist etkisiz hale getirildi",
+          "original_language": "tr",
+          "summary": "İstanbul'da DEAŞ operasyonu! Polise ateş açan terörist etkisiz hale getirildi tv100 Haber",
+          "published": "2026-09-03T20:48:00+00:00",
+          "source": "tv100 Haber",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEIzQ2YteTE2T0tBVjlIOFpiWTJzbnBfV1daZElSaENJdS03Z0tpV2YzZWRqN3UzLUlhcVNUQzBWclpmYzRpTEktT3V1U2tDdjBmc2NjQTVzbnYySW5Sd1JPQVBJU1ZjbTdhVm91MUIweU00Z1E5WGtYbk1KX1U0T1VDN2FpdThJMUM0cDJTcll6dnB3NkE5N3NLdmZJUHRtQ2VCR1lWSUdkck9TbE9z0gG0AUFVX3lxTFBTNE94MlotYWJFTE8zWnBtX3ZRMFZTZ2s1Sm4tUm1sbk92eklqZXBWem1qdzhyMlNrOFhFUUhrS1c1aXdvRHdGOTJYQXRNdEQtbnpmUGJSVi1MNkQ0RldOcDBkVWVaZGdidVY1ajBKdlA3b3R4aUM1ZkZKMGRZdjljMmJyTWZsNHFYQ3ZHakNCU3kzSXZqaG0yWlhyQ2lGcDl1RVdMYWJRZ1BzdjNmQXQ3NGI4YQ?oc=5"
+        },
+        {
+          "title": "Footage Released of IS Operative Clashes at Sultanbeyli Bus Terminal",
+          "original_title": "Sultanbeyli'de IŞİD operasyonu: Otogardaki çatışmanın görüntüleri ortaya çıktı",
+          "original_language": "tr",
+          "summary": "Footage has emerged showing the armed clashes that took place during a counter-terrorism operation against ISIS at the Sultanbeyli bus terminal in Istanbul.",
+          "published": "2026-09-04T08:00:22+00:00",
+          "source": "birgun.net",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2puZTU3VVhJaWwwSzhFZ2NRT1h3Y2xnM2ZKcWJsRWJfcnI4bkZ4REFWa1NyTmxFNW5odlc3cE9yUWFhSW5yS1BZSEtMZEo5SnFDSjBPQzRTLVNDNFA1dlI5NFB0QU1BM1VoeTgweV9ZYVI4anJOczJMZklGRnAwN3dqOHZuamNmMGNwdzhFdmhQOXV5enhoWmZueDJlSU5Oakh6VDkyc0FQOE1LUldrWXgzdw?oc=5"
+        },
+        {
+          "title": "ISIS alert at Sultanbeyli Bus Terminal following gunfire",
+          "original_title": "Sultanbeyli Otogarı’nda DEAŞ alarmı! Silah seslerinin ardından kameraya yansıyan anlar",
+          "original_language": "tr",
+          "summary": "An ISIS-related incident and security alert occurred at Sultanbeyli Bus Terminal involving gunfire captured on camera.",
+          "published": "2026-09-04T08:00:22+00:00",
+          "source": "A Haber",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUHRTWEM0aTMxNHk3RVUxS1ZTc3NyMV9RbGRNNUM0YUYxVFpwLXo0SDhCb3RFcUJsaWNvUTN0X3FYNllZcS1lZVNwLU84NXhyMks3VzEwcWpNNmxmaGxYZkQ2bDVYaVVaS1NUb0NlMVB4S3RkMUNmREZLSlJDUGdWb1M1cjBMR1VFdmhsMlJFMkhWaW15Mk9FcEhwNkljdzdlU1E3dzk1WXk2MWMydFNhTFpR?oc=5"
+        },
+        {
+          "title": "Clash During Counter-Terrorism Operation in Istanbul Results in Casualty",
+          "original_title": "İstanbul’da terör operasyonunda çatışma: 1 vatandaş hayatını kaybetti",
+          "original_language": "tr",
+          "summary": "A counter-terrorism operation and ensuing armed clash in Istanbul resulted in casualties.",
+          "published": "2026-09-04T08:01:00+00:00",
+          "source": "Aydın Denge Haber",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUk8yYm5aakhDeGIycVV2NlMyMFZkcThfcU1JSFZSNHdhT3hheGpYSWkySDVrZzhyTHRCZWcwSjEya1l2NV9KVmJOdHF5ZjNRUkpPNkViaXdyMGNIYkxZRFdsOU5reUVBdFgwd0Q3UVZQc2F3OUNQWjNmaE4zRnl6dURzVlU3N3JKLThPbUxySXFZemVfbXJRU0ZNS05McmdCN08za1VhaDNCMXhLQ3FHbnd4Zw?oc=5"
+        },
+        {
+          "title": "Citizen injured in ISIS counter-terrorism operation in Istanbul succumbs to injuries",
+          "original_title": "SON DAKİKA HABERİ: İstanbul'da DEAŞ operasyonunda yaralanan vatandaştan acı haber",
+          "original_language": "tr",
+          "summary": "A citizen who was injured during a counter-terrorism operation against ISIS in Istanbul has succumbed to injuries.",
+          "published": "2026-09-03T20:40:59+00:00",
+          "source": "Habertürk",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbk5vaTFyb0trdGtOa0ctaWphbXlIdUVJMDlOVEVVbjY2cVY1dTRZYnJ2YkdkcDN1ekRPV0RjVVhuVm5NT24wSzVXNWxydWczX1AwN1ZhQTlUZ1ZqMlU0dDJ2aFRnd0ExMTU5VUlTQjlzc29RNnJ5ejJpV19abERNR0JEZXgxRXFmLTJfNHZVOHMyOWNfcU0ycGZuRlhIc1NnVFF3UEZXZzNSM0tWaXpRS09Fb24?oc=5"
+        },
+        {
+          "title": "İstanbul'da DEAŞ operasyonu: Şüpheli polise ateş açtı, 1 vatandaş yaralandı",
+          "original_title": "İstanbul'da DEAŞ operasyonu: Şüpheli polise ateş açtı, 1 vatandaş yaralandı",
+          "original_language": "tr",
+          "summary": "İstanbul'da DEAŞ operasyonu: Şüpheli polise ateş açtı, 1 vatandaş yaralandı Yeni Bakış Gazetesi İzmir",
+          "published": "2026-09-03T20:49:00+00:00",
+          "source": "Yeni Bakış Gazetesi İzmir",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdm15UGJGSTgyNkVvWDRRclVaUGkzMFVWcFU2dkdXbXlCX2NVbERhNDNjS2tuQ1h1RVdDQTVkNkdXTU03OURCRzBOYVpJYzhwTHFTbVRsN2puUlp3U1kzdFMxZnoxT1FqRkROZHhubTU5c1JLZjNnR0ZLVmtKOGNpcE5kREFiWENPMFQ5VFp6Mm9GZm9XOURsWTNaQldLZ1JNNmpUeVBR?oc=5"
+        },
+        {
+          "title": "İstanbul'da DEAŞ operasyonu! Şüpheli polise ateş açtı",
+          "original_title": "İstanbul'da DEAŞ operasyonu! Şüpheli polise ateş açtı",
+          "original_language": "tr",
+          "summary": "İstanbul'da DEAŞ operasyonu! Şüpheli polise ateş açtı Haber 7",
+          "published": "2026-09-03T23:34:13+00:00",
+          "source": "Haber 7",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTk8yTzQzU3lzU2tiM2hlRmFQUUlNZzdKQ21YRDBpeHJzTjBZcUtYQk9BeUdUQ3hreFV0Yk1zRGtWWHpFbFQtVzFIZkNpR1laLUllZEdzZnp3clFmUXExOGZmeEVvRE1lZDlZWHh4NE10QmRadkZEWHhfaDhoMWl5Y09wMjI5aDg4QXd2X0p3SXJ0Y2RRalpabVdmUdIBowFBVV95cUxQV2JLRTM3b0d3LUc5N19xRVNfd29JWHctOXJOQ0d4UkY1bkV6ZzdwN0l5XzFrMlJOYzhadkRvT3g1eEJnWHBfbjIwdUF5YTVyeDVhb0I5dzRZdGRjeWNwalVzWUNfNndyTFI1aVVzUk10d0Vzb01EdnhtamtOQVJaVnN2TFZIWmxRTm5PQy1MX29tUzZ6OXpDRll6U3FaWlc0TThz?oc=5"
+        },
+        {
+          "title": "ISIS suspect fires at police: 1 citizen injured",
+          "original_title": "DEAŞ şüphelisi polise ateş açtı: 1 vatandaş yaralandı",
+          "original_language": "tr",
+          "summary": "An ISIS terror suspect opened fire on police officers during an operation, causing injury to a civilian.",
+          "published": "2026-09-03T20:45:47+00:00",
+          "source": "Haber Expres",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGhjQWdNRktHaURXbEhqM2NWOXZlZHNEUmVxQjBjZW81OHRiWm83NGpjX2xOLVJTNjZ0SW02Q1EtQ3kzQkt0QTNrT3IwNHJnVUtEdkdPX1hxeWNlNENBazlWcV9fTnJLT21fem9lRmpwaDJ1SU1MRVE3MVQxbmJqZFNVbFBIQTdGSDFkdG5jUEQ0VG1UY2c?oc=5"
+        },
+        {
+          "title": "ISIS operation in Istanbul! Suspect opens fire on police",
+          "original_title": "İstanbul'da DEAŞ operasyonu! Şüpheli polise ateş açtı",
+          "original_language": "tr",
+          "summary": "During an ISIS police operation in Istanbul, the suspect opened fire on law enforcement officers.",
+          "published": "2026-09-03T20:44:00+00:00",
+          "source": "Haber 7",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTk8yTzQzU3lzU2tiM2hlRmFQUUlNZzdKQ21YRDBpeHJzTjBZcUtYQk9BeUdUQ3hreFV0Yk1zRGtWWHpFbFQtVzFIZkNpR1laLUllZEdzZnp3clFmUXExOGZmeEVvRE1lZDlZWHh4NE10QmRadkZEWHhfaDhoMWl5Y09wMjI5aDg4QXd2X0p3SXJ0Y2RRalpabVdmUQ?oc=5"
+        },
+        {
+          "title": "Clash during ISIS operation in Sultanbeyli: 1 citizen injured",
+          "original_title": "Sultanbeyli’de IŞİD operasyonunda çatışma: 1 yurttaş yaralandı!",
+          "original_language": "tr",
+          "summary": "A clash erupted during an anti-ISIS police operation in Sultanbeyli, leaving one local citizen injured.",
+          "published": "2026-09-04T04:46:00+00:00",
+          "source": "Cumhuriyet",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZUhFVE5fTjFuOTEzNWVmc0NLWmVnckFZbkF0WFd1amN6Smd0dHpHUFlRcUNMVWRLU0FQXzFHeDg2MTlidEQxa0VtXzZFUHNJS0pTT28xU1dWN0pfRnZsdVc1TUtacFludU5SOGIzZk1iSjRPbDVmOXY0OHlaVHNPZVVzY3RMdDV2RmZsQ3RENWo4X041STBSekxrVDBTVHZGVnVxM2YtNHo0Tm8?oc=5"
+        },
+        {
+          "title": "DAESH operation in Istanbul: Police fired upon",
+          "original_title": "İstanbul'da DEAŞ operasyonu: Polise ateş açıldı",
+          "original_language": "tr",
+          "summary": "During a counter-terrorism operation against DAESH in Istanbul, a suspect opened fire on police officers and was neutralized.",
+          "published": "2026-09-03T20:44:00+00:00",
+          "source": "Dünya Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYzV0ZU4tRnhUdUZoYUsybEZINHZFc2JuNnlOQXJGanBIOFUxM09BMjc0MnJsSVhTX0Y3ZU9PcDhEa1pZUkxucmhpR2xCR1M5aGhFOXlUUV9sakI1MjNoQWRJbE1vV3Y0eXZLMldLR0RwUFo5UXdjdVd3bTQyTkF3SEt0S2l1QndVYjRFeENCZlo0QQ?oc=5"
+        },
+        {
+          "title": "Details of the ISIS operation in Istanbul emerge; footage of shootout captured",
+          "original_title": "İstanbul'daki DEAŞ operasyonunun ayrıntılar belli oldu! Çatışma anı kamerada",
+          "original_language": "tr",
+          "summary": "New details and camera footage emerged regarding the counter-terrorism operation against ISIS in Istanbul that involved armed clashes.",
+          "published": "2026-09-04T07:36:00+00:00",
+          "source": "Milliyet",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkRIVG5PUGV2emxCUHNzUEttVlJMRkdiZ3VwMUZmNnlueXVwdkVHR3VKSjZyT1JOa0pYWXNLYmJqdDZRaXVxWmJXekltSG5XWEZxcWRKcTdtd003TGh2RDdoQUpMNzZHN3JSd3ZFdFhBcXlfV1hPeVlYTlZGcVBLZlRMRkNrN1FlZlh6SElwVkkwT2hFNkpmZlNkQXg?oc=5"
+        },
+        {
+          "title": "Clash between ISIS suspect and police in Sultanbeyli: 1 injured",
+          "original_title": "Sultanbeyli'de IŞİD şüphelisi ile polisler arasında çatışma: 1 yaralı",
+          "original_language": "tr",
+          "summary": "An armed confrontation occurred between police and an ISIS suspect in Sultanbeyli, leaving one person injured.",
+          "published": "2026-09-03T20:41:00+00:00",
+          "source": "Nefes Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORmF5a3VmVF9uc3JmRDZ0WjFtWncxME9iZ0hncGxFQ0ZUdVlFZ1A4R0FBYXlhcW93ZFpheHF2NF84UTFxU2tHVnVORk9hc2tlZG4yTkhycnlqLVM2OTBYV2RmMXQ4UnEteTQzOVVFNGNpRi1XZF83S0Q1WXRsdDRRVUJ3QjhORVNiZFdTajNyakJCb0Iw?oc=5"
+        },
+        {
+          "title": "ISIS operation in Istanbul: Terrorist preparing for attack neutralized",
+          "original_title": "İstanbul'da DEAŞ operasyonu: Saldırı hazırlığındaki terörist etkisiz hale getirildi",
+          "original_language": "tr",
+          "summary": "A joint MIT and police operation in Istanbul neutralized a terrorist suspect linked to ISIS who was preparing an attack.",
+          "published": "2026-09-03T20:40:59+00:00",
+          "source": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeFYtVFl1MVVWakUzaXdGdGVteVd3dnFPZjVsUlV2bWxNaS1yYUpycGpTMkhtUlZ5UnAyUDZLR0JSS1dnRmdTLU9BU3NtR2QxdFliSWxNQjZHZV91S0NXdVg1RVF4a0MzMlhFbjFVSXcyNUFQdmdybmx3MUJMNE1KMF8xOEVCQy00d3pkb2hFNXFEYVg4LXFtT1pMcUpkdFVGMWw5T0NiUTdsZGV4QVdfdXZmbHhFRXlLT1d4TE5IT3FVSURXOHlwTlg0QQ?oc=5"
+        },
+        {
+          "title": "Citizen injured during ISIS operation passes away",
+          "original_title": "IŞİD operasyonunda yaralanan yurttaş hayatını kaybetti",
+          "original_language": "tr",
+          "summary": "A citizen who was injured during a counter-terrorism operation targeting ISIS has succumbed to their injuries.",
+          "published": "2026-09-04T05:08:00+00:00",
+          "source": "soL Haber",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFVabWNPc3ByQzFpWTRfRW5QOEgtWkxrUEZvT2MtazU4ZDk3Rlg3bDdrQ3g0Z0hQQTdCcmRiMFpaR3BhbVZwTENBQ2xTeDB2R2ZQaXp5eV9ta3h2NFV1dGxXOWVTWVRzRXp3ay16YjNYRVZwdFNXLVJFczdXMVlybW9qUlE3U2kyQXZyeFAzd2ZjX24welhr?oc=5"
+        },
+        {
+          "title": "ISIS suspect killed in counterterrorism operation in Istanbul",
+          "original_title": "ISIS suspect killed in counterterrorism operation in Istanbul",
+          "original_language": "en",
+          "summary": "An ISIS suspect was killed during a counter-terrorism security operation conducted in Istanbul.",
+          "published": "2026-09-04T04:03:00+00:00",
+          "source": "Report.az",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0JOeXBla1dIVXRIZURLZlNyTnluWEZ2eFcybTJvQ2NJUUVRT2s4aGw1NU5ZaExjeVZscWxxckFJTjdhSW1oMVNfQjk4bWZ2Uy03SVFhdlROMFJQZmcza0E2R0ZpcmpuTnZEUUxzYllQM0wyOGUwR2ZBa3d4VUcwd3BRZHpuYV9HMS03UktDbF9PeUXSAZgBQVVfeXFMTlI0cUU0RUYwVXAyeVBsallUek85aEpjLU81ZExHS1h0YTR2aFRXeXFRTUtheUpuZ2htMVRHM1pBQVhJVmx4eVBVOEQ0a1N2WFhoak4tc252VnRZckpqc2dEWHFvdkVpaVhncGJWTTlsNEtNT0Y2SHFYQkx4UHBwS1BBQ2pHdHJUMW9xSV9JdWFWVUEtVE1jTXU?oc=5"
+        },
+        {
+          "title": "Security camera footage of counter-terrorism operation in Istanbul released",
+          "original_title": "İstanbul'daki terör operasyonunun güvenlik kamerası görüntüsü ortaya çıktı",
+          "original_language": "tr",
+          "summary": "Security camera footage has emerged showing a counter-terrorism operation conducted by security forces in Istanbul.",
+          "published": "2026-09-04T13:41:00+00:00",
+          "source": "Hürriyet",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZkpUeUpvNFp6QVM4bFNkenB6emtfSkcwVnpmUkRWV3RWM1JzeWtWQ1pZbFB5Y1YyNkp2cDRXOUtPSXFFSE12WGFtM19MOHpDV3RMVG5Gb19MOG0wRlRnZkE5RTJwejd6c2I4WnU2QjBOaDNEUElOSWt4MXl0OGxFZ2FoM0MwZ1VpZFNaeHcwVTJncWo3M3BZYmhnLXpzNnZtbDMwRG1kY2hjN0lJU0F6MDFmd2dfQjQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6dd6300497cbacda",
+      "incident_id": "inc-70725a34696907fe",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YN281SkFmb0d4eGdodlZwY0xIR1VvRFFDZkZNZzZvYXhaVjBHMjc4Rk1zcWhsZGNSLU5BUU9FdmVhVTJEVTB4SzRPVQ?oc=5",
+      "title": "Intelligence Assessment Warns Iran and Hamas May Attempt Overseas Attacks During Holidays",
+      "summary": "Israeli intelligence assessments warn that Iran and Hamas could attempt high-profile terrorist attacks overseas during upcoming holidays.",
+      "original_title": "החשש בחגים: איראן וחמאס עלולים להוציא \"פיגוע איכות\" בחו\"ל",
+      "original_language": "he",
+      "source": "בחדרי חרדים",
+      "published": "2026-09-03T20:14:00+00:00",
+      "category": "Attacks",
+      "categories": [
+        "Attacks"
+      ],
+      "actor_group": "Hamas",
+      "primary_event_type": "OTHER_CT",
+      "country": "Israel",
+      "ai_relevance_score": 75,
+      "ai_relevance_reason": "Official counter-terrorism security threat warning concerning Hamas and Iran.",
+      "related_articles": [
+        {
+          "title": "NSC Warns of Revenge: Fear of Hezbollah and Hamas Attacks Against Israelis Abroad",
+          "original_title": "המל\"ל מזהיר מנקמה: חשש מפיגועים של חיזבאללה וחמאס נגד ישראלים בחו\"ל",
+          "original_language": "he",
+          "summary": "Israel's National Security Council has warned of potential revenge attacks by Hezbollah and Hamas targeting Israelis travelling overseas.",
+          "published": "2026-09-06T06:00:00+00:00",
+          "source": "וואלה חדשות",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NVFkxc1phMWpTY2JlUmZjQktHWmVrLTg4V245Y1J2R3VhZlIyM1U2SWRfYnlZaFkxNDZ3dE1CSFNtMmp5X1V1NmlzSTJWdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "55eaed154f2ed67c",
+      "incident_id": "inc-611a5003da39cbb9",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOGNCNmdfN3p2dW8yUXRTNlJCYXBHdE5USjE0cG5TNmVlOXJvRDFKM3ctb2ZYUU40TEtObTdNTm9MQXlEa2piNjkyS3RRZ1pYbU4wYlBuZmhoVmJpLWJLYnI5NlE0T2pSRDN3VTR0VlRkS1dxbFR3S3hiZU52SnVGNWxTaUU0R1psZzZfMU9mdU9VdDNXeEEtWA?oc=5",
+      "title": "Nigerian Defence Minister warns terrorists are using palliatives motorcycles",
+      "summary": "The Nigerian Defence Minister warns that motorcycles distributed as palliative measures are ending up with terrorists for operations.",
+      "original_title": "Terrorists using motorcycles given as palliatives, Defence minister warns",
+      "original_language": "en",
+      "source": "Punch Newspapers",
+      "published": "2026-09-03T19:49:03+00:00",
+      "category": "Weapons",
+      "categories": [
+        "Weapons",
+        "Terrorist Financing"
+      ],
+      "actor_group": "",
+      "primary_event_type": "FINANCING",
+      "country": "Nigeria",
+      "ai_relevance_score": 70,
+      "ai_relevance_reason": "Official operational warning regarding terrorist logistical support and resource diversion involving non-state armed groups.",
+      "related_articles": [
+        {
+          "title": "Motorcycles given as palliatives end up with terrorists, says Defence Minister",
+          "original_title": "Motorcycles Given As Palliatives End Up With Terrorists – Defence Minister",
+          "original_language": "en",
+          "summary": "Nigeria's Defence Minister stated that motorcycles provided as palliatives have ended up in the hands of terrorists.",
+          "published": "2026-09-03T21:50:29+00:00",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnNPbHRvN1JlWkJOQzE4TnRjcGN0b3NQQ3ppMzI5MjlWLTAyeGo1Si1pbGVSckp5di1jcElsWVN0TlBvMHoxX29UVXJ3dEw0M2tNd3ZWTGYzNGhFYUd2SThiR2tpZVZRVXZUakkyN2xIU3RpeW1Cc0pqWUkxcnlpZ0JYalFJZUF4RnVqN19tSTFxWEt0TkNZNTJFRQ?oc=5"
+        },
+        {
+          "title": "How military rescued abducted victims without killing terrorists, explains Defence Minister",
+          "original_title": "How military rescued abducted victims without killing terrorists — Defence minister",
+          "original_language": "en",
+          "summary": "The Nigerian Defence Minister explained the military's strategy in rescuing kidnapped victims from terrorists.",
+          "published": "2026-09-04T06:06:11+00:00",
+          "source": "Punch Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWJTLUlqeUd1Y2NmT2p2cDFzT09kTHB4OUJtYWRnRWgxcTFraGh3eTF4RERIZHR2aFVXUG0yVXdFVkpyVFp1SzMzNXlIaHI4bFZxdHZwTDdhOWVRS2tzTGRoa1E2YlduR01jOEszbVZYVGVlX2JoS2x4T1A4T0g2U19TM1ktLTcyQjBnblo5OGNFREhtSXFmWG5qbE9xUmpfc2o3RA?oc=5"
+        },
+        {
+          "title": "Defence Minister Musa states terrorists defeated and attacks no longer rampant",
+          "original_title": "Insecurity: We’ve defeated terrorists; attacks no more rampant — Defence Minister Musa",
+          "original_language": "en",
+          "summary": "Nigerian Defence Minister Christopher Musa declared that terrorists have been defeated and attacks are no longer rampant.",
+          "published": "2026-09-03T19:49:03+00:00",
+          "source": "Vanguard News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDYtMEZ3ZWg0bHNLQlEwWUFJNm9PdGxpX2k0RVZQd090VWY3ZW5xLWNRY1pRd2ZLYlhXQ2xWS3BNbFVCMkpGaHZxN0hoa3FmTzZkamt6N1JSRG9rODFmTUc4WGoyWWhOVjVFejdFZFBvM2g2M1FlQ2hCRHNFNHdIZEhzdmpWb3pGZlRJTERWaEZ5d1IzYmhwaXcwQnNLNkxPUGlMc2liTHBrQ2RHWmZIbHAybVR4YlA3VlHSAb8BQVVfeXFMT1FNR3lXTEtXOUNEVUdIb3JXWE9VTDVLWXR2X0RTOEZYOG1sV1lJRWlhZE9DUF9DRDdQY0lBNjQ0Q2E0WW5HZnhsWjFpVHdIX3V1QkVmV0E1aFBIbklqV0pyWEFEcF9kUHFtX0M1YWx0ZEs3QzRwRkhpcHlCN1N3RUxDSFlTblhPS0lXSVY2ZGYyT3BoVVBoMEctYkNXQ1Q1RTBJbTFxSnN5Yk5Wdlg5c2kzdGRDTVBrT05FRXBVN2s?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "41a30b6998ebfcd2",
+      "incident_id": "inc-9c8d184d3954c089",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQV3IwV0xYWXZVRU55eGh6aWNUb1VYSVplSWRCX2Z3MzNtMmpGS0dsNGRfMktqS2VaSlJLOUxMMGF2TmdjQy0tLVdzbkhSa2h6a2d3TVNjU3Q1bV9Ub3VaSWktRlc0UkkyY2h2b1JGdmxHdFVJT09DZTlnRHEtdE9ndzl4d196V0ZVNTZUejVGWHpyV0dLU0FPOE8ySVJoeTNoTWZlT3JubUFSVEh4Y2kxTndBb2JWM3hYUl9xLUROVUxRcW1oZkJMbkNjOThOZzEzc1pjRUJ4V2hZVVV6elQ1NnFPU04yS1NNcGl2aEF4cmxuWGVQcTNwdVhXX2xRY3daQ2hUMW1yOFNLMjBEeE1Pa2hNNmN0UW90UlU0LW51djNFWkRSR3ZaMFc4eW9GaEQ1eUNDSkYyUEhaVUUtTHJ0TWZ1TTlPS2s1bjBJZWE1ME9lMXFMX3lzTtIB3gJBVV95cUxQZkhndGNReUpoVDNjaTBGc2IycEN3OXczX2YtUGxXalljbENmSU9IcC02WUZHajU5b0YtUC1kZWp0TnpzcEpUckl4MlBUT0c5Z3ZHMlVWUERqZHdlSDRrR0MyMWwtemNWVDJOeDdXS2pBRkFnbHZKR0oxamdpY3hDZUotdXFVYm9wSk1DYWNIbUxFd2hsYmYzRXk3elVSdThXSmVwbU5tMjhoWTc3dVI4MmR2R0c3ZXA3SGtWRjdUM1N3cXRDWGQtZUhuUEx6SjdxUF9Scy1JUHJ0MUV4Q3ZxMElGZFdaYUQ2YzR0bnZiSnlKMXZ3aldOZ3ZWREh1NHNuT2k2bmhQRjhsbHhTc18yalJRRWtJMUNiWGdqYVpTSHJhU1hta1ZHM3BabEZPMmRUeTRBYmRCTktMSUIyVkpNTFVBQndqc25SenVwTnRtT0l5ZjZLRk1JMkRGamk2QQ?oc=5",
+      "title": "Wanted suspect linked to Ghiath Dla commits suicide during arrest attempt in Syria",
+      "summary": "A wanted suspect linked to Ghiath Dla died by suicide in Syria during an operation to apprehend him.",
+      "original_title": "سوريا.. انتحار مطلوب مرتبط بغياث دلا أثناء محاولة توقيفه",
+      "original_language": "ar",
+      "source": "الجزيرة نت",
+      "published": "2026-09-03T19:38:06+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Syria",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Reports a security operation to apprehend a wanted suspect resulting in suicide during the arrest attempt.",
+      "related_articles": [
+        {
+          "title": "Iraqi Intelligence confirms the arrest of 'Zaid al-Muharib' in Syria",
+          "original_title": "تأكيداً لما نشرته السومرية.. جهاز المخابرات يؤكد اعتقال \"زيد المحارب\" في سوريا",
+          "original_language": "ar",
+          "summary": "The Iraqi Intelligence Service has confirmed the arrest of a terrorist suspect known as 'Zaid al-Muharib' in neighboring Syria.",
+          "published": "2026-09-03T19:38:06+00:00",
+          "source": "alsumaria.tv",
+          "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxOQzZnTXFSV01jS1JPUmFweXNoNjlxM2FsSjgyeFlsSjBXQnlDdmZnRGlIY1lRZkZRVk5xMWZQdzBXT1lPSWhSbkFkb1Z4WTR1MW9WZl9DOERDZmVsa0trcjh4U3ZVSE9zQ1UyX0ZFT282UmV4X0otMHpTcm1pQUhmZ3pHc2VJZ0xMU0FRRDQ3MmRCaVVOeGJIcVhIRlZaWnBJYl92OTd2a2J3UkI5RmNHU1F6bGZxeWhuYlVGU2g1VFNfam01NThhZGFZSXNVMzhZb2NibUZ1S2h3Y2sxbWE1ZGhFMDk4OVI3ejlxbFNTVXc0TFNNYi13VEFRX3NqRk9uN0loWjU1bUprMDJCUV8xNGhOYmszRmlQU2p1SUlrZ3BIQWRaVnQzVFpGUFpqQmlxM1BVd2NBRzlTVWQxRXpCTWlXNDlKdlIyRHVnRTlTYzRLRmFtRWhxZFpwVlh0NVUwclNNRnItRmRYX2FDUlFjTGM0UzdYUGx5WFJscWN4Q1Ewd2pnb1dMRVgtSUJQVlFSUTJ1OGs5aWZfT3p5QnNwUjlPcm5fdmNPSVd0eUNTc2hveWNYSnB4WjlrcmFsSzVRYThUVkdBMXV0OHMyaVphQlBVSTRjQ3N2M1JSdWJCclNnQ21yTTQ0TDhGaGoyemFndFUzcC1keWs1YzVRUjUxSWp0NFg3S3k4dkJDcG03am12ejJlRUxwQUozUndWMmR1czl1YzR2cU9xWXpSQlZxZEtGVFdFSEtFMEQ0d09PXy0?oc=5"
+        },
+        {
+          "title": "Syria: Wanted individual linked to Ghiyath Dla commits suicide during arrest attempt",
+          "original_title": "سوريا.. انتحار مطلوب مرتبط بغياث دلا أثناء محاولة توقيفه",
+          "original_language": "ar",
+          "summary": "A wanted person linked to Ghiyath Dla committed suicide in Syria as security forces attempted to apprehend him.",
+          "published": "2026-09-04T01:56:55+00:00",
+          "source": "الجزيرة نت",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQZkhndGNReUpoVDNjaTBGc2IycEN3OXczX2YtUGxXalljbENmSU9IcC02WUZHajU5b0YtUC1kZWp0TnpzcEpUckl4MlBUT0c5Z3ZHMlVWUERqZHdlSDRrR0MyMWwtemNWVDJOeDdXS2pBRkFnbHZKR0oxamdpY3hDZUotdXFVYm9wSk1DYWNIbUxFd2hsYmYzRXk3elVSdThXSmVwbU5tMjhoWTc3dVI4MmR2R0c3ZXA3SGtWRjdUM1N3cXRDWGQtZUhuUEx6SjdxUF9Scy1JUHJ0MUV4Q3ZxMElGZFdaYUQ2YzR0bnZiSnlKMXZ3aldOZ3ZWREh1NHNuT2k2bmhQRjhsbHhTc18yalJRRWtJMUNiWGdqYVpTSHJhU1hta1ZHM3BabEZPMmRUeTRBYmRCTktMSUIyVkpNTFVBQndqc25SenVwTnRtT0l5ZjZLRk1JMkRGamk2QdIB3gJBVV95cUxQZkhndGNReUpoVDNjaTBGc2IycEN3OXczX2YtUGxXalljbENmSU9IcC02WUZHajU5b0YtUC1kZWp0TnpzcEpUckl4MlBUT0c5Z3ZHMlVWUERqZHdlSDRrR0MyMWwtemNWVDJOeDdXS2pBRkFnbHZKR0oxamdpY3hDZUotdXFVYm9wSk1DYWNIbUxFd2hsYmYzRXk3elVSdThXSmVwbU5tMjhoWTc3dVI4MmR2R0c3ZXA3SGtWRjdUM1N3cXRDWGQtZUhuUEx6SjdxUF9Scy1JUHJ0MUV4Q3ZxMElGZFdaYUQ2YzR0bnZiSnlKMXZ3aldOZ3ZWREh1NHNuT2k2bmhQRjhsbHhTc18yalJRRWtJMUNiWGdqYVpTSHJhU1hta1ZHM3BabEZPMmRUeTRBYmRCTktMSUIyVkpNTFVBQndqc25SenVwTnRtT0l5ZjZLRk1JMkRGamk2QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7670248c3104db87",
+      "incident_id": "inc-b1065ceafed8ab49",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmJ3Sjc3em9KaC04ZlAtNzVUMnV6UU9lZFRoM284SF9wVHNhVDQyZEJsNHY3YklPUVNLbk4tbGVsQkZONWFqTnIzMnotcV9aQU53Y2hfekVWM0xKOHpWcFFDcXdUZ2swaFhENEVMczl5NFpjY3JIZWVMUWF2ZzEzVnI2Q20zTncyS1lZU0ZkV3BwVG54T1lqT0dhRV9nNWhudmlGNnltb3prajF6eWpTZU1ieng1YTRhd3MtZkw2Wmw?oc=5",
+      "title": "Malian Armed Forces destroy terrorist hideouts and weapons caches in Kidal",
+      "summary": "The Malian Armed Forces (FAMa) destroyed terrorist hideouts and significant weapon stockpiles during operations in Kidal.",
+      "original_title": "Kidal : Les FAMa détruisent des repaires terroristes et d'importants stocks d'armes",
+      "original_language": "fr",
+      "source": "malijet.com",
+      "published": "2026-09-03T19:33:29+00:00",
+      "category": "Counter Terrorism Action",
+      "categories": [
+        "Counter Terrorism Action",
+        "Weapons"
+      ],
+      "actor_group": "",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Mali",
+      "ai_relevance_score": 85,
+      "ai_relevance_reason": "Reports a concrete counter-terrorism military operation destroying militant hideouts and weapons caches in Mali.",
+      "related_articles": []
+    },
+    {
+      "id": "dc403ed976112a84",
+      "incident_id": "inc-10cb66584b830f1c",
+      "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxNRF92WS02djJCM1Y1Q0RWcWFlSXJlWHZ1SXlnQ2lncjhvck5VQS1xR3JmZU03cWNiYjVhZGJEQkp6ZEZaNnVLQTNGV1I0RUFqdkZod0IzZ0M0RGU2Mmk3aEFWUXNyS2c3clNYVE1uM0x1RFpfWjZFRnpEb2JFMTZyT3lUbXlQTXAtajlSMVVibHNFWF9wQVVZWm9rU1o0bnkydnhzRDc1VGdrWTloQmY0WVloVE1lakFsb08zM2RfZXd3Nk1GNjh5Yk9zdjNKUFY5RGk2U3ZYX0owZmxjRXJ1LWxzZHNENk5iZzVBWWRQNUFtYWtlNzF1MjNzRHRKaGM3SnVSMGFoVWVsMTJJMC1UMDd2NE9wa0VJZUNNX1Jmalg0b3B0aE9Ka0hzWlkyZXdRbXI1RTNVQzVTU1Fld19lcmlGOGNfT3VHTjZsXzFsNkFtdFdNV0lLaFA5VHZTMG5oWDQzdVJ6V29lLXk1LTJROTRkcHQxN00xdnowTzRRLS12Z29yd0x6ZG5JcGNiYkhEcVlMZkRQdnA3OUhlbW1WM2M5N0NqSk9UT3BvWEdKWnMyb1d3VFY0WVFkVm5sYW1ZYnpobWhiQjlaVEFwTTVReDl5RGVWcTRNVVVyTWNPaXFqdzZkUWY0VldfbHZMeHNIOWRlVHJBNGV0UQ?oc=5",
+      "title": "Popular Mobilization Forces seize ISIS heavy weapons and missiles in Anbar",
+      "summary": "The Popular Mobilization Forces (PMF) seized heavy weapons and missiles belonging to ISIS during an operation in Anbar.",
+      "original_title": "الحشد الشعبي يستولي على اسلحة ثقيلة وصواريخ لداعش في الأنبار",
+      "original_language": "ar",
+      "source": "المعلومة",
+      "published": "2026-09-03T19:20:21+00:00",
+      "category": "Weapons",
+      "categories": [
+        "Weapons",
+        "Counter Terrorism Action"
+      ],
+      "actor_group": "ISIS",
+      "primary_event_type": "CT_OPERATION",
+      "country": "Iraq",
+      "region": "Anbar",
+      "ai_relevance_score": 80,
+      "ai_relevance_reason": "Counter-terrorism operation resulting in the seizure of terrorist weapons caches.",
       "related_articles": []
     }
   ]
