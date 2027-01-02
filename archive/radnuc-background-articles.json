@@ -3,8 +3,287 @@
  "kind": "radnuc_background",
  "archive_only": true,
  "retention_days": 730,
- "updated_at": "2027-01-01T15:28:52.037986+00:00",
+ "updated_at": "2027-01-02T09:28:44.187060+00:00",
  "articles": [
+  {
+   "id": "radnuc-background-94b49051c88e450a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEdfbDA0OF9IUXVNR0tpN3pwdXlyNUFqVS1KSVYtTzAxa0RpcWRvbDluRjROYVRiWEZ6Rk9RQ2NrV1BsODhGV25uTXlUQmthbWZRRjJlemlSV2ZRTUd4NVlab25VRVl6UEpnZmVUTndYSzhnM2dzdlRpdDRRRV9oZVY0X1NvN080dTF4bTZxcURxWC11bDhzeA?oc=5",
+   "title": "Welsh Tory leader backs four nuclear reactors planned near Maesteg",
+   "summary": "The leader of the Welsh Conservatives has expressed support for a proposed project involving four nuclear reactors near Maesteg. This project represents a development in the planning of civilian nuclear infrastructure.",
+   "original_title": "Welsh Tory leader backs four nuclear reactors planned near Maesteg",
+   "original_language": "en",
+   "source": "Swansea Bay News",
+   "published": "2027-01-02T09:00:00+00:00",
+   "collected_at": "2027-01-02T09:28:44.187060+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a record of civilian nuclear facility planning which falls under the industry_supply_chain category."
+  },
+  {
+   "id": "radnuc-background-e020366fef3a2f8d",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFMta0RfWUxXeHR1S29LRERWNWV3Mmw2ZzJYUUlqR2dZc3RpTV9tNGNGY0w1VFJSakJvUFI2YU5vaU1ZdEM3ZTM1dVBUTFE0azhxU3dJdDB3SFJabFFuelJEWk5qSXNLT0lfeWxUV0hHeW1WNTJrc3RwZEwzc3owUzRYR2lyLVdPdkgtNG5SM05Ib3c3MksxU2otZDVCOGk1TlpVT2l3NWZEbXdvM1JvOEltZ01XcnJ4b1lPVmlJR0hpWmk5c080blpQek44dEU?oc=5",
+   "title": "Vibrant Gujarat Summit to Focus on Nuclear Energy, Wind Energy Modernization, and Gas Storage",
+   "summary": "The Vibrant Gujarat Summit will include discussions focused on the modernization and development of nuclear and renewable energy infrastructure. The event aims to address industry growth and energy policy.",
+   "original_title": "Vibrant Gujarat Summit to Focus on Nuclear Energy, Wind Energy Modernization, and Gas Storage",
+   "original_language": "en",
+   "source": "Loktej English",
+   "published": "2027-01-02T07:26:32+00:00",
+   "collected_at": "2027-01-02T09:28:44.187060+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report covers a scheduled summit discussing civilian energy infrastructure and policy development."
+  },
+  {
+   "id": "radnuc-background-695eed827ada0d0a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVjVSM1c5WVNBZnI1MXEwQm03LU9hZWhmamc2Mm5NbkFsTlZFS3ZQUmpwNnI3aVMyV0IyWklZeWJuRE5PVW5CcDh6ZXJkNFhCZzFKX19ERGowTkRPQnMtbU5hcEYyeDY0c2otZzZEXzJvYXBpU09ZQXpIYS1TSnYxR3NmcEdPUQ?oc=5",
+   "title": "Last Energy's Llynfi project tests Welsh planning approval authority",
+   "summary": "The Last Energy Llynfi nuclear project is undergoing evaluation concerning the planning and approval jurisdiction in Wales. The project faces regulatory scrutiny regarding its development authorization.",
+   "original_title": "Last Energy Llynfi项目考验威尔士规划审批权限",
+   "original_language": "zh",
+   "source": "remio",
+   "published": "2027-01-02T06:27:47+00:00",
+   "collected_at": "2027-01-02T09:28:44.187060+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a legitimate background development regarding the regulatory and licensing process for a civilian nuclear facility."
+  },
+  {
+   "id": "radnuc-background-cf51ff5ea6746d7c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMRkFVLTY4cHdpTHI5WmRKMmxRSHVhaWhWMFJWeWo0ZGliR29sNFZqekNMcFdYOUFQZGgwdkpZX0daZVdCYUx4c3VTaXY5NmFfYlJNWWxDZ1BUazJpMFJ3cHd3QzdSbUhMTUs5dzdYMVcySnNCa2J6T3lR?oc=5",
+   "title": "First nuclear power unit construction begins in the new year; Phase III of CNNC Sanmen Nuclear Power project fully launched",
+   "summary": "Construction has officially commenced on Phase III of the Sanmen Nuclear Power project in China. This development represents a significant expansion of the facility's power generation infrastructure.",
+   "original_title": "新年全国首台核电机组开建 中核三门核电三期工程建设全面铺开",
+   "original_language": "zh",
+   "source": "台州新闻",
+   "published": "2027-01-02T05:52:47+00:00",
+   "collected_at": "2027-01-02T09:28:44.187060+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This is a dated industry supply chain development regarding the construction of a civilian nuclear power facility."
+  },
+  {
+   "id": "radnuc-background-660ef30dfd794507",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOd19udFRzdVhwQjY3R1JrQmZ1aVdmWC0wU1pGVUZNVGtkcFp4eXJpNTgyTWRub3FmLUFjWjBfMWcyV3dKRU12aXpfRTBXUWFibFJVU0E0dVJhOWxwcXhPZWdwR0oyNGdJd1ZyenNzVS1OUUhwUkVWMDdyT1VxZ0xiTmtJXzU4V01SbjBhZi1yQy1GdVNLalJjNTFBRGU2dG1HX3A2M19aRVJ0dDk1Q2IxcmlGTkhTdXFfQWZ4OXFUVkFFT3NEODFFdmlBVlUxTFh2bEI1ZUdWeUNjU3RrcnlXTXdKd0F6UUo3YlFESEg0TdIB9AFBVV95cUxNUlBQc1poSjdzcWEtdUE3dUZNMFpOOVNzWTlZRU9nNERDcnY5T0F3R1Rvd2tLOEtZRl8wMlJfeW9YNjhsSG9nejdGYjNjRVRPcktTcTltZlB1T3MwRWF1TklGZ1BCWEJMNG1RWGNTRUxqUzFsdFZWYmR2QWM2T2JaNkQ5VDFrVVBEbG9fZG9RZFRFNVluYWRoTlpaQ0VOTnRiSC1IRjVwMzFLeHZGMnZOR0dtRzljRjk5QVNWWW1oUlhOdzI3WnZSVm5nckZSNzhnbjFlOFJoenl4bFhHcXRKRmxQOGVUT3pSc0pQNXR1aUJiMUdm?oc=5",
+   "title": "China breaks a nuclear fusion record after keeping the plasma burning for more than five hours",
+   "summary": "China has set a new record in nuclear fusion research by sustaining plasma for over five hours. This marks a significant technological milestone in fusion energy development.",
+   "original_title": "China rompe un récord de fusión nuclear tras mantener el plasma encendido durante más de cinco horas",
+   "original_language": "es",
+   "source": "El Debate",
+   "published": "2027-01-02T03:25:00+00:00",
+   "collected_at": "2027-01-02T09:28:44.187060+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This describes a technical achievement in the nuclear fusion sector, which falls under science and technology background."
+  },
+  {
+   "id": "radnuc-background-6730f6f073dde650",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOOTQxbm5MT09YNjV4enZvd3VWRHpHN1d4clBsQWxNSGNiYXpsU0J0N3hmQzdLczYzdDdmSGlDRmREM1NfLUpZY0NSNFl0OWJoRnRsZEhXNmRfRTNNWHYxWnZhOWdIejF3TjdLaTU0Z0x5aTNPQ0VrNXo2Yk9faVdDalNraE5HNVVXaTdmMGNnMzRSSVdwV2k1eVc4N2VwZHM5cUw5NVJyZ3EzY2k3bUx3SEhOSHRGNXMzbFhqUzBzMWZlZEU2RVFyZDh0WVI1NHlSRjVkZ25hLV8yNmNZYk9TYUh0RGtZVzZ4NWZGUnpnMWVOYTRFSFlZT01yUU54X1Z5UzVlTmljeVpqcU53endEd2oxaGtJY29pQmN3SzlOb3ViRTgwd1M5a1FIYUdIc0RoRml0OFZScFk2X0RKanB6eDdmQ2ZwdEVMbHU1YlJsLVg3d0cxelZNaVc4MkZUT0hIZE94TlFBWU9ycUJDNS1yWkdPMEdVSGVuRTdaZ3JMYUl3UklpXzRmZjhZQWpQQ3dHSmhvbEtOdjNGTzdVUmNidUYtQkM2YS16U3c?oc=5",
+   "title": "US tech giants' capital expenditure estimated to exceed one trillion dollars; AI computing competition triggers surge in nuclear power procurement",
+   "summary": "Major technology companies are increasingly seeking nuclear power to meet the growing electricity demands of AI computing. This trend highlights the intersection of the energy supply chain and AI development.",
+   "original_title": "美五大科技巨頭資本支出估破兆美元 AI算力競逐引爆核電採購潮",
+   "original_language": "zh-Hant",
+   "source": "商傳媒 - SUN MEDIA",
+   "published": "2027-01-02T02:05:24+00:00",
+   "collected_at": "2027-01-02T09:28:44.187060+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Describes an industry trend linking nuclear power procurement to infrastructure needs."
+  },
+  {
+   "id": "radnuc-background-7b01d29da2071061",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbUdiZlVEUkhzYVNaanNpM1FoSnJHdlZVRUhZemNyUFBBWmxBSU9DblNacUFDb1NiSWRMM0hUdzVjNUp4bGF1Q2Y2R2g0bnRmMTNWUVRYeHF1SWllR3BQYl8xRnROZWI4ckpWRnhma2F0Ri0tMnRkQ1U1VUVjVUVSZVBjUmFCVnVpRmRia0N0b05MOXVo?oc=5",
+   "title": "The United States is testing laser weapons to counter drones at nuclear facilities.",
+   "summary": "The United States is conducting tests of laser-based defense systems specifically designed to protect nuclear installations from drone incursions. These trials represent an effort to enhance site security technology.",
+   "original_title": "যুক্তরাষ্ট্র পারমাণবিক স্থাপনাগুলোতে ড্রোন মোকাবেলায় লেজার অস্ত্রের পরীক্ষা চালাচ্ছে।",
+   "original_language": "bn",
+   "source": "Vietnam.vn",
+   "published": "2027-01-02T00:52:52+00:00",
+   "collected_at": "2027-01-02T09:28:44.187060+00:00",
+   "background_topics": [
+    "science_and_technology"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This report details a technological advancement for the security of civilian nuclear infrastructure."
+  },
+  {
+   "id": "radnuc-background-beb1fe92531ee93a",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56X0lCZWJ6Nm8zNnVrWVpGY3owekk5UUpHdkpHdFVFV1hJcm0zdjBDRm5qX1ZHbXQ4UHAxSUZveldxVGQ4dGJ2SVo4WVlWM3JNN1oyZ3RDSU8?oc=5",
+   "title": "US tech firms explore SMR power supply, accelerating the fusion of nuclear energy and AI data centers",
+   "summary": "Technology companies in the United States are increasingly integrating Small Modular Reactors (SMRs) to provide dedicated power for AI data centers. This trend reflects a shift in energy supply chain strategies to meet the high electricity demands of AI infrastructure.",
+   "original_title": "美国科技企业探索SMR供电，核能与AI数据中心加速融合",
+   "original_language": "zh",
+   "source": "维度网",
+   "published": "2027-01-01T20:15:05+00:00",
+   "collected_at": "2027-01-02T09:28:44.187060+00:00",
+   "background_topics": [
+    "industry_supply_chain"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: This describes an industry supply chain development involving civilian nuclear energy infrastructure and its application in the technology sector."
+  },
+  {
+   "id": "radnuc-background-61e9ffa5c00199ea",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHdSdkxscTU0WVVXSTVlMnFPOXU2SkhtX2VCdEdzak9RbDRkRkRKbmlRUS1jWV9ndFRVc1FiNWhnemV5b0dlZHhId28zcjBudmlTakdGVzNfeUZRT3J5VGpBNEVGWTR3SVh3LUt5SU9XOERLb1JVNTJnVlQ0WlNnX3FJMTJtMXRHRHFaVTkzNDhTSTFkRjI5RG5CSFJ5NnZhOTVZUDQxRkhqZw?oc=5",
+   "title": "Trump signs law providing for a nuclear reactor on the lunar surface by 2030",
+   "summary": "New legislation has been signed in the United States to authorize the development and deployment of a nuclear reactor on the moon by 2030. The policy marks a milestone in space-based nuclear energy.",
+   "original_title": "Trump sanciona lei que prevê reator nuclear na superfície lunar até 2030",
+   "original_language": "pt",
+   "source": "Times Brasil | CNBC",
+   "published": "2027-01-01T16:28:00+00:00",
+   "collected_at": "2027-01-02T09:28:44.187060+00:00",
+   "background_topics": [
+    "regulation_and_licensing"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Records a legislative development concerning nuclear infrastructure."
+  },
   {
    "id": "radnuc-background-4681acda58a58f79",
    "kind": "radnuc_background",
@@ -97,6 +376,37 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This is a legitimate background development concerning the regulatory and licensing pathway for a specific nuclear infrastructure project."
+  },
+  {
+   "id": "radnuc-background-fa195421972eb48c",
+   "kind": "radnuc_background",
+   "archive_only": true,
+   "background_reviewed": true,
+   "ai_selected": false,
+   "ai_current_ct_event": false,
+   "category": "Radiological/Nuclear",
+   "categories": [
+    "Radiological/Nuclear"
+   ],
+   "primary_event_type": "BACKGROUND_INFO",
+   "actor_group": null,
+   "parent_event_id": null,
+   "parent_incident_id": null,
+   "country": null,
+   "region": null,
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FSkdJaEsyQnhMaTdSTG1XY3RoNmt6Rlp2VlM1X19iSEY1RkYxQlhXZlczYmlCNVZyd2oxQ1Bfb3drT29pNVl1SzZGZzl4dnhCWFp1M3JKQ0ZkaUJrdHFQejZB?oc=5",
+   "title": "India and Pakistan exchange lists of nuclear facilities",
+   "summary": "India and Pakistan have exchanged their respective lists of nuclear facilities as part of a recurring bilateral agreement. This annual transparency measure ensures information sharing regarding civilian atomic infrastructure.",
+   "original_title": "印度与巴基斯坦互换核设施清单- 中国评论新闻",
+   "original_language": "zh",
+   "source": "中國評論新聞",
+   "published": "2027-01-01T13:52:36+00:00",
+   "collected_at": "2027-01-02T09:28:44.187060+00:00",
+   "background_topics": [
+    "safety_security_meetings"
+   ],
+   "ai_relevance_score": null,
+   "ai_relevance_reason": "RadNuc background only: Retained: Routine intergovernmental transparency/oversight regarding civilian facilities."
   },
   {
    "id": "radnuc-background-6b03fbf9b5fd5233",
@@ -223,37 +533,6 @@
    "ai_relevance_reason": "RadNuc background only: Topic matches science_and_technology."
   },
   {
-   "id": "radnuc-background-ba09e8231dabc64b",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wVUJMOVNINjdmbkJwLTh0c24yc3FqZXZENnpFVjdNakNadEZ6MXlHTEZUUjRpVUoyMmxGQ04zX0toNU5taGluTXJrZk9BUQ?oc=5",
-   "title": "Pakistan and India exchange lists of their nuclear facilities under an agreement prohibiting attacks on nuclear sites",
-   "summary": "India and Pakistan have performed their annual exchange of nuclear facility lists as part of a bilateral agreement. This transparency measure aims to prevent military aggression against sensitive sites.",
-   "original_title": "باكستان والهند تتبادلان قوائم بمنشآتهما النووية بموجب اتفاقية تحظر شن هجمات على المواقع النووية",
-   "original_language": "ar",
-   "source": "بوابة روز اليوسف",
-   "published": "2027-01-01T11:18:53+00:00",
-   "collected_at": "2027-01-01T15:28:52.037986+00:00",
-   "background_topics": [
-    "safety_security_meetings"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: A recurring nuclear safety/security measure between two states."
-  },
-  {
    "id": "radnuc-background-23d880253fafb746",
    "kind": "radnuc_background",
    "archive_only": true,
@@ -283,37 +562,6 @@
    ],
    "ai_relevance_score": null,
    "ai_relevance_reason": "RadNuc background only: This represents a technological advancement in nuclear application relevant to energy supply chains."
-  },
-  {
-   "id": "radnuc-background-b25fefb4134c1c3c",
-   "kind": "radnuc_background",
-   "archive_only": true,
-   "background_reviewed": true,
-   "ai_selected": false,
-   "ai_current_ct_event": false,
-   "category": "Radiological/Nuclear",
-   "categories": [
-    "Radiological/Nuclear"
-   ],
-   "primary_event_type": "BACKGROUND_INFO",
-   "actor_group": null,
-   "parent_event_id": null,
-   "parent_incident_id": null,
-   "country": null,
-   "region": null,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVlWRHAtZGVRYzhHZ2dWcjJ5NjZUVkpwQVd5a2h1NWdTWXllNmFJY1JlUk5HcmVYaFJfcDVNWnQ5WjVLV1dvT3VGcmxkbmZ6Q1NYbGQ3R3Mzb3UtT0ZFMElXV2xweG9YMXlsaGpGa1RRT3MzQm1ia2xDSXdCSXlNeVI1YzFjbzdKdll3czV6QVNzRUVCYTRhc0VyTHNZWGNBdnUzM1U0Wml1eUVxMWpKenNNQ0ZfTWVpZlA3UzVTczR1bmo2d2cwaw?oc=5",
-   "title": "Vibrant Gujarat Summit to focus on nuclear energy, wind repowering, gas reserves",
-   "summary": "The Vibrant Gujarat Summit scheduled for 2027 will address developments in nuclear energy and other sectors. The meeting serves as a platform for industry and policy discussions regarding energy infrastructure.",
-   "original_title": "Vibrant Gujarat Summit to focus on nuclear energy, wind repowering, gas reserves",
-   "original_language": "en",
-   "source": "The Hawk",
-   "published": "2027-01-01T10:05:00+00:00",
-   "collected_at": "2027-01-01T15:28:52.037986+00:00",
-   "background_topics": [
-    "safety_security_meetings"
-   ],
-   "ai_relevance_score": null,
-   "ai_relevance_reason": "RadNuc background only: Matches the safety_security_meetings background topic as it concerns a dated conference addressing civilian nuclear energy industry topics."
   },
   {
    "id": "radnuc-background-48d9d3a2df664023",
