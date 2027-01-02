@@ -93,6 +93,22 @@ jobs:
             echo "The mirror already serves main at $served; nothing to redeploy."
           fi
 
+      - name: Record the publication the mirror serves before the deploy
+        if: steps.cloudflare.outputs.configured == 'true' && steps.current.outputs.skip != 'true'
+        shell: bash
+        run: |
+          # A deploy takes time to reach every server: on 8 Dec 2026 (run 48126300740) two
+          # downloads of the compressed-download check were the whole events.json of the
+          # version the deploy replaced, 39 and 67 s after it. The check knows such a body
+          # by this manifest and downloads it again. Unreadable: the check stays strict.
+          if ! curl --silent --show-error --fail --max-time 30 --user-agent "CT-Atlas-Publication-Check/1.0" \
+              --header "Cache-Control: no-cache" \
+              --output mirror-publication-before.json \
+              "https://ct-atlas-mirror.fairpeace.workers.dev/publication-manifest.json?integrity=$(date +%s%N)"; then
+            rm -f mirror-publication-before.json
+            echo "The mirror served no publication manifest before the deploy; every download must be the new file."
+          fi
+
       - name: Deploy identical static mirror
         if: steps.cloudflare.outputs.configured == 'true' && steps.current.outputs.skip != 'true'
         run: bash tools/deploy_mirror.sh
@@ -109,9 +125,15 @@ jobs:
           # body ends like a whole one: on 27 Nov 2026, 7 of 15 downloads of events.json
           # were cut, all with HTTP 200. Download each chunked file as browsers do, 5 times
           # with each of gzip, br, zstd (what Chrome, Edge and Firefox get) and identity,
-          # and compare every byte with the manifest just deployed.
+          # and compare every byte with the manifest just deployed. A whole copy of the
+          # publication this deploy replaced is downloaded again for up to 5 minutes, while
+          # the deploy reaches every server; any other difference in a download fails at once. The window
+          # bounds only the answers seen while the check downloads: a server still on the
+          # previous version after the last download is not seen, so an answer of that
+          # version in the last round gives a warning. The files are the ones staged as
+          # chunks, not the ones the previous version serves so.
           if compgen -G "_pages_mirror/*-shards.json" > /dev/null; then
-            python3 tools/check_mirror_encodings.py --url "https://ct-atlas-mirror.fairpeace.workers.dev" --expected _pages_mirror/publication-manifest.json
+            python3 tools/check_mirror_encodings.py --url "https://ct-atlas-mirror.fairpeace.workers.dev" --expected _pages_mirror/publication-manifest.json --previous mirror-publication-before.json --staged _pages_mirror
           else
             echo "No publication file is staged as chunks; nothing to check."
           fi
@@ -123,5 +145,6 @@ jobs:
           path: |
             _pages_mirror/publication-manifest.json
             publication-receipt-mirror.json
+            mirror-publication-before.json
           retention-days: 7
           if-no-files-found: ignore
